@@ -1,0 +1,653 @@
+{
+  "fakes": {
+    "title": "Fakes",
+    "subtitle": "Zupa z brązowej soczewicy o ziemistym smaku, ożywiona pomidorami i octem winnym",
+    "cuisine": "grecka",
+    "intro": "Fakes to zupa, po którą greckie domy sięgają, gdy trzeba opróżnić spiżarnię, a stół zapełnić. Brązowa soczewica rozgotowuje się niemal do aksamitnej konsystencji, ożywiają ją pomidory i obfita porcja octu winnego, a całość wieńczy lśniąca warstwa pieprznej oliwy. Jest skromna, głęboko wytrawna i należy do dań, które drugiego dnia smakują jeszcze lepiej.",
+    "chef_tip": "Nie żałuj octu – to kręgosłup tej zupy. Dodawaj go stopniowo na końcu, aby móc próbować i dopasować kwasowość do własnych upodobań.",
+    "make_ahead": "Fakes przechowuje się w lodówce 3 dni, a po nocy smak się pogłębia. Odgrzewaj delikatnie z odrobiną wody i przed podaniem skoryguj ilość octu.",
+    "pairing": "Wytrawne, ziołowe assyrtiko lub rześkie różowe wino pięknie przełamie ziemisty charakter zupy.",
+    "inspired_by": "tradycyjna grecka kuchnia domowa",
+    "tags": [
+      "na pocieszenie",
+      "rustykalna",
+      "ze spiżarni"
+    ],
+    "ingredients": [
+      {
+        "group": "Zupa",
+        "items": [
+          {
+            "name": "brązowa soczewica",
+            "note": "przebrana i przepłukana"
+          },
+          {
+            "name": "cebula",
+            "note": "drobno posiekana"
+          },
+          {
+            "name": "marchewki",
+            "note": "drobno pokrojone"
+          },
+          {
+            "name": "łodygi selera naciowego",
+            "note": "drobno pokrojone"
+          },
+          {
+            "name": "ząbki czosnku",
+            "note": "cienko pokrojone"
+          },
+          {
+            "name": "oliwa z oliwek extra virgin",
+            "note": "plus trochę na koniec"
+          },
+          {
+            "name": "pomidory krojone z puszki",
+            "note": ""
+          },
+          {
+            "name": "bulion warzywny",
+            "note": ""
+          },
+          {
+            "name": "liście laurowe",
+            "note": ""
+          },
+          {
+            "name": "drobna sól morska",
+            "note": "do smaku"
+          },
+          {
+            "name": "świeżo mielony czarny pieprz",
+            "note": "do smaku"
+          }
+        ]
+      },
+      {
+        "group": "Na koniec",
+        "items": [
+          {
+            "name": "ocet winny czerwony",
+            "note": "lub do smaku"
+          },
+          {
+            "name": "oliwa z oliwek extra virgin",
+            "note": "do polania"
+          },
+          {
+            "name": "pokruszona feta",
+            "note": "opcjonalnie, do podania"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Zeszklij warzywa",
+        "text": "Rozgrzej 2 łyżki oliwy w ciężkim garnku na średnim ogniu. Dodaj cebulę, marchewkę i seler ze szczyptą soli i smaż delikatnie 8–10 minut, od czasu do czasu mieszając, aż warzywa zmiękną i będą szkliste, ale się nie zarumienią."
+      },
+      {
+        "title": "Dodaj czosnek",
+        "text": "Wmieszaj pokrojony czosnek i smaż jeszcze minutę, aż zacznie pachnieć – uważaj, żeby się nie zrumienił, bo zrobi się gorzki."
+      },
+      {
+        "title": "Przypiecz soczewicę",
+        "text": "Dodaj przepłukaną soczewicę i mieszaj ją z warzywami przez 2 minuty, aby wchłonęła oliwę i smak bazy."
+      },
+      {
+        "title": "Zbuduj zupę",
+        "text": "Wlej pomidory z puszki i bulion warzywny, dodaj liście laurowe. Doprowadź do wrzenia, następnie zmniejsz ogień do delikatnego wrzenia i gotuj bez przykrycia 25–30 minut, od czasu do czasu mieszając, aż soczewica będzie zupełnie miękka."
+      },
+      {
+        "title": "Zmiksuj",
+        "text": "Przelej zupę do blendera (lub użyj blendera ręcznego) i zmiksuj na gładko, ale z lekko wyczuwalną strukturą. Jeśli miksujesz partiami, przelej z powrotem do garnka."
+      },
+      {
+        "title": "Dopraw i zbalansuj",
+        "text": "Wmieszaj ocet winny do smaku – zacznij od 2 łyżek i dostosuj. Dopraw solą i pieprzem. Zupa powinna smakować świeżo i lekko kwaskowo."
+      },
+      {
+        "title": "Podaj",
+        "text": "Rozlej do ciepłych misek i do każdej dodaj skropienie oliwą extra virgin oraz, jeśli chcesz, garść pokruszonej fety. Podawaj z chrupiącym pieczywem."
+      }
+    ]
+  },
+  "tonjiru": {
+    "title": "Tonjiru",
+    "subtitle": "Rustykalna zupa miso z boczkiem wieprzowym, warzywami korzeniowymi i konnyaku",
+    "cuisine": "japońska",
+    "intro": "Tonjiru to zupa, którą japońscy kucharze domowi gotują wtedy, gdy trzeba opróżnić spiżarnię i lodówkę: sycący, bogaty w miso wywar z wieprzowiną i sezonowymi warzywami. Jest głęboko wytrawna i zaskakująco sycąca – to miska, która smakuje tak, jakby od zawsze stała na rodzinnym stole.",
+    "chef_tip": "Miso hatcho nadaje tonjiru charakterystyczny ciemny kolor i głęboką, niemal mięsną złożoność, ale jeśli trudno je kupić, sprawdzi się mieszanka pół na pół jasnego i czerwonego miso. Unikaj zwykłego żółtego miso, które jest zbyt łagodne do tej mocnej zupy.",
+    "make_ahead": "Tonjiru drugiego dnia smakuje jeszcze lepiej, bo smaki się pogłębiają. Przechowuje się w lodówce do 3 dni – odgrzewaj delikatnie, bez gotowania.",
+    "pairing": "Mocne junmai lub słodowe piwo bursztynowe zrównoważy bogactwo wieprzowiny i ziemiste miso.",
+    "inspired_by": "tradycyjna japońska kuchnia domowa",
+    "tags": [
+      "rustykalna",
+      "rozgrzewająca",
+      "sycąca"
+    ],
+    "ingredients": [
+      {
+        "group": "Zupa",
+        "items": [
+          {
+            "name": "boczek wieprzowy",
+            "note": "pokrojony w kostkę 2 cm"
+          },
+          {
+            "name": "olej arachidowy",
+            "note": ""
+          },
+          {
+            "name": "świeży imbir",
+            "note": "pokrojony w cienkie słupki"
+          },
+          {
+            "name": "dashi",
+            "note": "na bazie kombu lub warzywne"
+          },
+          {
+            "name": "rzodkiew daikon",
+            "note": "obrana, pokrojona w kawałki 1,5 cm"
+          },
+          {
+            "name": "korzeń łopianu",
+            "note": "obrany, pokrojony ukośnie w kawałki 1 cm"
+          },
+          {
+            "name": "marchewka",
+            "note": "obrana, pokrojona w kawałki 1,5 cm"
+          },
+          {
+            "name": "konnyaku",
+            "note": "pokrojone w kawałki 2 cm"
+          },
+          {
+            "name": "pasta miso hatcho",
+            "note": "lub gruboziarniste czerwone miso"
+          },
+          {
+            "name": "sake",
+            "note": ""
+          },
+          {
+            "name": "sos sojowy",
+            "note": ""
+          },
+          {
+            "name": "drobna sól morska",
+            "note": "do smaku"
+          }
+        ]
+      },
+      {
+        "group": "Do dekoracji",
+        "items": [
+          {
+            "name": "dymka",
+            "note": "cienko pokrojona ukośnie"
+          },
+          {
+            "name": "shichimi togarashi",
+            "note": "do podania"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Przygotuj konnyaku",
+        "text": "Włóż kawałki konnyaku do małego garnka z wrzącą, osoloną wodą i blanszuj przez 2 minuty, aby usunąć mineralny zapach. Odcedź, opłucz zimną wodą i osusz papierem kuchennym. Przekrój każdy kawałek wzdłuż na pół, a następnie na płaskiej stronie wykonaj płytkie nacięcia w romby, aby miso lepiej do niego przylegało."
+      },
+      {
+        "title": "Obsmaż wieprzowinę",
+        "text": "Rozgrzej olej arachidowy w ciężkim rondlu lub donabe na średnio wysokim ogniu. Dodaj kostki boczku w jednej warstwie i smaż bez ruszania 3–4 minuty, aż z jednej strony będą głęboko złote, następnie obróć i smaż drugą stronę 2–3 minuty. Większość tłuszczu się wytopi."
+      },
+      {
+        "title": "Zbuduj wywar",
+        "text": "Dodaj do rondla słupki imbiru i mieszaj przez 30 sekund, aż zapachną. Wlej sake i zeskrob dno, aby uwolnić przypieczone resztki, a następnie dodaj dashi, daikon, łopian, marchewkę i przygotowane konnyaku. Doprowadź do delikatnego wrzenia na średnim ogniu."
+      },
+      {
+        "title": "Odpień i gotuj",
+        "text": "Gdy zupa zacznie delikatnie wrzeć, zbierz drobną łyżką pianę i nadmiar tłuszczu z powierzchni. Zmniejsz ogień do małego, częściowo przykryj garnek i gotuj delikatnie 25–30 minut, aż daikon i łopian zmiękną po nakłuciu pałeczką lub małym nożem."
+      },
+      {
+        "title": "Dodaj miso",
+        "text": "Zmniejsz ogień do najmniejszego. Wlej około 300 ml gorącego wywaru do osobnej miski, dodaj miso hatcho i rozmieszaj trzepaczką na gładko. Wlej z powrotem do garnka razem z sosem sojowym. Po dodaniu miso nie dopuszczaj do wrzenia zupy – aromat uwolni się już w delikatnym cieple."
+      },
+      {
+        "title": "Spróbuj i dopraw",
+        "text": "Spróbuj zupy i w razie potrzeby dopraw odrobiną soli. Wywar powinien być bogaty, wytrawny i lekko ziemisty dzięki łopianowi; jeśli wydaje się zbyt gęsty, rozrzedź go odrobiną gorącej wody."
+      },
+      {
+        "title": "Podaj",
+        "text": "Rozlej zupę do głębokich misek, tak aby każda porcja zawierała dobry przekrój wieprzowiny i warzyw. Udekoruj pokrojoną dymką i lekko oprósz shichimi togarashi. Podawaj od razu, gdy jest jeszcze gorąca."
+      }
+    ]
+  },
+  "ny-cheesecake": {
+    "title": "Sernik nowojorski",
+    "subtitle": "Gęsta masa serowa na spodzie z ciastek graham, z lśniącą warstwą śmietany na wierzchu",
+    "cuisine": "amerykańska",
+    "intro": "Sernik, który zdefiniował amerykańskie delikatesy i steakhouse'y: gęsty, bogaty i lekko kwaskowy odpowiednik lekkiego francuskiego fraisier. Spód z ciastek graham i długie pieczenie w niskiej temperaturze dają masę tak gładką, że ledwo drży po przekrojeniu. Warto poczekać na każdą minutę długiego stygnięcia.",
+    "chef_tip": "Serek śmietankowy i jajka o temperaturze pokojowej to absolutna konieczność: zimne składniki nie zemulgują się prawidłowo i dadzą ziarnistą, ciężką masę, która piecze się nierówno.",
+    "make_ahead": "Sernik (bez wierzchniej warstwy) przechowuje się przykryty w lodówce do 4 dni. Warstwę śmietany dodaj na kilka godzin przed podaniem.",
+    "pairing": "Kieliszek riesling z późnego zbioru albo mały kieliszek prosecco extra dry pięknie przełamie bogactwo deseru.",
+    "inspired_by": "klasyczna amerykańska tradycja żydowskich delikatesów i steakhouse'ów",
+    "tags": [
+      "uroczysta",
+      "do przygotowania wcześniej",
+      "urodzinowa"
+    ],
+    "ingredients": [
+      {
+        "group": "Spód",
+        "items": [
+          {
+            "name": "okruchy ciastek graham",
+            "note": "ok. 20 ciastek, drobno pokruszonych"
+          },
+          {
+            "name": "masło niesolone",
+            "note": "roztopione"
+          },
+          {
+            "name": "drobny cukier",
+            "note": ""
+          },
+          {
+            "name": "drobna sól morska",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "group": "Masa serowa",
+        "items": [
+          {
+            "name": "pełnotłusty serek śmietankowy",
+            "note": "w temperaturze pokojowej"
+          },
+          {
+            "name": "drobny cukier",
+            "note": ""
+          },
+          {
+            "name": "duże jajka",
+            "note": "w temperaturze pokojowej"
+          },
+          {
+            "name": "kwaśna śmietana",
+            "note": "pełnotłusta, w temperaturze pokojowej"
+          },
+          {
+            "name": "śmietanka 36%",
+            "note": ""
+          },
+          {
+            "name": "naturalny ekstrakt z wanilii",
+            "note": ""
+          },
+          {
+            "name": "świeży sok z cytryny",
+            "note": ""
+          },
+          {
+            "name": "drobna sól morska",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "group": "Wierzchnia warstwa ze śmietany",
+        "items": [
+          {
+            "name": "kwaśna śmietana",
+            "note": ""
+          },
+          {
+            "name": "drobny cukier",
+            "note": ""
+          },
+          {
+            "name": "naturalny ekstrakt z wanilii",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Przygotuj spód",
+        "text": "Nagrzej piekarnik do 160°C z termoobiegiem. Wyłóż dno i boki tortownicy o średnicy 23 cm dużym arkuszem papieru do pieczenia, tak aby wystawał poza brzegi. Zmiksuj ciastka graham w malakserze na drobne okruchy, a następnie wymieszaj z roztopionym masłem, cukrem i solą, aż konsystencja będzie przypominać mokry piasek. Mocno i równomiernie wciśnij okruchy w dno formy, dociskając spodem szklanki. Piecz 10 minut, następnie odstaw na kratkę do lekkiego przestygnięcia, a w tym czasie przygotuj masę."
+      },
+      {
+        "title": "Przygotuj kąpiel wodną",
+        "text": "Owiń zewnętrzną część tortownicy ciasno dwiema warstwami folii aluminiowej, aby woda nie dostała się do środka podczas pieczenia w kąpieli wodnej. Postaw owiniętą formę w dużej blasze do pieczenia o głębokości co najmniej 5 cm. Piekarnik pozostaw nagrzany do 160°C z termoobiegiem."
+      },
+      {
+        "title": "Utrzyj serek śmietankowy",
+        "text": "Rozdrobnij serek śmietankowy i ubijaj mikserem na średnich obrotach 2–3 minuty, aż będzie zupełnie gładki i bez grudek, dwukrotnie zeskrobując masę ze ścianek. Dodawaj cukier w trzech porcjach, ubijając po 1 minucie po każdej, aż masa będzie lśniąca i jasna."
+      },
+      {
+        "title": "Dodaj jajka i pozostałe składniki",
+        "text": "Dodawaj jajka po jednym, miksując na niskich obrotach około 30 sekund po każdym, tylko do połączenia – nie ubijaj zbyt długo, ponieważ nadmiar powietrza spowoduje pękanie. Delikatnie wmieszaj ręcznie silikonową szpatułką kwaśną śmietanę, śmietankę, ekstrakt z wanilii, sok z cytryny i sól, aż masa będzie gładka i jednolita."
+      },
+      {
+        "title": "Przełóż masę i piecz",
+        "text": "Wlej masę na przygotowany spód i wyrównaj wierzch łopatką cukierniczą. Wstaw blachę do piekarnika i wlej do niej wrzątek, aż sięgnie do połowy wysokości formy. Piecz 65–75 minut – brzegi powinny się ściąć, a środek wciąż lekko drżeć, jak ścięty jogurt. Jeśli wierzch zbyt szybko się rumieni, po pierwszych 45 minutach przykryj go luźno folią."
+      },
+      {
+        "title": "Studź w piekarniku",
+        "text": "Wyłącz piekarnik, lekko uchyl drzwiczki i zostaw sernik w środku do stopniowego wystygnięcia na 1 godzinę. Takie powolne studzenie jest kluczowe, aby powierzchnia nie popękała ani nie opadła."
+      },
+      {
+        "title": "Schłodź przez noc",
+        "text": "Wyjmij sernik z kąpieli wodnej, przejedź cienkim nożem wzdłuż brzegów formy, aby go odkleić, a następnie zdejmij obręcz tortownicy. Przełóż na kratce do lodówki i schładzaj bez przykrycia co najmniej 6 godzin, a najlepiej przez noc, zanim dodasz wierzchnią warstwę."
+      },
+      {
+        "title": "Dodaj warstwę ze śmietany",
+        "text": "Tuż przed podaniem utrzyj kwaśną śmietanę na wierzch z cukrem i wanilią do gładkości. Rozłóż łyżką lub wyciśnij na schłodzony sernik, wygładzając do brzegów łopatką cukierniczą. Ostrożnie zdejmij wystający papier do pieczenia."
+      },
+      {
+        "title": "Pokrój i podaj",
+        "text": "Aby uzyskać równe kawałki, zanurz duży ostry nóż w gorącej wodzie, wytrzyj do sucha i kroj – powtarzaj tak przy każdym kawałku. Podawaj w temperaturze pokojowej, kiedy smak i konsystencja są najlepsze."
+      }
+    ]
+  },
+  "canh-chua": {
+    "title": "Canh chua cá",
+    "subtitle": "Słodko-kwaśna wietnamska zupa rybna z tamaryndowcem, ananasem i świeżymi ziołami znad rzeki",
+    "cuisine": "wietnamska",
+    "intro": "Canh chua to smak delty Mekongu: promienny, słodko-kwaśny wywar, w którym kwaskowość tamaryndowca równoważy dojrzały ananas i delikatna słodycz świeżej białej ryby. To codzienna domowa zupa, która w misce wygląda świątecznie – na tyle szybka, że ugotujesz ją w powszedni wieczór i na tyle wielowarstwowa, by zrobić wrażenie.",
+    "chef_tip": "Jeśli nie możesz kupić bloku tamaryndowca, użyj 3 łyżek niesłodzonego koncentratu z tamaryndowca (pasty), wymieszanego z odrobiną ciepłej wody i przecedzonego – smak będzie ten sam, tylko bardziej skoncentrowany.",
+    "make_ahead": "Wodę tamaryndową możesz przygotować do 3 dni wcześniej i przechowywać w lodówce. Gotową zupę najlepiej podać od razu, ponieważ ryba dalej dochodzi w gorącym wywarze.",
+    "pairing": "Zimne piwo Saigon Lager albo schłodzona niesłodzona herbata z trawy cytrynowej, która podkreśli ziołową świeżość.",
+    "inspired_by": "kuchnia domowa delty Mekongu",
+    "tags": [
+      "rozgrzewająca",
+      "lato",
+      "na co dzień"
+    ],
+    "ingredients": [
+      {
+        "group": "Wywar",
+        "items": [
+          {
+            "name": "woda",
+            "note": ""
+          },
+          {
+            "name": "blok tamaryndowca",
+            "note": "bez skorupki"
+          },
+          {
+            "name": "filet z białej ryby",
+            "note": "np. barramundi lub wężogłów, pokrojony w kawałki 3 cm"
+          },
+          {
+            "name": "dojrzały ananas",
+            "note": "pokrojony w małe kawałki"
+          },
+          {
+            "name": "pomidory",
+            "note": "pokrojone w cząstki"
+          },
+          {
+            "name": "pomidor",
+            "note": "jeden mały, drobno pokrojony, do doprawienia wywaru"
+          },
+          {
+            "name": "okra",
+            "note": "oczyszczona, przekrojona wzdłuż na pół"
+          },
+          {
+            "name": "kiełki fasoli mung",
+            "note": ""
+          },
+          {
+            "name": "szalotki",
+            "note": "cienko pokrojone"
+          },
+          {
+            "name": "sos rybny",
+            "note": ""
+          },
+          {
+            "name": "cukier",
+            "note": ""
+          },
+          {
+            "name": "drobna sól morska",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "group": "Na koniec",
+        "items": [
+          {
+            "name": "liście batatów lub szpinak wodny",
+            "note": "grubo porwane"
+          },
+          {
+            "name": "kolendra długolistna (ngò gai) lub rau răm (kolendra wietnamska)",
+            "note": "poszatkowana"
+          },
+          {
+            "name": "bazylia tajska",
+            "note": "oberwane liście"
+          },
+          {
+            "name": "papryczka chili bird's eye",
+            "note": "cienko pokrojona, do podania"
+          },
+          {
+            "name": "ćwiartki limonki",
+            "note": "do podania"
+          }
+        ]
+      },
+      {
+        "group": "Do podania",
+        "items": [
+          {
+            "name": "ryż jaśminowy na parze",
+            "note": ""
+          },
+          {
+            "name": "świeże czerwone chili",
+            "note": "pokrojone, do podania"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Przygotuj wodę tamaryndową",
+        "text": "Włóż blok tamaryndowca do małej miski i zalej 120 ml gorącej wody. Rozgnieć widelcem, aby uwolnić miąższ, następnie przecedź przez drobne sito, mocno dociskając, by wycisnąć cały płyn. Wyjdzie około 100 ml ciemnej, kwaśnej wody tamaryndowej – włóknisty osad wyrzuć."
+      },
+      {
+        "title": "Dopraw rybę",
+        "text": "Wymieszaj w misce kawałki ryby ze szczyptą soli i połową sosu rybnego. Odstaw na czas przygotowania wywaru – takie delikatne wstępne przyprawienie pomaga rybie zachować smak w zupie."
+      },
+      {
+        "title": "Zmiękcz szalotki",
+        "text": "Włóż pokrojone szalotki i drobno pokrojonego pomidora do średniego rondla z odrobiną wody. Gotuj na średnim ogniu 2 minuty, aż zmiękną i będą szkliste – to krótkie podduszenie daje wywarowi subtelną, zaokrągloną bazę."
+      },
+      {
+        "title": "Zbuduj wywar",
+        "text": "Wlej 1200 ml wody i zagotuj na dużym ogniu. Dodaj kawałki ananasa, cząstki pomidora i okrę. Gotuj 4 minuty – okra lekko rozrzedzi wywar i nada mu jedwabistą treściwość."
+      },
+      {
+        "title": "Dopraw wywar",
+        "text": "Wmieszaj przecedzoną wodę tamaryndową, pozostały sos rybny, cukier i sól. Spróbuj – wywar powinien mieć wyrazistą równowagę kwaśnego, wytrawnego i delikatnie słodkiego smaku. Dodaj więcej wody tamaryndowej dla kwasowości lub cukru, jeśli jest zbyt ostry."
+      },
+      {
+        "title": "Ugotuj rybę",
+        "text": "Zmniejsz ogień do średnio małego, tak aby wywar ledwo drżał. Delikatnie wsuń kawałki ryby do wywaru – nie mieszaj energicznie, bo się rozpadną. Gotuj 4–5 minut, aż ryba tylko stanie się nieprzezroczysta i będzie łatwo rozpadać się pod widelcem."
+      },
+      {
+        "title": "Dodaj delikatne zioła",
+        "text": "Wmieszaj kiełki fasoli, liście batatów (lub szpinak wodny) i poszatkowaną kolendrę długolistną. Pozwól zupie wrócić do ledwo zauważalnego wrzenia na 1 minutę – zielenina ma zwiotczeć, ale pozostać jasna. Posyp bazylią tajską i zdejmij z ognia."
+      },
+      {
+        "title": "Rozlej i podaj",
+        "text": "Rozlej zupę do głębokich misek, tak aby każda dostała dobry przekrój ryby, warzyw i wywaru. Podawaj od razu z ryżem jaśminowym na parze, ćwiartkami limonki i pokrojonym chili bird's eye na boku."
+      }
+    ]
+  },
+  "massaman-curry": {
+    "title": "Curry massaman",
+    "subtitle": "Wolno duszona goleń wołowa w aromatycznym curry kokosowym z orzeszkami ziemnymi i ziemniakami",
+    "cuisine": "tajska",
+    "intro": "Massaman to najbardziej kosmopolityczne curry Tajlandii, zrodzone w królewskich kuchniach okresu Ayutthai, w których perscy i indyjscy kupcy korzenni zostawili swój ślad. Efektem jest głęboko aromatyczne, lekko słodkie curry kokosowe, równie rozgrzewające, co złożone. Goleń wołowa dusząca się długo na małym ogniu, aż ustąpi pod łyżką, to nagroda za cierpliwość.",
+    "chef_tip": "Nie spiesz się z podsmażaniem pasty – kolor i aromat mówią wszystko. Jeśli olej się jeszcze nie oddzielił i nie nabrał pomarańczowej barwy, smaż dalej; surowa pasta nigdy nie rozwinie głębi, która definiuje massaman.",
+    "make_ahead": "Curry możesz ugotować dzień wcześniej i delikatnie odgrzać – smaki po nocy wręcz się poprawiają, bo przyprawy jeszcze bardziej się przenikają.",
+    "pairing": "Zimne tajskie piwo lub lekko schłodzony riesling zrównoważy bogactwo i ciepło przypraw.",
+    "inspired_by": "królewska kuchnia tajska z okresu Ayutthai",
+    "tags": [
+      "na pocieszenie",
+      "rozgrzewające",
+      "obiad rodzinny"
+    ],
+    "ingredients": [
+      {
+        "group": "Pasta massaman",
+        "items": [
+          {
+            "name": "suszone szalotki",
+            "note": ""
+          },
+          {
+            "name": "ząbki czosnku",
+            "note": ""
+          },
+          {
+            "name": "trawa cytrynowa",
+            "note": "cienko pokrojona, tylko jasnozielona część"
+          },
+          {
+            "name": "galangal",
+            "note": "obrany i pokrojony"
+          },
+          {
+            "name": "nasiona kolendry",
+            "note": ""
+          },
+          {
+            "name": "nasiona kminu rzymskiego",
+            "note": ""
+          },
+          {
+            "name": "strąki kardamonu",
+            "note": "tylko nasiona"
+          },
+          {
+            "name": "laska cynamonu",
+            "note": ""
+          },
+          {
+            "name": "anyż gwiazdkowy",
+            "note": ""
+          },
+          {
+            "name": "ziarna czarnego pieprzu",
+            "note": ""
+          },
+          {
+            "name": "gałka muszkatołowa",
+            "note": "starta, ok. 1 łyżeczka mielonej"
+          },
+          {
+            "name": "płatki chili",
+            "note": "ilość dostosuj do własnej tolerancji ostrości"
+          }
+        ]
+      },
+      {
+        "group": "Curry",
+        "items": [
+          {
+            "name": "goleń wołowa",
+            "note": "pokrojona w kawałki 4 cm"
+          },
+          {
+            "name": "mleko kokosowe",
+            "note": "pełnotłuste, gęsta śmietanka z wierzchu puszki"
+          },
+          {
+            "name": "mleko kokosowe",
+            "note": "rzadsza część, wstrząśnięta"
+          },
+          {
+            "name": "ziemniaki",
+            "note": "odmiana sałatkowa, pokrojone w kawałki 3 cm"
+          },
+          {
+            "name": "pasta z tamaryndowca",
+            "note": "gęsta, niesłodzona"
+          },
+          {
+            "name": "sos rybny",
+            "note": ""
+          },
+          {
+            "name": "cukier palmowy",
+            "note": "rozkruszony"
+          },
+          {
+            "name": "prażone orzeszki ziemne",
+            "note": "całe, niesolone"
+          },
+          {
+            "name": "olej roślinny",
+            "note": ""
+          },
+          {
+            "name": "drobna sól morska",
+            "note": "do smaku"
+          },
+          {
+            "name": "liście kaffiru (limonki kaffir)",
+            "note": "porwane"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Upraż całe przyprawy",
+        "text": "Rozgrzej ciężki garnek żeliwny lub rondel na średnio wysokim ogniu (jeszcze bez oleju). Dodaj nasiona kolendry, kmin rzymski, nasiona kardamonu, ziarna pieprzu, laskę cynamonu i anyż gwiazdkowy. Praż, ciągle potrząsając garnkiem, aż zapachną i lekko ściemnieją, przez około 2 minuty. Przełóż do młynka do przypraw i grubo zmiel."
+      },
+      {
+        "title": "Zmiksuj pastę",
+        "text": "W malakserze połącz zmielone przyprawy i startą gałkę muszkatołową z suszonymi szalotkami, czosnkiem, trawą cytrynową, galangalem i płatkami chili. Zmiksuj na grubą pastę, w razie potrzeby dodając 1 łyżkę oleju, aby ostrza się obracały. Ma powstać gruboziarnista, wyczuwalna w strukturze pasta, a nie gładkie puree."
+      },
+      {
+        "title": "Usmaż pastę",
+        "text": "Wytrzyj garnek do czysta, dodaj 2 łyżki oleju i postaw na średnim ogniu. Dodaj pastę curry i smaż delikatnie, ciągle mieszając, aż olej się oddzieli i wypłynie na powierzchnię w głębokim czerwono-pomarańczowym kolorze, przez około 8–10 minut. Ten krok jest kluczowy – niedosmażona pasta smakuje surowo i kredowo."
+      },
+      {
+        "title": "Dodaj mleko kokosowe w dwóch etapach",
+        "text": "Najpierw wlej gęstą śmietankę kokosową i energicznie wymieszaj z pastą. Pozwól jej delikatnie bulgotać przez 5 minut, aż olej znów się wydzieli, a aromat się wzmocni. Następnie dodaj rzadsze mleko kokosowe i doprowadź do ledwo zauważalnego wrzenia."
+      },
+      {
+        "title": "Obsmaż wołowinę",
+        "text": "Obficie posól kawałki goleni i dodaj je do bulgoczącego curry. Obracaj, aby każdy kawałek dokładnie się obtoczył. Smaż 3–4 minuty, obracając, aż mięso zamknie się ze wszystkich stron i nabierze głębokiego bursztynowego koloru."
+      },
+      {
+        "title": "Duś długo na małym ogniu",
+        "text": "Nagrzej piekarnik do 150°C z termoobiegiem. Doprowadź curry na kuchence do delikatnego bulgotania, następnie przykryj i przełóż do piekarnika. Duś 90 minut, sprawdzając raz w połowie czasu. Wołowina jest gotowa, gdy łyżka wchodzi w nią niemal bez oporu, a sos zgęstnieje i pogłębi kolor."
+      },
+      {
+        "title": "Dodaj ziemniaki i tamaryndowiec",
+        "text": "Wyjmij garnek z piekarnika. Wmieszaj kawałki ziemniaków, pastę z tamaryndowca, sos rybny, cukier palmowy i porwane liście kaffiru. Wstaw z powrotem do piekarnika, bez przykrycia, i piecz jeszcze 30 minut, aż ziemniaki będą miękkie, a sos będzie oblepiał grzbiet łyżki."
+      },
+      {
+        "title": "Dokończ i podaj",
+        "text": "Sprawdź przyprawienie – curry powinno być bogate, a słodycz, kwaśność i wytrawność w równowadze. Wmieszaj prażone orzeszki. Rozlej do głębokich misek i podawaj od razu z ryżem jaśminowym na parze. Przed podaniem wyjmij większe kawałki liści kaffiru."
+      }
+    ]
+  }
+}

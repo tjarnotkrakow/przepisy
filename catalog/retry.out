@@ -1,0 +1,9 @@
+16:19:53 start: 2 to write, 0 done
+16:20:44 redo sauerbraten: total time 4540
+16:20:44 ok   dakgalbi
+16:20:44 batch 2 in 51 s, 3756 tok; 283 written
+16:21:16 redo sauerbraten: bad item {'qty': 1, 'unit': 'apple', 'note': 'grated, e.g. Braeburn'}; total time 4570
+16:21:16 batch 1 in 32 s, 2568 tok; 283 written
+16:21:45 FAIL sauerbraten: bad item {'qty': 1, 'unit': 'apple', 'note': 'grated, about 80 g'}; total time 4570
+16:21:45 batch 1 in 29 s, 2509 tok; 283 written
+16:21:45 done

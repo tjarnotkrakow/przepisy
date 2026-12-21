@@ -1,0 +1,569 @@
+12:55:37 start: 3 to write, 0 done
+12:56:57 ok   zurek
+12:56:57 redo ratatouille: unit 'handful' (fresh basil leaves)
+12:56:57 ok   pasteis-de-nata
+12:56:57 batch 3 in 80 s, 4693 tok; 2 written
+12:57:19 redo ratatouille: unit 'handful' (fresh basil leaves)
+12:57:19 batch 1 in 22 s, 1690 tok; 2 written
+12:57:42 FAIL ratatouille: unit 'bunch' (fresh basil leaves)
+12:57:42 batch 1 in 23 s, 1913 tok; 2 written
+12:57:42 done
+12:58:04 start: 282 to write, 2 done
+12:59:13 ok   barszcz-z-uszkami
+12:59:13 ok   rosol
+12:59:13 ok   zupa-grzybowa
+12:59:13 batch 3 in 69 s, 5222 tok; 5 written
+13:00:09 ok   ogorkowa
+13:00:09 ok   krupnik
+13:00:09 ok   chlodnik
+13:00:09 batch 3 in 56 s, 4547 tok; 8 written
+13:00:59 ok   minestrone
+13:00:59 ok   ribollita
+13:00:59 ok   stracciatella
+13:00:59 batch 3 in 51 s, 4200 tok; 11 written
+13:03:35 ok   french-onion-soup
+13:03:35 ok   vichyssoise
+13:03:35 ok   bouillabaisse
+13:03:35 batch 3 in 156 s, 4454 tok; 14 written
+13:05:36 ok   gazpacho
+13:05:36 ok   salmorejo
+13:05:36 ok   ajo-blanco
+13:05:36 batch 3 in 121 s, 4383 tok; 17 written
+13:06:57 ok   caldo-verde
+13:06:57 ok   avgolemono
+13:06:57 ok   fasolada
+13:06:57 batch 3 in 80 s, 3820 tok; 20 written
+13:07:49 ok   fakes
+13:07:49 ok   cullen-skink
+13:07:49 ok   scotch-broth
+13:07:49 batch 3 in 52 s, 4001 tok; 23 written
+13:08:48 ok   broccoli-stilton-soup
+13:08:48 ok   irish-seafood-chowder
+13:08:48 ok   wild-garlic-potato-soup
+13:08:48 batch 3 in 59 s, 4390 tok; 26 written
+13:09:40 ok   kartoffelsuppe
+13:09:40 ok   linsensuppe
+13:09:40 ok   frittatensuppe
+13:09:40 batch 3 in 52 s, 4253 tok; 29 written
+13:10:39 call failed for ['styrian-pumpkin-soup', 'gulyasleves', 'hideg-meggyleves']: Expecting value: line 77 column 1 (char 4625)
+13:10:39 redo styrian-pumpkin-soup: no recipe in the answer
+13:10:39 redo gulyasleves: no recipe in the answer
+13:10:39 redo hideg-meggyleves: no recipe in the answer
+13:10:39 batch 3 in 59 s, 0 tok; 29 written
+13:11:40 ok   ukrainian-borscht
+13:11:40 ok   green-borscht
+13:11:40 ok   kharcho
+13:11:40 batch 3 in 62 s, 5070 tok; 32 written
+13:12:31 ok   artsoppa
+13:12:31 ok   nasselsoppa
+13:12:31 ok   mercimek-corbasi
+13:12:31 batch 3 in 51 s, 4042 tok; 35 written
+13:13:20 ok   ezogelin-corbasi
+13:13:20 ok   yayla-corbasi
+13:13:20 ok   adas-bi-hamod
+13:13:20 batch 3 in 49 s, 4064 tok; 38 written
+13:14:19 ok   matzo-ball-soup
+13:14:19 ok   harira
+13:14:19 ok   bissara
+13:14:19 batch 3 in 59 s, 4648 tok; 41 written
+13:15:16 ok   yemiser-shorba
+13:15:16 ok   tomato-rasam
+13:15:16 ok   mulligatawny
+13:15:16 batch 3 in 57 s, 4696 tok; 44 written
+13:16:16 ok   sambar
+13:16:16 ok   tom-yum-goong
+13:16:16 ok   tom-kha-hed
+13:16:16 batch 3 in 60 s, 4779 tok; 47 written
+13:17:32 ok   khao-soi
+13:17:32 ok   pho-bo
+13:17:32 ok   canh-chua
+13:17:32 batch 3 in 77 s, 5666 tok; 50 written
+13:18:42 call failed for ['pho-chay', 'hot-and-sour-soup', 'wonton-soup']: Expecting ',' delimiter: line 131 column 52 (char 8359)
+13:18:42 redo pho-chay: no recipe in the answer
+13:18:42 redo hot-and-sour-soup: no recipe in the answer
+13:18:42 redo wonton-soup: no recipe in the answer
+13:18:42 batch 3 in 69 s, 0 tok; 50 written
+13:19:33 redo tomato-egg-drop-soup: qty '1' (fresh ginger); qty '1' (groundnut oil); qty '1' (toasted sesame seeds)
+13:19:33 ok   miso-soup
+13:19:33 ok   tonjiru
+13:19:33 batch 3 in 52 s, 4034 tok; 52 written
+13:20:31 ok   doenjang-jjigae
+13:20:31 ok   kimchi-jjigae
+13:20:31 ok   samgyetang
+13:20:31 batch 3 in 57 s, 4307 tok; 55 written
+13:21:36 ok   soto-ayam
+13:21:36 ok   sayur-asem
+13:21:36 ok   sopa-de-tortilla
+13:21:36 batch 3 in 66 s, 4996 tok; 58 written
+13:22:42 redo pozole-rojo: bad item {'qty': 0.5, 'unit': 'tsp', 'name': 'ground cumin'}; bad item {'qty': 1, 'unit': 'tbsp', 'name': 'vegetable oil'}; bad item {'qty': 1, 'unit': 'tsp', 'name': 'dried thyme'}; bad item {'qty': 2, 'unit': 'tbsp', 'name': 'vegetable oil'}
+13:22:42 redo sopa-de-frijol-negro: bad item {'qty': 1, 'unit': 'tbsp', 'name': 'vegetable oil'}; bad item {'qty': 1, 'unit': 'tsp', 'name': 'ground cumin'}
+13:22:42 redo chupe-de-camarones: bad item {'qty': 1, 'unit': 'tbsp', 'name': 'ají panca paste'}; bad item {'qty': 1, 'unit': 'tsp', 'name': 'ground cumin'}; bad item {'qty': 150, 'unit': 'ml', 'name': 'evaporated milk'}; bad item {'qty': 2, 'unit': 'tbsp', 'name': 'vegetable oil'}; bad item {'qty': 250, 'unit': 'ml', 'name': 'whole
+13:22:42 batch 3 in 66 s, 4952 tok; 58 written
+13:23:42 ok   aguadito-de-pollo
+13:23:42 ok   caldo-de-feijao
+13:23:42 ok   new-england-clam-chowder
+13:23:42 batch 3 in 60 s, 4640 tok; 61 written
+13:24:46 ok   chicken-noodle-soup
+13:24:46 ok   tomato-soup-grilled-cheese
+13:24:46 redo pierogi-ruskie: not vegetarian: lard or butter (lard)
+13:24:46 batch 3 in 64 s, 4780 tok; 63 written
+13:25:43 ok   sledzie-w-smietanie
+13:25:43 ok   tatar-wolowy
+13:25:43 ok   placki-ziemniaczane
+13:25:43 batch 3 in 57 s, 4110 tok; 66 written
+13:27:34 call failed for ['bruschetta-al-pomodoro', 'vitello-tonnato', 'arancini']: Expecting value: line 1 column 1 (char 0)
+13:27:34 redo bruschetta-al-pomodoro: no recipe in the answer
+13:27:34 redo vitello-tonnato: no recipe in the answer
+13:27:34 redo arancini: no recipe in the answer
+13:27:34 batch 3 in 111 s, 0 tok; 66 written
+13:28:33 ok   escargots
+13:28:33 ok   gougeres
+13:28:33 ok   salade-nicoise
+13:28:33 batch 3 in 59 s, 4142 tok; 69 written
+13:29:27 ok   patatas-bravas
+13:29:27 ok   gambas-al-ajillo
+13:29:27 ok   croquetas-de-jamon
+13:29:27 batch 3 in 54 s, 3995 tok; 72 written
+13:30:23 ok   tortilla-espanola
+13:30:23 ok   pasteis-de-bacalhau
+13:30:23 ok   peixinhos-da-horta
+13:30:23 batch 3 in 56 s, 3956 tok; 75 written
+13:31:21 ok   dakos
+13:31:21 ok   spanakopita
+13:31:21 ok   scotch-eggs
+13:31:21 batch 3 in 58 s, 4082 tok; 78 written
+13:32:13 redo welsh-rarebit: not vegetarian: Worcestershire sauce (Worcestershire)
+13:32:13 redo smoked-salmon-wheaten: 3 steps
+13:32:13 ok   boxty
+13:32:13 batch 3 in 52 s, 3892 tok; 79 written
+13:33:09 ok   obatzda
+13:33:09 ok   flammkuchen
+13:33:09 ok   liptauer
+13:33:09 batch 3 in 56 s, 3970 tok; 82 written
+13:34:18 ok   langos
+13:34:18 ok   hortobagyi-palacsinta
+13:34:18 ok   forshmak
+13:34:18 batch 3 in 69 s, 4930 tok; 85 written
+13:35:31 ok   khachapuri-adjaruli
+13:35:31 ok   pkhali
+13:35:31 redo gravlax: foreign script ['瑞', '典']
+13:35:31 batch 3 in 73 s, 4916 tok; 87 written
+13:36:32 ok   toast-skagen
+13:36:32 redo sigara-boregi: unit 'pack' (filo pastry)
+13:36:32 ok   cilbir
+13:36:32 batch 3 in 61 s, 4172 tok; 89 written
+13:37:43 ok   hummus
+13:37:43 ok   tabbouleh
+13:37:43 ok   fattoush
+13:37:43 batch 3 in 70 s, 5411 tok; 92 written
+13:38:55 ok   falafel
+13:38:55 ok   zaalouk
+13:38:55 ok   briouats
+13:38:55 batch 3 in 73 s, 5374 tok; 95 written
+13:39:52 call failed for ['azifa', 'samosas', 'onion-bhaji']: Expecting ':' delimiter: line 20 column 69 (char 1077)
+13:39:52 redo azifa: no recipe in the answer
+13:39:52 redo samosas: no recipe in the answer
+13:39:52 redo onion-bhaji: no recipe in the answer
+13:39:52 batch 3 in 57 s, 0 tok; 95 written
+13:40:51 ok   chicken-tikka
+13:40:51 ok   som-tam
+13:40:51 ok   tod-mun-pla
+13:40:51 batch 3 in 59 s, 4399 tok; 98 written
+13:42:07 ok   goi-cuon
+13:42:07 redo cha-gio: foreign script ['外', '壳']
+13:42:07 redo xiaolongbao: foreign script ['乌', '龙']
+13:42:07 batch 3 in 76 s, 5310 tok; 99 written
+13:43:07 ok   smacked-cucumber-salad
+13:43:07 ok   scallion-pancakes
+13:43:07 ok   gyoza
+13:43:07 batch 3 in 60 s, 4144 tok; 102 written
+13:44:16 ok   agedashi-tofu
+13:44:16 redo pajeon: foreign script ['₂']
+13:44:16 ok   sate-ayam
+13:44:16 batch 3 in 69 s, 4744 tok; 104 written
+13:45:20 ok   gado-gado
+13:45:20 ok   guacamole
+13:45:20 ok   elote
+13:45:20 batch 3 in 64 s, 4679 tok; 107 written
+13:46:17 call failed for ['quesadillas-flor-de-calabaza', 'ceviche', 'papa-a-la-huancaina']: Expecting property name enclosed in double quotes: line 31 column 286 (char 2072)
+13:46:17 redo quesadillas-flor-de-calabaza: no recipe in the answer
+13:46:17 redo ceviche: no recipe in the answer
+13:46:17 redo papa-a-la-huancaina: no recipe in the answer
+13:46:17 batch 3 in 56 s, 0 tok; 107 written
+13:47:24 ok   pao-de-queijo
+13:47:24 ok   coxinha
+13:47:25 ok   buffalo-wings
+13:47:25 batch 3 in 68 s, 4822 tok; 110 written
+13:48:33 ok   deviled-eggs
+13:48:33 ok   bigos
+13:48:33 ok   golabki
+13:48:33 batch 3 in 68 s, 4807 tok; 113 written
+13:49:31 call failed for ['kotlet-schabowy', 'pierogi-z-kapusta', 'kopytka']: Extra data: line 50 column 1 (char 5131)
+13:49:31 redo kotlet-schabowy: no recipe in the answer
+13:49:31 redo pierogi-z-kapusta: no recipe in the answer
+13:49:31 redo kopytka: no recipe in the answer
+13:49:31 batch 3 in 58 s, 0 tok; 113 written
+13:50:28 ok   kaczka-z-jablkami
+13:50:28 ok   carbonara
+13:50:28 ok   cacio-e-pepe
+13:50:28 batch 3 in 58 s, 4345 tok; 116 written
+13:51:46 ok   lasagne-bolognese
+13:51:46 ok   parmigiana
+13:51:46 ok   coq-au-vin
+13:51:46 batch 3 in 78 s, 5579 tok; 119 written
+13:53:00 call failed for ['boeuf-bourguignon', 'ratatouille', 'paella-valenciana']: Expecting value: line 99 column 1 (char 6336)
+13:53:00 redo boeuf-bourguignon: no recipe in the answer
+13:53:00 redo ratatouille: no recipe in the answer
+13:53:00 redo paella-valenciana: no recipe in the answer
+13:53:00 batch 3 in 74 s, 0 tok; 119 written
+13:54:07 redo pisto-manchego: unit 'red' (onion)
+13:54:07 ok   bacalhau-a-bras
+13:54:07 ok   arroz-de-marisco
+13:54:07 batch 3 in 67 s, 4873 tok; 121 written
+13:55:21 ok   moussaka
+13:55:21 ok   gemista
+13:55:21 ok   fish-and-chips
+13:55:21 batch 3 in 74 s, 5575 tok; 124 written
+13:56:36 ok   shepherds-pie
+13:56:36 ok   glamorgan-sausages
+13:56:36 ok   irish-stew
+13:56:36 batch 3 in 75 s, 5100 tok; 127 written
+13:58:07 redo sauerbraten: total time 4570
+13:58:07 ok   kasespatzle
+13:58:07 ok   wiener-schnitzel
+13:58:07 batch 3 in 91 s, 5307 tok; 129 written
+13:59:44 ok   tafelspitz
+13:59:44 ok   chicken-paprikash
+13:59:44 ok   lecso
+13:59:44 batch 3 in 97 s, 5831 tok; 132 written
+14:00:56 ok   chicken-kyiv
+14:00:57 ok   banosh
+14:00:57 ok   chakapuli
+14:00:57 batch 3 in 73 s, 5003 tok; 135 written
+14:01:57 ok   lobio
+14:01:57 ok   kottbullar
+14:01:57 ok   poached-salmon-dill
+14:01:57 batch 3 in 61 s, 4536 tok; 138 written
+14:03:02 ok   iskender-kebab
+14:03:02 ok   imam-bayildi
+14:03:02 ok   manti
+14:03:02 batch 3 in 65 s, 4859 tok; 141 written
+14:04:09 ok   shish-taouk
+14:04:09 ok   mujaddara
+14:04:09 ok   shakshuka
+14:04:09 batch 3 in 67 s, 5226 tok; 144 written
+14:05:20 ok   sabich
+14:05:20 ok   chicken-tagine
+14:05:20 ok   vegetable-couscous
+14:05:20 batch 3 in 71 s, 5245 tok; 147 written
+14:06:16 ok   doro-wat
+14:06:16 ok   misir-wot
+14:06:16 ok   shiro
+14:06:16 batch 3 in 56 s, 4215 tok; 150 written
+14:07:21 ok   butter-chicken
+14:07:21 ok   palak-paneer
+14:07:21 ok   chana-masala
+14:07:21 batch 3 in 65 s, 5182 tok; 153 written
+14:08:31 redo chicken-biryani: bad item {'qty': 2, 'unit': 'bay leaves', 'note': ''}
+14:08:31 ok   pad-thai
+14:08:31 ok   green-curry-chicken
+14:08:31 batch 3 in 70 s, 4831 tok; 155 written
+14:09:50 ok   massaman-curry
+14:09:50 ok   red-curry-tofu
+14:09:50 ok   bun-cha
+14:09:50 batch 3 in 78 s, 5726 tok; 158 written
+14:11:03 call failed for ['banh-xeo', 'dau-phu-sot-ca-chua', 'kung-pao-chicken']: Expecting ':' delimiter: line 127 column 30 (char 7267)
+14:11:03 redo banh-xeo: no recipe in the answer
+14:11:03 redo dau-phu-sot-ca-chua: no recipe in the answer
+14:11:03 redo kung-pao-chicken: no recipe in the answer
+14:11:04 batch 3 in 74 s, 0 tok; 158 written
+14:12:45 call failed for ['mapo-tofu', 'dan-dan-noodles', 'yu-xiang-qiezi']: Expecting value: line 87 column 1 (char 5436)
+14:12:45 redo mapo-tofu: no recipe in the answer
+14:12:45 redo dan-dan-noodles: no recipe in the answer
+14:12:45 redo yu-xiang-qiezi: no recipe in the answer
+14:12:45 batch 3 in 101 s, 0 tok; 158 written
+14:14:19 call failed for ['tonkotsu-ramen', 'katsu-curry', 'vegetable-tempura']: Expecting value: line 119 column 1 (char 7589)
+14:14:19 redo tonkotsu-ramen: no recipe in the answer
+14:14:19 redo katsu-curry: no recipe in the answer
+14:14:19 redo vegetable-tempura: no recipe in the answer
+14:14:19 batch 3 in 94 s, 0 tok; 158 written
+14:15:42 ok   bibimbap
+14:15:42 ok   bulgogi
+14:15:42 ok   japchae
+14:15:42 batch 3 in 83 s, 5797 tok; 161 written
+14:17:12 call failed for ['dakgalbi', 'nasi-goreng', 'beef-rendang']: Expecting value: line 93 column 1 (char 5250)
+14:17:12 redo dakgalbi: no recipe in the answer
+14:17:12 redo nasi-goreng: no recipe in the answer
+14:17:12 redo beef-rendang: no recipe in the answer
+14:17:12 batch 3 in 90 s, 0 tok; 161 written
+14:17:35 call failed for ['sayur-lodeh', 'tacos-al-pastor', 'chiles-rellenos']: Expecting value: line 102 column 1 (char 6366)
+14:17:35 redo sayur-lodeh: no recipe in the answer
+14:17:35 redo tacos-al-pastor: no recipe in the answer
+14:17:35 redo chiles-rellenos: no recipe in the answer
+14:17:35 batch 3 in 23 s, 0 tok; 161 written
+14:18:49 ok   mole-poblano
+14:18:49 ok   lomo-saltado
+14:18:49 ok   aji-de-gallina
+14:18:49 batch 3 in 74 s, 5806 tok; 164 written
+14:20:06 redo tacu-tacu: bad item {'qty': 1, 'unit': 'tbsp', 'name': 'vegetable oil'}; bad item {'qty': 1, 'unit': 'tsp', 'name': 'ground cumin'}; bad item {'qty': 2, 'unit': 'tbsp', 'name': 'red wine vinegar'}
+14:20:06 redo feijoada: bad item {'qty': 1, 'unit': 'tbsp', 'name': 'ground cumin'}; bad item {'qty': 1, 'unit': 'tsp', 'name': 'whole black peppercorns'}; bad item {'qty': 2, 'unit': '', 'name': 'bay leaves'}; bad item {'qty': 2, 'unit': 'tbsp', 'name': 'vegetable oil'}; bad item {'qty': 3, 'unit': 'tbsp', 'name': 'pork f
+14:20:06 redo moqueca-baiana: bad item {'qty': 1, 'unit': 'tbsp', 'name': 'tomato paste'}; bad item {'qty': 1, 'unit': 'tsp', 'name': 'ground black pepper'}; bad item {'qty': 1, 'unit': 'tsp', 'name': 'ground cumin'}; bad item {'qty': 500, 'unit': 'g', 'name': 'white rice'}
+14:20:06 batch 3 in 77 s, 5752 tok; 164 written
+14:21:10 redo moqueca-de-banana: unit 'red' (bell pepper); unit 'yellow' (bell pepper)
+14:21:10 ok   southern-fried-chicken
+14:21:10 ok   mac-and-cheese
+14:21:10 batch 3 in 64 s, 4904 tok; 166 written
+14:22:25 ok   gumbo
+14:22:25 ok   sernik
+14:22:25 ok   szarlotka
+14:22:25 batch 3 in 74 s, 5637 tok; 169 written
+14:23:32 ok   makowiec
+14:23:32 ok   paczki
+14:23:32 redo kremowka: bad item {'qty': 1, 'unit': 'vanilla pod', 'note': 'split and scraped'}
+14:23:32 batch 3 in 67 s, 4914 tok; 171 written
+14:24:44 ok   cannoli
+14:24:44 ok   torta-caprese
+14:24:44 ok   tarte-tatin
+14:24:44 batch 3 in 72 s, 4948 tok; 174 written
+14:25:47 ok   clafoutis
+14:25:47 ok   profiteroles
+14:25:47 ok   churros
+14:25:47 batch 3 in 63 s, 4744 tok; 177 written
+14:26:45 ok   basque-cheesecake
+14:26:45 ok   arroz-doce
+14:26:45 ok   galaktoboureko
+14:26:45 batch 3 in 58 s, 4290 tok; 180 written
+14:27:45 ok   loukoumades
+14:27:45 ok   sticky-toffee-pudding
+14:27:45 ok   eton-mess
+14:27:45 batch 3 in 61 s, 4511 tok; 183 written
+14:28:49 ok   treacle-tart
+14:28:49 ok   irish-apple-cake
+14:28:49 ok   black-forest-gateau
+14:28:49 batch 3 in 63 s, 4624 tok; 186 written
+14:29:58 ok   bienenstich
+14:29:58 ok   kasekuchen
+14:29:58 ok   apfelstrudel
+14:29:58 batch 3 in 70 s, 5180 tok; 189 written
+14:31:03 ok   sachertorte
+14:31:03 ok   kaiserschmarrn
+14:31:03 ok   dobos-torte
+14:31:03 batch 3 in 65 s, 4578 tok; 192 written
+14:32:05 ok   somloi-galuska
+14:32:05 ok   varenyky-vyshni
+14:32:05 ok   syrnyky
+14:32:05 batch 3 in 62 s, 4729 tok; 195 written
+14:33:15 ok   pelamushi
+14:33:15 ok   kanelbullar
+14:33:15 ok   prinsesstarta
+14:33:15 batch 3 in 70 s, 4631 tok; 198 written
+14:34:14 ok   baklava
+14:34:14 ok   kunefe
+14:34:14 ok   sutlac
+14:34:14 batch 3 in 59 s, 4229 tok; 201 written
+14:35:13 ok   maamoul
+14:35:13 ok   mouhalabieh
+14:35:13 ok   chocolate-babka
+14:35:13 batch 3 in 59 s, 4574 tok; 204 written
+14:36:57 call failed for ['mhanncha', 'gulab-jamun', 'gajar-halwa']: Expecting value: line 88 column 1 (char 5240)
+14:36:57 redo mhanncha: no recipe in the answer
+14:36:57 redo gulab-jamun: no recipe in the answer
+14:36:57 redo gajar-halwa: no recipe in the answer
+14:36:57 batch 3 in 104 s, 0 tok; 204 written
+14:37:57 ok   mango-kulfi
+14:37:57 ok   mango-sticky-rice
+14:37:57 ok   che-ba-mau
+14:37:57 batch 3 in 60 s, 4358 tok; 207 written
+14:39:04 ok   che-chuoi
+14:39:04 redo egg-tarts: not vegetarian: ice-cold lard (lard)
+14:39:04 ok   tangyuan
+14:39:04 batch 3 in 67 s, 4822 tok; 209 written
+14:40:00 ok   dorayaki
+14:40:00 ok   japanese-cheesecake
+14:40:00 ok   daifuku
+14:40:00 batch 3 in 56 s, 4086 tok; 212 written
+14:41:00 ok   hotteok
+14:41:00 ok   patbingsu
+14:41:00 ok   klepon
+14:41:00 batch 3 in 60 s, 4283 tok; 215 written
+14:42:05 ok   tres-leches
+14:42:05 ok   flan-napolitano
+14:42:06 ok   suspiro-limena
+14:42:06 batch 3 in 66 s, 4760 tok; 218 written
+14:43:00 ok   picarones
+14:43:00 ok   brigadeiros
+14:43:00 ok   quindim
+14:43:00 batch 3 in 54 s, 3924 tok; 221 written
+14:44:20 ok   ny-cheesecake
+14:44:20 ok   apple-pie
+14:44:20 ok   brownies
+14:44:20 batch 3 in 80 s, 7032 tok; 224 written
+14:44:39 ok   styrian-pumpkin-soup
+14:44:39 batch 1 in 19 s, 1421 tok; 225 written
+14:45:03 ok   gulyasleves
+14:45:03 batch 1 in 24 s, 1879 tok; 226 written
+14:45:18 ok   hideg-meggyleves
+14:45:18 batch 1 in 15 s, 1142 tok; 227 written
+14:45:46 ok   pho-chay
+14:45:46 batch 1 in 28 s, 2139 tok; 228 written
+14:46:12 ok   hot-and-sour-soup
+14:46:12 batch 1 in 26 s, 1992 tok; 229 written
+14:46:37 ok   wonton-soup
+14:46:37 batch 1 in 25 s, 1938 tok; 230 written
+14:46:58 ok   tomato-egg-drop-soup
+14:46:58 batch 1 in 21 s, 1457 tok; 231 written
+14:47:34 ok   pozole-rojo
+14:47:34 batch 1 in 36 s, 1893 tok; 232 written
+14:47:59 ok   sopa-de-frijol-negro
+14:47:59 batch 1 in 25 s, 1779 tok; 233 written
+14:48:24 ok   chupe-de-camarones
+14:48:24 batch 1 in 25 s, 1885 tok; 234 written
+14:48:55 ok   pierogi-ruskie
+14:48:55 batch 1 in 30 s, 1871 tok; 235 written
+14:49:09 ok   bruschetta-al-pomodoro
+14:49:09 batch 1 in 15 s, 990 tok; 236 written
+14:49:52 call failed for ['vitello-tonnato']: Expecting value: line 1 column 1 (char 0)
+14:49:52 redo vitello-tonnato: no recipe in the answer
+14:49:52 batch 1 in 43 s, 0 tok; 236 written
+14:50:19 ok   arancini
+14:50:19 batch 1 in 27 s, 1961 tok; 237 written
+14:50:40 ok   welsh-rarebit
+14:50:40 batch 1 in 21 s, 1480 tok; 238 written
+14:50:58 ok   smoked-salmon-wheaten
+14:50:58 batch 1 in 18 s, 1498 tok; 239 written
+14:51:19 ok   gravlax
+14:51:19 batch 1 in 21 s, 1557 tok; 240 written
+14:51:38 ok   sigara-boregi
+14:51:38 batch 1 in 18 s, 1241 tok; 241 written
+14:51:55 ok   azifa
+14:51:55 batch 1 in 17 s, 1344 tok; 242 written
+14:52:26 redo samosas: bad item {'qty': 100, 'unit': 'ml', 'unit_note': '', 'name': 'warm water', 'note': ''}
+14:52:26 batch 1 in 31 s, 2479 tok; 242 written
+14:52:53 redo onion-bhaji: bad item {'qty': 0.5, 'unit': 'tsp', 'name': 'ground chilli powder'}; bad item {'qty': 1, 'unit': 'tsp', 'name': 'cumin seeds'}; bad item {'qty': 1, 'unit': 'tsp', 'name': 'ground cumin'}; bad item {'qty': 1, 'unit': 'tsp', 'name': 'ground turmeric'}; bad item {'qty': 50, 'unit': 'g', 'name': 'fresh
+14:52:53 batch 1 in 27 s, 2115 tok; 242 written
+14:53:17 ok   cha-gio
+14:53:17 batch 1 in 24 s, 1799 tok; 243 written
+14:53:46 ok   xiaolongbao
+14:53:46 batch 1 in 29 s, 2178 tok; 244 written
+14:54:06 ok   pajeon
+14:54:06 batch 1 in 20 s, 1578 tok; 245 written
+14:54:28 ok   quesadillas-flor-de-calabaza
+14:54:28 batch 1 in 21 s, 1536 tok; 246 written
+14:54:49 ok   ceviche
+14:54:49 batch 1 in 22 s, 1562 tok; 247 written
+14:55:09 ok   papa-a-la-huancaina
+14:55:09 batch 1 in 20 s, 1496 tok; 248 written
+14:55:33 ok   kotlet-schabowy
+14:55:33 batch 1 in 24 s, 1847 tok; 249 written
+14:55:57 ok   pierogi-z-kapusta
+14:55:57 batch 1 in 25 s, 1864 tok; 250 written
+14:56:23 ok   kopytka
+14:56:23 batch 1 in 25 s, 1946 tok; 251 written
+14:56:51 ok   boeuf-bourguignon
+14:56:51 batch 1 in 28 s, 2259 tok; 252 written
+14:57:11 ok   ratatouille
+14:57:11 batch 1 in 19 s, 1629 tok; 253 written
+14:57:34 ok   paella-valenciana
+14:57:34 batch 1 in 24 s, 1759 tok; 254 written
+14:57:52 ok   pisto-manchego
+14:57:52 batch 1 in 18 s, 1437 tok; 255 written
+14:58:24 redo sauerbraten: total time 4570
+14:58:24 batch 1 in 32 s, 2541 tok; 255 written
+14:58:52 redo chicken-biryani: bad item {'qty': 2, 'unit': 'tbsp', 'unit_note': '', 'name': 'ghee', 'note': ''}
+14:58:52 batch 1 in 28 s, 2038 tok; 255 written
+14:59:17 ok   banh-xeo
+14:59:17 batch 1 in 25 s, 1921 tok; 256 written
+14:59:38 ok   dau-phu-sot-ca-chua
+14:59:38 batch 1 in 21 s, 1631 tok; 257 written
+15:00:01 ok   kung-pao-chicken
+15:00:01 batch 1 in 23 s, 1797 tok; 258 written
+15:00:21 ok   mapo-tofu
+15:00:21 batch 1 in 21 s, 1488 tok; 259 written
+15:00:48 redo dan-dan-noodles: foreign script ['当', '当']
+15:00:48 batch 1 in 27 s, 1962 tok; 259 written
+15:01:10 ok   yu-xiang-qiezi
+15:01:10 batch 1 in 22 s, 1617 tok; 260 written
+15:01:42 ok   tonkotsu-ramen
+15:01:42 batch 1 in 31 s, 2309 tok; 261 written
+15:02:08 ok   katsu-curry
+15:02:08 batch 1 in 26 s, 2027 tok; 262 written
+15:02:41 ok   vegetable-tempura
+15:02:41 batch 1 in 33 s, 2228 tok; 263 written
+15:03:03 redo dakgalbi: bad item {'qty': 1, 'unit': 'tbsp', 'name': 'granulated sugar'}; bad item {'qty': 1, 'unit': 'tbsp', 'name': 'toasted sesame oil'}; bad item {'qty': 2, 'unit': 'tbsp', 'name': 'soy sauce'}; bad item {'qty': 3, 'unit': 'tbsp', 'name': 'grated fresh ginger'}; foreign script ['当', '粉']
+15:03:03 batch 1 in 22 s, 1779 tok; 263 written
+15:03:33 ok   nasi-goreng
+15:03:33 batch 1 in 29 s, 2085 tok; 264 written
+15:03:59 redo beef-rendang: unit 'cm' (fresh ginger); unit 'cm' (galangal)
+15:03:59 batch 1 in 27 s, 1911 tok; 264 written
+15:04:21 ok   sayur-lodeh
+15:04:21 batch 1 in 22 s, 1773 tok; 265 written
+15:04:43 ok   tacos-al-pastor
+15:04:43 batch 1 in 22 s, 1882 tok; 266 written
+15:05:06 ok   chiles-rellenos
+15:05:06 batch 1 in 24 s, 1773 tok; 267 written
+15:05:31 ok   tacu-tacu
+15:05:31 batch 1 in 25 s, 1864 tok; 268 written
+15:06:02 ok   feijoada
+15:06:02 batch 1 in 31 s, 2513 tok; 269 written
+15:06:23 ok   moqueca-baiana
+15:06:23 batch 1 in 21 s, 1706 tok; 270 written
+15:06:45 ok   moqueca-de-banana
+15:06:45 batch 1 in 22 s, 1809 tok; 271 written
+15:07:11 ok   kremowka
+15:07:11 batch 1 in 26 s, 1915 tok; 272 written
+15:07:35 ok   mhanncha
+15:07:35 batch 1 in 24 s, 1822 tok; 273 written
+15:07:58 ok   gulab-jamun
+15:07:58 batch 1 in 23 s, 1716 tok; 274 written
+15:08:19 ok   gajar-halwa
+15:08:19 batch 1 in 20 s, 1501 tok; 275 written
+15:08:45 ok   egg-tarts
+15:08:45 batch 1 in 27 s, 1888 tok; 276 written
+15:09:10 ok   vitello-tonnato
+15:09:10 batch 1 in 24 s, 1867 tok; 277 written
+15:09:37 ok   samosas
+15:09:37 batch 1 in 28 s, 2157 tok; 278 written
+15:10:00 ok   onion-bhaji
+15:10:00 batch 1 in 23 s, 1818 tok; 279 written
+15:10:32 FAIL sauerbraten: bad item {'qty': 1, 'unit': 'apple', 'note': 'grated, peeled'}; total time 4570
+15:10:32 batch 1 in 32 s, 2520 tok; 279 written
+15:10:57 ok   chicken-biryani
+15:10:57 batch 1 in 26 s, 2011 tok; 280 written
+15:11:25 FAIL dan-dan-noodles: bad item {'qty': 1, 'unit': 'tbsp', 'name': 'Chinese black vinegar'}; bad item {'qty': 1, 'unit': 'tbsp', 'name': 'light soy sauce'}; bad item {'qty': 1, 'unit': 'tsp', 'name': 'ground Sichuan peppercorn'}; bad item {'qty': 1, 'unit': 'tsp', 'name': 'light soy sauce'}; bad item {'qty': 1, 'unit': 't
+15:11:25 batch 1 in 28 s, 2080 tok; 280 written
+15:11:47 FAIL dakgalbi: bad item {'qty': 1, 'unit': 'tbsp', 'name': 'grated ginger'}; bad item {'qty': 1, 'unit': 'tbsp', 'name': 'toasted sesame oil'}; bad item {'qty': 2, 'unit': 'tbsp', 'name': 'soy sauce'}; bad item {'qty': 2, 'unit': 'tbsp', 'name': 'toasted sesame seeds'}
+15:11:47 batch 1 in 22 s, 1804 tok; 280 written
+15:12:14 FAIL beef-rendang: unit 'cm' (fresh ginger); unit 'cm' (galangal)
+15:12:14 batch 1 in 27 s, 2045 tok; 280 written
+15:12:14 done
+15:12:41 start: 4 to write, 0 done
+15:13:12 call failed for ['sauerbraten', 'dan-dan-noodles', 'dakgalbi']: Expecting value: line 120 column 1 (char 8156)
+15:13:12 redo sauerbraten: no recipe in the answer
+15:13:12 redo dan-dan-noodles: no recipe in the answer
+15:13:12 redo dakgalbi: no recipe in the answer
+15:13:12 batch 3 in 31 s, 0 tok; 280 written
+15:13:36 ok   beef-rendang
+15:13:36 batch 1 in 24 s, 1941 tok; 281 written
+15:14:06 call failed for ['sauerbraten']: Extra data: line 114 column 1 (char 7888)
+15:14:06 redo sauerbraten: no recipe in the answer
+15:14:06 batch 1 in 30 s, 0 tok; 281 written
+15:14:33 ok   dan-dan-noodles
+15:14:33 batch 1 in 27 s, 2131 tok; 282 written
+15:14:55 redo dakgalbi: bad item {'qty': 1, 'unit': 'tbsp', 'name': 'finely grated onion'}; bad item {'qty': 1, 'unit': 'tbsp', 'name': 'minced ginger'}; bad item {'qty': 1, 'unit': 'tbsp', 'name': 'toasted sesame oil'}; bad item {'qty': 1, 'unit': 'tbsp', 'name': 'toasted sesame seeds'}; bad item {'qty': 2, 'unit': 'tbsp'
+15:14:55 batch 1 in 22 s, 1808 tok; 282 written
+15:15:27 call failed for ['sauerbraten']: Extra data: line 121 column 1 (char 8296)
+15:15:27 FAIL sauerbraten: no recipe in the answer
+15:15:27 batch 1 in 32 s, 0 tok; 282 written
+15:15:50 call failed for ['dakgalbi']: Expecting property name enclosed in double quotes: line 33 column 7 (char 1864)
+15:15:50 FAIL dakgalbi: no recipe in the answer
+15:15:50 batch 1 in 23 s, 0 tok; 282 written
+15:15:50 done
+16:19:53 start: 2 to write, 0 done
+16:20:44 redo sauerbraten: total time 4540
+16:20:44 ok   dakgalbi
+16:20:44 batch 2 in 51 s, 3756 tok; 283 written
+16:21:16 redo sauerbraten: bad item {'qty': 1, 'unit': 'apple', 'note': 'grated, e.g. Braeburn'}; total time 4570
+16:21:16 batch 1 in 32 s, 2568 tok; 283 written
+16:21:45 FAIL sauerbraten: bad item {'qty': 1, 'unit': 'apple', 'note': 'grated, about 80 g'}; total time 4570
+16:21:45 batch 1 in 29 s, 2509 tok; 283 written
+16:21:45 done

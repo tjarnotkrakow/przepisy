@@ -1,0 +1,288 @@
+{
+ "problems": [
+  "bad item {'qty': 1, 'unit': 'apple', 'note': 'grated, about 80 g'}",
+  "total time 4570"
+ ],
+ "recipe": {
+  "slug": "sauerbraten",
+  "title": "Sauerbraten",
+  "subtitle": "Vinegar-marinated beef with gingerbread gravy, red cabbage and potato dumplings",
+  "category": "Main",
+  "country": "Germany",
+  "cuisine": "German",
+  "diet": "classic",
+  "tags": [
+   "festive",
+   "braised",
+   "winter"
+  ],
+  "difficulty": "Advanced",
+  "time": {
+   "prep": 40,
+   "cook": 210,
+   "rest": 4320,
+   "total": 4570
+  },
+  "serves": 6,
+  "kcal": 620,
+  "intro": "Sauerbraten is the crown of German Sunday roasting, a dish defined by patience: beef sitting in a tangy vinegar marinade for days before it is braised until it yields to a spoon. The gingerbread-thickened gravy gives it a depth that no other beef dish quite replicates, and it is worth every hour of planning.",
+  "ingredients": [
+   {
+    "group": "For the marinade",
+    "items": [
+     {
+      "qty": 1500,
+      "unit": "g",
+      "name": "beef shin or top side",
+      "note": "tied into a compact joint"
+     },
+     {
+      "qty": 500,
+      "unit": "ml",
+      "name": "red wine vinegar",
+      "note": ""
+     },
+     {
+      "qty": 500,
+      "unit": "ml",
+      "name": "dry red wine",
+      "note": "such as spätburgunder"
+     },
+     {
+      "qty": 3,
+      "unit": "",
+      "name": "bay leaves",
+      "note": ""
+     },
+     {
+      "qty": 10,
+      "unit": "",
+      "name": "black peppercorns",
+      "note": ""
+     },
+     {
+      "qty": 6,
+      "unit": "",
+      "name": "juniper berries",
+      "note": "crushed"
+     },
+     {
+      "qty": 2,
+      "unit": "",
+      "name": "onions",
+      "note": "quartered"
+     },
+     {
+      "qty": 3,
+      "unit": "",
+      "name": "carrots",
+      "note": "roughly chopped"
+     },
+     {
+      "qty": 2,
+      "unit": "",
+      "name": "salt",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "group": "For the gingerbread gravy",
+    "items": [
+     {
+      "qty": 150,
+      "unit": "g",
+      "name": "plain flour",
+      "note": ""
+     },
+     {
+      "qty": 2,
+      "unit": "tbsp",
+      "name": "neutral oil",
+      "note": "for searing"
+     },
+     {
+      "qty": 1500,
+      "unit": "ml",
+      "name": "beef stock",
+      "note": "plus extra if needed"
+     },
+     {
+      "qty": 100,
+      "unit": "g",
+      "name": "lebkuchen or soft gingerbread",
+      "note": "about 8–10 thick slices, no icing"
+     },
+     {
+      "qty": 1,
+      "unit": "tbsp",
+      "name": "redcurrant jelly",
+      "note": ""
+     },
+     {
+      "qty": 1,
+      "unit": "tsp",
+      "name": "fine sea salt",
+      "note": "to taste"
+     },
+     {
+      "qty": null,
+      "unit": "",
+      "name": "freshly ground black pepper",
+      "note": "to taste"
+     }
+    ]
+   },
+   {
+    "group": "For the red cabbage",
+    "items": [
+     {
+      "qty": 800,
+      "unit": "g",
+      "name": "red cabbage",
+      "note": "finely shredded"
+     },
+     {
+      "qty": 1,
+      "unit": "",
+      "name": "onion",
+      "note": "finely diced"
+     },
+     {
+      "qty": 2,
+      "unit": "tbsp",
+      "name": "neutral oil",
+      "note": ""
+     },
+     {
+      "qty": 1,
+      "unit": "apple",
+      "note": "grated, about 80 g"
+     },
+     {
+      "qty": 3,
+      "unit": "tbsp",
+      "name": "red wine vinegar",
+      "note": ""
+     },
+     {
+      "qty": 2,
+      "unit": "tbsp",
+      "name": "brown sugar",
+      "note": ""
+     },
+     {
+      "qty": 1,
+      "unit": "tsp",
+      "name": "ground cinnamon",
+      "note": ""
+     },
+     {
+      "qty": 150,
+      "unit": "ml",
+      "name": "dry red wine",
+      "note": ""
+     },
+     {
+      "qty": 1,
+      "unit": "tsp",
+      "name": "fine sea salt",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "group": "For the potato dumplings",
+    "items": [
+     {
+      "qty": 500,
+      "unit": "g",
+      "name": "floury potatoes",
+      "note": "such as maris piper"
+     },
+     {
+      "qty": 150,
+      "unit": "g",
+      "name": "stale white bread",
+      "note": "crusts removed"
+     },
+     {
+      "qty": 80,
+      "unit": "ml",
+      "name": "milk",
+      "note": "warm"
+     },
+     {
+      "qty": 1,
+      "unit": "",
+      "name": "egg",
+      "note": "beaten"
+     },
+     {
+      "qty": 1,
+      "unit": "tsp",
+      "name": "fine sea salt",
+      "note": ""
+     },
+     {
+      "qty": 30,
+      "unit": "g",
+      "name": "butter",
+      "note": "softened, for shaping"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "Marinate the beef",
+    "text": "Place the tied beef joint in a large non-reactive bowl. Combine the red wine vinegar, red wine, bay leaves, peppercorns, juniper berries, quartered onions, carrots and 2 tsp salt in a saucepan and bring to a rolling boil, stirring to dissolve the salt. Pour the marinade over the beef, cool completely, cover and refrigerate for 3–5 days, turning the meat once daily.",
+    "timer": null
+   },
+   {
+    "title": "Prepare for braising",
+    "text": "Remove the beef from the marinade 1 hour before cooking. Strain the marinade, reserving both the liquid and the vegetables. Pat the beef thoroughly dry with kitchen paper.",
+    "timer": 60
+   },
+   {
+    "title": "Sear and build the braise",
+    "text": "Heat 2 tbsp oil in a large, ovenproof casserole over high heat. Sear the beef on all sides until deeply browned, about 8–10 minutes total. Remove the meat, add the strained marinade vegetables to the pot and sauté for 3 minutes. Return the beef, pour in the strained marinade liquid and bring to a simmer on the hob.",
+    "timer": 12
+   },
+   {
+    "title": "Braise the beef",
+    "text": "Preheat the oven to 160 °C fan / 180 °C conventional. Cover the casserole and transfer to the oven. Braise for 3–3½ hours, turning once midway, until the meat is fork-tender and the internal temperature reaches 90–95 °C. Transfer the beef to a plate, cover with foil to keep warm, and strain the braising liquid into a jug, pressing the vegetables to extract flavour.",
+    "timer": 210
+   },
+   {
+    "title": "Make the gingerbread gravy",
+    "text": "Wipe the casserole and place over medium heat. Add 2 tbsp oil and the flour, whisking constantly to form a smooth roux; cook for 3 minutes until pale and nutty. Gradually whisk in about 1500 ml of the warm braising liquid. Crumble the gingerbread slices into the gravy and simmer gently for 15 minutes, stirring occasionally, until the gingerbread dissolves and the gravy thickens enough to coat the back of a spoon. Stir in the redcurrant jelly, season with salt and pepper, and pass through a fine sieve if you want a silky texture. Keep warm.",
+    "timer": 20
+   },
+   {
+    "title": "Cook the red cabbage",
+    "text": "Heat 2 tbsp oil in a large saucepan over medium heat. Sauté the diced onion for 3 minutes until softened. Add the shredded red cabbage, grated apple, vinegar, brown sugar, cinnamon and salt. Stir to coat, then pour in the red wine. Bring to a gentle simmer, partially cover and cook for 45–50 minutes, stirring occasionally, until the cabbage is tender and the liquid has reduced to a glossy, dark sauce. Adjust with a splash of red wine vinegar if too sweet.",
+    "timer": 50
+   },
+   {
+    "title": "Make the potato dumplings",
+    "text": "Boil the potatoes in salted water for 25–30 minutes until very tender. Drain, peel while still hot and rice or mash until smooth. Spread on a clean tea towel and let steam off for 5 minutes. Mix in the stale bread crumbs, warm milk, beaten egg and 1 tsp salt. Lightly butter your hands and shape the mixture into 6–8 even dumplings, about 60 g each.",
+    "timer": 35
+   },
+   {
+    "title": "Cook the dumplings",
+    "text": "Bring a large pot of salted water to a rolling boil. Lower the dumplings in gently and cook without crowding for 12–15 minutes, until they float and have doubled in size, then lift out with a slotted spoon and place in a bowl with a little butter to prevent sticking.",
+    "timer": 15
+   },
+   {
+    "title": "Slice and serve",
+    "text": "Slice the braised beef into thick medallions about 1 cm thick. Ladle a pool of gingerbread gravy onto warm plates, arrange slices of beef alongside a dumpling and a generous spoonful of red cabbage. Pour over extra gravy and serve immediately while everything is piping hot.",
+    "timer": null
+   }
+  ],
+  "chef_tip": "If you cannot wait for a multi-day marinade, use a vacuum-sealed bag with the cooled marinade and refrigerate for 48 hours minimum — the compressed environment accelerates penetration significantly.",
+  "make_ahead": "The beef can be marinated up to 5 days ahead, and the gravy and red cabbage both reheat beautifully on the stovetop over low heat within 2 days.",
+  "pairing": "A full-bodied spätburgunder (pinot noir) mirrors the wine in the braise without clashing with the gingerbread sweetness.",
+  "inspired_by": "Traditional German Sunday cooking, Rhineland and Franconia"
+ }
+}

@@ -1,0 +1,817 @@
+import { renderRecipe, fmtTime } from './recipe.js';
+import { t, getLang, setLang, applyStatic, countRecipes, courseLine, countCountries } from './i18n.js';
+
+/* ---------- tiny helpers ---------- */
+const $ = (sel, root = document) => root.querySelector(sel);
+const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+
+const ESC_MAP = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+const esc = (v) => String(v == null ? '' : v).replace(/[&<>"']/g, (c) => ESC_MAP[c]);
+
+const reduceMotion = () =>
+  window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const HEART = `<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+  <path d="M12 20.5S3.5 14.9 3.5 9.4A4.4 4.4 0 0 1 12 7.2a4.4 4.4 0 0 1 8.5 2.2c0 5.5-8.5 11.1-8.5 11.1z"
+    fill="currentColor" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>`;
+
+/* ---------- state ---------- */
+let recipes = [];
+let bySlug = new Map();
+let saved = [];
+let lastRouteKey = '';
+let lastQuery = '';
+let shown = 24;
+
+/* ---------- media helper ---------- */
+export function mediaHTML(r, extraClass = '') {
+  if (r.image) {
+    return `<img src="${esc(r.image)}" alt="${esc(r.title)}" loading="lazy">`;
+  }
+  const cls = ['ph', `ph-${r.category.toLowerCase()}`, extraClass].filter(Boolean).join(' ');
+  const dietSpan = r.diet === 'vegetarian'
+    ? `<span class="ph-diet">${esc(t('diet.vegetarian'))}</span>`
+    : '';
+  return `<div class="${cls}" role="img" aria-label="${esc(r.title)}">
+  <span class="ph-country">${esc(t('country.' + r.country))}</span>
+  <span class="ph-title">${esc(r.title)}</span>
+  ${dietSpan}
+</div>`;
+}
+
+/* ---------- saved ---------- */
+function loadSaved() {
+  try {
+    const raw = JSON.parse(localStorage.getItem('mm.saved') || '[]');
+    saved = Array.isArray(raw) ? raw.filter((s) => typeof s === 'string') : [];
+  } catch {
+    saved = [];
+  }
+}
+function persistSaved() {
+  try {
+    localStorage.setItem('mm.saved', JSON.stringify(saved));
+  } catch { /* ignore */ }
+}
+export function isSaved(slug) {
+  return saved.indexOf(slug) !== -1;
+}
+function updateSavedCount() {
+  const el = $('#savedCount');
+  if (el) el.textContent = String(saved.length);
+}
+function syncSaveButtons(slug) {
+  const on = isSaved(slug);
+  const r = bySlug.get(slug);
+  $$(`.save[data-slug]`).forEach((btn) => {
+    if (btn.dataset.slug !== slug) return;
+    btn.setAttribute('aria-pressed', String(on));
+    if (r) btn.setAttribute('aria-label', t(on ? 'save.remove' : 'save.add', { title: r.title }));
+  });
+}
+export function toggleSave(slug) {
+  const i = saved.indexOf(slug);
+  let now;
+  if (i === -1) {
+    saved.push(slug);
+    now = true;
+  } else {
+    saved.splice(i, 1);
+    now = false;
+  }
+  persistSaved();
+  updateSavedCount();
+  syncSaveButtons(slug);
+  toast(t(now ? 'toast.saved' : 'toast.removed'));
+  return now;
+}
+
+/* ---------- toast ---------- */
+let toastTimer = null;
+export function toast(msg) {
+  const el = $('#toast');
+  if (!el) return;
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
+}
+
+/* ---------- card ---------- */
+export function cardHTML(r) {
+  const on = isSaved(r.slug);
+  const kicker = `${esc(t('country.' + r.country))} · ${esc(t('diff.' + r.difficulty))}${r.diet === 'vegetarian' ? ' 🌿' : ''}`;
+  return `<article class="card reveal" data-slug="${esc(r.slug)}">
+  <a class="card-link" href="#/r/${encodeURIComponent(r.slug)}">
+    <div class="card-media">
+      ${mediaHTML(r)}
+      <span class="card-cat">${esc(t(`cat.${r.category}`))}</span>
+    </div>
+    <div class="card-body">
+      <p class="card-kicker">${kicker}</p>
+      <h3 class="card-title">${esc(r.title)}</h3>
+      <p class="card-sub">${esc(r.subtitle)}</p>
+      <ul class="card-meta">
+        <li>⏱ ${esc(fmtTime(r.time.total))}</li>
+        <li>${esc(t('card.serves', { n: r.serves }))}</li>
+        <li>${esc(t('card.kcal', { n: r.kcal }))}</li>
+      </ul>
+    </div>
+  </a>
+  <button class="save" type="button" data-slug="${esc(r.slug)}" aria-pressed="${on}" aria-label="${esc(t(on ? 'save.remove' : 'save.add', { title: r.title }))}">${HEART}</button>
+</article>`;
+}
+
+/* ---------- filtering ---------- */
+function parseQuery(q) {
+  const out = { cat: '', diet: '', country: '', diff: '', time: '', sort: 'featured' };
+  new URLSearchParams(q || '').forEach((v, k) => {
+    if (k in out) out[k] = v;
+  });
+  if (!out.sort) out.sort = 'featured';
+  return out;
+}
+function queryToHash(q) {
+  const p = new URLSearchParams();
+  if (q.cat) p.set('cat', q.cat);
+  if (q.diet) p.set('diet', q.diet);
+  if (q.country) p.set('country', q.country);
+  if (q.diff) p.set('diff', q.diff);
+  if (q.time && q.time !== 'any') p.set('time', q.time);
+  if (q.sort && q.sort !== 'featured') p.set('sort', q.sort);
+  const s = p.toString();
+  return s ? `#/?${s}` : '#/';
+}
+function applyFilters(list, q) {
+  let out = list.slice();
+  if (q.cat) out = out.filter((r) => r.category === q.cat);
+  if (q.diet) out = out.filter((r) => r.diet === q.diet);
+  if (q.country) out = out.filter((r) => r.country === q.country);
+  if (q.diff) out = out.filter((r) => r.difficulty === q.diff);
+  if (q.time && q.time !== 'any') out = out.filter((r) => Number(r.time.total) <= Number(q.time));
+  if (q.sort === 'quick') out.sort((a, b) => a.time.total - b.time.total);
+  else if (q.sort === 'az') out.sort((a, b) => a.title.localeCompare(b.title, document.documentElement.lang));
+  else if (q.sort === 'light') out.sort((a, b) => a.kcal - b.kcal);
+  return out;
+}
+
+/* ---------- country helpers ---------- */
+function allCountries() {
+  const set = new Set();
+  recipes.forEach((r) => { if (r.country) set.add(r.country); });
+  return Array.from(set);
+}
+
+function countryCounts(q) {
+  const filtered = applyFilters(recipes, q);
+  const counts = {};
+  filtered.forEach((r) => {
+    if (r.country) counts[r.country] = (counts[r.country] || 0) + 1;
+  });
+  return counts;
+}
+
+function sortedCountryLabels() {
+  const countries = allCountries();
+  return countries
+    .map((c) => ({ country: c, label: t('country.' + c) }))
+    .sort((a, b) => a.label.localeCompare(b.label, getLang()));
+}
+
+/* ---------- home view ---------- */
+function homeHTML(q) {
+  const counts = { Soup: 0, Starter: 0, Main: 0, Dessert: 0 };
+  recipes.forEach((r) => { if (counts[r.category] != null) counts[r.category] += 1; });
+  const feature = bySlug.get('beef-wellington') || recipes.find((r) => r.category === 'Main') || recipes[0];
+
+  const catChips = [['', t('filter.all')], ['Soup', t('cats.Soup')], ['Starter', t('cats.Starter')], ['Main', t('cats.Main')], ['Dessert', t('cats.Dessert')]]
+    .map(([v, label]) => `<button class="chip${q.cat === v ? ' active' : ''}" type="button" data-cat="${esc(v)}" aria-pressed="${q.cat === v}">${esc(label)}</button>`)
+    .join('');
+
+  const dietChips = [['', t('filter.anyDiet')], ['vegetarian', '🌿 ' + t('diet.vegetarian')], ['classic', t('diet.classic')]]
+    .map(([v, label]) => `<button class="chip${q.diet === v ? ' active' : ''}" type="button" data-diet="${esc(v)}" aria-pressed="${q.diet === v}">${esc(label)}</button>`)
+    .join('');
+
+  const countryOptions = buildCountryOptions(q);
+
+  return `<section class="hero">
+  <img class="hero-img" src="img/hero.jpg" alt="${esc(t('hero.alt'))}">
+  <div class="hero-copy">
+    <p class="label">${esc(t('hero.label'))}</p>
+    <h1 class="display">${t('hero.titleHtml')}</h1>
+    <p class="lede">${esc(t('hero.lede'))}</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#recipes">${esc(t('hero.browse'))}</a>
+      <button class="btn btn-ghost" type="button" id="pick">${esc(t('hero.pick'))}</button>
+    </div>
+  </div>
+</section>
+
+<section class="intro-strip">
+  <div class="stat"><span class="stat-label">${esc(t('strip.collection'))}</span><strong class="stat-num">${esc(countRecipes(recipes.length))}</strong></div>
+  <div class="stat"><span class="stat-label">${esc(t('strip.course'))}</span><strong class="stat-num">${esc(courseLine(counts))}</strong></div>
+  <div class="stat"><span class="stat-label">${esc(t('strip.countries'))}</span><strong class="stat-num">${esc(countCountries(allCountries().length))}</strong></div>
+</section>
+
+<section class="featured dark">
+  <figure>${mediaHTML(feature)}</figure>
+  <div>
+    <p class="label">${esc(t('featured.label'))}</p>
+    <h2>${esc(feature.title)}</h2>
+    <p class="sub">${esc(feature.subtitle)}</p>
+    <ul class="card-meta">
+      <li>⏱ ${esc(fmtTime(feature.time.total))}</li>
+      <li>${esc(t('card.serves', { n: feature.serves }))}</li>
+      <li>${esc(t('card.kcal', { n: feature.kcal }))}</li>
+    </ul>
+    <a class="btn btn-primary" href="#/r/${encodeURIComponent(feature.slug)}">${esc(t('featured.cta'))}</a>
+  </div>
+</section>
+
+<section id="recipes">
+  <h2>${esc(t('coll.title'))}</h2>
+  <div class="filters">
+    <div class="chips">${catChips}</div>
+    <div class="chips chips-diet">${dietChips}</div>
+    <select id="fCountry" aria-label="${esc(t('country.aria'))}">${countryOptions}</select>
+    <select id="fDiff" aria-label="${esc(t('diff.aria'))}">
+      <option value="">${esc(t('diff.any'))}</option>
+      <option value="Easy"${q.diff === 'Easy' ? ' selected' : ''}>${esc(t('diff.Easy'))}</option>
+      <option value="Medium"${q.diff === 'Medium' ? ' selected' : ''}>${esc(t('diff.Medium'))}</option>
+      <option value="Advanced"${q.diff === 'Advanced' ? ' selected' : ''}>${esc(t('diff.Advanced'))}</option>
+    </select>
+    <select id="fTime" aria-label="${esc(t('time.aria'))}">
+      <option value="any"${!q.time || q.time === 'any' ? ' selected' : ''}>${esc(t('time.any'))}</option>
+      <option value="45"${q.time === '45' ? ' selected' : ''}>${esc(t('time.45'))}</option>
+      <option value="90"${q.time === '90' ? ' selected' : ''}>${esc(t('time.90'))}</option>
+      <option value="180"${q.time === '180' ? ' selected' : ''}>${esc(t('time.180'))}</option>
+    </select>
+    <select id="fSort" aria-label="${esc(t('sort.aria'))}">
+      <option value="featured"${q.sort === 'featured' ? ' selected' : ''}>${esc(t('sort.featured'))}</option>
+      <option value="quick"${q.sort === 'quick' ? ' selected' : ''}>${esc(t('sort.quick'))}</option>
+      <option value="az"${q.sort === 'az' ? ' selected' : ''}>${esc(t('sort.az'))}</option>
+      <option value="light"${q.sort === 'light' ? ' selected' : ''}>${esc(t('sort.light'))}</option>
+    </select>
+    <span id="count" aria-live="polite"></span>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div id="moreSlot"></div>
+</section>
+
+<section class="countries reveal"><h2>${esc(t('countries.title'))}</h2><div class="country-pills">${buildCountryPills()}</div></section>
+
+<section class="quote">
+  <blockquote>${esc(t('quote.text'))}</blockquote>
+  <cite>Maison Mira</cite>
+</section>`;
+}
+
+function buildCountryOptions(q) {
+  const counts = countryCounts(q);
+  const sorted = sortedCountryLabels();
+  let html = `<option value=""${!q.country ? ' selected' : ''}>${esc(t('country.all'))}</option>`;
+  sorted.forEach(({ country, label }) => {
+    const n = counts[country] || 0;
+    const sel = q.country === country ? ' selected' : '';
+    const dis = n === 0 && q.country !== country ? ' disabled' : '';
+    html += `<option value="${esc(country)}"${sel}${dis}>${esc(label)} (${n})</option>`;
+  });
+  return html;
+}
+
+function buildCountryPills() {
+  const counts = {};
+  recipes.forEach((r) => {
+    if (r.country) counts[r.country] = (counts[r.country] || 0) + 1;
+  });
+  const sorted = sortedCountryLabels();
+  return sorted.map(({ country, label }) => {
+    const n = counts[country] || 0;
+    const href = queryToHash({ cat: '', diet: '', diff: '', time: '', sort: 'featured', country });
+    return `<a class="country-pill" href="${esc(href)}" data-country="${esc(country)}">${esc(label)} <small>${n}</small></a>`;
+  }).join('');
+}
+
+function gridHTML(q) {
+  const list = applyFilters(recipes, q);
+  if (!list.length) {
+    return `<div class="empty">
+      <p>${esc(t('empty.filters'))}</p>
+      <button class="btn btn-ghost" type="button" id="resetFilters">${esc(t('empty.reset'))}</button>
+    </div>`;
+  }
+  return list.slice(0, shown).map(cardHTML).join('');
+}
+
+function paintGrid(q) {
+  const grid = $('#grid');
+  const count = $('#count');
+  if (!grid) return;
+  const list = applyFilters(recipes, q);
+  grid.innerHTML = gridHTML(q);
+  if (count) count.textContent = countRecipes(list.length);
+
+  /* more button */
+  const moreSlot = $('#moreSlot');
+  if (moreSlot) {
+    const remaining = list.length - shown;
+    if (remaining > 0) {
+      moreSlot.innerHTML = `<div class="more-wrap"><button id="more" class="btn btn-ghost" type="button">${esc(t('more.btn', { n: remaining }))}</button></div>`;
+    } else {
+      moreSlot.innerHTML = '';
+    }
+  }
+
+  /* refresh country option labels/disabled */
+  const fCountry = $('#fCountry');
+  if (fCountry) {
+    fCountry.innerHTML = buildCountryOptions(q);
+  }
+
+  /* refresh cat chips */
+  $$('.chip[data-cat]').forEach((c) => {
+    const on = (c.dataset.cat || '') === q.cat;
+    c.classList.toggle('active', on);
+    c.setAttribute('aria-pressed', String(on));
+  });
+
+  /* refresh diet chips */
+  $$('.chip[data-diet]').forEach((c) => {
+    const on = (c.dataset.diet || '') === q.diet;
+    c.classList.toggle('active', on);
+    c.setAttribute('aria-pressed', String(on));
+  });
+
+  /* refresh select values */
+  const fDiff = $('#fDiff');
+  if (fDiff) fDiff.value = q.diff || '';
+  const fTime = $('#fTime');
+  if (fTime) fTime.value = q.time || 'any';
+  const fSort = $('#fSort');
+  if (fSort) fSort.value = q.sort || 'featured';
+
+  afterRender();
+}
+
+/* ---------- saved view ---------- */
+function savedHTML() {
+  const list = saved.map((s) => bySlug.get(s)).filter(Boolean);
+  if (!list.length) {
+    return `<section class="page">
+      <h1>${esc(t('saved.title'))}</h1>
+      <div class="empty">
+        <p>${esc(t('saved.empty'))}</p>
+        <a class="btn btn-primary" href="#/">${esc(t('saved.back'))}</a>
+      </div>
+    </section>`;
+  }
+  return `<section class="page">
+    <h1>${esc(t('saved.title'))}</h1>
+    <div class="grid">${list.map(cardHTML).join('')}</div>
+  </section>`;
+}
+
+function notFoundHTML() {
+  return `<section class="page">
+    <h1>${esc(t('nf.title'))}</h1>
+    <p>${esc(t('nf.text'))} <a href="#/">${esc(t('nf.back'))}</a>.</p>
+  </section>`;
+}
+
+/* ---------- router ---------- */
+function currentHash() {
+  return location.hash || '#/';
+}
+
+function render() {
+  const app = $('#app');
+  if (!app) return;
+  const hash = currentHash();
+  const [pathPart, queryPart] = hash.replace(/^#/, '').split('?');
+  const path = pathPart || '/';
+  const q = parseQuery(queryPart);
+  const queryChanged = queryPart === lastQuery && path === lastRouteKey.split('?')[0];
+
+  let html = '';
+  let title = t('title.home');
+  let key = path;
+
+  if (path === '/' || path === '') {
+    html = homeHTML(q);
+    lastQuery = queryPart || '';
+  } else if (path.startsWith('/r/')) {
+    const slug = decodeURIComponent(path.slice(3));
+    const recipe = bySlug.get(slug);
+    if (recipe) {
+      html = '';
+      title = `${recipe.title} — Maison Mira`;
+    } else {
+      html = notFoundHTML();
+      title = t('title.notfound');
+    }
+    key = path;
+  } else if (path === '/saved') {
+    html = savedHTML();
+    title = t('title.saved');
+    key = path;
+  } else {
+    html = notFoundHTML();
+    title = t('title.notfound');
+    key = path;
+  }
+
+  document.title = title;
+  document.body.classList.toggle('home', path === '/' || path === '');
+
+  const recipe = path.startsWith('/r/') ? bySlug.get(decodeURIComponent(path.slice(3))) : null;
+
+  if (recipe) {
+    app.innerHTML = '';
+    renderRecipe(app, recipe, recipes, { isSaved, toggleSave, toast });
+  } else {
+    app.innerHTML = html;
+    if (path === '/' || path === '') paintGrid(q);
+  }
+
+  app.classList.remove('enter');
+  void app.offsetWidth;
+  app.classList.add('enter');
+
+  if (!queryChanged) window.scrollTo({ top: 0, behavior: reduceMotion() ? 'auto' : 'smooth' });
+
+  markActiveNav(path, q);
+  afterRender();
+  lastRouteKey = `${path}?${queryPart || ''}`;
+}
+
+function markActiveNav(path, q) {
+  $$('.main-nav a[data-cat]').forEach((a) => {
+    const cat = a.dataset.cat;
+    const active = path === '/' && (cat === 'all' ? !q.cat : q.cat === cat);
+    if (active) a.setAttribute('aria-current', 'page');
+    else a.removeAttribute('aria-current');
+  });
+  const savedLink = $('.main-nav a[href="#/saved"]');
+  if (savedLink) {
+    if (path === '/saved') savedLink.setAttribute('aria-current', 'page');
+    else savedLink.removeAttribute('aria-current');
+  }
+}
+
+/* ---------- reveal + images ---------- */
+let io = null;
+function afterRender() {
+  if ('IntersectionObserver' in window) {
+    if (!io) {
+      io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            e.target.classList.add('in');
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.12 });
+    }
+    $$('.reveal:not(.in)').forEach((el) => io.observe(el));
+  } else {
+    $$('.reveal').forEach((el) => el.classList.add('in'));
+  }
+  $$('img').forEach((img) => {
+    if (img.complete && img.naturalWidth) img.classList.add('loaded');
+    else img.addEventListener('load', () => img.classList.add('loaded'), { once: true });
+  });
+}
+
+/* ---------- search ---------- */
+let qIndex = [];
+let qActive = -1;
+
+function buildIndex() {
+  qIndex = recipes.map((r) => {
+    const words = [r.title, r.subtitle, r.cuisine, r.category, r.difficulty, t(`cat.${r.category}`), t(`diff.${r.difficulty}`), t('country.' + r.country), r.country, r.diet ? t('diet.' + r.diet) : '']
+      .concat(r.tags || [])
+      .concat((r.ingredients || []).flatMap((g) => (g.items || g.ings || []).map((i) => i.name || i)))
+      .join(' ')
+      .toLowerCase();
+    return { r, words };
+  });
+}
+
+function searchMatches(term) {
+  const words = term.toLowerCase().split(/\s+/).filter(Boolean);
+  if (!words.length) return [];
+  return qIndex
+    .filter(({ words: w }) => words.every((word) => w.includes(word)))
+    .slice(0, 12)
+    .map(({ r }) => r);
+}
+
+function renderResults(list) {
+  const ul = $('#qResults');
+  if (!ul) return;
+  qActive = -1;
+  if (!list.length) {
+    ul.innerHTML = `<li class="q-empty">${esc(t('search.empty'))}</li>`;
+    return;
+  }
+  ul.innerHTML = list
+    .map(
+      (r, i) => `<li${i === 0 ? ' class="active"' : ''}><a href="#/r/${encodeURIComponent(r.slug)}" data-i="${i}">
+        <span class="q-thumb">${mediaHTML(r)}</span>
+        <strong>${esc(r.title)}</strong>
+        <span>${esc(t(`cat.${r.category}`))} · ${esc(fmtTime(r.time.total))}</span>
+      </a></li>`
+    )
+    .join('');
+  qActive = list.length ? 0 : -1;
+}
+
+function openSearch() {
+  const ov = $('#searchOverlay');
+  if (!ov) return;
+  ov.hidden = false;
+  document.body.classList.add('search-open');
+  const input = $('#q');
+  if (input) {
+    input.value = '';
+    renderResults([]);
+    input.focus();
+  }
+}
+function closeSearch() {
+  const ov = $('#searchOverlay');
+  if (!ov || ov.hidden) return;
+  ov.hidden = true;
+  document.body.classList.remove('search-open');
+}
+function moveActive(delta) {
+  const items = $$('#qResults li a');
+  if (!items.length) return;
+  qActive = (qActive + delta + items.length) % items.length;
+  items.forEach((a, i) => a.parentElement.classList.toggle('active', i === qActive));
+  items[qActive].scrollIntoView({ block: 'nearest' });
+}
+
+/* ---------- events ---------- */
+function setFilter(key, value) {
+  const hash = currentHash();
+  const [, queryPart] = hash.replace(/^#/, '').split('?');
+  const q = parseQuery(queryPart);
+  q[key] = value;
+  const next = queryToHash(q);
+  history.replaceState(null, '', next);
+  lastQuery = next.includes('?') ? next.split('?')[1] : '';
+  shown = 24;
+  paintGrid(q);
+}
+
+document.addEventListener('click', (e) => {
+  const save = e.target.closest('.save[data-slug]');
+  if (save) {
+    e.preventDefault();
+    e.stopPropagation();
+    toggleSave(save.dataset.slug);
+    return;
+  }
+
+  const pick = e.target.closest('#pick');
+  if (pick) {
+    const mains = recipes.filter((r) => r.category === 'Main');
+    const pool = mains.length ? mains : recipes;
+    if (pool.length) location.hash = `#/r/${encodeURIComponent(pool[Math.floor(Math.random() * pool.length)].slug)}`;
+    return;
+  }
+
+  const reset = e.target.closest('#resetFilters');
+  if (reset) {
+    e.preventDefault();
+    history.replaceState(null, '', '#/');
+    lastQuery = '';
+    shown = 24;
+    render();
+    return;
+  }
+
+  const chip = e.target.closest('.chip[data-cat]');
+  if (chip) {
+    setFilter('cat', chip.dataset.cat || '');
+    return;
+  }
+
+  const dietChip = e.target.closest('.chip[data-diet]');
+  if (dietChip) {
+    setFilter('diet', dietChip.dataset.diet || '');
+    return;
+  }
+
+  const more = e.target.closest('#more');
+  if (more) {
+    const hash = currentHash();
+    const [, queryPart] = hash.replace(/^#/, '').split('?');
+    const q = parseQuery(queryPart);
+    shown += 24;
+    paintGrid(q);
+    return;
+  }
+
+  const pill = e.target.closest('.country-pill[data-country]');
+  if (pill) {
+    e.preventDefault();
+    const next = pill.getAttribute('href');
+    history.replaceState(null, '', next);
+    lastQuery = next.includes('?') ? next.split('?')[1] : '';
+    shown = 24;
+    const hash = currentHash();
+    const [, queryPart] = hash.replace(/^#/, '').split('?');
+    const q = parseQuery(queryPart);
+    paintGrid(q);
+    const target = $('#recipes');
+    if (target) target.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'start' });
+    return;
+  }
+
+  const browse = e.target.closest('a[href="#recipes"]');
+  if (browse) {
+    e.preventDefault();
+    const target = $('#recipes');
+    if (target) target.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'start' });
+    return;
+  }
+
+  const navCat = e.target.closest('a[data-cat]');
+  if (navCat) {
+    e.preventDefault();
+    const cat = navCat.dataset.cat;
+    const next = cat && cat !== 'all' ? `#/?cat=${encodeURIComponent(cat)}` : '#/';
+    lastQuery = '';
+    shown = 24;
+    if (location.hash === next) {
+      render();
+    } else {
+      location.hash = next;
+    }
+    closeNav();
+    requestAnimationFrame(() => {
+      const target = $('#recipes');
+      if (target) target.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'start' });
+    });
+    return;
+  }
+
+  const result = e.target.closest('#qResults a');
+  if (result) {
+    closeSearch();
+    return;
+  }
+
+  if (e.target.closest('.search-toggle')) {
+    openSearch();
+    return;
+  }
+  if (e.target.closest('.search-close')) {
+    closeSearch();
+    return;
+  }
+  if (e.target.closest('#searchOverlay') && !e.target.closest('#q') && !e.target.closest('#qResults')) {
+    closeSearch();
+    return;
+  }
+
+  const menu = e.target.closest('.menu-toggle');
+  if (menu) {
+    const header = $('.site-header');
+    const open = header.classList.toggle('nav-open');
+    menu.setAttribute('aria-expanded', String(open));
+  }
+});
+
+document.addEventListener('change', (e) => {
+  if (e.target.id === 'fDiff') setFilter('diff', e.target.value);
+  else if (e.target.id === 'fTime') setFilter('time', e.target.value === 'any' ? '' : e.target.value);
+  else if (e.target.id === 'fSort') setFilter('sort', e.target.value);
+  else if (e.target.id === 'fCountry') setFilter('country', e.target.value);
+});
+
+document.addEventListener('keydown', (e) => {
+  const tag = (e.target.tagName || '').toLowerCase();
+  const typing = tag === 'input' || tag === 'textarea' || e.target.isContentEditable;
+
+  if (e.key === 'Escape') {
+    if (!$('#searchOverlay').hidden) {
+      closeSearch();
+      return;
+    }
+  }
+  if (e.key === '/' && !typing) {
+    e.preventDefault();
+    openSearch();
+    return;
+  }
+  if (!$('#searchOverlay').hidden) {
+    if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      moveActive(1);
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      moveActive(-1);
+    } else if (e.key === 'Enter') {
+      const items = $$('#qResults li a');
+      if (items.length) {
+        e.preventDefault();
+        const link = items[Math.max(0, qActive)];
+        closeSearch();
+        location.hash = link.getAttribute('href');
+      }
+    }
+  }
+});
+
+document.addEventListener('input', (e) => {
+  if (e.target.id === 'q') renderResults(searchMatches(e.target.value));
+});
+
+function closeNav() {
+  const header = $('.site-header');
+  if (header) header.classList.remove('nav-open');
+  const btn = $('.menu-toggle');
+  if (btn) btn.setAttribute('aria-expanded', 'false');
+}
+
+window.addEventListener('scroll', () => {
+  const header = $('.site-header');
+  if (header) header.classList.toggle('scrolled', window.scrollY > 40);
+}, { passive: true });
+
+window.addEventListener('hashchange', () => {
+  closeNav();
+  closeSearch();
+  shown = 24;
+  render();
+});
+
+document.addEventListener('submit', (e) => {
+  const form = e.target.closest('.newsletter');
+  if (!form) return;
+  e.preventDefault();
+  const input = $('#nlEmail');
+  const value = (input.value || '').trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+    toast(t('nl.invalid'));
+    input.focus();
+    return;
+  }
+  toast(t('nl.thanks'));
+  form.reset();
+});
+
+/* ---------- language ---------- */
+const dataCache = {};
+async function loadRecipes(lang) {
+  if (!dataCache[lang]) {
+    const res = await fetch(lang === 'pl' ? 'data/recipes.pl.json' : 'data/recipes.json');
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    dataCache[lang] = await res.json();
+  }
+  recipes = dataCache[lang];
+  bySlug = new Map(recipes.map((r) => [r.slug, r]));
+  buildIndex();
+}
+
+document.addEventListener('click', async (e) => {
+  const btn = e.target.closest('.lang-switch button[data-lang]');
+  if (!btn || btn.dataset.lang === getLang()) return;
+  const y = window.scrollY;
+  setLang(btn.dataset.lang);
+  applyStatic();
+  try {
+    await loadRecipes(getLang());
+  } catch {
+    toast(t('load.text'));
+    return;
+  }
+  closeNav();
+  const q = $('#q');
+  if (q && q.value) renderResults(searchMatches(q.value));
+  lastRouteKey = '';
+  render();
+  window.scrollTo({ top: y, behavior: 'auto' });
+});
+
+/* ---------- boot ---------- */
+async function boot() {
+  setLang(getLang());
+  applyStatic();
+  loadSaved();
+  updateSavedCount();
+  try {
+    await loadRecipes(getLang());
+  } catch (err) {
+    recipes = [];
+    const app = $('#app');
+    if (app) app.innerHTML = `<section class="page"><h1>${esc(t('load.title'))}</h1><p>${esc(t('load.text'))}</p></section>`;
+    return;
+  }
+  render();
+}
+
+boot();

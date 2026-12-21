@@ -1,0 +1,605 @@
+{
+  "ceviche": {
+    "title": "Ceviche klasyczne",
+    "subtitle": "Peruwiański labraks marynowany w soku z limonki i chili, z czerwoną cebulą, słodkimi ziemniakami i prażoną kukurydzą",
+    "cuisine": "peruwiańska",
+    "intro": "Najsłynniejsze danie Peru to lekcja powściągliwości: nieskazitelnie świeża surowa ryba, muśnięta cytrusowo-chilijskim „tygrysim mlekiem”, podana z dodatkami skrobiowymi, które równoważą jej smak od czasów, gdy nadmorskie społeczności dopracowały tę technikę. Przygotuj je z uwagą, a zrozumiesz, dlaczego ten talerz uchodzi za skarb narodowy.",
+    "chef_tip": "Wszystko – rybę, miskę i leche de tigre – schłodź jak najmocniej przed marynowaniem; ciepła ryba w kwasie staje się papkowata i mętna, a lodowato zimna pięknie się ścina i zachowuje czysty smak.",
+    "make_ahead": "Leche de tigre można przygotować nawet dzień wcześniej i przechowywać w zamkniętym słoiku w lodówce; rybę trzeba polać marynatą i podać w ciągu kilku minut od zamarynowania.",
+    "pairing": "Rześkie, lodowato zimne piwo w stylu pilznera albo wytrawne albariño, które przełamie ostrość chili i cytrusów.",
+    "inspired_by": "tradycyjna peruwiańska kuchnia nadmorska",
+    "tags": [
+      "na surowo",
+      "lato",
+      "bezglutenowe"
+    ],
+    "ingredients": [
+      {
+        "group": "Ryba",
+        "items": [
+          {
+            "name": "filet z labraksa",
+            "note": "bez skóry i ości, pokrojony w kostkę 2 cm"
+          },
+          {
+            "name": "czerwona cebula",
+            "note": "cienko pokrojona w półplasterki"
+          },
+          {
+            "name": "drobna sól morska",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "group": "Leche de tigre",
+        "items": [
+          {
+            "name": "świeży sok z limonki",
+            "note": "z około 8 limonek"
+          },
+          {
+            "name": "chili ají limo",
+            "note": "bez szypułki, drobno pokrojone"
+          },
+          {
+            "name": "ząbek czosnku",
+            "note": "przekrojony na pół"
+          },
+          {
+            "name": "łodygi kolendry",
+            "note": "drobno posiekane"
+          },
+          {
+            "name": "sok ze świeżego imbiru",
+            "note": "starty i wyciśnięty"
+          },
+          {
+            "name": "czarny pieprz",
+            "note": "świeżo mielony"
+          }
+        ]
+      },
+      {
+        "group": "Słodkie ziemniaki",
+        "items": [
+          {
+            "name": "bataty",
+            "note": "obrane i pokrojone w grube ćwiartki"
+          },
+          {
+            "name": "drobna sól morska",
+            "note": "do gotowania"
+          }
+        ]
+      },
+      {
+        "group": "Do podania",
+        "items": [
+          {
+            "name": "kukurydza cancha",
+            "note": "prażona peruwiańska kukurydza o dużych ziarnach, ewentualnie prażony popcorn"
+          },
+          {
+            "name": "połówki cytryny lub limonki",
+            "note": "do wyciśnięcia przy stole"
+          },
+          {
+            "name": "liście sałaty",
+            "note": "na przykład rzymskiej, jako podkład"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Ugotuj bataty",
+        "text": "Włóż ćwiartki batatów do rondla i zalej zimną, obficie osoloną wodą. Doprowadź do wrzenia na dużym ogniu i gotuj 12–15 minut, aż będą ledwo miękkie, ale nadal lekko jędrne – powinny zachować kształt. Odcedź i zostaw do ostygnięcia na talerzu, a w tym czasie przygotuj resztę."
+      },
+      {
+        "title": "Przygotuj leche de tigre",
+        "text": "W małej misce połącz sok z limonki, pokrojone ají limo, przekrojony czosnek, posiekane łodygi kolendry i sok z imbiru. Dopraw obfitym młynkiem czarnego pieprzu i wymieszaj. Odstaw na 10 minut, aby ostrość chili i czosnku złagodniała w cytrusowym soku."
+      },
+      {
+        "title": "Zamarynuj rybę",
+        "text": "Osusz kostki labraksa i przełóż do schłodzonej szklanej lub ceramicznej miski – unikaj metalu, który reaguje z kwasem. Lekko posól, a następnie zalej rybę mniej więcej dwiema trzecimi leche de tigre, dbając o to, by każdy kawałek był zanurzony. Przykryj i schłodź w lodówce 10–12 minut; mięso powinno stać się nieprzezroczyste na brzegach, ale pozostać lekko półprzezroczyste w środku."
+      },
+      {
+        "title": "Pokrój i namocz cebulę",
+        "text": "Włóż półplasterki czerwonej cebuli do małej miski z lodowatą wodą na 5 minut, aby odciągnąć surową siarkową ostrość. Dobrze odcedź i wymieszaj ze szczyptą soli."
+      },
+      {
+        "title": "Przygotuj miski",
+        "text": "Wyłóż cztery płytkie miski podkładem z porwanych liści sałaty. Łyżką cedzakową przełóż zamarynowaną rybę do każdej miski, pozwalając, by trochę mlecznej marynaty spłynęło razem z nią."
+      },
+      {
+        "title": "Dodaj dodatki",
+        "text": "Ułóż wachlarzem ostudzone ćwiartki batatów i odsączone krążki czerwonej cebuli wokół ryby. Polej wierzch pozostałym leche de tigre – na dnie każdej miski powinna zebrać się spora kałuża rześkiego, ognistego płynu."
+      },
+      {
+        "title": "Dokończ i podaj",
+        "text": "Posyp każdą miskę kukurydzą cancha (lub popcornem), aby dodać chrupkości. Podawaj od razu, z połówką limonki obok, aby każdy mógł wycisnąć ostatnią porcję kwasowości. Jedz, gdy ryba jest najbardziej jedwabista."
+      }
+    ]
+  },
+  "dorayaki": {
+    "title": "Dorayaki",
+    "subtitle": "Puszyste miodowe naleśniki przełożone słodką pastą z czerwonej fasoli",
+    "cuisine": "japońska",
+    "intro": "Dorayaki to ukochane miodowe placuszki, dla których Doraemon przemierzałby czas – dwa miękkie krążki otulające obłok słodkiej pasty z czerwonej fasoli. Powolne smażenie na małym ogniu daje każdemu placuszkowi charakterystyczną, wypukłą, rumiano-złotą powierzchnię. Miód w cieście nie tylko słodzi, ale też obiecuje delikatność i połysk.",
+    "chef_tip": "Najważniejsza dla idealnych dorayaki jest kontrola ciepła – jeśli patelnia jest zbyt gorąca, placuszki zrumienią się ciemno i zostaną płaskie, zanim pojawią się w nich bąbelki. Utrzymuj ogień tak mały, że wyda się niemal niewłaściwy.",
+    "make_ahead": "Placuszki można przechowywać w szczelnym pojemniku w temperaturze pokojowej do 2 dni; dla najlepszej konsystencji przełóż je dopiero tuż przed podaniem.",
+    "pairing": "Lekka zielona herbata hojicha lub sencha pięknie przełamuje słodycz.",
+    "inspired_by": "tradycyjne japońskie słodycze",
+    "tags": [
+      "przekąska",
+      "popołudniowe",
+      "słodkie"
+    ],
+    "ingredients": [
+      {
+        "group": "Placuszki",
+        "items": [
+          {
+            "name": "mąka pszenna",
+            "note": "przesiana"
+          },
+          {
+            "name": "jajka",
+            "note": "w temperaturze pokojowej"
+          },
+          {
+            "name": "drobny cukier",
+            "note": ""
+          },
+          {
+            "name": "miód",
+            "note": "plus dodatkowy do posmarowania"
+          },
+          {
+            "name": "proszek do pieczenia",
+            "note": ""
+          },
+          {
+            "name": "mleko",
+            "note": "pełnotłuste"
+          },
+          {
+            "name": "olej o neutralnym smaku",
+            "note": "do patelni"
+          }
+        ]
+      },
+      {
+        "group": "Nadzienie",
+        "items": [
+          {
+            "name": "słodka pasta z czerwonej fasoli azuki (koshian)",
+            "note": "gładka, nie tsubuan"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Przygotuj ciasto",
+        "text": "W średniej misce ubijaj jajka z drobnym cukrem, aż zbieleją i lekko zgęstnieją, około 2 minuty. Przesiej mąkę z proszkiem do pieczenia i delikatnie wmieszaj, aż składniki się połączą, następnie dodaj mleko i 1 łyżkę miodu, mieszając do uzyskania gładkiej masy. Ciasto powinno mieć konsystencję rzadkiego ciasta naleśnikowego – luźnego, ale przylegającego do łyżki."
+      },
+      {
+        "title": "Odstaw ciasto",
+        "text": "Przykryj miskę folią spożywczą i odstaw ciasto w temperaturze pokojowej na 30 minut. Dzięki temu mąka w pełni się nawodni, a proszek do pieczenia zacznie działać, co nadaje placuszkom charakterystyczną puszystość."
+      },
+      {
+        "title": "Uformuj pastę",
+        "text": "Podziel pastę z czerwonej fasoli na 8 równych porcji, każda po około 30 g. Zwiń każdą w dłoniach w schludny krążek o średnicy około 7 cm i odłóż na tacę."
+      },
+      {
+        "title": "Usmaż pierwszą stronę",
+        "text": "Rozgrzej nieprzywierającą patelnię na najmniejszym ogniu, jaki się da – powierzchnia powinna być ledwo ciepła dla dłoni trzymanej 5 cm nad nią. Lekko natłuść ją olejem nałożonym na ręcznik papierowy. Na każdy placuszek wlej na patelnię 3 łyżki ciasta, zostawiając odstępy, by mogło się rozlać."
+      },
+      {
+        "title": "Obserwuj bąbelki",
+        "text": "Smaż na małym ogniu 4–5 minut. Na powierzchni pojawi się wiele małych bąbelków, które pękają i zostawiają otwarte kratery – to znak, że wierzch się ściął, a spód jest złoty. Nie przyspieszaj tego etapu; zbyt wysoka temperatura zrumieni powierzchnię, zanim wnętrze się upiecze."
+      },
+      {
+        "title": "Obróć i dokończ",
+        "text": "Podważ każdy placuszek cienką szpatułką i delikatnie odwróć. Smaż drugą stronę 1–2 minuty, aż będzie lekko złota, a następnie przełóż na kratkę. Powtórz z resztą ciasta, w razie potrzeby lekko natłuszczając patelnię między partiami."
+      },
+      {
+        "title": "Złóż dorayaki",
+        "text": "Połóż krążek pasty na płaskiej stronie jednego placuszka i przykryj drugim, płaskimi stronami na zewnątrz. Bardzo lekko posmaruj odsłonięte brzegi miodem dla połysku. Powtórz z pozostałymi placuszkami."
+      }
+    ]
+  },
+  "scallion-pancakes": {
+    "title": "Placki z dymką (cong you bing)",
+    "subtitle": "Kruche, warstwowe chińskie placki z dymką, podane z sosem sojowo-octowym",
+    "cuisine": "chińska",
+    "intro": "Placki z dymką – cong you bing – to kwintesencja chińskiej przekąski ulicznej: kruszące się i chrupiące na zewnątrz, delikatne i papierowe w środku, z każdym kęsem pachnące dymką. Sekretem jest proste ciasto składane z olejem, które bez większego wysiłku tworzy dziesiątki chrupiących warstw.",
+    "chef_tip": "Ciasto parzone (tang mian) żelatynizuje część skrobi, dzięki czemu placki pozostają miękkie nawet po ostygnięciu – nigdy nie pomijaj wrzątku.",
+    "make_ahead": "Surowe krążki można zawinąć w folię spożywczą i przechowywać w lodówce do 2 dni albo zamrozić na miesiąc; smaż prosto z lodówki lub zamrażarki, bez rozmrażania.",
+    "pairing": "Herbata jaśminowa lub rześki, wytrawny cydr podkreślają chrupiący, wytrawny charakter placków i z nimi nie konkurują.",
+    "inspired_by": "północnochińska tradycja jedzenia ulicznego",
+    "tags": [
+      "jedzenie uliczne",
+      "do dzielenia",
+      "chrupiące"
+    ],
+    "ingredients": [
+      {
+        "group": "Ciasto",
+        "items": [
+          {
+            "name": "mąka pszenna",
+            "note": ""
+          },
+          {
+            "name": "wrzątek",
+            "note": "tuż po zagotowaniu"
+          },
+          {
+            "name": "zimna woda",
+            "note": ""
+          },
+          {
+            "name": "drobna sól morska",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "group": "Do składania",
+        "items": [
+          {
+            "name": "olej o neutralnym smaku",
+            "note": "słonecznikowy lub rzepakowy"
+          },
+          {
+            "name": "przyprawa pięciu smaków",
+            "note": ""
+          },
+          {
+            "name": "drobna sól morska",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "group": "Na koniec",
+        "items": [
+          {
+            "name": "dymka",
+            "note": "drobno posiekana, około 6–7 sztuk"
+          },
+          {
+            "name": "olej o neutralnym smaku",
+            "note": "do smażenia"
+          }
+        ]
+      },
+      {
+        "group": "Sos",
+        "items": [
+          {
+            "name": "jasny sos sojowy",
+            "note": ""
+          },
+          {
+            "name": "chiński czarny ocet",
+            "note": ""
+          },
+          {
+            "name": "prażony olej sezamowy",
+            "note": ""
+          },
+          {
+            "name": "płatki chili",
+            "note": "opcjonalnie"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Zagnieć ciasto",
+        "text": "Włóż mąkę i szczyptę soli do żaroodpornej miski. Stopniowo wlewaj wrzątek, mieszając pałeczkami lub łyżką, aż powstaną szorstkie grudki. Dodaj zimną wodę i zagnieć w prostą kulę – będzie lekko lepka."
+      },
+      {
+        "title": "Wyrób i odstaw",
+        "text": "Przełóż na czysty blat i wyrabiaj 3–4 minuty, aż ciasto będzie gładkie i elastyczne. Przykryj odwróconą miską lub folią spożywczą i odstaw w temperaturze pokojowej na 30 minut. Ten odpoczynek jest niezbędny – rozluźnia gluten, dzięki czemu ciasto można rozwałkować cieniutko jak papier, nie rwąc go."
+      },
+      {
+        "title": "Przygotuj olej z przyprawami",
+        "text": "Gdy ciasto odpoczywa, rozgrzej 3 łyżki oleju o neutralnym smaku na małej patelni, aż zacznie lekko drżeć, a następnie wlej go na przyprawę pięciu smaków i szczyptę soli w żaroodpornej misce. Wymieszaj – ten aromatyczny olej posłuży do składania ciasta."
+      },
+      {
+        "title": "Uformuj i złóż",
+        "text": "Podziel ciasto na 4 równe kule. Każdą rozwałkuj na bardzo cienki prostokąt o wymiarach około 30 × 15 cm. Posmaruj powierzchnię olejem z przyprawami, posyp jedną czwartą posiekanej dymki, a następnie ciasno zwiń w rulon. Zwiń rulon w ślimaka, owijając go wokół dłoni, schowaj koniec pod spód i delikatnie spłaszcz w krążek o średnicy około 15 cm."
+      },
+      {
+        "title": "Schłodź krążki",
+        "text": "Przykryj uformowane krążki i schłodź w lodówce przez 10 minut, aby stwardniały – dzięki temu o wiele łatwiej będzie je ponownie rozwałkować bez rozdzielania warstw."
+      },
+      {
+        "title": "Rozwałkuj",
+        "text": "Na lekko oprószonym mąką blacie delikatnie rozwałkuj każdy krążek na cienki placek o średnicy około 20 cm. Postępuj ostrożnie – warstwy mają pozostać nienaruszone, ale nie zgniecione."
+      },
+      {
+        "title": "Usmaż",
+        "text": "Rozgrzej 2 łyżki oleju o neutralnym smaku na nieprzywierającej lub żeliwnej patelni na średnio mocnym ogniu. Smaż jeden placek po 2–3 minuty z każdej strony, aż będzie złotobrązowy i wyrośnięty, delikatnie dociskając szpatułką, aby warstwy się rozdzieliły. W razie potrzeby dolewaj olej między partiami."
+      },
+      {
+        "title": "Podaj",
+        "text": "Pokrój każdy placek na trójkąty jak pizzę i podawaj od razu, gorące i chrupiące, z sosem sojowo-octowym zmieszanym przy stole."
+      }
+    ]
+  },
+  "bibimbap": {
+    "title": "Dolsot bibimbap",
+    "subtitle": "Skwierczący ryż w kamiennej misce z przyprawionymi warzywami, gochujang i jajkiem sadzonym o chrupiących brzegach",
+    "cuisine": "koreańska",
+    "intro": "Dolsot bibimbap to danie, które usprawiedliwia zakup kamiennej miski: ryż dociśnięty do rozgrzanego granitu, aż spód zamieni się w chrupiącą skorupkę, ukoronowany barwnymi jak klejnoty warzywami i lśniącym żółtkiem. Skwierczenie, które pojawia się po wlaniu bulionu, nie jest przypadkowe – to cała istota dania. Ugotuj je raz, a zrozumiesz, dlaczego Koreańczycy traktują je zarówno jako codzienny posiłek, jak i świętowanie równowagi smaków.",
+    "chef_tip": "Sekret idealnej chrupiącej skorupki to cierpliwość: oprzyj się pokusie mieszania ryżu, gdy się przypieka – nasłuchuj, aż skwierczenie zmieni się z parowego syku w bardziej metaliczny trzask, a będziesz wiedzieć, że skorupka się utworzyła.",
+    "make_ahead": "Przyprawione warzywa można przygotować nawet dzień wcześniej i przechowywać w lodówce w osobnych pojemnikach; przed złożeniem krótko je podgrzej.",
+    "pairing": "Zimne koreańskie wino ryżowe (makgeolli) albo lekko schłodzona herbata jęczmienna pięknie przełamuje bogactwo dania.",
+    "inspired_by": "tradycyjna koreańska kuchnia domowa",
+    "tags": [
+      "pocieszające",
+      "jedna miska",
+      "do dzielenia"
+    ],
+    "ingredients": [
+      {
+        "group": "Ryż",
+        "items": [
+          {
+            "name": "ryż krótkoziarnisty",
+            "note": "płukany, aż woda będzie przejrzysta"
+          },
+          {
+            "name": "zimna woda",
+            "note": ""
+          },
+          {
+            "name": "drobna sól morska",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "group": "Przyprawione warzywa",
+        "items": [
+          {
+            "name": "szpinak",
+            "note": "oczyszczony, pokrojony na kawałki po 5 cm"
+          },
+          {
+            "name": "grzyby shiitake",
+            "note": "pokrojone w plasterki"
+          },
+          {
+            "name": "marchewka",
+            "note": "obrana, pokrojona w cienkie słupki"
+          },
+          {
+            "name": "cukinia",
+            "note": "pokrojona w cienkie słupki"
+          },
+          {
+            "name": "kiełki fasoli mung",
+            "note": ""
+          },
+          {
+            "name": "cebula dymka",
+            "note": "cienko pokrojona, do posypania"
+          },
+          {
+            "name": "prażony sezam",
+            "note": ""
+          },
+          {
+            "name": "jasny sos sojowy",
+            "note": "do przyprawienia warzyw"
+          },
+          {
+            "name": "prażony olej sezamowy",
+            "note": ""
+          },
+          {
+            "name": "drobna sól morska",
+            "note": "do smaku"
+          }
+        ]
+      },
+      {
+        "group": "Sos gochujang",
+        "items": [
+          {
+            "name": "gochujang",
+            "note": "koreańska czerwona pasta chili"
+          },
+          {
+            "name": "jasny sos sojowy",
+            "note": ""
+          },
+          {
+            "name": "ocet ryżowy",
+            "note": ""
+          },
+          {
+            "name": "miód lub syrop ryżowy",
+            "note": ""
+          },
+          {
+            "name": "prażony olej sezamowy",
+            "note": ""
+          },
+          {
+            "name": "posiekany czosnek",
+            "note": "około 3 ząbków"
+          }
+        ]
+      },
+      {
+        "group": "Na koniec",
+        "items": [
+          {
+            "name": "jajka",
+            "note": ""
+          },
+          {
+            "name": "olej o neutralnym smaku",
+            "note": "do smażenia jajek"
+          },
+          {
+            "name": "prażony olej sezamowy",
+            "note": "na koniec"
+          },
+          {
+            "name": "bulion warzywny",
+            "note": "ciepły, do rozluźnienia ryżu"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Namocz i ugotuj ryż",
+        "text": "Płucz ryż pod zimną wodą, aż woda będzie niemal przejrzysta, a następnie odcedź. Włóż do garnka z szczelną pokrywką, zalej 480 ml zimnej wody, dodaj 1 łyżeczkę soli, doprowadź do wrzenia na dużym ogniu, następnie zmniejsz ogień do najmniejszego, przykryj i gotuj na parze 14 minut. Zdejmij z ognia i zostaw pod przykryciem na kolejne 10 minut, aby ziarna się ułożyły i stwardniały."
+      },
+      {
+        "title": "Przygotuj kamienne miski",
+        "text": "Jeśli używasz misek dolsot (kamiennych), postaw je na średnio małym ogniu i rozgrzewaj 3 minuty – powinny być gorące w dotyku, ale nie dymić. Cienko natłuść wnętrza olejem o neutralnym smaku, aby ryż się nie przykleił, a skorupka powstała równomiernie."
+      },
+      {
+        "title": "Sparz kiełki fasoli",
+        "text": "Zagotuj w średnim garnku wodę. Sparz kiełki fasoli przez 30 sekund, od razu odcedź i odciśnij nadmiar wody w czystej ściereczce. Wymieszaj ze szczyptą soli, 1 łyżeczką sosu sojowego i ½ łyżeczki oleju sezamowego; odstaw na bok."
+      },
+      {
+        "title": "Przypraw szpinak",
+        "text": "W tej samej wrzącej wodzie sparz szpinak przez 45 sekund, przełóż do lodowatej wody, by zachował kolor, a następnie odciśnij. Wymieszaj ze szczyptą soli, ½ łyżeczki sosu sojowego, ½ łyżeczki oleju sezamowego i połową prażonego sezamu; odstaw na bok."
+      },
+      {
+        "title": "Podsmaż grzyby i warzywa",
+        "text": "Rozgrzej 1 łyżeczkę oleju sezamowego na patelni na średnio mocnym ogniu. Smaż plasterki shiitake 3–4 minuty, aż brzegi się skarmelizują, następnie dopraw szczyptą soli i odstaw. Na tej samej patelni smaż słupki marchewki przez 2 minuty, dodaj słupki cukinii i smaż jeszcze minutę – mają pozostać lekko twarde. Każdą partię dopraw osobno odrobiną sosu sojowego i oleju sezamowego i odstaw."
+      },
+      {
+        "title": "Wymieszaj sos gochujang",
+        "text": "W małej misce wymieszaj trzepaczką gochujang, sos sojowy, ocet ryżowy, miód, olej sezamowy i posiekany czosnek, aż sos będzie zupełnie gładki i lśniący. Spróbuj – powinien być jednocześnie słodki, ostry, wytrawny i lekko kwaśny; w razie potrzeby skoryguj kilkoma kroplami octu lub miodu."
+      },
+      {
+        "title": "Usmaż jajka",
+        "text": "Rozgrzej ½ łyżeczki oleju o neutralnym smaku na małej nieprzywierającej patelni na średnim ogniu. Smaż każde jajko jako sadzone, aż białko ledwo się zetnie, a brzegi będą chrupiące i złote, około 2–3 minut. Żółtka powinny pozostać płynne i złociste."
+      },
+      {
+        "title": "Złóż miski dolsot",
+        "text": "Nałóż gorący ryż równomiernie do czterech natłuszczonych kamiennych misek, delikatnie dociskając go do ścianek i dna. Ułóż przyprawione warzywa w schludnych, kolorowych sekcjach na ryżu, zostawiając środek wolny. Na środku każdej miski połóż jajko sadzone."
+      },
+      {
+        "title": "Przypiecz i podaj",
+        "text": "Postaw złożone miski z powrotem na średnio mocnym ogniu i podgrzewaj 3–4 minuty, aż usłyszysz energiczne skwierczenie i dostrzeżesz złotą skorupkę tworzącą się przy brzegach. Skrop brzeg każdej miski 1 łyżeczką oleju sezamowego, polej sosem gochujang, posyp pozostałym sezamem i cienko pokrojoną dymką i podawaj od razu, z ciepłym bulionem warzywnym do rozluźnienia przypieczonego ryżu."
+      }
+    ]
+  },
+  "pasteis-de-nata": {
+    "title": "Pastéis de nata",
+    "subtitle": "Kruche portugalskie babeczki z kremem budyniowym i skarmelizowanym, przypieczonym wierzchem",
+    "cuisine": "portugalska",
+    "intro": "Pastéis de nata to największy eksport Portugalii – małe babeczki z płynnym kremem w kruchym jak szkło cieście, z wierzchem przypieczonym na czarnobrązowo w niezwykle gorącym piekarniku. Narodziły się w lizbońskich klasztorach, gdzie zakonnice używały białek do krochmalenia habitów, a nadmiar żółtek wykorzystywały na krem, i do dziś są żywym łącznikiem między klasztornymi kuchniami a cukierniami na każdym rogu. Przygotowanie ich w domu to ambitne, ale satysfakcjonujące wyzwanie, zwłaszcza gdy najcięższą pracę wykona gotowe ciasto francuskie.",
+    "chef_tip": "Piekarnik musi być piekielnie gorący – jeśli nie osiąga 280°C, ciasto nie wyrośnie jak trzeba, a wierzch kremu nie nabierze charakterystycznych przypieczonych plamek, które definiują prawdziwe pastel de nata.",
+    "make_ahead": "Krem można przygotować nawet 2 dni wcześniej i przechowywać w lodówce; babeczki najlepiej uformować i upiec na świeżo, choć dobrze zachowują się przez dzień w szczelnym pojemniku.",
+    "pairing": "Bica (espresso) albo słodkie portugalskie wino madera to klasyczne lizbońskie połączenie.",
+    "inspired_by": "lizbońskie kuchnie klasztorne i tradycja pastelarii",
+    "tags": [
+      "wypieki",
+      "popołudniowe",
+      "wyśmienite"
+    ],
+    "ingredients": [
+      {
+        "group": "Ciasto",
+        "items": [
+          {
+            "name": "ciasto francuskie na maśle",
+            "note": "schłodzone, gotowe lub domowe"
+          },
+          {
+            "name": "mąka pszenna",
+            "note": "do podsypywania"
+          }
+        ]
+      },
+      {
+        "group": "Krem",
+        "items": [
+          {
+            "name": "mleko pełne",
+            "note": ""
+          },
+          {
+            "name": "cukier",
+            "note": ""
+          },
+          {
+            "name": "mąka pszenna",
+            "note": ""
+          },
+          {
+            "name": "laski cynamonu",
+            "note": ""
+          },
+          {
+            "name": "laska wanilii",
+            "note": "przekrojona i wyskrobana"
+          },
+          {
+            "name": "żółtka",
+            "note": ""
+          },
+          {
+            "name": "całe jajka",
+            "note": ""
+          },
+          {
+            "name": "ekstrakt waniliowy",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Zaparz mleko",
+        "text": "W rondlu połącz mleko, laski cynamonu i przekrojoną laskę wanilii (z ziarenkami). Podgrzewaj na średnim ogniu, aż zacznie parować, ale nie wrzeć, około 5 minut. Zdejmij z ognia, przykryj i zostaw na 20 minut, aby cynamon i wanilia oddały aromat."
+      },
+      {
+        "title": "Przygotuj zawiesinę z mąki",
+        "text": "Gdy mleko się zaparza, w małej misce wymieszaj trzepaczką 40 g mąki pszennej ze 100 ml zaparzonego mleka, aż zawiesina będzie zupełnie gładka, bez grudek. Odstaw na bok."
+      },
+      {
+        "title": "Ugotuj bazę kremu",
+        "text": "Wyjmij laski cynamonu i wanilii z pozostałego mleka. Ponownie zagotuj mleko na średnim ogniu. W osobnej misce ubij trzepaczką cukier, żółtka i całe jajka, aż zbledną. Powoli wlej około jednej trzeciej gorącego mleka do masy jajecznej, cały czas ubijając, aby ją rozprowadzić. Przelej wszystko z powrotem do rondla razem z zawiesiną z mąki, nieustannie mieszając trzepaczką."
+      },
+      {
+        "title": "Zagęść krem",
+        "text": "Gotuj na średnio małym ogniu, ciągle mieszając drewnianą łyżką lub żaroodporną szpatułką, aż krem zgęstnieje na tyle, że będzie oblepiał grzbiet łyżki, a linia narysowana w nim zachowa kształt, około 6–8 minut. Będzie przypominał gęstą owsiankę. Nie dopuść do wrzenia. Zdejmij z ognia, wmieszaj ekstrakt waniliowy i przecedź przez drobne sito do czystej miski. Połóż folię spożywczą bezpośrednio na powierzchni, aby nie utworzył się kożuch, i schładzaj w lodówce co najmniej 45 minut."
+      },
+      {
+        "title": "Uformuj babeczki",
+        "text": "Nagrzej piekarnik do 280°C / 260°C z termoobiegiem. Na lekko oprószonym mąką blacie rozwałkuj ciasto francuskie na cienki prostokąt. Zaczynając od jednego z dłuższych brzegów, ciasno zwiń ciasto w rulon. Pokrój rulon na krążki grubości 2 cm i wciśnij każdy w małą, karbowaną foremkę do tartaletek (o średnicy około 7 cm), dociskając ciasto do ścianek i dna na równą grubość około 2 mm. Ciasto powinno wyglądać na lekko rozciągnięte i cienkie – tak ma być."
+      },
+      {
+        "title": "Napełnij babeczki",
+        "text": "Przelej schłodzony krem do dzbanka, aby łatwiej było go nalewać. Napełnij każdą foremkę prawie po brzegi – krem podczas pieczenia wyrośnie, więc taka hojna porcja jest niezbędna. Z tej ilości powinno wyjść około 20 babeczek."
+      },
+      {
+        "title": "Piecz do przypieczenia",
+        "text": "Ułóż babeczki na blasze i piecz na środkowej półce 12–15 minut. Ciasto powinno wyrosnąć i się zarumienić, a wierzch kremu pokryć się efektownymi ciemnobrązowo-czarnymi pęcherzami – to znak rozpoznawczy. Obserwuj je uważnie przez ostatnie 3 minuty; przechodzą od idealnych do spalonych bardzo szybko."
+      },
+      {
+        "title": "Odstaw i podaj",
+        "text": "Wyjmij babeczki z piekarnika i zostaw do ostygnięcia w foremkach na 8–10 minut. Krem się ułoży, a ciasto lekko stwardnieje. Aby je wyjąć, delikatnie stuknij spodem każdej babeczki o foremkę. Podawaj ciepłe, w razie ochoty lekko posypane cynamonem i cukrem."
+      }
+    ]
+  }
+}
