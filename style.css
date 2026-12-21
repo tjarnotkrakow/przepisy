@@ -105,12 +105,22 @@ h2{
   padding:0 var(--side);
   background:transparent;
   border-bottom:1px solid transparent;
-  transition:background .3s var(--ease),border-color .3s var(--ease),backdrop-filter .3s var(--ease);
+  transition:background .3s var(--ease),border-color .3s var(--ease);
+}
+/* The frosted blur sits on a pseudo-element: iOS Safari does not paint an absolutely positioned child
+   (the phone menu) of a backdrop-filtered element until the page is scrolled. */
+.site-header::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  -webkit-backdrop-filter:var(--hdr-blur,none);
+  backdrop-filter:var(--hdr-blur,none);
 }
 .site-header.scrolled{
+  --hdr-blur:blur(12px) saturate(1.1);
   background:rgba(245,239,228,.86);
-  -webkit-backdrop-filter:blur(12px) saturate(1.1);
-  backdrop-filter:blur(12px) saturate(1.1);
   border-bottom-color:var(--line);
 }
 .brand{
@@ -611,7 +621,7 @@ h2{
   }
   .site-header.nav-open .main-nav{display:flex}
   .main-nav a{padding:12px 0;font-size:16px}
-  .site-header{background:rgba(245,239,228,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+  .site-header{--hdr-blur:blur(12px);background:rgba(245,239,228,.9)}
   .grid{grid-template-columns:repeat(2,1fr)}
   .featured{grid-template-columns:1fr;gap:40px;padding:80px var(--side)}
   .intro-strip{grid-template-columns:1fr;gap:28px;padding:48px var(--side)}
@@ -866,8 +876,15 @@ h2{
   .filters select{flex:1 1 calc(50% - 6px);min-width:0}
 }
 /* home header over the hero photo: a dark frosted bar so the nav stays legible over bright parts of the photo */
-body.home .site-header:not(.scrolled){background:rgba(20,17,13,.55);-webkit-backdrop-filter:blur(12px) saturate(1.2);backdrop-filter:blur(12px) saturate(1.2);border-bottom-color:rgba(245,239,228,.12)}
-body.home .site-header:not(.scrolled) .main-nav a{text-shadow:0 1px 8px rgba(0,0,0,.45)}
+body.home .site-header:not(.scrolled){--hdr-blur:blur(12px) saturate(1.2);background:rgba(20,17,13,.55);border-bottom-color:rgba(245,239,228,.12)}
+/* light logo and buttons on that dark bar at every width (the phone menu itself keeps its light panel) */
+body.home .site-header:not(.scrolled) .brand,
+body.home .site-header:not(.scrolled) .menu-toggle,
+body.home .site-header:not(.scrolled) .search-toggle{color:var(--paper)}
+body.home .site-header:not(.scrolled) .brand small{color:rgba(245,239,228,.65)}
+body.home .site-header:not(.scrolled) .menu-toggle,
+body.home .site-header:not(.scrolled) .search-toggle{border-color:rgba(245,239,228,.35)}
+@media (min-width:901px){ body.home .site-header:not(.scrolled) .main-nav a{text-shadow:0 1px 8px rgba(0,0,0,.45)} }
 #recipes{scroll-margin-top:calc(var(--header-h) + 8px)}
 .featured-actions{display:flex;flex-wrap:wrap;align-items:center;gap:22px}
 .featured-reroll{background:none;border:0;padding:6px 0;font:inherit;font-size:14px;letter-spacing:.04em;color:rgba(245,239,228,.78);cursor:pointer;border-bottom:1px solid rgba(245,239,228,.3);transition:color .25s,border-color .25s}
