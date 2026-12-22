@@ -1,0 +1,72 @@
+{
+ "slug": "fattoush",
+ "category": "Starter",
+ "country": "Lebanon",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 10, "rest": 0},
+ "serves": 6,
+ "kcal_est": 310,
+ "en": {
+  "title": "Fattoush",
+  "subtitle": "Crunchy salad with fried pitta, sumac and pomegranate molasses",
+  "cuisine": "Lebanese",
+  "tags": ["salad", "vegan", "summer", "vegetables"],
+  "intro": "Fattoush began as a way to use up stale flatbread, and the bread is still the best part: fried until crisp, it soaks up a little of the sour dressing and stays crunchy in the middle. Sumac, lemon and pomegranate molasses make it sharp and slightly fruity. In summer it goes with anything from the grill.",
+  "chef_tip": "To use less oil, toss the pitta with 2 tablespoons of oil and bake it for 8–10 minutes at 180°C fan. Purslane can be hard to find; lamb's lettuce is a good replacement.",
+  "make_ahead": "The dressing keeps for 3 days in the fridge and the fried pitta for 2 days in an airtight tin. Once dressed, the salad has to be eaten straight away.",
+  "pairing": "Mint lemonade, ayran or a dry rosé.",
+  "inspired_by": "the Lebanese mezze table"
+ },
+ "pl": {
+  "title": "Fattoush",
+  "subtitle": "Chrupiąca sałatka ze smażoną pitą, sumakiem i melasą z granatów",
+  "cuisine": "libańska",
+  "tags": ["sałatka", "wegańskie", "lato", "warzywa"],
+  "intro": "Fattoush wymyślono po to, żeby zużyć czerstwy chleb, i to on jest tu najlepszy: usmażona na chrupko pita nasiąka kwaśnym sosem, a w środku dalej chrupie. Sumak, cytryna i melasa z granatów sprawiają, że sałatka jest kwaśna i lekko owocowa. Latem pasuje do wszystkiego z grilla.",
+  "chef_tip": "Jeśli wolisz mniej tłuszczu, wymieszaj pitę z 2 łyżkami oleju i piecz 8–10 minut w 180°C z termoobiegiem. Portulakę trudno u nas kupić, ale roszponka dobrze ją zastąpi.",
+  "make_ahead": "Sos postoi 3 dni w lodówce, a usmażona pita 2 dni w szczelnej puszce. Sałatkę wymieszaną z sosem trzeba zjeść od razu.",
+  "pairing": "Lemoniada z miętą, ajran albo wytrawne różowe wino.",
+  "inspired_by": "libański stół meze"
+ },
+ "ingredients": [
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [2, "", "pitta breads", "torn into 3 cm pieces", "chlebki pita", "porwane na kawałki 3 cm"],
+   [4, "tbsp", "neutral oil", "rapeseed or sunflower, for shallow-frying", "olej o neutralnym smaku", "rzepakowy albo słonecznikowy, do smażenia"],
+   [250, "g", "romaine lettuce", "", "sałata rzymska", ""],
+   [50, "g", "purslane", "or lamb's lettuce", "portulaka", "albo roszponka"],
+   [300, "g", "tomatoes", "ripe, cut into chunks", "pomidory", "dojrzałe, pokrojone w cząstki"],
+   [2, "", "small cucumbers", "about 150 g each", "ogórki gruntowe", "po ok. 150 g"],
+   [100, "g", "radishes", "thinly sliced", "rzodkiewki", "cienko pokrojone"],
+   [3, "", "spring onions", "sliced", "dymki", "pokrojone"],
+   [15, "g", "fresh mint", "leaves only", "świeża mięta", "same listki"],
+   [20, "g", "flat-leaf parsley", "leaves only", "natka pietruszki", "same listki"]
+  ]},
+  {"en": "For the dressing", "pl": "Sos", "items": [
+   [80, "ml", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [60, "ml", "lemon juice", "from about 2 lemons", "sok z cytryny", "z ok. 2 cytryn"],
+   [1.5, "tbsp", "sumac", "", "sumak", ""],
+   [1, "tbsp", "pomegranate molasses", "", "melasa z granatów", ""],
+   [1, "", "garlic clove", "finely grated", "ząbek czosnku", "drobno starty"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the dressing", "Put the olive oil, lemon juice, 1 tablespoon of the sumac, the pomegranate molasses, garlic, salt and pepper in a jar. Close it and shake until the dressing is cloudy and slightly thick. It should taste sharp."],
+   "pl": ["Zrób sos", "Oliwę, sok z cytryny, 1 łyżkę sumaku, melasę z granatów, czosnek, sól i pieprz włóż do słoika. Zakręć i potrząsaj, aż sos zmętnieje i lekko zgęstnieje. Powinien być wyraźnie kwaśny."]},
+  {"timer": 8,
+   "en": ["Fry the pitta", "Heat the neutral oil in a wide pan over medium-high heat. Fry the pitta in 3–4 batches for about 1 minute each, turning, until golden and crisp. Drain on kitchen paper and salt very lightly."],
+   "pl": ["Usmaż pitę", "Rozgrzej olej na szerokiej patelni na średnio dużym ogniu. Smaż pitę w 3–4 partiach, po około 1 minucie, obracając, aż będzie złota i chrupiąca. Odsącz na ręczniku papierowym i bardzo lekko posól."]},
+  {"timer": null,
+   "en": ["Prepare the vegetables", "Wash and dry the lettuce and purslane thoroughly, because water thins the dressing. Cut the lettuce into 2 cm strips. Halve the cucumbers lengthwise, slice them thickly and put everything in a very large bowl with the tomatoes, radishes and spring onions."],
+   "pl": ["Przygotuj warzywa", "Sałatę i portulakę umyj i bardzo dokładnie osusz, bo woda rozrzedzi sos. Sałatę pokrój w paski szerokości 2 cm. Ogórki przekrój wzdłuż i pokrój w grube półplasterki. Przełóż wszystko do bardzo dużej miski, dodaj pomidory, rzodkiewki i dymkę."]},
+  {"timer": null,
+   "en": ["Dress the salad", "Roughly tear the mint and parsley over the vegetables. Pour on three-quarters of the dressing and mix with your hands, lifting from the bottom. Taste and add the rest if the leaves look dry."],
+   "pl": ["Wymieszaj sałatkę", "Porwij na warzywa miętę i natkę. Wlej trzy czwarte sosu i wymieszaj rękami, podnosząc składniki od dna. Spróbuj i dolej resztę, jeśli liście wydają się suche."]},
+  {"timer": null,
+   "en": ["Add the pitta and serve", "Add the fried pitta, toss once more and sprinkle with the remaining half tablespoon of sumac. Serve at once, while the bread is still crunchy."],
+   "pl": ["Dodaj pitę i podaj", "Dorzuć smażoną pitę, jeszcze raz wymieszaj i posyp pozostałą połową łyżki sumaku. Podawaj od razu, póki chleb chrupie."]}
+ ]
+}

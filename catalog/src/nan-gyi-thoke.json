@@ -1,0 +1,78 @@
+{
+ "slug": "nan-gyi-thoke",
+ "category": "Main",
+ "country": "Myanmar",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 55, "rest": 0},
+ "serves": 4,
+ "kcal_est": 820,
+ "en": {
+  "title": "Nan Gyi Thoke",
+  "subtitle": "Thick rice noodles tossed by hand with chicken curry, chickpea flour and lime",
+  "cuisine": "Burmese",
+  "tags": ["noodles", "chicken", "family dinner", "street food"],
+  "intro": "Mandalay's best-known noodle dish is a salad only by the Burmese definition, where 'thoke' means mixed by hand. Fat round rice noodles are rubbed with paprika oil and toasted chickpea flour, which swells in the curry juices and clings to every strand. It is eaten just warm, usually for breakfast or a late lunch, with a small bowl of clear broth on the side.",
+  "chef_tip": "The right noodles look like white spaghetti, only two or three times as thick; Asian shops sell them as bún bò Huế or lai fun. Fresh wheat udon is the easiest swap: the dish loses little by it.",
+  "make_ahead": "Cook the chicken a day ahead and reheat it; the oil on top will be even redder. Toasted chickpea flour keeps for a month in a jar. Toss the noodles at the last minute.",
+  "pairing": "Light clear chicken broth in a cup, and hot green tea.",
+  "inspired_by": "noodle shops in Mandalay"
+ },
+ "pl": {
+  "title": "Nan gyi thoke",
+  "subtitle": "Gruby makaron ryżowy mieszany ręką z curry z kurczaka, mąką z ciecierzycy i limonką",
+  "cuisine": "birmańska",
+  "tags": ["kluski i nudle", "kurczak", "rodzinny obiad", "street food"],
+  "intro": "Sałatka to tylko z nazwy: birmańskie „thoke” znaczy tyle, co wymieszane ręką. Gruby, okrągły makaron miesza się z olejem zabarwionym papryką i prażoną mąką z ciecierzycy, która pęcznieje w sosie z curry i oblepia każdą nitkę. W Mandalaju je się to danie ledwie ciepłe, na śniadanie albo późny obiad, i popija czystym bulionem z małej miseczki.",
+  "chef_tip": "Szukaj białego makaronu ryżowego, który wygląda jak dwa, trzy razy grubsze spaghetti. W sklepach azjatyckich leży zwykle pod nazwą bún bò Huế albo lai fun. Najprościej zastąpić go świeżym pszennym udonem, danie niewiele na tym straci.",
+  "make_ahead": "Kurczaka możesz ugotować dzień wcześniej i odgrzać, olej na wierzchu będzie wtedy jeszcze bardziej czerwony. Prażona mąka z ciecierzycy postoi w słoiku miesiąc. Makaron mieszaj tuż przed podaniem.",
+  "pairing": "Filiżanka lekkiego, czystego bulionu z kurczaka i gorąca zielona herbata.",
+  "inspired_by": "bary z makaronem w Mandalaj"
+ },
+ "ingredients": [
+  {"en": "Chicken curry", "pl": "Curry z kurczaka", "items": [
+   [600, "g", "boneless chicken thighs", "cut into 2 cm pieces", "filety z udek kurczaka", "pokrojone na kawałki 2 cm"],
+   [3, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [0.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [6, "tbsp", "groundnut oil", "or another neutral oil", "olej arachidowy", "albo inny o neutralnym smaku"],
+   [2, "", "onions", "about 150 g each, finely chopped", "cebule", "po ok. 150 g, drobno posiekane"],
+   [4, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [20, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [1, "tbsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [1, "tsp", "chilli flakes", "", "płatki chili", ""],
+   [250, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "Noodles and toppings", "pl": "Makaron i dodatki", "items": [
+   [360, "g", "thick round rice noodles", "dry weight; or 800 g fresh udon", "gruby okrągły makaron ryżowy", "waga suchego; albo 800 g świeżego makaronu udon"],
+   [60, "g", "gram flour", "", "mąka z ciecierzycy", ""],
+   [4, "", "eggs", "", "jajka", ""],
+   [1, "", "red onion", "about 100 g, very thinly sliced", "czerwona cebula", "ok. 100 g, w bardzo cienkich plasterkach"],
+   [20, "g", "fresh coriander", "roughly chopped", "świeża kolendra", "grubo posiekana"],
+   [2, "", "limes", "1 juiced, 1 cut into wedges", "limonki", "z 1 wyciśnięty sok, 1 w cząstkach"],
+   [30, "g", "fried shallots", "", "prażona szalotka", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Marinate the chicken", "Mix the chicken with 2 tablespoons of the fish sauce and the turmeric and leave it while you chop the vegetables. Put the sliced red onion in cold water, which takes away its harsh edge."],
+   "pl": ["Zamarynuj kurczaka", "Wymieszaj mięso z 2 łyżkami sosu rybnego i kurkumą i zostaw na czas krojenia warzyw. Plasterki czerwonej cebuli zalej zimną wodą, żeby złagodniały."]},
+  {"timer": 12,
+   "en": ["Fry the onions", "Heat the groundnut oil in a wide pan and cook the chopped onions over medium heat for about 10 minutes, until soft and golden. Add the garlic and ginger, stir for 1 minute, then add the paprika and chilli flakes and take the pan off the heat for a moment, as paprika burns easily."],
+   "pl": ["Usmaż cebulę", "Rozgrzej olej arachidowy na szerokiej patelni i smaż posiekaną cebulę na średnim ogniu około 10 minut, aż będzie miękka i złota. Dodaj czosnek i imbir, mieszaj 1 minutę, potem wsyp słodką paprykę i płatki chili. Na chwilę zdejmij patelnię z ognia, bo papryka łatwo się przypala."]},
+  {"timer": 25,
+   "en": ["Simmer the curry", "Add the chicken and turn it in the oil for 3 minutes. Pour in the 250 ml water, bring to a simmer and cook uncovered for 20–25 minutes. It is ready when the meat is tender and a red layer of oil stands on a short, thick sauce. That oil will dress the noodles, so do not skim it."],
+   "pl": ["Ugotuj curry", "Dodaj mięso i obsmaż je 3 minuty, mieszając. Wlej 250 ml wody, zagotuj i duś bez przykrycia 20–25 minut. Curry jest gotowe, gdy kurczak zmięknie, a nad gęstym sosem zbierze się warstwa czerwonego oleju. Nie zbieraj go, bo to nim doprawia się makaron."]},
+  {"timer": 6,
+   "en": ["Toast the chickpea flour", "Stir the gram flour in a dry pan over medium heat for 5–6 minutes, until it is a shade darker and smells nutty rather than raw. Tip it straight into a bowl."],
+   "pl": ["Upraż mąkę", "Mąkę z ciecierzycy praż na suchej patelni na średnim ogniu 5–6 minut, cały czas mieszając. Ma lekko ściemnieć i pachnieć orzechami, a nie surowym grochem. Od razu przesyp ją do miski."]},
+  {"timer": 9,
+   "en": ["Boil the eggs and noodles", "Boil the eggs for 9 minutes, cool, peel and slice them. Cook the rice noodles in plenty of water until tender but springy, 10–14 minutes for most dried ones (check the packet). Rinse briefly in warm water and drain well."],
+   "pl": ["Ugotuj jajka i makaron", "Jajka gotuj 9 minut, ostudź, obierz i pokrój w plasterki. Makaron ryżowy ugotuj w dużej ilości wody, żeby był miękki, ale sprężysty; suchy potrzebuje zwykle 10–14 minut (sprawdź na opakowaniu). Krótko przepłucz ciepłą wodą i dobrze odsącz."]},
+  {"timer": null,
+   "en": ["Toss by hand", "Put the warm noodles in a very large bowl with the curry, its oil, 45 g of the toasted flour, the lime juice and the last tablespoon of fish sauce. Mix with clean hands, lifting and rubbing, until every noodle is orange and lightly coated. Add a spoonful of hot water if it feels dry."],
+   "pl": ["Wymieszaj ręką", "Przełóż ciepły makaron do bardzo dużej miski. Dodaj curry razem z olejem, 45 g prażonej mąki, sok z limonki i ostatnią łyżkę sosu rybnego. Mieszaj czystymi rękami, unosząc makaron i wcierając w niego sos, aż będzie cały pomarańczowy. Jeśli jest za suchy, dolej łyżkę gorącej wody."]},
+  {"timer": null,
+   "en": ["Top and serve", "Divide between four plates and add the eggs, the drained red onion, the coriander and the fried shallots. Dust with the rest of the chickpea flour and serve warm, not hot, with the lime wedges."],
+   "pl": ["Dodaj resztę i podaj", "Rozłóż makaron na cztery talerze. Na wierzch daj jajka, odsączoną czerwoną cebulę, kolendrę i prażoną szalotkę, oprósz resztą mąki z ciecierzycy. Podaj ciepłe, ale nie gorące, z cząstkami limonki."]}
+ ]
+}

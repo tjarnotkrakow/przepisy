@@ -1,0 +1,82 @@
+{
+ "slug": "harira",
+ "category": "Soup",
+ "country": "Morocco",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 80, "rest": 0},
+ "serves": 6,
+ "kcal_est": 360,
+ "en": {
+  "title": "Harira",
+  "subtitle": "Moroccan soup of lamb, lentils and chickpeas with tomato and fine noodles",
+  "cuisine": "Moroccan",
+  "tags": ["ramadan", "lamb", "lentils", "beans"],
+  "intro": "During Ramadan this is the soup many Moroccan families break their fast with, usually with dates on the side. Lentils and chickpeas make it filling, tomatoes and lemon keep it fresh, and a little flour and water gives it the smooth, thick body that sets harira apart from other lentil soups.",
+  "chef_tip": "Cut the lamb small, no bigger than 1.5 cm. It cooks through in under an hour and every spoonful gets some meat. Beef shin works too, but needs about 30 minutes longer.",
+  "make_ahead": "Harira keeps for 3 days in the fridge and tastes better the next day. The noodles go on drinking up the broth, so add water when you reheat it, and the fresh herbs at the end.",
+  "pairing": "Dates and a glass of cold milk, buttermilk or freshly squeezed orange juice.",
+  "inspired_by": "Moroccan home cooking during Ramadan"
+ },
+ "pl": {
+  "title": "Harira",
+  "subtitle": "Marokańska zupa z jagnięciną, soczewicą, ciecierzycą i pomidorami",
+  "cuisine": "marokańska",
+  "tags": ["ramadan", "jagnięcina", "soczewica", "strączki"],
+  "intro": "W wielu marokańskich domach właśnie harirą, zwykle z daktylami obok, przerywa się post podczas ramadanu. Soczewica i ciecierzyca sprawiają, że syci jak drugie danie, a pomidory i cytryna dodają jej świeżości. Na koniec zagęszcza się ją mąką rozmieszaną z wodą, dlatego jest tak przyjemnie zawiesista.",
+  "chef_tip": "Pokrój mięso drobno, w kostkę nie większą niż 1,5 cm: zmięknie w niecałą godzinę i trafi na każdą łyżkę. Zamiast jagnięciny możesz wziąć pręgę wołową, ale gotuj ją około 30 minut dłużej.",
+  "make_ahead": "W lodówce postoi 3 dni, a następnego dnia jest jeszcze lepsza. Makaron dalej wchłania wywar, więc przy odgrzewaniu dolej wody, a świeże zioła dodaj na samym końcu.",
+  "pairing": "Daktyle i szklanka zimnego mleka, maślanki albo świeżo wyciśniętego soku z pomarańczy.",
+  "inspired_by": "marokańska kuchnia domowa w czasie ramadanu"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [300, "g", "lamb shoulder", "boneless, in 1.5 cm dice", "łopatka jagnięca", "bez kości, w kostce 1,5 cm"],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "onion", "finely diced", "cebula", "drobno posiekana"],
+   [2, "", "celery sticks", "with leaves, finely diced", "łodygi selera naciowego", "z listkami, drobno pokrojone"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "tbsp", "fresh ginger", "grated", "świeży imbir", "starty"],
+   [1, "tsp", "ground cinnamon", "", "mielony cynamon", ""],
+   [1, "tsp", "ground turmeric", "", "mielona kurkuma", ""],
+   [0.5, "tsp", "ground black pepper", "", "mielony czarny pieprz", ""],
+   [400, "g", "tinned chopped tomatoes", "", "krojone pomidory z puszki", ""],
+   [2, "tbsp", "tomato paste", "", "koncentrat pomidorowy", ""],
+   [1500, "ml", "water", "or lamb stock", "woda", "lub wywar z jagnięciny"],
+   [100, "g", "red lentils", "rinsed", "czerwona soczewica", "opłukana"],
+   [200, "g", "tinned chickpeas", "drained weight", "ciecierzyca z puszki", "masa po odsączeniu"],
+   [50, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [50, "g", "fresh flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [null, "", "ground cayenne pepper", "to taste", "mielona papryka cayenne", "do smaku"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "To thicken", "pl": "Do zagęszczenia", "items": [
+   [60, "g", "fine vermicelli", "broken into short pieces", "makaron nitki", "połamany"],
+   [2, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [100, "ml", "cold water", "", "zimna woda", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "", "lemon", "cut into 6 wedges", "cytryna", "pokrojona na 6 cząstek"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Brown the lamb", "Heat the olive oil in a large heavy pot over a medium-high heat. Brown the lamb in two batches, about 4 minutes each, so that it colours rather than stews. Return all of it to the pot."],
+   "pl": ["Obsmaż mięso", "W dużym garnku z grubym dnem mocno rozgrzej oliwę. Obsmaż jagnięcinę w dwóch partiach, po około 4 minuty: jeśli wrzucisz całą naraz, zacznie się dusić, zamiast się zrumienić. Potem włóż całe mięso z powrotem do garnka."]},
+  {"timer": 5,
+   "en": ["Soften the vegetables", "Lower the heat to medium, add the onion and celery and cook for 4 minutes until soft. Stir in the garlic, ginger, cinnamon, turmeric and pepper and cook for 1 minute more."],
+   "pl": ["Podsmaż warzywa z przyprawami", "Zmniejsz ogień do średniego, dodaj cebulę i seler naciowy i smaż 4 minuty, aż zmiękną. Dorzuć czosnek, imbir i przyprawy: cynamon, kurkumę i pieprz. Smaż jeszcze 1 minutę, cały czas mieszając."]},
+  {"timer": 40,
+   "en": ["Simmer the lamb", "Add the tomatoes, tomato paste, half the coriander and parsley, 1 tsp salt and the 1500 ml water. Bring to the boil, cover and simmer gently for 40 minutes, until the lamb is almost tender."],
+   "pl": ["Ugotuj mięso", "Dodaj pomidory, koncentrat, połowę kolendry i natki oraz 1 łyżeczkę soli i wlej 1500 ml wody. Zagotuj, przykryj i gotuj na małym ogniu 40 minut, aż mięso będzie prawie miękkie."]},
+  {"timer": 15,
+   "en": ["Add the lentils and chickpeas", "Stir in the lentils and chickpeas and simmer for 15 minutes, until the lentils are falling apart and the lamb is completely tender."],
+   "pl": ["Dodaj soczewicę i ciecierzycę", "Wsyp soczewicę i ciecierzycę i gotuj 15 minut, aż soczewica zacznie się rozpadać, a mięso będzie zupełnie miękkie."]},
+  {"timer": 10,
+   "en": ["Thicken the soup", "Whisk the flour with the 100 ml cold water until there are no lumps. Pour it into the simmering soup in a thin stream, stirring all the time. Add the vermicelli and simmer for 8–10 minutes, stirring often, until the soup is smooth and thick and the flour no longer tastes raw."],
+   "pl": ["Zagęść zupę", "Rozmieszaj mąkę ze 100 ml zimnej wody, tak żeby nie było grudek. Wlewaj cienkim strumieniem do gotującej się zupy i cały czas mieszaj. Wsyp makaron i gotuj 8–10 minut, często mieszając, aż zupa zgęstnieje i nie będzie czuć surowej mąki."]},
+  {"timer": null,
+   "en": ["Season and serve", "Stir in the rest of the herbs, then add salt and cayenne to taste. Ladle into bowls and serve with a wedge of lemon each, to be squeezed in at the table."],
+   "pl": ["Dopraw i podaj", "Wmieszaj resztę ziół i dopraw solą i cayenne. Rozlej do misek i do każdej podaj cząstkę cytryny. Sok wciska się do zupy tuż przed jedzeniem."]}
+ ]
+}

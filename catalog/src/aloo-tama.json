@@ -1,0 +1,79 @@
+{
+ "slug": "aloo-tama",
+ "category": "Soup",
+ "country": "Nepal",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 60, "rest": 480},
+ "serves": 6,
+ "kcal_est": 220,
+ "en": {
+  "title": "Aloo Tama",
+  "subtitle": "Sour Nepali soup of bamboo shoots, potatoes and black-eyed beans",
+  "cuisine": "Nepali",
+  "tags": ["potatoes", "beans", "vegan", "budget"],
+  "intro": "Where neighbouring cuisines reach for tamarind or yoghurt, Nepal sours this soup with tama, fermented bamboo shoots with a sharp and slightly funky smell. Potatoes mellow the sourness and black-eyed beans make it filling, although they never get a mention in the name. It is eaten with rice, usually on a cold or rainy day.",
+  "chef_tip": "Fermented bamboo is sold in jars in some Asian shops as sour bamboo shoots; it is strong, so rinse it once and leave out half the lemon. With plain tinned bamboo you need all the lemon juice to get the right sourness.",
+  "make_ahead": "The soup improves overnight and keeps for 3 days in the fridge. It thickens, so thin it with hot water. Do not freeze it, because the potatoes turn grainy.",
+  "pairing": "Steamed rice, and a cup of hot black tea with ginger.",
+  "inspired_by": "home cooking in the hills of Nepal"
+ },
+ "pl": {
+  "title": "Aloo tama",
+  "subtitle": "Kwaśna nepalska zupa z pędów bambusa, ziemniaków i fasolki czarne oczko",
+  "cuisine": "nepalska",
+  "tags": ["ziemniaki", "strączki", "wegańskie", "tanie"],
+  "intro": "Kto wychował się na kapuśniaku, szybko się z tą zupą dogada. Tu też kwaśny smak pochodzi z kiszonki, tyle że z pędów bambusa, po nepalsku „tama”. Ziemniaki ten smak łagodzą, a fasolka czarne oczko daje sytość, choć do nazwy się nie załapała. W Nepalu je się ją z ryżem, najchętniej w chłodny albo deszczowy dzień.",
+  "chef_tip": "Kiszone pędy bambusa bywają w słoikach w sklepach azjatyckich. Pachną mocno, więc raz je przepłucz i daj o połowę mniej cytryny. Przy zwykłych pędach z puszki potrzebny będzie cały sok, inaczej zupa wyjdzie mdła.",
+  "make_ahead": "Następnego dnia jest lepsza, a w lodówce postoi 3 dni. Gęstnieje, więc rozrzedź ją gorącą wodą. Nie zamrażaj, bo ziemniaki po rozmrożeniu są nieprzyjemnie ziarniste.",
+  "pairing": "Ryż ugotowany na sypko i kubek gorącej czarnej herbaty z imbirem.",
+  "inspired_by": "domowa kuchnia nepalskich wzgórz"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [150, "g", "black-eyed beans", "", "fasolka czarne oczko", ""],
+   [1500, "ml", "water", "plus more for soaking", "woda", "oraz dodatkowa do namaczania"],
+   [250, "g", "tinned bamboo shoots", "drained weight; or fermented", "pędy bambusa z puszki", "po odsączeniu; albo kiszone"],
+   [400, "g", "potatoes", "peeled, in 2 cm cubes", "ziemniaki", "obrane, w kostce o boku 2 cm"],
+   [200, "g", "tomatoes", "chopped", "pomidory", "pokrojone w kostkę"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [15, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"]
+  ]},
+  {"en": "For the spice base", "pl": "Przyprawy", "items": [
+   [3, "tbsp", "mustard oil", "", "olej musztardowy", ""],
+   [0.5, "tsp", "fenugreek seeds", "", "nasiona kozieradki", ""],
+   [2, "", "dried red chillies", "", "suszone czerwone papryczki chili", ""],
+   [1, "", "onion", "about 150 g, thinly sliced", "cebula", "ok. 150 g, w cienkich piórkach"],
+   [15, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [3, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [1, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [0.5, "tsp", "chilli powder", "", "chili mielone", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 480,
+   "en": ["Soak the beans", "Cover the black-eyed beans with plenty of cold water and leave for 8 hours or overnight. Drain and rinse."],
+   "pl": ["Namocz fasolkę", "Zalej fasolkę dużą ilością zimnej wody i odstaw na 8 godzin albo na całą noc. Potem odcedź ją i przepłucz."]},
+  {"timer": 25,
+   "en": ["Boil the beans", "Put the beans in a pot with the 1500 ml of water. Boil briskly for 5 minutes, skim, then simmer for about 20 minutes, until nearly tender. Keep the cooking liquid: it is the base of the soup."],
+   "pl": ["Ugotuj fasolkę", "Włóż fasolkę do garnka i wlej 1500 ml wody. Gotuj 5 minut na dużym ogniu, zbierz pianę, a potem jeszcze około 20 minut na małym, aż będzie prawie miękka. Nie wylewaj wywaru, to na nim powstanie zupa."]},
+  {"timer": null,
+   "en": ["Prepare the bamboo", "Rinse the bamboo shoots under cold water and cut them into strips about 4 cm long and as thin as a matchstick. Thin pieces take on the spices; thick ones stay bland."],
+   "pl": ["Przygotuj bambus", "Pędy bambusa opłucz zimną wodą i pokrój w słupki długości około 4 cm, cienkie jak zapałki. Cienkie przejdą przyprawami, grube zostałyby bez smaku."]},
+  {"timer": 8,
+   "en": ["Fry the onion and spices", "Heat the mustard oil in a large pot until it just smokes, then lower the heat. Fry the fenugreek seeds and dried chillies until the seeds are reddish brown, a few seconds. Add the onion and cook for 6–8 minutes, until golden, then stir in the ginger, garlic, turmeric, cumin, ground coriander and chilli powder for 1 minute."],
+   "pl": ["Podsmaż cebulę z przyprawami", "W dużym garnku rozgrzej olej musztardowy, aż zacznie lekko dymić, i zmniejsz ogień. Wrzuć kozieradkę i suszone papryczki. Po kilku sekundach, gdy nasiona zbrązowieją, dodaj cebulę i smaż 6–8 minut na złoto. Dorzuć imbir, czosnek, kurkumę, kumin, mieloną kolendrę i chili i mieszaj 1 minutę."]},
+  {"timer": 5,
+   "en": ["Add the vegetables", "Stir in the potatoes, bamboo and salt and fry for 3 minutes. Add the tomatoes and cook for 2 minutes more, scraping up anything that sticks."],
+   "pl": ["Dodaj warzywa", "Włóż ziemniaki i bambus, posól i smaż 3 minuty. Dołóż pomidory i smaż jeszcze 2 minuty, zeskrobując z dna to, co przywarło."]},
+  {"timer": 20,
+   "en": ["Simmer the soup", "Pour in the beans with their liquid and bring to the boil. Simmer for about 20 minutes, until the potatoes are soft. Crush a few pieces against the side of the pot to give the thin broth a little body."],
+   "pl": ["Gotuj zupę", "Wlej fasolkę razem z wywarem i zagotuj. Gotuj na małym ogniu około 20 minut, aż ziemniaki będą miękkie. Kilka kawałków rozgnieć o ściankę garnka, żeby rzadki wywar trochę zgęstniał."]},
+  {"timer": null,
+   "en": ["Sour and serve", "Take the pot off the heat, stir in the lemon juice and taste: the soup should be frankly sour, then hot. Scatter with the coriander and serve."],
+   "pl": ["Zakwaś i podaj", "Zdejmij garnek z ognia, wlej sok z cytryny i spróbuj. Najpierw masz poczuć kwaśny smak, zaraz po nim ostry. Posyp kolendrą i podawaj."]}
+ ]
+}

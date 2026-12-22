@@ -1,0 +1,81 @@
+{
+ "slug": "stjerneskud",
+ "category": "Starter",
+ "country": "Denmark",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 30, "rest": 0},
+ "serves": 4,
+ "kcal_est": 720,
+ "en": {
+  "title": "Stjerneskud",
+  "subtitle": "Open sandwich with fried and steamed plaice, prawns, asparagus and pink dressing",
+  "cuisine": "Danish",
+  "tags": ["sandwich", "fish", "seafood", "for guests"],
+  "intro": "The name means shooting star, and it is one of the grandest Danish open sandwiches. One plaice fillet is fried in breadcrumbs, a second is steamed in white wine, so every plate has something crisp and something soft. Order it at a harbour restaurant in summer and you will not need much else for lunch.",
+  "chef_tip": "Flounder is a good and cheaper stand-in for plaice. Fry the breaded fillets last, when everything else is on the bread, because the crust stays crisp for only a few minutes.",
+  "make_ahead": "Make the dressing and cook the asparagus up to 24 hours ahead and keep both in the fridge. The fish is cooked just before serving.",
+  "pairing": "A chilled Riesling or a Danish pilsner.",
+  "inspired_by": "Danish harbour restaurants"
+ },
+ "pl": {
+  "title": "Stjerneskud",
+  "subtitle": "Duńska kanapka z dwoma filetami gładzicy, krewetkami, szparagami i różowym sosem",
+  "cuisine": "duńska",
+  "tags": ["kanapka", "ryby", "owoce morza", "dla gości"],
+  "intro": "Stjerneskud to po duńsku spadająca gwiazda. Na maślanej grzance leżą dwa filety gładzicy: jeden chrupiący, w panierce, drugi miękki, uduszony w białym winie. Na nich szparagi, krewetki i łyżka ikry. Taką kanapkę podają latem portowe restauracje. Je się ją nożem i widelcem i spokojnie wystarcza za lunch.",
+  "chef_tip": "Zamiast gładzicy sprawdzi się bałtycka flądra, łatwiejsza do kupienia i tańsza. Panierowane filety smaż na samym końcu, gdy reszta leży już na chlebie, bo chrupią tylko przez parę minut.",
+  "make_ahead": "Sos i szparagi możesz przygotować dzień wcześniej i trzymać w lodówce. Rybę przyrządź tuż przed podaniem.",
+  "pairing": "Schłodzony riesling albo duński pils.",
+  "inspired_by": "duńskie restauracje portowe"
+ },
+ "ingredients": [
+  {"en": "For the fish", "pl": "Ryba", "items": [
+   [8, "", "plaice fillets", "skinless, about 70 g each", "filety z gładzicy", "bez skóry, po około 70 g"],
+   [1, "tsp", "fine sea salt", "divided", "drobna sól morska", "podzielona"],
+   [30, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "", "egg", "beaten", "jajko", "roztrzepane"],
+   [60, "g", "breadcrumbs", "fine and dry", "bułka tarta", "drobna"],
+   [2, "tbsp", "rapeseed oil", "for frying", "olej rzepakowy", "do smażenia"],
+   [100, "ml", "dry white wine", "", "białe wino wytrawne", ""]
+  ]},
+  {"en": "For the pink dressing", "pl": "Różowy sos", "items": [
+   [70, "g", "mayonnaise", "", "majonez", ""],
+   [70, "g", "crème fraîche", "or thick soured cream", "crème fraîche", "albo gęsta kwaśna śmietana"],
+   [1, "tbsp", "tomato ketchup", "", "ketchup", ""],
+   [1, "tsp", "lemon juice", "", "sok z cytryny", ""],
+   [0.25, "tsp", "sweet paprika", "", "papryka słodka mielona", ""]
+  ]},
+  {"en": "For the sandwiches", "pl": "Kanapki", "items": [
+   [200, "g", "white bread", "4 thick slices", "chleb pszenny", "4 grube kromki"],
+   [50, "g", "unsalted butter", "divided", "masło", "podzielone"],
+   [250, "g", "white asparagus", "8 thin spears, peeled", "białe szparagi", "8 cienkich sztuk, obranych"],
+   [1000, "ml", "water", "for the asparagus", "woda", "do szparagów"],
+   [1, "", "little gem lettuce", "about 100 g, leaves separated", "sałata little gem", "około 100 g, rozdzielona na liście"],
+   [160, "g", "peeled prawns", "cooked, well drained", "obrane krewetki", "gotowane, dobrze odsączone"],
+   [40, "g", "trout roe", "or lumpfish roe", "ikra pstrąga", "albo kawior z taszy"],
+   [10, "g", "fresh dill", "in small sprigs", "koperek", "w małych gałązkach"],
+   [1, "", "lemon", "cut into 4 wedges", "cytryna", "pokrojona na 4 cząstki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Cook the asparagus", "Bring the water to the boil with ½ teaspoon of the salt. Cook the asparagus in it for about 8 minutes, until a knife slides in easily. Cool under cold water and dry on a cloth."],
+   "pl": ["Ugotuj szparagi", "Zagotuj wodę z ½ łyżeczki soli. Włóż szparagi i gotuj około 8 minut, aż nóż będzie wchodził bez oporu. Schłodź je pod zimną wodą i osusz na ściereczce."]},
+  {"timer": null,
+   "en": ["Stir the dressing", "Mix the mayonnaise, crème fraîche, ketchup, lemon juice and paprika. The dressing should be pale pink and thick enough to stay on a spoon. Keep it in the fridge."],
+   "pl": ["Wymieszaj sos", "Połącz majonez, crème fraîche, ketchup, sok z cytryny i paprykę. Sos ma być jasnoróżowy i tak gęsty, żeby trzymał się łyżki. Wstaw go do lodówki."]},
+  {"timer": null,
+   "en": ["Toast the bread", "Spread the bread with 30 g of the butter on both sides and fry in a dry pan over medium heat until golden, about 2 minutes a side. Put a slice on each plate and cover with lettuce."],
+   "pl": ["Zrumień chleb", "Posmaruj kromki z obu stron 30 g masła i smaż na suchej patelni na średnim ogniu, po około 2 minuty z każdej strony, aż się zezłocą. Rozłóż je na talerzach i przykryj liśćmi sałaty."]},
+  {"timer": 5,
+   "en": ["Steam half the fillets", "Season all the fish with the remaining ½ teaspoon of salt. Fold 4 fillets in half, set them in a small pan, pour in the wine and bring to a simmer. Cover and steam over low heat for 4–5 minutes, until the flesh is white and flakes. Drain well."],
+   "pl": ["Uduś połowę filetów", "Posól całą rybę pozostałą ½ łyżeczki soli. Złóż 4 filety na pół, ułóż w małym rondlu, wlej wino i zagotuj. Przykryj i duś 4–5 minut na małym ogniu, aż mięso zbieleje i zacznie się rozdzielać na płatki. Dobrze odsącz."]},
+  {"timer": 5,
+   "en": ["Fry the other half", "Coat the other 4 fillets in the flour, then the egg, then the breadcrumbs. Heat the rapeseed oil with the remaining 20 g of butter over medium-high heat and fry the fish for 2–3 minutes on each side, until crisp and golden. Drain on kitchen paper."],
+   "pl": ["Usmaż resztę ryby", "Pozostałe 4 filety obtocz w mące, jajku i bułce tartej. Rozgrzej olej z pozostałymi 20 g masła na średnio dużym ogniu i smaż rybę po 2–3 minuty z każdej strony, aż będzie złota i chrupiąca. Odsącz na papierowym ręczniku."]},
+  {"timer": null,
+   "en": ["Build the sandwiches", "Lay one fried fillet on the lettuce and one steamed fillet beside it. Add 2 asparagus spears, spoon over the dressing and pile the prawns on top. Finish with the roe, dill and a wedge of lemon, and serve at once."],
+   "pl": ["Złóż kanapki", "Na sałacie połóż filet smażony, a obok niego duszony. Dodaj po 2 szparagi, polej sosem i ułóż na wierzchu krewetki. Wykończ ikrą, koperkiem i cząstką cytryny. Podaj od razu."]}
+ ]
+}

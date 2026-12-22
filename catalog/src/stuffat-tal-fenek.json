@@ -1,0 +1,71 @@
+{
+ "slug": "stuffat-tal-fenek",
+ "category": "Main",
+ "country": "Malta",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 120, "rest": 480},
+ "serves": 4,
+ "kcal_est": 920,
+ "en": {
+  "title": "Stuffat tal-Fenek",
+  "subtitle": "Maltese rabbit stew with red wine, garlic, tomato, potatoes and peas",
+  "cuisine": "Maltese",
+  "tags": ["stew", "slow-cooked", "make ahead", "family dinner"],
+  "intro": "The Maltese have a word, fenkata, for a gathering where everyone eats rabbit, and this stew is usually the reason for coming. The meat sits overnight in red wine with bay and a lot of garlic, then cooks slowly with tomato purée until it slips off the bone. The sauce is dark, garlicky and slightly sweet from the onions.",
+  "chef_tip": "Do as they do in Malta and serve two courses from one pot: first spaghetti with a few spoonfuls of the sauce, then the rabbit with the vegetables. If you plan to, add another 200 ml of water with the potatoes.",
+  "make_ahead": "It tastes even better the next day and keeps for 3 days in the fridge. Reheat it gently with a splash of water, and add the peas only then so they stay green.",
+  "pairing": "The same dry red wine you cooked with, and plenty of crusty bread.",
+  "inspired_by": "the Maltese fenkata, a shared rabbit feast"
+ },
+ "pl": {
+  "title": "Stuffat tal-Fenek",
+  "subtitle": "Maltański gulasz z królika w czerwonym winie, z ziemniakami, marchewką i groszkiem",
+  "cuisine": "maltańska",
+  "tags": ["gulasz", "długo gotowane", "do zrobienia wcześniej", "rodzinny obiad"],
+  "intro": "Maltańczycy mają osobne słowo na spotkanie, na którym je się królika: fenkata. Najczęściej na stół trafia właśnie ten gulasz. Mięso leży przez noc w czerwonym winie z liściem laurowym i dużą ilością czosnku, a potem powoli dusi się z koncentratem pomidorowym, aż samo odchodzi od kości. Sos wychodzi ciemny, czosnkowy i lekko słodki od cebuli.",
+  "chef_tip": "Możesz zrobić jak na Malcie i podać z jednego garnka dwa dania: najpierw spaghetti z kilkoma łyżkami sosu, potem królik z warzywami. Wtedy razem z ziemniakami dolej jeszcze 200 ml wody.",
+  "make_ahead": "Następnego dnia jest jeszcze lepszy, a w lodówce można go trzymać 3 dni. Odgrzewaj na małym ogniu z odrobiną wody i dopiero wtedy dorzuć groszek, żeby został zielony.",
+  "pairing": "To samo czerwone wytrawne wino, które poszło do garnka, i dużo chleba do sosu.",
+  "inspired_by": "maltańska fenkata, czyli wspólna uczta z królikiem"
+ },
+ "ingredients": [
+  {"en": "For the marinade", "pl": "Marynata", "items": [
+   [1400, "g", "rabbit", "on the bone, cut into 8 pieces", "królik", "z kością, podzielony na 8 kawałków"],
+   [400, "ml", "dry red wine", "", "czerwone wino wytrawne", ""],
+   [8, "", "garlic cloves", "crushed", "ząbków czosnku", "zgniecionych"],
+   [3, "", "bay leaves", "", "liście laurowe", ""]
+  ]},
+  {"en": "For the stew", "pl": "Gulasz", "items": [
+   [4, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [2, "", "onions", "about 150 g each, sliced", "cebule", "po ok. 150 g, pokrojone w piórka"],
+   [3, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [400, "ml", "water", "", "woda", ""],
+   [700, "g", "waxy potatoes", "peeled, in 3 cm chunks", "ziemniaki sałatkowe", "obrane, w kawałkach po 3 cm"],
+   [3, "", "carrots", "about 80 g each, thickly sliced", "marchewki", "po ok. 80 g, w grubych plastrach"],
+   [150, "g", "frozen peas", "", "groszek mrożony", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 480,
+   "en": ["Marinate the rabbit", "Put the rabbit in a bowl with the wine, garlic and bay leaves, turning the pieces so they are all wet. Cover and leave in the fridge for 8 hours or overnight. If you are short of time, 2 hours will already make a difference."],
+   "pl": ["Zamarynuj królika", "Włóż kawałki królika do miski, dodaj czosnek i liście laurowe, zalej winem i obróć mięso, żeby zamoczyło się z każdej strony. Przykryj i wstaw do lodówki na 8 godzin albo na noc. Jeśli się spieszysz, wystarczą 2 godziny."]},
+  {"timer": 15,
+   "en": ["Brown the meat", "Lift out the rabbit, keep the marinade, and dry the pieces well with kitchen paper. Season with 1 tsp of the salt and the pepper. Heat 3 tbsp of the olive oil in a wide, heavy pot and brown the rabbit in two batches, about 15 minutes in all. Set aside on a plate."],
+   "pl": ["Obsmaż mięso", "Wyjmij królika z marynaty (marynatę zachowaj) i dobrze osusz papierowym ręcznikiem. Oprósz pieprzem i 1 łyżeczką soli. W szerokim garnku z grubym dnem rozgrzej 3 łyżki oliwy i zrumień mięso w dwóch partiach, łącznie około 15 minut. Odłóż na talerz."]},
+  {"timer": 10,
+   "en": ["Soften the onions", "Add the remaining 1 tbsp of oil and the onions to the same pot. Cook over medium heat for 10 minutes, scraping the bottom, until soft and golden. Stir in the tomato purée and fry it for 1 minute, until it turns brick red."],
+   "pl": ["Zeszklij cebulę", "Do tego samego garnka wlej jeszcze 1 łyżkę oliwy i wrzuć cebulę. Smaż 10 minut na średnim ogniu, zdrapując z dna to, co przywarło, aż będzie miękka i złota. Dodaj koncentrat i smaż jeszcze 1 minutę, aż ściemnieje."]},
+  {"timer": 40,
+   "en": ["Braise the rabbit", "Pour in the marinade with the garlic and bay and boil hard for 8 minutes, until reduced by about half. Add the water and return the rabbit to the pot. Cover and simmer over low heat for 40 minutes."],
+   "pl": ["Duś królika", "Wlej marynatę razem z czosnkiem i liśćmi, zagotuj i trzymaj na dużym ogniu 8 minut, aż odparuje mniej więcej połowa. Dolej wodę i włóż królika z powrotem do garnka. Przykryj i duś 40 minut na małym ogniu."]},
+  {"timer": 40,
+   "en": ["Add potatoes and carrots", "Tuck the potatoes and carrots around the meat and add the remaining 1 tsp of salt. Cover and simmer for another 40 minutes, until the potatoes are tender and the rabbit comes away from the bone. Take off the lid for the last 10 minutes if the sauce is thin."],
+   "pl": ["Dodaj ziemniaki i marchewkę", "Wciśnij ziemniaki i marchewkę między kawałki mięsa, wsyp jeszcze 1 łyżeczkę soli. Duś pod przykryciem kolejne 40 minut, aż ziemniaki zmiękną, a mięso zacznie odchodzić od kości. Jeśli sos jest za rzadki, na ostatnie 10 minut zdejmij pokrywkę."]},
+  {"timer": 5,
+   "en": ["Finish with peas", "Stir in the peas and cook for 5 minutes. Fish out the bay leaves, taste the sauce for salt and let the pot stand for a few minutes off the heat. Serve 2 pieces of rabbit per person; warn everyone about the small bones."],
+   "pl": ["Dorzuć groszek", "Wsyp groszek i gotuj 5 minut. Wyłów liście laurowe, sprawdź, czy sos nie potrzebuje soli, i zdejmij garnek z ognia na parę minut. Na osobę przypadają 2 kawałki królika. Uprzedź wszystkich, że trafiają się drobne kostki."]}
+ ]
+}

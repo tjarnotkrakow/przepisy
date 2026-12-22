@@ -1,0 +1,77 @@
+{
+ "slug": "nalysnyky",
+ "category": "Dessert",
+ "country": "Ukraine",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 60, "rest": 20},
+ "serves": 8,
+ "kcal_est": 470,
+ "en": {
+  "title": "Baked Nalysnyky with Curd Cheese",
+  "subtitle": "Small crêpe rolls with vanilla curd cheese and raisins, baked in butter and cream",
+  "cuisine": "Ukrainian",
+  "tags": ["pancakes", "cheese", "oven", "breakfast"],
+  "intro": "What sets nalysnyky apart from ordinary filled pancakes is the time they spend in the oven at the end. The little rolls are piled up in a dish with butter and soured cream between the layers, so the lower ones turn soft and creamy and the top ones brown at the edges. In western Ukraine they are made for holidays and weddings, and any left over are breakfast.",
+  "chef_tip": "Use proper block twaróg, not cream cheese from a tub, and press it through a sieve or a potato ricer, or mince it. If it is wet, let it drain first; if it is very dry, add another spoonful of soured cream.",
+  "make_ahead": "Fill the dish the evening before, cover and keep in the fridge, then bake for 10 minutes longer. The rolls also freeze well unbaked, without the cream.",
+  "pairing": "Tea with lemon, cherry kompot or a glass of cold milk. A spoonful of sour cherry preserve on the side does no harm.",
+  "inspired_by": "holiday baking in western Ukraine"
+ },
+ "pl": {
+  "title": "Zapiekane nalisnyki z twarogiem",
+  "subtitle": "Małe naleśnikowe ruloniki z twarogiem, wanilią i rodzynkami, pieczone w maśle i śmietanie",
+  "cuisine": "ukraińska",
+  "tags": ["naleśniki", "ser", "z piekarnika", "na śniadanie"],
+  "intro": "Od zwykłych naleśników z serem różnią się tym, że na koniec trafiają do piekarnika. Małe ruloniki układa się warstwami w naczyniu i przekłada masłem i śmietaną. Te na dole robią się mięciutkie i kremowe, te na górze rumienią się na brzegach. Na zachodzie Ukrainy robi się je na święta i wesela, a co zostanie, zjada się na śniadanie.",
+  "chef_tip": "Weź twaróg w kostce, nie serek z kubeczka, i przeciśnij go przez praskę albo zmiel. Mokry najpierw odsącz na sitku, a do bardzo suchego dodaj jeszcze łyżkę śmietany.",
+  "make_ahead": "Wieczorem ułóż ruloniki w naczyniu, przykryj i wstaw do lodówki, a rano piecz o 10 minut dłużej. Surowe, bez śmietany, można też zamrozić.",
+  "pairing": "Herbata z cytryną, kompot wiśniowy albo szklanka zimnego mleka. Kto lubi, dokłada łyżkę konfitury z wiśni.",
+  "inspired_by": "świąteczne wypieki zachodniej Ukrainy"
+ },
+ "ingredients": [
+  {"en": "For the crêpes", "pl": "Naleśniki", "items": [
+   [180, "g", "plain flour", "", "mąka pszenna", ""],
+   [3, "", "eggs", "", "jajka", ""],
+   [500, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [1, "tbsp", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [20, "g", "unsalted butter", "melted", "masło", "roztopione"],
+   [1, "tbsp", "neutral oil", "for greasing the pan", "olej o neutralnym smaku", "do smarowania patelni"]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [80, "g", "raisins", "", "rodzynki", ""],
+   [150, "ml", "boiling water", "for the raisins", "wrzątek", "do rodzynek"],
+   [500, "g", "twaróg", "pressed through a sieve", "twaróg półtłusty", "zmielony lub przeciśnięty przez praskę"],
+   [2, "", "egg yolks", "", "żółtka", ""],
+   [70, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [50, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""]
+  ]},
+  {"en": "For baking", "pl": "Do zapiekania", "items": [
+   [50, "g", "unsalted butter", "melted", "masło", "roztopione"],
+   [200, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [1, "tbsp", "caster sugar", "", "cukier drobny do wypieków", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Make the batter", "Whisk the eggs with 1 tablespoon of sugar, the salt and a third of the milk. Add the flour and whisk until smooth, then stir in the rest of the milk and 20 g of melted butter. The batter should be as thin as single cream. Leave it for 20 minutes. Pour the boiling water over the raisins and let them soak in the meantime."],
+   "pl": ["Przygotuj ciasto", "Roztrzep jajka z 1 łyżką cukru, solą i jedną trzecią mleka. Wsyp mąkę i mieszaj trzepaczką, aż znikną grudki, potem wlej resztę mleka i 20 g roztopionego masła. Ciasto powinno być rzadkie jak śmietanka. Odstaw je na 20 minut. Rodzynki zalej wrzątkiem, niech w tym czasie zmiękną."]},
+  {"timer": 35,
+   "en": ["Fry the crêpes", "Wipe a 22 cm frying pan with a little oil and heat it over medium heat. Pour in about 50 ml of batter, tilt to spread it and cook for about a minute on each side, until just set and pale. Make 16 crêpes, stacking them on a plate; it takes around 35 minutes."],
+   "pl": ["Usmaż naleśniki", "Patelnię o średnicy 22 cm przetrzyj olejem i rozgrzej na średnim ogniu. Wlewaj po około 50 ml ciasta, rozprowadź je po dnie i smaż mniej więcej minutę z każdej strony. Mają się tylko ściąć i zostać jasne. Usmaż 16 sztuk i układaj je w stos; zajmie to około 35 minut."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Drain the raisins and pat them dry. Mash the twaróg with the egg yolks, 70 g of sugar, 50 g of soured cream and the vanilla until creamy, then fold in the raisins."],
+   "pl": ["Wymieszaj nadzienie", "Odcedź i osusz rodzynki. Twaróg utrzyj na krem z żółtkami, 70 g cukru, 50 g śmietany i wanilią, na koniec wmieszaj rodzynki."]},
+  {"timer": null,
+   "en": ["Roll them small", "Cut every crêpe in half. Put a heaped tablespoon of filling (about 23 g) along the straight edge, fold in the sides and roll up. You will have 32 rolls the length of a finger."],
+   "pl": ["Zwiń małe ruloniki", "Przekrój każdy naleśnik na pół. Wzdłuż prostego brzegu nałóż czubatą łyżkę nadzienia (około 23 g), załóż boki i zwiń. Wyjdą 32 ruloniki długości palca."]},
+  {"timer": null,
+   "en": ["Layer in the dish", "Brush a 20 x 30 cm baking dish with some of the 50 g of melted butter. Lay half the rolls in it side by side, brush with butter and dot with a third of the 200 g of soured cream. Arrange the second layer on top and brush with the rest of the butter."],
+   "pl": ["Ułóż w naczyniu", "Naczynie do zapiekania 20 x 30 cm posmaruj częścią z 50 g roztopionego masła. Ułóż ciasno połowę ruloników, posmaruj masłem i rozłóż na nich jedną trzecią z 200 g śmietany. Na to daj drugą warstwę i polej resztą masła."]},
+  {"timer": 25,
+   "en": ["Bake until golden", "Mix the remaining soured cream with 1 tablespoon of sugar and spread it over the top. Cover with foil and bake at 170°C fan for 15 minutes, then uncover and bake for another 10 minutes, until the edges are golden. Leave for 5 minutes and serve warm, 4 rolls each."],
+   "pl": ["Zapiecz na złoto", "Resztę śmietany wymieszaj z 1 łyżką cukru i rozsmaruj na wierzchu. Przykryj folią aluminiową i piecz 15 minut w 170°C z termoobiegiem, potem odkryj i piecz jeszcze 10 minut, aż brzegi się zezłocą. Odczekaj 5 minut i podawaj ciepłe, po 4 na osobę."]}
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "slug": "chicken-noodle-soup",
+ "category": "Soup",
+ "country": "United States",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 105, "rest": 0},
+ "serves": 6,
+ "kcal_est": 530,
+ "en": {
+  "title": "Chicken Noodle Soup",
+  "subtitle": "A whole-chicken broth with carrots, celery, egg noodles and plenty of dill",
+  "cuisine": "American",
+  "tags": ["comfort food", "clear soup", "chicken", "family dinner"],
+  "intro": "This is what Americans cook when it is cold outside or somebody has a cold. A whole chicken gives both the broth and the meat, and the carrots and celery go in fresh at the end, so they keep their colour and a little bite. Broad egg noodles make it filling enough for dinner.",
+  "chef_tip": "Chill the strained broth overnight and the fat sets in a layer you can lift off. Do not throw it away: use a spoonful instead of the oil for the vegetables and the soup will taste more of chicken.",
+  "make_ahead": "The soup without noodles keeps for 3 days in the fridge. Cook the noodles separately and add them to the bowls, otherwise they swell and drink up the broth.",
+  "pairing": "A light lager or an unoaked Chardonnay; for anyone with a cold, black tea with lemon.",
+  "inspired_by": "American home cooking"
+ },
+ "pl": {
+  "title": "Amerykański rosół z makaronem",
+  "subtitle": "Z całego kurczaka, z marchewką, selerem naciowym, wstążkami i koperkiem",
+  "cuisine": "amerykańska",
+  "tags": ["comfort food", "zupa czysta", "kurczak", "rodzinny obiad"],
+  "intro": "Chicken noodle soup gotuje się w Ameryce, kiedy jest zimno albo ktoś w domu się przeziębi, zupełnie jak u nas rosół. Warzywa trafiają do garnka dopiero pod koniec, więc zostają jędrne i kolorowe, a obranego mięsa jest tyle, że z zupy robi się cały obiad. Do tego szerokie wstążki i dużo koperku.",
+  "chef_tip": "Jeśli przecedzony wywar postoi noc w lodówce, tłuszcz zastygnie na wierzchu i łatwo go zdejmiesz. Nie wyrzucaj go: podsmaż na nim warzywa zamiast na oliwie, a zupa będzie mocniej smakowała kurczakiem.",
+  "make_ahead": "Zupa bez makaronu postoi w lodówce 3 dni. Makaron ugotuj osobno i nakładaj prosto do talerzy, bo w garnku napęcznieje i wypije cały wywar.",
+  "pairing": "Jasny lager albo niebeczkowane chardonnay, a dla przeziębionych herbata z cytryną.",
+  "inspired_by": "amerykańska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1, "", "whole chicken", "about 1500 g", "cały kurczak", "ok. 1500 g"],
+   [3000, "ml", "cold water", "", "zimna woda", ""],
+   [1, "", "yellow onion", "halved", "cebula", "przekrojona na pół"],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "rozgniecione"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [6, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""],
+   [3, "", "carrots", "", "marchewki", ""],
+   [4, "", "celery stalks", "", "łodygi selera naciowego", ""],
+   [1, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [250, "g", "broad egg noodles", "", "wstążki jajeczne", ""],
+   [3, "tbsp", "fresh dill", "chopped", "koperek", "posiekany"],
+   [null, "", "fine sea salt", "to taste, about 1 tbsp for the whole pot", "drobna sól morska", "do smaku, ok. 1 łyżki na cały garnek"],
+   [null, "", "ground black pepper", "to taste", "mielony czarny pieprz", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Simmer the chicken", "Put the chicken in a pot of at least 6 litres and pour over 3000 ml of cold water. Bring slowly to the boil and skim off the foam. Add the onion, garlic, bay leaves, peppercorns and 2 teaspoons of salt, turn the heat down until the surface barely moves, and simmer for 60 minutes, until the thigh reaches 74°C and the leg pulls away easily."],
+   "pl": ["Ugotuj kurczaka", "Włóż kurczaka do garnka o pojemności co najmniej 6 litrów i zalej 3000 ml zimnej wody. Powoli doprowadź do wrzenia i zbierz szumowiny. Dodaj cebulę, czosnek, liście laurowe, ziarna pieprzu i 2 łyżeczki soli. Zmniejsz ogień i gotuj 60 minut tak, żeby zupa tylko pyrkała, aż udko będzie miało w środku 74°C, a noga da się łatwo oderwać."]},
+  {"timer": null,
+   "en": ["Cut the vegetables", "While the chicken cooks, peel the carrots and cut them into half-moons about 5 mm thick. Slice the celery into 1 cm pieces."],
+   "pl": ["Pokrój warzywa", "Kiedy kurczak się gotuje, obierz marchewki i pokrój je w półplasterki grubości ok. 5 mm. Seler naciowy pokrój na kawałki długości 1 cm."]},
+  {"timer": 10,
+   "en": ["Take the meat off the bones", "Lift the chicken on to a plate and leave it to cool for 10 minutes. Pull the meat from the bones in bite-sized pieces and discard the skin, bones and gristle. Meanwhile strain the broth through a fine sieve into a clean pot; there should be about 2500 ml. Top it up with water if there is less."],
+   "pl": ["Obierz mięso", "Wyjmij kurczaka na talerz i zostaw na 10 minut, żeby przestygł. Obierz mięso z kości i porwij na nieduże kawałki, a skórę, kości i chrząstki wyrzuć. Wywar przecedź przez gęste sito do czystego garnka. Powinno go być ok. 2500 ml, a jeśli jest mniej, dolej wody."]},
+  {"timer": 10,
+   "en": ["Cook the vegetables", "Warm the olive oil in a small frying pan and cook the carrots and celery for 3 minutes over a medium heat. Tip them into the hot broth and simmer for 10 minutes, until the carrots are tender but still hold their shape."],
+   "pl": ["Ugotuj warzywa", "Rozgrzej oliwę na małej patelni i podsmażaj marchewkę z selerem 3 minuty na średnim ogniu. Przełóż warzywa do gorącego wywaru i gotuj 10 minut, aż marchewka będzie miękka, ale jeszcze jędrna."]},
+  {"timer": 6,
+   "en": ["Add the noodles", "Bring the soup to a steady boil, stir in the noodles and cook them for 4–6 minutes, or as long as the packet says, until just tender. Stir now and then so that they do not stick to the bottom."],
+   "pl": ["Dodaj makaron", "Mocniej podgrzej zupę, a gdy zacznie wrzeć, wsyp makaron. Gotuj 4–6 minut albo tyle, ile podano na opakowaniu, aż będzie al dente. Od czasu do czasu zamieszaj, żeby nie przywarł do dna."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Return the chicken to the pot and heat it through for a minute. Stir in the dill, then season with salt and black pepper; the noodles absorb a lot of salt, so taste again before you ladle out the soup."],
+   "pl": ["Dopraw i podaj", "Włóż mięso z powrotem do garnka i podgrzewaj minutę. Wsyp koperek i dopraw zupę solą oraz pieprzem. Makaron wchłania sporo soli, dlatego przed rozlaniem do talerzy spróbuj jeszcze raz."]}
+ ]
+}

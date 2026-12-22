@@ -1,0 +1,69 @@
+{
+ "slug": "boil-up",
+ "category": "Soup",
+ "country": "New Zealand",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 135, "rest": 0},
+ "serves": 6,
+ "kcal_est": 620,
+ "en": {
+  "title": "Māori Boil-Up",
+  "subtitle": "Clear pork broth with potatoes, kūmara, watercress and flour dumplings",
+  "cuisine": "New Zealand",
+  "tags": ["one pot", "pork", "family dinner", "budget"],
+  "intro": "Few dishes are as common in Māori homes as this one: pork bones, root vegetables and a pile of greens boiled in one big pot. The seasoning is only salt, so the taste comes from the pork and from peppery watercress or pūhā, a wild sow thistle. Doughboys, plain flour dumplings, cook on top and soak up the broth.",
+  "chef_tip": "Choose ribs with plenty of meat, or neck bones, which are cheaper. If you cannot find watercress, use spinach with a handful of rocket for the peppery taste. Add both at the very end, once the dumplings are out of the pot, and cook for 1 minute.",
+  "make_ahead": "Cook the pork broth a day ahead and chill it; the fat sets on top and is easy to lift off. Make the doughboys fresh, because they go heavy overnight.",
+  "pairing": "Bread and butter, and a mug of strong tea.",
+  "inspired_by": "Māori home cooking"
+ },
+ "pl": {
+  "title": "Maoryski boil-up",
+  "subtitle": "Czysty wywar na żeberkach z ziemniakami, batatami, rukwią wodną i kluskami",
+  "cuisine": "nowozelandzka",
+  "tags": ["z jednego garnka", "wieprzowina", "rodzinny obiad", "tanie"],
+  "intro": "Kości, ziemniaki, bataty, cała góra zieleniny i jeden wielki garnek: tak wygląda zwykły obiad w wielu maoryskich domach. Przyprawą jest właściwie tylko sól, a charakteru dodaje ostra w smaku rukiew wodna albo pūhā, dziko rosnący mlecz. Na wierzchu gotują się doughboys, proste kluski z mąki i wody, które nasiąkają wywarem.",
+  "chef_tip": "Bierz mięsiste żeberka albo tańsze kości karkowe. Rukiew wodną trudno u nas kupić; zastąp ją szpinakiem z garścią rukoli, która da lekko ostry smak. Dodaj je na samym końcu, po wyjęciu klusek, i gotuj 1 minutę.",
+  "make_ahead": "Wywar z żeberkami ugotuj dzień wcześniej i wstaw do lodówki, a zastygły tłuszcz łatwo zdejmiesz łyżką. Kluski rób na świeżo, bo po nocy robią się ciężkie.",
+  "pairing": "Chleb z masłem i kubek mocnej herbaty.",
+  "inspired_by": "maoryska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "Broth", "pl": "Wywar", "items": [
+   [1400, "g", "pork ribs", "meaty, cut into single ribs", "żeberka wieprzowe", "mięsiste, pokrojone na pojedyncze kostki"],
+   [2500, "ml", "cold water", "", "zimna woda", ""],
+   [1, "", "onion", "quartered", "cebula", "pokrojona na ćwiartki"],
+   [2.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [600, "g", "potatoes", "peeled, in large chunks", "ziemniaki", "obrane, w dużych kawałkach"],
+   [500, "g", "sweet potatoes", "kūmara; peeled, in large chunks", "bataty", "czyli kūmara; obrane, w dużych kawałkach"],
+   [300, "g", "watercress", "thick stalks removed; or spinach", "rukiew wodna", "bez grubych łodyg, albo szpinak"]
+  ]},
+  {"en": "Doughboys", "pl": "Kluski doughboys", "items": [
+   [200, "g", "plain flour", "", "mąka pszenna", ""],
+   [2, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [120, "ml", "cold water", "", "zimna woda", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Bring the pork to the boil", "Put the ribs in a pot that holds at least 6 litres and pour in the 2500 ml of cold water. Bring slowly to the boil, about 15 minutes, and skim off the grey foam as it rises."],
+   "pl": ["Zagotuj żeberka", "Włóż żeberka do garnka o pojemności co najmniej 6 litrów i wlej 2500 ml zimnej wody. Powoli doprowadź do wrzenia, co zajmie około 15 minut, i zbieraj szare szumowiny."]},
+  {"timer": 90,
+   "en": ["Simmer until tender", "Add the onion and 2½ teaspoons of salt. Cover, leaving a small gap, and simmer very gently for 90 minutes, until the meat is coming away from the bone. Skim off most of the fat."],
+   "pl": ["Gotuj do miękkości", "Dodaj cebulę i 2½ łyżeczki soli. Przykryj, ale zostaw szparę, i gotuj 90 minut na małym ogniu, tak żeby tylko pyrkało. Mięso ma odchodzić od kości. Zbierz łyżką większość tłuszczu."]},
+  {"timer": 10,
+   "en": ["Add the root vegetables", "Put in the potatoes and sweet potatoes, pushing them under the broth. Bring back to a simmer and cook for 10 minutes; they will finish cooking with the dumplings."],
+   "pl": ["Dodaj ziemniaki i bataty", "Włóż do garnka ziemniaki i bataty, tak żeby przykrył je wywar. Gotuj 10 minut od ponownego zawrzenia. Resztę czasu dostaną razem z kluskami."]},
+  {"timer": null,
+   "en": ["Mix the doughboys", "While they cook, stir the flour, baking powder and ½ teaspoon of salt in a bowl. Pour in the 120 ml of cold water and mix with a fork just until you have a soft, slightly sticky dough. Shape into 12 small balls with floured hands."],
+   "pl": ["Zrób kluski", "Tymczasem wymieszaj w misce mąkę, proszek do pieczenia i ½ łyżeczki soli. Wlej 120 ml zimnej wody i połącz widelcem, tylko do chwili, gdy powstanie miękkie, lekko klejące ciasto. Oprósz dłonie mąką i ulep 12 kulek."]},
+  {"timer": 15,
+   "en": ["Cook the greens and dumplings", "Spread the watercress over the vegetables and press it down into the broth. Lay the doughboys on top, cover tightly and simmer for 15 minutes without lifting the lid. They should double in size and be dry and fluffy inside."],
+   "pl": ["Ugotuj zieleninę i kluski", "Rozłóż rukiew na warzywach i wciśnij ją w wywar. Na wierzchu ułóż kluski, szczelnie przykryj i gotuj 15 minut bez podnoszenia pokrywki. Mają urosnąć dwukrotnie, a w środku być puszyste, bez surowego ciasta."]},
+  {"timer": null,
+   "en": ["Serve in deep bowls", "Taste the broth and add salt if it needs it. Share out the ribs, vegetables and greens among 6 deep bowls, put 2 doughboys in each and ladle the hot broth around them."],
+   "pl": ["Rozłóż do misek", "Spróbuj wywaru i w razie potrzeby dosól. Rozdziel żeberka, warzywa i zieleninę do 6 głębokich misek, dodaj po 2 kluski i zalej gorącym wywarem."]}
+ ]
+}

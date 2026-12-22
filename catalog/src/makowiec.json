@@ -1,0 +1,82 @@
+{
+ "slug": "makowiec",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 60, "rest": 165},
+ "serves": 12,
+ "kcal_est": 450,
+ "en": {
+  "title": "Makowiec",
+  "subtitle": "Two yeast rolls with a thick honey and poppy seed filling and lemon icing",
+  "cuisine": "Polish",
+  "tags": ["christmas", "cake", "nuts", "honey"],
+  "intro": "Here there is more filling than dough, as there should be. The poppy seeds are simmered and ground twice, then mixed with honey, walnuts, raisins and orange peel. The rolls are baked wrapped in paper, so they stay an even shape and hardly ever split.",
+  "chef_tip": "Poppy seeds have to be ground, not just blended: a blender cuts them unevenly and the filling stays gritty. Without a mincer, buy ready-ground poppy seeds, pour 300 ml boiling milk over them and leave for 30 minutes instead of simmering.",
+  "make_ahead": "Well wrapped, makowiec stays moist for 5 days, and many people like it best on the second. Without icing it can be frozen for up to 3 months.",
+  "pairing": "Tea with lemon, black coffee, or a glass of cold milk for children.",
+  "inspired_by": "Polish home baking for Christmas and Easter"
+ },
+ "pl": {
+  "title": "Makowiec",
+  "subtitle": "Dwie drożdżowe strucle z grubą warstwą maku, miodem, bakaliami i lukrem",
+  "cuisine": "polska",
+  "tags": ["Boże Narodzenie", "ciasto", "orzechy", "miód"],
+  "intro": "Masy jest tu więcej niż ciasta, czyli tak, jak powinno być. Mak gotujemy, mielimy dwa razy i mieszamy z miodem, orzechami, rodzynkami i skórką pomarańczową. Strucle pieką się zawinięte w papier, dlatego trzymają kształt i prawie nigdy nie pękają.",
+  "chef_tip": "Mak trzeba zmielić w maszynce, bo blender tnie go nierówno i masa zgrzyta w zębach. Nie masz maszynki? Kup mak już zmielony i zamiast go gotować, zalej go 300 ml wrzącego mleka i odstaw na 30 minut.",
+  "make_ahead": "Dobrze zawinięty makowiec nie wysycha przez 5 dni, a wiele osób najbardziej lubi go na drugi dzień. Bez lukru możesz go zamrozić nawet na 3 miesiące.",
+  "pairing": "Herbata z cytryną, czarna kawa, a dla dzieci szklanka zimnego mleka.",
+  "inspired_by": "polskie domowe wypieki na Boże Narodzenie i Wielkanoc"
+ },
+ "ingredients": [
+  {"en": "For the poppy seed filling", "pl": "Masa makowa", "items": [
+   [250, "g", "poppy seeds", "blue, whole", "mak niebieski", "niemielony"],
+   [750, "ml", "water", "", "woda", ""],
+   [20, "g", "butter", "", "masło", ""],
+   [100, "g", "runny honey", "", "płynny miód", ""],
+   [50, "g", "caster sugar", "", "drobny cukier do wypieków", ""],
+   [80, "g", "walnuts", "chopped", "orzechy włoskie", "posiekane"],
+   [60, "g", "raisins", "", "rodzynki", ""],
+   [40, "g", "candied orange peel", "finely chopped", "kandyzowana skórka pomarańczowa", "drobno posiekana"],
+   [1, "tbsp", "grated orange zest", "from an unwaxed orange", "skórka otarta z pomarańczy", "wyszorowanej i sparzonej"],
+   [2, "", "egg whites", "", "białka", ""]
+  ]},
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [350, "g", "strong white flour", "", "mąka pszenna typ 550", ""],
+   [7, "g", "instant dried yeast", "or 20 g fresh", "drożdże instant", "lub 20 g świeżych"],
+   [50, "g", "caster sugar", "", "drobny cukier do wypieków", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [160, "ml", "whole milk", "lukewarm", "mleko", "letnie"],
+   [2, "", "egg yolks", "the whites go into the filling", "żółtka", "białka pójdą do masy"],
+   [60, "g", "butter", "melted and cooled", "masło", "stopione i przestudzone"]
+  ]},
+  {"en": "For the icing", "pl": "Lukier", "items": [
+   [120, "g", "icing sugar", "", "cukier puder", ""],
+   [1.5, "tbsp", "lemon juice", "", "sok z cytryny", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Cook the poppy seeds", "Rinse the poppy seeds in a very fine sieve. Put them in a pan with the water, bring to the boil and simmer over the lowest heat for 20 minutes. Tip into a sieve lined with muslin, drain, cool and squeeze out as much water as you can."],
+   "pl": ["Ugotuj mak", "Opłucz mak na bardzo gęstym sicie. Przełóż do garnka, zalej wodą, zagotuj i gotuj 20 minut na najmniejszym ogniu. Wylej na sito wyłożone gazą, odsącz, ostudź i jak najmocniej odciśnij z wody."]},
+  {"timer": 75,
+   "en": ["Make the dough", "Mix the flour, yeast, sugar and salt. Add the milk, egg yolks and melted butter and knead for about 10 minutes, until smooth and elastic. Cover and leave in a warm place for 60–75 minutes, until doubled in size."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z drożdżami, cukrem i solą. Dodaj mleko, żółtka i stopione masło i wyrabiaj około 10 minut, aż ciasto będzie gładkie i elastyczne. Przykryj i zostaw w ciepłym miejscu na 60–75 minut, aż podwoi objętość."]},
+  {"timer": 5,
+   "en": ["Make the filling", "Put the poppy seeds twice through a mincer fitted with the finest plate. Melt the 20 g butter with the honey and 50 g sugar in a wide pan, add the poppy seeds, walnuts, raisins, candied peel and orange zest and cook for 5 minutes, stirring. Leave to cool. Whisk the egg whites until stiff and fold them in."],
+   "pl": ["Przygotuj masę makową", "Przepuść mak dwa razy przez maszynkę z najdrobniejszym sitkiem. W szerokim garnku rozpuść 20 g masła z miodem i 50 g cukru, dodaj mak, orzechy, rodzynki i obie skórki pomarańczowe: kandyzowaną i otartą. Smaż 5 minut, mieszając. Ostudź. Ubij białka na sztywną pianę i delikatnie wmieszaj je do masy."]},
+  {"timer": null,
+   "en": ["Roll up", "Halve the dough. Roll each half on a floured surface into a rectangle about 25 × 30 cm. Spread with half the filling, leaving 2 cm free along the edges. Roll up tightly from the longer side, tuck the ends under and pinch the seam."],
+   "pl": ["Zwiń strucle", "Podziel ciasto na pół. Każdą część rozwałkuj na blacie podsypanym mąką na prostokąt około 25 × 30 cm. Rozsmaruj połowę masy, zostawiając przy brzegach po 2 cm wolnego ciasta. Zwiń ciasno od dłuższego boku, końce podwiń pod spód i zlep brzeg."]},
+  {"timer": 30,
+   "en": ["Wrap and prove", "Lay each roll seam side down on a sheet of baking paper and wrap it loosely, leaving a gap of about 1.5 cm for it to grow. Leave the ends open. Put both on a baking tray and leave for 30 minutes."],
+   "pl": ["Zawiń w papier i odstaw", "Każdą struclę połóż zlepieniem do dołu na arkuszu papieru do pieczenia. Zawiń ją luźno, zostawiając około 1,5 cm zapasu, żeby miała gdzie rosnąć. Boki papieru zostaw otwarte. Przełóż obie na blachę i odstaw na 30 minut."]},
+  {"timer": 35,
+   "en": ["Bake", "Heat the oven to 170°C fan and bake the rolls in their paper for 30–35 minutes, until well browned; look inside the paper to check. Leave on a rack for 10 minutes, then unwrap and cool for at least 1 hour."],
+   "pl": ["Upiecz", "Rozgrzej piekarnik do 170°C z termoobiegiem i piecz strucle w papierze 30–35 minut, aż dobrze się zrumienią. Zajrzyj pod papier, żeby to sprawdzić. Zostaw na kratce na 10 minut, potem odwiń i studź jeszcze co najmniej 1 godzinę."]},
+  {"timer": null,
+   "en": ["Ice and slice", "Stir the icing sugar with the lemon juice to a thick icing and pour it over the cold rolls. Let it set, then cut into slices about 2 cm thick."],
+   "pl": ["Polukruj i pokrój", "Utrzyj cukier puder z sokiem z cytryny na gęsty lukier i polej nim zimne strucle. Gdy zastygnie, krój makowiec na plastry grubości około 2 cm."]}
+ ]
+}

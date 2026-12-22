@@ -1,0 +1,65 @@
+{
+ "slug": "changua",
+ "category": "Soup",
+ "country": "Colombia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 5, "cook": 15, "rest": 0},
+ "serves": 4,
+ "kcal_est": 340,
+ "en": {
+  "title": "Changua",
+  "subtitle": "Bogotá breakfast soup of milk and water with poached eggs, spring onion and coriander",
+  "cuisine": "Colombian",
+  "tags": ["breakfast", "eggs", "quick", "budget"],
+  "intro": "Milk soup, but a savoury one. In Bogotá and the Boyacá highlands, where mornings are cold all year round, people eat it for breakfast. It takes 20 minutes and is said to settle the stomach after a long night. It tastes gentle and slightly sweet from the milk, with sharp raw spring onion on top and a piece of toast soaking at the bottom.",
+  "chef_tip": "Crack each egg into a cup first and slide it in close to the surface; the liquid must only tremble, because hard boiling breaks the eggs and can curdle the milk. For a richer bowl, put a slice of mild melting cheese on the toast.",
+  "make_ahead": "This one is cooked and eaten at once. You can only chop the onion and coriander the evening before and toast the bread in advance.",
+  "pairing": "Hot chocolate made with water, the usual Bogotá breakfast drink, or black coffee.",
+  "inspired_by": "breakfasts in Bogotá and Boyacá"
+ },
+ "pl": {
+  "title": "Changua",
+  "subtitle": "Śniadaniowa zupa mleczna z Bogoty, na słono: z jajkiem w koszulce, dymką i kolendrą",
+  "cuisine": "kolumbijska",
+  "tags": ["na śniadanie", "jajka", "szybkie", "tanie"],
+  "intro": "Zupa mleczna, ale na słono. W Bogocie i na płaskowyżu Boyacá, gdzie ranki są chłodne przez cały rok, jada się ją na śniadanie, a podobno pomaga też po zbyt długiej nocy. Jest delikatna, prawie słodkawa od mleka, z ostrą surową dymką na wierzchu i grzanką, która powoli nasiąka na dnie miski. Całość zajmuje 20 minut.",
+  "chef_tip": "Każde jajko wbij najpierw do filiżanki i zsuń do zupy z jak najmniejszej wysokości. Płyn ma ledwie drżeć: jeśli mocno zawrze, jajka się porwą, a mleko może się zwarzyć. Gdy chcesz zjeść coś konkretniejszego, połóż na grzance plaster łagodnego żółtego sera.",
+  "make_ahead": "Changui nie robi się na zapas. Wieczorem możesz najwyżej posiekać dymkę i kolendrę oraz przygotować grzanki.",
+  "pairing": "W Bogocie pija się do niej gorącą czekoladę na wodzie. Czarna kawa też pasuje.",
+  "inspired_by": "śniadania w Bogocie i Boyacá"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [500, "ml", "water", "", "woda", ""],
+   [750, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [4, "", "spring onions", "white and green parts chopped separately", "dymki", "białe i zielone części posiekane osobno"],
+   [1, "", "garlic clove", "finely chopped", "ząbek czosnku", "drobno posiekany"],
+   [15, "g", "fresh coriander", "stalks and leaves chopped separately", "świeża kolendra", "łodyżki i listki posiekane osobno"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [4, "", "eggs", "very fresh", "jajka", "bardzo świeże"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [160, "g", "country bread", "stale, in 4 slices", "chleb wiejski", "czerstwy, 4 kromki"],
+   [20, "g", "unsalted butter", "", "masło", ""],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Flavour the water", "Bring the water to the boil with the white parts of the spring onions, garlic, coriander stalks and salt. Simmer for 5 minutes, until the onion is soft and the water tastes of it."],
+   "pl": ["Ugotuj wywar", "Zagotuj wodę z białą częścią dymki, czosnkiem, łodyżkami kolendry i solą. Gotuj na małym ogniu 5 minut, aż cebulka zmięknie i odda smak."]},
+  {"timer": 4,
+   "en": ["Add the milk", "Pour in the milk and heat slowly for about 4 minutes, until steam rises and small bubbles appear at the edge. Do not let it boil up; milk catches and overflows in seconds."],
+   "pl": ["Wlej mleko", "Dolej mleko i podgrzewaj powoli, około 4 minut, aż zacznie parować, a przy brzegu pojawią się drobne bąbelki. Pilnuj garnka, bo mleko lubi wykipieć."]},
+  {"timer": 4,
+   "en": ["Poach the eggs", "Slide the eggs in one by one, leaving space between them. Keep the heat low and cook for 3–4 minutes without stirring, until the whites are set and the yolks still soft."],
+   "pl": ["Ugotuj jajka", "Wpuszczaj jajka po jednym, tak żeby się nie stykały. Trzymaj na małym ogniu 3–4 minuty i nie mieszaj. Białka mają się ściąć, a żółtka pozostać płynne."]},
+  {"timer": null,
+   "en": ["Toast the bread", "While the eggs cook, toast the bread until crisp and spread it with the butter. Put a slice in the bottom of each of 4 warm bowls, whole or torn into pieces."],
+   "pl": ["Zrób grzanki", "Tymczasem opiecz chleb w tosterze albo na suchej patelni, aż będzie chrupiący, i posmaruj go masłem. Włóż po kromce do 4 podgrzanych misek, w całości albo porwaną."]},
+  {"timer": null,
+   "en": ["Ladle and finish", "Lift an egg onto each slice of toast with a slotted spoon and ladle the hot soup around it. Scatter with the spring onion greens and coriander leaves, grind over some pepper and eat at once."],
+   "pl": ["Rozlej i podaj", "Łyżką cedzakową przełóż po jajku na każdą grzankę i zalej gorącą zupą. Posyp zieloną dymką i listkami kolendry, dopraw pieprzem. Jedz od razu, póki chleb całkiem nie rozmięknie."]}
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "slug": "pineapple-cakes",
+ "category": "Dessert",
+ "country": "Taiwan",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 60, "cook": 75, "rest": 60},
+ "serves": 8,
+ "kcal_est": 385,
+ "en": {
+  "title": "Pineapple Cakes (Feng Li Su)",
+  "subtitle": "Small square shortbreads filled with thick, tangy pineapple jam",
+  "cuisine": "Taiwanese",
+  "tags": ["biscuits", "fruit", "make ahead", "new year"],
+  "intro": "Boxes of feng li su are the present people bring home from Taiwan, and the first thing offered with tea at Lunar New Year. In Taiwanese Hokkien the word for pineapple sounds like “prosperity comes”, which explains a good deal. The pastry is short, milky and hardly sweet. The filling is cooked down until it is chewy and still a little sharp.",
+  "chef_tip": "The jam is ready when a spoon drawn across the pan leaves a clean track that does not close. If it is any wetter it will burst through the pastry. No square moulds? Use a mini muffin tin or metal cutters set on baking paper.",
+  "make_ahead": "Make the jam up to a week ahead. The baked cakes keep for 7 days in a tin and are best from the second day, when the pastry softens a little.",
+  "pairing": "High-mountain oolong tea, or black coffee.",
+  "inspired_by": "Taiwanese pastry shops"
+ },
+ "pl": {
+  "title": "Feng li su, ciastka z ananasem",
+  "subtitle": "Kruche kwadratowe ciasteczka z gęstym, lekko kwaśnym nadzieniem ananasowym",
+  "cuisine": "tajwańska",
+  "tags": ["ciasteczka", "owoce", "do zrobienia wcześniej", "Nowy Rok"],
+  "intro": "Kto wraca z Tajwanu, przywozi pudełko tych ciastek. W Księżycowy Nowy Rok częstuje się nimi gości do herbaty, bo po tajwańsku słowo „ananas” brzmi jak „nadchodzi pomyślność”. Kruche ciasto z mlekiem w proszku jest maślane i prawie niesłodkie, za to nadzienie, smażone jak powidła, jest ciągnące i lekko kwaśne.",
+  "chef_tip": "Ananasa smaż tak długo, aż łyżka przeciągnięta po dnie zostawi ślad, który się nie zalewa. Rzadsze nadzienie rozsadzi ciasto w piekarniku. Zamiast kwadratowych foremek może być blaszka na minimuffinki albo metalowe wykrawacze ustawione na papierze do pieczenia.",
+  "make_ahead": "Nadzienie usmaż nawet tydzień wcześniej. Upieczone ciastka trzymaj w puszce do 7 dni. Najlepsze są od drugiego dnia, gdy ciasto trochę zmięknie.",
+  "pairing": "Wysokogórski oolong albo czarna kawa.",
+  "inspired_by": "tajwańskie cukiernie"
+ },
+ "ingredients": [
+  {"en": "For the pineapple jam", "pl": "Nadzienie", "items": [
+   [1000, "g", "pineapple", "peeled and cored weight, from 1 large ripe fruit", "ananas", "waga po obraniu i usunięciu rdzenia, z 1 dużego dojrzałego owocu"],
+   [80, "g", "rock sugar", "or granulated sugar", "cukier w kryształach (rock sugar)", "albo zwykły cukier"],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""]
+  ]},
+  {"en": "For the pastry", "pl": "Ciasto", "items": [
+   [150, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [40, "g", "icing sugar", "sifted", "cukier puder", "przesiany"],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "", "egg yolks", "", "żółtka", ""],
+   [200, "g", "plain flour", "plus a little for shaping", "mąka pszenna", "typ 450, plus trochę do formowania"],
+   [40, "g", "milk powder", "full fat", "mleko w proszku", "pełne"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 50,
+   "en": ["Cook the jam", "Chop the pineapple very finely, or pulse it briefly in a food processor, keeping some fibres. Put it with its juice in a wide pan, add the rock sugar and simmer over medium heat for 45–50 minutes, stirring more and more often towards the end. Add the lemon juice for the last 5 minutes. You need about 300 g of dark gold, very thick jam."],
+   "pl": ["Usmaż nadzienie", "Ananasa posiekaj jak najdrobniej albo krótko rozdrobnij w malakserze, tak żeby zostało trochę włókien. Przełóż z sokiem na szeroką patelnię, dodaj cukier w kryształach i smaż 45–50 minut na średnim ogniu, pod koniec coraz częściej mieszając. Na ostatnie 5 minut wlej sok z cytryny. Powinno wyjść ok. 300 g bardzo gęstej, ciemnozłotej masy."]},
+  {"timer": 30,
+   "en": ["Cool and portion", "Spread the jam on a plate and leave until cold, about 30 minutes. With damp hands roll it into 16 balls of about 18 g each and put them in the fridge."],
+   "pl": ["Ostudź i podziel", "Rozsmaruj nadzienie na talerzu i ostudź, zajmie to około 30 minut. Zwilżonymi dłońmi ulep 16 kulek po ok. 18 g i wstaw je do lodówki."]},
+  {"timer": 30,
+   "en": ["Make the pastry", "Beat the butter with the icing sugar and salt until pale, then beat in the egg yolks one at a time. Sift in the flour and milk powder and fold with a spatula just until there is no dry flour. Flatten the dough, wrap it and chill for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Utrzyj masło z cukrem pudrem i solą na jasną masę, po czym wmieszaj żółtka, jedno po drugim. Przesiej mąkę i mleko w proszku, wymieszaj szpatułką tylko do połączenia. Spłaszcz ciasto, zawiń i wstaw na 30 minut do lodówki."]},
+  {"timer": null,
+   "en": ["Wrap the filling", "Heat the oven to 160°C fan. Divide the pastry into 16 pieces of about 28 g. Flatten one on a floured palm, put a ball of jam in the middle and ease the pastry up around it until it closes. Roll it smooth between your hands."],
+   "pl": ["Zawiń nadzienie", "Rozgrzej piekarnik do 160°C z termoobiegiem. Podziel ciasto na 16 części po ok. 28 g. Spłaszcz jedną na oprószonej mąką dłoni, połóż na środku kulkę nadzienia i naciągaj ciasto ku górze, aż się zamknie. Wygładź, tocząc w dłoniach."]},
+  {"timer": null,
+   "en": ["Press into the moulds", "Stand sixteen 5 × 5 cm metal moulds on a lined baking tray. Put a ball in each and press with a flat object, or your fingers, until the pastry fills the corners and the top is level. If you have fewer moulds, bake in batches and keep the rest cold."],
+   "pl": ["Wciśnij w foremki", "Ustaw na blasze z papierem do pieczenia szesnaście metalowych foremek 5 × 5 cm. Do każdej włóż kulkę i dociśnij czymś płaskim albo palcami, tak żeby ciasto wypełniło rogi, a wierzch był równy. Masz mniej foremek? Piecz partiami, a resztę trzymaj w lodówce."]},
+  {"timer": 22,
+   "en": ["Bake until golden", "Bake for 12 minutes, turn each cake over together with its mould and bake for another 10 minutes, until both sides are evenly golden. Leave in the moulds for 10 minutes, as the pastry is fragile when hot, then lift the moulds off and cool on a rack. Serve 2 cakes per person."],
+   "pl": ["Upiecz na złoto", "Piecz 12 minut, odwróć każde ciastko razem z foremką i piecz jeszcze 10 minut, aż będzie równo zezłocone z obu stron. Zostaw w foremkach na 10 minut, bo gorące łatwo się łamie, potem je zdejmij i ostudź ciastka na kratce. Podawaj po 2 na osobę."]}
+ ]
+}

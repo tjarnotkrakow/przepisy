@@ -1,0 +1,77 @@
+{
+ "slug": "wiener-schnitzel",
+ "category": "Main",
+ "country": "Austria",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 35, "rest": 30},
+ "serves": 4,
+ "kcal_est": 710,
+ "en": {
+  "title": "Wiener Schnitzel",
+  "subtitle": "Thin breaded veal fried in clarified butter, with potato salad, lingonberries and lemon",
+  "cuisine": "Austrian",
+  "tags": ["veal", "fried", "family dinner"],
+  "intro": "In Austria the name Wiener Schnitzel is protected: it has to be veal, and the pork version must be called something else. The meat is beaten thin, breaded at the last minute and fried in plenty of hot clarified butter, so that the coating puffs up and comes away from the meat. It comes with a Viennese potato salad, dressed with broth and mustard instead of mayonnaise.",
+  "chef_tip": "Do not press the breadcrumbs down, and swirl the pan while frying so that hot butter runs over the top. That is what makes the coating puff up in waves.",
+  "make_ahead": "The potato salad can be made a day ahead; take it out of the fridge an hour before serving. The veal can be beaten thin in the morning, but bread it only just before frying, or the coating will go soggy.",
+  "pairing": "A dry Grüner Veltliner or a cold lager. For children, elderflower cordial with sparkling water.",
+  "inspired_by": "Viennese inns"
+ },
+ "pl": {
+  "title": "Sznycel wiedeński",
+  "subtitle": "Cienka cielęcina w panierce, smażona na maśle klarowanym, z sałatką ziemniaczaną i brusznicami",
+  "cuisine": "austriacka",
+  "tags": ["cielęcina", "smażone", "rodzinny obiad"],
+  "intro": "W Austrii nazwa jest chroniona: Wiener Schnitzel musi być z cielęciny, a sznycel wieprzowy trzeba nazwać inaczej. Mięso rozbija się cienko, panieruje w ostatniej chwili i smaży na dużej ilości gorącego masła klarowanego, dzięki czemu panierka puchnie i odstaje od mięsa. Do tego wiedeńska sałatka ziemniaczana z bulionem i musztardą, bez majonezu.",
+  "chef_tip": "Nie dociskaj bułki tartej, a podczas smażenia poruszaj patelnią, żeby gorące masło przelewało się po wierzchu sznycla. Dzięki temu panierka urośnie i się pofaluje.",
+  "make_ahead": "Sałatkę ziemniaczaną możesz zrobić dzień wcześniej, tylko wyjmij ją z lodówki godzinę przed podaniem. Cielęcinę da się rozbić rano, ale panieruj ją tuż przed smażeniem, bo inaczej panierka rozmięknie.",
+  "pairing": "Wytrawny grüner veltliner albo zimny lager. Dla dzieci woda gazowana z syropem z kwiatów czarnego bzu.",
+  "inspired_by": "wiedeńskie gospody"
+ },
+ "ingredients": [
+  {"en": "For the schnitzel", "pl": "Sznycle", "items": [
+   [4, "", "veal escalopes", "about 140 g each", "sznycle cielęce", "po około 140 g każdy, najlepiej z udźca"],
+   [60, "g", "plain flour", "", "mąka pszenna", ""],
+   [2, "", "eggs", "", "jajka", ""],
+   [120, "g", "breadcrumbs", "fine, dry and plain, not panko", "bułka tarta", "drobna, zwykła, nie panko"],
+   [300, "g", "clarified butter", "for frying", "masło klarowane", "do smażenia"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground white pepper", "to taste", "świeżo mielony biały pieprz", "do smaku"]
+  ]},
+  {"en": "For the potato salad", "pl": "Sałatka ziemniaczana", "items": [
+   [700, "g", "waxy potatoes", "small, unpeeled", "ziemniaki sałatkowe", "małe, nieobrane"],
+   [100, "ml", "beef stock", "hot", "bulion wołowy", "gorący"],
+   [1, "", "red onion", "finely chopped", "czerwona cebula", "drobno posiekana"],
+   [2, "tbsp", "white wine vinegar", "", "ocet z białego wina", ""],
+   [1, "tbsp", "Dijon mustard", "", "musztarda dijon", ""],
+   [3, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [2, "tbsp", "chives", "finely snipped", "szczypiorek", "drobno posiekany"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [100, "g", "lingonberries", "preserved, from a jar", "borówki brusznice", "ze słoika, np. „borówka do mięs”"],
+   [1, "", "lemon", "cut into wedges", "cytryna", "pokrojona w ćwiartki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Boil the potatoes", "Boil the potatoes in their skins in salted water for 20–25 minutes, until tender. Drain, peel while still hot and cut into slices about 5 mm thick."],
+   "pl": ["Ugotuj ziemniaki", "Ziemniaki w mundurkach gotuj w osolonej wodzie 20–25 minut, do miękkości. Odcedź, obierz jeszcze gorące i pokrój w plasterki grubości około 5 mm."]},
+  {"timer": 30,
+   "en": ["Dress the salad", "Mix the hot stock with the onion, vinegar, mustard and sugar, pour it over the warm potatoes and stir gently until the liquid turns creamy. Add the sunflower oil, salt and pepper. Leave at room temperature for 30 minutes and scatter with the chives."],
+   "pl": ["Zrób sałatkę", "Gorący bulion wymieszaj z cebulą, octem, musztardą i cukrem, zalej nim ciepłe ziemniaki i mieszaj delikatnie, aż sos lekko zgęstnieje. Dodaj olej, sól i pieprz. Zostaw w temperaturze pokojowej na 30 minut, a potem posyp szczypiorkiem."]},
+  {"timer": null,
+   "en": ["Beat the veal", "Lay the veal between two sheets of cling film and beat it with the flat side of a mallet until 4 mm thick and about 20 cm across. Season on both sides with salt and white pepper."],
+   "pl": ["Rozbij mięso", "Ułóż cielęcinę między dwoma kawałkami folii spożywczej i rozbij gładką stroną tłuczka na płaty grubości 4 mm i szerokości około 20 cm. Oprósz z obu stron solą i białym pieprzem."]},
+  {"timer": null,
+   "en": ["Bread the schnitzels", "Put the flour, the lightly beaten eggs and the breadcrumbs on three plates. Coat each escalope in flour and shake it well, pull it through the egg, then turn it in the breadcrumbs without pressing. Fry straight away."],
+   "pl": ["Opanieruj sznycle", "Na trzy talerze wyłóż mąkę, lekko roztrzepane jajka i bułkę tartą. Każdy sznycel oprósz mąką i strzepnij nadmiar, zanurz w jajku i obtocz w bułce, nie dociskając. Od razu smaż."]},
+  {"timer": 10,
+   "en": ["Fry in clarified butter", "Heat the clarified butter in a large frying pan to 170°C; it should be about 5 mm deep. Fry the schnitzels one or two at a time for about 2 minutes on each side, swirling the pan, until golden. Drain briefly on kitchen paper."],
+   "pl": ["Usmaż na maśle klarowanym", "Na dużej patelni rozgrzej masło klarowane do 170°C, warstwa powinna mieć około 5 mm. Smaż najwyżej dwa sznycle naraz, po około 2 minuty z każdej strony, poruszając patelnią, aż się zezłocą. Na chwilę odłóż na ręcznik papierowy."]},
+  {"timer": null,
+   "en": ["Serve", "Serve at once with the potato salad, lingonberries and a wedge of lemon to squeeze over the coating."],
+   "pl": ["Podaj od razu", "Podawaj natychmiast, z sałatką ziemniaczaną, brusznicami i ćwiartką cytryny do skropienia panierki."]}
+ ]
+}

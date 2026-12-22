@@ -1,0 +1,66 @@
+{
+ "slug": "frittatensuppe",
+ "category": "Soup",
+ "country": "Austria",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 30, "rest": 20},
+ "serves": 4,
+ "kcal_est": 290,
+ "en": {
+  "title": "Frittatensuppe",
+  "subtitle": "Clear beef broth with thin strips of chive pancake",
+  "cuisine": "Austrian",
+  "tags": ["clear soup", "beef", "eggs"],
+  "intro": "Austrians put sliced pancakes in their broth the way others put in noodles. The strips are called Frittaten, and they soak up the broth without falling apart. It is a standard first course in Austrian inns and a very good way to use up a couple of leftover pancakes.",
+  "chef_tip": "Do not boil the strips in the broth, because then they swell and turn to mush. Put them in the bowls and pour the hot broth over at the table.",
+  "make_ahead": "The pancakes can be fried a day ahead and kept in the fridge, stacked and covered; slice them cold. The strips also freeze well.",
+  "pairing": "A small glass of dry white wine, or simply water before a heavier main course.",
+  "inspired_by": "Austrian inns"
+ },
+ "pl": {
+  "title": "Frittatensuppe",
+  "subtitle": "Rosół wołowy z cienko pokrojonymi naleśnikami ze szczypiorkiem",
+  "cuisine": "austriacka",
+  "tags": ["zupa czysta", "wołowina", "jajka"],
+  "intro": "Austriacy podają do rosołu pokrojone naleśniki tak, jak my makaron. Cienkie paski, czyli Frittaten, nasiąkają rosołem, ale się nie rozpadają. To klasyczne pierwsze danie w austriackich gospodach i świetny pomysł na kilka naleśników, które zostały z obiadu.",
+  "chef_tip": "Nie gotuj pasków w rosole, bo wtedy napęcznieją i się rozpadną. Włóż je do talerzy i zalej wrzącym rosołem tuż przed jedzeniem.",
+  "make_ahead": "Naleśniki możesz usmażyć dzień wcześniej i trzymać w lodówce pod przykryciem, a pokroić na zimno. Same paski dobrze się mrożą.",
+  "pairing": "Kieliszek wytrawnego białego wina, a jeśli po zupie czeka treściwe drugie danie, po prostu woda.",
+  "inspired_by": "austriackie gospody"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1200, "ml", "beef stock", "strong and clear, ideally homemade", "bulion wołowy", "mocny i klarowny, najlepiej domowy rosół"],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [2, "tbsp", "chives", "finely snipped, to serve", "szczypiorek", "drobno posiekany, do podania"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground white pepper", "to taste", "świeżo mielony biały pieprz", "do smaku"]
+  ]},
+  {"en": "For the pancakes", "pl": "Naleśniki", "items": [
+   [125, "g", "plain flour", "", "mąka pszenna", ""],
+   [250, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [3, "", "eggs", "", "jajka", ""],
+   [30, "g", "unsalted butter", "melted", "masło", "roztopione"],
+   [1, "tbsp", "chives", "finely snipped", "szczypiorek", "drobno posiekany"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Make the batter", "Whisk the flour with the milk and a pinch of salt until smooth, then whisk in the eggs, half the melted butter and 1 tablespoon of chives. Leave to stand for 20 minutes. The batter should be as thin as pouring cream."],
+   "pl": ["Zrób ciasto", "Wymieszaj trzepaczką mąkę z mlekiem i szczyptą soli, a gdy znikną grudki, dodaj jajka, połowę roztopionego masła i 1 łyżkę szczypiorku. Odstaw na 20 minut. Ciasto ma być rzadkie jak śmietanka."]},
+  {"timer": 20,
+   "en": ["Fry the pancakes", "Heat a 24 cm frying pan over a medium heat and brush it with a little of the remaining butter. Pour in a small ladleful of batter, tilt the pan to spread it thinly and fry for about 1 minute on each side. You will get about 8 pancakes."],
+   "pl": ["Usmaż naleśniki", "Rozgrzej na średnim ogniu patelnię o średnicy 24 cm i posmaruj ją odrobiną pozostałego masła. Wlej małą chochelkę ciasta, rozprowadź cienko i smaż około 1 minuty z każdej strony. Powinno wyjść około 8 naleśników."]},
+  {"timer": null,
+   "en": ["Slice them into strips", "Leave the pancakes to cool a little, roll them up tightly and cut across into strips about 3 mm wide. Loosen the strips with your fingers."],
+   "pl": ["Pokrój w paski", "Lekko przestudzone naleśniki zwiń ciasno w rulony i pokrój w poprzek na paski szerokości około 3 mm. Rozdziel je palcami."]},
+  {"timer": 10,
+   "en": ["Heat the broth", "Bring the stock to the boil with the bay leaf, lower the heat and simmer for 10 minutes. Season with salt and white pepper and take out the bay leaf."],
+   "pl": ["Podgrzej rosół", "Zagotuj rosół z liściem laurowym, zmniejsz ogień i gotuj jeszcze 10 minut. Dopraw solą i białym pieprzem, wyjmij liść."]},
+  {"timer": null,
+   "en": ["Serve", "Divide the pancake strips between warm bowls, pour over the very hot broth and scatter with the remaining 2 tablespoons of chives. Serve at once."],
+   "pl": ["Podaj", "Włóż paski naleśników do ogrzanych głębokich talerzy, zalej bardzo gorącym rosołem i posyp pozostałymi 2 łyżkami szczypiorku. Podawaj od razu."]}
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "slug": "patatnik",
+ "category": "Main",
+ "country": "Bulgaria",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 45, "rest": 20},
+ "serves": 4,
+ "kcal_est": 470,
+ "en": {
+  "title": "Patatnik",
+  "subtitle": "Thick Rhodope potato cake with white cheese and mint, crusty on both sides",
+  "cuisine": "Bulgarian",
+  "tags": ["potatoes", "cheese", "budget", "comfort food"],
+  "intro": "High in the Rhodope mountains, where potatoes grow better than wheat, patatnik is baked slowly over a low flame until it has a brown crust above and below and a soft, almost creamy middle. What sets it apart from any other potato cake is the mint: the local dzhodzhen, a spearmint, used by the handful. The salty cheese softens between the shreds.",
+  "chef_tip": "Patience matters more than a hot pan. If the crust browns in the first 10 minutes, the heat is too high and the middle will stay raw.",
+  "make_ahead": "Leftovers keep for 2 days in the fridge; fry the slices in a dry pan. Do not grate the potatoes in advance, because they turn grey.",
+  "pairing": "A glass of cold plain yoghurt or ayran, and a tomato salad.",
+  "inspired_by": "mountain villages of the Rhodopes"
+ },
+ "pl": {
+  "title": "Patatnik",
+  "subtitle": "Gruby placek ziemniaczany z Rodopów, z białym serem i miętą, przypieczony z obu stron",
+  "cuisine": "bułgarska",
+  "tags": ["ziemniaki", "ser", "tanie", "comfort food"],
+  "intro": "Ziemniaki udają się w Rodopach lepiej niż pszenica i to z nich powstaje patatnik. Smaży się go długo, na małym ogniu, aż z góry i z dołu złapie brązową skórkę, a w środku zostanie miękki, prawie kremowy. Od naszego placka ziemniaczanego różni się grubością, słonym serem i miętą, której daje się całą garść. Bułgarzy używają odmiany zwanej dżodżen.",
+  "chef_tip": "Tu liczy się cierpliwość, nie gorąca patelnia. Jeśli spód zbrązowieje w ciągu pierwszych 10 minut, ogień jest za duży i środek zostanie surowy.",
+  "make_ahead": "Resztę przechowasz w lodówce 2 dni; kawałki podsmaż na suchej patelni. Ziemniaków nie ścieraj na zapas, bo poszarzeją.",
+  "pairing": "Szklanka zimnego jogurtu albo ajranu i sałatka z pomidorów.",
+  "inspired_by": "górskie wsie w Rodopach"
+ },
+ "ingredients": [
+  {"en": "For the patatnik", "pl": "Patatnik", "items": [
+   [1000, "g", "waxy potatoes", "peeled weight", "ziemniaki sałatkowe", "waga po obraniu"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "", "onion", "about 150 g, coarsely grated", "cebula", "około 150 g, starta na grubych oczkach"],
+   [200, "g", "Balkan white cheese", "sirene, or feta, crumbled", "ser bałkański sałatkowy", "najlepiej sirene, może być feta, pokruszony"],
+   [2, "", "eggs", "", "jajka", ""],
+   [15, "g", "fresh mint", "spearmint if possible, chopped, or 1 tbsp dried", "świeża mięta", "najlepiej zielona (kłosowa), posiekana, albo 1 łyżka suszonej"],
+   [1, "tsp", "dried savory", "", "suszony cząber", ""],
+   [0.5, "tsp", "black pepper", "freshly ground", "czarny pieprz mielony", "świeżo zmielony"],
+   [50, "g", "unsalted butter", "", "masło", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Grate and salt the potatoes", "Grate the potatoes coarsely, toss with the salt and leave in a colander for 10 minutes. Squeeze out the liquid with your hands, not bone dry: a little moisture helps the potatoes steam through."],
+   "pl": ["Zetrzyj i posól ziemniaki", "Zetrzyj ziemniaki na grubych oczkach, wymieszaj z solą i zostaw w durszlaku na 10 minut. Odciśnij je dłońmi, ale nie do sucha, bo odrobina wilgoci pomoże im dojść w środku."]},
+  {"timer": null,
+   "en": ["Mix with cheese and mint", "Put the potatoes in a bowl with the onion, white cheese, eggs, mint, savory and pepper. Mix with your hands until everything is evenly spread. There is no need for more salt, as the cheese brings its own."],
+   "pl": ["Dodaj ser i miętę", "Przełóż ziemniaki do miski, dodaj cebulę, ser, jajka, miętę, cząber i pieprz. Wymieszaj rękami, żeby wszystko równo się rozłożyło. Więcej soli nie trzeba, wystarczy ta z sera."]},
+  {"timer": null,
+   "en": ["Fill the pan", "Melt half of the butter in a heavy 26 cm non-stick pan. Tip in the potato mixture, press it down into an even layer about 3 cm thick and pull the edges in with a spatula."],
+   "pl": ["Przełóż na patelnię", "Na ciężkiej patelni z nieprzywierającą powłoką, o średnicy 26 cm, rozpuść połowę masła. Wyłóż masę ziemniaczaną, dociśnij ją do równej warstwy grubości około 3 cm i wygładź brzegi łopatką."]},
+  {"timer": 25,
+   "en": ["Cook the first side", "Cover and cook over a low heat for 25 minutes. Give the pan a quarter turn now and then, so that the base browns evenly. The top should look set, and the edges should come away from the pan."],
+   "pl": ["Usmaż pierwszą stronę", "Przykryj i smaż na małym ogniu 25 minut. Co jakiś czas obróć patelnię o ćwierć obrotu, wtedy spód przyrumieni się równo. Wierzch ma się ściąć, a brzegi odstawać od patelni."]},
+  {"timer": 20,
+   "en": ["Turn and brown", "Slide the patatnik onto a large plate, put the rest of the butter in the pan, cover the plate with the pan and turn both over in one move. Cook uncovered over a low heat for 20 minutes, until the second side is brown and a knife goes in without meeting anything hard."],
+   "pl": ["Odwróć i przyrumień", "Zsuń placek na duży talerz, a na patelnię włóż resztę masła. Nakryj talerz patelnią i jednym ruchem odwróć. Smaż bez przykrycia na małym ogniu 20 minut, aż druga strona się zrumieni, a nóż wbity w środek nie trafi na nic twardego."]},
+  {"timer": 10,
+   "en": ["Rest and slice", "Turn the patatnik out onto a board and leave it for 10 minutes to firm up. Cut into wedges and serve hot or warm."],
+   "pl": ["Odczekaj i pokrój", "Wyłóż patatnik na deskę i zostaw na 10 minut, żeby stężał. Pokrój na trójkąty, podawaj gorący albo ciepły."]}
+ ]
+}

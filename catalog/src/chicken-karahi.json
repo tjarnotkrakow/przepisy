@@ -1,0 +1,72 @@
+{
+ "slug": "chicken-karahi",
+ "category": "Main",
+ "country": "Pakistan",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 45, "rest": 0},
+ "serves": 4,
+ "kcal_est": 780,
+ "en": {
+  "title": "Chicken karahi",
+  "subtitle": "Chicken on the bone cooked fast with tomatoes, ginger, green chillies and black pepper",
+  "cuisine": "Pakistani",
+  "tags": ["chicken", "curry", "spicy", "one pot"],
+  "intro": "It is named after the pan it is cooked and served in, a round-bottomed iron karahi set over a roaring flame. There is no onion and no added water, only tomatoes boiled down until they cling to the chicken. Roadside restaurants bring it to the table still sizzling, and everyone eats from the same pan with torn naan.",
+  "chef_tip": "Once the tomato skins are off, keep the heat high; a gentle simmer makes a watery stew. In winter, 600 g of good tinned plum tomatoes taste better than pale fresh ones.",
+  "make_ahead": "Best straight from the pan, but it keeps for 2 days in the fridge. Reheat over high heat and add fresh ginger and coriander again.",
+  "pairing": "Cold water with mint and lime.",
+  "inspired_by": "karahi restaurants on the road to Peshawar"
+ },
+ "pl": {
+  "title": "Kurczak karahi",
+  "subtitle": "Kurczak z kością smażony na dużym ogniu z pomidorami, imbirem, zielonym chili i pieprzem",
+  "cuisine": "pakistańska",
+  "tags": ["kurczak", "curry", "ostre", "z jednego garnka"],
+  "intro": "Karahi to żelazna patelnia z okrągłym dnem, trochę jak wok, i zarazem danie, które się w niej smaży i stawia na stole. Bez cebuli i bez kropli wody: sos to same pomidory, odparowane na dużym ogniu, aż oblepią kurczaka. W przydrożnych barach wszyscy jedzą z jednej patelni, rwąc naan. W domu wystarczy wok albo duża patelnia.",
+  "chef_tip": "Gdy zdejmiesz już skórki z pomidorów, trzymaj duży ogień, bo na małym wyjdzie wodnisty gulasz. Zimą zamiast bladych świeżych pomidorów weź 600 g dobrych całych z puszki.",
+  "make_ahead": "Najlepszy jest prosto z patelni, ale 2 dni w lodówce wytrzyma. Odgrzej na dużym ogniu i jeszcze raz posyp świeżym imbirem i kolendrą.",
+  "pairing": "Zimna woda z miętą i limonką.",
+  "inspired_by": "przydrożne bary na trasie do Peszawaru"
+ },
+ "ingredients": [
+  {"en": "For the karahi", "pl": "Karahi", "items": [
+   [1200, "g", "bone-in chicken thighs", "skinned, each chopped in two through the bone (ask the butcher)", "udka kurczaka z kością i skórą", "bez skóry, każde przerąbane na pół (poproś o to w sklepie)"],
+   [5, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [6, "", "garlic cloves", "finely grated", "ząbków czosnku", "drobno startych"],
+   [20, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [700, "g", "tomatoes", "ripe, halved", "pomidory", "dojrzałe, przekrojone na pół"],
+   [1, "tsp", "Kashmiri chilli powder", "or half sweet, half hot paprika", "chili kaszmirskie mielone", "albo pół na pół słodka i ostra papryka"],
+   [1, "tbsp", "coriander seeds", "toasted and coarsely crushed", "kolendra w ziarnach", "uprażona i grubo utłuczona"],
+   [1, "tsp", "cumin seeds", "toasted and crushed", "kmin rzymski (kumin)", "uprażony i utłuczony"],
+   [1.5, "tsp", "black peppercorns", "coarsely crushed", "ziarna czarnego pieprzu", "grubo utłuczone"],
+   [5, "", "green chillies", "3 slit lengthways, 2 sliced", "zielonych papryczek chili", "3 nacięte wzdłuż, 2 w plasterkach"]
+  ]},
+  {"en": "To finish and serve", "pl": "Na wierzch i do podania", "items": [
+   [20, "g", "fresh ginger", "in fine matchsticks", "świeży imbir", "w cienkich słupkach"],
+   [20, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [4, "", "naan breads", "warm, about 90 g each", "chlebki naan", "ciepłe, po ok. 90 g"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Brown the chicken", "Pat the chicken dry. Heat the oil in a wok or a large heavy pan over high heat, add the chicken and salt and fry for 10–12 minutes, turning, until the juices have boiled off and the pieces are golden."],
+   "pl": ["Obsmaż kurczaka", "Osusz mięso. W woku albo na dużej ciężkiej patelni mocno rozgrzej olej, włóż kurczaka, posól i smaż na dużym ogniu 10–12 minut, obracając, aż sok odparuje, a kawałki się zezłocą."]},
+  {"timer": 1,
+   "en": ["Add garlic and ginger", "Push the chicken to the sides, put the garlic and grated ginger in the middle and stir for about 1 minute, until they no longer smell raw. Mix with the chicken."],
+   "pl": ["Dodaj czosnek i imbir", "Zsuń kurczaka na boki, a na środek wrzuć czosnek i starty imbir. Mieszaj około 1 minuty, aż stracą surowy zapach, i połącz z mięsem."]},
+  {"timer": 8,
+   "en": ["Steam the tomatoes and skin them", "Lay the tomato halves over the chicken, cut side down. Cover and cook over medium heat for 8 minutes. The skins will wrinkle and lift: pull them off with tongs and throw them away."],
+   "pl": ["Zaparuj i obierz pomidory", "Połóż połówki pomidorów na kurczaku, przekrojem w dół. Przykryj i trzymaj na średnim ogniu 8 minut. Skórki się pomarszczą i zaczną odchodzić. Ściągnij je szczypcami i wyrzuć."]},
+  {"timer": 15,
+   "en": ["Boil the sauce down", "Mash the tomatoes into the pan, add the chilli powder, cumin and half of the crushed coriander seeds and turn the heat up high. Cook uncovered for 12–15 minutes, stirring often, until the sauce is thick, clings to the chicken and oil shows around the edge. The meat should reach 74°C and come easily off the bone."],
+   "pl": ["Odparuj sos", "Rozgnieć pomidory na patelni, wsyp chili, kumin i połowę tłuczonej kolendry, po czym mocno zwiększ ogień. Smaż bez przykrycia 12–15 minut, często mieszając, aż sos zgęstnieje i oblepi kurczaka, a przy brzegach pokaże się olej. Mięso ma mieć w środku 74°C i łatwo odchodzić od kości."]},
+  {"timer": 3,
+   "en": ["Add pepper and chillies", "Stir in the black pepper, the rest of the crushed coriander seeds and the 3 slit chillies. Cook for 2–3 minutes more. The pepper goes in late so that you can still smell it on the plate."],
+   "pl": ["Dopraw pieprzem i chili", "Wsyp utłuczony pieprz i resztę tłuczonej kolendry, dorzuć 3 nacięte papryczki. Smaż jeszcze 2–3 minuty. Pieprz trafia na patelnię tak późno, żeby nie stracił zapachu."]},
+  {"timer": null,
+   "en": ["Bring the pan to the table", "Scatter with the ginger matchsticks, the 2 sliced chillies and the fresh coriander. Serve from the pan, with warm naan to scoop up the sauce."],
+   "pl": ["Podaj na patelni", "Posyp słupkami imbiru, 2 papryczkami w plasterkach i świeżą kolendrą. Postaw patelnię na stole i podaj z ciepłym naanem do nabierania sosu."]}
+ ]
+}

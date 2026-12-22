@@ -1,0 +1,75 @@
+{
+ "slug": "kyiv-cake",
+ "category": "Dessert",
+ "country": "Ukraine",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 80, "cook": 140, "rest": 2400},
+ "serves": 12,
+ "kcal_est": 450,
+ "en": {
+  "title": "Kyiv Cake",
+  "subtitle": "Two crisp hazelnut meringue layers with vanilla and chocolate buttercream",
+  "cuisine": "Ukrainian",
+  "tags": ["cake", "nuts", "festive", "make ahead"],
+  "intro": "For decades, people leaving Kyiv by train carried a round box with a chestnut leaf on the lid. The cake inside was first made in 1956 at the city's Karl Marx confectionery factory, now Roshen. It has no sponge at all: two thick, crunchy discs of meringue and roasted nuts, with a custard buttercream that softens them just a little.",
+  "chef_tip": "Whites that have stood in the fridge for a day are thinner, whip evenly and give a drier meringue. Do not try to rush the baking with a hotter oven: the sugar would brown before the middle of the discs dries out.",
+  "make_ahead": "The baked discs keep for a week in a dry place, wrapped in paper. The assembled cake is at its best on days 2 and 3 and keeps for 5 days in the fridge.",
+  "pairing": "Strong coffee or black tea, and a small glass of the same Cognac that went into the cream.",
+  "inspired_by": "the Kyiv confectionery factory's 1950s classic"
+ },
+ "pl": {
+  "title": "Tort kijowski",
+  "subtitle": "Dwa chrupiące blaty bezowe z orzechami, przełożone kremem waniliowym i czekoladowym",
+  "cuisine": "ukraińska",
+  "tags": ["ciasto", "orzechy", "na święta", "do zrobienia wcześniej"],
+  "intro": "Przez dziesięciolecia z Kijowa wracało się pociągiem z okrągłym pudełkiem, które miało na wieczku liść kasztanowca. Tort powstał w 1956 roku w tamtejszej fabryce słodyczy im. Karola Marksa (dziś Roshen) i nie ma w nim ani okruszka biszkoptu. Są za to dwa grube, chrupiące blaty z bezy i prażonych orzechów oraz maślany krem na żółtkach, od którego beza odrobinę mięknie.",
+  "chef_tip": "Białka, które postały dobę w lodówce, są rzadsze, równo się ubijają i dają suchszą bezę. Nie przyspieszaj pieczenia wyższą temperaturą, bo cukier zbrązowieje, zanim blaty wyschną w środku.",
+  "make_ahead": "Upieczone blaty, zawinięte w papier, przeleżą tydzień w suchym miejscu. Złożony tort najlepszy jest na drugi i trzeci dzień, a w lodówce wytrzyma 5 dni.",
+  "pairing": "Mocna kawa albo czarna herbata, a dla dorosłych kieliszek tego samego koniaku, który poszedł do kremu.",
+  "inspired_by": "klasyk kijowskiej fabryki słodyczy z lat 50."
+ },
+ "ingredients": [
+  {"en": "For the nut meringue", "pl": "Blaty bezowe", "items": [
+   [6, "", "egg whites", "about 200 g in total", "białek jaj", "razem ok. 200 g"],
+   [250, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [150, "g", "hazelnuts", "or cashews", "orzechy laskowe", "albo nerkowce"],
+   [45, "g", "plain flour", "", "mąka pszenna", ""]
+  ]},
+  {"en": "For the buttercream", "pl": "Krem", "items": [
+   [3, "", "egg yolks", "", "żółtka", ""],
+   [150, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [180, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [250, "g", "unsalted butter", "at room temperature", "masło", "w temperaturze pokojowej"],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [1, "tbsp", "Cognac", "", "koniak", ""],
+   [2, "tbsp", "unsweetened cocoa powder", "sifted", "kakao", "przesiane"]
+  ]},
+  {"en": "To decorate", "pl": "Dekoracja", "items": [
+   [50, "g", "hazelnuts", "roasted and chopped", "orzechy laskowe", "uprażone i posiekane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 1440,
+   "en": ["Age the egg whites", "Pour the whites into a spotlessly clean bowl, cover loosely with paper and leave in the fridge for 24 hours. Take them out an hour before whisking. Keep the yolks for the cream in the fridge, covered with a spoonful of water."],
+   "pl": ["Odstaw białka", "Wlej białka do idealnie czystej miski, przykryj luźno papierem i trzymaj w lodówce 24 godziny. Wyjmij godzinę przed ubijaniem. Żółtka do kremu też schowaj do lodówki, zalane łyżką wody, żeby nie obeschły."]},
+  {"timer": 10,
+   "en": ["Roast the nuts", "Roast all the hazelnuts at 150°C fan for 10 minutes, rub off the skins and leave to cool. Set aside 50 g for decoration. Chop the other 150 g to the size of peppercorns and mix with the flour and 190 g of the caster sugar."],
+   "pl": ["Upraż orzechy", "Praż wszystkie orzechy 10 minut w 150°C z termoobiegiem, zetrzyj skórki i wystudź. Odłóż 50 g do dekoracji. Pozostałe 150 g posiekaj na kawałki wielkości ziaren pieprzu, wymieszaj z mąką i 190 g cukru."]},
+  {"timer": null,
+   "en": ["Whisk and fold", "Whisk the egg whites to soft peaks. Gradually add the remaining 60 g of sugar and whisk until stiff and glossy. Fold in the nut mixture in three additions with a large spatula. Work gently but quickly, as the oil in the nuts makes the foam collapse."],
+   "pl": ["Ubij i wymieszaj", "Ubij białka na miękką pianę. Wsypuj po trochu pozostałe 60 g cukru i ubijaj, aż piana będzie sztywna i lśniąca. Dodaj w trzech porcjach mieszankę orzechową, mieszając dużą szpatułką. Rób to delikatnie, ale sprawnie, bo od tłuszczu z orzechów piana opada."]},
+  {"timer": 120,
+   "en": ["Bake and dry the discs", "Draw two 22 cm circles on baking paper and spread the meringue over them, about 2 cm thick. Bake on two shelves at 130°C fan for 2 hours, until dry and light beige. Switch off the oven and leave the discs inside overnight, for 12 hours."],
+   "pl": ["Upiecz i wysusz blaty", "Narysuj na papierze do pieczenia dwa koła o średnicy 22 cm i rozsmaruj na nich masę na grubość około 2 cm. Piecz na dwóch poziomach 2 godziny w 130°C z termoobiegiem, aż blaty wyschną i będą jasnobeżowe. Wyłącz piekarnik i zostaw je w środku na noc, na 12 godzin."]},
+  {"timer": 10,
+   "en": ["Cook the custard syrup", "Whisk the yolks with the milk in a saucepan, add 180 g of sugar and heat gently for about 10 minutes, stirring all the time, until the mixture coats the back of a spoon (84°C). Strain, press cling film onto the surface and cool to room temperature."],
+   "pl": ["Ugotuj bazę kremu", "W rondelku roztrzep żółtka z mlekiem, wsyp 180 g cukru i podgrzewaj na małym ogniu około 10 minut. Cały czas mieszaj, aż masa zgęstnieje i oblepi łyżkę (84°C). Przetrzyj przez sitko, przykryj folią tak, żeby dotykała powierzchni, i wystudź do temperatury pokojowej."]},
+  {"timer": null,
+   "en": ["Beat the buttercream", "Beat the butter for 5 minutes until white and fluffy, then add the custard one spoonful at a time. Beat in the vanilla and Cognac. Move one third of the cream to another bowl and mix it with the cocoa."],
+   "pl": ["Utrzyj krem", "Ucieraj masło 5 minut, aż zrobi się białe i puszyste, a potem dodawaj po łyżce wystudzoną masę. Na koniec wlej wanilię i koniak. Jedną trzecią kremu przełóż do drugiej miski i wymieszaj z kakao."]},
+  {"timer": 240,
+   "en": ["Assemble and chill", "Trim the discs to the same size and keep the crumbs. Sandwich them with two thirds of the vanilla cream and cover the top and sides with the chocolate cream. Press the chopped 50 g of nuts and the crumbs onto the sides, pipe a border with the rest of the vanilla cream and chill for at least 4 hours. Slice with a serrated knife."],
+   "pl": ["Złóż tort i schłódź", "Wyrównaj blaty nożem, okruchy zachowaj. Przełóż je dwiema trzecimi jasnego kremu, a wierzch i boki posmaruj czekoladowym. Boki obsyp 50 g posiekanych orzechów i okruchami, z reszty jasnego kremu wyciśnij szlaczek. Wstaw do lodówki co najmniej na 4 godziny. Krój nożem z ząbkami."]}
+ ]
+}

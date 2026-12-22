@@ -1,0 +1,82 @@
+{
+ "slug": "pierogi-ruskie",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 70, "rest": 30},
+ "serves": 6,
+ "kcal_est": 590,
+ "en": {
+  "title": "Pierogi Ruskie",
+  "subtitle": "Dumplings filled with potato, curd cheese and fried onion",
+  "cuisine": "Polish",
+  "tags": ["dumplings", "potatoes", "cheese", "comfort food"],
+  "intro": "Potato, twaróg, fried onion and a lot of pepper: the filling is plain, so everything depends on the dough being thin and the seasoning bold. The name points to Red Ruthenia, a historical region on today's Polish-Ukrainian border, not to Russia. This batch makes about 50, enough for six people or for four and a freezer bag.",
+  "chef_tip": "Season the filling until it tastes slightly too salty and too peppery on its own. Once it is wrapped in dough and boiled, it will be just right.",
+  "make_ahead": "Freeze raw pierogi in a single layer on a floured tray, then tip them into a bag; they keep for 2 months. Cook from frozen, 4–5 minutes after they float.",
+  "pairing": "A glass of kefir or buttermilk, or a cold lager.",
+  "inspired_by": "Polish home cooking"
+ },
+ "pl": {
+  "title": "Pierogi ruskie",
+  "subtitle": "Z ziemniakami, twarogiem i dobrze przysmażoną cebulą",
+  "cuisine": "polska",
+  "tags": ["pierożki", "ziemniaki", "ser", "comfort food"],
+  "intro": "O dobrych ruskich decydują trzy rzeczy: cienkie ciasto, twaróg, który nie jest mokry, i pieprz, którego nie wolno żałować. Nazwa pochodzi od Rusi Czerwonej, a nie od Rosji. Z tej porcji wychodzi około 50 pierogów: obiad dla sześciu osób albo dla czterech i zapas do zamrażarki.",
+  "chef_tip": "Dopraw farsz tak, żeby na surowo wydawał się odrobinę za słony i za pieprzny. W cieście i po ugotowaniu będzie w sam raz.",
+  "make_ahead": "Surowe pierogi zamroź w jednej warstwie na desce oprószonej mąką, a potem przesyp do woreczka. Wytrzymają 2 miesiące. Wrzucaj je na wrzątek bez rozmrażania i gotuj 4–5 minut od wypłynięcia.",
+  "pairing": "Szklanka kefiru albo maślanki, ewentualnie zimny lager.",
+  "inspired_by": "polska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [700, "g", "floury potatoes", "for boiling and mashing", "ziemniaki mączyste", "typ C"],
+   [250, "g", "twaróg", "semi-fat, in a block, well drained", "twaróg półtłusty", "w kostce, dobrze odciśnięty"],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [2, "tbsp", "unsalted butter", "", "masło", ""],
+   [null, "", "fine sea salt", "to taste", "sól", "do smaku"],
+   [null, "", "black pepper", "freshly ground, plenty", "czarny pieprz", "świeżo mielony, sporo"]
+  ]},
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [400, "g", "plain flour", "plus a little for dusting", "mąka pszenna typ 450 lub 500", "i trochę do podsypywania"],
+   [1, "", "egg", "", "jajko", ""],
+   [180, "ml", "warm water", "", "ciepła woda", ""],
+   [1, "tsp", "fine sea salt", "", "sól", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "", "onion", "finely chopped", "cebule", "pokrojone w kostkę"],
+   [4, "tbsp", "unsalted butter", "", "masło", ""],
+   [150, "g", "sour cream", "", "śmietana 18%", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Cook the potatoes", "Peel the potatoes, cut into even chunks and boil in salted water for 20–25 minutes, until completely soft. Drain, return to the hot pan for a minute to steam dry, then mash or rice while hot, leaving no lumps. Leave to cool."],
+   "pl": ["Ugotuj ziemniaki", "Obierz ziemniaki, pokrój na równe kawałki i gotuj w osolonej wodzie 20–25 minut, do miękkości. Odcedź, odparuj minutę w gorącym garnku i jeszcze gorące przeciśnij przez praskę, żeby nie zostały grudki. Odstaw do ostygnięcia."]},
+  {"timer": 10,
+   "en": ["Make the filling", "Fry the chopped onion for the filling in 2 tbsp butter over medium heat for 8–10 minutes, until golden. Crumble the twaróg into the cold potatoes, add the onion with its butter, and season with salt and a generous amount of pepper. Mix until the filling holds together."],
+   "pl": ["Zrób farsz", "Na 2 łyżkach masła smaż cebulę do farszu 8–10 minut na średnim ogniu, aż się zezłoci. Do zimnych ziemniaków dodaj rozkruszony twaróg i cebulę razem z masłem, dopraw solą i dużą ilością pieprzu. Wymieszaj, aż farsz będzie zwarty."]},
+  {"timer": 10,
+   "en": ["Knead the dough", "Mix the flour with 1 tsp salt, add the egg and pour in the warm water gradually, stirring with a fork. Knead for 8–10 minutes, until the dough is smooth, soft and springy. If it cracks, add a spoonful of water; if it sticks, a little flour."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z 1 łyżeczką soli, wbij jajko i stopniowo wlewaj ciepłą wodę, mieszając widelcem. Wyrabiaj 8–10 minut, aż ciasto będzie gładkie, miękkie i sprężyste. Jeśli pęka, dodaj łyżkę wody, a jeśli się klei, odrobinę mąki."]},
+  {"timer": 30,
+   "en": ["Rest the dough", "Cover the dough with an upturned bowl or wrap it in cling film and leave at room temperature for 30 minutes. Rested dough rolls out thinly and does not shrink back."],
+   "pl": ["Daj ciastu odpocząć", "Przykryj ciasto miską albo zawiń w folię i zostaw na 30 minut w temperaturze pokojowej. Wtedy da się je cienko rozwałkować i nie będzie się kurczyć na stolnicy."]},
+  {"timer": null,
+   "en": ["Roll and cut", "Divide the dough into 4 parts and keep the ones you are not using covered. Roll each out to about 2 mm on a lightly floured board and cut out 8 cm circles with a cutter or a glass. Knead the scraps together and roll again. You should get about 50."],
+   "pl": ["Rozwałkuj ciasto", "Podziel ciasto na 4 części. Te, które czekają, trzymaj pod przykryciem. Każdą rozwałkuj na grubość około 2 mm na stolnicy lekko podsypanej mąką i wykrawaj szklanką krążki o średnicy 8 cm. Skrawki zagnieć i rozwałkuj jeszcze raz. Powinno wyjść około 50 krążków."]},
+  {"timer": null,
+   "en": ["Fill and seal", "Put a heaped teaspoon of filling, about 20 g, on each circle. Fold in half and press the edges firmly together, pushing out the air, then crimp if you like. Keep the filling off the edges or they will open in the water. Lay the pierogi on a floured cloth."],
+   "pl": ["Ulep pierogi", "Na każdy krążek nałóż czubatą łyżeczkę farszu, około 20 g. Złóż na pół i mocno zlep brzegi, wypychając powietrze, a jeśli lubisz, zrób falbankę. Uważaj, żeby farsz nie dostał się na brzeg, bo pieróg otworzy się w wodzie. Układaj na ściereczce oprószonej mąką."]},
+  {"timer": 15,
+   "en": ["Fry the onions", "Melt 4 tbsp butter in a frying pan and cook the 2 chopped onions over medium heat for 12–15 minutes, stirring often, until well browned but not burnt. Season with a pinch of salt."],
+   "pl": ["Usmaż cebulę do podania", "Na patelni rozpuść 4 łyżki masła i smaż na nim 2 pokrojone cebule 12–15 minut na średnim ogniu, często mieszając. Mają się mocno zrumienić, ale nie przypalić. Dopraw szczyptą soli."]},
+  {"timer": 3,
+   "en": ["Boil the pierogi", "Bring a large pan of salted water to the boil. Cook the pierogi in batches of 10–12, stirring gently at the start so they do not stick to the bottom. From the moment they float, give them 2–3 minutes. Lift out with a slotted spoon."],
+   "pl": ["Ugotuj pierogi", "Zagotuj duży garnek osolonej wody. Wrzucaj pierogi partiami po 10–12 sztuk i na początku delikatnie zamieszaj, żeby nie przywarły do dna. Gotuj 2–3 minuty od wypłynięcia. Wyjmuj łyżką cedzakową."]},
+  {"timer": null,
+   "en": ["Serve", "Put the pierogi straight on to warm plates, spoon over the onion with its butter and serve with sour cream. Any left over are excellent the next day, fried in butter until golden."],
+   "pl": ["Podaj", "Przełóż pierogi od razu na podgrzane talerze, polej masłem z cebulą i podaj ze śmietaną. Te, które zostaną, odsmaż następnego dnia na maśle na złoto."]}
+ ]
+}

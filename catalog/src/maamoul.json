@@ -1,0 +1,80 @@
+{
+ "slug": "maamoul",
+ "category": "Dessert",
+ "country": "Lebanon",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 60, "cook": 20, "rest": 120},
+ "serves": 12,
+ "kcal_est": 340,
+ "en": {
+  "title": "Maamoul",
+  "subtitle": "Semolina shortbread filled with dates or walnuts, scented with orange blossom water",
+  "cuisine": "Lebanese",
+  "tags": ["biscuits", "nuts", "festive", "make ahead"],
+  "intro": "In Lebanon maamoul are baked in big batches for Easter and for Eid al-Fitr, usually by several people around one table. The semolina dough is short and barely sweet, because most of the sweetness is in the filling: soft dates in one half, walnuts with cinnamon in the other. Two shapes tell you which is which.",
+  "chef_tip": "Ordinary fine semolina, Polish kasza manna included, works well here. If you have no wooden maamoul mould, shape the cookies by hand and mark a pattern with a fork: lines on the date ones, a criss-cross on the walnut ones.",
+  "make_ahead": "The cookies keep for 2 weeks in an airtight tin. You can also freeze them shaped but unbaked and bake from frozen, adding 2–3 minutes.",
+  "pairing": "Arabic coffee with cardamom, or mint tea without sugar.",
+  "inspired_by": "Lebanese holiday baking"
+ },
+ "pl": {
+  "title": "Maamoul",
+  "subtitle": "Kruche ciasteczka z kaszy manny z daktylami lub orzechami, pachnące kwiatem pomarańczy",
+  "cuisine": "libańska",
+  "tags": ["ciasteczka", "orzechy", "na święta", "do zrobienia wcześniej"],
+  "intro": "W Libanie maamoul piecze się w dużych ilościach na Wielkanoc i na muzułmańskie święto Id al-Fitr, zwykle w kilka osób przy jednym stole. Ciasto z kaszy manny jest kruche i mało słodkie, za to słodkie jest nadzienie: w połowie ciasteczek są miękkie daktyle, w połowie orzechy z cynamonem. Po kształcie poznaje się, które jest które.",
+  "chef_tip": "Wystarczy zwykła drobna kasza manna. Jeśli nie masz drewnianej foremki do maamoul, uformuj ciasteczka w rękach i zrób wzór widelcem: paski na tych z daktylami, kratkę na tych z orzechami.",
+  "make_ahead": "W szczelnej puszce ciasteczka postoją 2 tygodnie. Można też zamrozić surowe, już uformowane, i piec prosto z zamrażarki o 2–3 minuty dłużej.",
+  "pairing": "Kawa po arabsku z kardamonem albo niesłodzona herbata miętowa.",
+  "inspired_by": "libańskie wypieki świąteczne"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [200, "g", "semolina", "fine", "kasza manna", "drobna"],
+   [100, "g", "plain flour", "plus a little for the mould", "mąka pszenna", "plus trochę do foremki"],
+   [50, "g", "icing sugar", "", "cukier puder", ""],
+   [100, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [60, "ml", "olive oil", "mild", "oliwa z oliwek", "łagodna"],
+   [1, "tbsp", "orange blossom water", "", "woda z kwiatu pomarańczy", ""],
+   [2, "tbsp", "whole milk", "", "mleko 3,2%", ""]
+  ]},
+  {"en": "For the date filling", "pl": "Nadzienie daktylowe", "items": [
+   [180, "g", "Medjool dates", "weighed without stones", "daktyle Medjool", "waga bez pestek"],
+   [1, "tsp", "orange blossom water", "", "woda z kwiatu pomarańczy", ""],
+   [0.5, "tsp", "ground cinnamon", "", "cynamon mielony", ""]
+  ]},
+  {"en": "For the walnut filling", "pl": "Nadzienie orzechowe", "items": [
+   [120, "g", "walnuts", "", "orzechy włoskie", ""],
+   [3, "tbsp", "icing sugar", "", "cukier puder", ""],
+   [2, "tsp", "orange blossom water", "", "woda z kwiatu pomarańczy", ""],
+   [0.5, "tsp", "ground cinnamon", "", "cynamon mielony", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [null, "", "icing sugar", "for dusting", "cukier puder", "do oprószenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Make the dough", "Rub the semolina, flour, 50 g icing sugar and soft butter together with your fingertips until the mixture looks like damp sand. Add the olive oil, 1 tablespoon of orange blossom water and the milk and knead briefly into a soft dough. Cover and leave at room temperature for 2 hours, so that the semolina swells and the dough stops crumbling."],
+   "pl": ["Zagnieć ciasto", "Kaszę mannę, mąkę, 50 g cukru pudru i miękkie masło rozetrzyj palcami, aż masa będzie przypominała mokry piasek. Dodaj oliwę, 1 łyżkę wody z kwiatu pomarańczy i mleko i krótko zagnieć miękkie ciasto. Przykryj i zostaw na 2 godziny w temperaturze pokojowej. Kasza napęcznieje, a ciasto przestanie się kruszyć."]},
+  {"timer": null,
+   "en": ["Make the date filling", "Blend the dates with 1 teaspoon of orange blossom water and half the cinnamon to a sticky paste. If they are dry, soak them in hot water for 10 minutes first and drain well. With damp hands roll the paste into 12 balls of about 15 g."],
+   "pl": ["Zrób nadzienie daktylowe", "Zmiksuj daktyle z 1 łyżeczką wody z kwiatu pomarańczy i połową cynamonu na klejącą pastę. Jeśli są suche, najpierw namocz je na 10 minut w gorącej wodzie i dobrze odcedź. Zwilżonymi dłońmi uformuj z pasty 12 kulek po około 15 g."]},
+  {"timer": null,
+   "en": ["Make the walnut filling", "Chop the walnuts finely in a food processor, in short pulses, so that they do not turn oily. Mix with 3 tablespoons of icing sugar, 2 teaspoons of orange blossom water and the rest of the cinnamon. The mixture should just hold together when pressed."],
+   "pl": ["Zrób nadzienie orzechowe", "Orzechy drobno posiekaj w malakserze, krótkimi impulsami, żeby nie puściły tłuszczu. Wymieszaj z 3 łyżkami cukru pudru, 2 łyżeczkami wody z kwiatu pomarańczy i resztą cynamonu. Masa powinna się lekko zlepiać po ściśnięciu."]},
+  {"timer": null,
+   "en": ["Fill the cookies", "Heat the oven to 170°C fan and line two trays with baking paper. Divide the dough into 24 pieces of about 23 g. Flatten each into a disc in your palm, put a date ball or a heaped teaspoon of walnuts in the middle, close the dough over it and roll into a smooth ball."],
+   "pl": ["Nadziej ciasteczka", "Nagrzej piekarnik do 170°C z termoobiegiem, a dwie blachy wyłóż papierem do pieczenia. Podziel ciasto na 24 kawałki po około 23 g. Każdy rozpłaszcz na dłoni, na środku połóż kulkę daktylową albo czubatą łyżeczkę orzechów, zlep ciasto nad nadzieniem i utocz gładką kulkę."]},
+  {"timer": null,
+   "en": ["Shape the cookies", "Dust a maamoul mould with flour, press a ball into it seam side up and knock the edge of the mould on the table so that the cookie drops out. Use one pattern for dates and another for walnuts. Set the cookies on the trays 2 cm apart."],
+   "pl": ["Uformuj ciasteczka", "Foremkę do maamoul oprósz mąką, wciśnij w nią kulkę sklejeniem do góry i stuknij brzegiem foremki o stół, żeby ciasteczko wypadło. Daktylowym daj jeden wzór, orzechowym inny. Układaj je na blachach co 2 cm."]},
+  {"timer": 18,
+   "en": ["Bake the cookies", "Bake for 15–18 minutes, until the bases are golden and the tops still pale. They are soft when hot and become firm as they cool, so do not wait for them to brown."],
+   "pl": ["Upiecz", "Piecz 15–18 minut, aż spody się zezłocą, a wierzch pozostanie jasny. Gorące ciasteczka są miękkie i twardnieją dopiero po ostygnięciu, więc nie czekaj, aż się zrumienią."]},
+  {"timer": null,
+   "en": ["Cool and dust", "Leave the cookies on the trays for 10 minutes, then move them to a rack to cool completely. Dust the walnut ones with icing sugar; the date ones are traditionally left plain."],
+   "pl": ["Ostudź i oprósz", "Zostaw ciasteczka na blachach na 10 minut, a potem przełóż na kratkę i całkowicie ostudź. Orzechowe oprósz cukrem pudrem, a daktylowe zgodnie z tradycją zostaw bez cukru."]}
+ ]
+}

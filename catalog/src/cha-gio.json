@@ -1,0 +1,84 @@
+{
+ "slug": "cha-gio",
+ "category": "Starter",
+ "country": "Vietnam",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 50, "cook": 45, "rest": 30},
+ "serves": 4,
+ "kcal_est": 560,
+ "en": {
+  "title": "Chả Giò",
+  "subtitle": "Fried rice paper rolls with pork, prawns and glass noodles, served with nước chấm",
+  "cuisine": "Vietnamese",
+  "tags": ["rolls", "fried", "pork", "party"],
+  "intro": "In the south of Vietnam they are called chả giò, in the north nem rán, and they are a fixture of Tết, the lunar New Year. Rice paper fries differently from wheat wrappers: it blisters, turns glassy and shatters when you bite it. Wrap the hot roll in lettuce with a few herbs and dip it in the sweet and sour sauce.",
+  "chef_tip": "Rice paper stays pale for a long time. Dissolve a teaspoon of sugar in 250 ml of water, use it to soften the paper, and the rolls will brown sooner. And keep them apart in the oil: at first they stick to each other like glue.",
+  "make_ahead": "Fry the rolls for 8 minutes, until cooked through but still pale, cool them and keep them in the fridge for up to a day. Before serving fry them again for 2–3 minutes, until crisp and hot in the middle.",
+  "pairing": "Cold lager or dry sparkling wine.",
+  "inspired_by": "Home cooking of southern Vietnam"
+ },
+ "pl": {
+  "title": "Sajgonki (chả giò)",
+  "subtitle": "Smażone rolki z papieru ryżowego z wieprzowiną, krewetkami i makaronem sojowym",
+  "cuisine": "wietnamska",
+  "tags": ["zawijane", "smażone", "wieprzowina", "na imprezę"],
+  "intro": "Na południu Wietnamu nazywają się chả giò, na północy nem rán, i trudno sobie bez nich wyobrazić Tết, czyli wietnamski Nowy Rok. Papier ryżowy smaży się inaczej niż ciasto pszenne: robi się szklisty, pokrywa się bąblami i głośno chrupie. Gorącą sajgonkę zawija się w sałatę z ziołami i macza w słodko-kwaśnym sosie.",
+  "chef_tip": "Papier ryżowy długo pozostaje blady. Rozpuść łyżeczkę cukru w 250 ml wody i zwilżaj nią arkusze, a sajgonki szybciej się zrumienią. W oleju nie mogą się stykać, bo na początku mocno się do siebie kleją.",
+  "make_ahead": "Smaż sajgonki 8 minut, żeby farsz się ściął, ale papier był jeszcze blady, ostudź je i trzymaj w lodówce najwyżej jeden dzień. Przed podaniem smaż ponownie 2–3 minuty, aż będą chrupiące i gorące w środku.",
+  "pairing": "Zimny lager albo wytrawne wino musujące.",
+  "inspired_by": "kuchnia domowa południowego Wietnamu"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [10, "g", "dried wood ear mushrooms", "", "suszone grzyby mun", ""],
+   [40, "g", "glass noodles", "", "makaron sojowy (szklany)", ""],
+   [200, "g", "pork shoulder", "minced", "łopatka wieprzowa", "zmielona"],
+   [100, "g", "raw prawns", "peeled, finely chopped", "surowe krewetki", "obrane, drobno posiekane"],
+   [1, "", "carrot", "small, finely grated", "marchewka", "mała, drobno starta"],
+   [1, "", "shallot", "finely chopped", "szalotka", "drobno posiekana"],
+   [1, "", "garlic clove", "finely chopped", "ząbek czosnku", "drobno posiekany"],
+   [1, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [0.5, "tsp", "ground black pepper", "", "mielony czarny pieprz", ""]
+  ]},
+  {"en": "For rolling and frying", "pl": "Zwijanie i smażenie", "items": [
+   [12, "", "rice paper wrappers", "22 cm across", "arkuszy papieru ryżowego", "o średnicy 22 cm"],
+   [1000, "ml", "neutral oil", "for deep-frying", "olej rzepakowy", "do głębokiego smażenia"]
+  ]},
+  {"en": "For the nước chấm", "pl": "Sos nước chấm", "items": [
+   [120, "ml", "warm water", "", "ciepła woda", ""],
+   [2, "tbsp", "granulated sugar", "", "cukier", ""],
+   [2, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [2, "tbsp", "lime juice", "", "sok z limonki", ""],
+   [1, "", "garlic clove", "finely chopped", "ząbek czosnku", "drobno posiekany"],
+   [1, "", "bird's eye chilli", "thinly sliced", "papryczka chili bird's eye", "cienko pokrojona"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [100, "g", "lettuce", "separated into leaves", "sałata", "podzielona na liście"],
+   [40, "g", "mixed fresh herbs", "mint, coriander, perilla", "świeże zioła", "mięta, kolendra, perilla"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Soak the mushrooms and noodles", "Cover the wood ears and glass noodles with warm water in separate bowls and leave for 15 minutes. Drain both very well. Cut the noodles into 3 cm lengths and shred the mushrooms finely, discarding any hard bits."],
+   "pl": ["Namocz grzyby i makaron", "Zalej grzyby mun i makaron sojowy ciepłą wodą w osobnych miskach i zostaw na 15 minut. Bardzo dobrze je odsącz. Makaron potnij na kawałki po 3 cm, z grzybów odetnij twarde części i drobno je posiekaj."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Combine the pork, prawns, mushrooms, noodles, carrot, shallot and garlic with 1 tablespoon of fish sauce and the pepper. Knead by hand for 2 minutes, until the mixture is sticky. Divide it into 12 portions."],
+   "pl": ["Wyrób farsz", "Wymieszaj mięso, krewetki, grzyby, makaron, marchewkę, szalotkę i czosnek z 1 łyżką sosu rybnego i pieprzem. Wyrabiaj ręką 2 minuty, aż masa zacznie się kleić. Podziel ją na 12 części."]},
+  {"timer": null,
+   "en": ["Roll", "Moisten a rice paper wrapper on both sides with a wet hand or brush, no more, and lay it on a board. Put a portion of filling near the edge in a log about 9 cm long, fold over the sides and roll up snugly but not too tightly. The damp paper seals itself."],
+   "pl": ["Zwiń sajgonki", "Zwilż arkusz papieru z obu stron mokrą dłonią albo pędzelkiem, tylko tyle, żeby zmiękł, i połóż na desce. Blisko brzegu ułóż porcję farszu w wałeczek długości ok. 9 cm, złóż boki do środka i zwiń, ciasno, ale bez naciągania. Wilgotny papier sam się sklei."]},
+  {"timer": 30,
+   "en": ["Let them dry", "Lay the rolls seam side down on a tray lined with baking paper, without touching. Leave them uncovered for 30 minutes, so that the paper dries and does not spit or burst in the oil."],
+   "pl": ["Obsusz sajgonki", "Ułóż sajgonki sklejeniem w dół na tacy z papierem do pieczenia, w odstępach. Zostaw je na 30 minut bez przykrycia. Papier obeschnie i nie będzie pryskał ani pękał w oleju."]},
+  {"timer": null,
+   "en": ["Make the sauce", "Dissolve the sugar in the warm water, then stir in 2 tablespoons of fish sauce, the lime juice, garlic and chilli. Taste and add a little more lime if it is too sweet."],
+   "pl": ["Zrób sos", "Rozpuść cukier w ciepłej wodzie, dodaj 2 łyżki sosu rybnego, sok z limonki, czosnek i chili. Spróbuj i dolej trochę soku z limonki, jeśli sos jest za słodki."]},
+  {"timer": 10,
+   "en": ["Fry the rolls", "Pour the oil into a pot about 18 cm wide, so that it is roughly 4 cm deep, and heat to 170°C. Fry 4 rolls at a time for 8–10 minutes, keeping them apart and turning them, until golden, blistered and at least 74°C inside. Drain on a rack."],
+   "pl": ["Usmaż sajgonki", "Wlej olej do garnka o średnicy ok. 18 cm, tak żeby miał ok. 4 cm głębokości, i rozgrzej do 170°C. Smaż po 4 sztuki 8–10 minut. Pilnuj, żeby się nie stykały, i obracaj je, aż będą złote, pokryte bąblami, a w środku osiągną co najmniej 74°C. Odsącz na kratce."]},
+  {"timer": null,
+   "en": ["Serve", "Serve the rolls hot with the lettuce, herbs and sauce. Wrap each one in a lettuce leaf with a few herbs and dip."],
+   "pl": ["Podaj", "Podaj gorące, z sałatą, ziołami i sosem. Zawijaj każdą sajgonkę w liść sałaty z kilkoma listkami ziół i maczaj w sosie."]}
+ ]
+}

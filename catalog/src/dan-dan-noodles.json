@@ -1,0 +1,80 @@
+{
+ "slug": "dan-dan-noodles",
+ "category": "Main",
+ "country": "China",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 20, "rest": 0},
+ "serves": 4,
+ "kcal_est": 750,
+ "en": {
+  "title": "Dan Dan Noodles",
+  "subtitle": "Wheat noodles with sesame and chilli sauce, crisp pork and preserved mustard greens",
+  "cuisine": "Chinese",
+  "tags": ["spicy", "noodles", "pork", "street food"],
+  "intro": "The name comes from the shoulder pole, the dan, on which Sichuan street vendors once carried their noodles and sauces around town. This is not a soup: at the bottom of the bowl there is only a little intense sauce of sesame paste, soy, vinegar and chilli oil, loosened with hot stock. On top go well-fried pork, salty mustard greens and peanuts, and you mix it all together just before eating.",
+  "chef_tip": "Toast whole Sichuan peppercorns in a dry pan for about 90 seconds and grind them just before use, because the ready-ground kind loses its aroma quickly. Cannot find ya cai? Use the same weight of finely chopped fermented cucumber, well squeezed.",
+  "make_ahead": "The sauce without the stock keeps for 3 days in a jar in the fridge, and the fried pork for 2 days. Then all that is left is to boil the noodles and heat the stock.",
+  "pairing": "A cold light lager or unsweetened iced tea.",
+  "inspired_by": "street food of Chengdu"
+ },
+ "pl": {
+  "title": "Makaron dan dan",
+  "subtitle": "Makaron pszenny z sosem sezamowym, olejem chili, wieprzowiną i kiszonymi liśćmi gorczycy",
+  "cuisine": "chińska",
+  "tags": ["ostre", "kluski i nudle", "wieprzowina", "street food"],
+  "intro": "Nazwa pochodzi od nosidła, po chińsku dan, na którym uliczni sprzedawcy w Syczuanie nosili kiedyś po mieście makaron i sosy. To nie jest zupa: na dnie miski jest tylko trochę wyrazistego sosu z pasty sezamowej, sosu sojowego, octu i oleju chili, rozrzedzonego gorącym bulionem. Na makaron trafia dobrze wysmażone mięso, słone kiszone liście gorczycy i orzeszki, a całość miesza się tuż przed jedzeniem.",
+  "chef_tip": "Kup pieprz syczuański w całości, praż go około 90 sekund na suchej patelni i zmiel tuż przed użyciem, bo mielony szybko wietrzeje. Nie masz ya cai? Weź tyle samo drobno posiekanego i dobrze odciśniętego kiszonego ogórka.",
+  "make_ahead": "Sos bez bulionu wytrzyma 3 dni w słoiku w lodówce, a usmażone mięso 2 dni. Potem wystarczy ugotować makaron i zagrzać bulion.",
+  "pairing": "Zimny jasny lager albo mrożona herbata bez cukru.",
+  "inspired_by": "uliczna kuchnia Chengdu"
+ },
+ "ingredients": [
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [3, "tbsp", "Chinese sesame paste", "or tahini", "chińska pasta sezamowa", "lub tahini"],
+   [3, "tbsp", "boiling water", "", "wrzątek", ""],
+   [2, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [1, "tbsp", "dark soy sauce", "", "ciemny sos sojowy", ""],
+   [1, "tbsp", "Chinese black vinegar", "", "czarny ocet ryżowy (Chinkiang)", ""],
+   [3, "tbsp", "chilli oil", "with its sediment", "olej chili", "razem z osadem z dna"],
+   [1, "tsp", "Sichuan peppercorns", "freshly ground", "pieprz syczuański", "świeżo zmielony"],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [1, "tbsp", "groundnut oil", "", "olej arachidowy", ""],
+   [4, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [300, "ml", "chicken stock", "unsalted", "bulion drobiowy", "niesolony"]
+  ]},
+  {"en": "For the pork", "pl": "Mięso", "items": [
+   [1, "tbsp", "groundnut oil", "", "olej arachidowy", ""],
+   [200, "g", "pork mince", "about 20% fat", "mielona wieprzowina", "najlepiej z łopatki"],
+   [2, "tbsp", "Shaoxing wine", "or dry sherry", "wino shaoxing", "lub wytrawne sherry"],
+   [1, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [60, "g", "pickled mustard greens", "ideally Sichuan ya cai, rinsed and finely chopped", "kiszona gorczyca chińska", "najlepiej syczuańska ya cai, przepłukana i drobno posiekana"]
+  ]},
+  {"en": "For the noodles", "pl": "Makaron i dodatki", "items": [
+   [400, "g", "ramen noodles", "fresh, or 300 g dried thin wheat noodles", "makaron ramen", "świeży, albo 300 g cienkiego suchego makaronu pszennego"],
+   [null, "", "water", "for boiling the noodles", "woda", "do ugotowania makaronu"],
+   [40, "g", "salted peanuts", "crushed", "orzeszki ziemne solone", "grubo posiekane"],
+   [3, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the sauce", "Put the sesame paste in a bowl and stir in the boiling water a spoonful at a time. It will stiffen at first, then turn into a smooth cream. Add 2 tbsp light soy sauce, the dark soy sauce, vinegar, chilli oil, ground Sichuan pepper and sugar."],
+   "pl": ["Wymieszaj sos", "Włóż pastę sezamową do miski i po łyżce wmieszaj wrzątek. Najpierw pasta zgęstnieje, potem zrobi się z niej gładki krem. Dodaj 2 łyżki jasnego sosu sojowego, ciemny sos sojowy, ocet, olej chili, zmielony pieprz syczuański i cukier."]},
+  {"timer": 2,
+   "en": ["Fry the garlic", "Warm 1 tbsp groundnut oil in a small pan over a medium heat, add the garlic and stir for 1–2 minutes, until pale gold. Pour it into the sauce together with the oil. Do not let the garlic go brown, or it will turn bitter."],
+   "pl": ["Podsmaż czosnek", "Rozgrzej w małym rondelku 1 łyżkę oleju arachidowego na średnim ogniu, wsyp czosnek i mieszaj 1–2 minuty, aż lekko się zezłoci. Wlej go do sosu razem z olejem. Nie pozwól mu zbrązowieć, bo będzie gorzki."]},
+  {"timer": 8,
+   "en": ["Brown the pork", "Heat the remaining 1 tbsp groundnut oil in a frying pan over a high heat. Add the pork, break it up and fry for 5–6 minutes, until the water has gone and the meat is brown and crisp in places. Add the Shaoxing wine, 1 tbsp light soy sauce and the mustard greens and fry for 2 minutes more, until dry."],
+   "pl": ["Zrumień mięso", "Na patelni rozgrzej na dużym ogniu pozostałą 1 łyżkę oleju arachidowego. Włóż mięso, rozdrobnij je i smaż 5–6 minut, aż woda odparuje, a mięso się zrumieni i miejscami zrobi się chrupiące. Dodaj wino shaoxing, 1 łyżkę jasnego sosu sojowego i gorczycę i smaż jeszcze 2 minuty, aż na patelni nie będzie płynu."]},
+  {"timer": 3,
+   "en": ["Boil the noodles", "Bring the stock to a boil in a small pan. In a large pan of boiling water cook the fresh noodles for 2–3 minutes, or dried ones for as long as the packet says. They should stay springy. Drain them well."],
+   "pl": ["Ugotuj makaron", "Zagotuj bulion w małym garnku. W dużym garnku wrzącej wody gotuj świeży makaron 2–3 minuty, a suchy tyle, ile podano na opakowaniu. Ma pozostać sprężysty. Dobrze go odcedź."]},
+  {"timer": null,
+   "en": ["Fill the bowls", "Divide the sauce between four warm bowls, pour about 75 ml of boiling stock into each and stir. Add the noodles and top with the pork, peanuts and spring onions."],
+   "pl": ["Napełnij miski", "Rozlej sos do czterech podgrzanych misek, do każdej wlej około 75 ml wrzącego bulionu i wymieszaj. Włóż makaron, a na wierzch daj mięso, orzeszki i dymkę."]},
+  {"timer": null,
+   "en": ["Mix and eat", "Serve at once. Everyone mixes their own bowl from the bottom up, so that the sauce coats all the noodles. Keep some extra chilli oil on the table for those who like it hotter."],
+   "pl": ["Wymieszaj i jedz", "Podawaj od razu. Każdy miesza swoją porcję od dna, żeby sos oblepił cały makaron. Postaw na stole więcej oleju chili dla tych, którzy lubią ostrzej."]}
+ ]
+}

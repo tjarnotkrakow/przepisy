@@ -1,0 +1,73 @@
+{
+ "slug": "joojeh-kabab",
+ "category": "Main",
+ "country": "Iran",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 15, "rest": 720},
+ "serves": 4,
+ "kcal_est": 690,
+ "en": {
+  "title": "Joojeh Kabab",
+  "subtitle": "Saffron and lemon chicken skewers with charred tomatoes, sumac and flatbread",
+  "cuisine": "Persian",
+  "tags": ["chicken", "skewers", "grill", "summer"],
+  "intro": "On a Friday in any Iranian park you can smell this chicken before you see the grill. The marinade is short: onion, lemon, yoghurt and enough saffron to stain the meat bright yellow. There is no garlic and hardly any spice, so the skewers taste of saffron, lemon and smoke.",
+  "chef_tip": "Grind the saffron with a pinch of salt before you add the hot water; whole threads give far less colour. Thighs forgive an extra minute on the fire. If you use breast, take it off as soon as it reaches 74°C.",
+  "make_ahead": "The chicken can marinate for up to 24 hours. You can also freeze it raw in its marinade for 2 months and thaw it overnight in the fridge.",
+  "pairing": "Doogh, the salty yoghurt drink with mint, or ayran in its place.",
+  "inspired_by": "Friday picnics in Tehran's parks"
+ },
+ "pl": {
+  "title": "Joojeh Kabab",
+  "subtitle": "Szaszłyki z kurczaka w szafranie i cytrynie, z grillowanymi pomidorami, sumakiem i lawaszem",
+  "cuisine": "perska",
+  "tags": ["kurczak", "szaszłyki", "z grilla", "lato"],
+  "intro": "W piątek, czyli w dzień wolny od pracy, całe irańskie rodziny jadą do parku z grillem i miską takiego kurczaka. Marynata jest prosta: cebula, cytryna, jogurt i tyle szafranu, żeby mięso zrobiło się intensywnie żółte. Czosnku nie ma, przypraw prawie też nie, więc czuć szafran, cytrynę i dym.",
+  "chef_tip": "Szafran najpierw rozetrzyj ze szczyptą soli, a dopiero potem zalej wrzątkiem, bo całe nitki oddają dużo mniej koloru. Mięso z udek wybacza minutę za długo na ogniu. Pierś zdejmij z rusztu, gdy tylko osiągnie 74°C.",
+  "make_ahead": "Kurczak może leżeć w marynacie do 24 godzin. Można go też zamrozić razem z nią na 2 miesiące i rozmrażać przez noc w lodówce.",
+  "pairing": "Dugh, czyli słony napój jogurtowy z miętą. U nas najłatwiej zastąpić go ajranem.",
+  "inspired_by": "piątkowe pikniki w parkach Teheranu"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [900, "g", "boneless chicken thighs", "or breast, cut into 4 cm pieces", "filety z udek kurczaka", "albo z piersi, w kawałkach po 4 cm"],
+   [1, "pinch", "saffron", "generous, about 0.3 g", "szafran", "spora, ok. 0,3 g"],
+   [3, "tbsp", "boiling water", "", "wrzątek", ""],
+   [2, "", "onions", "about 300 g in total, sliced into rings", "cebule", "razem ok. 300 g, w krążkach"],
+   [120, "g", "plain yoghurt", "full-fat", "jogurt naturalny", "pełnotłusty"],
+   [5, "tbsp", "lemon juice", "from about 2 lemons", "sok z cytryny", "z ok. 2 cytryn"],
+   [3, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [8, "", "bamboo skewers", "or 4 flat metal ones", "patyczków do szaszłyków", "bambusowych, albo 4 płaskie metalowe szpadki"],
+   [40, "g", "unsalted butter", "", "masło", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [500, "g", "tomatoes", "4 firm ones, halved", "pomidory", "4 twarde sztuki, przekrojone na pół"],
+   [4, "", "lavash", "about 60 g each", "lawasze", "po ok. 60 g"],
+   [2, "tsp", "sumac", "", "sumak", ""],
+   [1, "", "lemon", "cut into wedges", "cytryna", "w ćwiartkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Steep the saffron", "Grind the saffron to a powder in a small mortar. Pour over the 3 tablespoons of boiling water and leave for 10 minutes, until the liquid is deep orange."],
+   "pl": ["Zaparz szafran", "Rozetrzyj szafran na proszek w małym moździerzu. Zalej go 3 łyżkami wrzątku i odstaw na 10 minut, aż napar będzie ciemnopomarańczowy."]},
+  {"timer": 720,
+   "en": ["Marinate the chicken", "Mix the yoghurt, 4 tablespoons of the lemon juice, the olive oil, salt, pepper and two thirds of the saffron water. Add the chicken and onion rings and work them together with your hands. Cover and chill overnight, about 12 hours. Keep the rest of the saffron water in the fridge."],
+   "pl": ["Zamarynuj kurczaka", "Wymieszaj jogurt, 4 łyżki soku z cytryny, oliwę, sól, pieprz i dwie trzecie naparu z szafranu. Dodaj kurczaka i krążki cebuli i porządnie wygnieć wszystko rękami. Przykryj i wstaw do lodówki na noc, na około 12 godzin. Resztę naparu też schowaj do lodówki."]},
+  {"timer": 30,
+   "en": ["Heat the grill", "Light the charcoal or set the oven grill to 250°C. Soak bamboo skewers in water for 30 minutes so they do not burn. Take the chicken out of the fridge while you wait."],
+   "pl": ["Rozgrzej grill", "Rozpal węgiel albo ustaw funkcję grilla w piekarniku na 250°C. Bambusowe patyczki namocz przez 30 minut w wodzie, żeby się nie spaliły. Kurczaka wyjmij w tym czasie z lodówki."]},
+  {"timer": null,
+   "en": ["Thread the skewers", "Shake the onion off the chicken, as it burns quickly, and thread the meat onto the skewers. The pieces should touch but not be squashed together. Melt the butter and stir in the remaining lemon juice and saffron water."],
+   "pl": ["Nabij mięso na patyczki", "Strząśnij z mięsa cebulę, bo szybko się pali, i nabij kurczaka na patyczki. Kawałki mają się stykać, ale nie mogą być ściśnięte. Stop masło i wymieszaj je z resztą soku z cytryny i naparu z szafranu."]},
+  {"timer": 15,
+   "en": ["Grill the chicken", "Grill the skewers and halved tomatoes for 12–15 minutes, turning every 3 minutes and brushing the chicken with the saffron butter each time. In the oven, set them on a rack over a tray, close to the grill. The meat is done at 74°C, when the edges are charred and the juices run clear."],
+   "pl": ["Ugrilluj kurczaka", "Grilluj szaszłyki i połówki pomidorów przez 12–15 minut. Obracaj je co 3 minuty i za każdym razem smaruj kurczaka szafranowym masłem. W piekarniku połóż je na kratce nad blachą, blisko grzałki. Mięso jest gotowe, gdy ma w środku 74°C, brzegi są mocno przypieczone, a sok przezroczysty."]},
+  {"timer": null,
+   "en": ["Serve on the bread", "Lay the lavash on a large platter and put the skewers on top, so the bread catches the juices. Add the tomatoes, dust everything with sumac and serve with the lemon wedges."],
+   "pl": ["Podaj na lawaszu", "Rozłóż lawasz na dużym półmisku, a na nim szaszłyki, żeby chleb wchłonął sok z mięsa. Dołóż pomidory, oprósz wszystko sumakiem i podaj z ćwiartkami cytryny."]}
+ ]
+}

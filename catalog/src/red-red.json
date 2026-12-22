@@ -1,0 +1,76 @@
+{
+ "slug": "red-red",
+ "category": "Main",
+ "country": "Ghana",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 80, "rest": 480},
+ "serves": 4,
+ "kcal_est": 710,
+ "en": {
+  "title": "Red Red",
+  "subtitle": "Black-eyed bean stew in red palm oil with fried ripe plantain",
+  "cuisine": "Ghanaian",
+  "tags": ["beans", "stew", "vegan", "budget"],
+  "intro": "One red is the palm oil that colours the beans, the other the plantain fried until it turns copper at the edges. In Ghana you buy it at lunchtime from a woman with two big pots, eat it with your fingers and are full until evening. Salty, spicy beans against sweet plantain is the whole point, so do not leave the plantain out.",
+  "chef_tip": "Choose plantains that are yellow with plenty of black patches; green ones are starchy and not sweet at all. Red palm oil from an African shop or online gives the real taste, and rapeseed oil with 1 teaspoon of sweet paprika is the nearest substitute.",
+  "make_ahead": "The bean stew keeps for 4 days in the fridge and freezes for 3 months. Fry the plantain at the last moment.",
+  "pairing": "Sobolo, Ghana's hibiscus and ginger drink, or a cold lager.",
+  "inspired_by": "Lunch stalls in Accra"
+ },
+ "pl": {
+  "title": "Red red",
+  "subtitle": "Gulasz z fasolki czarne oczko na czerwonym oleju palmowym, ze smażonymi dojrzałymi plantanami",
+  "cuisine": "ghańska",
+  "tags": ["strączki", "gulasz", "wegańskie", "tanie"],
+  "intro": "Pierwsze „red” to olej palmowy, który barwi fasolkę, drugie – plantany usmażone na miedziany kolor. W Ghanie kupuje się to w porze obiadu od ulicznej kucharki z dwoma wielkimi garnkami, je palcami i do wieczora jest się najedzonym. Najlepsze jest tu połączenie słonej, ostrej fasolki ze słodkimi plantanami, więc ich nie pomijaj.",
+  "chef_tip": "Szukaj plantanów żółtych, z dużymi czarnymi plamami, bo zielone są mączyste i wcale nie słodkie. Czerwony olej palmowy kupisz w sklepie afrykańskim albo w internecie. W ostateczności weź rzepakowy i 1 łyżeczkę słodkiej papryki.",
+  "make_ahead": "Gulasz możesz trzymać 4 dni w lodówce albo 3 miesiące w zamrażarce. Plantany smaż dopiero przed podaniem.",
+  "pairing": "Ghański napój z hibiskusa i imbiru (sobolo) albo zimny lager.",
+  "inspired_by": "uliczne stoiska z obiadami w Akrze"
+ },
+ "ingredients": [
+  {"en": "For the bean stew", "pl": "Fasolka", "items": [
+   [300, "g", "black-eyed beans", "dried", "fasolka czarne oczko", "sucha"],
+   [1500, "ml", "water", "plus more for soaking", "woda", "i dodatkowa do moczenia"],
+   [6, "tbsp", "red palm oil", "unrefined", "czerwony olej palmowy (dendê)", "nierafinowany"],
+   [2, "", "onions", "about 300 g in total, finely chopped", "cebule", "razem ok. 300 g, drobno posiekane"],
+   [20, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "zmiażdżone"],
+   [1, "", "Scotch bonnet chilli", "deseeded, finely chopped", "papryczka scotch bonnet", "bez pestek, drobno posiekana; może być habanero"],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [400, "g", "tinned chopped tomatoes", "", "pomidory krojone z puszki", ""],
+   [1.5, "tsp", "fine sea salt", "for the beans and the plantains", "drobna sól morska", "do fasolki i do plantanów"]
+  ]},
+  {"en": "For the fried plantains", "pl": "Plantany", "items": [
+   [3, "", "plantains", "very ripe, about 250 g each", "plantany", "bardzo dojrzałe, po ok. 250 g"],
+   [200, "ml", "rapeseed oil", "for frying", "olej rzepakowy", "do smażenia"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [40, "g", "gari", "toasted cassava meal; leave out if you cannot find it", "gari (prażony maniok)", "do posypania; bez niego też będzie dobrze"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 480,
+   "en": ["Soak the beans", "Cover the beans generously with cold water and leave for about 8 hours or overnight. Drain and rinse them before cooking."],
+   "pl": ["Namocz fasolkę", "Zalej fasolkę zimną wodą, tak żeby przykryła ją z dużym zapasem, i zostaw na ok. 8 godzin albo na noc. Przed gotowaniem odcedź i przepłucz."]},
+  {"timer": 40,
+   "en": ["Boil the beans", "Put the beans in a pot with 1500 ml fresh water, bring to the boil and simmer for 35–40 minutes, until you can crush one easily between two fingers. Drain, but keep 300 ml of the cooking water."],
+   "pl": ["Ugotuj fasolkę", "Przełóż fasolkę do garnka, wlej 1500 ml świeżej wody i zagotuj. Gotuj 35–40 minut na małym ogniu, aż ziarno da się bez trudu rozgnieść w palcach. Odcedź, ale zachowaj 300 ml wody z gotowania."]},
+  {"timer": 12,
+   "en": ["Fry the onion base", "Warm the palm oil in a heavy pot over medium heat, without letting it smoke. Fry the onions for 8–10 minutes, until golden. Add the ginger, garlic and chilli and stir for 2 minutes."],
+   "pl": ["Usmaż cebulę", "W garnku z grubym dnem rozgrzej olej palmowy na średnim ogniu, uważając, żeby nie dymił. Smaż cebulę 8–10 minut, aż się zezłoci. Dorzuć imbir, czosnek i papryczkę i mieszaj przez 2 minuty."]},
+  {"timer": 10,
+   "en": ["Cook down the tomatoes", "Stir in the tomato purée, tinned tomatoes and 1 teaspoon of the salt. Cook uncovered for 10 minutes, until the sauce is thick and red oil collects around the edges."],
+   "pl": ["Odparuj pomidory", "Dodaj koncentrat, pomidory z puszki i 1 łyżeczkę soli. Gotuj bez przykrycia 10 minut, aż sos zgęstnieje, a przy brzegach zbierze się czerwony olej."]},
+  {"timer": 12,
+   "en": ["Stew the beans", "Add the beans and the reserved 300 ml of cooking water and simmer for 10–12 minutes. Crush a few beans against the side of the pot to thicken the stew; it should be neither soupy nor dry."],
+   "pl": ["Połącz z fasolką", "Do sosu przełóż fasolkę, wlej zachowane 300 ml wody i gotuj na małym ogniu 10–12 minut. Kilka łyżek ziaren rozgnieć o ściankę garnka, żeby gulasz zgęstniał. Nie powinien być wodnisty ani suchy."]},
+  {"timer": 12,
+   "en": ["Fry the plantain", "Meanwhile, peel the plantains and slice them on the diagonal about 1.5 cm thick; sprinkle with the remaining 1/2 teaspoon of salt. Heat the rapeseed oil in a wide pan to about 170°C and fry in two batches, 2–3 minutes on each side, until deep golden with dark edges. Drain on kitchen paper."],
+   "pl": ["Usmaż plantany", "Kiedy fasolka się dusi, obierz plantany, pokrój na skos w plastry grubości ok. 1,5 cm i posyp resztą soli (1/2 łyżeczki). Na szerokiej patelni rozgrzej olej do ok. 170°C. Smaż w dwóch partiach, po 2–3 minuty z każdej strony, aż mocno się zezłocą, a brzegi ściemnieją. Odsącz na papierowym ręczniku."]},
+  {"timer": null,
+   "en": ["Serve", "Taste the beans for salt. Ladle them into bowls, sprinkle with the gari, which soaks up the red oil, and put the hot plantain next to them."],
+   "pl": ["Podaj", "Spróbuj, czy fasolka jest dość słona. Rozłóż ją do misek i posyp gari, które wciągnie czerwony olej, a obok połóż gorące plantany."]}
+ ]
+}

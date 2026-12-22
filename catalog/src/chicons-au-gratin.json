@@ -1,0 +1,80 @@
+{
+ "slug": "chicons-au-gratin",
+ "category": "Main",
+ "country": "Belgium",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 75, "rest": 15},
+ "serves": 4,
+ "kcal_est": 850,
+ "en": {
+  "title": "Chicons au Gratin",
+  "subtitle": "Braised chicory wrapped in ham and baked under a Gruyère sauce, with mashed potatoes",
+  "cuisine": "Belgian",
+  "tags": ["cheese", "oven", "winter", "family dinner"],
+  "intro": "Chicon is the Brussels word for chicory, a vegetable Belgian growers first raised in dark cellars, and this is how families there eat it in winter. Slow braising in butter turns its bitterness mild and slightly nutty. Ham and cheese sauce do the rest. The mashed potatoes are there to soak up the sauce.",
+  "chef_tip": "Water is the enemy here. Stand the braised chicory in a colander, points down, and squeeze each head gently before wrapping. If you find chicory too bitter, cut out a cone from the base, where most of the bitterness sits.",
+  "make_ahead": "Assemble the dish in the morning, cool it and keep it in the fridge; bake for 10 minutes longer. Leftovers reheat well the next day in the oven.",
+  "pairing": "A blond Belgian abbey beer or a dry white wine with some body, such as Chardonnay.",
+  "inspired_by": "weekday dinners in Brussels"
+ },
+ "pl": {
+  "title": "Chicons au gratin",
+  "subtitle": "Cykoria duszona na maśle, zawinięta w szynkę i zapiekana w sosie serowym, z purée ziemniaczanym",
+  "cuisine": "belgijska",
+  "tags": ["ser", "z piekarnika", "zima", "rodzinny obiad"],
+  "intro": "Chicon to brukselska nazwa cykorii, którą belgijscy ogrodnicy zaczęli pędzić w ciemnych piwnicach. Zimą w tamtejszych domach najczęściej je się ją właśnie tak. Powoli duszona na maśle traci ostrą gorycz i robi się łagodna, lekko orzechowa, a szynka i sos serowy załatwiają resztę. Purée jest po to, żeby zebrać sos z talerza.",
+  "chef_tip": "Największy wróg tej zapiekanki to woda. Uduszoną cykorię ustaw w durszlaku czubkami w dół, a przed zawinięciem każdą sztukę delikatnie odciśnij. Jeśli nie lubisz goryczki, wytnij z nasady mały stożek, bo to w nim siedzi jej najwięcej.",
+  "make_ahead": "Zapiekankę możesz złożyć rano, ostudzić i wstawić do lodówki, a potem piec o 10 minut dłużej. Następnego dnia dobrze się odgrzewa w piekarniku.",
+  "pairing": "Jasne belgijskie piwo klasztorne albo pełniejsze białe wytrawne wino, na przykład chardonnay.",
+  "inspired_by": "codzienne obiady w Brukseli"
+ },
+ "ingredients": [
+  {"en": "For the chicory", "pl": "Cykoria", "items": [
+   [8, "", "chicory", "heads of about 150 g each", "cykorii", "po ok. 150 g"],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [100, "ml", "water", "", "woda", ""],
+   [320, "g", "cooked ham", "8 slices", "szynka gotowana", "8 plastrów"]
+  ]},
+  {"en": "For the cheese sauce", "pl": "Sos serowy", "items": [
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [50, "g", "plain flour", "", "mąka pszenna", ""],
+   [600, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [180, "g", "Gruyère", "finely grated", "gruyère", "drobno starty"],
+   [0.25, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [0.25, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the mash", "pl": "Purée", "items": [
+   [1000, "g", "floury potatoes", "peeled and cut into chunks", "ziemniaki mączyste", "obrane, pokrojone na kawałki"],
+   [1, "tsp", "fine sea salt", "for the potato water", "drobna sól morska", "do gotowania ziemniaków"],
+   [120, "ml", "whole milk", "hot", "mleko 3,2%", "gorące"],
+   [30, "g", "unsalted butter", "", "masło", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 40,
+   "en": ["Braise the chicory", "Trim the bases of the chicory and remove any damaged leaves. Melt 30 g butter in a wide pan and brown the heads for 5 minutes, turning. Add the lemon juice, sugar, 0.5 teaspoon of salt and the water, cover and braise over a low heat for 30–35 minutes, until a knife goes into the base easily."],
+   "pl": ["Uduś cykorię", "Przytnij nasady cykorii i usuń uszkodzone liście. Na szerokiej patelni roztop 30 g masła i obsmaż cykorię ze wszystkich stron, w sumie 5 minut. Dodaj sok z cytryny, cukier, 0,5 łyżeczki soli i wodę, przykryj i duś 30–35 minut na małym ogniu, aż nóż gładko wejdzie w nasadę."]},
+  {"timer": 10,
+   "en": ["Drain it well", "Stand the chicory in a colander, points down, for 10 minutes and press out the liquid gently. Save 100 ml of the pan juices for the sauce."],
+   "pl": ["Dobrze odsącz", "Ustaw cykorię w durszlaku czubkami w dół na 10 minut i delikatnie odciśnij. Zachowaj 100 ml płynu z patelni, przyda się do sosu."]},
+  {"timer": 6,
+   "en": ["Make the cheese sauce", "Melt 50 g butter, add the flour and stir for 2 minutes without browning. Gradually whisk in 600 ml milk and the saved juices and simmer for 3–4 minutes, until thick. Off the heat stir in 130 g of the Gruyère, the nutmeg and pepper. Taste before salting, as ham and cheese are salty."],
+   "pl": ["Zrób sos serowy", "Roztop 50 g masła, wsyp mąkę i mieszaj 2 minuty, żeby się nie zrumieniła. Stopniowo wlewaj 600 ml mleka i zachowany płyn, cały czas mieszając trzepaczką. Gotuj 3–4 minuty, aż sos zgęstnieje. Zdejmij z ognia, wmieszaj 130 g gruyère'a, gałkę i pieprz. Spróbuj, zanim posolisz, bo szynka i ser są słone."]},
+  {"timer": null,
+   "en": ["Wrap and arrange", "Heat the oven to 190°C fan. Wrap each head of chicory in a slice of ham and lay them side by side in a baking dish, seam down. Cover with the sauce and sprinkle with the remaining 50 g of Gruyère."],
+   "pl": ["Zawiń i ułóż", "Rozgrzej piekarnik do 190°C z termoobiegiem. Każdą cykorię zawiń w plaster szynki i układaj w naczyniu do zapiekania jedną obok drugiej, łączeniem do dołu. Zalej sosem i posyp resztą gruyère'a (50 g)."]},
+  {"timer": 25,
+   "en": ["Bake until browned", "Bake for 20–25 minutes, until the sauce bubbles and the top has brown patches. If it stays pale, put it under the grill for 2 minutes. Let it stand for 5 minutes."],
+   "pl": ["Zapiecz", "Piecz 20–25 minut, aż sos zacznie bulgotać, a wierzch miejscami zbrązowieje. Jeśli zostanie blady, włącz grill na 2 minuty. Po wyjęciu odczekaj 5 minut."]},
+  {"timer": 20,
+   "en": ["Mash the potatoes", "While the dish bakes, cover the potatoes with water, add 1 teaspoon of salt and boil for 15–20 minutes, until soft. Drain, let the steam escape and mash with 120 ml hot milk and 30 g butter."],
+   "pl": ["Przygotuj purée", "Gdy cykoria się piecze, zalej ziemniaki wodą, dodaj 1 łyżeczkę soli i gotuj 15–20 minut do miękkości. Odcedź, odparuj i utłucz ze 120 ml gorącego mleka i 30 g masła."]},
+  {"timer": null,
+   "en": ["Serve", "Put 2 chicory rolls on each plate with a mound of mash beside them, and spoon over plenty of the sauce from the dish."],
+   "pl": ["Podaj", "Na każdy talerz nałóż po 2 zawinięte cykorie i porcję purée, a wszystko polej sosem z naczynia."]}
+ ]
+}

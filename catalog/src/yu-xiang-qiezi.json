@@ -1,0 +1,75 @@
+{
+ "slug": "yu-xiang-qiezi",
+ "category": "Main",
+ "country": "China",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 25, "rest": 15},
+ "serves": 4,
+ "kcal_est": 280,
+ "en": {
+  "title": "Fish-Fragrant Aubergine",
+  "subtitle": "Fried aubergine in a hot, sweet and sour garlic and chilli bean sauce",
+  "cuisine": "Chinese",
+  "tags": ["vegan", "vegetables", "spicy", "sweet and sour"],
+  "intro": "There is no fish here: \"fish-fragrant\" is the Sichuan name for a mix of seasonings that was first used with fish. It means chilli bean paste, ginger, garlic and spring onion, rounded off with sugar and dark vinegar. The fried aubergine turns so soft that it almost melts into the sauce, and you will want plenty of rice with it.",
+  "chef_tip": "For a lighter version toss the aubergine in 3 tablespoons of oil and roast it at 200°C fan for 25 minutes instead of frying. Doubanjiang is sold in Asian shops; it is very salty, so taste the sauce before you add more soy.",
+  "make_ahead": "The aubergine can be fried and the sauce mixed a few hours ahead. Before serving, fry the aromatics and warm everything together in the wok.",
+  "pairing": "A cold light lager or green tea.",
+  "inspired_by": "Sichuan home cooking"
+ },
+ "pl": {
+  "title": "Bakłażan po syczuańsku (yu xiang qiezi)",
+  "subtitle": "Smażony bakłażan w ostrym, słodko-kwaśnym sosie z czosnkiem i pastą chili",
+  "cuisine": "chińska",
+  "tags": ["wegańskie", "warzywa", "ostre", "słodko-kwaśne"],
+  "intro": "Chińska nazwa znaczy „bakłażan o rybnym aromacie”, ale ryby tu nie ma. Tak w Syczuanie określa się zestaw przypraw, którym dawniej doprawiano ryby: ostrą pastę z chili i bobu, imbir, czosnek i dymkę, a do tego cukier i ciemny ocet. Usmażony bakłażan robi się tak miękki, że prawie rozpływa się w sosie. Ugotuj do niego dużo ryżu.",
+  "chef_tip": "Lżejsza wersja: zamiast smażyć, wymieszaj bakłażana z 3 łyżkami oleju i upiecz przez 25 minut w 200°C z termoobiegiem. Pasta doubanjiang ze sklepu azjatyckiego jest bardzo słona, dlatego spróbuj potrawy, zanim dolejesz więcej sosu sojowego.",
+  "make_ahead": "Bakłażana możesz usmażyć, a sos wymieszać kilka godzin wcześniej. Przed podaniem podsmaż przyprawy i podgrzej wszystko razem w woku.",
+  "pairing": "Zimny jasny lager albo zielona herbata.",
+  "inspired_by": "syczuańska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the aubergine", "pl": "Bakłażan", "items": [
+   [800, "g", "aubergines", "ideally long, thin ones, cut into 5 cm batons", "bakłażany", "najlepiej długie i wąskie, pokrojone w słupki o długości 5 cm"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tbsp", "cornflour", "", "skrobia kukurydziana", ""],
+   [200, "ml", "neutral oil", "for frying, such as rapeseed", "olej o neutralnym smaku", "np. rzepakowy, do smażenia"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [1.5, "tbsp", "light brown sugar", "", "jasny brązowy cukier", ""],
+   [1.5, "tbsp", "Chinese black vinegar", "", "czarny ocet ryżowy (Chinkiang)", ""],
+   [1, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [150, "ml", "vegetable stock", "unsalted", "bulion warzywny", "niesolony"],
+   [1, "tsp", "cornflour", "", "skrobia kukurydziana", ""],
+   [1, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [2, "tbsp", "doubanjiang", "chilli bean paste, chopped", "doubanjiang", "ostra pasta z chili i bobu, posiekana"],
+   [4, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [15, "g", "fresh ginger", "finely chopped", "świeży imbir", "drobno posiekany"],
+   [4, "", "spring onions", "thinly sliced, white and green parts kept apart", "dymki", "cienko pokrojone, białe i zielone części osobno"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "cooked rice", "jasmine, to serve", "ugotowany ryż", "jaśminowy, do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Salt the aubergine", "Toss the aubergine with the salt in a colander and leave for 15 minutes. Squeeze it gently in your hands and pat dry with kitchen paper. Salted aubergine drinks up less oil."],
+   "pl": ["Posól bakłażana", "Wymieszaj bakłażana z solą na durszlaku i odstaw na 15 minut. Lekko odciśnij go w dłoniach i osusz papierowym ręcznikiem. Posolony wchłonie mniej oleju."]},
+  {"timer": null,
+   "en": ["Mix the sauce", "Stir together the sugar, vinegar, soy sauce, stock and 1 tsp cornflour until the sugar dissolves. Keep the chilli bean paste, garlic and ginger separate, because they go into the wok first."],
+   "pl": ["Wymieszaj sos", "Połącz cukier, ocet, sos sojowy, bulion i 1 łyżeczkę skrobi. Mieszaj, aż cukier się rozpuści. Pastę doubanjiang, czosnek i imbir zostaw osobno, bo trafią do woka wcześniej."]},
+  {"timer": 12,
+   "en": ["Fry the aubergine", "Toss the aubergine in 2 tbsp cornflour. Heat 200 ml oil in a wok to about 180°C: a piece dropped in should sizzle at once. Fry in three batches, 3–4 minutes each, until golden and completely soft. Drain on kitchen paper."],
+   "pl": ["Usmaż bakłażana", "Obtocz bakłażana w 2 łyżkach skrobi. Rozgrzej w woku 200 ml oleju do około 180°C – wrzucony kawałek powinien od razu zaskwierczeć. Smaż w trzech partiach, każdą 3–4 minuty, aż bakłażan się zezłoci i będzie zupełnie miękki. Odsącz na papierowym ręczniku."]},
+  {"timer": 1,
+   "en": ["Fry the aromatics", "Pour the oil out of the wok, wipe it and heat 1 tbsp fresh oil over a medium heat. Fry the doubanjiang for 30 seconds, until the oil turns red. Add the garlic, ginger and the white parts of the spring onions and stir for another 30 seconds."],
+   "pl": ["Podsmaż przyprawy", "Zlej olej, wytrzyj wok i rozgrzej na średnim ogniu 1 łyżkę świeżego oleju. Smaż doubanjiang 30 sekund, aż tłuszcz się zaczerwieni. Dodaj czosnek, imbir i białe części dymki i mieszaj kolejne 30 sekund."]},
+  {"timer": 2,
+   "en": ["Combine", "Stir the sauce, pour it into the wok and bring to a boil; it will thicken in under a minute. Add the aubergine, turn it gently in the sauce and heat for 1 minute."],
+   "pl": ["Połącz bakłażana z sosem", "Zamieszaj sos, wlej go do woka i zagotuj – zgęstnieje w niecałą minutę. Włóż bakłażana, delikatnie obróć go w sosie i podgrzewaj 1 minutę."]},
+  {"timer": null,
+   "en": ["Serve", "Taste and add a little more vinegar or sugar if it needs it: the sauce should be sour, sweet and hot in equal measure. Scatter over the green parts of the spring onions and serve with rice."],
+   "pl": ["Podaj", "Spróbuj i w razie potrzeby dodaj odrobinę octu albo cukru: sos ma być w równym stopniu kwaśny, słodki i ostry. Posyp zielonymi częściami dymki i podawaj z ryżem."]}
+ ]
+}

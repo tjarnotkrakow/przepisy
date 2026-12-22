@@ -1,0 +1,78 @@
+{
+ "slug": "kapustnica",
+ "category": "Soup",
+ "country": "Slovakia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 140, "rest": 120},
+ "serves": 8,
+ "kcal_est": 430,
+ "en": {
+  "title": "Kapustnica",
+  "subtitle": "Slovak Christmas sauerkraut soup with smoked ribs, sausage, dried mushrooms and prunes",
+  "cuisine": "Slovak",
+  "tags": ["christmas", "pork", "slow-cooked", "make ahead"],
+  "intro": "Every Slovak family has its own kapustnica and considers the others wrong. Some cook it without meat for Christmas Eve, some thicken it with cream, some add a potato; this is the fuller version, with smoked ribs and sausage. It is sour, smoky and red with paprika, and the prunes add just a little sweetness. Large pots of it come back on New Year's Eve, after midnight.",
+  "chef_tip": "Taste the sauerkraut first. If it is very sour, rinse half of it, but save the juice and add it by the spoonful at the end: it is easier to sour the soup than to rescue it.",
+  "make_ahead": "Cook it a day or two ahead, without the cream; it is noticeably better the next day. Thicken with cream after reheating. Without cream it also freezes well for 3 months.",
+  "pairing": "A dry Slovak Riesling, a pale lager or hot apple juice with cinnamon.",
+  "inspired_by": "Christmas tables in Slovakia"
+ },
+ "pl": {
+  "title": "Kapustnica",
+  "subtitle": "Słowacka świąteczna zupa z kiszonej kapusty z wędzonymi żeberkami, kiełbasą, grzybami i śliwkami",
+  "cuisine": "słowacka",
+  "tags": ["Boże Narodzenie", "wieprzowina", "długo gotowane", "do zrobienia wcześniej"],
+  "intro": "Ile słowackich domów, tyle kapustnic: jedni gotują ją na Wigilię bez mięsa, inni zabielają śmietaną, jeszcze inni dorzucają ziemniaka. Ta jest na bogato, z wędzonymi żeberkami i klobásą. Nie jest to nasz kapuśniak: ma czerwony kolor od papryki, a do tego suszone grzyby i śliwki. W sylwestra wraca na stół po północy.",
+  "chef_tip": "Najpierw spróbuj kapusty. Jeśli jest bardzo kwaśna, połowę przepłucz, ale sok zachowaj i dolewaj go po łyżce na końcu. Zakwasić zupę jest łatwo, odratować przekwaszoną dużo trudniej.",
+  "make_ahead": "Ugotuj ją dzień lub dwa wcześniej, bez śmietany, bo odgrzewana smakuje wyraźnie lepiej. Zabiel dopiero po podgrzaniu. Niezabieloną możesz też zamrozić na 3 miesiące.",
+  "pairing": "Wytrawny słowacki riesling, jasny lager albo gorący sok jabłkowy z cynamonem.",
+  "inspired_by": "świąteczne stoły na Słowacji"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [30, "g", "dried wild mushrooms", "", "suszone grzyby leśne", ""],
+   [2500, "ml", "water", "", "woda", ""],
+   [800, "g", "smoked pork ribs", "cut into 3 or 4 pieces", "wędzone żeberka", "pocięte na 3–4 kawałki"],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [5, "", "allspice berries", "", "ziaren ziela angielskiego", ""],
+   [600, "g", "sauerkraut", "with its juice, coarsely chopped", "kiszona kapusta", "razem z sokiem, grubo posiekana"],
+   [1, "tsp", "caraway seeds", "", "kminek", ""],
+   [300, "g", "smoked sausage", "klobása or another one with garlic and paprika, sliced", "kiełbasa wędzona", "klobása albo inna z czosnkiem i papryką, w plasterkach"],
+   [100, "g", "prunes", "stoned, halved", "suszone śliwki", "bez pestek, przekrojone na pół"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "For the paprika base", "pl": "Cebula z papryką", "items": [
+   [1, "tbsp", "lard", "", "smalec", ""],
+   [2, "", "onions", "finely chopped", "cebule", "drobno posiekane"],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [2, "tbsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [0.5, "tsp", "hot paprika", "", "papryka ostra mielona", ""]
+  ]},
+  {"en": "To finish", "pl": "Zabielenie i podanie", "items": [
+   [200, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [2, "tbsp", "plain flour", "level", "mąka pszenna", "płaskie"],
+   [null, "", "rye bread", "to serve", "chleb żytni", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Soak the mushrooms", "Pour 500 ml of the water over the mushrooms and leave for 120 minutes. Lift them out and cut into strips. Strain the liquid through a coffee filter or a fine cloth to catch the sand, and keep it."],
+   "pl": ["Namocz grzyby", "Zalej grzyby 500 ml wody i odstaw na 120 minut. Wyjmij je i pokrój w paski, a wodę z moczenia przecedź przez filtr do kawy albo gęste płótno, żeby pozbyć się piasku. Nie wylewaj jej."]},
+  {"timer": 60,
+   "en": ["Simmer the ribs", "Put the ribs in a large pot with the remaining 2000 ml of water, the bay leaves and allspice. Bring to the boil, skim, and simmer over low heat, half covered, for 60 minutes."],
+   "pl": ["Ugotuj wywar na żeberkach", "Żeberka włóż do dużego garnka, wlej pozostałe 2000 ml wody, dodaj liście laurowe i ziele angielskie. Zagotuj, zbierz szumowiny i gotuj 60 minut na małym ogniu, pod uchyloną pokrywką."]},
+  {"timer": 45,
+   "en": ["Add the sauerkraut", "Add the sauerkraut with its juice, the mushrooms with their liquid and the caraway. Simmer for 45 minutes, until the cabbage is tender and the meat is coming away from the bones."],
+   "pl": ["Dodaj kapustę i grzyby", "Dołóż kapustę z sokiem, grzyby razem z przecedzoną wodą i kminek. Gotuj 45 minut, aż kapusta zmięknie, a mięso zacznie odchodzić od kości."]},
+  {"timer": 10,
+   "en": ["Fry the onion with paprika", "Meanwhile melt the lard in a pan and fry the onions for about 10 minutes over medium heat, until golden. Stir in the garlic, take the pan off the heat and add both paprikas; over direct heat they burn in seconds and turn bitter. Loosen with a ladle of broth and scrape everything into the soup."],
+   "pl": ["Podsmaż cebulę z papryką", "W tym czasie rozgrzej smalec na patelni i smaż cebulę około 10 minut na średnim ogniu, aż się zezłoci. Wmieszaj czosnek, zdejmij patelnię z ognia i dopiero wtedy wsyp obie papryki, bo na ogniu w parę sekund się przypalą i zgorzknieją. Rozprowadź chochlą wywaru i przełóż wszystko do zupy."]},
+  {"timer": 20,
+   "en": ["Finish the meat", "Lift out the ribs, strip off the meat, tear it into pieces and return it to the pot without the bones. Add the sausage and prunes and simmer for another 20 minutes."],
+   "pl": ["Dodaj mięso, kiełbasę i śliwki", "Wyjmij żeberka, obierz mięso z kości, porwij na kawałki i włóż z powrotem do garnka. Dodaj kiełbasę i śliwki, gotuj jeszcze 20 minut."]},
+  {"timer": 5,
+   "en": ["Thicken with cream", "Whisk the sour cream with the flour until smooth and stir in a ladle of hot soup. Pour into the pot, stirring, and simmer for 5 minutes. Taste before salting, since the ribs and sausage have already given up plenty of salt. Serve with rye bread."],
+   "pl": ["Zabiel i dopraw", "Rozmieszaj śmietanę z mąką na gładko i zahartuj chochlą gorącej zupy. Wlej do garnka, mieszając, i gotuj 5 minut. Zanim posolisz, spróbuj, bo żeberka i kiełbasa oddały już sporo soli. Podaj z chlebem żytnim."]}
+ ]
+}

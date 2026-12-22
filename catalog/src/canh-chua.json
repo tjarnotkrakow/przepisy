@@ -1,0 +1,77 @@
+{
+ "slug": "canh-chua",
+ "category": "Soup",
+ "country": "Vietnam",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 25, "rest": 0},
+ "serves": 4,
+ "kcal_est": 300,
+ "en": {
+  "title": "Canh Chua Cá",
+  "subtitle": "Sweet and sour fish soup with tamarind, pineapple, tomatoes and okra",
+  "cuisine": "Vietnamese",
+  "tags": ["sweet and sour", "fish", "light", "summer"],
+  "intro": "A soup from the Mekong Delta, sour with tamarind, sweet with pineapple and salty with fish sauce, all at once. The fish goes in near the end and cooks in a few minutes, so the whole pot is ready in under an hour. In Vietnam it comes to the table with rice, as one of several shared dishes.",
+  "chef_tip": "Tamarind paste from a jar saves time: stir in 2 tablespoons, taste, then add more. Brands differ a great deal in sourness. If you cannot find fresh okra, use frozen, straight from the bag.",
+  "make_ahead": "The tamarind water keeps for 3 days in the fridge. Cook the fish and vegetables just before serving, because fish dries out when it is reheated.",
+  "pairing": "Cold light lager or lemongrass tea.",
+  "inspired_by": "Home cooking of the Mekong Delta"
+ },
+ "pl": {
+  "title": "Canh chua cá",
+  "subtitle": "Słodko-kwaśna zupa rybna z tamaryndowcem, ananasem, pomidorami i okrą",
+  "cuisine": "wietnamska",
+  "tags": ["słodko-kwaśne", "ryby", "lekkie", "lato"],
+  "intro": "Zupa z delty Mekongu: kwaśna od tamaryndowca, słodka od ananasa i słona od sosu rybnego. Ryba trafia do garnka pod koniec i gotuje się tylko kilka minut, więc całość jest gotowa w niecałą godzinę. Wietnamczycy jedzą ją z ryżem, a na stole stoi zwykle kilka innych dań do podziału.",
+  "chef_tip": "Zamiast tamaryndowca w bloku możesz wziąć pastę ze słoika. Zacznij od 2 łyżek, spróbuj i w razie potrzeby dodaj więcej, bo pasty bardzo różnią się kwaśnością. Świeżą okrę trudno u nas kupić, ale mrożona jest równie dobra i nie trzeba jej rozmrażać.",
+  "make_ahead": "Wodę z tamaryndowca możesz zrobić 3 dni wcześniej i trzymać w lodówce. Rybę i warzywa ugotuj tuż przed podaniem, bo odgrzewana ryba robi się sucha.",
+  "pairing": "Zimny jasny lager albo herbata z trawy cytrynowej.",
+  "inspired_by": "kuchnia domowa delty Mekongu"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [60, "g", "tamarind block", "", "tamaryndowiec w bloku", ""],
+   [1200, "ml", "water", "plus 150 ml of hot water for the tamarind", "woda", "oraz 150 ml gorącej wody do tamaryndowca"],
+   [500, "g", "white fish fillet", "skinless; catfish, cod or zander", "filet z białej ryby", "bez skóry; sum, dorsz albo sandacz"],
+   [3, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [2, "tbsp", "neutral oil", "", "olej rzepakowy", ""],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [2, "", "shallots", "thinly sliced", "szalotki", "cienko pokrojone"],
+   [3, "", "tomatoes", "cut into wedges", "pomidory", "pokrojone w ósemki"],
+   [200, "g", "ripe pineapple", "in small pieces", "dojrzały ananas", "pokrojony na małe kawałki"],
+   [80, "g", "okra", "in 1 cm slices", "okra", "w plasterkach grubości 1 cm"],
+   [2, "", "celery stalks", "sliced on the diagonal, in place of the taro stem (bạc hà) used in Vietnam", "łodygi selera naciowego", "pokrojone ukośnie, zamiast używanych w Wietnamie łodyg taro (bạc hà)"],
+   [2, "tbsp", "sugar", "", "cukier", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [100, "g", "bean sprouts", "", "kiełki fasoli mung", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [20, "g", "saw-tooth herb (culantro)", "shredded, or ordinary coriander", "kolendra długolistna (culantro)", "posiekana, może być też zwykła"],
+   [20, "g", "Thai basil", "leaves only", "bazylia tajska", "same listki"],
+   [1, "", "bird's eye chilli", "thinly sliced", "papryczka chili bird's eye", "cienko pokrojona"],
+   [null, "", "lime wedges", "", "cząstki limonki", ""],
+   [null, "", "steamed jasmine rice", "", "ugotowany ryż jaśminowy", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Prepare the tamarind and fish", "Pour 150 ml of hot water over the tamarind and leave for 10 minutes. Mash with a fork and press through a sieve, discarding the seeds and fibres. Cut the fish into 4 cm pieces and toss them with 1 tablespoon of fish sauce."],
+   "pl": ["Przygotuj tamaryndowiec i rybę", "Zalej tamaryndowiec 150 ml gorącej wody i zostaw na 10 minut. Rozgnieć widelcem i przetrzyj przez sito, a pestki i włókna wyrzuć. Rybę pokrój na kawałki po 4 cm i wymieszaj z 1 łyżką sosu rybnego."]},
+  {"timer": 4,
+   "en": ["Fry the garlic and shallots", "Heat the oil in a large pot over a medium heat and fry the garlic for about 1 minute, until pale gold. Lift out half of it for serving. Add the shallots and one third of the tomatoes to the pot and cook for 3 minutes, until the tomatoes begin to collapse."],
+   "pl": ["Podsmaż czosnek i szalotki", "Rozgrzej olej w dużym garnku na średnim ogniu i smaż czosnek ok. 1 minuty, aż lekko się zezłoci. Połowę wyjmij i odłóż do posypania zupy. Do garnka włóż szalotki i jedną trzecią pomidorów. Smaż 3 minuty, aż pomidory zaczną się rozpadać."]},
+  {"timer": 5,
+   "en": ["Cook the broth", "Pour in 1200 ml of water, add the pineapple and bring to the boil. Stir in the tamarind water, sugar, salt and the remaining 2 tablespoons of fish sauce and simmer for 5 minutes. The broth should be clearly sour, then sweet, then salty; adjust it now."],
+   "pl": ["Ugotuj wywar", "Wlej 1200 ml wody, dodaj ananasa i zagotuj. Wlej wodę z tamaryndowca i pozostałe 2 łyżki sosu rybnego, wsyp cukier i sól, a potem gotuj 5 minut na małym ogniu. Wywar ma być najpierw wyraźnie kwaśny, potem słodki, na końcu słony. Teraz jest dobry moment, żeby go doprawić."]},
+  {"timer": 5,
+   "en": ["Poach the fish", "Turn the heat down so that the broth barely moves and slide in the fish. Cook for about 5 minutes without stirring, until the pieces are opaque and flake easily."],
+   "pl": ["Ugotuj rybę", "Zmniejsz ogień, żeby wywar ledwie pyrkał, i włóż kawałki ryby. Gotuj ok. 5 minut bez mieszania, aż mięso zbieleje i zacznie się łatwo rozdzielać na płatki."]},
+  {"timer": 2,
+   "en": ["Add the vegetables", "Add the okra, celery and the rest of the tomatoes and cook for 2 minutes; they should stay crisp. Stir in the bean sprouts and take the pot off the heat."],
+   "pl": ["Dodaj warzywa", "Dodaj okrę, seler naciowy i resztę pomidorów. Gotuj 2 minuty, warzywa mają zostać jędrne. Wsyp kiełki i zdejmij garnek z ognia."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle the soup into bowls and scatter over the culantro, Thai basil and reserved garlic. Serve with the sliced chilli, lime wedges and rice."],
+   "pl": ["Podaj", "Rozlej zupę do misek, posyp kolendrą, bazylią tajską i odłożonym czosnkiem. Osobno podaj chili, cząstki limonki i ryż."]}
+ ]
+}

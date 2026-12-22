@@ -1,0 +1,76 @@
+{
+ "slug": "adana-kebap",
+ "category": "Main",
+ "country": "Turkey",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 25, "rest": 120},
+ "serves": 4,
+ "kcal_est": 880,
+ "en": {
+  "title": "Adana Kebap",
+  "subtitle": "Hand-chopped lamb with red pepper and chilli, grilled over charcoal on wide skewers",
+  "cuisine": "Turkish",
+  "tags": ["lamb", "grill", "spicy", "summer"],
+  "intro": "In Adana the meat for this kebab is chopped with a zırh, a heavy curved knife, and nothing goes in but lamb, tail fat, red pepper, chilli and salt. No onion, no egg, no cumin. Chopping instead of mincing leaves small pieces that stay juicy, with a firm bite and plenty of heat from the chilli.",
+  "chef_tip": "Everything must be cold: warm fat smears and the meat drops off the skewer. You need flat metal skewers at least 1.5 cm wide; round ones let the meat spin. If lamb tail fat is out of reach, use the fat trimmed from the shoulder or from a breast of lamb.",
+  "make_ahead": "The seasoned meat can be chilled overnight and is even easier to shape the next day. Do not freeze it once it is on the skewers.",
+  "pairing": "Şalgam, the sour purple carrot drink of Adana, or cold ayran.",
+  "inspired_by": "charcoal grill houses in Adana"
+ },
+ "pl": {
+  "title": "Adana kebap",
+  "subtitle": "Siekana jagnięcina z czerwoną papryką i chili, grillowana nad węglem na szerokich szpadkach",
+  "cuisine": "turecka",
+  "tags": ["jagnięcina", "z grilla", "ostre", "lato"],
+  "intro": "Jagnięcina, tłuszcz z ogona, czerwona papryka, chili, sól. Koniec listy – cebuli, jajka ani kuminu nikt w Adanie do tego mięsa nie doda. Sieka się je ciężkim, zakrzywionym nożem zwanym zırh, a nie mieli w maszynce, więc kebab jest soczysty i sprężysty. Do tego porządnie ostry.",
+  "chef_tip": "Wszystko musi być zimne, bo ciepły tłuszcz się rozmazuje i mięso spada ze szpadki. Potrzebne są płaskie metalowe szpadki szerokości co najmniej 1,5 cm, na okrągłych kebab się obraca. Tłuszcz z ogona zastąpi tłuszcz odkrojony z łopatki albo z mostka jagnięcego.",
+  "make_ahead": "Doprawione mięso może spędzić w lodówce całą noc, następnego dnia łatwiej się je formuje. Nie zamrażaj go już nabitego na szpadki.",
+  "pairing": "Şalgam, czyli kwaśny napój z fioletowej marchwi, z którego słynie Adana, albo zimny ajran.",
+  "inspired_by": "knajpy z grillem węglowym w Adanie"
+ },
+ "ingredients": [
+  {"en": "For the kebabs", "pl": "Kebab", "items": [
+   [650, "g", "lamb shoulder", "boneless, sinews removed, very cold", "łopatka jagnięca", "bez kości i błon, mocno schłodzona"],
+   [130, "g", "lamb tail fat", "or other firm lamb fat, very cold", "tłuszcz z ogona baraniego (kurdiuk)", "lub inny twardy tłuszcz jagnięcy, mocno schłodzony"],
+   [2, "", "red peppers", "about 300 g in total, deseeded", "czerwone papryki", "ok. 300 g łącznie, bez gniazd nasiennych"],
+   [1, "tbsp", "Aleppo pepper", "", "papryka Aleppo (pul biber)", ""],
+   [2, "tsp", "Urfa chilli", "or more Aleppo pepper", "papryka Urfa (isot)", "albo więcej papryki Aleppo"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the sumac onions", "pl": "Cebula z sumakiem", "items": [
+   [2, "", "red onions", "about 200 g in total, thinly sliced", "czerwone cebule", "ok. 200 g łącznie, w cienkich piórkach"],
+   [1, "tbsp", "sumac", "", "sumak", ""],
+   [20, "g", "flat-leaf parsley", "roughly chopped", "natka pietruszki", "grubo posiekana"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "", "tomatoes", "about 500 g in total, halved", "pomidory", "ok. 500 g łącznie, przekrojone na pół"],
+   [4, "", "pale green sweet peppers", "about 300 g in total", "papryki białe węgierskie", "ok. 300 g łącznie"],
+   [4, "", "lavash", "about 60 g each", "lawasze", "po ok. 60 g"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Chop the meat and fat", "Slice the lamb thinly, then chop it with a large heavy knife, turning the heap over as you go, until the pieces are 2–3 mm across. Chop the fat just as finely and mix the two. If you must use a mincer, use a coarse plate and mince only once."],
+   "pl": ["Posiekaj mięso i tłuszcz", "Pokrój jagnięcinę w cienkie plastry, a potem siekaj dużym, ciężkim nożem, co chwilę przekładając stosik na drugą stronę, aż kawałki będą miały 2–3 mm. Równie drobno posiekaj tłuszcz i połącz z mięsem. Jeśli musisz użyć maszynki, załóż sitko o grubych oczkach i zmiel tylko raz."]},
+  {"timer": null,
+   "en": ["Prepare the red pepper", "Chop the red peppers very finely, put them in a cloth and squeeze out as much juice as you can. This matters: wet peppers make the meat slide off the skewers."],
+   "pl": ["Przygotuj paprykę", "Czerwone papryki posiekaj bardzo drobno, przełóż do ściereczki i wyciśnij z nich tyle soku, ile się da. To ważne, bo od mokrej papryki mięso zsuwa się ze szpadek."]},
+  {"timer": 120,
+   "en": ["Knead and chill", "Add the squeezed pepper, Aleppo pepper, Urfa chilli and 1½ tsp of salt to the lamb. Knead for 5 minutes, until the mixture is sticky and clings to your hand. Cover and chill for at least 2 hours."],
+   "pl": ["Wyrób i schłodź", "Do jagnięciny dodaj odciśniętą paprykę, papryki Aleppo i Urfa oraz 1½ łyżeczki soli. Wyrabiaj 5 minut, aż masa zrobi się lepka i zacznie trzymać się dłoni. Przykryj i wstaw do lodówki na co najmniej 2 godziny."]},
+  {"timer": null,
+   "en": ["Shape on the skewers", "Light the charcoal; you want glowing embers under white ash. Divide the meat into 8 portions of about 115 g. With wet hands press each one along a wide, flat skewer into a strip 2 cm thick, pinch both ends tight and mark shallow dents along it with two fingers."],
+   "pl": ["Uformuj kebaby", "Rozpal węgiel – ma się żarzyć pod warstwą białego popiołu. Podziel mięso na 8 porcji po około 115 g. Zwilż dłonie i każdą porcją oblep szeroką, płaską szpadkę, tak żeby warstwa mięsa miała 2 cm grubości. Końce mocno dociśnij do metalu, a na całej długości zrób dwoma palcami płytkie wgłębienia."]},
+  {"timer": 10,
+   "en": ["Grill the vegetables", "Grill the tomatoes and whole green peppers over the hottest part of the fire for about 10 minutes, turning them, until blistered and soft. Meanwhile, rub the red onions with a pinch of salt and the sumac, and mix in the parsley."],
+   "pl": ["Zgrilluj warzywa", "Połóż pomidory i całe jasne papryki nad najmocniejszym żarem. Grilluj około 10 minut, obracając, aż zmiękną, a skórka popęka i miejscami sczernieje. W tym czasie wymieszaj czerwoną cebulę ze szczyptą soli i sumakiem, lekko ją ugnieć i dodaj natkę."]},
+  {"timer": 10,
+   "en": ["Grill the kebabs", "Rest the skewers on two bricks or on the edges of the grill, so the meat hangs just above the embers. Turn after 1 minute to set both sides, then grill for 8–10 minutes, turning often, until browned and 74°C inside."],
+   "pl": ["Zgrilluj kebaby", "Oprzyj szpadki na dwóch cegłach albo na brzegach grilla, tak żeby mięso wisiało tuż nad żarem. Po 1 minucie odwróć, żeby ścięło się z obu stron, i grilluj jeszcze 8–10 minut, często obracając. Kebab ma być rumiany, a w środku mieć 74°C."]},
+  {"timer": null,
+   "en": ["Wrap and serve", "Press the lavash against the hot kebabs for a few seconds to soak up the juices. Pull the meat off the skewers, two kebabs per person, and serve on the bread with the grilled vegetables and sumac onions."],
+   "pl": ["Podaj w lawaszu", "Przyłóż lawasze na kilka sekund do gorących kebabów, żeby wchłonęły sok i tłuszcz. Zsuń mięso ze szpadek, po dwie sztuki na osobę, i podaj na chlebie z warzywami z grilla i cebulą z sumakiem."]}
+ ]
+}

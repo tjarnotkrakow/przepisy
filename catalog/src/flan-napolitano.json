@@ -1,0 +1,70 @@
+{
+ "slug": "flan-napolitano",
+ "category": "Dessert",
+ "country": "Mexico",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 75, "rest": 360},
+ "serves": 8,
+ "kcal_est": 480,
+ "en": {
+  "title": "Flan Napolitano",
+  "subtitle": "Dense cream cheese and condensed milk custard under dark caramel",
+  "cuisine": "Mexican",
+  "tags": ["custard", "caramel", "make ahead", "for guests"],
+  "intro": "This is the flan of Mexican family lunches: richer and denser than a French crème caramel, because cream cheese and condensed milk go into the blender with the eggs. During the long chill the caramel melts into a thin, slightly bitter sauce that balances the sweet custard.",
+  "chef_tip": "Take the caramel off the heat when it is the colour of dark amber; it goes on cooking in the pan. Too pale and it is merely sweet, too dark and it turns bitter.",
+  "make_ahead": "Flan is best made the day before. It keeps in its tin, covered and chilled, for up to 3 days; turn it out just before serving.",
+  "pairing": "Espresso or black coffee brewed with a cinnamon stick, in the style of café de olla.",
+  "inspired_by": "Mexican home baking"
+ },
+ "pl": {
+  "title": "Flan napolitano",
+  "subtitle": "Gęsty flan z serka śmietankowego i mleka skondensowanego, polany ciemnym karmelem",
+  "cuisine": "meksykańska",
+  "tags": ["krem", "karmel", "do zrobienia wcześniej", "dla gości"],
+  "intro": "Flan napolitano podaje się w Meksyku po rodzinnym obiedzie. Jest gęstszy i bardziej treściwy niż francuski crème caramel, bo do jajek dodaje się serek śmietankowy i słodzone mleko skondensowane. Przez noc w lodówce karmel rozpuszcza się w rzadki, lekko gorzki sos, który równoważy słodycz kremu.",
+  "chef_tip": "Karmel zdejmij z ognia, gdy ma kolor ciemnego bursztynu, bo w gorącym rondlu jeszcze dojdzie. Zbyt jasny będzie tylko słodki, zbyt ciemny – gorzki.",
+  "make_ahead": "Flan najlepiej zrobić dzień wcześniej. W formie, pod przykryciem, postoi w lodówce do 3 dni. Na talerz wyłóż go tuż przed podaniem.",
+  "pairing": "Espresso albo czarna kawa zaparzona z laską cynamonu, na wzór meksykańskiej café de olla.",
+  "inspired_by": "meksykańskie wypieki domowe"
+ },
+ "ingredients": [
+  {"en": "For the caramel", "pl": "Karmel", "items": [
+   [150, "g", "caster sugar", "", "drobny cukier", ""],
+   [30, "ml", "water", "", "woda", ""],
+   [15, "g", "unsalted butter", "softened, for the tin", "masło", "miękkie, do formy"]
+  ]},
+  {"en": "For the custard", "pl": "Krem", "items": [
+   [250, "g", "full-fat cream cheese", "at room temperature", "serek śmietankowy", "pełnotłusty, w temperaturze pokojowej"],
+   [400, "g", "sweetened condensed milk", "1 tin", "słodzone mleko skondensowane", "1 puszka"],
+   [400, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [5, "", "large eggs", "at room temperature", "dużych jajek", "w temperaturze pokojowej"],
+   [3, "", "egg yolks", "from large eggs", "żółtka", "z dużych jajek"],
+   [1, "tsp", "pure vanilla extract", "", "ekstrakt z wanilii", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the tin", "Heat the oven to 140°C fan. Butter the sides of a round 20 cm tin at least 6 cm deep; it must have a fixed base, as a loose-bottomed or springform tin will leak. Put the tin next to the hob, ready for the caramel."],
+   "pl": ["Przygotuj formę", "Rozgrzej piekarnik do 140°C z termoobiegiem. Boki okrągłej formy o średnicy 20 cm i wysokości co najmniej 6 cm posmaruj masłem. Dno nie może być wyjmowane, bo tortownica przecieknie. Postaw formę obok kuchenki, żeby była pod ręką."]},
+  {"timer": 10,
+   "en": ["Make the caramel", "Put the sugar and water in a light-coloured saucepan and set it over medium heat. Do not stir; just swirl the pan now and then. After 8–10 minutes the caramel will be dark amber. Pour it into the tin straight away and tilt to cover the base. It will set hard within a minute."],
+   "pl": ["Zrób karmel", "Cukier wsyp do jasnego rondla, zalej wodą i postaw na średnim ogniu. Nie mieszaj, tylko od czasu do czasu porusz rondlem. Po 8–10 minutach karmel będzie miał kolor ciemnego bursztynu. Od razu przelej go do formy i przechyl ją tak, żeby pokrył całe dno. Stwardnieje w ciągu minuty."]},
+  {"timer": null,
+   "en": ["Blend the custard", "Put the cream cheese, condensed milk, milk, eggs, yolks and vanilla in a blender and mix on low speed for about 1 minute, just until smooth. High speed whips in air, which leaves holes in the baked flan."],
+   "pl": ["Zmiksuj krem", "Do blendera włóż serek, mleko skondensowane, mleko, jajka, żółtka i wanilię. Miksuj na niskich obrotach około 1 minuty, tylko do uzyskania gładkiej masy. Na wysokich obrotach masa się napowietrzy i w upieczonym flanie zostaną dziury."]},
+  {"timer": null,
+   "en": ["Fill the tin", "Pour the custard through a fine sieve onto the caramel and pop any bubbles on the surface with the tip of a knife. Cover the tin tightly with aluminium foil, so that steam does not drip onto the flan."],
+   "pl": ["Napełnij formę", "Przelej krem przez gęste sitko na karmel, a pęcherzyki na wierzchu przebij czubkiem noża. Formę szczelnie przykryj folią aluminiową, żeby para nie skapywała na flan."]},
+  {"timer": 65,
+   "en": ["Bake in a water bath", "Stand the tin in a deep roasting tray and pour in boiling water to halfway up its sides. Bake for 60–65 minutes. The edge should be set, while the centre still wobbles like jelly; it will firm up as it cools."],
+   "pl": ["Upiecz w kąpieli wodnej", "Wstaw formę do głębokiej blachy i nalej wrzątku do połowy jej wysokości. Piecz 60–65 minut. Brzeg ma być ścięty, a środek powinien jeszcze drżeć jak galaretka – stężeje podczas studzenia."]},
+  {"timer": 300,
+   "en": ["Cool and chill", "Lift the tin out of the water, take off the foil and leave to cool for about 1 hour. Cover again and chill for at least 5 hours, preferably overnight, so that the caramel has time to melt."],
+   "pl": ["Wystudź i schłodź", "Wyjmij formę z wody, zdejmij folię i studź około 1 godziny. Przykryj ponownie i wstaw do lodówki na co najmniej 5 godzin, a najlepiej na całą noc, żeby karmel zdążył się rozpuścić."]},
+  {"timer": null,
+   "en": ["Turn out the flan", "Run a thin knife around the edge and dip the base of the tin in hot water for a few seconds. Cover with a plate that has a raised rim, hold the two together and turn them over in one quick movement. Serve cold, with the caramel spooned over each slice."],
+   "pl": ["Wyłóż flan na talerz", "Przejedź cienkim nożem wzdłuż brzegu i zanurz dno formy na kilka sekund w gorącej wodzie. Przykryj formę talerzem z wyższym rantem, przytrzymaj mocno jedno i drugie i jednym zdecydowanym ruchem odwróć do góry dnem. Podawaj na zimno, a każdą porcję polej karmelem z talerza."]}
+ ]
+}

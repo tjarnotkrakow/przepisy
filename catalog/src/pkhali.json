@@ -1,0 +1,69 @@
+{
+ "slug": "pkhali",
+ "category": "Starter",
+ "country": "Georgia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 35, "cook": 10, "rest": 30},
+ "serves": 6,
+ "kcal_est": 220,
+ "en": {
+  "title": "Pkhali",
+  "subtitle": "Spinach and walnut balls with garlic, coriander and pomegranate",
+  "cuisine": "Georgian",
+  "tags": ["vegan", "nuts", "vegetables", "party"],
+  "intro": "Pkhali is made from whatever vegetable is at hand: spinach, beetroot, cabbage or green beans, always mixed with ground walnuts, garlic and a splash of vinegar. The spinach version is dense, garlicky and nutty, and pomegranate seeds on top add something juicy and sharp. In Georgia it opens the meal, together with bread and cheese.",
+  "chef_tip": "Squeeze the spinach until it stops dripping, best of all by twisting it in a clean cloth. Frozen leaf spinach works too: thaw about 400 g and squeeze it just as hard.",
+  "make_ahead": "The mixture is even better the next day; keep it covered in the fridge. Shape the balls up to a few hours ahead and add the pomegranate just before serving.",
+  "pairing": "A dry Georgian amber wine, or pomegranate juice with sparkling water.",
+  "inspired_by": "starters at the Georgian table"
+ },
+ "pl": {
+  "title": "Pchali",
+  "subtitle": "Kulki ze szpinaku i orzechów włoskich z czosnkiem, kolendrą i granatem",
+  "cuisine": "gruzińska",
+  "tags": ["wegańskie", "orzechy", "warzywa", "na imprezę"],
+  "intro": "Pchali robi się z tego warzywa, które jest pod ręką: szpinaku, buraków, kapusty albo fasolki, zawsze z mielonymi orzechami włoskimi, czosnkiem i odrobiną octu. Wersja ze szpinakiem jest zwarta, czosnkowa i orzechowa, a na wierzch idą soczyste, kwaskowate pestki granatu. W Gruzji pojawia się na początku posiłku, razem z chlebem i serem.",
+  "chef_tip": "Szpinak odciskaj, aż przestanie kapać – najłatwiej skręcić go w czystej ściereczce. Może być też mrożony w liściach: rozmroź około 400 g i odciśnij równie mocno.",
+  "make_ahead": "Następnego dnia masa jest jeszcze lepsza; trzymaj ją w lodówce pod przykryciem. Kulki możesz uformować kilka godzin wcześniej, a granat dodaj tuż przed podaniem.",
+  "pairing": "Wytrawne bursztynowe wino gruzińskie albo sok z granatów z wodą gazowaną.",
+  "inspired_by": "przystawki z gruzińskiego stołu"
+ },
+ "ingredients": [
+  {"en": "For the balls", "pl": "Kulki", "items": [
+   [500, "g", "fresh spinach", "or Swiss chard leaves", "świeży szpinak", "lub liście boćwiny"],
+   [150, "g", "walnut halves", "", "orzechy włoskie", ""],
+   [3, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [20, "g", "fresh coriander", "", "świeża kolendra", ""],
+   [1, "tsp", "coriander seeds", "", "nasiona kolendry", ""],
+   [0.5, "tsp", "ground fenugreek", "", "mielona kozieradka", ""],
+   [1, "tbsp", "red wine vinegar", "", "ocet winny czerwony", ""],
+   [1, "tsp", "fine sea salt", "plus more for the cooking water", "drobna sól morska", "i więcej do gotowania szpinaku"],
+   [null, "", "ground black pepper", "to taste", "mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [60, "g", "pomegranate seeds", "from about half a fruit", "pestki granatu", "z około połowy owocu"],
+   [1, "tbsp", "olive oil", "", "oliwa z oliwek", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Blanch the spinach", "Drop the spinach into plenty of salted boiling water and cook for 30–60 seconds, until it collapses. Drain and rinse with very cold water so it stays green."],
+   "pl": ["Sparz szpinak", "Wrzuć szpinak do dużej ilości osolonego wrzątku i gotuj 30–60 sekund, aż zmięknie. Odcedź i przelej bardzo zimną wodą, żeby został zielony."]},
+  {"timer": null,
+   "en": ["Squeeze and chop", "Squeeze the spinach in handfuls, then twist it in a clean cloth until no more water comes out. Chop it finely together with the fresh coriander."],
+   "pl": ["Odciśnij i posiekaj", "Odciśnij szpinak w dłoniach, garść po garści, a potem skręć w czystej ściereczce, aż przestanie puszczać wodę. Drobno posiekaj razem ze świeżą kolendrą."]},
+  {"timer": 2,
+   "en": ["Toast the coriander seeds", "Toast the coriander seeds in a dry pan for about 2 minutes, until fragrant, then crush them in a mortar."],
+   "pl": ["Upraż nasiona kolendry", "Praż nasiona kolendry na suchej patelni około 2 minut, aż zaczną pachnieć, i utłucz je w moździerzu."]},
+  {"timer": null,
+   "en": ["Grind the walnuts", "Blend the walnuts, garlic, crushed coriander seeds, fenugreek and salt in short bursts until you have a fine, slightly sticky crumb. Stop before the walnuts release their oil."],
+   "pl": ["Zmiel orzechy", "Zmiksuj pulsacyjnie orzechy, czosnek, utłuczoną kolendrę, kozieradkę i sól na drobną, lekko klejącą się masę. Przerwij, zanim z orzechów zacznie wypływać olej."]},
+  {"timer": 30,
+   "en": ["Mix and chill", "Combine the spinach with the walnut mixture and the vinegar and knead briefly by hand until it holds together. Season with pepper and taste for salt. Cover and chill for 30 minutes."],
+   "pl": ["Wymieszaj i schłodź", "Połącz szpinak z masą orzechową i octem, a potem krótko wyrób ręką, aż masa będzie się trzymać. Dopraw pieprzem i sprawdź, czy nie brakuje soli. Przykryj i wstaw do lodówki na 30 minut."]},
+  {"timer": null,
+   "en": ["Shape and serve", "With damp hands roll the mixture into 18 walnut-sized balls. Make a small dent in each, fill it with pomegranate seeds and drizzle with the olive oil. Serve at room temperature, 3 per person."],
+   "pl": ["Uformuj i podaj", "Mokrymi dłońmi uformuj 18 kulek wielkości orzecha włoskiego. W każdej zrób palcem małe wgłębienie, włóż w nie pestki granatu i skrop kulki oliwą. Podawaj w temperaturze pokojowej, po 3 na osobę."]}
+ ]
+}

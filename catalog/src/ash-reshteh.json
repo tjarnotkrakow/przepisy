@@ -1,0 +1,79 @@
+{
+ "slug": "ash-reshteh",
+ "category": "Soup",
+ "country": "Iran",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 140, "rest": 720},
+ "serves": 8,
+ "kcal_est": 430,
+ "en": {
+  "title": "Ash Reshteh",
+  "subtitle": "Very thick soup of herbs, pulses and wheat noodles, with kashk and mint oil",
+  "cuisine": "Persian",
+  "tags": ["chowder", "beans", "noodles", "winter"],
+  "intro": "A spoon should almost stand up in ash. This one is made with three kinds of pulses, more than half a kilo of greens and flat salted noodles, and the top is decorated with white kashk, fried onions and green mint oil. Families cook a potful before Nowruz, the spring new year, and when someone leaves on a long journey.",
+  "chef_tip": "Reshteh are sold in Iranian shops and online; linguine is the closest substitute. The Persian noodles are salty and shed flour that thickens the soup, so with linguine add a little more salt and mash some of the beans.",
+  "make_ahead": "The pulses can be cooked 2 days ahead. The finished soup keeps for 3 days in the fridge but sets solid, so add plenty of water when you reheat it.",
+  "pairing": "Flatbread and a plate of fresh herbs, with hot black tea.",
+  "inspired_by": "big family pots of ash in Tehran"
+ },
+ "pl": {
+  "title": "Ash Reshteh",
+  "subtitle": "Bardzo gęsta zupa z ziół, strączków i makaronu, z kaszkiem i olejem miętowym",
+  "cuisine": "perska",
+  "tags": ["gęsta zupa", "strączki", "kluski i nudle", "zima"],
+  "intro": "W dobrym aszu łyżka prawie stoi. Do garnka idą trzy rodzaje strączków, ponad pół kilo zieleniny i płaski, słony makaron, a wierzch ozdabia się białym kaszkiem, smażoną cebulą i zielonym olejem miętowym. W Iranie wielki gar aszu gotuje się przed Nouruzem, czyli wiosennym Nowym Rokiem, a także wtedy, gdy ktoś z rodziny wyrusza w daleką podróż.",
+  "chef_tip": "Makaron reshteh kupisz w sklepach irańskich i online, a najlepiej zastąpi go linguine. Perski jest słony i oprószony mąką, która zagęszcza zupę. Jeśli używasz linguine, dodaj więc trochę więcej soli i rozgnieć część fasoli.",
+  "make_ahead": "Strączki możesz ugotować 2 dni wcześniej. Gotowa zupa wytrzyma w lodówce 3 dni, ale zrobi się prawie stała, więc przy odgrzewaniu nie żałuj wody.",
+  "pairing": "Płaski chlebek, talerz świeżych ziół i gorąca czarna herbata.",
+  "inspired_by": "rodzinne gotowanie w Teheranie"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [100, "g", "dried chickpeas", "", "sucha ciecierzyca", ""],
+   [100, "g", "dried pinto beans", "", "fasola pinto sucha", ""],
+   [1500, "ml", "water", "plus more for soaking", "woda", "i dodatkowo do namaczania"],
+   [100, "g", "brown lentils", "", "brązowa soczewica", ""],
+   [1500, "ml", "vegetable stock", "hot", "bulion warzywny", "gorący"],
+   [1.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [300, "g", "spinach", "roughly chopped", "szpinak", "grubo posiekany"],
+   [150, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [100, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [100, "g", "chives", "or the green part of spring onions, chopped", "szczypiorek", "albo zielona część dymki, posiekany"],
+   [200, "g", "reshteh noodles", "or linguine, broken in half", "makaron reshteh", "albo linguine, połamany na pół"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the top", "pl": "Na wierzch", "items": [
+   [4, "", "onions", "about 500 g in total, thinly sliced", "cebule", "razem ok. 500 g, w cienkich piórkach"],
+   [7, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [6, "", "garlic cloves", "thinly sliced", "ząbków czosnku", "w cienkich plasterkach"],
+   [2, "tbsp", "dried mint", "", "suszona mięta", ""],
+   [200, "g", "kashk", "liquid, from a jar, or strained yoghurt", "kaszk", "płynny, ze słoika, albo labneh"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the pulses", "Put the chickpeas and pinto beans in a large bowl, cover with plenty of cold water and soak overnight, about 12 hours. The lentils do not need soaking."],
+   "pl": ["Namocz strączki", "Wsyp ciecierzycę i fasolę do dużej miski, zalej sporą ilością zimnej wody i zostaw na noc, na około 12 godzin. Soczewicy nie trzeba moczyć."]},
+  {"timer": 70,
+   "en": ["Cook the chickpeas and beans", "Drain the pulses, put them in a large pot with the 1500 ml water and bring to the boil. Boil hard for 10 minutes, skim, then cover and simmer for about 60 minutes, until both are soft."],
+   "pl": ["Ugotuj ciecierzycę i fasolę", "Odcedź strączki, przełóż do dużego garnka, wlej 1500 ml wody i zagotuj. Gotuj 10 minut na dużym ogniu i zbierz pianę. Potem przykryj i gotuj na małym ogniu około 60 minut, aż jedno i drugie będzie miękkie."]},
+  {"timer": 25,
+   "en": ["Fry the onions", "While the pulses cook, fry the onions in 5 tablespoons of the oil over medium heat for 25 minutes, stirring often, until brown and beginning to crisp. Add the garlic for the last 2 minutes. Keep half for the top."],
+   "pl": ["Usmaż cebulę", "Kiedy strączki się gotują, smaż cebulę na 5 łyżkach oleju na średnim ogniu przez 25 minut. Często mieszaj, aż zbrązowieje i zacznie robić się chrupiąca. Na ostatnie 2 minuty dorzuć czosnek. Połowę odłóż na wierzch."]},
+  {"timer": 20,
+   "en": ["Add the lentils", "Stir the lentils, hot stock, turmeric and the other half of the onions into the pot. Cover and simmer for 20 minutes, until the lentils are nearly tender."],
+   "pl": ["Dodaj soczewicę", "Do garnka wsyp soczewicę, wlej gorący bulion, dodaj kurkumę i drugą połowę cebuli. Przykryj i gotuj na małym ogniu 20 minut, aż soczewica będzie prawie miękka."]},
+  {"timer": 20,
+   "en": ["Add the greens", "Add the spinach, parsley, coriander and chives in handfuls, letting each one wilt. Simmer for 20 minutes with the lid ajar, stirring now and then. The greens should be dark and soft, not bright."],
+   "pl": ["Dodaj zieleninę", "Dorzucaj garściami szpinak, natkę, kolendrę i szczypiorek, czekając, aż każda porcja zwiędnie. Gotuj 20 minut pod uchyloną pokrywką i od czasu do czasu zamieszaj. Zielenina ma być ciemna i zupełnie miękka."]},
+  {"timer": 15,
+   "en": ["Cook the noodles", "Add the noodles and stir well so they do not stick together. Simmer uncovered for 12–15 minutes, stirring often, until they are very soft and the soup is thick. Thin with hot water if it starts to catch. Take off the heat, stir in two thirds of the kashk and season with the salt and pepper."],
+   "pl": ["Ugotuj makaron", "Wrzuć makaron i dobrze zamieszaj, żeby się nie posklejał. Gotuj bez przykrycia 12–15 minut, często mieszając, aż będzie bardzo miękki, a zupa zgęstnieje. Jeśli zaczyna przywierać, dolej gorącej wody. Zdejmij z ognia, wmieszaj dwie trzecie kaszku i dopraw solą i pieprzem."]},
+  {"timer": 5,
+   "en": ["Decorate and serve", "Leave the soup for 5 minutes. Heat the last 2 tablespoons of oil in a small pan, take it off the heat and stir in the dried mint for 10 seconds. Ladle the soup into a wide dish or 8 bowls and top with the remaining kashk, the onions and the mint oil."],
+   "pl": ["Udekoruj i podaj", "Odstaw zupę na 5 minut. Na małej patelni rozgrzej ostatnie 2 łyżki oleju, zdejmij z ognia, wsyp suszoną miętę i mieszaj 10 sekund. Przelej zupę do szerokiego naczynia albo rozlej do 8 misek. Udekoruj resztą kaszku, cebulą i olejem miętowym."]}
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "slug": "quesillo-nicaraguense",
+ "category": "Starter",
+ "country": "Nicaragua",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 15, "rest": 60},
+ "serves": 4,
+ "kcal_est": 450,
+ "en": {
+  "title": "Quesillo nicaragüense",
+  "subtitle": "Warm corn tortilla rolled around melted cheese with pickled onion and cream",
+  "cuisine": "Nicaraguan",
+  "tags": ["street food", "cheese", "snack", "pickled"],
+  "intro": "Buses on the road between Managua and León stop in Nagarote and La Paz Centro so that people can buy quesillos. A round of soft, stretchy cheese goes onto a hot tortilla, with vinegary onions on top and thin cream poured in at the end. It is usually handed over in a small plastic bag, because without it the cream would run down to your elbows.",
+  "chef_tip": "Shop tortillas are often thin and brittle. For the real thing, knead 120 g of masa harina with 180 ml of warm water and a pinch of salt, press into 4 thick rounds and bake in a dry pan for 2 minutes on each side.",
+  "make_ahead": "The pickled onion keeps for a week in the fridge and improves after a night there. Melt the cheese and roll the tortillas only when people are ready to eat.",
+  "pairing": "Tiste, the local corn and cocoa drink, or very cold beer.",
+  "inspired_by": "roadside quesillo stands in Nagarote and La Paz Centro"
+ },
+ "pl": {
+  "title": "Quesillo nicaragüense",
+  "subtitle": "Ciepła tortilla kukurydziana z ciągnącym się serem, cebulą w occie i śmietaną",
+  "cuisine": "nikaraguańska",
+  "tags": ["street food", "ser", "przekąska", "marynowane"],
+  "intro": "Autobusy na trasie z Managui do León zatrzymują się w Nagarote i La Paz Centro, żeby pasażerowie mogli kupić quesillo. Na gorącą tortillę trafia płat miękkiego, ciągnącego się sera, na ser cebula w occie, a na koniec rzadka śmietana. Zwykle dostaje się to w foliowym woreczku, bo inaczej śmietana spłynęłaby po łokcie.",
+  "chef_tip": "Tortille ze sklepu bywają cienkie i łamliwe. Możesz zrobić własne: zagnieć 120 g masa hariny ze 180 ml ciepłej wody i szczyptą soli, uformuj 4 grube placki i piecz na suchej patelni po 2 minuty z każdej strony.",
+  "make_ahead": "Cebula w occie wytrzyma tydzień w lodówce, a po nocy jest lepsza niż po godzinie. Ser roztapiaj i zwijaj tortille dopiero wtedy, gdy wszyscy siedzą przy stole.",
+  "pairing": "Tiste, miejscowy napój z kukurydzy i kakao, albo mocno schłodzone piwo.",
+  "inspired_by": "przydrożne stoiska z quesillo w Nagarote i La Paz Centro"
+ },
+ "ingredients": [
+  {"en": "For the pickled onion", "pl": "Cebula w occie", "items": [
+   [1, "", "white onion", "about 150 g, finely chopped", "biała cebula", "ok. 150 g, drobno posiekana"],
+   [1, "", "jalapeño", "deseeded and finely chopped", "papryczka jalapeño", "bez pestek, drobno posiekana"],
+   [100, "ml", "apple cider vinegar", "", "ocet jabłkowy", ""],
+   [50, "ml", "water", "", "woda", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the quesillos", "pl": "Quesillo", "items": [
+   [4, "", "corn tortillas", "thick, 16–18 cm across, about 60 g each", "tortille kukurydziane", "grube, o średnicy 16–18 cm, po ok. 60 g"],
+   [280, "g", "low-moisture mozzarella", "in slices 5 mm thick; stands in for Nicaraguan quesillo", "mozzarella w bloku", "w plastrach o grubości 5 mm; zastępuje nikaraguański ser quesillo"],
+   [140, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [2, "tbsp", "whole milk", "", "mleko 3,2%", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Pickle the onion", "Mix the vinegar, water and 0.5 teaspoon of salt until the salt dissolves. Add the onion and jalapeño, press them under the liquid and leave for at least 60 minutes. The onion should lose its bite but stay crunchy."],
+   "pl": ["Zamarynuj cebulę", "Ocet wymieszaj z wodą i 0,5 łyżeczki soli, aż sól się rozpuści. Dodaj cebulę i jalapeño, dociśnij, żeby zakrył je płyn, i odstaw na co najmniej 60 minut. Cebula straci ostrość, ale nadal będzie chrupać."]},
+  {"timer": null,
+   "en": ["Thin the cream", "Stir the sour cream with the milk and the pinch of salt until it runs off the spoon in a slow ribbon. Leave it out of the fridge, so that it does not chill the cheese later."],
+   "pl": ["Rozrzedź śmietanę", "Wymieszaj śmietanę z mlekiem i szczyptą soli, aż będzie powoli spływać z łyżki. Nie wstawiaj jej z powrotem do lodówki, żeby potem nie schłodziła sera."]},
+  {"timer": 2,
+   "en": ["Heat the tortillas", "Heat a dry frying pan over medium heat. Warm the first tortilla for about 1 minute on each side, until it is hot right through and bends easily."],
+   "pl": ["Podgrzej tortille", "Rozgrzej suchą patelnię na średnim ogniu. Podgrzewaj pierwszą tortillę około 1 minuty z każdej strony, aż będzie gorąca i da się zginać."]},
+  {"timer": 2,
+   "en": ["Melt the cheese", "Lay a quarter of the mozzarella, 70 g, on the tortilla while it is still in the pan. Cover, turn the heat to low and wait for about 2 minutes, until the cheese is soft and stretches but has not browned."],
+   "pl": ["Roztop ser", "Nie zdejmując tortilli z patelni, ułóż na niej jedną czwartą mozzarelli, czyli 70 g. Przykryj, zmniejsz ogień i odczekaj około 2 minut. Ser ma być miękki i ciągnący, ale nie może się zrumienić."]},
+  {"timer": null,
+   "en": ["Fill, roll and serve", "Slide the tortilla onto a plate, spoon over 2 tablespoons of drained onion and roll it up loosely. Pour a quarter of the cream into the open end and over the top. Serve at once and make the other three in the same way."],
+   "pl": ["Nałóż, zwiń i podaj", "Zsuń tortillę na talerz, nałóż 2 łyżki odsączonej cebuli i luźno zwiń. Jedną czwartą śmietany wlej do środka przez otwarty koniec i po wierzchu. Podawaj natychmiast. Tak samo zrób trzy pozostałe."]}
+ ]
+}

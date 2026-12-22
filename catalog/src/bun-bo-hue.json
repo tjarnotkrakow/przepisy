@@ -1,0 +1,85 @@
+{
+ "slug": "bun-bo-hue",
+ "category": "Soup",
+ "country": "Vietnam",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 45, "cook": 170, "rest": 0},
+ "serves": 6,
+ "kcal_est": 790,
+ "en": {
+  "title": "Bún Bò Huế",
+  "subtitle": "Spicy beef and pork noodle soup with lemongrass, shrimp paste and annatto oil",
+  "cuisine": "Vietnamese",
+  "tags": ["spicy", "beef", "noodles", "slow-cooked"],
+  "intro": "Phở has star anise and rice ribbons; this soup from Huế, the old imperial capital, has lemongrass, chilli and thick round noodles. Fermented shrimp paste gives the broth a strong, salty depth, and the soup tastes flat without it, and annatto turns the fat on top bright orange. People in Huế eat it for breakfast.",
+  "chef_tip": "Mắm ruốc, the shrimp paste from Huế, smells fierce in the jar and mellow in the soup. Vietnamese shops in Poland usually stock it, along with the thick noodles and, now and then, fresh banana blossom.",
+  "make_ahead": "Broth, sliced meat and chilli oil keep for 3 days in the fridge, in separate boxes; the broth also freezes for 3 months. Boil the noodles and cut the herbs on the day.",
+  "pairing": "Iced green tea or a cold, light lager.",
+  "inspired_by": "Breakfast stalls of Huế"
+ },
+ "pl": {
+  "title": "Bún bò Huế",
+  "subtitle": "Ostra zupa z wołowiną, golonką i makaronem ryżowym, z trawą cytrynową i pastą krewetkową",
+  "cuisine": "wietnamska",
+  "tags": ["ostre", "wołowina", "kluski i nudle", "długo gotowane"],
+  "intro": "W phở jest anyż i wstążki ryżowe, a w zupie z Huế, dawnej stolicy cesarskiej, trawa cytrynowa, chili i gruby, okrągły makaron. Wywar doprawia się fermentowaną pastą krewetkową; prosto ze słoika pachnie mało zachęcająco, ale bez niej zupa byłaby mdła. Pomarańczowe oka na wierzchu to olej z annato. W Huế je się ją na śniadanie.",
+  "chef_tip": "Najlepsza jest pasta mắm ruốc, którą robi się właśnie w Huế. Kupisz ją w sklepach wietnamskich, na przykład w dużych halach pod Warszawą. Tam szukaj też grubego makaronu i świeżego kwiatu bananowca.",
+  "make_ahead": "Wywar, pokrojone mięso i olej chili trzymaj w lodówce w osobnych pojemnikach, do 3 dni. Sam wywar możesz też zamrozić na 3 miesiące. Makaron i zioła przygotuj w dniu podania.",
+  "pairing": "Mrożona zielona herbata albo zimny, lekki lager.",
+  "inspired_by": "śniadaniowe stragany w Huế"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [800, "g", "beef bones", "", "kości wołowe", ""],
+   [700, "g", "beef shin", "in one piece", "pręga wołowa", "w jednym kawałku"],
+   [800, "g", "pork knuckle", "with bone, cut by the butcher into 2.5 cm slices", "golonka wieprzowa", "z kością; poproś w sklepie o pocięcie na plastry 2,5 cm"],
+   [3500, "ml", "water", "plus more for blanching the meat and cooking the noodles", "woda", "oraz dodatkowa do obgotowania mięsa i do makaronu"],
+   [5, "", "lemongrass stalks", "", "łodyg trawy cytrynowej", ""],
+   [1, "", "onion", "peeled and halved", "cebula", "obrana, przekrojona na pół"],
+   [20, "g", "rock sugar", "or 1 tbsp ordinary sugar", "cukier w kryształach (rock sugar)", "albo 1 łyżka zwykłego"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tbsp", "shrimp paste", "Vietnamese mắm ruốc", "pasta krewetkowa", "wietnamska mắm ruốc"],
+   [300, "ml", "cold water", "for the shrimp paste", "zimna woda", "do pasty krewetkowej"],
+   [3, "tbsp", "fish sauce", "", "sos rybny", ""]
+  ]},
+  {"en": "For the chilli and annatto oil", "pl": "Olej z annato i chili", "items": [
+   [4, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "tbsp", "annatto seeds", "or 1 tsp sweet paprika, added with the chilli", "nasiona annato", "albo 1 łyżeczka słodkiej papryki, dodana razem z chili"],
+   [2, "", "shallots", "finely chopped", "szalotki", "drobno posiekane"],
+   [4, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1.5, "tbsp", "chilli flakes", "", "płatki chili", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [480, "g", "thick round rice noodles", "dried bún, about 2 mm thick, sold as bún bò Huế", "gruby okrągły makaron ryżowy", "suszony bún o grubości ok. 2 mm, z napisem „bún bò Huế”"],
+   [200, "g", "banana blossom", "finely sliced; or white cabbage", "kwiat bananowca", "cienko pokrojony; albo biała kapusta"],
+   [200, "g", "bean sprouts", "", "kiełki fasoli mung", ""],
+   [3, "", "limes", "", "limonki", ""],
+   [4, "", "spring onions", "sliced", "dymki", "pokrojone w plasterki"],
+   [30, "g", "Vietnamese coriander", "or a mix of coriander and mint", "kolendra wietnamska (rau răm)", "albo mieszanka kolendry i mięty"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Blanch the bones and meat", "Put the beef bones, shin and pork knuckle in a very large pot, cover with water and boil hard for 5 minutes. Drain, rinse everything under the tap and wash the pot. This gets rid of the scum, and the broth will be clear."],
+   "pl": ["Obgotuj kości i mięso", "Włóż do bardzo dużego garnka kości, pręgę i golonkę, zalej wodą i gotuj na dużym ogniu 5 minut. Odcedź, wszystko opłucz pod kranem i umyj garnek. Szumowiny znikną, a wywar będzie klarowny."]},
+  {"timer": 120,
+   "en": ["Simmer the broth", "Finely chop the tender inner part of 1 lemongrass stalk for the oil and set aside. Bruise the other 4 and tie in a bundle. Return the meat and bones to the pot with the 3500 ml of water, the bundle, onion, rock sugar and salt. Bring to the boil, then simmer for 2 hours, barely bubbling. Lift out the knuckle after about 90 minutes, once tender."],
+   "pl": ["Ugotuj wywar", "Miękki środek 1 łodygi trawy cytrynowej drobno posiekaj i odłóż do oleju. Pozostałe 4 zgnieć trzonkiem noża i zwiąż. Do garnka z mięsem i kośćmi wlej 3500 ml wody, dodaj wiązkę trawy, cebulę, cukier i sól. Zagotuj, a potem gotuj 2 godziny na małym ogniu, tak żeby tylko pyrkało. Golonkę wyjmij po około 90 minutach, gdy zmięknie."]},
+  {"timer": 15,
+   "en": ["Dissolve the shrimp paste", "While the broth cooks, whisk the shrimp paste into the 300 ml of cold water, bring to the boil in a small pan and take off the heat. Leave for 15 minutes, until the sediment sinks. You will need only the clear liquid on top."],
+   "pl": ["Rozpuść pastę krewetkową", "Gdy wywar się gotuje, rozmieszaj pastę krewetkową w 300 ml zimnej wody, zagotuj w małym rondlu i zdejmij z ognia. Odstaw na 15 minut, żeby osad opadł na dno. Potrzebny będzie tylko klarowny płyn z góry."]},
+  {"timer": 8,
+   "en": ["Make the chilli oil", "Warm the oil with the annatto seeds over a low heat for 3–4 minutes, until deep orange; stop before the seeds turn black. Strain the oil back into the pan. Fry the shallots, garlic and chopped lemongrass in it for 3 minutes, add the chilli flakes and stir for another 30 seconds."],
+   "pl": ["Zrób olej chili", "Podgrzewaj olej z nasionami annato na małym ogniu 3–4 minuty, aż będzie mocno pomarańczowy; nasiona nie mogą sczernieć. Przecedź olej z powrotem do rondla. Smaż w nim szalotki, czosnek i posiekaną trawę cytrynową 3 minuty, dodaj płatki chili i mieszaj jeszcze 30 sekund."]},
+  {"timer": 10,
+   "en": ["Season the broth", "Take out the shin and put it in cold water for 10 minutes so that it does not darken. Strain the broth. Pour in the clear shrimp liquid, leaving the sediment behind, then add the fish sauce and half of the chilli oil. Simmer for 10 minutes and taste: it should be well salted, because the noodles are bland."],
+   "pl": ["Dopraw wywar", "Wyjmij pręgę i włóż na 10 minut do zimnej wody, żeby nie ściemniała. Wywar przecedź. Wlej klarowny płyn znad pasty krewetkowej, bez osadu, dodaj sos rybny i połowę oleju chili. Gotuj 10 minut na małym ogniu i spróbuj. Wywar ma być wyraźnie słony, bo makaron nie ma smaku."]},
+  {"timer": 12,
+   "en": ["Cook the noodles", "Boil the noodles in plenty of water for 8–12 minutes, or as the packet says, until soft but springy. Drain and rinse with warm water. Put the sliced banana blossom in water with the juice of 1 lime so that it stays pale. Cut the other 2 limes into wedges."],
+   "pl": ["Ugotuj makaron", "Gotuj makaron w dużej ilości wody 8–12 minut albo według opakowania, aż będzie miękki, ale sprężysty. Odcedź i przepłucz ciepłą wodą. Pokrojony kwiat bananowca włóż do wody z sokiem z 1 limonki, żeby nie ściemniał. Pozostałe 2 limonki pokrój w cząstki."]},
+  {"timer": null,
+   "en": ["Fill the bowls", "Slice the shin thinly across the grain. Divide the noodles between 6 large bowls and add the beef and the knuckle, warmed in the broth. Ladle over the boiling broth and scatter with spring onions. Serve with the drained banana blossom, bean sprouts, Vietnamese coriander, lime and the rest of the chilli oil."],
+   "pl": ["Napełnij miski", "Pokrój pręgę w cienkie plastry w poprzek włókien. Rozłóż makaron do 6 dużych misek, dodaj wołowinę i golonkę podgrzaną w wywarze. Zalej wrzącym wywarem i posyp dymką. Osobno podaj odsączony kwiat bananowca, kiełki, kolendrę wietnamską, cząstki limonki i resztę oleju chili."]}
+ ]
+}

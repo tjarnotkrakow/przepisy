@@ -1,0 +1,67 @@
+{
+ "slug": "watalappan",
+ "category": "Dessert",
+ "country": "Sri Lanka",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 45, "rest": 315},
+ "serves": 8,
+ "kcal_est": 310,
+ "en": {
+  "title": "Watalappan",
+  "subtitle": "Steamed coconut custard with dark palm sugar, cardamom and cashews",
+  "cuisine": "Sri Lankan",
+  "tags": ["custard", "steamed", "coconut", "make ahead"],
+  "intro": "Think of crème caramel in which the caramel has moved into the custard itself. Dark palm sugar gives watalappan its brown colour and a taste close to toffee and smoke, and coconut milk takes the place of cream. It is above all a dish of Sri Lanka's Muslim families, who make it for Eid, though today the whole island eats it.",
+  "chef_tip": "Kithul jaggery is hard to find in Poland, but Indonesian gula jawa from an Asian shop comes very close. Pale palm sugar works too; replace a third of it with dark brown sugar for colour.",
+  "make_ahead": "Best made the day before. It keeps for 3 days in the fridge, covered; add the cashews just before serving so that they stay crisp.",
+  "pairing": "Strong black Ceylon tea without sugar.",
+  "inspired_by": "Eid tables of Sri Lanka's Muslim families"
+ },
+ "pl": {
+  "title": "Watalappan",
+  "subtitle": "Kokosowy krem gotowany na parze, z ciemnym cukrem palmowym, kardamonem i nerkowcami",
+  "cuisine": "lankijska",
+  "tags": ["krem", "na parze", "kokos", "do zrobienia wcześniej"],
+  "intro": "Wyobraź sobie crème caramel, w którym karmel nie leży na wierzchu, tylko jest w samym kremie. Brązowy kolor i lekko dymny smak toffi to zasługa ciemnego cukru palmowego, a zamiast śmietanki jest mleczko kokosowe. Na Sri Lance watalappan robią przede wszystkim rodziny muzułmańskie, na zakończenie ramadanu, ale lubi go cała wyspa.",
+  "chef_tip": "Zamiast cukru z palmy kithul, trudnego u nas do zdobycia, weź indonezyjski gula jawa ze sklepu azjatyckiego, bo smakuje bardzo podobnie. Z jasnym cukrem palmowym też się uda; dla koloru zastąp jedną trzecią ciemnym brązowym.",
+  "make_ahead": "Najlepiej zrobić go dzień wcześniej. Pod przykryciem postoi w lodówce 3 dni. Orzechy dodaj tuż przed podaniem, żeby nie zmiękły.",
+  "pairing": "Mocna czarna herbata cejlońska bez cukru.",
+  "inspired_by": "świąteczny stół lankijskich muzułmanów"
+ },
+ "ingredients": [
+  {"en": "For the custard", "pl": "Krem", "items": [
+   [300, "g", "palm sugar", "dark: kithul jaggery or gula jawa, chopped", "cukier palmowy", "ciemny: kithul albo gula jawa, posiekany"],
+   [350, "ml", "coconut milk", "full fat", "mleczko kokosowe", "pełnotłuste"],
+   [6, "", "eggs", "", "jajek", ""],
+   [0.5, "tsp", "ground cardamom", "", "kardamon mielony", ""],
+   [0.25, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [1, "pinch", "ground cloves", "", "goździki mielone", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1000, "ml", "water", "for steaming", "woda", "do gotowania na parze"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [40, "g", "cashews", "roughly chopped", "orzechy nerkowca", "grubo posiekane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 23,
+   "en": ["Melt the palm sugar", "Put the palm sugar and 100 ml of the coconut milk in a small pan over a low heat and stir for about 8 minutes, until the sugar has melted. Do not let it boil. Leave to cool for 15 minutes, until lukewarm."],
+   "pl": ["Rozpuść cukier", "Cukier palmowy podgrzewaj na małym ogniu ze 100 ml mleczka kokosowego. Mieszaj około 8 minut, aż się rozpuści, ale nie dopuść do wrzenia. Odstaw na 15 minut, żeby syrop był letni; gorący ściąłby jajka."]},
+  {"timer": null,
+   "en": ["Mix the custard", "Beat the eggs with a fork, only until the whites and yolks are combined; froth would leave holes in the custard. Stir in the remaining 250 ml of coconut milk, the cardamom, nutmeg, cloves and salt, and finally the sugar syrup."],
+   "pl": ["Wymieszaj masę", "Roztrzep jajka widelcem, tylko do połączenia białek z żółtkami. Nie ubijaj, bo od piany w kremie zrobią się dziury. Wmieszaj pozostałe 250 ml mleczka kokosowego, kardamon, gałkę, goździki i sól, a na końcu syrop."]},
+  {"timer": null,
+   "en": ["Strain and fill", "Pour the mixture through a fine sieve into a jug, which removes strands of egg and any grit from the sugar. Divide between 8 heatproof ramekins of about 150 ml and cover each one tightly with foil so that condensation does not drip in."],
+   "pl": ["Przecedź i rozlej", "Przelej masę przez drobne sito do dzbanka, żeby pozbyć się nitek białka i zanieczyszczeń z cukru. Rozlej do 8 żaroodpornych kokilek o pojemności około 150 ml. Każdą szczelnie przykryj folią aluminiową, żeby do środka nie kapała woda."]},
+  {"timer": 30,
+   "en": ["Steam gently", "Bring the water to the boil in a pan with a steaming basket, then turn the heat down to a quiet simmer. Steam the ramekins for 25–30 minutes, in two batches if they do not all fit. The custard is ready when the edge is set and the middle still trembles a little."],
+   "pl": ["Ugotuj na parze", "W garnku z wkładem do gotowania na parze zagotuj wodę i zmniejsz ogień, żeby tylko pyrkała. Wstaw kokilki i gotuj na parze 25–30 minut; jeśli nie mieszczą się wszystkie naraz, podziel je na dwie partie. Krem jest gotowy, gdy brzegi się zetną, a środek jeszcze lekko drży."]},
+  {"timer": 300,
+   "en": ["Cool and chill", "Take the ramekins out, remove the foil and leave at room temperature for 1 hour. Cover again and chill for at least 4 hours; the custard firms up and the spices come through more clearly."],
+   "pl": ["Schłodź", "Wyjmij kokilki, zdejmij folię i zostaw na 1 godzinę w temperaturze pokojowej. Potem przykryj i wstaw do lodówki na co najmniej 4 godziny. Krem stężeje, a przyprawy będzie lepiej czuć."]},
+  {"timer": 4,
+   "en": ["Toast the cashews and serve", "Toast the cashews in a dry pan over medium heat for 3–4 minutes, stirring, until golden, and let them cool. Scatter over the cold custards and serve straight from the ramekins."],
+   "pl": ["Upraż orzechy i podaj", "Praż nerkowce na suchej patelni na średnim ogniu 3–4 minuty, mieszając, aż się zezłocą. Ostudź je i posyp nimi zimny krem. Podawaj w kokilkach."]}
+ ]
+}

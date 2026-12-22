@@ -1,0 +1,71 @@
+{
+ "slug": "caponata",
+ "category": "Starter",
+ "country": "Italy",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 50, "rest": 210},
+ "serves": 6,
+ "kcal_est": 250,
+ "en": {
+  "title": "Caponata Siciliana",
+  "subtitle": "Sweet-and-sour fried aubergine with celery, olives, capers and pine nuts",
+  "cuisine": "Italian",
+  "tags": ["sweet and sour", "vegan", "vegetables", "make ahead"],
+  "intro": "It looks a bit like ratatouille, but one forkful puts that right: caponata is sharp with vinegar, sweet with sugar and salty with olives and capers. The aubergine is fried separately so it stays whole, and the celery keeps some crunch. It is not eaten hot: it waits a few hours, or better a night, and comes out as antipasto with bread.",
+  "chef_tip": "Fry the aubergine in enough hot oil and in small batches. In a crowded pan it stews, soaks up twice as much oil and falls apart in the sauce.",
+  "make_ahead": "The second and third day are the best ones. It keeps for 5 days in the fridge; take it out an hour before serving.",
+  "pairing": "A Sicilian white such as grillo, and bread with a good crust.",
+  "inspired_by": "Sicilian home cooking"
+ },
+ "pl": {
+  "title": "Caponata siciliana",
+  "subtitle": "Słodko-kwaśny bakłażan z selerem naciowym, oliwkami, kaparami i orzeszkami piniowymi",
+  "cuisine": "włoska",
+  "tags": ["słodko-kwaśne", "wegańskie", "warzywa", "do zrobienia wcześniej"],
+  "intro": "Z wyglądu przypomina ratatouille, ale wystarczy spróbować, żeby poczuć różnicę: caponata jest kwaśna od octu, słodka od cukru i słona od oliwek z kaparami. Bakłażany smaży się osobno, dlatego kawałki zostają całe, a seler lekko chrupie. Caponaty nie je się na gorąco. Musi postać kilka godzin, a najlepiej noc, i dopiero wtedy podaje się ją z chlebem, na przystawkę.",
+  "chef_tip": "Smaż bakłażany w małych partiach i w dobrze rozgrzanym oleju. Na przepełnionej patelni zaczną się dusić, wypiją dwa razy więcej tłuszczu i rozpadną się w sosie.",
+  "make_ahead": "Najlepsza jest drugiego i trzeciego dnia. W lodówce wytrzyma 5 dni, a wyjąć trzeba ją godzinę przed podaniem.",
+  "pairing": "Sycylijskie białe wino, na przykład grillo, i chleb z chrupiącą skórką.",
+  "inspired_by": "sycylijska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For frying", "pl": "Smażenie", "items": [
+   [3, "", "aubergines", "about 300 g each, in 2.5 cm cubes", "bakłażany", "po ok. 300 g, w kostkach po 2,5 cm"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [300, "ml", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"],
+   [4, "", "celery sticks", "about 50 g each, in 1.5 cm slices", "łodygi selera naciowego", "po ok. 50 g, w kawałkach po 1,5 cm"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [40, "g", "pine nuts", "", "orzeszki piniowe", ""],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "onion", "about 180 g, thinly sliced", "cebula", "ok. 180 g, w cienkich piórkach"],
+   [400, "g", "tinned chopped tomatoes", "1 tin; or ripe fresh ones, peeled", "pomidory krojone z puszki", "1 puszka; latem świeże, obrane ze skórki"],
+   [120, "g", "green olives", "stoned, halved", "zielone oliwki", "bez pestek, przekrojone na pół"],
+   [40, "g", "capers", "rinsed and drained", "kapary", "opłukane i odsączone"],
+   [30, "g", "granulated sugar", "", "cukier", ""],
+   [70, "ml", "white wine vinegar", "", "ocet z białego wina", ""],
+   [10, "g", "basil", "leaves", "świeża bazylia", "listki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Salt the aubergines", "Toss the aubergine cubes with the salt in a colander and leave for 30 minutes. Pat them dry with kitchen paper, brushing off the salt as you go; wet cubes make the oil spit."],
+   "pl": ["Posól bakłażany", "Wymieszaj na durszlaku bakłażany z solą i zostaw na 30 minut. Osusz papierowym ręcznikiem, przy okazji strzepując sól. Od mokrych kawałków olej pryska."]},
+  {"timer": 18,
+   "en": ["Fry aubergine and celery", "Heat the sunflower oil to 180°C in a deep pan. Fry the aubergine in three batches, about 5 minutes each, until brown on all sides and soft inside. Lift out onto kitchen paper. Fry the celery in the same oil for 3 minutes and drain it too."],
+   "pl": ["Usmaż bakłażany i seler", "Na głębokiej patelni rozgrzej olej do 180°C. Smaż bakłażany w trzech partiach, po około 5 minut, aż zrumienią się ze wszystkich stron i zmiękną w środku. Wyłóż na papierowy ręcznik. W tym samym oleju smaż przez 3 minuty seler i też go odsącz."]},
+  {"timer": 10,
+   "en": ["Soften the onion", "Toast the pine nuts in a dry wide pan for 2 minutes, watching them closely, and tip them onto a plate. Add the olive oil and onion to the pan and cook for 8 minutes over medium-low heat, until soft and just golden."],
+   "pl": ["Zeszklij cebulę", "Na szerokiej, suchej patelni praż orzeszki 2 minuty, nie spuszczając ich z oka, i przesyp na talerz. Na tę samą patelnię wlej oliwę, dodaj cebulę i smaż 8 minut na niewielkim ogniu, aż będzie miękka i lekko złota."]},
+  {"timer": 12,
+   "en": ["Cook the sauce", "Add the tomatoes, olives and capers and simmer for about 12 minutes, until the sauce is thick and no longer watery. Taste before adding salt; the olives and capers usually bring enough."],
+   "pl": ["Ugotuj sos", "Dodaj pomidory, oliwki i kapary. Gotuj na małym ogniu około 12 minut, aż sos zgęstnieje i przestanie być wodnisty. Zanim go posolisz, spróbuj, bo oliwki i kapary zwykle wystarczą."]},
+  {"timer": 6,
+   "en": ["Make it sweet and sour", "Stir the sugar into the vinegar and pour it into the pan. Boil for 2 minutes, until the sharp smell fades. Fold in the aubergine, celery and most of the pine nuts and warm through for 3–4 minutes over low heat."],
+   "pl": ["Dodaj cukier i ocet", "Rozpuść cukier w occie i wlej na patelnię. Gotuj 2 minuty, aż przestanie ostro pachnieć. Dołóż bakłażany, seler i większość orzeszków, delikatnie wymieszaj i podgrzewaj jeszcze 3–4 minuty na małym ogniu."]},
+  {"timer": 180,
+   "en": ["Let it stand", "Tip the caponata into a dish and leave to cool for at least 3 hours, or overnight in the fridge. Serve at room temperature, with torn basil and the rest of the pine nuts on top."],
+   "pl": ["Odstaw do przegryzienia", "Przełóż caponatę do miski i zostaw na co najmniej 3 godziny, a jeśli możesz, na noc w lodówce. Podawaj w temperaturze pokojowej, posypaną porwaną bazylią i resztą orzeszków."]}
+ ]
+}

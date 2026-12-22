@@ -1,0 +1,74 @@
+{
+ "slug": "pork-vindaloo",
+ "category": "Main",
+ "country": "India",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 115, "rest": 720},
+ "serves": 6,
+ "kcal_est": 650,
+ "en": {
+  "title": "Goan pork vindaloo",
+  "subtitle": "Pork shoulder marinated overnight in vinegar, garlic and chillies, then braised until soft",
+  "cuisine": "Indian",
+  "tags": ["pork", "curry", "spicy", "make ahead"],
+  "intro": "The name comes from Portuguese carne de vinha d'alhos, meat in wine and garlic, which Goan cooks remade with palm vinegar and chillies. So the dish should be sour first and hot second, and there are no potatoes in it, whatever the takeaway menu says. The sauce is dark, thick and garlicky.",
+  "chef_tip": "Use shoulder with its fat left on: lean pork dries out in this much vinegar. For more heat, swap two of the Kashmiri chillies for small hot dried ones, but keep the total the same.",
+  "make_ahead": "The vinegar helps vindaloo keep, and it tastes better after a day or two. Store it in the fridge for up to 4 days or freeze it for 3 months.",
+  "pairing": "A cold lager or an off-dry Riesling; both calm the chilli.",
+  "inspired_by": "Goan Catholic home cooking"
+ },
+ "pl": {
+  "title": "Vindaloo z wieprzowiny",
+  "subtitle": "Łopatka marynowana przez noc w occie z czosnkiem i chili, potem długo duszona",
+  "cuisine": "indyjska",
+  "tags": ["wieprzowina", "curry", "ostre", "do zrobienia wcześniej"],
+  "intro": "Nazwa to przekręcone portugalskie carne de vinha d'alhos, mięso w winie i czosnku. W Goa wino zastąpił ocet palmowy, a do garnka trafiły chili i korzenne przyprawy. Dobre vindaloo jest więc najpierw kwaśne, dopiero potem ostre. Ziemniaków w nim nie ma, choć dorzuca je pół świata. Sos wychodzi ciemny, gęsty i mocno czosnkowy.",
+  "chef_tip": "Kup łopatkę z tłuszczem i nie wykrawaj go, bo chuda wieprzowina w takiej ilości octu robi się sucha. Jeśli lubisz bardzo ostro, zamień dwie łagodne papryczki na małe piekące, ale łącznej liczby nie zwiększaj.",
+  "make_ahead": "Ocet dobrze konserwuje, więc vindaloo może postać, a po dniu lub dwóch jest nawet lepsze niż prosto z garnka. W lodówce trzymaj je do 4 dni, w zamrażarce do 3 miesięcy.",
+  "pairing": "Zimny lager albo półwytrawny riesling, bo oba łagodzą ostrość.",
+  "inspired_by": "kuchnia domowa goańskich katolików"
+ },
+ "ingredients": [
+  {"en": "For the marinade", "pl": "Marynata", "items": [
+   [10, "", "dried red chillies", "Kashmiri, about 10 g in total; or 1½ tablespoons Kashmiri chilli powder", "suszonych czerwonych papryczek chili", "kaszmirskich, razem ok. 10 g; albo 1½ łyżki mielonego chili kaszmirskiego"],
+   [1.5, "tsp", "cumin seeds", "whole", "kmin rzymski (kumin)", "w ziarnach"],
+   [1, "tsp", "black peppercorns", "", "ziarna czarnego pieprzu", ""],
+   [6, "", "cloves", "", "goździków", ""],
+   [1, "", "cinnamon stick", "about 5 cm, broken up", "laska cynamonu", "ok. 5 cm, połamana"],
+   [0.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [10, "", "garlic cloves", "", "ząbków czosnku", ""],
+   [30, "g", "fresh ginger", "roughly chopped", "świeży imbir", "grubo pokrojony"],
+   [100, "ml", "apple cider vinegar", "or palm or coconut vinegar, as in Goa", "ocet jabłkowy", "w Goa palmowy lub kokosowy"],
+   [2, "tsp", "light brown sugar", "", "jasny brązowy cukier", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the pork", "pl": "Wieprzowina", "items": [
+   [1000, "g", "pork shoulder", "boneless, with some fat, in 4 cm pieces", "łopatka wieprzowa", "bez kości, z tłuszczem, w kawałkach po 4 cm"],
+   [3, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [2, "", "onions", "finely chopped, about 300 g in total", "cebule", "drobno posiekane, razem ok. 300 g"],
+   [300, "ml", "water", "", "woda", ""],
+   [6, "", "white rolls", "to serve; in Goa it would be soft pão bread", "kajzerek", "do podania; w Goa byłyby to miękkie bułki pão"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Toast and soak the spices", "Shake most of the seeds out of the chillies. Toast the chillies, cumin, peppercorns, cloves and cinnamon in a dry pan over low heat for 1–2 minutes, until fragrant. Pour the vinegar over them in a bowl and leave for 20 minutes to soften."],
+   "pl": ["Upraż i namocz przyprawy", "Wytrząśnij z papryczek większość pestek. Na suchej patelni, na małym ogniu, praż 1–2 minuty chili, kumin, pieprz, goździki i cynamon, aż zaczną pachnieć. Przesyp do miski, zalej octem i zostaw na 20 minut, żeby zmiękły."]},
+  {"timer": 720,
+   "en": ["Marinate the pork", "Blend the spices and their vinegar with the turmeric, garlic, ginger, sugar and salt to a smooth red paste. Rub it into the pork in a glass or steel bowl, cover and leave in the fridge for about 12 hours."],
+   "pl": ["Zamarynuj mięso", "Przyprawy razem z octem zmiksuj z kurkumą, czosnkiem, imbirem, cukrem i solą na gładką czerwoną pastę. W szklanej albo stalowej misce natrzyj nią mięso, przykryj i wstaw do lodówki na około 12 godzin."]},
+  {"timer": 15,
+   "en": ["Brown the onions", "Heat the oil in a heavy pot over medium heat and fry the onions for 12–15 minutes, stirring often, until deep golden. They thicken the sauce and balance the vinegar, so do not hurry them."],
+   "pl": ["Zrumień cebulę", "W garnku z grubym dnem rozgrzej olej i na średnim ogniu smaż cebulę 12–15 minut, często mieszając, aż będzie ciemnozłota. Nie przyspieszaj tego: cebula zagęszcza sos i łagodzi ocet."]},
+  {"timer": 10,
+   "en": ["Fry the pork in its marinade", "Add the pork with all the marinade and raise the heat. Cook for 8–10 minutes, stirring, until the raw garlic smell has gone and the paste clings to the meat and starts to release oil."],
+   "pl": ["Podsmaż mięso w marynacie", "Przełóż do garnka mięso z całą marynatą i zwiększ ogień. Smaż 8–10 minut, mieszając, aż zniknie zapach surowego czosnku, a pasta oblepi mięso i zacznie puszczać olej."]},
+  {"timer": 75,
+   "en": ["Braise until tender", "Pour in the water, scrape the bottom of the pot and bring to the boil. Cover and cook over very low heat for 75 minutes, stirring now and then, until the pork is soft enough to cut with a spoon."],
+   "pl": ["Duś do miękkości", "Wlej wodę, zeskrob łyżką to, co przywarło do dna, i zagotuj. Przykryj i duś na bardzo małym ogniu 75 minut. Od czasu do czasu zamieszaj. Mięso powinno dać się dzielić łyżką."]},
+  {"timer": 10,
+   "en": ["Thicken and serve", "Uncover and simmer for about 10 minutes, until the sauce is thick and dark. Taste: it should be clearly sour, then hot. Rest it off the heat for a few minutes and serve with the rolls to mop up the sauce."],
+   "pl": ["Zredukuj sos i podaj", "Zdejmij pokrywkę i gotuj jeszcze około 10 minut, aż sos będzie gęsty i ciemny. Spróbuj: powinien być wyraźnie kwaśny, a dopiero po chwili ostry. Odstaw garnek na kilka minut z ognia i podaj z bułkami do wycierania sosu."]}
+ ]
+}

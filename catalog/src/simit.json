@@ -1,0 +1,77 @@
+{
+ "slug": "simit",
+ "category": "Starter",
+ "country": "Turkey",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 25, "rest": 100},
+ "serves": 8,
+ "kcal_est": 520,
+ "en": {
+  "title": "Simit",
+  "subtitle": "Turkish sesame bread rings dipped in grape molasses, with white cheese and tomatoes",
+  "cuisine": "Turkish",
+  "tags": ["bread", "breakfast", "street food", "oven"],
+  "intro": "In Istanbul simit is sold from red carts on street corners from early morning and eaten on the way to work or on the ferry with a glass of tea. The ring is twisted from two strands, dipped in thinned grape molasses and rolled in toasted sesame, so there is more crust than crumb. It tastes best on the day it is baked.",
+  "chef_tip": "Turkish shops and larger health food shops sell pekmez. Date molasses or syrup is the closest substitute; dark sugar beet molasses works too, but it is stronger, so use half the amount and top up with water.",
+  "make_ahead": "Baked rings freeze well for 2 months. Refresh them straight from the freezer for 6–8 minutes at 180°C fan.",
+  "pairing": "Strong black Turkish tea in small glasses, with olives and cucumber on the side.",
+  "inspired_by": "Istanbul street bakers"
+ },
+ "pl": {
+  "title": "Simit",
+  "subtitle": "Tureckie obwarzanki z sezamem i melasą winogronową, z białym serem i pomidorami",
+  "cuisine": "turecka",
+  "tags": ["pieczywo", "na śniadanie", "street food", "z piekarnika"],
+  "intro": "Krakus rozpozna w nich kuzynów obwarzanka, tylko że simitów nie obgotowuje się w wodzie, a macza w rozcieńczonej melasie i gęsto obtacza w prażonym sezamie. W Stambule sprzedaje się je od rana z czerwonych wózków i zjada w drodze do pracy albo na promie, popijając herbatą. Najlepsze są w dniu pieczenia.",
+  "chef_tip": "Pekmez kupisz w sklepach tureckich i ze zdrową żywnością. Najbliżej mu do melasy lub syropu z daktyli. Buraczana też się nada, ale smakuje mocniej, więc weź jej połowę i uzupełnij wodą.",
+  "make_ahead": "Upieczone simity możesz zamrozić na 2 miesiące. Odśwież je prosto z zamrażarki, 6–8 minut w 180°C z termoobiegiem.",
+  "pairing": "Mocna turecka herbata w małych szklaneczkach, do tego oliwki i ogórek.",
+  "inspired_by": "stambulscy uliczni piekarze"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "strong white flour", "", "mąka pszenna chlebowa", ""],
+   [5, "g", "instant dried yeast", "about 1 1/2 tsp; or 15 g fresh", "drożdże instant", "około 1 1/2 łyżeczki; albo 15 g świeżych"],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [290, "ml", "warm water", "", "ciepła woda", ""],
+   [2, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""]
+  ]},
+  {"en": "For the coating", "pl": "Melasa i sezam", "items": [
+   [160, "g", "sesame seeds", "", "sezam", ""],
+   [80, "ml", "grape molasses", "", "melasa winogronowa (pekmez)", ""],
+   [80, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "Balkan white cheese", "or feta, sliced", "ser bałkański sałatkowy", "albo feta, w plastrach"],
+   [400, "g", "tomatoes", "sliced", "pomidory", "pokrojone w plastry"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Knead the dough", "Mix the flour, yeast, sugar and salt in a large bowl. Pour in the warm water and sunflower oil and knead for 10 minutes by hand or 6 minutes in a mixer, until you have a firm, smooth dough that does not stick to your fingers."],
+   "pl": ["Wyrób ciasto", "W dużej misce wymieszaj mąkę, drożdże, cukier i sól. Wlej ciepłą wodę i olej. Wyrabiaj 10 minut ręcznie albo 6 minut mikserem, aż ciasto będzie zwarte, gładkie i przestanie kleić się do palców."]},
+  {"timer": 60,
+   "en": ["Let it rise", "Cover the bowl and leave in a warm place for 60 minutes, until the dough has doubled in size."],
+   "pl": ["Odstaw do wyrośnięcia", "Przykryj miskę i postaw w ciepłym miejscu na 60 minut, aż ciasto podwoi objętość."]},
+  {"timer": 6,
+   "en": ["Toast the sesame", "Toast the sesame seeds in a wide dry pan over medium heat for 5–6 minutes, stirring, until light gold. Tip onto a plate to cool. In a deep dish, mix the molasses with 80 ml of water."],
+   "pl": ["Upraż sezam", "Na szerokiej suchej patelni praż sezam 5–6 minut na średnim ogniu, cały czas mieszając, aż będzie jasnozłoty. Przesyp na talerz do ostudzenia. W głębokim talerzu rozmieszaj melasę z 80 ml wody."]},
+  {"timer": null,
+   "en": ["Twist the rings", "Divide the dough into 8 pieces of about 100 g and each piece in half. Roll the halves into ropes 45 cm long, lay two side by side and twist them together. Join into a ring about 14 cm across, overlap the ends and roll them under your palm to seal."],
+   "pl": ["Skręć obwarzanki", "Podziel ciasto na 8 części po około 100 g, a każdą jeszcze na pół. Z połówek utocz sznurki długości 45 cm, ułóż po dwa obok siebie i skręć razem. Zwiń w obwarzanek o średnicy około 14 cm, załóż końce na siebie i przetocz pod dłonią, żeby się zlepiły."]},
+  {"timer": null,
+   "en": ["Dip and coat", "Dip each ring in the diluted molasses on both sides, let the excess drip off and press it into the sesame until covered all over. Put 4 rings on each of two trays lined with baking paper."],
+   "pl": ["Zanurz i obtocz", "Każdy obwarzanek zanurz z obu stron w rozcieńczonej melasie, poczekaj, aż nadmiar ścieknie, i dokładnie obtocz w sezamie. Ułóż po 4 sztuki na dwóch blachach wyłożonych papierem do pieczenia."]},
+  {"timer": 25,
+   "en": ["Prove again", "Leave the rings uncovered for 25 minutes, until slightly puffy. Heat the oven to 210°C fan. If the rings have shrunk, pull them gently back into shape before baking."],
+   "pl": ["Odstaw jeszcze raz", "Zostaw obwarzanki bez przykrycia na 25 minut, aż lekko podrosną. Rozgrzej piekarnik do 210°C z termoobiegiem. Jeśli się skurczyły, przed pieczeniem delikatnie je rozciągnij."]},
+  {"timer": 18,
+   "en": ["Bake", "Bake both trays together for 16–18 minutes, swapping them over after 10 minutes, until the rings are deep brown. Cool on a rack for a quarter of an hour, so that the crust turns crisp."],
+   "pl": ["Upiecz", "Piecz obie blachy naraz 16–18 minut, po 10 minutach zamieniając je miejscami. Simity mają być mocno brązowe. Studź je na kratce przez kwadrans, żeby skórka zrobiła się chrupiąca."]},
+  {"timer": null,
+   "en": ["Serve", "Serve one ring per person, still slightly warm, with slices of white cheese and tomato. You can also split it and fill it like a sandwich."],
+   "pl": ["Podaj", "Podawaj jeszcze lekko ciepłe, po jednym na osobę, z plastrami białego sera i pomidorów. Możesz je też przekroić i złożyć jak kanapkę."]}
+ ]
+}

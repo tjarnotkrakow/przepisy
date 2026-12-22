@@ -1,0 +1,82 @@
+{
+ "slug": "bolani",
+ "category": "Starter",
+ "country": "Afghanistan",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 60, "rest": 30},
+ "serves": 6,
+ "kcal_est": 400,
+ "en": {
+  "title": "Bolani",
+  "subtitle": "Thin stuffed flatbreads with potato, leek and coriander, served with garlic yoghurt",
+  "cuisine": "Afghan",
+  "tags": ["flatbread", "fried", "potatoes", "street food"],
+  "intro": "Bolani come off the griddle in Kabul all day long, but above all in the evening during Ramadan. The dough is rolled so thin that the green of the filling shows through, then folded over and fried until blistered. Leek or gandana, the Afghan garlic chive, is the usual flavouring; mashed potato makes the flatbreads filling enough for a light meal.",
+  "chef_tip": "Spread the filling no thicker than 5 mm and press out all the air. A thick bolani stays doughy inside, and trapped air makes it burst in the oil.",
+  "make_ahead": "Stack the filled raw bolani between sheets of baking paper and freeze for up to 2 months. Fry from frozen over a slightly lower heat, about 5 minutes on each side.",
+  "pairing": "Doogh, the salted yoghurt drink with mint, or green tea.",
+  "inspired_by": "Kabul street stalls"
+ },
+ "pl": {
+  "title": "Bolani",
+  "subtitle": "Cienkie smażone placki z ziemniakami, porem i kolendrą, do maczania w jogurcie z czosnkiem",
+  "cuisine": "afgańska",
+  "tags": ["placki", "smażone", "ziemniaki", "street food"],
+  "intro": "Trochę jak pieróg, trochę jak podpłomyk. Ciasto wałkuje się tak cienko, że prześwituje przez nie zielenina, składa na pół i smaży na płasko, aż dostanie brązowych bąbli. W Kabulu bolani smaży się na ulicy, a w ramadanie jada zaraz po zachodzie słońca. Afgańczycy dają do farszu gandanę, odmianę szczypiorku czosnkowego. U nas najlepiej zastąpi ją por.",
+  "chef_tip": "Rozsmaruj farsz na grubość najwyżej 5 mm i dokładnie wyciśnij powietrze. W zbyt grubym placku ciasto zostaje surowe, a zamknięte powietrze rozsadza go na patelni.",
+  "make_ahead": "Surowe, nadziane placki przełóż papierem do pieczenia i zamroź, wytrzymają do 2 miesięcy. Smaż bez rozmrażania na trochę mniejszym ogniu, około 5 minut z każdej strony.",
+  "pairing": "Dugh, czyli słony napój jogurtowy z miętą, albo zielona herbata.",
+  "inspired_by": "uliczne patelnie Kabulu"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [300, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "typ 500 lub 550, plus trochę do podsypania"],
+   [170, "ml", "warm water", "", "ciepła woda", ""],
+   [1, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [0.75, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [400, "g", "floury potatoes", "peeled weight, cut into chunks", "ziemniaki mączyste", "waga po obraniu, pokrojone na kawałki"],
+   [1, "", "leek", "about 150 g cleaned, very finely chopped", "por", "ok. 150 g po oczyszczeniu, bardzo drobno posiekany"],
+   [30, "g", "fresh coriander", "finely chopped", "świeża kolendra", "drobno posiekana"],
+   [1, "", "green chilli", "finely chopped", "zielona papryczka chili", "drobno posiekana"],
+   [1, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1, "tsp", "fine sea salt", "for the potato water", "drobna sól morska", "do wody na ziemniaki"]
+  ]},
+  {"en": "For frying", "pl": "Do smażenia", "items": [
+   [90, "ml", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"]
+  ]},
+  {"en": "For the yoghurt dip", "pl": "Sos jogurtowy", "items": [
+   [250, "g", "plain yoghurt", "full-fat, thick", "jogurt naturalny", "pełnotłusty, gęsty"],
+   [1, "", "garlic clove", "finely grated", "ząbek czosnku", "drobno starty"],
+   [1, "tsp", "dried mint", "", "suszona mięta", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Knead the dough", "Mix the flour with 0.75 tsp of salt, add the warm water and 1 tbsp of sunflower oil and knead for 8 minutes, until soft and smooth. Divide into 6 balls of about 80 g, cover and rest for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Do mąki z 0,75 łyżeczki soli wlej ciepłą wodę i 1 łyżkę oleju. Zagniataj 8 minut, aż ciasto będzie miękkie i gładkie. Podziel je na 6 kulek, po około 80 g, przykryj i odstaw na 30 minut."]},
+  {"timer": 15,
+   "en": ["Boil and mash the potatoes", "Meanwhile, boil the potatoes in water with 1 tsp of salt for 15 minutes, until tender. Drain, let them steam dry and mash until no lumps are left, as lumps tear the dough. Leave to cool."],
+   "pl": ["Ugotuj i utłucz ziemniaki", "Ziemniaki gotuj w wodzie z 1 łyżeczką soli 15 minut, do miękkości. Odcedź, pozwól im odparować i utłucz bardzo dokładnie, bo grudki podrą ciasto. Zostaw do wystygnięcia."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Rub the leek with 1 tsp of salt for a minute, until it softens, and squeeze out the liquid. Stir it into the potatoes with the fresh coriander, chilli, ground coriander and pepper. It should taste well seasoned and rather hot."],
+   "pl": ["Wymieszaj farsz", "Por zagnieć z 1 łyżeczką soli, minuta wystarczy, żeby zmiękł. Odciśnij sok. Dodaj por do ziemniaków razem ze świeżą kolendrą, chili, kolendrą mieloną i pieprzem. Farsz ma być porządnie doprawiony i dość ostry."]},
+  {"timer": null,
+   "en": ["Stir the dip", "Mix the yoghurt with the garlic, dried mint and 0.25 tsp of salt and put in the fridge while you roll and fry."],
+   "pl": ["Zrób sos", "Wymieszaj jogurt z czosnkiem, suszoną miętą i 0,25 łyżeczki soli. Wstaw do lodówki na czas wałkowania i smażenia."]},
+  {"timer": null,
+   "en": ["Roll, fill and fold", "Roll a ball of dough into a round 24 cm across. Spread a sixth of the filling over one half, leaving a 1 cm border, fold the other half over and press from the fold outwards to push out the air. Seal the edge firmly. Repeat, keeping the bolani apart on a floured cloth."],
+   "pl": ["Rozwałkuj, nadziej, złóż", "Rozwałkuj kulkę na krążek o średnicy 24 cm. Na jednej połowie rozsmaruj szóstą część farszu, zostawiając 1 cm wolnego brzegu. Przykryj drugą połową i przygładź dłonią od zagięcia na zewnątrz, żeby wypchnąć powietrze. Mocno zlep brzeg. Gotowe placki układaj osobno na ściereczce oprószonej mąką."]},
+  {"timer": 6,
+   "en": ["Fry until blistered", "Heat 1 tbsp of the frying oil (15 ml) in a wide pan over a medium heat. Fry one bolani for about 3 minutes on each side, pressing it flat with a spatula, until golden with brown blisters. Fry the rest the same way, with 1 tbsp of oil each time."],
+   "pl": ["Usmaż na złoto", "Na szerokiej patelni rozgrzej 1 łyżkę oleju do smażenia (15 ml), ogień ma być średni. Smaż placek około 3 minut z każdej strony, dociskając go łopatką, aż będzie złoty, z brązowymi bąblami. Tak samo usmaż resztę, za każdym razem na 1 łyżce oleju."]},
+  {"timer": null,
+   "en": ["Cut and serve", "Drain the bolani briefly on kitchen paper and cut each into 3 or 4 wedges. Serve hot, one per person, with the cold yoghurt for dipping."],
+   "pl": ["Pokrój i podaj", "Osącz placki na papierowym ręczniku i pokrój każdy na 3 lub 4 kawałki. Podawaj gorące, po jednym na osobę, z zimnym sosem jogurtowym."]}
+ ]
+}

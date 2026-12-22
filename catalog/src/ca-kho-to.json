@@ -1,0 +1,76 @@
+{
+ "slug": "ca-kho-to",
+ "category": "Main",
+ "country": "Vietnam",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 45, "rest": 20},
+ "serves": 4,
+ "kcal_est": 580,
+ "en": {
+  "title": "Cá Kho Tộ",
+  "subtitle": "Catfish braised in caramel, fish sauce and coconut water until dark and glossy",
+  "cuisine": "Vietnamese",
+  "tags": ["fish", "family dinner", "sauce", "one pot"],
+  "intro": "In the Mekong Delta this is everyday food: thick pieces of river fish, a small clay pot and a sauce that boils down to a sticky brown glaze. It is saltier and sweeter than you expect, with a lot of black pepper, and that is on purpose. A little fish goes with a large bowl of plain rice, usually beside a sour soup or raw vegetables.",
+  "chef_tip": "Take the caramel further than you would for a dessert, to the colour of strong tea; that slight bitterness keeps the sauce from being sugary. Catfish holds together better if you leave the skin on.",
+  "make_ahead": "Like many braises it is better the next day. Keep it for up to 2 days in the fridge and warm it slowly with a spoonful of water. The rice is best fresh.",
+  "pairing": "Hot jasmine tea, or an off-dry riesling.",
+  "inspired_by": "Family kitchens of the Mekong Delta"
+ },
+ "pl": {
+  "title": "Cá kho tộ",
+  "subtitle": "Sum duszony z karmelem, sosem rybnym i wodą kokosową na ciemną, lepką glazurę",
+  "cuisine": "wietnamska",
+  "tags": ["ryby", "rodzinny obiad", "z sosem", "z jednego garnka"],
+  "intro": "W delcie Mekongu gotuje się tak na co dzień: grube kawałki rzecznej ryby, mały gliniany garnek i sos, który odparowuje, aż zostanie z niego brązowa, lepka glazura. Jest słono, słodko i bardzo pieprznie, bo tak ma być. Do kawałka ryby zjada się dużą miskę białego ryżu, a obok stoi zwykle kwaśna zupa albo surowe warzywa.",
+  "chef_tip": "Karmel zrób ciemniejszy niż do deseru, w kolorze mocnej herbaty. Lekka goryczka sprawi, że sos nie będzie ulepkiem. Suma kup ze skórą, bo wtedy się nie rozpada.",
+  "make_ahead": "Jak wiele duszonych dań, następnego dnia jest lepsze. Możesz je trzymać w lodówce do 2 dni; podgrzewaj powoli, z łyżką wody. Ryż ugotuj świeży.",
+  "pairing": "Gorąca herbata jaśminowa albo półwytrawny riesling.",
+  "inspired_by": "kuchnia rodzinna z delty Mekongu"
+ },
+ "ingredients": [
+  {"en": "For the fish", "pl": "Ryba", "items": [
+   [700, "g", "catfish fillet", "skin on, cut into 4–5 cm chunks; or 900 g carp steaks", "filet z suma", "ze skórą, w kawałkach po 4–5 cm; albo 900 g dzwonek karpia"],
+   [3, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [1.5, "tsp", "black pepper", "coarsely ground", "czarny pieprz mielony", "grubo zmielony"],
+   [3, "", "shallots", "finely chopped", "szalotki", "drobno posiekane"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"]
+  ]},
+  {"en": "For the caramel sauce", "pl": "Sos karmelowy", "items": [
+   [3, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1, "tbsp", "water", "", "woda", ""],
+   [1, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [300, "ml", "coconut water", "unsweetened, not coconut milk", "woda kokosowa", "niesłodzona; nie mleczko kokosowe"],
+   [2, "", "bird's eye chillies", "whole, or sliced for more heat", "papryczki chili bird's eye", "całe, a do ostrzejszej wersji pokrojone"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "jasmine rice", "", "ryż jaśminowy", ""],
+   [450, "ml", "water", "for the rice", "woda", "do ryżu"],
+   [2, "", "spring onions", "sliced", "dymki", "pokrojone w plasterki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Marinate the fish", "Rinse the catfish and pat it very dry. Mix with the fish sauce, half the black pepper, half the shallots and half the garlic, and leave in the fridge for 20 minutes."],
+   "pl": ["Zamarynuj rybę", "Opłucz suma i dokładnie osusz. Wymieszaj z sosem rybnym, połową pieprzu, połową szalotek i połową czosnku. Wstaw na 20 minut do lodówki."]},
+  {"timer": 6,
+   "en": ["Make the caramel", "Put the sugar and 1 tablespoon of water in a small heavy pan or a flameproof clay pot in which the fish will fit snugly. Cook over medium heat for 5–6 minutes, swirling, not stirring, until it is reddish brown and just begins to smoke."],
+   "pl": ["Zrób karmel", "Wybierz mały garnek z grubym dnem albo gliniany, który można stawiać na ogniu; ryba powinna się w nim mieścić na styk. Wsyp cukier, dodaj 1 łyżkę wody i podgrzewaj na średnim ogniu 5–6 minut. Nie mieszaj, tylko poruszaj garnkiem, aż karmel będzie czerwonobrązowy i zacznie lekko dymić."]},
+  {"timer": 2,
+   "en": ["Add the aromatics", "Take the pot off the heat and add the oil and the remaining shallots and garlic; stir for 1 minute in the heat of the caramel. Pour in the coconut water slowly, as it will spit, then return to the heat and stir until any hard lumps have melted."],
+   "pl": ["Dodaj szalotkę i czosnek", "Zdejmij garnek z ognia, dodaj olej oraz resztę szalotek i czosnku. Mieszaj 1 minutę, wystarczy ciepło karmelu. Powoli wlej wodę kokosową, bo będzie pryskać. Postaw garnek z powrotem na ogniu i mieszaj, aż twarde grudki się rozpuszczą."]},
+  {"timer": 20,
+   "en": ["Braise the fish", "Lay the fish in the sauce in one layer with all its marinade and add the chillies. Bring to a simmer and cook uncovered over a low heat for 20 minutes, spooning the sauce over. Turn the pieces once, carefully, halfway through."],
+   "pl": ["Duś rybę", "Ułóż rybę w sosie w jednej warstwie, razem z całą marynatą, i dodaj chili. Gdy zacznie się gotować, duś bez przykrycia na małym ogniu 20 minut, polewając kawałki sosem. W połowie czasu raz ostrożnie je odwróć."]},
+  {"timer": 25,
+   "en": ["Cook the rice", "Meanwhile, rinse the rice, bring to the boil with the 450 ml of water, cover and cook over the lowest heat for 15 minutes. Leave off the heat, still covered, for 10 minutes."],
+   "pl": ["Ugotuj ryż", "Tymczasem opłucz ryż, zalej 450 ml wody i zagotuj. Przykryj i gotuj 15 minut na najmniejszym ogniu, a potem zdejmij z palnika i zostaw pod pokrywką na 10 minut."]},
+  {"timer": 10,
+   "en": ["Reduce to a glaze", "Raise the heat under the fish to medium and boil the sauce down for 8–10 minutes, basting often, until only a few spoonfuls of dark, sticky glaze are left. Shake the pot rather than stirring it."],
+   "pl": ["Zredukuj sos", "Zwiększ ogień pod rybą do średniego i odparowuj sos 8–10 minut, często polewając nim kawałki, aż zostanie kilka łyżek ciemnej, lepkiej glazury. Zamiast mieszać, potrząsaj garnkiem."]},
+  {"timer": null,
+   "en": ["Serve in the pot", "Scatter with the spring onions and the rest of the black pepper. Bring the pot to the table and serve with the rice, spooning the sauce sparingly, because it is concentrated and salty."],
+   "pl": ["Podaj w garnku", "Posyp rybę dymką i resztą pieprzu i postaw garnek na stole. Do ryżu nakładaj po kawałku ryby i tylko trochę sosu, bo jest gęsty i mocno słony."]}
+ ]
+}

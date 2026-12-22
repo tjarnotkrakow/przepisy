@@ -1,0 +1,70 @@
+{
+ "slug": "rashouf",
+ "category": "Soup",
+ "country": "Jordan",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 60, "rest": 0},
+ "serves": 6,
+ "kcal_est": 415,
+ "en": {
+  "title": "Rashouf",
+  "subtitle": "Thick lentil and cracked wheat soup with sour yoghurt and fried onions",
+  "cuisine": "Jordanian",
+  "tags": ["lentils", "winter", "comfort food", "family dinner"],
+  "intro": "Cold, wet winters in the Jordanian hills call for a pot like this one. Lentils and coarse wheat simmer until they thicken the water by themselves, then sour yoghurt goes in and the soup turns pale and tangy. Half the onions melt into it; the rest, fried dark in ghee, are spooned over the top.",
+  "chef_tip": "In Jordan the wheat is jareesh, raw cracked wheat, and the sourness often comes from jameed, hard dried yoghurt. If you have jareesh, add it together with the lentils. Goat's labneh from a Middle Eastern shop comes closest in taste.",
+  "make_ahead": "The soup sets firmly as it cools. It keeps for 3 days in the fridge; reheat it slowly with extra water and do not let it boil hard, or the yoghurt will split.",
+  "pairing": "Raw onion, olives and radishes on the side, then sweet black tea.",
+  "inspired_by": "winter cooking in rural Jordan"
+ },
+ "pl": {
+  "title": "Rashouf",
+  "subtitle": "Gęsta zupa z soczewicy i bulguru z kwaśnym jogurtem i cebulą smażoną na ghee",
+  "cuisine": "jordańska",
+  "tags": ["soczewica", "zima", "comfort food", "rodzinny obiad"],
+  "intro": "Zimą na jordańskich wzgórzach bywa mokro i przenikliwie zimno. Ta zupa jest właśnie na taką pogodę. Soczewica i gruba kasza pszenna same ją zagęszczają, a jogurt sprawia, że robi się jasna i kwaskowata, trochę jak nasza zabielana zalewajka. Najlepsza część to cebula: połowa trafia do garnka, reszta, mocno zrumieniona, na wierzch.",
+  "chef_tip": "W Jordanii zamiast bulguru daje się jareesh, czyli surową łamaną pszenicę, a zamiast jogurtu często jameed, twardy suszony jogurt. Jeśli kupisz jareesh, wsyp go od razu z soczewicą. Najbliżej oryginału będzie kozi labneh ze sklepu z żywnością bliskowschodnią.",
+  "make_ahead": "Po wystygnięciu zupa mocno tężeje. W lodówce wytrzyma 3 dni; odgrzewaj ją powoli z dodatkiem wody i nie dopuść do mocnego wrzenia, bo jogurt się zwarzy.",
+  "pairing": "Surowa cebula, oliwki i rzodkiewki, a potem słodka czarna herbata.",
+  "inspired_by": "zimowa kuchnia jordańskiej wsi"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [200, "g", "brown lentils", "rinsed", "brązowa soczewica", "opłukana"],
+   [120, "g", "coarse bulgur", "or jareesh (cracked wheat)", "bulgur gruby", "albo jareesh (łamana pszenica)"],
+   [1800, "ml", "water", "", "woda", ""],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the yoghurt", "pl": "Jogurt", "items": [
+   [400, "g", "strained yoghurt", "goat's if possible, at room temperature", "labneh (odsączony jogurt)", "najlepiej kozi, w temperaturze pokojowej"],
+   [1, "tbsp", "cornflour", "", "skrobia kukurydziana", ""]
+  ]},
+  {"en": "For the onions", "pl": "Cebula", "items": [
+   [3, "", "onions", "about 450 g in total, thinly sliced", "cebule", "razem ok. 450 g, w cienkich piórkach"],
+   [60, "g", "ghee", "", "ghee", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Start the lentils", "Bring the lentils and the water to the boil in a large pan and skim off the foam. Simmer over a low heat with the lid ajar for about 25 minutes, until the lentils are almost soft."],
+   "pl": ["Nastaw soczewicę", "Zalej soczewicę wodą w dużym garnku, zagotuj i zbierz pianę. Gotuj na małym ogniu pod uchyloną pokrywką ok. 25 minut, aż będzie prawie miękka."]},
+  {"timer": 25,
+   "en": ["Fry the onions", "While the lentils cook, melt the ghee in a wide pan and fry the onions over a medium heat for about 25 minutes. Stir often towards the end; they should be soft, sweet and dark brown at the edges."],
+   "pl": ["Usmaż cebulę", "Tymczasem rozpuść ghee na szerokiej patelni i smaż cebulę na średnim ogniu ok. 25 minut. Pod koniec często mieszaj. Ma być miękka, słodka i ciemnobrązowa na brzegach."]},
+  {"timer": 20,
+   "en": ["Add the wheat", "Stir the bulgur, cumin, salt and pepper into the lentils, together with half of the fried onions. Simmer for about 20 minutes, stirring from the bottom so nothing sticks, until the grain is tender and the soup is thick."],
+   "pl": ["Dodaj kaszę", "Wsyp do soczewicy bulgur, kumin, sól i pieprz, dodaj też połowę smażonej cebuli. Gotuj ok. 20 minut na małym ogniu, aż kasza będzie miękka, a zupa gęsta. Mieszaj od dna, bo lubi przywierać."]},
+  {"timer": null,
+   "en": ["Temper the yoghurt", "Whisk the yoghurt with the cornflour until smooth. Whisk in 3 ladles of the hot soup, one at a time, so that the yoghurt warms up slowly and does not split."],
+   "pl": ["Zahartuj jogurt", "Rozmieszaj jogurt ze skrobią na gładko. Wlewaj do niego po trochu 3 chochle gorącej zupy i cały czas mieszaj trzepaczką. Jogurt ogrzeje się powoli i się nie zwarzy."]},
+  {"timer": 8,
+   "en": ["Finish the soup", "Pour the yoghurt into the pan and stir over a low heat for about 8 minutes, until the soup steams and barely bubbles. It should be thick but still pourable; add a little hot water if needed. Taste for salt."],
+   "pl": ["Dokończ zupę", "Wlej jogurt do garnka i mieszaj na małym ogniu ok. 8 minut, aż zupa zacznie parować i ledwie pyrkać. Ma być gęsta, ale lejąca, więc w razie potrzeby dodaj trochę gorącej wody. Spróbuj i dopraw solą."]},
+  {"timer": null,
+   "en": ["Serve with the onions", "Reheat the remaining onions until they sizzle. Ladle the soup into bowls and spoon the onions over the top with all the ghee from the pan."],
+   "pl": ["Podaj z cebulą", "Podgrzej resztę cebuli, aż zacznie skwierczeć. Rozlej zupę do misek i na każdą porcję nałóż cebulę razem z ghee z patelni."]}
+ ]
+}

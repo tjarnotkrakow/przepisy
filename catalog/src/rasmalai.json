@@ -1,0 +1,75 @@
+{
+ "slug": "rasmalai",
+ "category": "Dessert",
+ "country": "India",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 40, "cook": 65, "rest": 285},
+ "serves": 6,
+ "kcal_est": 370,
+ "en": {
+  "title": "Rasmalai",
+  "subtitle": "Soft fresh-cheese discs in chilled saffron and cardamom milk with pistachios",
+  "cuisine": "Indian",
+  "tags": ["festive", "nuts", "make ahead", "for guests"],
+  "intro": "Nearly everything in the bowl is milk. Some is curdled into fresh cheese, kneaded and boiled in syrup until it swells into a sponge; the rest is thickened, coloured with saffron and poured over to soak in. Bengal is the home of this kind of sweet, but all of India eats it at Diwali and weddings. Serve it very cold, when it tastes less sweet.",
+  "chef_tip": "Buy fresh pasteurised milk, not UHT, which gives fine, sandy curds that will not hold together. The cheese is kneaded enough when your palm feels slightly greasy and the ball has no cracks.",
+  "make_ahead": "Best made the day before; it keeps for 3 days in the fridge. Do not freeze it, as the discs turn rubbery.",
+  "pairing": "Unsweetened black tea, such as Darjeeling.",
+  "inspired_by": "Bengali sweet shops"
+ },
+ "pl": {
+  "title": "Rasmalai",
+  "subtitle": "Miękkie krążki ze świeżego sera w zimnym mleku z szafranem, kardamonem i pistacjami",
+  "cuisine": "indyjska",
+  "tags": ["na święta", "orzechy", "do zrobienia wcześniej", "dla gości"],
+  "intro": "Z mleka jest tu prawie wszystko: i świeży ser, który gotowany w syropie pęcznieje jak gąbka, i gęsty szafranowy sos, którym potem nasiąka przez kilka godzin. Rasmalai pochodzi ze wschodu, z Bengalu, ale na Diwali i na weselach podaje się je w całych Indiach. Podawaj mocno schłodzone, bo na zimno nie wydaje się takie słodkie.",
+  "chef_tip": "Kup świeże mleko pasteryzowane, z lodówki. Z UHT wychodzi drobny, piaszczysty ser, którego nie da się uformować. Ser jest dobrze wyrobiony, gdy dłoń robi się lekko tłusta, a kulka nie ma pęknięć.",
+  "make_ahead": "Najlepiej zrobić dzień wcześniej. W lodówce postoi 3 dni. Nie zamrażaj, bo krążki staną się gumowate.",
+  "pairing": "Czarna herbata bez cukru, na przykład darjeeling.",
+  "inspired_by": "bengalskie cukiernie"
+ },
+ "ingredients": [
+  {"en": "For the cheese discs", "pl": "Krążki z sera", "items": [
+   [1500, "ml", "whole milk", "fresh, not UHT", "mleko 3,2%", "świeże, nie UHT"],
+   [3, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [3, "tbsp", "water", "", "woda", ""],
+   [1, "tsp", "cornflour", "", "skrobia kukurydziana", ""]
+  ]},
+  {"en": "For the syrup", "pl": "Syrop", "items": [
+   [250, "g", "granulated sugar", "most of the syrup stays in the pan", "cukier", "większość syropu zostaje w garnku"],
+   [1000, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "For the saffron milk", "pl": "Mleko szafranowe", "items": [
+   [1000, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [60, "g", "granulated sugar", "", "cukier", ""],
+   [2, "pinch", "saffron", "about 30 threads", "szafran", "ok. 30 nitek"],
+   [0.5, "tsp", "ground cardamom", "", "kardamon mielony", ""],
+   [25, "g", "pistachios", "finely chopped", "pistacje niesolone", "drobno posiekane"],
+   [25, "g", "blanched almonds", "in thin slivers", "migdały blanszowane", "pokrojone w cienkie słupki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Curdle the milk", "Mix the lemon juice with 3 tablespoons of water. Bring 1500 ml of milk to the boil, stirring so it does not catch, then take it off the heat and wait 2 minutes. Add the lemon water a spoonful at a time, stirring slowly, until white curds float in clear, greenish whey. Stop there: too much acid makes the cheese tough."],
+   "pl": ["Zetnij mleko", "Wymieszaj sok z cytryny z 3 łyżkami wody. Zagotuj 1500 ml mleka, mieszając, żeby nie przywarło, zdejmij z ognia i odczekaj 2 minuty. Wlewaj wodę z cytryną po łyżce i powoli mieszaj, aż białe grudki oddzielą się od przejrzystej, zielonkawej serwatki. Wtedy przestań, bo od nadmiaru kwasu ser robi się twardy."]},
+  {"timer": 45,
+   "en": ["Drain the cheese", "Strain through a sieve lined with muslin and rinse the curds under cold water to wash out the lemon. Twist the cloth, press gently and hang it for 45 minutes. You should have about 250 g of cheese that is moist but no longer drips."],
+   "pl": ["Odsącz ser", "Przelej wszystko przez sito wyłożone gazą i przepłucz ser zimną wodą, żeby zniknął smak cytryny. Skręć gazę, lekko odciśnij i powieś na 45 minut. Powinno zostać około 250 g sera, wilgotnego, ale już niekapiącego."]},
+  {"timer": 10,
+   "en": ["Knead and shape", "Sprinkle the cheese with the cornflour and knead it on a board with the heel of your hand for 8–10 minutes, until perfectly smooth. Divide into 12 balls of about 20 g and flatten each to a disc 1 cm thick. Smooth any cracks, as they open up in the syrup."],
+   "pl": ["Wyrób ser i uformuj krążki", "Posyp ser skrobią i wyrabiaj na desce nasadą dłoni 8–10 minut, aż będzie zupełnie gładki. Podziel na 12 kulek po około 20 g i spłaszcz je na krążki grubości 1 cm. Wygładź pęknięcia, bo w syropie się powiększą."]},
+  {"timer": 15,
+   "en": ["Boil in syrup", "In a wide pot, bring 1000 ml of water and 250 g of sugar to a full boil. Slip in the discs, cover and boil briskly for 15 minutes without lifting the lid for the first 10. They will almost double in size. A finished disc sinks in a glass of cold water."],
+   "pl": ["Ugotuj w syropie", "W szerokim garnku zagotuj 1000 ml wody z 250 g cukru. Wsuń krążki, przykryj i gotuj 15 minut na sporym ogniu, tak żeby syrop żywo bulgotał. Przez pierwsze 10 minut nie podnoś pokrywki. Krążki urosną prawie dwukrotnie, a gotowy tonie w szklance zimnej wody."]},
+  {"timer": 35,
+   "en": ["Thicken the saffron milk", "Meanwhile simmer 1000 ml of milk in a wide pan for 30–35 minutes, stirring often and scraping the skin back in, until about 650 ml is left. Stir in 60 g of sugar, the saffron, cardamom and half of the nuts and take off the heat."],
+   "pl": ["Zagęść mleko z szafranem", "Tymczasem w drugim szerokim garnku gotuj na małym ogniu 1000 ml mleka przez 30–35 minut, aż zostanie około 650 ml. Często mieszaj i zgarniaj kożuch z powrotem do środka. Dodaj 60 g cukru, szafran, kardamon oraz połowę pistacji i migdałów, po czym zdejmij z ognia."]},
+  {"timer": 240,
+   "en": ["Soak and chill", "Lift the discs out of the syrup and let them cool until you can handle them. Press each one lightly between your palms to squeeze out some syrup, then lay them in the warm saffron milk. Cool and chill for at least 4 hours."],
+   "pl": ["Nasącz i schłodź", "Wyjmij krążki z syropu i poczekaj, aż przestaną parzyć. Każdy delikatnie ściśnij w dłoniach, żeby wypuścił trochę syropu, i ułóż w ciepłym mleku szafranowym. Kiedy wystygną, wstaw do lodówki na co najmniej 4 godziny."]},
+  {"timer": null,
+   "en": ["Serve cold", "Put two discs in each small bowl, pour the saffron milk over them and scatter with the remaining pistachios and almonds. Serve straight from the fridge."],
+   "pl": ["Podaj na zimno", "Do małych miseczek włóż po dwa krążki, zalej mlekiem szafranowym i posyp resztą pistacji i migdałów. Podawaj prosto z lodówki."]}
+ ]
+}

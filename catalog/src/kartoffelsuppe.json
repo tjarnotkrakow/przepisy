@@ -1,0 +1,70 @@
+{
+ "slug": "kartoffelsuppe",
+ "category": "Soup",
+ "country": "Germany",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 40, "rest": 0},
+ "serves": 4,
+ "kcal_est": 430,
+ "en": {
+  "title": "Kartoffelsuppe",
+  "subtitle": "Potato and leek soup with celeriac, marjoram and sliced Wiener sausages",
+  "cuisine": "German",
+  "tags": ["potatoes", "one pot", "weeknight", "winter"],
+  "intro": "This is the potato soup of German home kitchens, half smooth and half chunky. Leek and celeriac give it a sweeter, nuttier taste than potatoes alone, and dried marjoram makes it smell unmistakably German. With sliced sausages on top it is a full weekday dinner.",
+  "chef_tip": "Do not skip the celeriac: it adds a gentle nuttiness that makes the soup more than potatoes and stock. If you cannot get it, use a parsnip or parsley root and a little grated nutmeg.",
+  "make_ahead": "Make the soup up to 2 days ahead, without the sausages and cream, and keep it covered in the fridge. Reheat gently with a splash of water, as it thickens when it stands.",
+  "pairing": "A dry Riesling or a light pilsner.",
+  "inspired_by": "German home cooking"
+ },
+ "pl": {
+  "title": "Kartoflanka po niemiecku",
+  "subtitle": "Zupa ziemniaczana z porem, selerem i majerankiem, z plasterkami frankfurterek",
+  "cuisine": "niemiecka",
+  "tags": ["ziemniaki", "z jednego garnka", "na co dzień", "zima"],
+  "intro": "Tak gotuje się kartoflankę w niemieckich domach: część zupy się miksuje, część zostaje w kawałkach, a całość mocno pachnie majerankiem. Por i seler dodają jej słodyczy, a z pokrojonymi w plasterki frankfurterkami wystarczy za cały obiad w środku tygodnia.",
+  "chef_tip": "Nie pomijaj selera, bo to on daje zupie lekko orzechowy smak. Jeśli akurat go nie masz, weź duży korzeń pietruszki i szczyptę gałki muszkatołowej.",
+  "make_ahead": "Samą zupę, bez kiełbasek i śmietany, można ugotować 2 dni wcześniej i trzymać w lodówce. Przy odgrzewaniu dolej trochę wody, bo zgęstnieje.",
+  "pairing": "Wytrawny riesling albo lekki pilzner.",
+  "inspired_by": "niemiecka kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [15, "g", "unsalted butter", "", "masło niesolone", ""],
+   [1, "", "large leek", "white and light green parts only, sliced into thin half-moons", "duży por", "biała i jasnozielona część, pokrojony w półplasterki"],
+   [1, "", "medium onion", "finely diced", "średnia cebula", "pokrojona w drobną kostkę"],
+   [600, "g", "potatoes", "floury or all-purpose, peeled and cut into 1.5 cm dice", "ziemniaki", "mączyste lub uniwersalne (typ B lub C), obrane, w kostkę 1,5 cm"],
+   [200, "g", "celeriac", "peeled and cut into 1.5 cm dice", "seler korzeniowy", "obrany, w kostkę 1,5 cm"],
+   [1000, "ml", "vegetable stock", "low salt", "bulion warzywny", "niezbyt słony"],
+   [1, "tsp", "dried marjoram", "", "suszony majeranek", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "", "Wiener sausages", "or other good frankfurters", "frankfurterki", "albo inne dobre, cienkie parówki"],
+   [4, "tbsp", "sour cream", "", "śmietana 18%", ""],
+   [1, "tbsp", "chives", "finely snipped", "szczypiorek", "drobno posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 6,
+   "en": ["Soften the leek and onion", "Melt the butter in a large heavy-based pot over a medium heat. Add the leek, onion and a generous pinch of salt. Cook gently for about 6 minutes, stirring now and then, until soft and translucent but not coloured."],
+   "pl": ["Zeszklij por i cebulę", "Roztop masło w dużym garnku z grubym dnem. Wrzuć por i cebulę, dodaj solidną szczyptę soli i smaż na średnim ogniu około 6 minut. Mieszaj co jakiś czas; warzywa mają zmięknąć i się zeszklić, ale nie zrumienić."]},
+  {"timer": null,
+   "en": ["Add the marjoram, vegetables and stock", "Stir in the marjoram and let it warm in the butter for 30 seconds, until you can smell it. Add the potatoes and celeriac, pour in the stock and bring to the boil."],
+   "pl": ["Dodaj majeranek, warzywa i bulion", "Wsyp majeranek i mieszaj przez 30 sekund, aż zacznie pachnieć. Dodaj ziemniaki i seler, wlej bulion i zagotuj."]},
+  {"timer": 20,
+   "en": ["Simmer until tender", "Lower the heat and simmer uncovered for about 20 minutes, until the potatoes and celeriac offer no resistance to the tip of a knife."],
+   "pl": ["Ugotuj do miękkości", "Zmniejsz ogień i gotuj bez przykrycia około 20 minut, aż ziemniaki i seler będą zupełnie miękkie. Sprawdź czubkiem noża."]},
+  {"timer": null,
+   "en": ["Blend partially", "Blend the soup briefly in the pot with a stick blender: half of it should be smooth, the rest in visible chunks. Do not blend for long, as overworked potatoes turn gluey."],
+   "pl": ["Zmiksuj część zupy", "Miksuj krótko blenderem ręcznym, prosto w garnku. Mniej więcej połowa zupy ma być gładka, reszta zostaje w kawałkach. Nie przeciągaj miksowania, bo ziemniaki zrobią się kleiste."]},
+  {"timer": 5,
+   "en": ["Warm the sausages", "Lay the sausages in a small pan of hot, barely simmering water for about 5 minutes, until heated through. Do not let the water boil or the skins will split. Drain and slice them on the diagonal."],
+   "pl": ["Podgrzej frankfurterki", "Włóż kiełbaski na około 5 minut do małego garnka z gorącą wodą. Woda nie może wrzeć, bo skórki popękają. Odsącz je i pokrój ukośnie w plasterki."]},
+  {"timer": null,
+   "en": ["Season and serve", "Season the soup with salt and pepper, and thin it with a little hot water if it is too thick. Ladle into bowls, top with the sausages and a tablespoon of sour cream each, and scatter with the chives."],
+   "pl": ["Dopraw i podaj", "Dopraw zupę solą i pieprzem, a jeśli jest za gęsta, dolej trochę gorącej wody. Rozlej do misek, na każdą porcję połóż plasterki kiełbasek i łyżkę śmietany, posyp szczypiorkiem."]}
+ ]
+}

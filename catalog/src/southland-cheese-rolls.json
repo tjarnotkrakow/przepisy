@@ -1,0 +1,66 @@
+{
+ "slug": "southland-cheese-rolls",
+ "category": "Starter",
+ "country": "New Zealand",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 20, "rest": 20},
+ "serves": 6,
+ "kcal_est": 450,
+ "en": {
+  "title": "Southland Cheese Rolls",
+  "subtitle": "Sliced bread rolled around a cheddar and onion spread, buttered and toasted",
+  "cuisine": "New Zealand",
+  "tags": ["cheese", "snack", "budget", "party"],
+  "intro": "At the bottom of New Zealand's South Island, every café and school fundraiser has cheese rolls, and people jokingly call them Southland sushi. Cheddar, evaporated milk and onion are cooked to a thick spread, rolled up in cheap white bread, buttered and toasted. The outside goes crisp, the inside stays soft and very cheesy.",
+  "chef_tip": "The bread must be soft and fresh, or it will crack when you roll it. If the slices are a day old, flatten them with a rolling pin first. Many families use a packet of onion soup in the spread; fresh onion and mustard taste cleaner.",
+  "make_ahead": "Roll them without the butter and keep in the fridge for 1 day or in the freezer for 2 months. Toast from frozen, 5 minutes longer.",
+  "pairing": "Tomato soup for lunch, or simply a mug of tea.",
+  "inspired_by": "the cafés and school fundraisers of Southland"
+ },
+ "pl": {
+  "title": "Roladki serowe z Southlandu",
+  "subtitle": "Chleb tostowy zwinięty z pastą z cheddara i cebuli, posmarowany masłem i zapieczony",
+  "cuisine": "nowozelandzka",
+  "tags": ["ser", "przekąska", "tanie", "na imprezę"],
+  "intro": "Na samym południu Nowej Zelandii żartują, że to ich sushi. Cheddar, niesłodzone mleko skondensowane i cebulę gotuje się na gęstą pastę, zawija w najzwyklejszy chleb tostowy, smaruje masłem i zapieka. Roladki są w każdej kawiarni i na każdej szkolnej zbiórce pieniędzy. Z wierzchu chrupią, a w środku jest miękko i bardzo serowo.",
+  "chef_tip": "Chleb musi być świeży i miękki, bo suchy pęka przy zwijaniu. Jeśli jest wczorajszy, najpierw spłaszcz kromki wałkiem. Wiele rodzin dodaje do pasty zupę cebulową z torebki, ale świeża cebula z gorczycą smakuje lepiej.",
+  "make_ahead": "Zwinięte, jeszcze nieposmarowane masłem, wytrzymają dzień w lodówce albo 2 miesiące w zamrażarce. Zamrożone zapiekaj o 5 minut dłużej.",
+  "pairing": "Zupa pomidorowa, jeśli to ma być lunch, albo po prostu kubek herbaty.",
+  "inspired_by": "kawiarnie i szkolne kiermasze Southlandu"
+ },
+ "ingredients": [
+  {"en": "Cheese spread", "pl": "Pasta serowa", "items": [
+   [200, "ml", "evaporated milk", "", "mleko skondensowane niesłodzone", ""],
+   [1, "", "onion", "about 80 g, very finely chopped", "cebula", "ok. 80 g, bardzo drobno posiekana"],
+   [1, "tbsp", "cornflour", "", "skrobia kukurydziana", ""],
+   [1, "tsp", "mustard powder", "", "gorczyca mielona", ""],
+   [250, "g", "Cheddar", "mature, grated", "cheddar", "dojrzały, starty"],
+   [0.25, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "Rolls", "pl": "Roladki", "items": [
+   [400, "g", "white sandwich bread", "12 slices, very fresh", "chleb tostowy", "12 kromek, bardzo świeży"],
+   [40, "g", "unsalted butter", "soft", "masło", "miękkie"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Cook the onion in the milk", "Set aside 2 tablespoons of the evaporated milk. Put the rest in a small saucepan with the onion and simmer over a low heat for 5 minutes, stirring often, until the onion is soft."],
+   "pl": ["Podgotuj cebulę w mleku", "Odlej 2 łyżki mleka skondensowanego. Resztę wlej do rondelka, dodaj cebulę i gotuj na małym ogniu 5 minut, często mieszając, aż cebula zmięknie."]},
+  {"timer": 3,
+   "en": ["Thicken with cheese", "Mix the cornflour and mustard powder with the reserved milk and stir into the pan. Add the cheddar and pepper and stir over a low heat for 3 minutes, until the cheese has melted and the spread is thick and glossy. Do not let it boil hard, or the cheese will go stringy."],
+   "pl": ["Dodaj ser", "Rozmieszaj skrobię i gorczycę w odlanym mleku, wlej do rondelka. Wsyp cheddar i pieprz. Mieszaj na małym ogniu 3 minuty, aż ser się rozpuści, a pasta będzie gęsta i lśniąca. Nie gotuj jej mocno, bo ser zacznie się ciągnąć i zbijać w grudki."]},
+  {"timer": 20,
+   "en": ["Cool the spread", "Scrape the spread into a bowl and leave for 20 minutes. It should be as thick as soft butter; a hot, runny one soaks through the bread."],
+   "pl": ["Ostudź pastę", "Przełóż pastę do miski i odstaw na 20 minut. Ma zgęstnieć jak miękkie masło. Ciepła i rzadka przemoczyłaby chleb."]},
+  {"timer": null,
+   "en": ["Roll up the bread", "Heat the oven to 200°C fan and line a tray with baking paper. Spread about 2 tablespoons of the cheese mixture over each slice of bread, right to the edges. Roll up loosely, not tightly, and lay the rolls on the tray with the seam underneath, close together."],
+   "pl": ["Zwiń roladki", "Nagrzej piekarnik do 200°C z termoobiegiem i wyłóż blachę papierem do pieczenia. Na każdej kromce rozsmaruj aż po brzegi około 2 łyżek pasty. Zwijaj luźno, bez dociskania, i układaj ciasno obok siebie, złączeniem do dołu."]},
+  {"timer": 12,
+   "en": ["Butter and toast", "Spread the soft butter over the tops and sides of the rolls. Bake for 10–12 minutes, turning them once, until golden and crisp all over."],
+   "pl": ["Posmaruj masłem i zapiecz", "Posmaruj roladki z wierzchu i po bokach miękkim masłem. Piecz 10–12 minut, w połowie obróć, aż ze wszystkich stron będą złote i chrupiące."]},
+  {"timer": null,
+   "en": ["Serve hot", "Let the rolls stand for 2 minutes, because the filling is very hot, then serve 2 to each person."],
+   "pl": ["Podaj na gorąco", "Odczekaj 2 minuty, bo nadzienie prosto z piekarnika mocno parzy. Podawaj po 2 roladki na osobę, póki chrupią."]}
+ ]
+}

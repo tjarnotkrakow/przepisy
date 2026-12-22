@@ -1,0 +1,70 @@
+{
+ "slug": "kolokithokeftedes",
+ "category": "Starter",
+ "country": "Greece",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 20, "rest": 30},
+ "serves": 4,
+ "kcal_est": 390,
+ "en": {
+  "title": "Kolokithokeftedes",
+  "subtitle": "Courgette and feta fritters with dill, mint and lemon yoghurt",
+  "cuisine": "Greek",
+  "tags": ["fritters", "fried", "summer", "sharing"],
+  "intro": "When the courgettes come in faster than anyone can eat them, Greek cooks grate them and fry these. The fritters are green with dill, mint and spring onion, crisp at the edges and almost creamy where the feta has softened. They arrive with the first plates of a meze and are usually gone before the fish.",
+  "chef_tip": "Squeeze the courgette harder than seems polite: 600 g should lose at least 150 ml of water. If the mixture still slides off the spoon, add a tablespoon of flour, no more, or the fritters turn bready.",
+  "make_ahead": "Salt and squeeze the courgettes up to a day ahead, but mix in the feta and flour just before frying. Cold leftovers crisp up again in 8 minutes at 190°C.",
+  "pairing": "Ouzo or tsipouro with ice, or a cold Greek lager.",
+  "inspired_by": "summer meze in the Greek islands"
+ },
+ "pl": {
+  "title": "Kolokithokeftedes",
+  "subtitle": "Placuszki z cukinii z fetą, koperkiem i miętą, do tego jogurt z cytryną",
+  "cuisine": "grecka",
+  "tags": ["kotleciki i racuchy", "smażone", "lato", "do dzielenia się"],
+  "intro": "W lipcu, kiedy cukinie rosną szybciej, niż da się je zjadać, Grecy ścierają je na tarce i smażą placuszki. Pełno w nich koperku, mięty i dymki. Brzegi są chrupiące, a środek miękki, prawie kremowy od fety. W tawernie trafiają na stół z pierwszymi przystawkami i zwykle znikają, zanim pojawi się ryba.",
+  "chef_tip": "Cukinię wyciskaj bez litości: z 600 g powinno zejść co najmniej 150 ml wody. Jeśli masa nadal spływa z łyżki, dodaj jedną łyżkę mąki, ale nie więcej, bo placuszki zrobią się kluchowate.",
+  "make_ahead": "Cukinię posól i odciśnij nawet dzień wcześniej, a fetę i mąkę dodaj dopiero przed smażeniem. Zimne placuszki odzyskają chrupkość po 8 minutach w 190°C.",
+  "pairing": "Ouzo albo tsipouro z lodem, ewentualnie zimny grecki lager.",
+  "inspired_by": "letnie meze na greckich wyspach"
+ },
+ "ingredients": [
+  {"en": "For the fritters", "pl": "Placuszki", "items": [
+   [3, "", "courgettes", "about 200 g each", "cukinie", "po ok. 200 g"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [150, "g", "feta", "crumbled", "ser feta", "pokruszony"],
+   [4, "", "spring onions", "finely sliced", "dymki", "drobno posiekane"],
+   [20, "g", "fresh dill", "chopped", "koperek", "posiekany"],
+   [10, "g", "fresh mint", "leaves, chopped", "świeża mięta", "listki, posiekane"],
+   [1, "", "egg", "beaten", "jajko", "roztrzepane"],
+   [80, "g", "plain flour", "", "mąka pszenna", ""],
+   [30, "g", "breadcrumbs", "", "bułka tarta", ""],
+   [0.25, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [200, "ml", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"]
+  ]},
+  {"en": "For the dip", "pl": "Sos jogurtowy", "items": [
+   [200, "g", "Greek yoghurt", "", "jogurt grecki", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [1, "tsp", "lemon zest", "finely grated", "skórka otarta z cytryny", "drobno starta"],
+   [1, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Drain the courgettes", "Coarsely grate the unpeeled courgettes, toss with the salt and leave in a colander for 30 minutes. Wrap them in a clean tea towel, a handful or two at a time, and wring out as much water as you can."],
+   "pl": ["Odciśnij cukinię", "Zetrzyj nieobrane cukinie na grubych oczkach, wymieszaj z solą i zostaw na durszlaku na 30 minut. Potem zawijaj ją partiami w czystą ściereczkę i wyciskaj z całej siły, aż przestanie kapać."]},
+  {"timer": null,
+   "en": ["Make the dip", "Stir the yoghurt with the lemon juice, lemon zest and olive oil. Keep it in the fridge until the fritters are ready; it should be properly cold."],
+   "pl": ["Zrób sos", "Wymieszaj jogurt z sokiem i skórką z cytryny oraz oliwą. Wstaw do lodówki, bo do gorących placuszków ma być naprawdę zimny."]},
+  {"timer": null,
+   "en": ["Mix the fritters", "Put the courgettes in a bowl with the feta, spring onions, dill, mint, egg and pepper. Scatter over the flour and breadcrumbs and mix with a fork until the mixture just holds together. Do not add salt, the feta has enough."],
+   "pl": ["Wymieszaj masę", "Przełóż cukinię do miski, dodaj fetę, dymkę, koperek, miętę, jajko i pieprz. Wsyp mąkę i bułkę tartą i wymieszaj widelcem tylko do połączenia. Nie dosalaj, bo feta jest wystarczająco słona."]},
+  {"timer": 18,
+   "en": ["Shallow-fry in batches", "Heat the sunflower oil in a wide pan to 175°C; a crumb should sizzle at once. Drop in heaped tablespoons, flatten them slightly and fry for about 3 minutes on each side, until deep golden. Cook 20 fritters in three batches, around 18 minutes in all."],
+   "pl": ["Smaż partiami", "Rozgrzej olej na szerokiej patelni do 175°C – wrzucony okruszek powinien od razu zaskwierczeć. Nakładaj po czubatej łyżce masy, lekko spłaszczaj i smaż po około 3 minuty z każdej strony, na mocno złoty kolor. Z całości wyjdzie 20 sztuk; trzy partie zajmą około 18 minut."]},
+  {"timer": null,
+   "en": ["Serve hot", "Drain the fritters on kitchen paper for a minute, without stacking them, or they go soft. Serve 5 per person with the cold lemon yoghurt."],
+   "pl": ["Podaj gorące", "Odsącz placuszki przez chwilę na papierowym ręczniku. Nie układaj ich jeden na drugim, bo zmiękną. Podawaj po 5 na osobę, z zimnym jogurtem cytrynowym."]}
+ ]
+}

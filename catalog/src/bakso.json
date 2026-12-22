@@ -1,0 +1,87 @@
+{
+ "slug": "bakso",
+ "category": "Soup",
+ "country": "Indonesia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 135, "rest": 0},
+ "serves": 4,
+ "kcal_est": 570,
+ "en": {
+  "title": "Bakso",
+  "subtitle": "Springy beef meatballs in clear broth with two kinds of noodles, pak choi and sambal",
+  "cuisine": "Indonesian",
+  "tags": ["beef", "noodles", "clear soup", "street food"],
+  "intro": "You hear a bakso seller before you see him: he taps a spoon against a bowl as he pushes his cart down the street. The meatballs are nothing like the soft ones we fry at home. Ice-cold beef is beaten with tapioca starch until it turns into a sticky paste, and after poaching it is smooth and bouncy.",
+  "chef_tip": "The bounce depends on the cold. Put the cubed beef in the freezer for 20 minutes before you start, and if the paste warms up in the machine, stop and chill it. Warm paste gives crumbly meatballs.",
+  "make_ahead": "The broth and the poached meatballs keep for 3 days in the fridge. The meatballs also freeze well for 2 months; heat them straight from frozen in the simmering broth.",
+  "pairing": "Iced jasmine tea, sweetened or not, is what the stalls pour.",
+  "inspired_by": "Javanese street carts"
+ },
+ "pl": {
+  "title": "Bakso",
+  "subtitle": "Sprężyste klopsiki wołowe w czystym bulionie z dwoma rodzajami makaronu, pak choi i sambalem",
+  "cuisine": "indonezyjska",
+  "tags": ["wołowina", "kluski i nudle", "zupa czysta", "street food"],
+  "intro": "Sprzedawcę bakso najpierw słychać, a dopiero potem widać: pcha wózek ulicą i postukuje łyżką o miskę. Jego klopsiki w niczym nie przypominają naszych mielonych. Lodowatą wołowinę uciera się ze skrobią z tapioki na kleistą masę, dzięki czemu kulki po ugotowaniu są gładkie i sprężyste jak piłeczki.",
+  "chef_tip": "O sprężystości decyduje zimno. Pokrojone mięso włóż na 20 minut do zamrażarki, a jeśli masa zagrzeje się w malakserze, przerwij i ją schłodź. Z ciepłej wyjdą klopsiki, które się kruszą.",
+  "make_ahead": "Bulion i ugotowane klopsiki wytrzymają w lodówce 3 dni. Klopsiki można też zamrozić na 2 miesiące i wrzucać prosto z zamrażarki do gorącego bulionu.",
+  "pairing": "Mrożona herbata jaśminowa, z cukrem albo bez – taką nalewają przy wózkach.",
+  "inspired_by": "uliczne wózki z Jawy"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Bulion", "items": [
+   [1000, "g", "beef bones", "with some meat on them", "kości wołowe", "z resztką mięsa"],
+   [2500, "ml", "water", "", "woda", ""],
+   [1, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [4, "", "garlic cloves", "thinly sliced", "ząbki czosnku", "w cienkich plasterkach"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [0.5, "tsp", "ground white pepper", "", "biały pieprz mielony", ""]
+  ]},
+  {"en": "For the meatballs", "pl": "Klopsiki", "items": [
+   [500, "g", "beef topside", "very cold, in 2 cm cubes", "zrazowa wołowa", "mocno schłodzona, w kostce 2 cm"],
+   [100, "g", "ice cubes", "crushed", "kostki lodu", "pokruszone"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [2, "tbsp", "fried shallots", "", "prażona szalotka", ""],
+   [0.5, "tsp", "ground white pepper", "", "biały pieprz mielony", ""],
+   [1, "", "egg white", "", "białko jaja", ""],
+   [75, "g", "tapioca starch", "or potato starch", "skrobia z tapioki", "albo ziemniaczana"],
+   [0.5, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [2000, "ml", "water", "for poaching", "woda", "do gotowania klopsików"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [160, "g", "wheat noodles", "yellow, dried", "chiński makaron pszenny", "żółty, suchy"],
+   [80, "g", "rice vermicelli", "", "cienki makaron ryżowy (vermicelli)", ""],
+   [2, "", "pak choi", "about 120 g each, leaves separated", "kapusty pak choi", "po ok. 120 g, podzielone na liście"],
+   [4, "tbsp", "fried shallots", "", "prażona szalotka", ""],
+   [10, "g", "celery leaves", "from celery or celeriac, chopped", "liście selera", "naciowego albo korzeniowego, posiekane"],
+   [4, "tsp", "sambal oelek", "or more to taste", "sambal oelek", "albo więcej, do smaku"],
+   [2, "tbsp", "kecap manis", "", "kecap manis", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Simmer the broth", "Cover the bones with cold tap water, bring to the boil, cook for 5 minutes, then drain and rinse them. Return them to the pot with the 2500 ml of fresh water. Simmer uncovered for 2 hours over the lowest heat, skimming now and then, so that the broth stays clear."],
+   "pl": ["Ugotuj bulion", "Zalej kości zimną wodą z kranu, zagotuj, a po 5 minutach odcedź i opłucz. Włóż je z powrotem do garnka, wlej 2500 ml świeżej wody i gotuj bez przykrycia 2 godziny na najmniejszym ogniu. Zbieraj pianę i nie pozwól, żeby bulion mocno zawrzał, bo zmętnieje."]},
+  {"timer": null,
+   "en": ["Blend the meat", "Meanwhile put the beef, half the ice and the salt in a food processor and blend to a paste. Add the garlic, fried shallots, white pepper, egg white, tapioca starch, baking powder and the rest of the ice. Blend for another 2–3 minutes, until pale, smooth and so sticky that it clings to the blade."],
+   "pl": ["Zmiel mięso na gładką masę", "W tym czasie zmiksuj w malakserze wołowinę z solą i połową lodu. Dorzuć czosnek, prażoną szalotkę, biały pieprz, białko, skrobię z tapioki, proszek do pieczenia i resztę lodu. Miksuj jeszcze 2–3 minuty, aż masa zrobi się jasna, gładka i tak lepka, że trzyma się noża."]},
+  {"timer": null,
+   "en": ["Shape the meatballs", "Heat the 2000 ml of poaching water to about 80°C, steaming but not bubbling. Wet your hand, take a handful of paste and squeeze it up between your thumb and forefinger into a ball of about 25 g. Scoop it off with a wet spoon and drop it into the water. You should get 28 meatballs."],
+   "pl": ["Uformuj klopsiki", "W drugim garnku podgrzej 2000 ml wody do około 80°C: ma parować, ale nie bulgotać. Nabierz masę w mokrą dłoń i wyciśnij ją między kciukiem a palcem wskazującym w kulkę o wadze około 25 g. Zdejmij ją mokrą łyżką i zsuń do wody. Powinno wyjść 28 klopsików."]},
+  {"timer": 15,
+   "en": ["Poach them gently", "Cook the meatballs for about 15 minutes, keeping the water just below a simmer. They are done when they have floated for 5 minutes, feel firm and reach 74°C inside. Lift them out with a slotted spoon."],
+   "pl": ["Ugotuj klopsiki", "Gotuj je około 15 minut w wodzie, która ledwie drga. Są gotowe, gdy od 5 minut pływają na wierzchu, sprężynują pod palcem i mają w środku 74°C. Wyjmij je łyżką cedzakową."]},
+  {"timer": 10,
+   "en": ["Season the broth", "Strain the broth; you need about 1600 ml, so top it up with water if necessary. Fry the sliced garlic in the oil until light golden and tip it into the broth with the salt, sugar and white pepper. Add the meatballs and keep everything hot for 10 minutes without boiling."],
+   "pl": ["Dopraw bulion", "Przecedź bulion. Potrzebujesz około 1600 ml, więc w razie czego dolej wody. Plasterki czosnku podsmaż na oleju na jasnozłoty kolor i wrzuć do bulionu razem z solą, cukrem i białym pieprzem. Dodaj klopsiki i trzymaj na małym ogniu 10 minut, nie doprowadzając do wrzenia."]},
+  {"timer": null,
+   "en": ["Cook the noodles and greens", "Cook the wheat noodles in boiling water according to the packet. Add the pak choi for the last minute, then drain. Soak the rice vermicelli in boiling water for 3–4 minutes, until soft, and drain as well."],
+   "pl": ["Przygotuj makarony i pak choi", "Makaron pszenny ugotuj według przepisu na opakowaniu, na ostatnią minutę dorzuć liście pak choi i odcedź. Cienki makaron ryżowy zalej wrzątkiem na 3–4 minuty, aż zmięknie, i też odcedź."]},
+  {"timer": null,
+   "en": ["Fill the bowls", "Divide both noodles and the pak choi among 4 bowls. Add 7 meatballs to each and ladle over the hot broth. Scatter with fried shallots and celery leaves. Put the sambal and kecap manis on the table, so that everyone can make their bowl as hot and sweet as they like."],
+   "pl": ["Złóż miski", "Rozłóż oba makarony i pak choi do 4 misek. Do każdej włóż 7 klopsików i zalej gorącym bulionem. Posyp prażoną szalotką i liśćmi selera. Sambal i kecap manis postaw na stole, żeby każdy sam ustalił, jak ostro i jak słodko ma być."]}
+ ]
+}

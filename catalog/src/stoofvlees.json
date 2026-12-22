@@ -1,0 +1,76 @@
+{
+ "slug": "stoofvlees",
+ "category": "Main",
+ "country": "Belgium",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 205, "rest": 0},
+ "serves": 6,
+ "kcal_est": 860,
+ "en": {
+  "title": "Stoofvlees (Carbonade Flamande)",
+  "subtitle": "Beef braised in dark Belgian ale with onions and mustard bread, served with chips",
+  "cuisine": "Belgian",
+  "tags": ["stew", "beef", "slow-cooked", "potatoes"],
+  "intro": "Flemings say stoofvlees and French speakers carbonade, and both groups eat it with chips. Beer replaces wine and stock, and a slice of bread spread with mustard goes on top, where it slowly melts and thickens the sauce. Brown sugar and a drop of vinegar at the end balance the bitterness of the ale. Chip stalls ladle the same sauce over a portion of chips.",
+  "chef_tip": "Choose a malty, not very bitter beer: a Belgian dubbel or brown ale, or a Polish dark lager or bock. Hoppy beers and stouts turn harsh after hours of cooking. Taste at the end and adjust the sugar and vinegar to suit your beer.",
+  "make_ahead": "Cook the stew a day or two ahead; it improves in the fridge and the sauce thickens. Reheat gently and fry the chips fresh. It freezes well for 3 months.",
+  "pairing": "The same dark ale you used in the pot, and a chicory salad with a sharp dressing.",
+  "inspired_by": "Flemish home kitchens and chip stalls"
+ },
+ "pl": {
+  "title": "Stoofvlees (carbonade flamande)",
+  "subtitle": "Wołowina duszona w ciemnym piwie z cebulą i kromką chleba z musztardą, podana z frytkami",
+  "cuisine": "belgijska",
+  "tags": ["gulasz", "wołowina", "długo gotowane", "ziemniaki"],
+  "intro": "Flamandowie mówią stoofvlees, frankofoni carbonade, a jedni i drudzy jedzą to z frytkami. Zamiast wina i bulionu jest piwo, a na wierzchu kładzie się chleb posmarowany musztardą, który powoli się rozpada i zagęszcza sos. Brązowy cukier i odrobina octu na końcu łagodzą goryczkę. Taki sam sos można dostać do frytek w ulicznej budce.",
+  "chef_tip": "Wybierz piwo słodowe, mało gorzkie: belgijski dubbel, brown ale, a z polskich ciemny lager albo koźlak. Piwa mocno chmielone i stouty po kilku godzinach gotowania robią się nieprzyjemnie gorzkie. Na końcu spróbuj sosu i dobierz ilość cukru i octu do swojego piwa.",
+  "make_ahead": "Gulasz ugotuj dzień lub dwa wcześniej, w lodówce nabierze smaku, a sos zgęstnieje. Odgrzewaj go powoli, a frytki usmaż tuż przed podaniem. Można go też zamrozić na 3 miesiące.",
+  "pairing": "To samo ciemne piwo, które poszło do garnka, i sałatka z cykorii z ostrym winegretem.",
+  "inspired_by": "flamandzka kuchnia domowa i budki z frytkami"
+ },
+ "ingredients": [
+  {"en": "For the stew", "pl": "Gulasz", "items": [
+   [1200, "g", "beef chuck", "cut into 4 cm cubes", "łopatka wołowa", "pokrojona w kostkę 4 cm"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [4, "", "onions", "about 150 g each, sliced", "cebule", "po ok. 150 g, pokrojone w piórka"],
+   [2, "tbsp", "dark brown sugar", "", "ciemny brązowy cukier", ""],
+   [660, "ml", "dark ale", "malty, not very bitter", "piwo ciemne", "słodowe, mało gorzkie"],
+   [4, "", "thyme sprigs", "", "gałązki tymianku", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [80, "g", "country bread", "2 slices, crusts removed", "chleb wiejski", "2 kromki bez skórki"],
+   [2, "tbsp", "Dijon mustard", "or a sharp Belgian one", "musztarda dijon", "albo inna ostra"],
+   [1, "tbsp", "red wine vinegar", "", "ocet z czerwonego wina", ""]
+  ]},
+  {"en": "For the chips", "pl": "Frytki", "items": [
+   [1200, "g", "floury potatoes", "peeled", "ziemniaki mączyste", "obrane"],
+   [2000, "ml", "sunflower oil", "for deep-frying", "olej słonecznikowy", "do głębokiego smażenia"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Brown the beef", "Pat the beef dry and season it with 1.5 teaspoons of salt and the pepper. Melt half the butter in a heavy pot and brown the meat in three batches over a fairly high heat, 6–7 minutes each. Lift it out onto a plate."],
+   "pl": ["Obsmaż wołowinę", "Osusz mięso i oprósz 1,5 łyżeczki soli oraz pieprzem. W garnku z grubym dnem roztop połowę masła i obsmaż wołowinę w trzech partiach na dość dużym ogniu, po 6–7 minut każdą. Przełóż na talerz."]},
+  {"timer": 20,
+   "en": ["Cook the onions slowly", "Add the rest of the butter and the onions to the same pot. Fry over a medium heat for 15–20 minutes, scraping up the brown bits, until soft and deep golden. Stir in 1 tablespoon of the brown sugar and let it melt."],
+   "pl": ["Zrumień cebulę", "Do tego samego garnka włóż resztę masła i cebulę. Smaż 15–20 minut na średnim ogniu, zeskrobując z dna to, co przywarło, aż cebula zmięknie i mocno się zezłoci. Wsyp 1 łyżkę brązowego cukru i poczekaj, aż się rozpuści."]},
+  {"timer": null,
+   "en": ["Add the ale and bread", "Return the beef with its juices, pour in the ale and add the thyme and bay leaves. Bring to a simmer. Spread the bread thickly with the mustard and lay it on the surface, mustard side down."],
+   "pl": ["Wlej piwo, połóż chleb", "Włóż z powrotem mięso razem z sokiem, wlej piwo, dodaj tymianek i liście laurowe. Doprowadź do lekkiego wrzenia. Kromki chleba posmaruj grubo musztardą i połóż na wierzchu, musztardą do dołu."]},
+  {"timer": 150,
+   "en": ["Braise until tender", "Cover with the lid slightly ajar and cook over a very low heat for 2 and a half hours. After the first hour stir the softened bread into the sauce. Stir now and then, as the sauce catches easily, and add a little water if it gets too thick."],
+   "pl": ["Duś do miękkości", "Przykryj garnek, zostawiając szparę, i duś 2 i pół godziny na bardzo małym ogniu. Po pierwszej godzinie wmieszaj rozmiękły chleb w sos. Od czasu do czasu zamieszaj, bo sos łatwo przywiera, a jeśli za bardzo zgęstnieje, dolej trochę wody."]},
+  {"timer": 20,
+   "en": ["Fry the chips once", "While the stew cooks, cut the potatoes into chips 1 cm thick, rinse and dry them well. Heat the sunflower oil to 150°C in a deep pot filled no more than halfway and fry the chips in three batches, 6 minutes each. Leave on kitchen paper for at least 30 minutes."],
+   "pl": ["Podsmaż frytki", "Gdy mięso się dusi, pokrój ziemniaki w słupki grubości 1 cm, opłucz je i dobrze osusz. W głębokim garnku, napełnionym najwyżej do połowy, rozgrzej olej słonecznikowy do 150°C. Smaż frytki w trzech partiach po 6 minut, a potem zostaw na ręczniku papierowym co najmniej na 30 minut."]},
+  {"timer": 5,
+   "en": ["Balance the sauce", "Take out the thyme and bay leaves. Stir in the vinegar and the second tablespoon of brown sugar and simmer without a lid for 5 minutes, until the sauce is dark and glossy and coats the meat. Taste it: it should be sweet, sour and slightly bitter at once."],
+   "pl": ["Dopraw sos", "Wyjmij tymianek i liście laurowe. Dodaj ocet i drugą łyżkę brązowego cukru, gotuj 5 minut bez przykrycia, aż sos będzie ciemny, lśniący i oblepi mięso. Spróbuj. Ma być jednocześnie słodki, kwaśny i lekko gorzki."]},
+  {"timer": 10,
+   "en": ["Fry again and serve", "Heat the oil to 180°C and fry the chips in three batches for 2–3 minutes each, until golden and crisp. Drain and toss with 1 teaspoon of salt. Serve the stew at once, with the chips next to it or under the sauce."],
+   "pl": ["Dosmaż frytki i podaj", "Rozgrzej olej do 180°C i smaż frytki w trzech partiach po 2–3 minuty, aż będą złote i chrupiące. Odsącz je i posyp 1 łyżeczką soli. Od razu podawaj z gulaszem, obok albo pod sosem."]}
+ ]
+}

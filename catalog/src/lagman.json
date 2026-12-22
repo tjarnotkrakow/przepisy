@@ -1,0 +1,86 @@
+{
+ "slug": "lagman",
+ "category": "Soup",
+ "country": "Kyrgyzstan",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 55, "rest": 90},
+ "serves": 4,
+ "kcal_est": 900,
+ "en": {
+  "title": "Lagman",
+  "subtitle": "Hand-pulled noodles in a spiced beef broth with peppers, radish and green beans",
+  "cuisine": "Kyrgyz",
+  "tags": ["noodles", "beef", "spicy", "family dinner"],
+  "intro": "Lagman reached Kyrgyzstan with the Uyghurs and Dungans, and the best bowls in Bishkek and Karakol are still theirs. One long noodle can fill half a bowl; over it goes beef stir-fried with vegetables and then loosened with enough broth to drink from a spoon. Star anise and garlic give the smell, chilli oil the heat.",
+  "chef_tip": "If a noodle keeps snapping, the dough needs more rest, not more strength: cover it and come back in 15 minutes. On a busy day use 500 g of fresh udon or thick Chinese wheat noodles.",
+  "make_ahead": "The broth with the meat keeps for 3 days in the fridge and tastes better on the second day. Add the peppers and beans when you reheat it, and pull the noodles fresh.",
+  "pairing": "Hot black tea, with a flatbread for the last of the broth.",
+  "inspired_by": "Uyghur and Dungan cooks of Karakol and Bishkek"
+ },
+ "pl": {
+  "title": "Lagman",
+  "subtitle": "Ręcznie ciągniony makaron w wywarze z wołowiną, papryką, rzodkwią i fasolką",
+  "cuisine": "kirgiska",
+  "tags": ["kluski i nudle", "wołowina", "ostre", "rodzinny obiad"],
+  "intro": "Do Kirgistanu lagman trafił razem z Ujgurami i Dunganami i do dziś najlepiej gotują go oni. To trochę zupa, a trochę makaron z sosem: na dnie głębokiej miski leżą długie, sprężyste kluski, na nich wołowina z warzywami, najpierw podsmażona, potem podlana wywarem. Pachnie anyżem i czosnkiem, a o ostrość każdy dba sam, dolewając oleju chili.",
+  "chef_tip": "Makaron się rwie? Nie ciągnij mocniej, tylko przykryj ciasto i daj mu jeszcze 15 minut. Jeśli nie masz czasu na własny, weź 500 g świeżego udonu albo grubego chińskiego makaronu pszennego.",
+  "make_ahead": "Wywar z mięsem postoi w lodówce 3 dni, a na drugi dzień jest jeszcze lepszy. Paprykę i fasolkę dodaj dopiero przy odgrzewaniu, makaron zrób świeży.",
+  "pairing": "Gorąca czarna herbata i kawałek placka, żeby wytrzeć miskę.",
+  "inspired_by": "ujgurska i dungańska kuchnia Karakołu i Biszkeku"
+ },
+ "ingredients": [
+  {"en": "For the noodles", "pl": "Makaron", "items": [
+   [400, "g", "strong white flour", "bread flour", "mąka pszenna chlebowa", "typ 650 lub 750"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [210, "ml", "warm water", "", "ciepła woda", ""],
+   [3, "tbsp", "neutral oil", "for coating the dough", "olej o neutralnym smaku", "do smarowania ciasta"],
+   [3000, "ml", "water", "for boiling the noodles", "woda", "do gotowania makaronu"],
+   [1, "tbsp", "fine sea salt", "for the noodle water", "drobna sól morska", "do wody na makaron"]
+  ]},
+  {"en": "For the topping and broth", "pl": "Mięso i wywar", "items": [
+   [3, "tbsp", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"],
+   [500, "g", "beef topside", "cut across the grain into thin strips", "zrazowa wołowa", "pokrojona w poprzek włókien w cienkie paski"],
+   [1, "", "onion", "about 150 g, sliced", "cebula", "ok. 150 g, w piórkach"],
+   [6, "", "garlic cloves", "sliced", "ząbków czosnku", "w plasterkach"],
+   [2, "", "star anise", "", "gwiazdki anyżu", ""],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [250, "g", "tomatoes", "chopped", "pomidory", "pokrojone w kostkę"],
+   [200, "g", "daikon", "cut into batons; black radish also works", "rzodkiew daikon", "w słupkach, może być też czarna rzodkiew"],
+   [1200, "ml", "beef stock", "", "bulion wołowy", ""],
+   [2, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [150, "g", "green beans", "cut into 4 cm lengths", "fasolka szparagowa", "pocięta na kawałki długości 4 cm"],
+   [1, "", "red pepper", "about 180 g, cut into strips", "czerwona papryka", "ok. 180 g, w paskach"],
+   [1, "", "green pepper", "about 180 g, cut into strips", "zielona papryka", "ok. 180 g, w paskach"],
+   [1, "tbsp", "rice vinegar", "", "ocet ryżowy", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "tbsp", "chilli oil", "with the sediment", "olej chili", "razem z osadem z dna"],
+   [15, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Knead the dough", "Dissolve 1 tsp of salt in the warm water and work it into the flour. Knead for 10–12 minutes, until the dough is smooth and as soft as an earlobe. Cover and rest for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Rozpuść 1 łyżeczkę soli w ciepłej wodzie i wlej ją do mąki. Zagniataj 10–12 minut, aż ciasto będzie gładkie i tak miękkie jak płatek ucha. Przykryj i odstaw na 30 minut."]},
+  {"timer": 60,
+   "en": ["Oil and coil the ropes", "Divide the dough into 4 pieces, roll each into a rope as thick as a finger and coil it on a large plate. Rub the plate and the dough with the 3 tbsp of oil for coating, cover with film and rest for 60 minutes. The oil and the rest are what make it stretch."],
+   "pl": ["Zwiń wałki i natrzyj olejem", "Podziel ciasto na 4 części. Każdą utocz w wałek grubości palca i zwiń w ślimaka na dużym talerzu. Natrzyj talerz i ciasto 3 łyżkami oleju do smarowania, przykryj folią i zostaw na 60 minut. Dzięki temu ciasto da się rozciągać."]},
+  {"timer": 5,
+   "en": ["Fry the beef", "Heat the 3 tbsp of frying oil in a wok or wide pot until it shimmers. Fry the beef over high heat for 4–5 minutes, in two batches, until browned, then return it all to the pot."],
+   "pl": ["Obsmaż wołowinę", "W woku albo szerokim garnku mocno rozgrzej 3 łyżki oleju do smażenia. Obsmaż mięso w dwóch partiach na dużym ogniu, po 4–5 minut, aż się zrumieni. Potem włóż całe z powrotem do garnka."]},
+  {"timer": 25,
+   "en": ["Build the broth", "Add the onion and fry for 3 minutes, then the garlic, star anise, cumin and tomato purée for 1 minute. Stir in the tomatoes and daikon, pour in the stock and soy sauce and simmer, half covered, for 25 minutes, until the beef is tender."],
+   "pl": ["Zalej wywarem", "Dorzuć cebulę i smaż 3 minuty, potem czosnek, anyż, kumin i koncentrat – jeszcze 1 minutę. Dodaj pomidory i rzodkiew, wlej bulion i sos sojowy. Gotuj na małym ogniu 25 minut, pod uchyloną pokrywką, aż mięso zmięknie."]},
+  {"timer": 7,
+   "en": ["Add the vegetables", "Add the beans and both peppers and simmer for 6–7 minutes; they should stay a little crisp. Stir in the vinegar, taste for salt and take out the star anise."],
+   "pl": ["Dodaj warzywa", "Wrzuć fasolkę oraz obie papryki i gotuj 6–7 minut, tak żeby jeszcze lekko chrupały. Dolej ocet, spróbuj, czy nie brakuje soli, i wyłów anyż."]},
+  {"timer": 3,
+   "en": ["Pull and boil the noodles", "Roll each rope with your palms to the thickness of a pencil, then pull it gently between your hands, slapping it on the worktop, until it is 3–4 mm thick. Boil the 3000 ml of water with 1 tbsp of salt, cook one or two portions at a time for 2–3 minutes, then drain."],
+   "pl": ["Rozciągnij i ugotuj makaron", "Utocz dłońmi każdy wałek na grubość ołówka, a potem rozciągaj go w rękach, lekko uderzając nim o blat, aż będzie miał 3–4 mm grubości. Zagotuj 3000 ml wody z 1 łyżką soli, wrzucaj po jednej lub dwie porcje, gotuj 2–3 minuty i odcedź."]},
+  {"timer": null,
+   "en": ["Fill the bowls", "Put a portion of noodles in each of 4 deep bowls and ladle the hot beef, vegetables and broth over them. Finish with the chilli oil and coriander."],
+   "pl": ["Nałóż do misek", "Rozłóż makaron do 4 głębokich misek i zalej gorącym wywarem z mięsem i warzywami. Na wierzch daj olej chili i kolendrę."]}
+ ]
+}

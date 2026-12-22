@@ -1,0 +1,82 @@
+{
+ "slug": "chicken-paprikash",
+ "category": "Main",
+ "country": "Hungary",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 65, "rest": 0},
+ "serves": 4,
+ "kcal_est": 950,
+ "en": {
+  "title": "Chicken Paprikash",
+  "subtitle": "Chicken thighs in a paprika and sour cream sauce with nokedli, small Hungarian dumplings",
+  "cuisine": "Hungarian",
+  "tags": ["comfort food", "chicken", "family dinner"],
+  "intro": "The sauce of csirkepaprikás starts with two things: onions cooked until completely soft and a lot of good sweet paprika. Sour cream goes in at the end and rounds off the sauce. It belongs with nokedli, little dumplings that take ten minutes to make and are there to catch every drop.",
+  "chef_tip": "Always take the pan off the heat before you add the paprika, and pour in liquid straight afterwards. Paprika contains sugar, burns within seconds and then turns the whole sauce bitter.",
+  "make_ahead": "The chicken in its sauce, without the sour cream, keeps for 2 days in the fridge and reheats well. Add the cream and boil the nokedli just before serving.",
+  "pairing": "A light Hungarian red such as Kékfrankos, and a cucumber salad with vinegar on the side.",
+  "inspired_by": "Hungarian home cooking"
+ },
+ "pl": {
+  "title": "Paprykarz z kurczaka",
+  "subtitle": "Udka kurczaka w śmietanowym sosie paprykowym z węgierskimi kluseczkami nokedli",
+  "cuisine": "węgierska",
+  "tags": ["comfort food", "kurczak", "rodzinny obiad"],
+  "intro": "Dobry csirkepaprikás zaczyna się od cebuli uduszonej do zupełnej miękkości i dużej ilości słodkiej papryki. Śmietana trafia do garnka dopiero na końcu i łagodzi całość. Do tego obowiązkowo nokedli, czyli małe kluski kładzione: robi się je w dziesięć minut, a świetnie zbierają sos.",
+  "chef_tip": "Paprykę wsypuj zawsze po zdjęciu garnka z ognia i od razu dolej płyn. Zawiera cukier, więc przypala się w kilka sekund, a wtedy cały sos jest gorzki.",
+  "make_ahead": "Kurczaka w sosie, ale bez śmietany, możesz trzymać w lodówce 2 dni. Śmietanę dodaj po odgrzaniu, a nokedli ugotuj tuż przed podaniem.",
+  "pairing": "Lekkie czerwone wino, na przykład węgierskie kékfrankos, a do tego mizeria z octem zamiast śmietany.",
+  "inspired_by": "węgierska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the chicken and sauce", "pl": "Kurczak i sos", "items": [
+   [8, "", "chicken thighs", "bone-in, skin-on, about 1200 g in total", "udek z kurczaka", "górne części, z kością i skórą, łącznie ok. 1200 g"],
+   [2, "tbsp", "neutral oil", "such as sunflower, or lard", "olej o neutralnym smaku", "np. słonecznikowy, albo smalec"],
+   [2, "", "large onions", "finely diced", "duże cebule", "drobno posiekane"],
+   [3, "", "garlic cloves", "finely sliced", "ząbki czosnku", "cienko pokrojone"],
+   [2, "tbsp", "sweet paprika", "good Hungarian, freshly opened", "słodka papryka mielona", "dobra węgierska, ze świeżo otwartej torebki"],
+   [0.5, "tsp", "hot paprika", "optional", "ostra papryka mielona", "opcjonalnie"],
+   [1, "", "green pepper", "diced", "zielona papryka", "pokrojona w kostkę"],
+   [1, "", "tomato", "diced", "pomidor", "pokrojony w kostkę"],
+   [300, "ml", "chicken stock", "", "bulion drobiowy", ""],
+   [200, "g", "sour cream", "at room temperature", "śmietana 18%", "w temperaturze pokojowej"],
+   [1, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "For the nokedli", "pl": "Nokedli", "items": [
+   [250, "g", "plain flour", "", "mąka pszenna", ""],
+   [3, "", "large eggs", "", "duże jajka", ""],
+   [120, "ml", "sparkling water", "still water also works", "woda gazowana", "może być zwykła"],
+   [1, "tsp", "fine sea salt", "plus more for the cooking water", "drobna sól morska", "i więcej do osolenia wody"],
+   [1, "tbsp", "unsalted butter", "", "masło niesolone", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [20, "g", "flat-leaf parsley", "roughly chopped", "natka pietruszki", "grubo posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Brown the chicken", "Pat the chicken dry and season it with salt and pepper. Heat the oil in a wide casserole over a medium-high heat and fry the thighs skin-side down for 6–7 minutes, until golden; if they do not fit in one layer, do this in two batches. Turn, fry for another 3 minutes and lift onto a plate. Leave about 2 tbsp of fat in the pan and pour off the rest."],
+   "pl": ["Obsmaż kurczaka", "Osusz kurczaka i dopraw go solą i pieprzem. W szerokim garnku rozgrzej olej na średnio dużym ogniu i smaż udka skórą do dołu 6–7 minut, aż się zrumienią; jeśli nie mieszczą się w jednej warstwie, smaż je w dwóch partiach. Odwróć je, smaż jeszcze 3 minuty i odłóż na talerz. W garnku zostaw około 2 łyżek tłuszczu, resztę zlej."]},
+  {"timer": 12,
+   "en": ["Soften the onions", "Lower the heat, add the onions and a pinch of salt and cook for 10–12 minutes, scraping up the browned bits, until completely soft and lightly golden. Add the garlic for the last minute."],
+   "pl": ["Zeszklij cebulę", "Zmniejsz ogień, wrzuć cebulę ze szczyptą soli i smaż 10–12 minut, zeskrobując z dna to, co przywarło. Cebula ma być zupełnie miękka i lekko złota. Na ostatnią minutę dodaj czosnek."]},
+  {"timer": null,
+   "en": ["Add the paprika", "Take the pan off the heat and stir in both kinds of paprika. After a few seconds, when the fat has turned red, add the green pepper, the tomato and the stock. Stir well and return the pan to the heat."],
+   "pl": ["Dodaj paprykę", "Zdejmij garnek z ognia i wmieszaj obie mielone papryki. Po kilku sekundach, gdy tłuszcz się zabarwi, dodaj pokrojoną zieloną paprykę i pomidora, wlej bulion, wymieszaj i postaw garnek z powrotem na ogniu."]},
+  {"timer": 30,
+   "en": ["Braise the chicken", "Return the thighs to the pan, skin-side up, with any juices. Cover and simmer over a low heat for 30 minutes, until the meat comes away from the bone easily and is at least 74°C inside."],
+   "pl": ["Uduś kurczaka", "Włóż udka z powrotem do garnka, skórą do góry, razem z sokiem z talerza. Duś pod przykryciem na małym ogniu przez 30 minut, aż mięso zacznie łatwo odchodzić od kości i będzie miało w środku co najmniej 74°C."]},
+  {"timer": null,
+   "en": ["Mix the nokedli batter", "Meanwhile, put the flour and 1 tsp of salt in a bowl. Add the eggs and the sparkling water and beat with a wooden spoon just until you have a thick, sticky batter that falls slowly from the spoon. Leave it to stand while the chicken cooks."],
+   "pl": ["Przygotuj ciasto na nokedli", "Tymczasem wsyp do miski mąkę i 1 łyżeczkę soli, dodaj jajka i wodę gazowaną. Wymieszaj drewnianą łyżką tylko do połączenia składników: ciasto ma być gęste, lepkie i powoli spadać z łyżki. Odstaw je, aż kurczak będzie miękki."]},
+  {"timer": 5,
+   "en": ["Stir in the sour cream", "Lift out the chicken. Whisk the sour cream with 1 tbsp of flour until smooth, then whisk in a ladleful of hot sauce. Pour this back into the pan, stirring, and simmer very gently for 5 minutes until the sauce thickens. Season to taste and return the chicken to the pan."],
+   "pl": ["Zabiel sos śmietaną", "Wyjmij kurczaka. Wymieszaj śmietanę z 1 łyżką mąki na gładko i zahartuj ją chochlą gorącego sosu. Wlej do garnka, mieszając, i podgrzewaj na bardzo małym ogniu 5 minut, aż sos zgęstnieje. Dopraw do smaku i włóż kurczaka z powrotem."]},
+  {"timer": null,
+   "en": ["Boil the nokedli and serve", "Bring a large pan of salted water to the boil. Push the batter through a spaetzle maker or a coarse grater with large holes, or scrape small pieces off a wet board with a knife. Once the dumplings float, cook them for 1–2 minutes, lift out with a slotted spoon and toss with the butter. Serve with the chicken and sauce, sprinkled with parsley."],
+   "pl": ["Ugotuj nokedli i podaj", "Zagotuj duży garnek osolonej wody. Przecieraj ciasto przez tarkę do szpecli albo zwykłą tarkę o dużych oczkach, możesz też zrzucać je nożem z mokrej deski. Od wypłynięcia gotuj kluseczki 1–2 minuty, wyjmij łyżką cedzakową i wymieszaj z masłem. Podaj z kurczakiem i sosem, posypane natką."]}
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "lobio",
+ "category": "Main",
+ "country": "Georgia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 100, "rest": 720},
+ "serves": 4,
+ "kcal_est": 640,
+ "en": {
+  "title": "Lobio",
+  "subtitle": "Red bean stew with walnuts, garlic and fresh coriander",
+  "cuisine": "Georgian",
+  "tags": ["vegan", "beans", "nuts", "make ahead"],
+  "intro": "Lobio simply means beans in Georgian, and every household cooks them a little differently. In this version red beans simmer until creamy, some are mashed to thicken the pot, and a paste of walnuts, garlic and khmeli suneli goes in at the end with a little vinegar. It is filling, garlicky and slightly sharp, and it comes to the table with maize flatbreads.",
+  "chef_tip": "Khmeli suneli is sold online and in Georgian shops. Without it, mix 1 teaspoon each of ground coriander and dried marjoram with half a teaspoon of ground fenugreek.",
+  "make_ahead": "It tastes even better the next day. It keeps for 3 days in the fridge; loosen it with water when reheating and add fresh coriander.",
+  "pairing": "A glass of Saperavi, or tarragon lemonade.",
+  "inspired_by": "Georgian home cooking"
+ },
+ "pl": {
+  "title": "Lobio",
+  "subtitle": "Gęsta potrawka z czerwonej fasoli z orzechami włoskimi, czosnkiem i kolendrą",
+  "cuisine": "gruzińska",
+  "tags": ["wegańskie", "strączki", "orzechy", "do zrobienia wcześniej"],
+  "intro": "Lobio to po gruzińsku po prostu fasola, a w każdym domu przyrządza się ją trochę inaczej. Tutaj czerwona fasola ma być miękka i kremowa, część się rozgniata, żeby całość zgęstniała, a na koniec dodaje się pastę z orzechów włoskich, czosnku i chmeli-suneli oraz odrobinę octu. Danie jest sycące, czosnkowe i lekko kwaśne. Podaje się je z kukurydzianymi plackami.",
+  "chef_tip": "Chmeli-suneli kupisz w internecie i w gruzińskich sklepach. Jeśli go nie masz, wymieszaj po 1 łyżeczce mielonej kolendry i suszonego majeranku z połową łyżeczki mielonej kozieradki.",
+  "make_ahead": "Następnego dnia jest jeszcze lepsze. W lodówce postoi 3 dni; przy odgrzewaniu dolej trochę wody i dodaj świeżą kolendrę.",
+  "pairing": "Kieliszek saperavi albo lemoniada estragonowa.",
+  "inspired_by": "gruzińska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the beans", "pl": "Fasola", "items": [
+   [300, "g", "red kidney beans", "dried", "czerwona fasola", "sucha"],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [2, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [2, "", "onions", "finely chopped", "cebule", "drobno posiekane"],
+   [1, "tsp", "ground coriander", "", "mielona kolendra", ""],
+   [2, "tbsp", "red wine vinegar", "", "ocet winny czerwony", ""],
+   [1, "tsp", "fine sea salt", "plus more to taste", "drobna sól morska", "i więcej do smaku"],
+   [null, "", "ground black pepper", "to taste", "mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "For the walnut paste", "pl": "Pasta orzechowa", "items": [
+   [80, "g", "walnuts", "", "orzechy włoskie", ""],
+   [3, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [2, "tsp", "khmeli suneli", "", "chmeli-suneli", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [30, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [4, "", "mchadi cornbread", "about 60 g each; or another cornbread", "placki kukurydziane mczadi", "po około 60 g; lub inne pieczywo kukurydziane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the beans", "Put the beans in a large bowl, cover generously with cold water and leave overnight, about 12 hours. Drain and rinse."],
+   "pl": ["Namocz fasolę", "Fasolę wsyp do dużej miski, zalej sporą ilością zimnej wody i zostaw na noc, na około 12 godzin. Odcedź i opłucz."]},
+  {"timer": 75,
+   "en": ["Cook the beans", "Put the beans in a pot with the bay leaf and enough fresh water to cover them by 4 cm. Boil hard for 10 minutes, which makes kidney beans safe to eat, then simmer for 50–65 minutes, until completely soft. Drain, keeping 400 ml of the cooking water, and remove the bay leaf."],
+   "pl": ["Ugotuj fasolę", "Przełóż fasolę do garnka, dodaj liść laurowy i zalej świeżą wodą, tak żeby sięgała 4 cm ponad fasolę. Gotuj 10 minut na dużym ogniu – to konieczne, bo niedogotowana czerwona fasola jest szkodliwa – a potem 50–65 minut na małym, aż będzie zupełnie miękka. Odcedź, zostaw 400 ml wywaru, a liść laurowy wyrzuć."]},
+  {"timer": null,
+   "en": ["Make the walnut paste", "Pound the walnuts, garlic and khmeli suneli in a mortar, or blend them in short bursts, to a coarse paste. Stir in 3 tablespoons of the hot bean water."],
+   "pl": ["Zrób pastę orzechową", "Orzechy, czosnek i chmeli-suneli utłucz w moździerzu albo zmiksuj pulsacyjnie na grubą pastę. Rozprowadź ją 3 łyżkami gorącego wywaru z fasoli."]},
+  {"timer": 10,
+   "en": ["Fry the onions", "Heat the sunflower oil in a heavy pan over medium heat and fry the onions for about 10 minutes, until soft and golden. Stir in the ground coriander for the last minute."],
+   "pl": ["Podsmaż cebulę", "W garnku z grubym dnem rozgrzej olej słonecznikowy i smaż cebulę na średnim ogniu około 10 minut, aż zmięknie i się zezłoci. Na ostatnią minutę wsyp mieloną kolendrę."]},
+  {"timer": 15,
+   "en": ["Simmer together", "Add the beans, salt and about 300 ml of the bean water to the onions. Mash roughly a third of the beans against the side of the pan, then simmer for 10 minutes. Stir in the walnut paste and cook gently for another 5 minutes, adding more bean water if the stew gets too thick."],
+   "pl": ["Połącz składniki", "Do cebuli dodaj fasolę, sól i około 300 ml wywaru. Mniej więcej jedną trzecią fasoli rozgnieć o ściankę garnka i gotuj wszystko 10 minut. Dodaj pastę orzechową i trzymaj na małym ogniu jeszcze 5 minut; gdy lobio zrobi się za gęste, dolej wywaru."]},
+  {"timer": null,
+   "en": ["Season and serve", "Stir in the vinegar and most of the fresh coriander, then season with pepper and more salt. Ladle into bowls, scatter with the remaining coriander and serve hot with the mchadi."],
+   "pl": ["Dopraw i podaj", "Dodaj ocet i większość świeżej kolendry, dopraw pieprzem i solą. Nałóż do misek, posyp resztą kolendry i podaj gorące, z plackami mczadi."]}
+ ]
+}

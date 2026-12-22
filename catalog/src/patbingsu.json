@@ -1,0 +1,70 @@
+{
+ "slug": "patbingsu",
+ "category": "Dessert",
+ "country": "South Korea",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 80, "rest": 480},
+ "serves": 4,
+ "kcal_est": 440,
+ "en": {
+  "title": "Patbingsu",
+  "subtitle": "Shaved milk ice with sweet adzuki beans, rice cakes and condensed milk",
+  "cuisine": "Korean",
+  "tags": ["frozen", "summer", "beans", "sharing"],
+  "intro": "Pat means adzuki beans and bingsu means shaved ice, and in a Korean summer the two are eaten from one big bowl with several spoons. The ice is made with milk, so it falls apart like fresh snow. On top go soft sweet beans, chewy rice cakes and roasted soya flour, which tastes of nuts.",
+  "chef_tip": "Dried adzuki, soya flour and rice cakes are sold in Asian shops, which also stock tinned sweetened adzuki: use 350 g and skip the cooking. Do not replace them with tinned kidney beans.",
+  "make_ahead": "The beans keep for 4 days in the fridge and the milk ice for a month in the freezer. Boil the rice cakes at the last moment, because they harden when chilled.",
+  "pairing": "Iced roasted barley tea or a small, strong coffee.",
+  "inspired_by": "Korean dessert cafés"
+ },
+ "pl": {
+  "title": "Patbingsu",
+  "subtitle": "Koreański deser z kruszonego mlecznego lodu, słodkiej fasoli adzuki i klusek ryżowych",
+  "cuisine": "koreańska",
+  "tags": ["mrożone", "lato", "strączki", "do dzielenia się"],
+  "intro": "Pat to fasola adzuki, a bingsu to kruszony lód. Latem Koreańczycy jedzą jedno z drugim z dużej miski, każdy swoją łyżką. Lód robi się na mleku, dlatego jest miękki i sypki jak świeży śnieg. Na wierzch idą miękka słodka fasola, sprężyste kluski ryżowe i prażona mąka sojowa, która smakuje orzechami.",
+  "chef_tip": "Fasolę adzuki, kluski tteok i prażoną mąkę sojową kupisz w sklepie azjatyckim. Jest tam też słodzona fasola adzuki w puszce: weź 350 g i pomiń gotowanie. Zwykła czerwona fasola z puszki się tu nie nadaje.",
+  "make_ahead": "Fasola wytrzyma 4 dni w lodówce, a mleczny lód miesiąc w zamrażarce. Kluski ryżowe ugotuj w ostatniej chwili, bo schłodzone twardnieją.",
+  "pairing": "Mrożona herbata z prażonego jęczmienia albo mała, mocna kawa.",
+  "inspired_by": "koreańskie kawiarnie z deserami"
+ },
+ "ingredients": [
+  {"en": "For the milk ice", "pl": "Mleczny lód", "items": [
+   [500, "ml", "full-fat milk", "", "mleko 3,2%", ""],
+   [100, "ml", "evaporated milk", "", "mleko skondensowane niesłodzone", ""],
+   [2, "tbsp", "caster sugar", "", "cukier drobny do wypieków", ""]
+  ]},
+  {"en": "For the beans", "pl": "Słodka fasola", "items": [
+   [120, "g", "dried adzuki beans", "", "sucha fasola adzuki", ""],
+   [700, "ml", "water", "plus more for the first boil and the rice cakes", "woda", "i dodatkowa do obgotowania fasoli i tteok"],
+   [60, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "pinch", "fine sea salt", "", "sól", ""]
+  ]},
+  {"en": "For the topping", "pl": "Dodatki", "items": [
+   [100, "g", "tteok", "Korean rice cakes", "tteok", "koreańskie kluski ryżowe"],
+   [20, "g", "roasted soya beans", "ground to flour (kinako; konggaru in Korean)", "prażona mąka sojowa (kinako)", "po koreańsku konggaru"],
+   [60, "ml", "sweetened condensed milk", "", "słodzone mleko skondensowane", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 480,
+   "en": ["Freeze the milk", "Whisk the milk, evaporated milk and 2 tbsp sugar until the sugar dissolves. Divide between 2 large zip-lock freezer bags, press out the air and freeze flat for at least 8 hours. The sheets should be no thicker than 1.5 cm."],
+   "pl": ["Zamroź mleko", "Wymieszaj mleko z niesłodzonym mlekiem skondensowanym i 2 łyżkami cukru, aż cukier się rozpuści. Wlej do 2 dużych woreczków strunowych, wyciśnij powietrze i mroź na płasko co najmniej 8 godzin. Tafle nie powinny być grubsze niż 1,5 cm."]},
+  {"timer": 5,
+   "en": ["Boil the beans once", "Rinse the adzuki beans, cover with fresh water, bring to the boil and cook for 5 minutes. Drain. This first water carries away the bitterness."],
+   "pl": ["Obgotuj fasolę", "Opłucz fasolę, zalej świeżą wodą, zagotuj i gotuj 5 minut. Odcedź i wylej wodę, bo to z nią schodzi goryczka."]},
+  {"timer": 60,
+   "en": ["Cook until soft", "Pour 700 ml water over the beans and simmer, partly covered, for about 60 minutes, until they crush easily between two fingers. Top up with hot water if they are no longer covered."],
+   "pl": ["Ugotuj fasolę do miękkości", "Zalej fasolę 700 ml wody i gotuj na małym ogniu, pod uchyloną pokrywką, około 60 minut, aż da się ją łatwo rozgnieść w palcach. Jeśli woda przestanie ją przykrywać, dolej gorącej."]},
+  {"timer": 12,
+   "en": ["Sweeten the beans", "Add 60 g sugar and the salt and cook uncovered for 10–12 minutes, stirring, until the liquid is thick and syrupy. Crush some of the beans with a spoon. Leave to cool and then chill."],
+   "pl": ["Posłódź fasolę", "Dodaj 60 g cukru i sól i gotuj bez przykrycia 10–12 minut, mieszając, aż płyn zgęstnieje jak syrop. Część fasoli rozgnieć łyżką. Ostudź i wstaw do lodówki."]},
+  {"timer": 3,
+   "en": ["Boil the rice cakes", "Just before serving, cut the tteok into 1 cm pieces and cook in boiling water for 2–3 minutes, until soft. Drain, rinse with cold water and toss in half the soya flour so that they do not stick together."],
+   "pl": ["Ugotuj tteok", "Tuż przed podaniem pokrój tteok na kawałki wielkości 1 cm i gotuj we wrzątku 2–3 minuty, aż zmiękną. Odcedź, przelej zimną wodą i obtocz w połowie mąki sojowej, żeby się nie posklejały."]},
+  {"timer": null,
+   "en": ["Crush the ice and serve", "Leave the frozen bags on the worktop for 2 minutes, then beat them with a rolling pin until the ice is like snow. Pile it into 1 large or 4 small chilled bowls, top with the beans and rice cakes, dust with the remaining soya flour and pour over the condensed milk. Eat at once."],
+   "pl": ["Pokrusz lód i podaj", "Zostaw woreczki na blacie na 2 minuty, a potem tłucz je wałkiem, aż lód będzie drobny jak śnieg. Przesyp go do 1 dużej albo 4 małych schłodzonych misek, na wierzch nałóż fasolę i tteok, oprósz resztą mąki sojowej i polej słodzonym mlekiem skondensowanym. Jedz od razu."]}
+ ]
+}

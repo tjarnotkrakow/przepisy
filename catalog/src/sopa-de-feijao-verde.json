@@ -1,0 +1,68 @@
+{
+ "slug": "sopa-de-feijao-verde",
+ "category": "Soup",
+ "country": "Mozambique",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 40, "rest": 0},
+ "serves": 4,
+ "kcal_est": 220,
+ "en": {
+  "title": "Sopa de Feijão Verde",
+  "subtitle": "Smooth potato and tomato soup with fine slivers of green beans and coriander",
+  "cuisine": "Mozambican",
+  "tags": ["vegetables", "vegan", "weeknight", "summer"],
+  "intro": "This soup came to Mozambique with Portuguese home cooking and stayed on the family table. Potatoes, tomatoes and onion are boiled and blended into a pale orange base, then thinly sliced green beans are cooked in it, so every spoonful is smooth and a little crunchy at once. It is light enough to come before a main course.",
+  "chef_tip": "Slice the beans on a sharp slant, as thin as you can. Cut like this they cook in under 10 minutes and stay on the spoon; whole pieces make it a different soup. Use ripe tomatoes in summer and tinned ones in winter.",
+  "make_ahead": "The blended base keeps for 3 days in the fridge or 3 months in the freezer. Reheat it, thin with a little water and cook the beans in it fresh.",
+  "pairing": "Crusty bread and a glass of water with lemon.",
+  "inspired_by": "everyday family cooking in Maputo"
+ },
+ "pl": {
+  "title": "Sopa de feijão verde",
+  "subtitle": "Zupa z fasolki szparagowej na gładkiej bazie z ziemniaków i pomidorów, z kolendrą",
+  "cuisine": "mozambicka",
+  "tags": ["warzywa", "wegańskie", "na co dzień", "lato"],
+  "intro": "Inny pomysł na fasolkę szparagową niż masło i bułka tarta. Ziemniaki, pomidory i cebulę gotuje się i miksuje na jasnopomarańczową zupę, a dopiero potem wrzuca do niej fasolkę pokrojoną w cieniutkie paseczki. Do Mozambiku przepis trafił z portugalskich domów i do dziś gotuje się tak na co dzień.",
+  "chef_tip": "Krój fasolkę mocno na ukos i jak najcieniej. Takie paseczki miękną w niecałe 10 minut i dobrze trzymają się łyżki. Latem weź dojrzałe pomidory malinowe, zimą lepsze będą te z puszki.",
+  "make_ahead": "Zmiksowana baza postoi w lodówce 3 dni, a w zamrażarce 3 miesiące. Po podgrzaniu rozrzedź ją odrobiną wody i dopiero wtedy ugotuj w niej fasolkę.",
+  "pairing": "Chleb z chrupiącą skórką i woda z cytryną.",
+  "inspired_by": "codzienna kuchnia domowa w Maputo"
+ },
+ "ingredients": [
+  {"en": "For the base", "pl": "Baza", "items": [
+   [3, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "onion", "chopped", "cebula", "posiekana"],
+   [3, "", "garlic cloves", "sliced", "ząbki czosnku", "pokrojone w plasterki"],
+   [350, "g", "floury potatoes", "peeled and diced", "ziemniaki mączyste", "obrane i pokrojone w kostkę"],
+   [300, "g", "tomatoes", "ripe, peeled and chopped", "pomidory", "dojrzałe, obrane ze skórki i pokrojone"],
+   [1000, "ml", "water", "", "woda", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [300, "g", "green beans", "trimmed", "fasolka szparagowa", "zielona, bez końcówek"],
+   [15, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Soften the onion", "Warm 2 tablespoons of the olive oil in a pot over medium-low heat. Cook the onion for 7 minutes, until soft and see-through, then add the garlic for 1 minute. Nothing should brown, or the soup will lose its fresh colour."],
+   "pl": ["Zeszklij cebulę", "Rozgrzej w garnku 2 łyżki oliwy na niedużym ogniu. Smaż cebulę 7 minut, aż zmięknie i się zeszkli, potem dodaj czosnek na 1 minutę. Pilnuj, żeby nic się nie zrumieniło, bo zupa straci ładny kolor."]},
+  {"timer": 20,
+   "en": ["Boil the vegetables", "Add the potatoes, tomatoes, water and salt. Bring to the boil, cover and simmer for 18–20 minutes, until the potatoes fall apart when you press them with a spoon."],
+   "pl": ["Ugotuj warzywa", "Dodaj ziemniaki, pomidory, wodę i sól. Zagotuj, przykryj i gotuj na małym ogniu 18–20 minut, aż ziemniaki będą się rozpadać pod naciskiem łyżki."]},
+  {"timer": null,
+   "en": ["Slice the beans", "While the pot simmers, cut the beans on a steep slant into slivers 2–3 mm thick. Stack several beans together and use a long, sharp knife; the work goes quickly."],
+   "pl": ["Pokrój fasolkę", "Tymczasem pokrój fasolkę mocno na ukos w paseczki grubości 2–3 mm. Układaj po kilka strąków obok siebie i krój długim, ostrym nożem, wtedy idzie to szybko."]},
+  {"timer": null,
+   "en": ["Blend the base", "Take the pot off the heat and blend the soup until completely smooth. It should be a little thicker than single cream; add a splash of water if it is too heavy."],
+   "pl": ["Zmiksuj bazę", "Zdejmij garnek z ognia i zmiksuj zupę zupełnie na gładko. Powinna być odrobinę gęstsza niż płynna śmietanka. Jeśli wyszła zbyt gęsta, dolej trochę wody."]},
+  {"timer": 10,
+   "en": ["Cook the beans", "Bring the soup back to a simmer, add the beans and cook uncovered for 8–10 minutes. Stir from time to time, because the potato settles on the bottom. The beans should be tender but still green."],
+   "pl": ["Dogotuj fasolkę", "Zagotuj zupę ponownie, wrzuć fasolkę i gotuj bez przykrycia na małym ogniu 8–10 minut. Od czasu do czasu zamieszaj, bo ziemniaki osiadają na dnie i mogą się przypalić. Fasolka ma być miękka, ale nadal zielona."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Stir in the coriander and the last tablespoon of olive oil, and season with pepper. Ladle into four bowls and serve hot, while the beans are still bright."],
+   "pl": ["Dopraw i podaj", "Dodaj kolendrę, ostatnią łyżkę oliwy i pieprz. Rozlej zupę do czterech misek i podawaj gorącą, póki fasolka jest jeszcze jaskrawozielona."]}
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "slug": "sauce-graine",
+ "category": "Soup",
+ "country": "Ivory Coast",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 125, "rest": 0},
+ "serves": 6,
+ "kcal_est": 690,
+ "en": {
+  "title": "Sauce Graine",
+  "subtitle": "Brick-red palm fruit soup with beef, smoked fish, aubergine and okra",
+  "cuisine": "Ivorian",
+  "tags": ["beef", "slow-cooked", "comfort food", "smoky"],
+  "intro": "Graine is the fruit of the oil palm, and its pulp is what makes this soup red, thick and faintly nutty. It is called a sauce because in Ivory Coast it always goes with a starch: a ball of pounded plantain foutou, or plain rice. Beef and smoked fish share the pot, which is normal in West African cooking and makes the broth salty and smoky.",
+  "chef_tip": "Look for tins labelled palm nut concentrate, palm soup base or sauce graine in African shops and online. Do not swap in palm oil: it is only the fat, without the pulp that thickens the soup.",
+  "make_ahead": "The soup is better the next day and keeps for 3 days in the fridge. Lift the set red fat off the top when it is cold if you want a lighter bowl.",
+  "pairing": "Well-chilled ginger juice, or a bottle of lager.",
+  "inspired_by": "home cooking in southern Ivory Coast"
+ },
+ "pl": {
+  "title": "Sauce Graine",
+  "subtitle": "Ceglastoczerwona zupa z owoców palmy olejowej z wołowiną, wędzoną rybą, bakłażanem i okrą",
+  "cuisine": "iworyjska",
+  "tags": ["wołowina", "długo gotowane", "comfort food", "z nutą dymu"],
+  "intro": "„Graine” to owoc palmy olejowej. Jego miąższ zagęszcza zupę, barwi ją na ceglasto i daje lekko orzechowy smak. Iworyjczycy mówią na nią sos, bo zawsze jada się ją z czymś sycącym: kulą foutou z ubitych plantanów albo ryżem. Wołowina i wędzona ryba trafiają do jednego garnka, co w Afryce Zachodniej nikogo nie dziwi, i stąd słony, dymny smak wywaru.",
+  "chef_tip": "Szukaj puszki z napisem „palm nut concentrate”, „palm soup base” albo „sauce graine”, w sklepie afrykańskim lub online. Olej palmowy jej nie zastąpi, bo to sam tłuszcz, bez miąższu, który zagęszcza zupę.",
+  "make_ahead": "Następnego dnia jest jeszcze lepsza, w lodówce postoi 3 dni. Z zimnej łatwo zdjąć zastygły czerwony tłuszcz, jeśli wolisz lżejszą.",
+  "pairing": "Mocno schłodzony sok z imbiru albo butelka jasnego piwa.",
+  "inspired_by": "kuchnia domowa południa Wybrzeża Kości Słoniowej"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [600, "g", "stewing beef", "in 3 cm cubes", "wołowina gulaszowa", "w kostce 3 cm"],
+   [1500, "ml", "water", "", "woda", ""],
+   [2, "", "onions", "halved", "cebule", "przekrojone na pół"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [300, "g", "tomatoes", "whole", "pomidory", "w całości"],
+   [2, "", "Scotch bonnet chillies", "or habanero, whole", "papryczki scotch bonnet", "albo habanero, w całości"],
+   [800, "g", "palm nut concentrate", "1 large tin", "koncentrat z owoców palmy olejowej", "1 duża puszka"],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "roztarte"],
+   [1, "", "aubergine", "about 300 g, in 3 cm chunks", "bakłażan", "ok. 300 g, w kawałkach po 3 cm"],
+   [150, "g", "okra", "stalks trimmed, left whole", "okra", "bez ogonków, w całości"],
+   [200, "g", "smoked mackerel", "skinned, boned, in large pieces", "wędzona makrela", "bez skóry i ości, w dużych kawałkach"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [360, "g", "long-grain rice", "or plantain foutou", "ryż długoziarnisty", "albo foutou z plantanów"],
+   [720, "ml", "water", "for the rice", "woda", "do ryżu"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 45,
+   "en": ["Simmer the beef", "Put the beef in a large pot with 1500 ml of water and 1½ teaspoons of the salt. Bring to the boil, skim off the foam, then add the onions, tomatoes and whole chillies. Cover and simmer over a low heat for 45 minutes. After 15 minutes lift out the vegetables and chillies with a slotted spoon."],
+   "pl": ["Ugotuj wołowinę", "Mięso włóż do dużego garnka, zalej 1500 ml wody, dodaj 1½ łyżeczki soli i zagotuj. Zbierz pianę, dorzuć cebule, pomidory i całe papryczki. Gotuj pod przykryciem na małym ogniu 45 minut. Po 15 minutach wyłów łyżką cedzakową warzywa i papryczki, a mięso zostaw."]},
+  {"timer": null,
+   "en": ["Blend the vegetables", "Slip the skins off the tomatoes. Blend the tomatoes, onions and garlic until smooth. For a hot soup put one chilli in the blender too; for a mild one, leave it out. Keep the other whole to drop back into the pot."],
+   "pl": ["Zmiksuj warzywa", "Obierz pomidory ze skórki i zmiksuj na gładko z cebulami i czosnkiem. Jeśli zupa ma być ostra, dodaj do blendera jedną papryczkę, a jeśli łagodna, pomiń ją. Druga wróci do garnka w całości."]},
+  {"timer": 45,
+   "en": ["Cook the palm fruit", "Stir the palm nut concentrate, the blended vegetables and the whole chilli into the beef. Bring to a simmer and cook uncovered for 45 minutes over a low heat, stirring from the bottom now and then. The soup is ready for the vegetables when it has thickened and red oil floats on top. Skim off as much oil as you like."],
+   "pl": ["Dodaj koncentrat z palmy", "Do mięsa dodaj koncentrat z owoców palmy i zmiksowane warzywa, wrzuć całą papryczkę. Gotuj bez przykrycia na małym ogniu 45 minut, od czasu do czasu mieszając od dna. Zupa ma zgęstnieć, a na wierzch wypłynie czerwony olej. Możesz go zebrać, ile chcesz."]},
+  {"timer": 15,
+   "en": ["Cook the rice", "Rinse the rice, bring it to the boil in 720 ml of water with the remaining ½ teaspoon of salt, then cover and cook over a low heat for 15 minutes. Leave it covered off the heat while the soup finishes."],
+   "pl": ["Ugotuj ryż", "Opłucz ryż, wsyp do 720 ml wody z pozostałą ½ łyżeczki soli i zagotuj. Przykryj, zmniejsz ogień i gotuj 15 minut. Zdejmij z ognia i nie odkrywaj, dopóki zupa nie będzie gotowa."]},
+  {"timer": 15,
+   "en": ["Add aubergine and okra", "Drop in the aubergine and okra and simmer for 15 minutes, until the aubergine is soft but still in pieces. If the soup is thicker than single cream, thin it with a little hot water."],
+   "pl": ["Wrzuć bakłażana i okrę", "Dodaj bakłażana i okrę i gotuj jeszcze 15 minut. Bakłażan ma być miękki, ale w kawałkach. Gdyby zupa zrobiła się gęstsza niż płynna śmietanka, rozrzedź ją odrobiną gorącej wody."]},
+  {"timer": 8,
+   "en": ["Finish with smoked fish", "Lay the mackerel on top and warm it through for 8 minutes without stirring, so that the pieces stay whole. Taste for salt only now, because the fish is salty. Remove the whole chilli and serve the soup with the rice in a separate bowl."],
+   "pl": ["Dołóż wędzoną rybę", "Połóż na wierzchu makrelę i podgrzewaj 8 minut bez mieszania, żeby się nie rozpadła. Dopiero teraz sprawdź sól, bo ryba jest słona. Wyjmij całą papryczkę. Ryż podaj obok, w osobnej misce."]}
+ ]
+}

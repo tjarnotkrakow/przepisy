@@ -1,0 +1,68 @@
+{
+ "slug": "ovocne-knedliky",
+ "category": "Dessert",
+ "country": "Czechia",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 20, "rest": 30},
+ "serves": 4,
+ "kcal_est": 550,
+ "en": {
+  "title": "Ovocné knedlíky",
+  "subtitle": "Czech curd cheese dumplings filled with whole strawberries, with butter, sugar and grated curd",
+  "cuisine": "Czech",
+  "tags": ["fruit", "summer", "family dinner", "comfort food"],
+  "intro": "In Czech homes these are often lunch rather than pudding: a plateful of fruit dumplings after a bowl of soup, and nobody asks for meat. Each round of soft curd dough hides a whole strawberry, which turns to hot, sour-sweet juice in the pot. Dry grated curd, sugar and plenty of melted butter go on top.",
+  "chef_tip": "Use small, firm and completely dry strawberries, because wet fruit stops the dough from sealing. For apricots or plums, make 8 larger dumplings instead of 12 and boil them for 2 minutes longer.",
+  "make_ahead": "Freeze the raw dumplings on a tray, then keep them in a bag for up to 2 months. Boil from frozen, allowing 4 minutes more. Leftovers are good sliced and fried in butter the next day.",
+  "pairing": "A glass of cold milk, white coffee or a light, slightly sweet Moravian Muscat.",
+  "inspired_by": "summer lunches in Czech homes"
+ },
+ "pl": {
+  "title": "Ovocné knedlíky",
+  "subtitle": "Czeskie knedle twarogowe z całymi truskawkami, masłem, cukrem pudrem i suchym twarogiem",
+  "cuisine": "czeska",
+  "tags": ["owoce", "lato", "rodzinny obiad", "comfort food"],
+  "intro": "U Czechów, tak jak u nas, knedle z owocami spokojnie uchodzą za obiad. Te różnią się ciastem: zamiast ziemniaków jest w nim twaróg, więc robi się je szybciej, a po ugotowaniu są miękkie i lekkie. W środku siedzi cała truskawka, na wierzchu suchy starty twaróg, cukier i sporo masła.",
+  "chef_tip": "Truskawki powinny być małe, jędrne i całkiem suche, bo na mokrych owocach ciasto się nie sklei. Z morelami albo śliwkami zrób 8 większych knedli zamiast 12 i gotuj je o 2 minuty dłużej.",
+  "make_ahead": "Surowe knedle zamroź na tacy, a potem przesyp do woreczka; wytrzymają 2 miesiące. Gotuj je bez rozmrażania, o 4 minuty dłużej. Te, które zostaną z obiadu, pokrój następnego dnia w plastry i podsmaż na maśle.",
+  "pairing": "Szklanka zimnego mleka, kawa z mlekiem albo lekki, półsłodki muszkat z Moraw.",
+  "inspired_by": "letnie obiady w czeskich domach"
+ },
+ "ingredients": [
+  {"en": "For the dumplings", "pl": "Knedle", "items": [
+   [250, "g", "twaróg", "medium-fat, finely mashed or put through a ricer", "twaróg półtłusty", "zmielony albo przeciśnięty przez praskę"],
+   [1, "", "egg", "", "jajko", ""],
+   [30, "g", "unsalted butter", "melted and cooled", "masło", "roztopione i ostudzone"],
+   [150, "g", "plain flour", "a coarse one if possible, plus a little for dusting", "mąka pszenna", "krupczatka albo typ 500, plus trochę do podsypania"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [250, "g", "strawberries", "12 small ones, about 20 g each", "truskawki", "12 małych, po ok. 20 g"]
+  ]},
+  {"en": "For boiling", "pl": "Gotowanie", "items": [
+   [3000, "ml", "water", "", "woda", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [100, "g", "twaróg", "the driest, firmest you can find; Czechs use hard curd cheese for grating", "twaróg półtłusty", "jak najsuchszy, w klinku; Czesi biorą specjalny twardy twaróg do tarcia"],
+   [60, "g", "icing sugar", "", "cukier puder", ""],
+   [80, "g", "unsalted butter", "melted", "masło", "roztopione"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the dough", "Beat the 250 g of mashed twaróg with the egg, 30 g of melted butter and a pinch of salt. Add the flour and work it in quickly with your hand, just until you have a soft, smooth dough. If it clings heavily to your fingers, add another spoonful of flour, but no more: too much makes the dumplings hard."],
+   "pl": ["Zagnieć ciasto", "Utrzyj 250 g zmielonego twarogu z jajkiem, 30 g roztopionego masła i szczyptą soli. Dodaj mąkę i szybko zagnieć ręką miękkie, gładkie ciasto. Jeśli mocno lepi się do palców, dosyp jeszcze łyżkę mąki, ale nie więcej, bo knedle będą twarde."]},
+  {"timer": 30,
+   "en": ["Rest the dough", "Wrap the dough and chill it for 30 minutes. The flour takes up the moisture from the curd and the dough becomes easier to shape. Meanwhile hull the strawberries and pat them dry."],
+   "pl": ["Schłodź ciasto", "Zawiń ciasto i włóż do lodówki na 30 minut. Mąka wchłonie wilgoć z twarogu i ciasto będzie się łatwiej formować. Tymczasem oderwij truskawkom szypułki i dokładnie osusz owoce."]},
+  {"timer": null,
+   "en": ["Wrap the strawberries", "On a lightly floured surface roll the dough into a log and cut it into 12 pieces of about 40 g. Flatten each one in your palm to a disc of about 7 cm, put a strawberry in the middle, pull the dough up around it and pinch shut. Roll between your hands into a smooth ball with no cracks."],
+   "pl": ["Zawiń truskawki", "Na blacie lekko podsypanym mąką utocz z ciasta wałek i pokrój go na 12 kawałków po około 40 g. Każdy rozpłaszcz na dłoni w krążek o średnicy około 7 cm, połóż na środku truskawkę, naciągnij na nią ciasto i zlep. Uformuj w dłoniach gładką kulkę bez pęknięć."]},
+  {"timer": 8,
+   "en": ["Boil the dumplings", "Bring the 3000 ml of water to the boil with 2 teaspoons of salt. Lower in 6 dumplings, nudge them so they do not stick to the bottom, and simmer for 8 minutes, turning them once they float. Lift out with a slotted spoon and cook the other 6 in the same way."],
+   "pl": ["Ugotuj knedle", "Zagotuj 3000 ml wody z 2 łyżeczkami soli. Włóż 6 knedli i porusz nimi delikatnie łyżką, żeby nie przywarły do dna. Gotuj 8 minut na małym ogniu, a gdy wypłyną, przewróć je na drugą stronę. Wyjmij łyżką cedzakową i tak samo ugotuj pozostałe 6."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Tear each dumpling open a little with two forks as soon as it is out of the water; the steam escapes and the dough stays light. Serve 3 per person, scattered with the remaining 100 g of twaróg, finely grated or crumbled, and the icing sugar. Pour the 80 g of hot melted butter over the top."],
+   "pl": ["Polej masłem i podaj", "Każdy knedel zaraz po wyjęciu z wody lekko rozerwij dwoma widelcami. Para ucieknie, a ciasto zostanie puszyste. Podawaj po 3 na osobę, posypane drobno startym albo pokruszonym twarogiem (100 g) i cukrem pudrem. Na koniec polej je gorącym masłem (80 g)."]}
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "slug": "papa-a-la-huancaina",
+ "category": "Starter",
+ "country": "Peru",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 35, "rest": 20},
+ "serves": 4,
+ "kcal_est": 430,
+ "en": {
+  "title": "Papa a la Huancaína",
+  "subtitle": "Cold potatoes under a spicy yellow cheese sauce with egg and olives",
+  "cuisine": "Peruvian",
+  "tags": ["potatoes", "cheese", "sauce", "party"],
+  "intro": "Potatoes, a yellow sauce, half an egg and a couple of olives: in Peru this starter turns up at birthday parties, on Sunday tables and in lunch bars alike. The sauce is made in a blender from fresh cheese, milk, bread and ají amarillo. It is salty, slightly hot and thick enough to coat the potatoes completely.",
+  "chef_tip": "If you have no ají amarillo paste, fry 1 yellow pepper with 1–2 yellow or orange chillies and blend them into the sauce. A pinch of turmeric will bring the colour closer.",
+  "make_ahead": "The sauce keeps for 3 days in the fridge. It thickens when cold, so stir in a spoonful or two of milk before serving.",
+  "pairing": "Cold lager or a pisco sour; without alcohol, lemonade with lime.",
+  "inspired_by": "Peruvian home cooking"
+ },
+ "pl": {
+  "title": "Papa a la huancaína",
+  "subtitle": "Ziemniaki na zimno w pikantnym żółtym sosie serowym z jajkiem i oliwkami",
+  "cuisine": "peruwiańska",
+  "tags": ["ziemniaki", "ser", "z sosem", "na imprezę"],
+  "intro": "Ziemniaki, żółty sos, pół jajka i dwie oliwki: w Peru tę przystawkę podaje się na urodzinach, do niedzielnego obiadu i w zwykłych barach. Sos robi się w blenderze ze świeżego sera, mleka, chleba i ají amarillo. Jest słony, lekko ostry i tak gęsty, że zupełnie przykrywa ziemniaki.",
+  "chef_tip": "Jeśli nie masz pasty ají amarillo, podsmaż 1 żółtą paprykę z 1–2 żółtymi lub pomarańczowymi papryczkami chili i zmiksuj je z sosem. Szczypta kurkumy poprawi kolor.",
+  "make_ahead": "Sos postoi w lodówce 3 dni. Na zimno gęstnieje, więc przed podaniem wmieszaj łyżkę lub dwie mleka.",
+  "pairing": "Zimny lager albo pisco sour, a bez alkoholu – lemoniada z limonką.",
+  "inspired_by": "peruwiańska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the potatoes", "pl": "Ziemniaki", "items": [
+   [600, "g", "waxy potatoes", "similar in size, unpeeled", "ziemniaki sałatkowe", "podobnej wielkości, w skórkach"],
+   [null, "", "fine sea salt", "for the water and to taste", "drobna sól morska", "do wody i do smaku"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [2, "", "slices of white bread", "crusts removed", "kromki białego chleba", "bez skórki"],
+   [150, "ml", "evaporated milk", "", "mleko skondensowane niesłodzone", ""],
+   [2, "tbsp", "vegetable oil", "", "olej roślinny", ""],
+   [1, "", "red onion", "roughly chopped", "czerwona cebula", "grubo posiekana"],
+   [2, "", "garlic cloves", "sliced", "ząbki czosnku", "pokrojone w plasterki"],
+   [4, "tbsp", "ají amarillo paste", "", "pasta ají amarillo", ""],
+   [100, "g", "feta", "", "feta", ""],
+   [100, "g", "fresh white cheese", "such as queso fresco or curd cheese", "twaróg półtłusty", "lub queso fresco"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "", "large eggs", "", "duże jajka", ""],
+   [4, "", "lettuce leaves", "", "liście sałaty", ""],
+   [8, "", "black olives", "", "czarne oliwki", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Boil the potatoes", "Cover the potatoes with cold water, salt generously and bring to the boil. Simmer for 20–25 minutes, until a knife slides in easily. Drain and leave for about 20 minutes, until cool enough to peel."],
+   "pl": ["Ugotuj ziemniaki", "Zalej ziemniaki zimną wodą, mocno posól i zagotuj. Gotuj na małym ogniu 20–25 minut, aż nóż będzie wchodził bez oporu. Odcedź i zostaw na około 20 minut, żeby ostygły na tyle, by dało się je obrać."]},
+  {"timer": 9,
+   "en": ["Boil the eggs", "Lower the eggs into boiling water and cook for 9 minutes. Cool in cold water, peel and cut in half."],
+   "pl": ["Ugotuj jajka", "Włóż jajka do wrzątku i gotuj 9 minut. Ostudź w zimnej wodzie, obierz i przekrój na połówki."]},
+  {"timer": 8,
+   "en": ["Fry the onion", "Tear the bread into a bowl, pour over the evaporated milk and leave to soften. Heat 1 tbsp of the vegetable oil in a frying pan over a medium heat and cook the onion for 5 minutes. Add the garlic and ají amarillo paste and fry for 2–3 minutes more. Cool slightly."],
+   "pl": ["Podsmaż cebulę", "Chleb porwij do miski, zalej mlekiem skondensowanym i zostaw, żeby zmiękł. Na patelni rozgrzej na średnim ogniu 1 łyżkę oleju i smaż cebulę 5 minut. Dodaj czosnek oraz pastę ají amarillo i smaż jeszcze 2–3 minuty. Lekko przestudź."]},
+  {"timer": null,
+   "en": ["Blend the sauce", "Put the onion, the bread with its milk, both cheeses and the remaining tablespoon of oil in a blender. Blend for 1–2 minutes, until completely smooth. The sauce should coat a spoon thickly; thin it with 1–2 tbsp water if you need to. Taste before salting, because feta is salty."],
+   "pl": ["Zmiksuj sos", "Do blendera włóż cebulę, chleb razem z mlekiem, fetę, twaróg i pozostałą łyżkę oleju. Miksuj 1–2 minuty na zupełnie gładko. Sos ma grubo oblepiać łyżkę; gdyby był za gęsty, dolej 1–2 łyżki wody. Zanim posolisz, spróbuj, bo feta jest słona."]},
+  {"timer": null,
+   "en": ["Serve", "Peel the potatoes and slice them 1 cm thick. Line four plates with the lettuce, arrange the potatoes on top and cover them with the sauce. Add half an egg and 2 olives to each. Serve cold or at room temperature."],
+   "pl": ["Podaj", "Obierz ziemniaki i pokrój w plastry grubości 1 cm. Na czterech talerzach połóż sałatę, na niej ziemniaki i przykryj je sosem. Na każdej porcji ułóż pół jajka i 2 oliwki. Podawaj na zimno albo w temperaturze pokojowej."]}
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "chicken-tikka",
+ "category": "Starter",
+ "country": "India",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 15, "rest": 240},
+ "serves": 4,
+ "kcal_est": 300,
+ "en": {
+  "title": "Chicken Tikka",
+  "subtitle": "Skewered chicken in a yoghurt and Kashmiri chilli marinade, charred at the edges",
+  "cuisine": "Indian",
+  "tags": ["chicken", "grill", "skewers", "spicy"],
+  "intro": "Chicken tikka is made in a tandoor, a clay oven hot enough to char the meat before it has time to dry out. At home a very hot oven or a charcoal grill does the job. The rest is down to the marinade: thick yoghurt, ginger, garlic and Kashmiri chilli, which gives plenty of colour and only moderate heat.",
+  "chef_tip": "If your yoghurt is runny, drain it in a sieve lined with kitchen paper for 30 minutes. A thin marinade slides off the meat and the chicken stews instead of charring. In place of Kashmiri chilli use 2 tsp sweet paprika and 1 tsp hot chilli powder.",
+  "make_ahead": "The chicken can sit in its marinade in the fridge for up to 24 hours. Cook it just before serving.",
+  "pairing": "Mint chutney or raita on the side, with a cold lager or salted lassi.",
+  "inspired_by": "tandoor cooking of Punjab"
+ },
+ "pl": {
+  "title": "Kurczak tikka",
+  "subtitle": "Szaszłyki z kurczaka marynowanego w jogurcie i chili kaszmirskim, mocno przypieczone",
+  "cuisine": "indyjska",
+  "tags": ["kurczak", "z grilla", "szaszłyki", "ostre"],
+  "intro": "W Indiach kurczaka tikka piecze się w tandoorze, glinianym piecu tak gorącym, że mięso przypala się na brzegach, zanim zdąży wyschnąć. W domu wystarczy mocno rozgrzany piekarnik albo grill węglowy. Reszta to marynata: gęsty jogurt, imbir, czosnek i chili kaszmirskie, które barwi na czerwono, a pali tylko umiarkowanie.",
+  "chef_tip": "Rzadki jogurt odsącz przez 30 minut na sitku wyłożonym papierowym ręcznikiem. Wodnista marynata spływa z mięsa i kurczak się dusi, zamiast przypiekać. Chili kaszmirskie możesz zastąpić 2 łyżeczkami słodkiej papryki i 1 łyżeczką ostrego chili.",
+  "make_ahead": "Kurczak może leżeć w marynacie w lodówce do 24 godzin. Upiecz go tuż przed podaniem.",
+  "pairing": "Podaj z chutneyem miętowym albo raitą, a do picia – zimny lager lub słone lassi.",
+  "inspired_by": "kuchnia tandoorowa z Pendżabu"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak w marynacie", "items": [
+   [600, "g", "boneless chicken thighs", "skinless, cut into 4 cm pieces", "filety z udek kurczaka", "bez skóry, pokrojone na 4-centymetrowe kawałki"],
+   [150, "g", "Greek yoghurt", "full-fat", "jogurt grecki", "pełnotłusty"],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [4, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [1, "tbsp", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [1, "tbsp", "Kashmiri chilli powder", "see the tip", "chili kaszmirskie mielone", "zob. wskazówkę"],
+   [2, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [2, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [1, "tsp", "garam masala", "", "garam masala", ""],
+   [0.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To cook and serve", "pl": "Do pieczenia i podania", "items": [
+   [1, "tbsp", "ghee", "melted, or oil", "ghee", "roztopione, albo olej"],
+   [1, "", "red onion", "small, thinly sliced", "czerwona cebula", "mała, pokrojona w cienkie piórka"],
+   [2, "tbsp", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [1, "", "lemon", "cut into wedges", "cytryna", "pokrojona w ćwiartki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the marinade", "In a large bowl whisk the yoghurt with the lemon juice, garlic, ginger, Kashmiri chilli, cumin, coriander, garam masala, turmeric and salt. The marinade should be as thick as soured cream."],
+   "pl": ["Wymieszaj marynatę", "W dużej misce wymieszaj jogurt z sokiem z cytryny, czosnkiem, imbirem, chili kaszmirskim, kuminem, mieloną kolendrą, garam masalą, kurkumą i solą. Marynata ma być gęsta jak śmietana."]},
+  {"timer": 240,
+   "en": ["Marinate the chicken", "Pat the chicken dry with kitchen paper, add it to the marinade and turn until every piece is well coated. Cover and chill for at least 4 hours, or overnight."],
+   "pl": ["Zamarynuj kurczaka", "Osusz mięso papierowym ręcznikiem, włóż do marynaty i dokładnie wymieszaj, żeby każdy kawałek był nią oblepiony. Przykryj i wstaw do lodówki na co najmniej 4 godziny, a najlepiej na całą noc."]},
+  {"timer": null,
+   "en": ["Heat the oven or grill", "Heat the oven to 240°C fan with a rack in the upper third, or light a charcoal grill and wait until the coals are covered with white ash. If you use wooden skewers, soak them in water for 30 minutes beforehand."],
+   "pl": ["Rozgrzej piekarnik lub grill", "Rozgrzej piekarnik do 240°C z termoobiegiem, z kratką w górnej części. Jeśli używasz grilla węglowego, poczekaj, aż węgle pokryją się białym popiołem. Drewniane patyczki namocz wcześniej w wodzie przez 30 minut."]},
+  {"timer": null,
+   "en": ["Thread the skewers", "Shake the excess marinade off the chicken and thread the pieces onto the skewers, leaving small gaps between them. Rest the ends of the skewers on the rim of a deep baking tray so that the meat hangs clear of the base. Brush with the melted ghee."],
+   "pl": ["Nadziej mięso", "Strząśnij z mięsa nadmiar marynaty i nadziej kawałki na szpikulce, zostawiając między nimi małe odstępy. Oprzyj końce szpikulców o brzegi głębokiej blachy, żeby mięso nie leżało na dnie. Posmaruj roztopionym ghee."]},
+  {"timer": 14,
+   "en": ["Cook the tikka", "Cook for 12–14 minutes, turning once halfway through, until the edges are charred in places and the thickest piece reaches 74°C inside. On a charcoal grill turn the skewers more often."],
+   "pl": ["Upiecz szaszłyki", "Piecz 12–14 minut, w połowie czasu raz obróć. Kurczak jest gotowy, gdy brzegi miejscami się przypalą, a najgrubszy kawałek ma w środku 74°C. Na grillu węglowym obracaj szaszłyki częściej."]},
+  {"timer": null,
+   "en": ["Serve", "Move the chicken to a platter, scatter with the red onion and coriander and serve at once with the lemon wedges for squeezing."],
+   "pl": ["Podaj", "Przełóż kurczaka na półmisek, posyp czerwoną cebulą i kolendrą. Podawaj od razu, z ćwiartkami cytryny do skropienia."]}
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "slug": "niu-rou-mian",
+ "category": "Soup",
+ "country": "Taiwan",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 200, "rest": 0},
+ "serves": 4,
+ "kcal_est": 800,
+ "en": {
+  "title": "Niu Rou Mian (Beef Noodle Soup)",
+  "subtitle": "Dark red braised beef soup with wheat noodles, pak choi and pickled mustard greens",
+  "cuisine": "Taiwanese",
+  "tags": ["beef", "noodles", "slow-cooked", "spicy"],
+  "intro": "Taipei holds a festival for this soup and argues all year about who makes the best one. The red-braised version, hong shao, is linked with soldiers and their families who came from mainland China in the late 1940s, and its Sichuan-style chilli bean paste shows it. Big pieces of shin simmer for hours in a broth of soy sauce, tomato and star anise. Sour mustard greens on top keep the bowl from feeling heavy.",
+  "chef_tip": "Shin with visible seams of tendon is the right cut: after two and a half hours the tendon turns soft and thickens the broth. Lean meat only dries out. If you cannot get Chinese pickled mustard greens, use well-squeezed sauerkraut fried with a pinch of sugar.",
+  "make_ahead": "Cook the broth and beef a day or two ahead; the meat firms up in the fridge, holds its shape when reheated and tastes better. Boil the noodles and pak choi only when you are ready to eat.",
+  "pairing": "Cold light beer, or strong unsweetened black tea.",
+  "inspired_by": "Taipei beef noodle shops"
+ },
+ "pl": {
+  "title": "Niu rou mian",
+  "subtitle": "Tajwańska zupa z pręgą wołową, makaronem pszennym, pak choi i kiszoną gorczycą",
+  "cuisine": "tajwańska",
+  "tags": ["wołowina", "kluski i nudle", "długo gotowane", "ostre"],
+  "intro": "Tajpej urządza tej zupie festiwal, a przez resztę roku spiera się, kto gotuje najlepszą. Czerwoną wersję, hong shao, łączy się z żołnierzami i ich rodzinami, którzy pod koniec lat 40. przybyli z Chin kontynentalnych – stąd syczuańska pasta z bobu i chili. Duże kawałki pręgi gotują się godzinami z sosem sojowym, pomidorami i anyżem. Na wierzch idzie kiszona gorczyca, słona i kwaśna, dzięki której zupa nie jest ciężka.",
+  "chef_tip": "Weź pręgę z wyraźnymi ścięgnami. Po dwóch i pół godziny zrobią się miękkie i zagęszczą wywar, a chude mięso tylko wyschnie. Kiszoną gorczycę możesz zastąpić kiszoną kapustą, mocno odciśniętą i podsmażoną ze szczyptą cukru.",
+  "make_ahead": "Wywar z mięsem ugotuj dzień lub dwa wcześniej. Mięso nie będzie się rozpadać przy odgrzewaniu, a zupa zyska na smaku. Makaron i pak choi gotuj dopiero przed jedzeniem.",
+  "pairing": "Zimne jasne piwo albo mocna czarna herbata bez cukru.",
+  "inspired_by": "bary z zupą wołową w Tajpej"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [800, "g", "beef shin", "boneless, in 4–5 cm chunks", "pręga wołowa", "bez kości, w kawałkach 4–5 cm"],
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "", "onion", "about 150 g, thickly sliced", "cebula", "ok. 150 g, grubo pokrojona"],
+   [30, "g", "fresh ginger", "sliced", "świeży imbir", "w plasterkach"],
+   [6, "", "garlic cloves", "crushed", "ząbków czosnku", "zgniecionych"],
+   [2, "tbsp", "doubanjiang", "chilli bean paste, chopped", "doubanjiang", "ostra pasta z bobu i chili, posiekana"],
+   [300, "g", "tomatoes", "cut into wedges", "pomidory", "w cząstkach"],
+   [80, "ml", "Shaoxing wine", "or dry sherry", "wino shaoxing", "albo wytrawne sherry"],
+   [80, "ml", "light soy sauce", "", "jasny sos sojowy", ""],
+   [1, "tbsp", "dark soy sauce", "", "ciemny sos sojowy", ""],
+   [20, "g", "rock sugar", "or granulated sugar", "cukier w kryształach (rock sugar)", "albo zwykły cukier"],
+   [2200, "ml", "water", "plus more for blanching the beef and boiling the noodles", "woda", "plus więcej do obgotowania mięsa i do makaronu"],
+   [3, "", "star anise", "", "gwiazdki anyżu", ""],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [1, "tsp", "Sichuan peppercorns", "", "pieprz syczuański", ""]
+  ]},
+  {"en": "For the mustard greens", "pl": "Kiszona gorczyca", "items": [
+   [120, "g", "pickled mustard greens", "rinsed, squeezed and finely chopped", "kiszona gorczyca chińska", "przepłukana, odciśnięta, drobno posiekana"],
+   [1, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [360, "g", "wheat noodles", "dried, fairly thick", "chiński makaron pszenny", "suchy, dość gruby"],
+   [4, "", "pak choi", "small, about 80 g each, halved", "kapusty pak choi", "małe, ok. 80 g każda, przekrojone na pół"],
+   [2, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone"],
+   [15, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Blanch the beef", "Put the beef in a pot, cover with cold water and bring to the boil. Boil for 5 minutes, until grey foam has risen, then drain, rinse each piece and dry it. This gives a clean-tasting broth."],
+   "pl": ["Obgotuj mięso", "Włóż pręgę do garnka, zalej zimną wodą i zagotuj. Gotuj 5 minut, aż wypłynie szara piana, potem odcedź, opłucz każdy kawałek i osusz. Dzięki temu wywar będzie czysty."]},
+  {"timer": 10,
+   "en": ["Fry the base", "Heat 2 tablespoons of oil in a large heavy pot and brown the beef for 5 minutes. Add the onion, ginger and garlic and fry for 3 minutes. Turn the heat down, add the doubanjiang and stir for 1–2 minutes, until the oil turns red."],
+   "pl": ["Podsmaż bazę", "W dużym garnku z grubym dnem rozgrzej 2 łyżki oleju i obsmażaj mięso 5 minut. Dodaj cebulę, imbir i czosnek, smaż 3 minuty. Zmniejsz ogień, dołóż doubanjiang i mieszaj 1–2 minuty, aż olej zrobi się czerwony."]},
+  {"timer": 5,
+   "en": ["Add the liquids", "Pour in the Shaoxing wine and scrape up what has stuck to the bottom. Add the tomatoes, both soy sauces and the rock sugar and cook for 5 minutes, until the tomatoes soften. Pour in the 2200 ml of water."],
+   "pl": ["Wlej płyny", "Wlej wino shaoxing i zeskrob łyżką to, co przywarło do dna. Dodaj pomidory, oba sosy sojowe i cukier w kryształach. Gotuj 5 minut, aż pomidory zmiękną, po czym dolej 2200 ml wody."]},
+  {"timer": 150,
+   "en": ["Simmer slowly", "Put the star anise, cinnamon, bay leaves and Sichuan pepper in a tea infuser or a piece of muslin and drop it in. Bring to the boil, skim, half-cover and simmer very gently for 2½ hours, until a chopstick goes through the beef without effort."],
+   "pl": ["Gotuj powoli", "Anyż, cynamon, liście laurowe i pieprz syczuański zamknij w zaparzaczu albo zawiń w gazę i wrzuć do garnka. Zagotuj, zbierz pianę, przykryj nie do końca i gotuj 2½ godziny na małym ogniu, tak żeby tylko pyrkało. Pałeczka powinna wchodzić w mięso bez oporu."]},
+  {"timer": 4,
+   "en": ["Fry the mustard greens", "While the soup simmers, heat 1 tablespoon of oil in a small pan and fry the mustard greens with the granulated sugar for 4 minutes, until dry and fragrant. Set aside; they are good warm or cold."],
+   "pl": ["Podsmaż gorczycę", "Gdy zupa się gotuje, rozgrzej na małej patelni 1 łyżkę oleju i smaż gorczycę ze zwykłym cukrem 4 minuty, aż będzie sucha i zacznie pachnieć. Odstaw. Dobra jest i ciepła, i zimna."]},
+  {"timer": null,
+   "en": ["Strain the broth", "Lift out the beef and strain the broth through a sieve, pressing on the tomatoes. You should have about 1600 ml; boil it down or add water. Skim off some of the fat, taste for salt and return the beef to the hot broth."],
+   "pl": ["Przecedź wywar", "Wyjmij mięso, a wywar przecedź przez sito, dobrze wyciskając pomidory. Powinno go być ok. 1600 ml. Jeśli jest inaczej, odparuj go albo dolej wody. Zbierz część tłuszczu, sprawdź, czy jest dość słony, i włóż mięso z powrotem do gorącego wywaru."]},
+  {"timer": 8,
+   "en": ["Cook the noodles", "Boil the noodles in plenty of unsalted water according to the packet, usually 5–8 minutes. Drop in the pak choi for the last minute. Drain well."],
+   "pl": ["Ugotuj makaron", "Ugotuj makaron w dużej ilości nieosolonej wody według przepisu na opakowaniu, zwykle trwa to 5–8 minut. Na ostatnią minutę dorzuć pak choi. Dobrze odcedź."]},
+  {"timer": null,
+   "en": ["Assemble the bowls", "Divide the noodles and pak choi among 4 large bowls, add the beef and ladle over about 400 ml of boiling-hot broth each. Top with the mustard greens, spring onions and coriander."],
+   "pl": ["Rozlej do misek", "Rozłóż makaron i pak choi do 4 dużych misek, dodaj mięso i zalej każdą porcję ok. 400 ml wrzącego wywaru. Na wierzchu połóż gorczycę, dymkę i kolendrę."]}
+ ]
+}

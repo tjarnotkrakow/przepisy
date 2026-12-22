@@ -1,0 +1,81 @@
+{
+ "slug": "somloi-galuska",
+ "category": "Dessert",
+ "country": "Hungary",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 35, "rest": 360},
+ "serves": 10,
+ "kcal_est": 560,
+ "en": {
+  "title": "Somlói Galuska",
+  "subtitle": "Three kinds of rum-soaked sponge with vanilla custard, walnuts, chocolate sauce and cream",
+  "cuisine": "Hungarian",
+  "tags": ["chocolate", "nuts", "for guests", "make ahead"],
+  "intro": "Galuska means dumpling, and that is how this Hungarian dessert reaches the plate: scooped out of the dish with a big spoon, never cut into neat squares. Under the chocolate sauce there are three sponges (plain, cocoa and walnut), vanilla custard, rum-soaked raisins and plenty of nuts.",
+  "chef_tip": "Toast the walnuts in a dry pan for 3–4 minutes before chopping them. The flavour is much stronger and the nuts stay crunchy between the layers.",
+  "make_ahead": "This is a dessert to make the day before: after a night in the fridge the sponge is evenly moist and easy to scoop. Pour on the sauce and add the cream just before serving.",
+  "pairing": "A small glass of sweet Tokaji Aszú, or strong black coffee.",
+  "inspired_by": "Hungarian pastry shops"
+ },
+ "pl": {
+  "title": "Somlói galuska",
+  "subtitle": "Trzy biszkopty nasączone ponczem rumowym, krem waniliowy, orzechy włoskie, sos czekoladowy i bita śmietana",
+  "cuisine": "węgierska",
+  "tags": ["czekolada", "orzechy", "dla gości", "do zrobienia wcześniej"],
+  "intro": "„Galuska” to po węgiersku kluska i tak właśnie podaje się ten deser: nabiera się go z formy dużą łyżką, zamiast kroić w równe kawałki. Pod sosem czekoladowym kryją się trzy biszkopty – jasny, kakaowy i orzechowy – krem waniliowy, rodzynki z ponczu i mnóstwo orzechów.",
+  "chef_tip": "Zanim posiekasz orzechy, praż je 3–4 minuty na suchej patelni. Będą dużo bardziej aromatyczne i nie zmiękną tak szybko między warstwami.",
+  "make_ahead": "Najlepiej zrobić go dzień wcześniej: po nocy w lodówce biszkopt jest równo nasączony i łatwo go nabierać. Sos i bitą śmietanę dodaj tuż przed podaniem.",
+  "pairing": "Kieliszek słodkiego tokaju aszú albo mocna czarna kawa.",
+  "inspired_by": "węgierskie cukiernie"
+ },
+ "ingredients": [
+  {"en": "For the sponges", "pl": "Biszkopty", "items": [
+   [6, "", "eggs", "at room temperature", "jajek", "w temperaturze pokojowej"],
+   [150, "g", "caster sugar", "", "drobny cukier", ""],
+   [140, "g", "plain flour", "sifted", "mąka pszenna", "typ 450, przesiana"],
+   [20, "g", "cocoa powder", "unsweetened", "kakao", "niesłodzone"],
+   [40, "g", "ground walnuts", "", "mielone orzechy włoskie", ""]
+  ]},
+  {"en": "For the rum syrup", "pl": "Poncz rumowy", "items": [
+   [200, "ml", "water", "", "woda", ""],
+   [80, "g", "caster sugar", "", "drobny cukier", ""],
+   [50, "g", "raisins", "", "rodzynki", ""],
+   [4, "tbsp", "dark rum", "", "ciemny rum", ""]
+  ]},
+  {"en": "For the custard", "pl": "Krem waniliowy", "items": [
+   [500, "ml", "whole milk", "", "mleko pełne", ""],
+   [4, "", "egg yolks", "", "żółtka", ""],
+   [60, "g", "caster sugar", "", "drobny cukier", ""],
+   [40, "g", "cornflour", "", "skrobia kukurydziana", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt z wanilii", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [80, "g", "walnuts", "chopped", "orzechy włoskie", "posiekane"],
+   [120, "g", "dark chocolate", "about 60% cocoa, chopped", "gorzka czekolada", "ok. 60% kakao, posiekana"],
+   [350, "ml", "double cream", "cold", "śmietanka 36%", "zimna"],
+   [1, "tbsp", "dark rum", "", "ciemny rum", ""],
+   [1, "tbsp", "icing sugar", "", "cukier puder", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Bake the three sponges", "Heat the oven to 180°C fan and line two baking trays with parchment. Beat the eggs with 150 g of sugar for 8 minutes with an electric mixer until pale, thick and tripled in volume, then gently fold in the flour. Divide the batter into three bowls. Leave one plain, fold 15 g of cocoa into the second and the ground walnuts into the third. Spread each into a 20 × 25 cm rectangle and bake for 8–10 minutes, until the sponge springs back. Leave to cool."],
+   "pl": ["Upiecz trzy biszkopty", "Rozgrzej piekarnik do 180°C z termoobiegiem, a dwie blachy wyłóż papierem do pieczenia. Ubijaj jajka ze 150 g cukru mikserem przez 8 minut, aż masa będzie jasna, gęsta i potroi objętość, po czym delikatnie wmieszaj mąkę. Podziel ciasto na trzy miski: jedną część zostaw jasną, do drugiej dodaj 15 g kakao, do trzeciej mielone orzechy. Rozsmaruj trzy prostokąty 20 × 25 cm i piecz 8–10 minut, aż biszkopt będzie sprężysty. Wystudź."]},
+  {"timer": 5,
+   "en": ["Make the rum syrup", "Put the water, 80 g of sugar and the raisins in a small pan, bring to the boil and simmer for 5 minutes. Take off the heat, stir in 4 tbsp of rum and leave to cool. Drain the raisins and keep the syrup."],
+   "pl": ["Ugotuj poncz", "Do rondelka wlej wodę, dodaj 80 g cukru i rodzynki, zagotuj i gotuj 5 minut na małym ogniu. Zdejmij z ognia, wlej 4 łyżki rumu i ostudź. Odcedź rodzynki, a poncz zachowaj."]},
+  {"timer": null,
+   "en": ["Cook the custard", "Whisk the egg yolks with 60 g of sugar, the cornflour and a few spoonfuls of the milk. Heat the rest of the milk until it steams, pour it slowly over the yolks while whisking, then return everything to the pan. Stir over a medium heat until the custard thickens and bubbles for 1 minute. Add the vanilla, press cling film onto the surface and cool until just warm."],
+   "pl": ["Ugotuj krem", "Wymieszaj trzepaczką żółtka, 60 g cukru, skrobię i kilka łyżek mleka. Resztę mleka mocno podgrzej, wlej powoli do żółtek, cały czas mieszając, i przelej wszystko z powrotem do garnka. Mieszaj na średnim ogniu, aż krem zgęstnieje, i gotuj go jeszcze 1 minutę. Dodaj wanilię, przykryj folią spożywczą tak, żeby dotykała kremu, i odstaw, aż będzie letni."]},
+  {"timer": 360,
+   "en": ["Layer and chill", "Lay the walnut sponge in a dish of about 20 × 25 cm. Brush with a third of the syrup, then add a third of the custard, half the raisins and half the chopped walnuts. Repeat with the cocoa sponge and the rest of the raisins and walnuts. Finish with the plain sponge, the remaining syrup and custard, and dust with the last 5 g of cocoa. Cover and chill for at least 6 hours."],
+   "pl": ["Ułóż warstwy i schłodź", "Biszkopt orzechowy włóż do formy o wymiarach około 20 × 25 cm. Nasącz go jedną trzecią ponczu, posmaruj jedną trzecią kremu i posyp połową rodzynek oraz połową posiekanych orzechów. Tak samo zrób z biszkoptem kakaowym, zużywając resztę rodzynek i orzechów. Na wierzch połóż jasny biszkopt, nasącz go resztą ponczu, posmaruj resztą kremu i oprósz pozostałymi 5 g kakao. Przykryj i wstaw do lodówki na co najmniej 6 godzin."]},
+  {"timer": null,
+   "en": ["Make the chocolate sauce", "Heat 150 ml of the cream until it steams, pour it over the chopped chocolate and wait 2 minutes. Stir until smooth and add 1 tbsp of rum. The sauce should be warm and pourable when you serve it."],
+   "pl": ["Zrób sos czekoladowy", "Podgrzej 150 ml śmietanki, ale jej nie gotuj. Zalej nią posiekaną czekoladę, odczekaj 2 minuty, wymieszaj na gładko i dodaj 1 łyżkę rumu. Sos podawaj ciepły i lejący."]},
+  {"timer": null,
+   "en": ["Scoop and serve", "Whip the remaining 200 ml of cream with the icing sugar to soft peaks. With a large spoon, scoop 2–3 rough dumplings of the dessert onto each plate, pour over the chocolate sauce and add a generous spoonful of cream."],
+   "pl": ["Nakładaj i podawaj", "Ubij pozostałe 200 ml śmietanki z cukrem pudrem na miękką pianę. Dużą łyżką nabieraj z formy po 2–3 nieregularne „kluski” na talerzyk, polej je sosem czekoladowym i dodaj solidną porcję bitej śmietany."]}
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "daal-mash",
+ "category": "Main",
+ "country": "Pakistan",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 45, "rest": 60},
+ "serves": 4,
+ "kcal_est": 660,
+ "en": {
+  "title": "Dhaba-style daal mash",
+  "subtitle": "White lentils kept whole and dry, fried in onion and tomato masala with butter",
+  "cuisine": "Pakistani",
+  "tags": ["lentils", "budget", "weeknight", "spicy"],
+  "intro": "Forget soupy dal. At the roadside dhabas where Pakistani lorry drivers stop to eat, white urad lentils are boiled only until tender, drained and tossed in a hot pan of masala, so that every grain stays separate. They have a mild, faintly buttery taste of their own and take well to ginger, green chilli and a squeeze of lemon.",
+  "chef_tip": "Start tasting the lentils after 10 minutes of boiling. A grain should squash between your fingers but not burst; two minutes too long and you have purée.",
+  "make_ahead": "Boil and drain the lentils a day ahead and keep them in the fridge. The finished dish keeps for 3 days; reheat it in a pan with a spoonful of water.",
+  "pairing": "Strong sweet tea with milk, the standard dhaba drink.",
+  "inspired_by": "roadside dhabas in Punjab"
+ },
+ "pl": {
+  "title": "Daal mash jak z przydrożnego baru",
+  "subtitle": "Sypka biała soczewica urad z patelni, z cebulą, pomidorami, imbirem i masłem",
+  "cuisine": "pakistańska",
+  "tags": ["soczewica", "tanie", "na co dzień", "ostre"],
+  "intro": "Dal kojarzy się z zupą, a ten jest sypki jak dobra kasza. Tak podają go w dhabach, przydrożnych barach, w których jedzą pakistańscy kierowcy ciężarówek. Biały urad gotuje się krótko, odcedza i wrzuca na patelnię z cebulą, pomidorami i masłem. Sama soczewica jest łagodna, więc imbiru, zielonego chili i cytryny można nie żałować.",
+  "chef_tip": "Próbuj soczewicy już po 10 minutach gotowania. Ziarno ma się dać rozgnieść w palcach, ale nie może pękać. Dwie minuty za długo i wyjdzie puree.",
+  "make_ahead": "Soczewicę możesz ugotować i odcedzić dzień wcześniej, przechowaj ją w lodówce. Gotowe danie wytrzyma 3 dni. Odgrzej je na patelni z łyżką wody.",
+  "pairing": "Mocna słodka herbata z mlekiem, taka jak w dhabie.",
+  "inspired_by": "przydrożne bary Pendżabu"
+ },
+ "ingredients": [
+  {"en": "For the lentils", "pl": "Soczewica", "items": [
+   [250, "g", "urad dal", "skinned and split, white (daal mash)", "urad dal (łuskany)", "biały, połówki, ze sklepu indyjskiego lub online"],
+   [900, "ml", "water", "", "woda", ""],
+   [0.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the masala", "pl": "Masala", "items": [
+   [3, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "tsp", "cumin seeds", "", "kmin rzymski (kumin)", ""],
+   [1, "", "onion", "large, finely chopped, about 200 g", "cebula", "duża, drobno posiekana, ok. 200 g"],
+   [4, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [15, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [250, "g", "tomatoes", "finely chopped", "pomidory", "drobno pokrojone"],
+   [1, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [1, "tsp", "Kashmiri chilli powder", "or half sweet, half hot paprika", "chili kaszmirskie mielone", "albo pół na pół słodka i ostra papryka"],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [0.5, "tsp", "garam masala", "", "garam masala", ""],
+   [2, "", "green chillies", "sliced", "zielone papryczki chili", "w plasterkach"],
+   [15, "g", "fresh ginger", "in fine matchsticks", "świeży imbir", "w cienkich słupkach"],
+   [15, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [1, "", "lemon", "in wedges", "cytryna", "w cząstkach"],
+   [8, "", "roti", "warm, about 40 g each", "roti (chapati)", "ciepłe, po ok. 40 g"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Soak the lentils", "Rinse the urad dal until the water is almost clear, cover with cold water and leave for 1 hour. Soaked lentils cook evenly, so the outside does not fall apart before the middle is done."],
+   "pl": ["Namocz soczewicę", "Płucz urad dal, aż woda będzie prawie przejrzysta. Zalej zimną wodą i zostaw na 1 godzinę. Namoczone ziarno gotuje się równo i nie rozpada się z wierzchu, zanim zmięknie w środku."]},
+  {"timer": 13,
+   "en": ["Boil until just tender", "Drain the lentils and put them in a pan with 900 ml of water, the turmeric and 1 teaspoon of the salt. Bring to the boil, skim off the foam and simmer for 10–13 minutes, until a grain squashes between your fingers. Set aside 100 ml of the cooking water, then drain the lentils and spread them on a plate."],
+   "pl": ["Ugotuj, ale nie rozgotuj", "Odcedź soczewicę, przełóż do garnka, wlej 900 ml wody, dodaj kurkumę i 1 łyżeczkę soli. Zagotuj, zbierz pianę i gotuj na małym ogniu 10–13 minut, aż ziarno da się rozgnieść w palcach. Odlej 100 ml wody z gotowania, resztę odcedź, a soczewicę rozłóż na talerzu, żeby przestała się gotować."]},
+  {"timer": 10,
+   "en": ["Brown the onion", "Heat the oil in a wide pan over medium heat and drop in the cumin seeds. When they crackle, add the onion and fry for 8–10 minutes, stirring, until golden brown. Add the garlic and grated ginger and fry for 1 minute more."],
+   "pl": ["Zrumień cebulę", "Na szerokiej patelni rozgrzej olej na średnim ogniu i wsyp kumin. Kiedy zacznie trzaskać, dodaj cebulę i smaż 8–10 minut, mieszając, aż będzie złotobrązowa. Dorzuć czosnek ze startym imbirem i smaż jeszcze 1 minutę."]},
+  {"timer": 8,
+   "en": ["Cook the masala", "Add the tomatoes, ground coriander, chilli powder, black pepper and the remaining ½ teaspoon of salt. Fry for 7–8 minutes, pressing the tomatoes with a spoon, until the masala is dark and thick and the oil separates."],
+   "pl": ["Usmaż masalę", "Dodaj pomidory, mieloną kolendrę, chili, pieprz i pozostałe ½ łyżeczki soli. Smaż 7–8 minut, rozgniatając pomidory łyżką, aż masala będzie ciemna i gęsta, a olej się oddzieli."]},
+  {"timer": 5,
+   "en": ["Add the lentils", "Tip in the lentils and 4 tablespoons of the reserved cooking water. Turn them in the masala with a fork rather than a spoon, so they stay whole. Cover and leave over low heat for 5 minutes; add another spoonful of water if the pan looks parched."],
+   "pl": ["Dodaj soczewicę", "Wsyp soczewicę i wlej 4 łyżki odlanej wody. Połącz ją z masalą widelcem, nie łyżką, żeby ziarna zostały całe. Przykryj i trzymaj na małym ogniu 5 minut. Jeśli na patelni zrobi się całkiem sucho, dolej jeszcze łyżkę wody."]},
+  {"timer": null,
+   "en": ["Finish with butter", "Take the pan off the heat, dot with the butter and sprinkle with garam masala, green chillies, ginger matchsticks and coriander. Serve as the butter melts, with lemon wedges and warm roti."],
+   "pl": ["Wykończ masłem", "Zdejmij patelnię z ognia, rozłóż na wierzchu kawałki masła i posyp garam masalą, zielonym chili, słupkami imbiru i kolendrą. Podawaj, zanim masło całkiem się rozpuści, z cząstkami cytryny i ciepłym roti."]}
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "slug": "vanilla-creme-brulee",
+ "category": "Dessert",
+ "country": "France",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 50, "rest": 290},
+ "serves": 6,
+ "kcal_est": 510,
+ "en": {
+  "title": "Vanilla Bean Crème Brûlée",
+  "subtitle": "Baked vanilla cream under a thin sheet of burnt sugar",
+  "cuisine": "French",
+  "tags": ["custard", "caramel", "make ahead", "for guests"],
+  "intro": "Cream, yolks, sugar and a vanilla pod: with a list this short, technique decides everything. The custard bakes slowly in a water bath and comes out while the middle still trembles. The sugar is burnt at the last minute, so you get a warm, brittle top and a cold cream underneath.",
+  "chef_tip": "Without a blowtorch, use the oven grill: heat it fully, set the well-chilled ramekins as close to it as you can and watch them for 2–3 minutes. The leftover vanilla pod, rinsed and dried, will scent a jar of sugar.",
+  "make_ahead": "The baked custards keep for 2 days in the fridge, covered. Burn the sugar just before serving; it softens within the hour.",
+  "pairing": "A glass of Sauternes, or a small black coffee.",
+  "inspired_by": "French bistro cooking"
+ },
+ "pl": {
+  "title": "Crème brûlée",
+  "subtitle": "Pieczony krem waniliowy pod cienką skorupką z palonego cukru",
+  "cuisine": "francuska",
+  "tags": ["krem", "karmel", "do zrobienia wcześniej", "dla gości"],
+  "intro": "Śmietanka, żółtka, cukier i laska wanilii: przy tak krótkiej liście o wszystkim decyduje technika. Krem piecze się powoli w kąpieli wodnej i wyjmuje, gdy środek jeszcze drży. Cukier opala się na sam koniec, żeby wierzch był ciepły i kruchy, a krem pod nim zimny.",
+  "chef_tip": "Bez palnika też się uda: rozgrzej do maksimum grill w piekarniku, wstaw dobrze schłodzone kokilki jak najbliżej grzałki i pilnuj ich przez 2–3 minuty. Zużytej laski wanilii nie wyrzucaj: opłucz ją, wysusz i włóż do słoika z cukrem.",
+  "make_ahead": "Upieczone kremy postoją pod przykryciem w lodówce 2 dni. Cukier opal dopiero przed podaniem, bo w ciągu godziny skorupka mięknie.",
+  "pairing": "Kieliszek słodkiego sauternes albo mała czarna kawa.",
+  "inspired_by": "francuska kuchnia bistro"
+ },
+ "ingredients": [
+  {"en": "For the custard", "pl": "Krem", "items": [
+   [600, "ml", "double cream", "", "śmietanka 36%", ""],
+   [1, "", "vanilla pod", "split, seeds scraped out", "laska wanilii", "przecięta wzdłuż, z wyskrobanymi ziarenkami"],
+   [6, "", "egg yolks", "about 110 g in total", "żółtka", "łącznie ok. 110 g"],
+   [100, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [1500, "ml", "water", "for the water bath", "woda", "do kąpieli wodnej"]
+  ]},
+  {"en": "To finish", "pl": "Skorupka", "items": [
+   [60, "g", "caster sugar", "about 2 tsp per ramekin", "cukier drobny do wypieków", "ok. 2 łyżeczki na kokilkę"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Infuse the cream", "Put the cream in a pan with the vanilla pod and seeds and the salt. Heat until it steams but does not boil, then take off the heat, cover and leave for 20 minutes. Remove the pod."],
+   "pl": ["Zaparz wanilię", "Wlej śmietankę do garnka, dodaj laskę i ziarenka wanilii oraz sól. Podgrzej, aż zacznie parować, ale nie zagotuj. Zdejmij z ognia, przykryj i odstaw na 20 minut, a potem wyjmij laskę."]},
+  {"timer": null,
+   "en": ["Prepare the water bath", "Heat the oven to 140°C fan and boil the water. Line a deep roasting tin with a folded tea towel, so the ramekins do not slide, and stand six 150 ml ramekins on it."],
+   "pl": ["Przygotuj kąpiel wodną", "Nagrzej piekarnik do 140°C z termoobiegiem i zagotuj wodę. Głęboką blachę wyłóż złożoną ściereczką, żeby naczynia się nie ślizgały, i ustaw na niej sześć kokilek o pojemności 150 ml."]},
+  {"timer": null,
+   "en": ["Mix the custard", "Stir the yolks with the 100 g sugar until smooth; do not beat them, or you will get foam on top. Reheat the cream until it steams, pour it slowly over the yolks, stirring, and strain into a jug. The custard should go into the oven warm, so that it bakes evenly."],
+   "pl": ["Wymieszaj krem", "Rozetrzyj żółtka ze 100 g cukru na gładko, ale nie ubijaj, bo na wierzchu zrobi się piana. Jeszcze raz podgrzej śmietankę, aż zacznie parować, i powoli wlej ją do żółtek, cały czas mieszając. Przecedź do dzbanka. Krem powinien trafić do piekarnika ciepły, wtedy równo się zetnie."]},
+  {"timer": 40,
+   "en": ["Bake", "Fill the ramekins and put the tin in the oven. Pour in the boiling water to come two-thirds of the way up the ramekins. Bake for 35–40 minutes, until the edges are set and the middle, about 2 cm across, still wobbles like jelly."],
+   "pl": ["Upiecz", "Rozlej krem do kokilek i wstaw blachę do piekarnika. Wlej na nią wrzątek do dwóch trzecich wysokości naczyń. Piecz 35–40 minut, aż brzegi się zetną, a środek, na szerokość około 2 cm, będzie jeszcze drżał jak galaretka."]},
+  {"timer": 240,
+   "en": ["Chill", "Lift the ramekins out of the water and leave at room temperature for 30 minutes. Cover and chill for at least 4 hours, ideally overnight. The custard will finish setting in the fridge."],
+   "pl": ["Schłodź", "Wyjmij kokilki z wody i zostaw na 30 minut w temperaturze pokojowej. Przykryj i wstaw do lodówki na co najmniej 4 godziny, a najlepiej na całą noc. Krem dopiero tam do końca stężeje."]},
+  {"timer": 2,
+   "en": ["Burn the sugar", "Just before serving, blot any moisture from the custards and sprinkle each one evenly with about 2 tsp sugar. Melt it with a blowtorch, moving in slow circles, until amber. Wait 2 minutes for the top to harden."],
+   "pl": ["Opal cukier", "Tuż przed podaniem osusz wierzch kremów papierowym ręcznikiem i posyp każdy równo około 2 łyżeczkami cukru. Opalaj palnikiem, zataczając powolne kółka, aż cukier się stopi i nabierze bursztynowego koloru. Odczekaj 2 minuty, żeby skorupka stwardniała."]}
+ ]
+}

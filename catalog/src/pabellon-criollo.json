@@ -1,0 +1,89 @@
+{
+ "slug": "pabellon-criollo",
+ "category": "Main",
+ "country": "Venezuela",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 160, "rest": 720},
+ "serves": 6,
+ "kcal_est": 1080,
+ "en": {
+  "title": "Pabellón Criollo",
+  "subtitle": "Shredded beef in tomato sauce with black beans, white rice and fried ripe plantain",
+  "cuisine": "Venezuelan",
+  "tags": ["beef", "beans", "rice", "family dinner"],
+  "intro": "Venezuela's national plate is four simple things side by side: beef simmered until it falls into threads, black beans with cumin, plain rice and sweet slices of fried plantain. They are laid out in stripes, and that is the usual explanation of the name, since a pabellón is a flag. Put a fried egg on top and it becomes pabellón a caballo, on horseback.",
+  "chef_tip": "Let the cooked beef cool in its liquid before you shred it, and pull it along the grain into long threads. The plantains should be yellow with a lot of black, or fully black; pale ones will taste of potato.",
+  "make_ahead": "Beans and beef both improve overnight and freeze well for 3 months. On the day, only the rice and plantains are left to cook.",
+  "pairing": "Papelón con limón, cane sugar and lime over ice, or a cold pilsner.",
+  "inspired_by": "Venezuelan family lunches"
+ },
+ "pl": {
+  "title": "Pabellón criollo",
+  "subtitle": "Szarpana wołowina w pomidorach, czarna fasola, biały ryż i smażone plantany",
+  "cuisine": "wenezuelska",
+  "tags": ["wołowina", "strączki", "ryż", "rodzinny obiad"],
+  "intro": "Cztery rzeczy ułożone na talerzu w pasy: ciemna wołowina, czarna fasola, biały ryż i złote plantany. Pabellón to po hiszpańsku flaga i zwykle tak tłumaczy się nazwę narodowego dania Wenezueli. Mięso gotuje się tak długo, aż rozpadnie się na włókna, po czym trafia do sosu z papryki i pomidorów. Z jajkiem sadzonym na wierzchu danie nazywa się a caballo, czyli „na koniu”.",
+  "chef_tip": "Zostaw mięso w wywarze, aż przestygnie, i dopiero wtedy poszarp je wzdłuż włókien na długie nitki. Plantany mają być żółte z dużymi czarnymi plamami albo całe czarne. Jasne smakują jak ziemniak.",
+  "make_ahead": "Fasola i mięso następnego dnia są lepsze, a w zamrażarce wytrzymają 3 miesiące. Przed samym obiadem zostaje ci tylko ugotować ryż i usmażyć plantany.",
+  "pairing": "Papelón con limón, czyli woda z panelą i sokiem z limonki, podana z lodem, albo zimny pilzner.",
+  "inspired_by": "wenezuelskie obiady rodzinne"
+ },
+ "ingredients": [
+  {"en": "For the beef", "pl": "Wołowina", "items": [
+   [900, "g", "flank steak", "in 2–3 large pieces", "łata wołowa", "w 2–3 dużych kawałkach; może być też szponder bez kości"],
+   [1500, "ml", "water", "", "woda", ""],
+   [2, "", "onions", "about 150 g each; 1 halved, 1 finely chopped", "cebule", "po ok. 150 g; 1 przekrojona, 1 drobno posiekana"],
+   [3, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "", "red pepper", "about 180 g, finely diced", "czerwona papryka", "ok. 180 g, w drobnej kostce"],
+   [4, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [400, "g", "tinned chopped tomatoes", "", "pomidory krojone z puszki", ""],
+   [2, "tbsp", "Worcestershire sauce", "", "sos Worcestershire", ""],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the beans", "pl": "Czarna fasola", "items": [
+   [300, "g", "dried black beans", "soaked overnight", "czarna fasola sucha", "namoczona przez noc"],
+   [1500, "ml", "water", "plus more for soaking", "woda", "plus woda do namoczenia"],
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "", "onion", "about 120 g, finely chopped", "cebula", "ok. 120 g, drobno posiekana"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1, "tbsp", "piloncillo", "panela, grated; or dark brown sugar", "piloncillo (panela)", "starta; albo ciemny brązowy cukier"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the rice and plantains", "pl": "Ryż i plantany", "items": [
+   [400, "g", "long-grain rice", "rinsed", "ryż długoziarnisty", "opłukany"],
+   [750, "ml", "water", "for the rice", "woda", "do ryżu"],
+   [1, "tsp", "fine sea salt", "for the rice", "drobna sól morska", "do ryżu"],
+   [3, "", "plantains", "very ripe, about 250 g each", "plantany", "bardzo dojrzałe, po ok. 250 g"],
+   [100, "ml", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Simmer the beef", "Cover the beef with 1500 ml of water, add the halved onion and 1 tsp of the salt and bring to the boil. Skim, cover and simmer gently for about 120 minutes, until a fork pulls it apart easily. Let it cool in the liquid while you cook the rest."],
+   "pl": ["Ugotuj mięso", "Zalej wołowinę 1500 ml wody, dodaj przekrojoną cebulę i 1 łyżeczkę soli, zagotuj. Zbierz pianę, przykryj i gotuj na małym ogniu około 120 minut, aż mięso da się bez trudu rozdzielić widelcem. Niech przestygnie w wywarze."]},
+  {"timer": 90,
+   "en": ["Cook the beans", "At the same time, drain the soaked beans and cover with 1500 ml of fresh water. Boil hard for 10 minutes, then simmer, partly covered, for about 80 minutes, until creamy inside."],
+   "pl": ["Ugotuj fasolę", "Równocześnie odcedź namoczoną fasolę i zalej 1500 ml świeżej wody. Gotuj 10 minut na dużym ogniu, potem zmniejsz go, częściowo przykryj garnek i gotuj jeszcze około 80 minut, aż ziarna będą w środku kremowe."]},
+  {"timer": 20,
+   "en": ["Season the beans", "Fry the onion for the beans in 2 tablespoons of oil for 6 minutes, add 3 garlic cloves and 1 tsp of cumin and fry for 1 minute. Tip into the beans with the panela and 1 tsp of salt. Simmer uncovered for 20 minutes, until thick but still a little soupy."],
+   "pl": ["Dopraw fasolę", "Cebulę przeznaczoną do fasoli smaż 6 minut na 2 łyżkach oleju, dodaj 3 ząbki czosnku oraz 1 łyżeczkę kuminu i smaż jeszcze 1 minutę. Przełóż do fasoli, dosyp panelę i 1 łyżeczkę soli. Gotuj bez przykrycia 20 minut, aż sos zgęstnieje, ale nie wyparuje do końca."]},
+  {"timer": null,
+   "en": ["Shred the beef", "Lift out the beef and pull it into long, thin threads with two forks or your fingers. Strain the liquid and keep 250 ml; what is left makes a good soup."],
+   "pl": ["Poszarp mięso", "Wyjmij wołowinę i poszarp ją palcami albo dwoma widelcami na długie, cienkie włókna. Wywar przecedź i odlej 250 ml do sosu. Z reszty wyjdzie dobra zupa."]},
+  {"timer": 20,
+   "en": ["Finish the beef in sauce", "Fry the chopped onion and red pepper in 3 tablespoons of oil for 8 minutes. Add 4 garlic cloves and 1 tsp of cumin, then the tomatoes, Worcestershire sauce, beef, 250 ml of broth and the last 1 tsp of salt. Simmer for 20 minutes, until the sauce clings to the meat."],
+   "pl": ["Uduś mięso w sosie", "Na 3 łyżkach oleju smaż 8 minut posiekaną cebulę i paprykę. Dorzuć 4 ząbki czosnku i 1 łyżeczkę kuminu, a potem pomidory, sos Worcestershire, mięso, 250 ml wywaru i jeszcze 1 łyżeczkę soli. Duś 20 minut, aż sos oblepi włókna."]},
+  {"timer": 25,
+   "en": ["Cook the rice", "Bring the rice to the boil in 750 ml of water with 1 tsp of salt. Cover, keep on the lowest heat for 15 minutes, then stand it off the heat for 10 minutes and fluff up."],
+   "pl": ["Ugotuj ryż", "Zagotuj ryż w 750 ml wody z 1 łyżeczką soli. Przykryj i trzymaj 15 minut na najmniejszym ogniu, potem odstaw na 10 minut i spulchnij widelcem."]},
+  {"timer": 12,
+   "en": ["Fry the plantains", "Peel the plantains and slice them on a long diagonal, 1 cm thick. Fry in batches in 100 ml of oil over a medium heat, 2–3 minutes on each side, until deep golden with dark edges. Drain on kitchen paper."],
+   "pl": ["Usmaż plantany", "Obierz plantany i pokrój mocno na ukos w plastry grubości 1 cm. Smaż partiami w 100 ml oleju, na średnim ogniu, po 2–3 minuty z każdej strony, aż będą złote z ciemnymi brzegami. Osącz na papierowym ręczniku."]},
+  {"timer": null,
+   "en": ["Lay out the stripes", "Arrange the beef, rice and beans in stripes on each plate and tuck the plantain slices along the side. Serve hot."],
+   "pl": ["Ułóż na talerzu", "Na każdym talerzu ułóż obok siebie pasy mięsa, ryżu i fasoli, a z boku plastry plantanów. Podawaj gorące."]}
+ ]
+}

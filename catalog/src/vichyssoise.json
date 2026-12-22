@@ -1,0 +1,68 @@
+{
+ "slug": "vichyssoise",
+ "category": "Soup",
+ "country": "France",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 40, "rest": 240},
+ "serves": 6,
+ "kcal_est": 335,
+ "en": {
+  "title": "Vichyssoise",
+  "subtitle": "Chilled leek and potato soup with cream and chives",
+  "cuisine": "French",
+  "tags": ["cold soup", "creamy soup", "summer", "make ahead"],
+  "intro": "Leeks and potatoes softened in butter, simmered in stock, blended with cream and served properly cold. Louis Diat, the French chef of the Ritz-Carlton in New York, made it famous in the early twentieth century, building on the leek and potato soup of his childhood. It tastes mild, buttery and faintly oniony, and it suits a hot day when nobody wants to stand at the stove.",
+  "chef_tip": "Slit the leeks lengthways and rinse them layer by layer under running water; grit survives the blender. Keep the dark green tops for stock, because they would turn this soup grey-green.",
+  "make_ahead": "Best made the day before. It keeps, covered, for up to 2 days in the fridge; add the crème fraîche and chives only when serving.",
+  "pairing": "A dry Chenin Blanc from the Loire, or sparkling water with a slice of lemon.",
+  "inspired_by": "Louis Diat's kitchen at the Ritz-Carlton in New York"
+ },
+ "pl": {
+  "title": "Vichyssoise",
+  "subtitle": "Zimna zupa krem z porów i ziemniaków, ze śmietanką i szczypiorkiem",
+  "cuisine": "francuska",
+  "tags": ["chłodnik", "zupa krem", "lato", "do zrobienia wcześniej"],
+  "intro": "Pory i ziemniaki duszone na maśle, ugotowane w bulionie, zmiksowane ze śmietanką i podane na zimno. Zupę rozsławił na początku XX wieku Louis Diat, francuski szef kuchni nowojorskiego hotelu Ritz-Carlton, który wzorował się na zupie z porów i ziemniaków, którą pamiętał z dzieciństwa. Jest łagodna, maślana, z lekkim posmakiem cebuli, w sam raz na upał, kiedy nikt nie ma ochoty stać przy kuchence.",
+  "chef_tip": "Pory natnij wzdłuż i wypłucz pod bieżącą wodą warstwa po warstwie, bo piasku blender nie zmiele. Ciemnozielone końce zostaw na bulion, bo zupa zrobiłaby się od nich szarozielona.",
+  "make_ahead": "Najlepiej ugotować ją dzień wcześniej. Pod przykryciem postoi w lodówce do 2 dni; crème fraîche i szczypiorek dodaj dopiero na talerzu.",
+  "pairing": "Wytrawne chenin blanc znad Loary albo woda gazowana z plasterkiem cytryny.",
+  "inspired_by": "kuchnia Louisa Diata z hotelu Ritz-Carlton w Nowym Jorku"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [50, "g", "unsalted butter", "", "masło niesolone", ""],
+   [3, "", "leeks", "about 400 g trimmed, white and pale green parts only, thinly sliced", "pory", "około 400 g po oczyszczeniu, tylko białe i jasnozielone części, cienko pokrojone"],
+   [1, "", "shallot", "finely diced", "szalotka", "drobno posiekana"],
+   [2, "", "large potatoes", "about 400 g in total, floury, peeled and diced", "duże ziemniaki", "około 400 g łącznie, mączyste, obrane i pokrojone w kostkę"],
+   [1000, "ml", "vegetable stock", "lightly salted", "bulion warzywny", "lekko solony"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "pinch", "ground white pepper", "plus more to taste", "mielony biały pieprz", "i więcej do smaku"],
+   [200, "ml", "double cream", "cold", "śmietanka 36%", "zimna"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [100, "ml", "crème fraîche", "or thick soured cream", "crème fraîche", "lub gęsta kwaśna śmietana 18%"],
+   [3, "tbsp", "chives", "finely snipped", "szczypiorek", "drobno posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Sweat the leeks", "Melt the butter in a large pan over medium-low heat. Add the leeks, shallot and salt and cook gently for about 10 minutes, stirring now and then, until soft and translucent. They must not brown, or the soup will lose its pale colour."],
+   "pl": ["Zeszklij pory", "W dużym garnku roztop masło na niedużym ogniu. Dodaj pory, szalotkę oraz sól i duś około 10 minut, od czasu do czasu mieszając, aż warzywa zmiękną i się zeszklą. Nie mogą się zrumienić, bo zupa straci jasny kolor."]},
+  {"timer": 20,
+   "en": ["Simmer with the potatoes", "Stir in the potatoes, pour in the stock and add the white pepper. Bring to the boil, turn the heat down and simmer for about 20 minutes, until a piece of potato falls apart when pressed with a spoon."],
+   "pl": ["Ugotuj z ziemniakami", "Dodaj ziemniaki, wlej bulion i wsyp biały pieprz. Zagotuj, zmniejsz ogień i gotuj około 20 minut, aż kawałek ziemniaka rozpadnie się pod naciskiem łyżki."]},
+  {"timer": null,
+   "en": ["Blend until smooth", "Take the pan off the heat and blend the soup until completely smooth. Do not run the blender longer than you need to, because overworked potato turns gluey. For a finer texture, press the soup through a sieve."],
+   "pl": ["Zmiksuj na gładko", "Zdejmij garnek z ognia i zmiksuj zupę na gładki krem. Nie miksuj dłużej, niż trzeba, bo ziemniaki zrobią się kleiste. Jeśli chcesz, żeby zupa była jeszcze delikatniejsza, przetrzyj ją przez sito."]},
+  {"timer": null,
+   "en": ["Add the cream", "Stir in the cold cream. Taste and season a little more boldly than you would a hot soup, since cold dulls salt and pepper. If the soup is very thick, thin it with a splash of water."],
+   "pl": ["Dodaj śmietankę", "Wlej zimną śmietankę i wymieszaj. Spróbuj i dopraw odrobinę mocniej niż zwykłą zupę, bo na zimno sól i pieprz są słabiej wyczuwalne. Jeśli zupa wyszła bardzo gęsta, rozcieńcz ją odrobiną wody."]},
+  {"timer": 240,
+   "en": ["Chill", "Stand the pan in a sink of cold water until the soup is no longer warm, then cover it and chill for at least 4 hours, preferably overnight."],
+   "pl": ["Schłodź", "Wstaw garnek do zlewu z zimną wodą i poczekaj, aż zupa ostygnie. Przykryj i wstaw do lodówki co najmniej na 4 godziny, a najlepiej na całą noc."]},
+  {"timer": null,
+   "en": ["Serve", "Stir the cold soup and check the seasoning again. Ladle it into chilled bowls, add a spoonful of crème fraîche to each and scatter with chives."],
+   "pl": ["Podaj", "Wymieszaj zimną zupę i jeszcze raz sprawdź, czy nie brakuje soli. Rozlej do schłodzonych misek, na każdą porcję połóż łyżkę crème fraîche i posyp szczypiorkiem."]}
+ ]
+}

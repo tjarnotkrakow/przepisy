@@ -1,0 +1,68 @@
+{
+ "slug": "irish-stew",
+ "category": "Main",
+ "country": "Ireland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 150, "rest": 10},
+ "serves": 6,
+ "kcal_est": 600,
+ "en": {
+  "title": "Irish Stew",
+  "subtitle": "Lamb, potatoes, carrots and pearl barley cooked slowly in one pot",
+  "cuisine": "Irish",
+  "tags": ["stew", "lamb", "one pot", "winter"],
+  "intro": "At its oldest and plainest, Irish stew was mutton, potatoes, onions and water. Carrots and barley came later, and there are still cooks who object to both. We keep them: the barley thickens the broth, the carrots make it slightly sweet, and there is no need for flour or wine.",
+  "chef_tip": "Lamb neck has enough fat and connective tissue to stay juicy through long cooking; shoulder is the next best choice. If you cannot buy lamb stock, use a light beef stock or water, but not a strong stock cube, which would drown the lamb.",
+  "make_ahead": "The stew is even better the next day and keeps for 3 days in the fridge. Barley goes on swelling, so add some water when you reheat it.",
+  "pairing": "Buttered soda bread and a glass of Irish stout.",
+  "inspired_by": "Irish home cooking"
+ },
+ "pl": {
+  "title": "Irish stew",
+  "subtitle": "Irlandzki gulasz z jagnięciny z ziemniakami, marchewką i kaszą perłową",
+  "cuisine": "irlandzka",
+  "tags": ["gulasz", "jagnięcina", "z jednego garnka", "zima"],
+  "intro": "Najstarszy i najprostszy irish stew to baranina, ziemniaki, cebula i woda. Marchewka i kasza doszły później i do dziś nie każdy kucharz je uznaje. Tutaj są obie: kasza zagęszcza wywar, marchewka dodaje mu trochę słodyczy, a mąka i wino nie są już potrzebne.",
+  "chef_tip": "Karkówka jagnięca ma dość tłuszczu i tkanki łącznej, żeby po długim gotowaniu pozostać soczysta. Jeśli jej nie dostaniesz, weź łopatkę. Bulion jagnięcy trudno kupić, ale wystarczy lekki wołowy albo sama woda. Nie używaj mocnej kostki rosołowej, bo zagłuszy smak mięsa.",
+  "make_ahead": "Następnego dnia gulasz jest jeszcze lepszy, a w lodówce postoi 3 dni. Kasza z czasem wciąga płyn, więc przy podgrzewaniu dolej trochę wody.",
+  "pairing": "Chleb sodowy z masłem i szklanka irlandzkiego stouta.",
+  "inspired_by": "irlandzka kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the stew", "pl": "Gulasz", "items": [
+   [1000, "g", "lamb neck", "boneless, cut into 4 cm pieces", "karkówka jagnięca", "bez kości, pokrojona na 4-centymetrowe kawałki"],
+   [2, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [2, "", "onions", "cut into wedges", "cebule", "pokrojone w ósemki"],
+   [3, "", "carrots", "cut into thick slices", "marchewki", "pokrojone w grube plastry"],
+   [80, "g", "pearl barley", "rinsed", "kasza jęczmienna perłowa", "przepłukana"],
+   [1300, "ml", "lamb stock", "or light beef stock", "bulion jagnięcy", "albo lekki wołowy"],
+   [4, "", "thyme sprigs", "", "gałązki tymianku", ""],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [900, "g", "waxy potatoes", "peeled and cut into large chunks", "ziemniaki sałatkowe", "typ A lub AB, obrane i pokrojone w duże kawałki"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "freshly ground", "czarny pieprz mielony", "najlepiej świeżo zmielony"],
+   [3, "tbsp", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Brown the lamb", "Pat the lamb dry and season with the salt and pepper. Heat the sunflower oil in a large, heavy pot over medium-high heat and brown the meat in two batches, about 6 minutes each, until lightly golden. Move it to a plate."],
+   "pl": ["Obsmaż mięso", "Osusz mięso i dopraw solą i pieprzem. Rozgrzej olej w dużym garnku z grubym dnem i obsmaż jagnięcinę w dwóch partiach, każdą około 6 minut, aż lekko się zrumieni. Przełóż na talerz."]},
+  {"timer": 6,
+   "en": ["Soften the vegetables", "Lower the heat to medium, add the onions and carrots and fry for about 6 minutes, scraping up the browned bits from the bottom of the pot."],
+   "pl": ["Podsmaż warzywa", "Zmniejsz ogień do średniego, wrzuć cebulę i marchewkę i smaż około 6 minut, zeskrobując z dna to, co zostało po smażeniu mięsa."]},
+  {"timer": null,
+   "en": ["Add the stock and barley", "Return the lamb to the pot with its juices. Add the pearl barley, thyme and bay leaf, pour in the stock and bring to the boil. Skim off the foam."],
+   "pl": ["Dodaj bulion i kaszę", "Włóż mięso z powrotem do garnka razem z sokiem, który puściło. Wsyp kaszę, dodaj tymianek i liść laurowy, wlej bulion i zagotuj. Zbierz pianę."]},
+  {"timer": 90,
+   "en": ["Simmer the stew", "Turn the heat to low, cover with the lid slightly ajar and simmer for 90 minutes. Stir now and then so the barley does not stick. The lamb should be nearly tender."],
+   "pl": ["Duś na małym ogniu", "Zmniejsz ogień, przykryj garnek, zostawiając szparę, i duś 90 minut. Od czasu do czasu zamieszaj, żeby kasza nie przywarła do dna. Po tym czasie mięso powinno być prawie miękkie."]},
+  {"timer": 35,
+   "en": ["Add the potatoes", "Push the potatoes down into the liquid; top up with hot water if they are not nearly covered. Cook for 30–35 minutes more, until the potatoes are tender and the lamb falls apart under a fork."],
+   "pl": ["Dodaj ziemniaki", "Włóż ziemniaki i wciśnij je pod powierzchnię. Jeśli płynu jest za mało, żeby prawie je przykryć, dolej gorącej wody. Gotuj jeszcze 30–35 minut, aż ziemniaki będą miękkie, a mięso zacznie się rozpadać pod widelcem."]},
+  {"timer": 10,
+   "en": ["Rest and serve", "Take the pot off the heat and leave for 10 minutes to thicken. Remove the thyme stalks and bay leaf and taste for salt and pepper. Stir in the parsley and serve in deep bowls."],
+   "pl": ["Odstaw i podaj", "Zdejmij garnek z ognia i odstaw na 10 minut, żeby gulasz zgęstniał. Wyjmij gałązki tymianku i liść laurowy, spróbuj, dopraw solą i pieprzem. Wmieszaj natkę i podawaj w głębokich miskach."]}
+ ]
+}

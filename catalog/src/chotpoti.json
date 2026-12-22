@@ -1,0 +1,82 @@
+{
+ "slug": "chotpoti",
+ "category": "Starter",
+ "country": "Bangladesh",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 75, "rest": 720},
+ "serves": 6,
+ "kcal_est": 270,
+ "en": {
+  "title": "Chotpoti",
+  "subtitle": "Warm spiced peas and potatoes with tamarind water, egg and crushed crisp puri",
+  "cuisine": "Bangladeshi",
+  "tags": ["street food", "beans", "spicy", "budget"],
+  "intro": "Late in the afternoon the chotpoti carts of Dhaka draw a queue. The seller ladles soft peas into a small bowl, splashes on tamarind water, grates an egg over the top and crushes a crisp puri in his fist. It should be hot, sour, salty and slightly sweet all at once, and you eat it quickly, before the puri goes soft.",
+  "chef_tip": "Look for whole dried peas, not split ones, which boil down to a purée. Pani puri shells are sold ready-fried in Indian shops; broken poppadoms do the same job.",
+  "make_ahead": "The peas, spice mix and tamarind water all keep for 3 days in the fridge. Warm the peas with a splash of water and cut the fresh vegetables just before serving.",
+  "pairing": "Strong tea with milk, as at the cart, or a salted lassi if the chilli gets the better of you.",
+  "inspired_by": "the street carts of Dhaka"
+ },
+ "pl": {
+  "title": "Chotpoti",
+  "subtitle": "Ciepły groch z ziemniakami, wodą z tamaryndowca, jajkiem i pokruszonymi puri",
+  "cuisine": "bangladeska",
+  "tags": ["street food", "strączki", "ostre", "tanie"],
+  "intro": "Po południu przed wózkami z chotpoti w Dhace ustawia się kolejka. Sprzedawca nakłada do miseczki miękki groch, polewa go wodą z tamaryndowca, ściera na wierzch jajko i kruszy w garści chrupiące puri. Ma być naraz ostro, kwaśno, słono i trochę słodko. Je się to szybko, zanim puri zmiękną.",
+  "chef_tip": "Kup groch cały, nie łuskane połówki, bo te rozgotują się na purée. Gotowe, już usmażone skorupki pani puri znajdziesz w sklepach indyjskich, ale mogą być też połamane papadamy.",
+  "make_ahead": "Groch, mieszanka przypraw i woda z tamaryndowca postoją w lodówce 3 dni. Groch podgrzej z odrobiną wody, a świeże warzywa pokrój tuż przed podaniem.",
+  "pairing": "Mocna herbata z mlekiem, tak jak przy wózku, a jeśli chili da się we znaki – słone lassi.",
+  "inspired_by": "uliczne wózki w Dhace"
+ },
+ "ingredients": [
+  {"en": "For the peas", "pl": "Groch", "items": [
+   [250, "g", "whole dried peas", "white or yellow", "groch cały", "biały lub żółty"],
+   [0.5, "tsp", "bicarbonate of soda", "", "soda oczyszczona", ""],
+   [1200, "ml", "water", "plus more for soaking and boiling", "woda", "oraz dodatkowa do namaczania i gotowania"],
+   [250, "g", "potatoes", "", "ziemniaki", ""],
+   [0.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the spice mix and tamarind water", "pl": "Przyprawy i woda z tamaryndowca", "items": [
+   [2, "tsp", "cumin seeds", "whole", "kmin rzymski (kumin)", "w ziarnach"],
+   [2, "tsp", "coriander seeds", "", "kolendra w ziarnach", ""],
+   [3, "", "dried red chillies", "", "suszone czerwone papryczki chili", ""],
+   [40, "g", "tamarind block", "seedless", "tamaryndowiec w bloku", "bez pestek"],
+   [300, "ml", "warm water", "", "ciepła woda", ""],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [0.5, "tsp", "black salt", "kala namak, or ordinary salt", "czarna sól (kala namak)", "albo zwykła"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [3, "", "eggs", "", "jajka", ""],
+   [1, "", "red onion", "finely chopped", "czerwona cebula", "drobno posiekana"],
+   [1, "", "small cucumber", "finely diced", "ogórek gruntowy", "pokrojony w drobną kostkę"],
+   [2, "", "green chillies", "thinly sliced", "zielone papryczki chili", "w cienkich plasterkach"],
+   [20, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [12, "", "pani puri shells", "about 4 g each, or poppadoms", "skorupki pani puri", "ok. 4 g każda, albo papadamy"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the peas", "Cover the peas with plenty of cold water, stir in the bicarbonate of soda and leave for 12 hours. They will double in size. Drain and rinse them well."],
+   "pl": ["Namocz groch", "Zalej groch dużą ilością zimnej wody, wsyp sodę, zamieszaj i odstaw na 12 godzin. Ziarna urosną dwukrotnie. Odcedź je i dobrze przepłucz."]},
+  {"timer": 60,
+   "en": ["Boil the peas", "Put the peas in a pot with the 1200 ml of water and the turmeric. Bring to the boil, skim, then cover loosely and simmer for about 60 minutes, until they crush easily between two fingers but still hold their shape. Add a little boiling water if they start to show above the surface."],
+   "pl": ["Ugotuj groch", "Przełóż groch do garnka, wlej 1200 ml wody i dodaj kurkumę. Zagotuj, zbierz pianę i gotuj na małym ogniu pod uchyloną pokrywką około 60 minut. Ziarna mają dać się łatwo rozgnieść w palcach, ale zachować kształt. Gdy zaczną wystawać ponad wodę, dolej trochę wrzątku."]},
+  {"timer": 20,
+   "en": ["Cook the potatoes and eggs", "Meanwhile, boil the potatoes in their skins for about 20 minutes, until tender. Boil the eggs in another pan for 9 minutes, then cool them in cold water. Peel both and cut the potatoes into 1 cm cubes."],
+   "pl": ["Ugotuj ziemniaki i jajka", "W tym czasie ugotuj ziemniaki w mundurkach, około 20 minut. W drugim garnku gotuj jajka przez 9 minut i ostudź je w zimnej wodzie. Obierz ziemniaki i jajka, a ziemniaki pokrój w kostkę o boku 1 cm."]},
+  {"timer": 3,
+   "en": ["Roast and grind the spices", "Toast the cumin, coriander seeds and dried chillies in a dry frying pan over medium heat for 2–3 minutes, until the cumin darkens and smells nutty. Cool, then grind to a coarse powder in a mortar or spice grinder."],
+   "pl": ["Upraż i zmiel przyprawy", "Na suchej patelni, na średnim ogniu, praż kumin, kolendrę w ziarnach i suszone papryczki przez 2–3 minuty, aż kumin ściemnieje i mocno zapachnie. Ostudź i utrzyj w moździerzu albo zmiel w młynku na gruby proszek."]},
+  {"timer": 15,
+   "en": ["Make the tamarind water", "Break up the tamarind in the warm water and leave for 15 minutes. Mash it with your fingers and press through a sieve. Stir in the sugar, the black salt and 1 teaspoon of the spice mix. It should be thin, sharp and a little sweet."],
+   "pl": ["Przygotuj wodę z tamaryndowca", "Rozdrobnij tamaryndowiec w ciepłej wodzie i odstaw na 15 minut. Rozgnieć go palcami i przetrzyj przez sitko. Wsyp cukier, czarną sól i 1 łyżeczkę zmielonych przypraw. Powinien wyjść rzadki, kwaśny i lekko słodki płyn."]},
+  {"timer": 10,
+   "en": ["Bring the peas together", "Add the potatoes, the salt and half of the remaining spice mix to the peas. Crush a ladleful against the side of the pot to thicken the liquid and simmer for 10 minutes. The mixture should be loose enough to spoon, not stiff."],
+   "pl": ["Połącz groch z ziemniakami", "Do grochu dodaj ziemniaki, sól i połowę pozostałych przypraw. Rozgnieć chochlę ziaren o ściankę garnka, żeby sos zgęstniał, i gotuj 10 minut na małym ogniu. Całość ma swobodnie spływać z łyżki."]},
+  {"timer": null,
+   "en": ["Assemble the bowls", "Spoon the hot peas into six small bowls and pour 2 tablespoons of tamarind water over each. Scatter with the onion, cucumber, green chillies and coriander, then grate half an egg on top. Dust with the last of the spice mix, crush 2 puri shells over each bowl and serve at once with the rest of the tamarind water."],
+   "pl": ["Złóż miseczki", "Gorący groch rozłóż do sześciu miseczek i każdą porcję polej 2 łyżkami wody z tamaryndowca. Posyp cebulą, ogórkiem, zielonym chili i kolendrą, a na wierzch zetrzyj po połówce jajka. Oprósz resztą przypraw, do każdej miseczki pokrusz 2 skorupki puri i od razu podawaj. Pozostałą wodę z tamaryndowca postaw na stole."]}
+ ]
+}

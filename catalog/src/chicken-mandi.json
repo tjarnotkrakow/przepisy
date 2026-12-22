@@ -1,0 +1,93 @@
+{
+ "slug": "chicken-mandi",
+ "category": "Main",
+ "country": "Yemen",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 100, "rest": 120},
+ "serves": 4,
+ "kcal_est": 1150,
+ "en": {
+  "title": "Chicken Mandi",
+  "subtitle": "Spiced chicken roasted on a rack over saffron rice, finished with charcoal smoke",
+  "cuisine": "Yemeni",
+  "tags": ["chicken", "rice", "smoky", "for guests"],
+  "intro": "In Hadhramaut, mandi is cooked in a pit: the meat hangs over glowing embers and its juices drip into the pot of rice below. A kitchen oven can do much the same if you put the chicken on a rack and the rice underneath it. The smoke comes from one small piece of glowing charcoal, shut in with the finished dish for ten minutes.",
+  "chef_tip": "Use natural lump charcoal, never briquettes or the self-lighting kind. Dried limes are sold in Middle Eastern shops; a strip of lemon zest added to the stock is the nearest substitute.",
+  "make_ahead": "The chicken can sit in its spices overnight in the fridge, and the tomato sauce keeps for 2 days. Eat the rice on the day or chill it quickly and reheat it once, until piping hot.",
+  "pairing": "Sweet black tea with mint, or cold laban, a salted yoghurt drink.",
+  "inspired_by": "Mandi pit cooking of Hadhramaut"
+ },
+ "pl": {
+  "title": "Mandi z kurczakiem",
+  "subtitle": "Kurczak w korzennych przyprawach, pieczony nad ryżem z szafranem, z dymem z węgla drzewnego",
+  "cuisine": "jemeńska",
+  "tags": ["kurczak", "ryż", "z nutą dymu", "dla gości"],
+  "intro": "W Hadramaucie mandi robi się w dole wykopanym w ziemi. Mięso wisi nad żarem, a jego sok kapie do garnka z ryżem. W domu wystarczy piekarnik: kurczak leży na ruszcie, ryż dochodzi pod nim i zbiera wszystko, co z niego ścieknie. Dym daje jeden rozżarzony węgielek, zamknięty na koniec z gotowym daniem na dziesięć minut.",
+  "chef_tip": "Weź zwykły węgiel drzewny w kawałkach, nigdy brykiet ani węgiel nasączony podpałką. Suszone limonki kupisz w sklepach arabskich i w internecie, a w ostateczności wrzuć do wywaru pasek skórki z cytryny.",
+  "make_ahead": "Kurczak może leżeć w przyprawach całą noc w lodówce, a sos pomidorowy wytrzyma 2 dni. Ryż najlepiej zjeść od razu. Jeśli zostanie, szybko go schłodź i odgrzej tylko raz, porządnie.",
+  "pairing": "Słodka czarna herbata z miętą albo zimny laban, czyli słony napój jogurtowy.",
+  "inspired_by": "mandi z ziemnych pieców Hadramautu"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [1, "", "whole chicken", "about 1500 g, split in half lengthways", "kurczak (cały)", "ok. 1500 g, przecięty wzdłuż na pół"],
+   [2, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [2, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [1.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [0.5, "tsp", "ground cardamom", "", "kardamon mielony", ""],
+   [0.25, "tsp", "ground cloves", "", "goździki mielone", ""],
+   [2, "tbsp", "ghee", "melted", "ghee", "roztopione"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [400, "g", "basmati rice", "", "ryż basmati", ""],
+   [1, "pinch", "saffron", "", "szafran", ""],
+   [500, "ml", "boiling water", "plus 2 tbsp for the saffron", "wrzątek", "i 2 łyżki do szafranu"],
+   [2, "tbsp", "ghee", "", "ghee", ""],
+   [2, "", "onions", "about 150 g each, thinly sliced", "cebule", "po ok. 150 g, w cienkich piórkach"],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [6, "", "green cardamom pods", "lightly crushed", "strąków zielonego kardamonu", "lekko zgniecionych"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [2, "", "dried limes", "pierced a few times", "suszone limonki", "nakłute w kilku miejscach"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [50, "g", "blanched almonds", "", "migdały blanszowane", ""],
+   [40, "g", "raisins", "", "rodzynki", ""]
+  ]},
+  {"en": "For the smoke", "pl": "Dym", "items": [
+   [1, "", "natural lump charcoal", "a piece about 4 cm across", "węgiel drzewny", "kawałek wielkości ok. 4 cm"],
+   [1, "tsp", "neutral oil", "", "olej o neutralnym smaku", ""]
+  ]},
+  {"en": "For the tomato sauce", "pl": "Sos pomidorowy", "items": [
+   [250, "g", "tomatoes", "quartered", "pomidory", "w ćwiartkach"],
+   [1, "", "green chilli", "", "zielona papryczka chili", ""],
+   [1, "", "garlic clove", "", "ząbek czosnku", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Spice the chicken", "Mix the cumin, ground coriander, pepper, turmeric, ground cardamom and cloves. Set aside 2 teaspoons for the rice. Stir the rest with the melted ghee and 2 teaspoons of salt and rub it all over the chicken, under the skin as well. Chill for 2 hours, or overnight."],
+   "pl": ["Natrzyj kurczaka", "Wymieszaj kumin, mieloną kolendrę, pieprz, kurkumę, mielony kardamon i goździki. Odłóż 2 łyżeczki do ryżu. Resztę połącz z roztopionym ghee i 2 łyżeczkami soli i natrzyj kurczaka z każdej strony, także pod skórą. Wstaw do lodówki na 2 godziny albo na całą noc."]},
+  {"timer": 45,
+   "en": ["Roast over the stock", "Heat the oven to 180°C fan. Fry the onions in 1 tablespoon of ghee for 10 minutes, until golden. Put them in a deep roasting tin of about 25 × 35 cm with the cinnamon, cardamom pods, bay leaves, dried limes, reserved spices, 1 teaspoon of salt and 500 ml of boiling water. Set a rack on top, lay the chicken on it skin side up, seal tightly with foil and roast for 45 minutes."],
+   "pl": ["Piecz nad wywarem", "Rozgrzej piekarnik do 180°C z termoobiegiem. Smaż cebulę na 1 łyżce ghee przez 10 minut, aż się zezłoci. Przełóż do głębokiej blachy, mniej więcej 25 × 35 cm, dodaj cynamon, strąki kardamonu, liście laurowe, suszone limonki, odłożone przyprawy i 1 łyżeczkę soli, wlej 500 ml wrzątku. Na blasze oprzyj ruszt, połóż kurczaka skórą do góry, szczelnie owiń folią aluminiową i piecz 45 minut."]},
+  {"timer": 30,
+   "en": ["Soak the rice", "While the chicken is in the oven, rinse the rice until the water runs clear and soak it in cold water for 30 minutes. Steep the saffron in 2 tablespoons of boiling water. Drain the rice well just before you need it."],
+   "pl": ["Namocz ryż", "Kiedy kurczak się piecze, wypłucz ryż, aż woda będzie czysta, i mocz go 30 minut w zimnej wodzie. Szafran zalej 2 łyżkami wrzątku. Ryż dokładnie odcedź tuż przed użyciem."]},
+  {"timer": 25,
+   "en": ["Cook the rice underneath", "Lift off the rack with the chicken. There should be about 600 ml of liquid in the tin; top it up with boiling water or ladle off the excess. Spread the rice in it evenly and drizzle with the saffron water. Put the chicken back above it, seal with the foil again and bake for 25 minutes, until the rice is tender and dry."],
+   "pl": ["Wsyp ryż pod kurczaka", "Zdejmij ruszt z kurczakiem. W blasze powinno być około 600 ml płynu. Jeśli jest mniej, dolej wrzątku, jeśli więcej, odlej nadmiar. Rozprowadź w nim równo ryż i skrop wodą z szafranem. Połóż kurczaka z powrotem nad ryżem, znów uszczelnij folią i piecz 25 minut, aż ryż będzie miękki i wchłonie cały płyn."]},
+  {"timer": 10,
+   "en": ["Brown the chicken", "Move the rack with the chicken to a clean baking tray and turn the oven up to 220°C. Roast uncovered for 10 minutes, until the skin is dark gold and the thickest part of the thigh reaches at least 74°C. Keep the rice covered. Meanwhile fry the almonds in the last tablespoon of ghee until golden and add the raisins for 30 seconds, until they puff up."],
+   "pl": ["Zrumień skórkę", "Przenieś ruszt z kurczakiem na czystą blachę i podkręć piekarnik do 220°C. Piecz bez przykrycia 10 minut, aż skórka mocno się zezłoci, a udo w najgrubszym miejscu będzie miało co najmniej 74°C. Ryż trzymaj pod folią. Na ostatniej łyżce ghee zrumień migdały, dorzuć rodzynki i smaż jeszcze 30 sekund, aż spęcznieją."]},
+  {"timer": 10,
+   "en": ["Smoke the dish", "Open the window. Fluff the rice with a fork and lay the chicken on it. Hold the charcoal with tongs over a gas flame or under a very hot grill until it glows red. Put it in a small metal bowl in the middle of the tin, pour the oil over it and seal at once with foil. Leave to smoke for 10 minutes, then take the charcoal out."],
+   "pl": ["Zadym całość", "Otwórz okno. Spulchnij ryż widelcem i połóż na nim kurczaka. Chwyć węgiel szczypcami i rozżarz do czerwoności nad palnikiem gazowym albo pod mocno rozgrzanym grillem. Włóż go do metalowej miseczki ustawionej na środku blachy, polej olejem i od razu zakryj wszystko folią. Po 10 minutach wyjmij węgiel."]},
+  {"timer": null,
+   "en": ["Blend the sauce and serve", "Blend the tomatoes, green chilli, garlic, lemon juice and ¼ teaspoon of salt to a thin, sharp sauce. Pile the rice on one large platter, put the chicken on top and scatter over the almonds and raisins. Serve the raw tomato sauce on the side."],
+   "pl": ["Zmiksuj sos i podaj", "Pomidory, zielone chili, czosnek, sok z cytryny i ¼ łyżeczki soli zmiksuj na rzadki, ostry sos. Ryż wyłóż na jeden duży półmisek, na nim ułóż kurczaka i posyp migdałami z rodzynkami. Surowy sos podaj w miseczce obok."]}
+ ]
+}

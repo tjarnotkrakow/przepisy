@@ -1,0 +1,73 @@
+{
+ "slug": "fasolada",
+ "category": "Soup",
+ "country": "Greece",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 100, "rest": 480},
+ "serves": 6,
+ "kcal_est": 410,
+ "en": {
+  "title": "Fasolada",
+  "subtitle": "Greek white bean soup with tomatoes, celery and plenty of olive oil",
+  "cuisine": "Greek",
+  "tags": ["beans", "vegan", "budget", "winter"],
+  "intro": "Many Greeks will tell you that fasolada, not souvlaki, is their national dish. It is made of dried beans, carrots, celery, tomatoes and more olive oil than you would expect, because the oil gives the soup its body. The beans need time rather than attention: an hour and a half on a low heat, with a stir now and then.",
+  "chef_tip": "Forgot to soak the beans? Boil them in plenty of water for 2 minutes, leave off the heat for 1 hour and drain. Large white beans work too, but allow at least 30 minutes more in the pot.",
+  "make_ahead": "It is better the next day. It keeps in the fridge for up to 4 days and in the freezer for up to 3 months.",
+  "pairing": "A young red such as Xinomavro or Agiorgitiko; olives and bread on the side.",
+  "inspired_by": "Greek village cooking"
+ },
+ "pl": {
+  "title": "Fasolada",
+  "subtitle": "Grecka zupa z białej fasoli z pomidorami, selerem naciowym i dużą ilością oliwy",
+  "cuisine": "grecka",
+  "tags": ["strączki", "wegańskie", "tanie", "zima"],
+  "intro": "Zapytaj Greka o danie narodowe, a jest spora szansa, że zamiast souvlaki wymieni fasoladę. Gotuje się ją z suchej fasoli, marchewki, selera naciowego, pomidorów i zaskakująco dużej ilości oliwy, dzięki której zupa jest taka treściwa. Fasola potrzebuje czasu, a nie uwagi: pyrka półtorej godziny na małym ogniu i wystarczy ją czasem zamieszać.",
+  "chef_tip": "Nie było czasu namoczyć fasoli? Gotuj ją 2 minuty w dużej ilości wody, odstaw z ognia na 1 godzinę i odcedź. Możesz też wziąć Pięknego Jasia, ale wtedy dolicz co najmniej 30 minut gotowania.",
+  "make_ahead": "Następnego dnia jest lepsza. W lodówce postoi do 4 dni, w zamrażarce do 3 miesięcy.",
+  "pairing": "Młode czerwone wino, np. xinomavro albo agiorgitiko, a do tego oliwki i chleb.",
+  "inspired_by": "grecka kuchnia wiejska"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [400, "g", "dried white cannellini beans", "or another small white bean", "sucha biała fasola", "cannellini albo inna drobna"],
+   [1500, "ml", "vegetable stock", "low salt", "bulion warzywny", "niezbyt słony"],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [4, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [1, "", "onion", "finely diced", "cebula", "drobno posiekana"],
+   [2, "", "carrots", "sliced", "marchewki", "pokrojone w plasterki"],
+   [2, "", "celery sticks", "sliced", "łodygi selera naciowego", "pokrojone w plasterki"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [400, "g", "tinned chopped tomatoes", "", "pomidory krojone z puszki", ""],
+   [1, "tsp", "dried oregano", "", "suszone oregano", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [3, "tbsp", "extra virgin olive oil", "for drizzling", "oliwa z oliwek extra virgin", "do polania"],
+   [null, "", "red wine vinegar", "a few drops per bowl", "czerwony ocet winny", "po kilka kropel na porcję"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 480,
+   "en": ["Soak the beans", "Cover the beans with plenty of cold water and leave to soak for at least 8 hours, or overnight. Drain and rinse."],
+   "pl": ["Namocz fasolę", "Zalej fasolę dużą ilością zimnej wody i zostaw na co najmniej 8 godzin, najwygodniej na noc. Odcedź i opłucz."]},
+  {"timer": 60,
+   "en": ["Cook the beans", "Put the beans in a large pot with the stock and bay leaf and bring to the boil. Skim off the foam, set the lid ajar and simmer for about 1 hour, until the beans are nearly tender."],
+   "pl": ["Ugotuj fasolę", "Przełóż fasolę do dużego garnka, wlej bulion, dodaj liść laurowy i zagotuj. Zbierz pianę i gotuj na małym ogniu pod uchyloną pokrywką około 1 godziny, aż fasola będzie prawie miękka."]},
+  {"timer": 10,
+   "en": ["Fry the vegetables", "Meanwhile, heat 4 tbsp of olive oil in a frying pan and cook the onion, carrots and celery for 8 minutes, until they start to soften. Add the garlic and tomato purée and fry for 2 minutes more, stirring."],
+   "pl": ["Podsmaż warzywa", "W tym czasie rozgrzej na patelni 4 łyżki oliwy i smaż cebulę, marchewkę i seler 8 minut, aż zaczną mięknąć. Dodaj czosnek i koncentrat i smaż jeszcze 2 minuty, cały czas mieszając."]},
+  {"timer": 30,
+   "en": ["Combine", "Add the fried vegetables, tomatoes and oregano to the beans. Simmer for another 30 minutes, stirring now and then, until the beans are completely soft. Top up with hot water if the soup gets too thick."],
+   "pl": ["Połącz fasolę z warzywami", "Dodaj do fasoli podsmażone warzywa, pomidory i oregano. Gotuj jeszcze 30 minut, od czasu do czasu mieszając, aż fasola będzie zupełnie miękka. Jeśli zupa zrobi się za gęsta, dolej gorącej wody."]},
+  {"timer": null,
+   "en": ["Thicken and season", "Remove the bay leaf. Crush a ladleful of the beans against the side of the pot and stir them back in, which thickens the soup without flour or a blender. Season well with salt and pepper."],
+   "pl": ["Zagęść i dopraw", "Wyjmij liść laurowy. Rozgnieć porcję fasoli chochlą o ściankę garnka i zamieszaj – zupa zgęstnieje bez mąki i bez blendera. Porządnie dopraw solą i pieprzem."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle into deep bowls, pour half a tablespoon of olive oil over each and add a few drops of vinegar."],
+   "pl": ["Podaj", "Rozlej zupę do głębokich misek, każdą porcję polej połową łyżki oliwy i dodaj kilka kropel octu."]}
+ ]
+}

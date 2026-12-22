@@ -1,0 +1,68 @@
+{
+ "slug": "hideg-meggyleves",
+ "category": "Soup",
+ "country": "Hungary",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 25, "rest": 210},
+ "serves": 6,
+ "kcal_est": 220,
+ "en": {
+  "title": "Hideg Meggyleves",
+  "subtitle": "Chilled Hungarian sour cherry soup with cinnamon, cloves and sour cream",
+  "cuisine": "Hungarian",
+  "tags": ["cold soup", "fruit", "summer", "make ahead"],
+  "intro": "On a hot day Hungarians start lunch with a bowl of cold cherry soup, pink from the sour cream stirred into it. It is sweet, but not a dessert: the cherries keep it sharp, and cinnamon, cloves and lemon peel make it fragrant. Leave the fruit whole, so there is something to eat with the spoon.",
+  "chef_tip": "Always temper the sour cream with a few spoonfuls of hot soup and do not let it boil hard afterwards, or it will curdle. Use full-fat sour cream; low-fat splits more easily.",
+  "make_ahead": "The soup keeps for 3 days in the fridge, covered. It thickens slightly as it stands, so stir it and add a splash of cold water if you need to.",
+  "pairing": "Elderflower cordial with sparkling water, or a glass of chilled rosé.",
+  "inspired_by": "Hungarian home cooking"
+ },
+ "pl": {
+  "title": "Węgierska zupa wiśniowa na zimno",
+  "subtitle": "Hideg meggyleves, chłodnik wiśniowy z cynamonem, goździkami i śmietaną",
+  "cuisine": "węgierska",
+  "tags": ["chłodnik", "owoce", "lato", "do zrobienia wcześniej"],
+  "intro": "W upały Węgrzy zaczynają obiad od talerza zimnej zupy wiśniowej, różowej od śmietany. Jest słodka, ale to nie deser: wiśnie dają jej wyraźną kwaskowatość, a cynamon, goździki i skórka cytrynowa – zapach. Owoce zostają w całości, jak w dobrym kompocie.",
+  "chef_tip": "Śmietanę koniecznie zahartuj kilkoma łyżkami gorącej zupy, a potem nie doprowadzaj zupy do mocnego wrzenia, bo się zwarzy. Wybierz tłustą, 18% albo 22%, bo chuda warzy się najłatwiej.",
+  "make_ahead": "Pod przykryciem zupa postoi w lodówce 3 dni. Z czasem trochę gęstnieje, więc przed podaniem zamieszaj ją i w razie potrzeby dolej odrobinę zimnej wody.",
+  "pairing": "Woda gazowana z syropem z kwiatów czarnego bzu albo kieliszek schłodzonego różowego wina.",
+  "inspired_by": "węgierska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [800, "g", "sour cherries", "fresh or frozen, pitted weight", "wiśnie", "świeże lub mrożone, waga po wydrylowaniu"],
+   [800, "ml", "water", "", "woda", ""],
+   [120, "g", "granulated sugar", "more or less to taste", "cukier", "mniej lub więcej, do smaku"],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [4, "", "whole cloves", "", "goździki", ""],
+   [1, "", "lemon", "a strip of zest and the juice", "cytryna", "pasek skórki i sok"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [200, "g", "sour cream", "full fat, at room temperature", "śmietana", "18% lub 22%, w temperaturze pokojowej"],
+   [1.5, "tbsp", "plain flour", "", "mąka pszenna", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "pinch", "ground cinnamon", "", "mielony cynamon", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Stone the cherries", "Stone fresh cherries with a cherry pitter over a bowl to catch the juice. You need 800 g of pitted fruit. Frozen cherries can go into the pan without thawing."],
+   "pl": ["Wydryluj wiśnie", "Świeże wiśnie wydryluj nad miską, żeby nie stracić soku. Bez pestek powinno ich być 800 g. Mrożonych nie trzeba wcześniej rozmrażać."]},
+  {"timer": 8,
+   "en": ["Infuse the water", "Put the water, sugar, cinnamon stick, cloves, strip of lemon zest and salt in a pan. Bring to the boil and simmer over a low heat for 8 minutes."],
+   "pl": ["Zagotuj wodę z przyprawami", "Do garnka wlej wodę, dodaj cukier, laskę cynamonu, goździki, pasek skórki z cytryny i sól. Zagotuj i trzymaj 8 minut na małym ogniu."]},
+  {"timer": 8,
+   "en": ["Cook the cherries", "Add the cherries with their juice, bring back to the boil and simmer for 6–8 minutes, until soft but still whole. Fish out the cinnamon, cloves and lemon zest."],
+   "pl": ["Ugotuj wiśnie", "Dodaj wiśnie razem z sokiem, zagotuj ponownie i gotuj na małym ogniu 6–8 minut, aż będą miękkie, ale jeszcze całe. Wyłów cynamon, goździki i skórkę z cytryny."]},
+  {"timer": 3,
+   "en": ["Thicken with sour cream", "Set aside 4 tbsp of sour cream for serving. Whisk the rest with the flour until smooth, then whisk in a ladleful of hot soup. Pour it back into the pan, stirring, and cook over a very low heat for 3 minutes, until the soup thickens slightly."],
+   "pl": ["Zabiel zupę", "Odłóż 4 łyżki śmietany do podania. Resztę wymieszaj z mąką na gładko i zahartuj chochlą gorącej zupy. Wlej do garnka, mieszając, i podgrzewaj na bardzo małym ogniu 3 minuty, aż zupa lekko zgęstnieje."]},
+  {"timer": 210,
+   "en": ["Season and chill", "Add lemon juice to taste, starting with 1 tbsp, and more sugar if the cherries are very sharp. Cool for 30 minutes, then cover and chill for at least 3 hours."],
+   "pl": ["Dopraw i schłodź", "Dodaj sok z cytryny do smaku, zaczynając od 1 łyżki. Jeśli wiśnie są bardzo kwaśne, dosyp cukru. Studź zupę 30 minut, a potem wstaw ją pod przykryciem do lodówki na co najmniej 3 godziny."]},
+  {"timer": null,
+   "en": ["Serve cold", "Stir the soup, taste it once more, as cold dulls sweetness, and ladle it into chilled bowls. Divide the reserved sour cream between them and sprinkle with a little ground cinnamon."],
+   "pl": ["Podaj na zimno", "Zamieszaj zupę i jeszcze raz spróbuj, bo na zimno wydaje się mniej słodka. Rozlej do schłodzonych misek, rozdziel między nie odłożoną śmietanę i oprósz odrobiną mielonego cynamonu."]}
+ ]
+}

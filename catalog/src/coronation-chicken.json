@@ -1,0 +1,74 @@
+{
+ "slug": "coronation-chicken",
+ "category": "Starter",
+ "country": "United Kingdom",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 35, "rest": 90},
+ "serves": 6,
+ "kcal_est": 330,
+ "en": {
+  "title": "Coronation Chicken",
+  "subtitle": "Cold chicken in curried mayonnaise with mango chutney, apricots and almonds",
+  "cuisine": "British",
+  "tags": ["chicken", "salad", "make ahead", "picnic"],
+  "intro": "Rosemary Hume of the Cordon Bleu school in London devised this dish for the coronation lunch of Elizabeth II in 1953. Since then it has become Britain's standard sandwich filling, often too sweet and too yellow. Made with gently poached chicken, yoghurt and properly fried curry powder, it is a fresh, mildly spiced salad.",
+  "chef_tip": "Raw curry powder tastes dusty in a cold sauce, so do not skip frying it in oil. Leave the chicken in its liquid off the heat for the last part of the cooking, as this keeps the breast juicy.",
+  "make_ahead": "The dressed chicken is better on the second day and keeps for 2 days in the fridge. Fill the lettuce and add the almonds just before serving, so that both stay crisp.",
+  "pairing": "An off-dry riesling or English sparkling wine; iced tea with lemon also works.",
+  "inspired_by": "the 1953 coronation lunch in London"
+ },
+ "pl": {
+  "title": "Coronation chicken",
+  "subtitle": "Sałatka z kurczaka w majonezie z curry, z chutneyem mango, morelami i migdałami",
+  "cuisine": "brytyjska",
+  "tags": ["kurczak", "sałatka", "do zrobienia wcześniej", "na piknik"],
+  "intro": "Kurczak koronacyjny powstał w 1953 roku na przyjęcie po koronacji Elżbiety II, a wymyśliła go Rosemary Hume z londyńskiej szkoły Cordon Bleu. Dziś Brytyjczycy jedzą go głównie w kanapkach, zwykle zbyt słodkiego i jaskrawożółtego. W domu wychodzi dużo lepszy: mięso jest soczyste, majonez pół na pół z jogurtem, a curry najpierw podsmaża się na oleju.",
+  "chef_tip": "Nie pomijaj smażenia curry, bo surowe zostawia w zimnym sosie mączny posmak. Pierś dochodzi w gorącym wywarze już po zdjęciu garnka z ognia i dlatego nie wysycha.",
+  "make_ahead": "Drugiego dnia sałatka jest jeszcze lepsza, w lodówce wytrzyma 2 dni. Na liście sałaty nakładaj ją tuż przed podaniem, wtedy też posyp migdałami, żeby nie zmiękły.",
+  "pairing": "Półwytrawny riesling albo wino musujące, a bez alkoholu mrożona herbata z cytryną.",
+  "inspired_by": "przyjęcie koronacyjne w Londynie w 1953 roku"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [600, "g", "chicken breast", "2 large fillets", "filet z piersi kurczaka", "2 duże filety"],
+   [1200, "ml", "cold water", "", "zimna woda", ""],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [1, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [1, "", "shallot", "finely chopped", "szalotka", "drobno posiekana"],
+   [1, "tbsp", "curry powder", "mild or medium", "curry w proszku", "łagodne lub średnio ostre"],
+   [100, "g", "mayonnaise", "", "majonez", ""],
+   [100, "g", "Greek yoghurt", "", "jogurt grecki", ""],
+   [50, "g", "mango chutney", "", "chutney z mango", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [60, "g", "dried apricots", "finely diced", "suszone morele", "w drobnej kostce"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "", "little gem lettuces", "about 150 g each, 12 good leaves", "sałaty little gem", "ok. 150 g każda, 12 ładnych liści"],
+   [30, "g", "flaked almonds", "", "płatki migdałów", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 23,
+   "en": ["Poach the chicken", "Put the chicken in a pan with the cold water, bay leaf and salt. Bring slowly to a simmer, cook for 8 minutes over a low heat, then cover, take off the heat and leave for 15 minutes. The thickest part should reach 74°C; if not, warm it gently for a few minutes more."],
+   "pl": ["Ugotuj kurczaka", "Włóż mięso do garnka, zalej zimną wodą, dodaj liść laurowy i sól. Powoli doprowadź do wrzenia i gotuj 8 minut na małym ogniu. Przykryj, zdejmij z palnika i odczekaj 15 minut. W najgrubszym miejscu powinno być 74°C, a jeśli jest mniej, podgrzewaj jeszcze kilka minut."]},
+  {"timer": 30,
+   "en": ["Cool and shred", "Lift the chicken onto a plate and leave to cool for 30 minutes. Tear it along the grain into bite-sized pieces. Keep a few spoonfuls of the poaching liquid."],
+   "pl": ["Ostudź i porwij mięso", "Wyjmij kurczaka na talerz i studź 30 minut. Porwij go wzdłuż włókien na niewielkie kawałki. Zostaw parę łyżek wywaru."]},
+  {"timer": 5,
+   "en": ["Fry the curry powder", "Heat the rapeseed oil in a small pan over a low heat and soften the shallot for 4 minutes. Add the curry powder and stir for 1 minute, until fragrant. Loosen with 2 tablespoons of the poaching liquid and leave to cool."],
+   "pl": ["Podsmaż curry", "Na małej patelni rozgrzej olej i na małym ogniu szklij szalotkę przez 4 minuty. Wsyp curry i mieszaj 1 minutę, aż zapachnie. Rozprowadź 2 łyżkami wywaru i zostaw do ostygnięcia."]},
+  {"timer": 60,
+   "en": ["Dress and chill", "Mix the cooled curry base with the mayonnaise, yoghurt, mango chutney and lemon juice. Fold in the chicken and apricots, taste for salt and chill for 60 minutes so that the flavours settle."],
+   "pl": ["Połącz z sosem i schłódź", "Wymieszaj wystudzone curry z majonezem, jogurtem, chutneyem i sokiem z cytryny. Dodaj kurczaka i morele, spróbuj, czy nie trzeba dosolić, i wstaw na 60 minut do lodówki. Mięso przejdzie smakiem sosu."]},
+  {"timer": 4,
+   "en": ["Toast the almonds", "Toast the almonds in a dry frying pan over a medium heat for 3–4 minutes, shaking it often, until golden. Tip them onto a cold plate straight away, or they will go on browning."],
+   "pl": ["Upraż migdały", "Wsyp płatki migdałów na suchą patelnię i praż 3–4 minuty na średnim ogniu, często potrząsając. Gdy się zezłocą, od razu przesyp je na zimny talerz, bo na gorącej patelni szybko się przypalą."]},
+  {"timer": null,
+   "en": ["Fill the lettuce cups", "Separate 12 leaves from the lettuces, wash and dry them well. Spoon the chicken into the leaves, scatter with the almonds and serve 2 per person."],
+   "pl": ["Nałóż na liście sałaty", "Oddziel 12 liści sałaty, umyj je i dokładnie osusz. Nałóż do środka kurczaka i posyp migdałami. Podawaj po 2 na osobę."]}
+ ]
+}

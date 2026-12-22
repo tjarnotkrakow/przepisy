@@ -1,0 +1,69 @@
+{
+ "slug": "racuchy-z-jablkami",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 25, "rest": 60},
+ "serves": 4,
+ "kcal_est": 740,
+ "en": {
+  "title": "Racuchy z Jabłkami",
+  "subtitle": "Thick little yeast pancakes full of tart apple, fried and dusted with icing sugar",
+  "cuisine": "Polish",
+  "tags": ["fritters", "fruit", "fried", "autumn"],
+  "intro": "A spoonful of yeast batter hits the hot oil and swells into a cushion with crisp, lacy edges and soft pieces of apple inside. Two are enough for dessert; four, after a light soup, make a Friday lunch in many Polish homes. Nobody expects them to be neat, and no two come out the same shape.",
+  "chef_tip": "Keep the heat at medium. Racuchy are thick, and in oil that is too hot they go brown while the middle stays raw. Test with one pancake and break it open before frying the rest.",
+  "make_ahead": "Mix the batter in the evening with half the yeast and leave it in the fridge overnight, adding the apples in the morning. Cold racuchy can be warmed for 5 minutes in a 160°C fan oven.",
+  "pairing": "Cold milk, or tea with raspberry syrup.",
+  "inspired_by": "Friday lunches in Polish homes"
+ },
+ "pl": {
+  "title": "Racuchy z jabłkami",
+  "subtitle": "Puszyste placuszki drożdżowe z kawałkami kwaśnych jabłek, smażone i posypane cukrem pudrem",
+  "cuisine": "polska",
+  "tags": ["kotleciki i racuchy", "owoce", "smażone", "jesień"],
+  "intro": "Łyżka drożdżowego ciasta ląduje na gorącym oleju i puchnie w oczach. Brzegi robią się chrupiące, środek zostaje pulchny, a jabłka miękną i puszczają kwaśny sok. Na deser wystarczą dwa, na obiad po lekkiej zupie idą cztery i zwykle ktoś jeszcze sprawdza, czy na półmisku coś zostało.",
+  "chef_tip": "Smaż na średnim ogniu. Racuchy są grube i na zbyt gorącym oleju zbrązowieją, zanim środek się zetnie. Najpierw usmaż jednego na próbę i rozerwij go, żeby zajrzeć do środka.",
+  "make_ahead": "Ciasto zarób wieczorem z połową drożdży i zostaw na noc w lodówce, a jabłka dodaj rano. Zimne racuchy odgrzewaj 5 minut w piekarniku, w 160°C z termoobiegiem.",
+  "pairing": "Zimne mleko albo herbata z sokiem malinowym.",
+  "inspired_by": "piątkowe obiady w domu"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [20, "g", "fresh yeast", "or 7 g instant dried yeast", "świeże drożdże", "albo 7 g drożdży instant"],
+   [250, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [2, "tbsp", "granulated sugar", "", "cukier", ""],
+   [300, "g", "plain flour", "white, not strong", "mąka pszenna", "typ 450–550"],
+   [1, "", "egg", "at room temperature", "jajko", "w temperaturze pokojowej"],
+   [16, "g", "vanilla sugar", "1 sachet", "cukier wanilinowy", "1 opakowanie"],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [30, "g", "unsalted butter", "melted and cooled", "masło", "roztopione i przestudzone"],
+   [2, "", "tart apples", "about 180 g each, such as Bramley or Granny Smith", "kwaśne jabłka", "po ok. 180 g, np. szara reneta lub antonówka"]
+  ]},
+  {"en": "For frying and dusting", "pl": "Smażenie i posypanie", "items": [
+   [120, "ml", "rapeseed oil", "for frying", "olej rzepakowy", "do smażenia"],
+   [2, "tbsp", "icing sugar", "", "cukier puder", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Wake the yeast", "Crumble the yeast into a bowl, add 1 teaspoon of the granulated sugar, 100 ml of the milk and 2 tablespoons of the flour. Stir until smooth and leave for 10 minutes, until the surface is foamy."],
+   "pl": ["Zrób rozczyn", "Pokrusz drożdże do miski, dodaj 1 łyżeczkę cukru, 100 ml mleka i 2 łyżki mąki. Rozmieszaj na gładko i odstaw na 10 minut, aż na wierzchu pojawi się piana."]},
+  {"timer": 5,
+   "en": ["Beat the batter", "Add the rest of the milk, flour and granulated sugar, then the egg, vanilla sugar and salt. Beat with a wooden spoon for about 5 minutes, until the batter is elastic and drops off in heavy ribbons. Beat in the melted butter."],
+   "pl": ["Wyrób ciasto", "Dodaj resztę mleka, mąki i cukru, jajko, cukier wanilinowy i sól. Wyrabiaj drewnianą łyżką około 5 minut, aż ciasto będzie elastyczne i zacznie ciężko z niej spływać. Na koniec wmieszaj roztopione masło."]},
+  {"timer": 50,
+   "en": ["Leave to rise", "Cover the bowl with a cloth and leave in a warm place for about 50 minutes. The batter should double in volume and be full of bubbles."],
+   "pl": ["Odstaw do wyrośnięcia", "Przykryj miskę ściereczką i postaw w ciepłym miejscu na około 50 minut. Ciasto ma podwoić objętość i być pełne bąbelków."]},
+  {"timer": null,
+   "en": ["Add the apples", "Peel and core the apples and cut them into 1 cm pieces only now, so they do not brown. Fold them in with a few strokes. The batter will sink a little, which does not matter."],
+   "pl": ["Dodaj jabłka", "Dopiero teraz obierz jabłka, wytnij gniazda i pokrój w kawałki po 1 cm, żeby nie ściemniały. Wmieszaj je kilkoma ruchami. Ciasto trochę opadnie i tak ma być."]},
+  {"timer": 6,
+   "en": ["Fry in batches", "Heat a third of the rapeseed oil in a wide pan over medium heat, to about 170°C. Drop in 5 or 6 heaped tablespoons of batter and fry for about 3 minutes on each side, until golden brown and springy in the middle. Fry the rest in two more batches, topping up the oil. You should get 16."],
+   "pl": ["Smaż partiami", "Na szerokiej patelni rozgrzej na średnim ogniu jedną trzecią oleju rzepakowego, do około 170°C. Nakładaj czubatą łyżką 5 lub 6 racuchów i smaż mniej więcej po 3 minuty z każdej strony, aż będą złotobrązowe, a środek sprężysty. Resztę usmaż w dwóch partiach, dolewając oleju. Wyjdzie 16 sztuk."]},
+  {"timer": null,
+   "en": ["Dust and serve", "Drain the racuchy on kitchen paper for a moment, sift the icing sugar over them and serve while they are hot, 4 per person."],
+   "pl": ["Posyp i podaj", "Osącz racuchy na ręczniku papierowym, oprósz przez sitko cukrem pudrem i podawaj gorące, po 4 na osobę."]}
+ ]
+}

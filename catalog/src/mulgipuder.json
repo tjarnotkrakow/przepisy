@@ -1,0 +1,69 @@
+{
+ "slug": "mulgipuder",
+ "category": "Main",
+ "country": "Estonia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 70, "rest": 0},
+ "serves": 4,
+ "kcal_est": 690,
+ "en": {
+  "title": "Mulgipuder",
+  "subtitle": "Coarse potato and barley mash from Mulgimaa with butter-fried onions and soured cream",
+  "cuisine": "Estonian",
+  "tags": ["potatoes", "porridge", "comfort food", "budget"],
+  "intro": "Barley steams on top of the potatoes in the same pot, and then the two are beaten together into a thick mash with chewy grains in it. The dish comes from Mulgimaa in southern Estonia, and since 2024 it has been on UNESCO's list of intangible heritage. It is often served with fried pork, but plenty of families stop at onions browned slowly in butter.",
+  "chef_tip": "Do not stir while the barley cooks, or the potatoes catch on the bottom. A heavy pot and the lowest heat matter here; if it starts to smell toasted, add 100 ml of hot water down the side.",
+  "make_ahead": "Leftovers keep for 3 days in the fridge. Shape the cold mash into patties, dust them with flour and fry in butter until crusty. It is worth cooking too much just for these.",
+  "pairing": "A glass of buttermilk or kefir, or a dark Estonian beer.",
+  "inspired_by": "Farmhouse cooking in Mulgimaa"
+ },
+ "pl": {
+  "title": "Mulgipuder",
+  "subtitle": "Ziemniaki tłuczone z kaszą jęczmienną, z cebulą smażoną na maśle i kwaśną śmietaną",
+  "cuisine": "estońska",
+  "tags": ["ziemniaki", "kasza", "comfort food", "tanie"],
+  "intro": "Kasza dochodzi w jednym garnku z ziemniakami, na samej górze, a potem wszystko razem się tłucze. Wychodzi gęste purée, w którym czuć jędrne ziarna. Mulgipuder pochodzi z Mulgimaa na południu Estonii i od 2024 roku jest na liście niematerialnego dziedzictwa UNESCO. Często podaje się go ze smażoną wieprzowiną, ale w wielu domach wystarcza sama cebula, długo rumieniona na maśle.",
+  "chef_tip": "Nie mieszaj, dopóki kasza się gotuje, bo ziemniaki przywrą do dna. Weź garnek z grubym dnem i ustaw najmniejszy ogień. Jeśli poczujesz, że coś się przypala, wlej po ściance 100 ml gorącej wody.",
+  "make_ahead": "Resztki postoją w lodówce 3 dni. Z zimnej masy uformuj placuszki, oprósz mąką i usmaż na maśle na chrupiąco. Dla nich samych warto ugotować więcej.",
+  "pairing": "Szklanka maślanki lub kefiru albo ciemne piwo.",
+  "inspired_by": "wiejska kuchnia Mulgimaa"
+ },
+ "ingredients": [
+  {"en": "For the mash", "pl": "Ziemniaki z kaszą", "items": [
+   [1000, "g", "floury potatoes", "peeled weight about 850 g", "ziemniaki mączyste", "po obraniu około 850 g"],
+   [150, "g", "pearl barley", "", "kasza jęczmienna perłowa", ""],
+   [1000, "ml", "water", "", "woda", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [100, "ml", "whole milk", "hot", "mleko 3,2%", "gorące"],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [1, "pinch", "black pepper", "freshly ground", "czarny pieprz mielony", "świeżo zmielony"]
+  ]},
+  {"en": "For the onions", "pl": "Cebula", "items": [
+   [3, "", "onions", "about 450 g in total, sliced", "cebule", "razem około 450 g, w piórkach"],
+   [40, "g", "unsalted butter", "", "masło", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [160, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [15, "g", "chives", "finely cut", "szczypiorek", "drobno posiekany"],
+   [200, "g", "rye bread", "dark, 4 slices", "chleb żytni", "ciemny, 4 kromki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Fill the pot", "Peel the potatoes and cut them into 4 cm chunks. Put them in a heavy pot and sprinkle over the salt. Rinse the barley in a sieve until the water runs clear, spread it over the potatoes in an even layer and pour in the water gently, so that the barley stays on top."],
+   "pl": ["Ułóż wszystko w garnku", "Obierz ziemniaki, pokrój na kawałki około 4 cm, włóż do garnka z grubym dnem i posól. Kaszę płucz na sicie, aż woda będzie czysta, i rozłóż ją równą warstwą na ziemniakach. Wlej wodę ostrożnie, tak żeby kasza została na górze."]},
+  {"timer": 55,
+   "en": ["Cook without stirring", "Bring to the boil, turn the heat down as low as it will go and cover. Cook for 50–55 minutes without stirring, until the barley is tender and the potatoes are falling apart. Most of the water should be gone."],
+   "pl": ["Gotuj bez mieszania", "Zagotuj, zmniejsz ogień do minimum i przykryj garnek. Gotuj 50–55 minut i nie mieszaj. Kasza ma być miękka, ziemniaki powinny się rozpadać, a większość wody zniknąć."]},
+  {"timer": 25,
+   "en": ["Brown the onions", "Meanwhile melt 40 g of butter in a wide frying pan over a medium-low heat. Fry the onions for 20–25 minutes, stirring often, until they are soft, sweet and well browned."],
+   "pl": ["Zrumień cebulę", "Gdy ziemniaki się gotują, rozpuść 40 g masła na szerokiej patelni, na niezbyt dużym ogniu. Smaż cebulę 20–25 minut, często mieszając, aż będzie miękka, słodka i mocno rumiana."]},
+  {"timer": null,
+   "en": ["Mash", "If there is a lot of liquid left, pour some of it into a cup. Add the hot milk and the other 40 g of butter and mash with a potato masher or a strong wooden spoon. The mash should be thick and coarse, with whole grains of barley; loosen it with the saved liquid if it is stiff. Season with the pepper."],
+   "pl": ["Utłucz ziemniaki", "Jeśli zostało dużo płynu, odlej trochę do kubka. Dodaj gorące mleko i drugie 40 g masła, a potem utłucz wszystko tłuczkiem albo mocną drewnianą łyżką. Masa ma być gęsta, z całymi ziarnami kaszy. Zbyt gęstą rozrzedź odlanym płynem. Dopraw pieprzem."]},
+  {"timer": 5,
+   "en": ["Rest and serve", "Cover the pot and leave it off the heat for 5 minutes, so that the barley takes up the milk. Spoon into four bowls, make a hollow in the middle and fill it with the onions and their butter. Serve with sour cream, chives and rye bread."],
+   "pl": ["Odstaw i podaj", "Przykryj garnek i zostaw na 5 minut poza ogniem, żeby kasza wchłonęła mleko. Nałóż do czterech misek, zrób w środku dołek i włóż do niego cebulę razem z masłem. Podaj ze śmietaną, szczypiorkiem i żytnim chlebem."]}
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "bitterballen",
+ "category": "Starter",
+ "country": "Netherlands",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 175, "rest": 240},
+ "serves": 8,
+ "kcal_est": 470,
+ "en": {
+  "title": "Bitterballen",
+  "subtitle": "Crisp Dutch beef ragout balls with a melting middle, served with sharp mustard",
+  "cuisine": "Dutch",
+  "tags": ["fried", "beef", "party", "sharing"],
+  "intro": "Order a round of beer in a Dutch café around five o'clock and a plate of these usually follows. They contain no bitters; the name comes from the bittertje, the glass of herbal spirit they were served with. Under a double coat of crumbs sits a beef ragout so thick that it can be rolled when cold, and it turns liquid again in the hot oil.",
+  "chef_tip": "Everything depends on cold: roll the ragout straight from the fridge, and chill the coated balls again if the kitchen is warm. A gap in the crumbs means a burst ball, so patch thin places with egg and more crumbs.",
+  "make_ahead": "Freeze the coated balls on a tray, then bag them for up to 3 months. Fry from frozen at 170°C for 6–7 minutes, in small batches.",
+  "pairing": "A Dutch pilsner or a small glass of jenever.",
+  "inspired_by": "the snack menu of Dutch brown cafés"
+ },
+ "pl": {
+  "title": "Bitterballen",
+  "subtitle": "Chrupiące holenderskie kulki z wołowym ragoût, płynne w środku, z ostrą musztardą",
+  "cuisine": "holenderska",
+  "tags": ["smażone", "wołowina", "na imprezę", "do dzielenia się"],
+  "intro": "Koło piątej po południu w holenderskiej knajpie do piwa zamawia się talerz bitterballen. Gorzkie nie są: nazwa pochodzi od bittertje, czyli kieliszka ziołowej wódki, do którego je kiedyś podawano. W podwójnej panierce kryje się ragoût z duszonej wołowiny, na zimno tak gęste, że da się z niego toczyć kulki. W gorącym oleju znowu robi się płynne, więc pierwszą kulkę lepiej przekroić i chwilę odczekać.",
+  "chef_tip": "Pracuj na zimno. Kulki tocz prosto z lodówki, a jeśli w kuchni jest ciepło, schłódź je jeszcze raz po panierowaniu. Każda szpara w panierce skończy się wyciekiem do oleju, więc cienkie miejsca zaklej jajkiem i bułką.",
+  "make_ahead": "Obtoczone kulki zamroź na tacy i przesyp do woreczka, wytrzymają 3 miesiące. Smaż bez rozmrażania w 170°C przez 6–7 minut, małymi partiami.",
+  "pairing": "Pilsner albo kieliszek jenevera, czyli holenderskiej jałowcówki.",
+  "inspired_by": "przekąski z holenderskich knajpek"
+ },
+ "ingredients": [
+  {"en": "For the braised beef", "pl": "Wołowina", "items": [
+   [500, "g", "beef shin", "or chuck, in 4 cm pieces", "pręga wołowa", "albo łopatka, w kawałkach po 4 cm"],
+   [800, "ml", "beef stock", "low-salt", "bulion wołowy", "mało słony"],
+   [1, "", "onion", "about 120 g, halved", "cebula", "ok. 120 g, przekrojona na pół"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [2, "", "thyme sprigs", "", "gałązki tymianku", ""]
+  ]},
+  {"en": "For the ragout", "pl": "Ragoût", "items": [
+   [75, "g", "unsalted butter", "", "masło", ""],
+   [90, "g", "plain flour", "", "mąka pszenna", ""],
+   [15, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [0.5, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "For coating and frying", "pl": "Panierka i smażenie", "items": [
+   [60, "g", "plain flour", "", "mąka pszenna", ""],
+   [3, "", "eggs", "medium", "jajka", "średnie"],
+   [200, "g", "breadcrumbs", "fine and dry", "bułka tarta", "drobna i sucha"],
+   [1000, "ml", "sunflower oil", "for deep frying", "olej słonecznikowy", "do głębokiego smażenia"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [80, "g", "Dijon mustard", "or another sharp mustard", "musztarda dijon", "albo inna ostra"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 140,
+   "en": ["Braise the beef", "Put the beef, stock, onion, bay leaves and thyme in a heavy pan. Bring to the boil, skim, cover and simmer over a low heat for about 2 hours and 20 minutes, until the meat falls apart under a fork."],
+   "pl": ["Uduś wołowinę", "Włóż do garnka z grubym dnem mięso, cebulę, liście laurowe i tymianek, wlej bulion. Zagotuj, zbierz szumowiny, przykryj i duś na małym ogniu około 2 godziny i 20 minut, aż mięso będzie się rozpadać pod widelcem."]},
+  {"timer": null,
+   "en": ["Shred the meat", "Lift out the beef and pull it into fine shreds, no longer than 1 cm, or the balls will not hold together. Strain the stock, discard the onion and herbs, and measure 450 ml; top up with water if there is less."],
+   "pl": ["Rozdrobnij mięso", "Wyjmij wołowinę, rozdziel widelcami na włókna i posiekaj tak, żeby nie były dłuższe niż 1 cm. Z większymi kawałkami kulki się rozpadną. Przecedź wywar, cebulę i zioła wyrzuć. Odmierz 450 ml; jeśli wyszło mniej, dolej wody."]},
+  {"timer": 15,
+   "en": ["Cook the ragout", "Melt the butter, stir in 90 g of flour and cook for 3 minutes without browning. Whisk in the hot stock in four or five additions, then simmer for 5 minutes until the paste comes away from the pan. Stir in the beef, parsley, nutmeg and pepper, and salt to taste."],
+   "pl": ["Ugotuj ragoût", "Rozpuść masło, wsyp 90 g mąki i smaż 3 minuty, nie rumieniąc. Gorący wywar wlewaj w czterech, pięciu porcjach, cały czas mieszając trzepaczką. Gotuj 5 minut na małym ogniu, aż gęsta masa zacznie odchodzić od garnka. Dodaj mięso, natkę, gałkę i pieprz, dosól do smaku."]},
+  {"timer": 240,
+   "en": ["Chill until firm", "Spread the ragout in a shallow dish in a layer about 3 cm deep, press cling film onto the surface and cool. Chill for at least 4 hours, or overnight, until it is firm enough to cut with a spoon."],
+   "pl": ["Schłodź masę", "Rozprowadź ragoût w płaskim naczyniu warstwą grubości około 3 cm, przykryj folią tak, żeby dotykała powierzchni, i wystudź. Wstaw do lodówki co najmniej na 4 godziny albo na noc, aż masa stężeje na tyle, że da się ją kroić łyżką."]},
+  {"timer": null,
+   "en": ["Roll and coat", "Shape 32 balls of about 28 g each. Put 60 g of flour, the beaten eggs and the breadcrumbs in three bowls. Roll each ball in flour, egg and crumbs, then once more in egg and crumbs. Chill while the oil heats."],
+   "pl": ["Uformuj i opanieruj", "Uformuj 32 kulki po około 28 g. Przygotuj trzy miski: z 60 g mąki, z roztrzepanymi jajkami i z bułką tartą. Każdą kulkę obtocz w mące, jajku i bułce, a potem jeszcze raz w jajku i bułce. Zanim olej się rozgrzeje, trzymaj je w lodówce."]},
+  {"timer": 20,
+   "en": ["Fry in batches", "Heat the sunflower oil to 180°C in a deep pan filled no more than halfway. Fry 6–7 balls at a time for 3–4 minutes, until dark golden, and drain on kitchen paper. Let the oil return to temperature between batches."],
+   "pl": ["Smaż partiami", "W głębokim garnku, napełnionym najwyżej do połowy, rozgrzej olej do 180°C. Smaż po 6–7 kulek przez 3–4 minuty, aż będą ciemnozłote, i odsącz na papierowym ręczniku. Przed każdą kolejną partią poczekaj, aż olej znowu się nagrzeje."]},
+  {"timer": 2,
+   "en": ["Serve with mustard", "Leave the balls for 2 minutes, because the ragout inside is far hotter than the crust. Serve 4 per person with the mustard for dipping."],
+   "pl": ["Podaj z musztardą", "Odczekaj 2 minuty, bo nadzienie jest dużo gorętsze od panierki i łatwo się poparzyć. Podawaj po 4 kulki na osobę, z musztardą do maczania."]}
+ ]
+}

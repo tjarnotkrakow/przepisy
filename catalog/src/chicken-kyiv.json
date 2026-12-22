@@ -1,0 +1,83 @@
+{
+ "slug": "chicken-kyiv",
+ "category": "Main",
+ "country": "Ukraine",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 45, "rest": 60},
+ "serves": 4,
+ "kcal_est": 900,
+ "en": {
+  "title": "Chicken Kyiv",
+  "subtitle": "Crumbed chicken breast filled with garlic and herb butter, with mashed potato",
+  "cuisine": "Ukrainian",
+  "tags": ["chicken", "fried", "potatoes", "for guests"],
+  "intro": "Everything depends on one moment: you cut into the crisp crumb and hot herb butter runs out onto the mash. For that to happen the butter has to go in frozen and the meat has to be sealed all round. A short fry gives the colour, and the oven finishes the chicken without burning the crust.",
+  "chef_tip": "Butter leaks through gaps in the meat, so look over every parcel before crumbing and press the edges together. The second layer of egg and breadcrumbs closes any small cracks that are left.",
+  "make_ahead": "Crumbed, uncooked Kyivs keep for 1 day in the fridge. You can also freeze them; thaw overnight in the fridge before frying.",
+  "pairing": "A crisp cucumber salad and a glass of dry Riesling or cold beer.",
+  "inspired_by": "Ukrainian restaurant classics"
+ },
+ "pl": {
+  "title": "Kurczak po kijowsku",
+  "subtitle": "Panierowana pierś kurczaka z masłem czosnkowo-ziołowym, podana z puree ziemniaczanym",
+  "cuisine": "ukraińska",
+  "tags": ["kurczak", "smażone", "ziemniaki", "dla gości"],
+  "intro": "Całe danie sprowadza się do jednej chwili: przekrawasz chrupiącą panierkę i na puree wypływa gorące masło z ziołami. Żeby się udało, masło musi być zmrożone, a mięso dokładnie zamknięte ze wszystkich stron. Krótkie smażenie daje kolor, a w piekarniku mięso dochodzi, zanim panierka zdąży się przypalić.",
+  "chef_tip": "Masło ucieka przez dziury w mięsie, więc przed panierowaniem obejrzyj każdy kotlet i mocno dociśnij brzegi. Druga warstwa jajka i bułki zaklei drobne szczeliny.",
+  "make_ahead": "Opanierowane, surowe kotlety wytrzymają w lodówce 1 dzień. Można je też zamrozić; przed smażeniem rozmrażaj je przez noc w lodówce.",
+  "pairing": "Mizeria, a do picia kieliszek wytrawnego rieslinga albo zimne piwo.",
+  "inspired_by": "klasyka ukraińskich restauracji"
+ },
+ "ingredients": [
+  {"en": "For the herb butter", "pl": "Masło ziołowe", "items": [
+   [80, "g", "unsalted butter", "softened", "masło", "miękkie"],
+   [2, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [10, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [5, "g", "fresh dill", "finely chopped", "koperek", "drobno posiekany"]
+  ]},
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [640, "g", "chicken breast", "4 fillets of about 160 g each", "filet z piersi kurczaka", "4 sztuki po około 160 g"],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [2, "", "eggs", "beaten", "jajka", "roztrzepane"],
+   [150, "g", "breadcrumbs", "fine and dry", "bułka tarta", "drobna"],
+   [400, "ml", "rapeseed oil", "for frying", "olej rzepakowy", "do smażenia"]
+  ]},
+  {"en": "For the mash", "pl": "Puree", "items": [
+   [800, "g", "floury potatoes", "peeled, cut into chunks", "ziemniaki mączyste", "obrane, pokrojone na kawałki"],
+   [1500, "ml", "water", "for boiling", "woda", "do gotowania"],
+   [100, "ml", "whole milk", "hot", "mleko 3,2%", "gorące"],
+   [30, "g", "unsalted butter", "", "masło", ""]
+  ]},
+  {"en": "For seasoning", "pl": "Przyprawy", "items": [
+   [null, "", "fine sea salt", "for the butter, chicken and mash", "drobna sól morska", "do masła, mięsa i puree"],
+   [null, "", "black pepper", "freshly ground", "czarny pieprz", "świeżo mielony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the herb butter", "Mix the 80 g of butter with the garlic, parsley, dill and a pinch of salt and pepper. On cling film, shape it into a roll as thick as a thumb and freeze for 30 minutes, until hard. Cut into 4 batons."],
+   "pl": ["Zrób masło ziołowe", "Wymieszaj 80 g masła z czosnkiem, natką, koperkiem oraz szczyptą soli i pieprzu. Na folii spożywczej uformuj wałek grubości kciuka i włóż na 30 minut do zamrażarki, aż stwardnieje. Pokrój na 4 słupki."]},
+  {"timer": null,
+   "en": ["Flatten the chicken", "Slice each fillet horizontally, not quite through, and open it like a book. Cover with cling film and pound to about 6 mm, thinner at the edges. Season with salt and pepper."],
+   "pl": ["Rozbij mięso", "Każdy filet natnij z boku, równolegle do deski, ale nie do końca, i rozłóż jak książkę. Przykryj folią i rozbij na grubość około 6 mm, przy brzegach cieniej. Oprósz solą i pieprzem."]},
+  {"timer": null,
+   "en": ["Wrap the butter", "Lay a baton of frozen butter on each piece of chicken. Fold in the short sides, then roll up tightly into an oval parcel. Press the edges together so that no butter shows anywhere."],
+   "pl": ["Zawiń masło", "Na każdym kawałku mięsa połóż słupek zmrożonego masła. Załóż krótsze boki do środka i ciasno zwiń w owalny kotlet. Dociśnij brzegi, żeby nigdzie nie było widać masła."]},
+  {"timer": 30,
+   "en": ["Crumb twice", "Coat the parcels in flour, then egg, then breadcrumbs, and then once more in egg and breadcrumbs. Press the crumbs on with your hands. Chill for 30 minutes so that the coating sets and the butter hardens again."],
+   "pl": ["Opanieruj dwa razy", "Obtocz kotlety w mące, jajku i bułce, a potem jeszcze raz w jajku i bułce. Dociśnij panierkę dłońmi. Wstaw na 30 minut do lodówki, żeby się dobrze trzymała, a masło znów stwardniało."]},
+  {"timer": 20,
+   "en": ["Make the mash", "Boil the potatoes in the salted water for about 20 minutes, until tender. Drain, let the steam escape, and mash with the hot milk and the remaining 30 g of butter. Season with salt and keep warm under a lid."],
+   "pl": ["Zrób puree", "Gotuj ziemniaki w osolonej wodzie około 20 minut, do miękkości. Odcedź, odparuj i utłucz z gorącym mlekiem oraz pozostałymi 30 g masła. Dopraw solą i trzymaj w cieple pod pokrywką."]},
+  {"timer": 6,
+   "en": ["Fry until golden", "Heat the oven to 180°C fan. Heat the oil in a 24 cm pan to 170°C; it should be about 1 cm deep. Fry the Kyivs two at a time for 5–6 minutes, turning, until golden all over."],
+   "pl": ["Obsmaż na złoto", "Rozgrzej piekarnik do 180°C z termoobiegiem. Na patelni o średnicy 24 cm rozgrzej olej do 170°C; warstwa powinna mieć około 1 cm. Smaż po dwa kotlety 5–6 minut, obracając, aż będą złote ze wszystkich stron."]},
+  {"timer": 12,
+   "en": ["Finish in the oven", "Move the Kyivs to a baking tray and bake for 10–12 minutes. The chicken is done when the meat, not the butter, reaches 74°C."],
+   "pl": ["Dopiecz w piekarniku", "Przełóż kotlety na blachę i piecz 10–12 minut. Kurczak jest gotowy, gdy termometr wbity w mięso, a nie w masło, pokaże 74°C."]},
+  {"timer": null,
+   "en": ["Serve", "Let the Kyivs stand for 3 minutes, then serve on the mash. Warn your guests that the butter inside is very hot and may squirt."],
+   "pl": ["Podaj", "Odczekaj 3 minuty i podaj kotlety na puree. Uprzedź gości, że masło w środku jest bardzo gorące i może trysnąć."]}
+ ]
+}

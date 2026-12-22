@@ -1,0 +1,66 @@
+{
+ "slug": "pulpo-a-la-gallega",
+ "category": "Starter",
+ "country": "Spain",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 15, "cook": 70, "rest": 15},
+ "serves": 6,
+ "kcal_est": 350,
+ "en": {
+  "title": "Pulpo a la Gallega",
+  "subtitle": "Tender boiled octopus on potatoes with paprika, coarse salt and olive oil",
+  "cuisine": "Spanish",
+  "tags": ["seafood", "potatoes", "sharing", "for guests"],
+  "intro": "Galicians call it polbo á feira, fairground octopus, because it was market-day food, boiled in big copper pots by women known as pulpeiras. It is still snipped with scissors onto a round wooden board and eaten with toothpicks. There is no sauce, only good oil, paprika and salt, so everything depends on the octopus being tender.",
+  "chef_tip": "Buy it frozen: freezing breaks down the tough fibres, which used to be done by beating the octopus on a stone. The cooking time depends on size, so test the thickest part of a tentacle, near the head, with a skewer.",
+  "make_ahead": "Boiled octopus keeps for 2 days in the fridge, covered with a little of its cooking water. Warm the slices in hot, not boiling, water for 1 minute before dressing them.",
+  "pairing": "A young Galician red such as Mencía, traditionally drunk from a white bowl, or a cold Albariño.",
+  "inspired_by": "Galician fairs and pulperías"
+ },
+ "pl": {
+  "title": "Pulpo a la gallega",
+  "subtitle": "Miękka ośmiornica na ziemniakach, z wędzoną papryką, grubą solą i oliwą",
+  "cuisine": "hiszpańska",
+  "tags": ["owoce morza", "ziemniaki", "do dzielenia się", "dla gości"],
+  "intro": "W hiszpańskiej Galicji mówią na nią polbo á feira, czyli ośmiornica z jarmarku. W dni targowe gotowały ją w miedzianych kotłach pulpeiras, kobiety, które żyły z tego fachu. Do dziś tnie się ją nożyczkami na okrągłą drewnianą deskę i je wykałaczkami. Sosu nie ma, jest tylko oliwa, papryka i gruba sól, dlatego ośmiornica musi być naprawdę miękka.",
+  "chef_tip": "Kup mrożoną, bo po rozmrożeniu mięso jest bardziej miękkie. Dawniej trzeba było w tym celu tłuc ośmiornicę o kamień. Czas gotowania zależy od wielkości, więc sprawdzaj patyczkiem najgrubszą część macki, tuż przy głowie.",
+  "make_ahead": "Ugotowana ośmiornica wytrzyma w lodówce 2 dni, podlana odrobiną wywaru. Przed podaniem zanurz plasterki na 1 minutę w gorącej, ale nie wrzącej wodzie.",
+  "pairing": "Młode czerwone wino z galicyjskiej mencíi, tradycyjnie pite z białej miseczki, albo zimne albariño.",
+  "inspired_by": "galicyjskie jarmarki i pulperías"
+ },
+ "ingredients": [
+  {"en": "For the octopus", "pl": "Ośmiornica", "items": [
+   [1200, "g", "octopus", "cleaned, frozen and thawed overnight in the fridge", "ośmiornica", "oczyszczona, mrożona, rozmrożona przez noc w lodówce"],
+   [4000, "ml", "water", "", "woda", ""],
+   [1, "", "onion", "about 150 g, peeled and halved", "cebula", "ok. 150 g, obrana i przekrojona na pół"],
+   [600, "g", "waxy potatoes", "of similar size, peeled", "ziemniaki sałatkowe", "podobnej wielkości, obrane"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [75, "ml", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [1.5, "tsp", "smoked paprika", "sweet pimentón", "papryka wędzona mielona", "słodka"],
+   [0.5, "tsp", "hot paprika", "", "papryka ostra mielona", ""],
+   [1.5, "tsp", "coarse sea salt", "", "gruba sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Dip the octopus", "Bring the water to the boil with the onion in your largest pot; leave the salt out. Hold the octopus by the head and lower it into the water for a few seconds, then lift it out. Do this three times: the tentacles curl up and the skin holds better."],
+   "pl": ["Zanurz ośmiornicę trzy razy", "W największym garnku zagotuj wodę z cebulą, bez soli. Chwyć ośmiornicę za głowę, zanurz na kilka sekund we wrzątku i wyjmij. Powtórz to w sumie trzy razy. Macki się podwiną, a skóra będzie się lepiej trzymać."]},
+  {"timer": 45,
+   "en": ["Simmer until tender", "Put the octopus back and leave it in. When the water returns to the boil, lower the heat and simmer gently for 40–45 minutes. It is done when a skewer slides into the thickest part as easily as into a boiled potato."],
+   "pl": ["Ugotuj do miękkości", "Włóż ośmiornicę do garnka i już jej nie wyjmuj. Gdy woda znów się zagotuje, zmniejsz ogień i gotuj 40–45 minut, tak żeby tylko pyrkało. Jest gotowa, kiedy patyczek wchodzi w najgrubsze miejsce równie łatwo jak w ugotowany ziemniak."]},
+  {"timer": 15,
+   "en": ["Rest in the water", "Turn off the heat and leave the octopus in the pot for 15 minutes, so that the meat relaxes and the skin does not peel off. Lift it out, drain it and cover."],
+   "pl": ["Zostaw w wywarze", "Wyłącz ogień i trzymaj ośmiornicę w garnku jeszcze 15 minut. Mięso odpocznie, a skóra nie będzie odchodzić. Wyjmij ją, odsącz i przykryj."]},
+  {"timer": 20,
+   "en": ["Boil the potatoes", "Put the whole potatoes into the same water and boil for about 20 minutes, until just tender. They turn slightly pink and take on the flavour of the octopus. Drain and slice 1 cm thick."],
+   "pl": ["Ugotuj ziemniaki", "Do tej samej wody włóż całe ziemniaki i gotuj ok. 20 minut, aż będą miękkie, ale się nie rozpadną. Lekko się zaróżowią i przejdą smakiem ośmiornicy. Odcedź je i pokrój w plastry grubości 1 cm."]},
+  {"timer": null,
+   "en": ["Cut the octopus", "Cut off the tentacles and snip them with scissors into slices 1 cm thick. Cut the head into strips. If the meat has gone cold, dip it in the hot cooking water for a few seconds."],
+   "pl": ["Potnij ośmiornicę", "Odetnij macki i potnij je nożyczkami na plasterki grubości 1 cm, a głowę na paski. Jeśli mięso wystygło, zanurz je na parę sekund w gorącym wywarze."]},
+  {"timer": null,
+   "en": ["Dress and serve", "Lay the potatoes on a wooden board or a warm plate and put the octopus on top. Sprinkle with the coarse salt first, then both kinds of paprika, and pour the olive oil over everything. Serve warm, with toothpicks and bread for the oil if you like."],
+   "pl": ["Dopraw i podaj", "Rozłóż ziemniaki na drewnianej desce albo na podgrzanym talerzu, a na nich ośmiornicę. Posyp najpierw grubą solą, potem obiema paprykami, i polej wszystko oliwą. Podawaj na ciepło, z wykałaczkami. Można dołożyć chleb do wycierania oliwy."]}
+ ]
+}

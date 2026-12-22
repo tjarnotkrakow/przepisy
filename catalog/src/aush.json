@@ -1,0 +1,84 @@
+{
+ "slug": "aush",
+ "category": "Soup",
+ "country": "Afghanistan",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 60, "rest": 0},
+ "serves": 6,
+ "kcal_est": 560,
+ "en": {
+  "title": "Aush",
+  "subtitle": "Thick noodle soup with beans, spinach, beef in tomato, garlic yoghurt and mint oil",
+  "cuisine": "Afghan",
+  "tags": ["noodles", "beef", "beans", "winter"],
+  "intro": "Aush is the soup Afghan families cook when it is cold outside or someone has caught a chill. Noodles go straight into the broth with chickpeas, kidney beans and spinach, so their starch thickens it. The minced beef stays separate in its own tomato sauce and is spooned on at the table, next to garlicky yoghurt and hot oil green with dried mint.",
+  "chef_tip": "Loosen the yoghurt with a ladle of hot soup before you add it, and do not let the pot boil afterwards. Iranian reshteh noodles are closest to the homemade ones, but they are salty, so taste before adding salt; linguine broken in half is a fair substitute.",
+  "make_ahead": "The beef sauce keeps for 3 days in the fridge or 3 months in the freezer. Noodles go on swelling in the soup, so add them only on the day and thin leftovers with stock.",
+  "pairing": "Warm naan and black tea with cardamom.",
+  "inspired_by": "Afghan winter home cooking"
+ },
+ "pl": {
+  "title": "Aush",
+  "subtitle": "Gęsta zupa z makaronem, fasolą i szpinakiem, z mięsem w pomidorach, jogurtem i oliwą miętową",
+  "cuisine": "afgańska",
+  "tags": ["kluski i nudle", "wołowina", "strączki", "zima"],
+  "intro": "Czym dla nas rosół, tym dla Afgańczyków aush: gotuje się go zimą i na przeziębienie. Jest jednak gęsty, prawie jak drugie danie, bo makaron gotuje się od razu w wywarze, razem z ciecierzycą, fasolą i szpinakiem. Mięso w sosie pomidorowym podaje się osobno i nakłada na wierzch, obok kleksa jogurtu z czosnkiem i oliwy z suszoną miętą.",
+  "chef_tip": "Jogurt najpierw zahartuj chochlą gorącej zupy, a gdy trafi do garnka, już jej nie gotuj. Najbliższy domowemu jest irański makaron reszte ze sklepu z żywnością bliskowschodnią, tylko że bywa słony, więc nie dosalaj zupy bez próbowania. Zamiast niego weź linguine przełamane na pół.",
+  "make_ahead": "Sos z mięsem wytrzyma 3 dni w lodówce i 3 miesiące w zamrażarce. Makaron w zupie cały czas pęcznieje, więc gotuj go w dniu podania, a to, co zostanie, rozrzedź bulionem.",
+  "pairing": "Ciepły chlebek naan i czarna herbata z kardamonem.",
+  "inspired_by": "afgańska kuchnia domowa na zimę"
+ },
+ "ingredients": [
+  {"en": "For the beef sauce", "pl": "Sos z mięsem", "items": [
+   [2, "tbsp", "olive oil", "for frying", "oliwa z oliwek", "do smażenia"],
+   [1, "", "onion", "about 150 g, finely chopped", "cebula", "ok. 150 g, drobno posiekana"],
+   [300, "g", "beef mince", "", "mielona wołowina", ""],
+   [2, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [250, "g", "passata", "", "passata pomidorowa", ""],
+   [0.5, "tsp", "chilli flakes", "", "płatki chili", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1, "tbsp", "olive oil", "for frying", "oliwa z oliwek", "do smażenia"],
+   [1, "", "onion", "about 150 g, finely chopped", "cebula", "ok. 150 g, drobno posiekana"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [2000, "ml", "beef stock", "or chicken stock", "bulion wołowy", "albo drobiowy"],
+   [240, "g", "tinned chickpeas", "drained weight, 1 tin", "ciecierzyca z puszki", "waga po odsączeniu, 1 puszka"],
+   [240, "g", "tinned kidney beans", "drained weight, 1 tin", "czerwona fasola z puszki", "waga po odsączeniu, 1 puszka"],
+   [250, "g", "wheat noodles", "dried, thin and flat, or linguine", "chiński makaron pszenny", "suchy, cienki i płaski, albo linguine"],
+   [200, "g", "spinach", "roughly chopped", "szpinak", "grubo posiekany"]
+  ]},
+  {"en": "For the yoghurt and mint oil", "pl": "Jogurt i oliwa miętowa", "items": [
+   [300, "g", "Greek yoghurt", "at room temperature", "jogurt grecki", "w temperaturze pokojowej"],
+   [2, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tbsp", "olive oil", "for the mint", "oliwa z oliwek", "do mięty"],
+   [1, "tbsp", "dried mint", "", "suszona mięta", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Cook the beef sauce", "Heat 2 tbsp of olive oil and soften one onion for 5 minutes. Add the beef and fry for 5 minutes, breaking it up, until no pink is left. Stir in the coriander, passata, chilli and 0.5 tsp of salt and simmer for 20 minutes, until thick and glossy."],
+   "pl": ["Ugotuj sos z mięsem", "Na 2 łyżkach oliwy zeszklij jedną cebulę, zajmie to 5 minut. Dodaj wołowinę i smaż 5 minut, rozdrabniając łyżką, aż przestanie być różowa. Wsyp kolendrę, chili i 0,5 łyżeczki soli, wlej passatę. Duś 20 minut na małym ogniu, aż sos będzie gęsty."]},
+  {"timer": 8,
+   "en": ["Start the soup", "In a large pot fry the second onion in 1 tbsp of oil for 6–7 minutes, until golden. Add the chopped garlic and turmeric and stir for 1 minute."],
+   "pl": ["Zacznij zupę", "W dużym garnku podsmaż drugą cebulę na 1 łyżce oliwy, 6–7 minut, aż się zezłoci. Dorzuć posiekany czosnek i kurkumę i mieszaj jeszcze 1 minutę."]},
+  {"timer": 10,
+   "en": ["Add stock and pulses", "Pour in the stock, add the chickpeas and kidney beans and bring to the boil. Simmer for 10 minutes, so that the pulses take on the taste of the broth."],
+   "pl": ["Wlej bulion, dodaj strączki", "Wlej bulion, wsyp ciecierzycę i fasolę i doprowadź do wrzenia. Gotuj na małym ogniu 10 minut, żeby strączki przeszły smakiem wywaru."]},
+  {"timer": 10,
+   "en": ["Cook the noodles in the soup", "Add the noodles and cook for the time given on the packet, usually 6–10 minutes, stirring often at first so they do not stick. Stir in the spinach for the last 2 minutes. The soup should be thick; loosen it with a little hot water if you like."],
+   "pl": ["Ugotuj makaron w zupie", "Wrzuć makaron i gotuj tyle, ile podano na opakowaniu, zwykle 6–10 minut. Na początku często mieszaj, żeby się nie posklejał. Na ostatnie 2 minuty dodaj szpinak. Zupa ma być gęsta, ale jeśli wolisz rzadszą, dolej trochę gorącej wody."]},
+  {"timer": null,
+   "en": ["Mix the garlic yoghurt", "Beat the yoghurt with the grated garlic and 0.5 tsp of salt. Put a third aside for serving. Stir a ladle of hot soup into the rest, then take the pot off the heat and mix it in."],
+   "pl": ["Wymieszaj jogurt z czosnkiem", "Rozmieszaj jogurt ze startym czosnkiem i 0,5 łyżeczki soli. Jedną trzecią odłóż do podania. Do reszty wlej chochlę gorącej zupy, wymieszaj, zdejmij garnek z ognia i dopiero wtedy połącz jogurt z zupą."]},
+  {"timer": null,
+   "en": ["Make the mint oil", "Warm 2 tbsp of oil in a small pan until a pinch of mint sizzles in it. Take it off the heat, stir in all the mint and count to ten. Mint burns in seconds and turns bitter, so do not do this over the flame."],
+   "pl": ["Zrób oliwę miętową", "Podgrzej w rondelku 2 łyżki oliwy, aż wrzucona na próbę szczypta mięty zaskwierczy. Zdejmij z ognia, wsyp całą miętę i policz do dziesięciu. Nie rób tego na palniku, bo mięta przypala się w parę sekund i gorzknieje."]},
+  {"timer": null,
+   "en": ["Finish at the table", "Ladle the soup into 6 bowls. Spoon the beef sauce into the middle, add a swirl of the reserved yoghurt and trickle the mint oil on top."],
+   "pl": ["Nałóż do misek", "Nalej zupę do 6 misek. Na środek nałóż sos z mięsem, obok daj po kleksie odłożonego jogurtu i skrop wszystko oliwą miętową."]}
+ ]
+}

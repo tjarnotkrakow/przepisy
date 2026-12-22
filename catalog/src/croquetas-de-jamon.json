@@ -1,0 +1,70 @@
+{
+ "slug": "croquetas-de-jamon",
+ "category": "Starter",
+ "country": "Spain",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 40, "cook": 45, "rest": 240},
+ "serves": 6,
+ "kcal_est": 550,
+ "en": {
+  "title": "Croquetas de Jamón",
+  "subtitle": "Crisp breadcrumbed croquettes with a soft béchamel and serrano ham filling",
+  "cuisine": "Spanish",
+  "tags": ["fried", "pork", "snack", "party"],
+  "intro": "Every Spanish bar has its own croquetas, and people argue about whose are best. The filling is nothing more than a thick béchamel with finely chopped ham, cooked slowly until it comes away from the pan. Chilled, it is firm enough to shape; fried, it turns soft and creamy again inside a thin, crunchy crust.",
+  "chef_tip": "Buy the ham in one thick piece or in thick slices and chop it by hand: ham blitzed in a food processor turns to paste. If the mixture still sticks to your hands after chilling, put it in the freezer for 20 minutes.",
+  "make_ahead": "The filling keeps for a day in the fridge. Breaded croquetas freeze well: fry them from frozen, 4–5 minutes in small batches.",
+  "pairing": "A chilled fino sherry or a dry cava, plus a few olives on the side.",
+  "inspired_by": "Traditional Spanish home cooking"
+ },
+ "pl": {
+  "title": "Croquetas de jamón",
+  "subtitle": "Hiszpańskie krokieciki z gęstego beszamelu z szynką serrano, w chrupiącej panierce",
+  "cuisine": "hiszpańska",
+  "tags": ["smażone", "wieprzowina", "przekąska", "na imprezę"],
+  "intro": "W Hiszpanii każdy bar ma swoje croquetas i każdy uważa swoje za najlepsze. W środku jest tylko gęsty beszamel z drobno posiekaną szynką, gotowany cierpliwie, aż zacznie odchodzić od garnka. Po schłodzeniu masa daje się formować, a po usmażeniu znów robi się miękka i kremowa pod cienką, chrupiącą panierką.",
+  "chef_tip": "Poproś w sklepie o szynkę w jednym kawałku albo w grubszych plastrach i posiekaj ją nożem – z malaksera wychodzi papka. Jeśli schłodzona masa nadal klei się do rąk, włóż ją na 20 minut do zamrażarki.",
+  "make_ahead": "Masa może czekać w lodówce do następnego dnia. Opanierowane croquetas dobrze się mrożą: smaż je bez rozmrażania, małymi partiami, przez 4–5 minut.",
+  "pairing": "Schłodzone sherry fino albo wytrawna cava, a do tego miseczka oliwek.",
+  "inspired_by": "tradycyjna hiszpańska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the béchamel", "pl": "Beszamel", "items": [
+   [90, "g", "plain flour", "", "mąka pszenna", ""],
+   [80, "g", "butter", "", "masło", ""],
+   [800, "ml", "whole milk", "warm", "mleko 3,2%", "ciepłe"],
+   [120, "g", "jamón serrano", "finely chopped", "szynka serrano", "drobno posiekana"],
+   [1, "pinch", "ground nutmeg", "freshly grated if possible", "mielona gałka muszkatołowa", "najlepiej świeżo starta"],
+   [null, "", "black pepper", "freshly ground, to taste; the ham brings enough salt", "czarny pieprz", "świeżo mielony, do smaku; soli wystarczy z szynki"]
+  ]},
+  {"en": "For coating and frying", "pl": "Panierka i smażenie", "items": [
+   [2, "", "eggs", "beaten", "jajka", "roztrzepane"],
+   [150, "g", "plain breadcrumbs", "fine", "bułka tarta", "drobna"],
+   [1000, "ml", "sunflower oil", "for deep frying", "olej słonecznikowy", "do głębokiego smażenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 4,
+   "en": ["Make the roux", "Melt the butter in a heavy-based pan over medium heat. Tip in all the flour and whisk until smooth. Cook for 3–4 minutes, stirring all the time, until it smells biscuity but has not taken on any colour."],
+   "pl": ["Zrób zasmażkę", "Rozpuść masło w garnku z grubym dnem na średnim ogniu. Wsyp całą mąkę i wymieszaj trzepaczką na gładko. Smaż 3–4 minuty, cały czas mieszając, aż zasmażka zacznie pachnieć herbatnikami. Nie powinna się zrumienić."]},
+  {"timer": 10,
+   "en": ["Add the milk", "Pour in the warm milk a ladleful at a time, whisking until smooth before you add more. When all the milk is in, bring to a gentle simmer, whisking constantly, about 10 minutes in all."],
+   "pl": ["Wlej mleko", "Dolewaj ciepłe mleko po jednej chochli i za każdym razem mieszaj trzepaczką, aż znikną grudki. Gdy wlejesz całe mleko, doprowadź sos do lekkiego wrzenia, nie przestając mieszać. W sumie zajmie to około 10 minut."]},
+  {"timer": 15,
+   "en": ["Cook until thick", "Stir in the serrano ham, nutmeg and a little black pepper. Cook over low heat for about 15 minutes, stirring with a wooden spoon and scraping the bottom, until the mixture is very thick and comes away from the sides of the pan."],
+   "pl": ["Odparuj masę", "Dodaj szynkę, gałkę i trochę pieprzu. Gotuj na małym ogniu około 15 minut. Mieszaj drewnianą łyżką, sięgając do samego dna, aż masa będzie bardzo gęsta i zacznie odchodzić od ścianek garnka."]},
+  {"timer": 240,
+   "en": ["Chill", "Spread the mixture in a shallow dish and press cling film directly onto the surface so no skin forms. Leave to cool, then chill for at least 4 hours, or overnight, until firm."],
+   "pl": ["Schłodź", "Przełóż masę do płaskiego naczynia i przykryj folią tak, żeby dotykała powierzchni – wtedy nie zrobi się kożuch. Ostudź i wstaw do lodówki na co najmniej 4 godziny albo na całą noc, aż stężeje."]},
+  {"timer": null,
+   "en": ["Shape and coat", "With lightly oiled hands, roll the mixture into about 24 short cylinders, roughly 40 g each. Dip each one in the beaten eggs, let the excess drip off, then roll in the breadcrumbs. Leave no gaps, or the filling will leak into the oil."],
+   "pl": ["Uformuj i opanieruj", "Dłońmi lekko natłuszczonymi olejem uformuj około 24 krótkich wałeczków, mniej więcej po 40 g. Każdy zanurz w roztrzepanych jajkach, odczekaj, aż nadmiar spłynie, i obtocz w bułce tartej. Panierka musi być szczelna, inaczej nadzienie wypłynie do oleju."]},
+  {"timer": 3,
+   "en": ["Fry", "Heat the sunflower oil to 180°C in a deep pan; a pinch of breadcrumbs should sizzle at once. Fry the croquetas in batches of 5–6 for 2–3 minutes, turning them, until golden brown. Let the oil heat up again between batches."],
+   "pl": ["Usmaż", "W głębokim garnku rozgrzej olej do 180°C – szczypta bułki tartej powinna od razu zaskwierczeć. Smaż po 5–6 sztuk przez 2–3 minuty, obracając, aż będą złotobrązowe. Przed następną partią poczekaj, aż olej znów się rozgrzeje."]},
+  {"timer": null,
+   "en": ["Drain and serve", "Drain the croquetas on a wire rack or kitchen paper and wait a couple of minutes before serving. The crust cools quickly, but the filling stays very hot."],
+   "pl": ["Odsącz i podaj", "Odsącz croquetas na kratce lub ręczniku papierowym i odczekaj parę minut przed podaniem. Panierka szybko stygnie, ale nadzienie jeszcze długo parzy."]}
+ ]
+}

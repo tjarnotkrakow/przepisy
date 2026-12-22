@@ -1,0 +1,69 @@
+{
+ "slug": "umngqusho",
+ "category": "Main",
+ "country": "South Africa",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 160, "rest": 720},
+ "serves": 6,
+ "kcal_est": 460,
+ "en": {
+  "title": "Umngqusho",
+  "subtitle": "Slow-cooked white maize and beans with potato, butter and a little chilli",
+  "cuisine": "South African",
+  "tags": ["beans", "slow-cooked", "budget", "make ahead"],
+  "intro": "Umngqusho is what Xhosa families put on the stove in the morning and eat in the evening: samp, which is dried white maize broken into chunks, and speckled sugar beans. After a night in water and a few hours of quiet simmering the maize is chewy in the middle and creamy outside. Nelson Mandela often named it as his favourite food.",
+  "chef_tip": "Samp is sold online and in some African shops. Dried white hominy from a Latin American shop works in the same way; with tinned hominy use 800 g drained and add it only with the potatoes.",
+  "make_ahead": "It thickens a lot as it cools, so add water when you reheat it. It lasts 4 days in the fridge and 3 months in the freezer.",
+  "pairing": "Amasi, the South African soured milk; kefir is the closest substitute.",
+  "inspired_by": "Xhosa home cooking in the Eastern Cape"
+ },
+ "pl": {
+  "title": "Umngqusho",
+  "subtitle": "Długo gotowana biała kukurydza z fasolą, ziemniakami, masłem i odrobiną chili",
+  "cuisine": "południowoafrykańska",
+  "tags": ["strączki", "długo gotowane", "tanie", "do zrobienia wcześniej"],
+  "intro": "Rano wstawia się garnek, wieczorem siada do stołu – tak gotują umngqusho rodziny Xhosa z Przylądka Wschodniego. Podstawą jest samp, czyli suszona i łamana biała kukurydza, do tego nakrapiana fasola. Po nocy w wodzie i kilku godzinach na małym ogniu ziarna są kremowe, ale sprężyste w środku, trochę jak pęczak. Nelson Mandela często mówił, że to jego ulubione jedzenie.",
+  "chef_tip": "Samp kupisz przez internet i w niektórych sklepach afrykańskich. Tak samo gotuje się suszoną białą kukurydzę hominy ze sklepów latynoskich. Jeśli masz hominy z puszki, weź 800 g po odsączeniu i dodaj ją dopiero razem z ziemniakami.",
+  "make_ahead": "Po wystudzeniu bardzo gęstnieje, więc przy odgrzewaniu dolej wody. W lodówce wytrzyma 4 dni, w zamrażarce 3 miesiące.",
+  "pairing": "Amasi, czyli południowoafrykańskie zsiadłe mleko; u nas najbliżej mu do kefiru.",
+  "inspired_by": "domowa kuchnia ludu Xhosa"
+ },
+ "ingredients": [
+  {"en": "For the maize and beans", "pl": "Kukurydza i fasola", "items": [
+   [300, "g", "samp", "or dried white hominy maize", "samp (łamana biała kukurydza)", "albo suszona kukurydza hominy"],
+   [200, "g", "dried pinto beans", "or sugar beans or borlotti beans", "fasola pinto sucha", "albo borlotti lub inna nakrapiana"],
+   [2000, "ml", "water", "plus more for soaking", "woda", "plus woda do moczenia"]
+  ]},
+  {"en": "To finish", "pl": "Dodatki", "items": [
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [2, "", "onions", "chopped", "cebule", "posiekane"],
+   [1, "", "red chilli", "finely chopped", "czerwona papryczka chili", "drobno posiekana"],
+   [300, "g", "potatoes", "peeled, cut into 2 cm cubes", "ziemniaki", "obrane, pokrojone w kostkę 2 cm"],
+   [500, "ml", "vegetable stock", "hot", "bulion warzywny", "gorący"],
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak overnight", "Rinse the samp and the beans until the water is no longer cloudy. Put them in a large bowl, cover with plenty of cold water and leave for 12 hours; both will nearly double in size."],
+   "pl": ["Namocz na noc", "Płucz kukurydzę i fasolę, aż woda przestanie być mętna. Włóż je do dużej miski, zalej sporą ilością zimnej wody i zostaw na 12 godzin. Ziarna napęcznieją i prawie podwoją objętość."]},
+  {"timer": 10,
+   "en": ["Boil hard", "Drain, rinse and tip everything into a heavy pot with the 2000 ml water. Bring to the boil and boil briskly for 10 minutes, which makes the beans safe to eat. Skim off the foam."],
+   "pl": ["Zagotuj na dużym ogniu", "Odcedź i opłucz ziarna, przesyp do garnka z grubym dnem i wlej 2000 ml wody. Doprowadź do wrzenia i gotuj na dużym ogniu 10 minut. Nie skracaj tego czasu, bo niedogotowana fasola szkodzi. Zbierz pianę."]},
+  {"timer": 120,
+   "en": ["Simmer slowly", "Turn the heat down, half cover the pot and simmer for about 2 hours. Stir every 20 minutes and scrape the bottom, because the maize likes to stick. Add hot water if the grains are no longer covered. They should be tender but still a little chewy."],
+   "pl": ["Gotuj powoli", "Zmniejsz ogień, uchyl pokrywkę i gotuj około 2 godzin. Co 20 minut zamieszaj, sięgając łyżką do dna, bo kukurydza lubi przywierać. Jeśli woda przestanie przykrywać ziarna, dolej wrzątku. Mają być miękkie, ale jeszcze trochę sprężyste."]},
+  {"timer": 10,
+   "en": ["Fry the onions", "Towards the end of that time, heat the oil in a frying pan and cook the onions over medium heat for 9 minutes, until golden. Add the chilli for the last minute."],
+   "pl": ["Podsmaż cebulę", "Pod koniec gotowania rozgrzej olej na patelni i smaż cebulę na średnim ogniu 9 minut, aż się zezłoci. Na ostatnią minutę dodaj chili."]},
+  {"timer": 30,
+   "en": ["Add potatoes and stock", "Scrape the onions into the pot and add the potatoes, hot stock and salt. Simmer uncovered for 25–30 minutes, stirring often, until the potatoes are soft and the liquid has turned into a thick, creamy sauce."],
+   "pl": ["Dodaj ziemniaki i bulion", "Przełóż cebulę do garnka, dodaj ziemniaki, gorący bulion i sól. Gotuj bez przykrycia na małym ogniu 25–30 minut, często mieszając, aż ziemniaki zmiękną, a płyn zamieni się w gęsty, kremowy sos."]},
+  {"timer": null,
+   "en": ["Stir in the butter", "Beat in the butter with a wooden spoon, crushing some of the potatoes and beans as you go. Season with pepper and serve in deep bowls, on its own or with stewed greens."],
+   "pl": ["Wmieszaj masło", "Dodaj masło i energicznie wymieszaj drewnianą łyżką, rozgniatając przy tym część ziemniaków i fasoli. Dopraw pieprzem. Podawaj w głębokich miskach, samo albo z duszonym jarmużem czy szpinakiem."]}
+ ]
+}

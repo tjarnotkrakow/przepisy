@@ -1,0 +1,66 @@
+{
+ "slug": "vitumbua",
+ "category": "Dessert",
+ "country": "Tanzania",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 35, "rest": 560},
+ "serves": 6,
+ "kcal_est": 430,
+ "en": {
+  "title": "Vitumbua",
+  "subtitle": "Small Swahili rice and coconut cakes with cardamom, crisp outside and soft within",
+  "cuisine": "Tanzanian",
+  "tags": ["pancakes", "coconut", "breakfast", "vegan"],
+  "intro": "On the Swahili coast vitumbua are sold in the morning, hot from a cast-iron pan with round hollows. The batter is made from soaked rice, not flour, so the cakes have a crisp golden rim and a moist, slightly springy middle. Coconut milk and cardamom give the flavour, and the cakes are only lightly sweet. People eat them with tea, often before they have cooled.",
+  "chef_tip": "The right pan is the one used for Danish æbleskiver or Dutch poffertjes; look for it online. With a poffertjes pan, whose hollows are smaller, use a tablespoon of batter and cook for a shorter time. A muffin tin in the oven will not give the crisp edge.",
+  "make_ahead": "The blended batter can rise slowly in the fridge overnight, so you can fry in the morning. Cooked vitumbua are at their best warm; revive leftovers for 5 minutes at 160°C fan.",
+  "pairing": "Black tea with ginger and cardamom, or milky chai.",
+  "inspired_by": "breakfast stalls on the Swahili coast"
+ },
+ "pl": {
+  "title": "Vitumbua",
+  "subtitle": "Małe racuszki z ryżu i mleczka kokosowego z kardamonem, chrupiące na brzegach",
+  "cuisine": "tanzańska",
+  "tags": ["naleśniki", "kokos", "na śniadanie", "wegańskie"],
+  "intro": "Vitumbua to na tanzańskim wybrzeżu typowe śniadanie, kupowane rano na ulicy prosto z żeliwnej patelni z okrągłymi wgłębieniami. Ciasto robi się z namoczonego ryżu, a nie z mąki. Dzięki temu racuszki mają złoty, chrupiący brzeg i wilgotny, lekko sprężysty środek. Pachną kokosem i kardamonem, a słodkie są tylko trochę. Je się je do herbaty, zwykle zanim zdążą ostygnąć.",
+  "chef_tip": "Potrzebna jest patelnia do duńskich æbleskiver albo holenderskich poffertjes, najłatwiej kupić ją online. Ta druga ma mniejsze wgłębienia, więc nalewaj po łyżce ciasta i smaż krócej. Forma na muffinki nie zastąpi patelni, bo brzegi nie będą chrupiące.",
+  "make_ahead": "Zmiksowane ciasto może rosnąć powoli przez noc w lodówce, a rano wystarczy je usmażyć. Vitumbua najlepsze są ciepłe. Te, które zostały, odśwież przez 5 minut w 160°C z termoobiegiem.",
+  "pairing": "Czarna herbata z imbirem i kardamonem albo chai z mlekiem.",
+  "inspired_by": "poranne stragany na tanzańskim wybrzeżu"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [300, "g", "long-grain rice", "raw, not parboiled", "ryż długoziarnisty", "surowy, nie parboiled"],
+   [60, "g", "cooked rice", "cold; it keeps the cakes soft", "ugotowany ryż", "zimny; dzięki niemu racuszki są miękkie"],
+   [250, "ml", "coconut milk", "full fat", "mleczko kokosowe", "pełnotłuste"],
+   [80, "g", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "instant dried yeast", "", "drożdże instant", ""],
+   [1, "tsp", "ground cardamom", "", "kardamon mielony", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the pan", "pl": "Smażenie", "items": [
+   [60, "ml", "rapeseed oil", "for frying", "olej rzepakowy", "do smażenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 480,
+   "en": ["Soak the rice", "Rinse the raw rice in several changes of water, cover with plenty of cold water and leave for 8 hours or overnight. A soaked grain should break easily between your fingernails. Drain well."],
+   "pl": ["Namocz ryż", "Surowy ryż kilka razy wypłucz, zalej dużą ilością zimnej wody i zostaw na 8 godzin albo na noc. Namoczone ziarno powinno dać się łatwo złamać paznokciami. Dobrze odcedź."]},
+  {"timer": null,
+   "en": ["Blend the batter", "Put the soaked rice, cooked rice, coconut milk and sugar in a blender. Blend for 3–5 minutes, scraping down the sides, until there is no grit left when you rub a drop between your fingers. It should pour like thick pancake batter; if it is stiffer, add a tablespoon or two of water."],
+   "pl": ["Zmiksuj ciasto", "Włóż do blendera namoczony i ugotowany ryż, wlej mleczko kokosowe, wsyp cukier. Miksuj 3–5 minut, co jakiś czas zgarniając masę ze ścianek, aż kropla roztarta w palcach będzie zupełnie gładka. Masa powinna się lać jak gęste ciasto naleśnikowe. Jeśli jest za sztywna, dolej łyżkę lub dwie wody."]},
+  {"timer": 80,
+   "en": ["Let it rise", "Pour into a large bowl and stir in the yeast, cardamom and salt. Cover and leave somewhere warm for about 80 minutes, until the surface is covered with bubbles and the batter has grown by about half."],
+   "pl": ["Odstaw do wyrośnięcia", "Przelej ciasto do dużej miski i wmieszaj drożdże, kardamon i sól. Przykryj i postaw w ciepłym miejscu na około 80 minut, aż powierzchnia pokryje się bąbelkami, a ciasto urośnie mniej więcej o połowę."]},
+  {"timer": 5,
+   "en": ["Heat the pan", "Put the dimpled pan over a medium-low heat for 5 minutes. Add about 0.5 tsp rapeseed oil to each hollow and brush it up the sides. Stir the batter gently; a drop should sizzle as soon as it touches the pan."],
+   "pl": ["Rozgrzej patelnię", "Patelnię z wgłębieniami rozgrzewaj 5 minut na średnio małym ogniu. Do każdego wgłębienia wlej około 0,5 łyżeczki oleju i rozprowadź pędzelkiem także po bokach. Delikatnie zamieszaj ciasto. Kropla spuszczona na patelnię powinna od razu zaskwierczeć."]},
+  {"timer": 7,
+   "en": ["Fry the cakes", "Fill the hollows almost to the top. Cook for 3–4 minutes, until the edges are golden and the top is full of holes and nearly set. Turn each cake with a skewer or a teaspoon and cook for another 2–3 minutes. A skewer in the middle should come out clean."],
+   "pl": ["Usmaż racuszki", "Nalewaj ciasto prawie do pełna. Smaż 3–4 minuty, aż brzegi się zezłocą, a wierzch będzie dziurkowany i prawie ścięty. Odwróć racuszki patyczkiem albo łyżeczką i smaż jeszcze 2–3 minuty. Patyczek wbity w środek powinien wyjść czysty."]},
+  {"timer": null,
+   "en": ["Repeat and serve", "Move the cakes to a rack and carry on with the rest of the batter, oiling the hollows before every batch. You should get about 24. Serve warm, 4 per person."],
+   "pl": ["Usmaż resztę i podaj", "Przekładaj gotowe racuszki na kratkę i smaż kolejne partie, za każdym razem natłuszczając wgłębienia. Wyjdą mniej więcej 24 sztuki. Podawaj ciepłe, po 4 na osobę."]}
+ ]
+}

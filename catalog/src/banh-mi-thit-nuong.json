@@ -1,0 +1,81 @@
+{
+ "slug": "banh-mi-thit-nuong",
+ "category": "Main",
+ "country": "Vietnam",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 20, "rest": 120},
+ "serves": 4,
+ "kcal_est": 900,
+ "en": {
+  "title": "Bánh Mì Thịt Nướng",
+  "subtitle": "Crisp baguette with grilled lemongrass pork, pickled carrot and daikon, pâté and coriander",
+  "cuisine": "Vietnamese",
+  "tags": ["sandwich", "pork", "street food", "grill"],
+  "intro": "The French left Vietnam the baguette, pâté and mayonnaise; the Vietnamese added the lemongrass, the pickles and the herbs. Thin slices of pork are marinated with lemongrass and honey, grilled until the edges char and packed in hot, with cold pickles, cucumber, chilli and a fistful of coriander. The bread should be so light that it shatters.",
+  "chef_tip": "Buy the lightest, airiest baguettes you can, even supermarket ones; a chewy sourdough loaf is too heavy here. If there is a lot of crumb, pull some out to make room for the filling.",
+  "make_ahead": "The pickles are better after a day and keep for 2 weeks in the fridge. The pork can marinate overnight, and grilled slices are good cold the next day. Fill the bread just before eating.",
+  "pairing": "Vietnamese iced coffee with condensed milk, or a cold lager.",
+  "inspired_by": "Sandwich carts in Ho Chi Minh City"
+ },
+ "pl": {
+  "title": "Bánh mì thịt nướng",
+  "subtitle": "Chrupiąca bagietka z grillowaną wieprzowiną w trawie cytrynowej, piklami, pasztetem i kolendrą",
+  "cuisine": "wietnamska",
+  "tags": ["kanapka", "wieprzowina", "street food", "z grilla"],
+  "intro": "Bagietka, pasztet i majonez zostały w Wietnamie po Francuzach, cała reszta jest już miejscowa. Cienkie plasterki wieprzowiny marynuje się w trawie cytrynowej i miodzie, przypieka na grillu i gorące wkłada do bułki razem z zimnymi piklami, ogórkiem, chili i garścią kolendry. Pieczywo ma być tak lekkie, że okruszki lecą na wszystkie strony.",
+  "chef_tip": "Kup najlżejsze, najbardziej puszyste bagietki, choćby z supermarketu. Porządny chleb na zakwasie jest tu za ciężki. Jeśli w środku jest dużo miąższu, trochę wyjmij, żeby zmieścić dodatki.",
+  "make_ahead": "Pikle są lepsze po jednym dniu i postoją w lodówce 2 tygodnie. Mięso może się marynować całą noc, a zgrillowane jest dobre także na zimno. Kanapki składaj tuż przed jedzeniem.",
+  "pairing": "Wietnamska kawa mrożona z mlekiem skondensowanym albo zimny lager.",
+  "inspired_by": "uliczne wózki z kanapkami w mieście Ho Chi Minh"
+ },
+ "ingredients": [
+  {"en": "For the pork", "pl": "Wieprzowina", "items": [
+   [500, "g", "pork shoulder", "boneless, with some fat; neck works too", "łopatka wieprzowa", "bez kości, z odrobiną tłuszczu; może być też karkówka"],
+   [2, "", "lemongrass stalks", "tender inner part, very finely chopped", "łodygi trawy cytrynowej", "miękki środek, bardzo drobno posiekany"],
+   [2, "", "shallots", "finely chopped", "szalotki", "drobno posiekane"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [2, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [1.5, "tbsp", "honey", "", "miód", ""],
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the pickles", "pl": "Pikle", "items": [
+   [2, "", "carrots", "about 80 g each", "marchewki", "po ok. 80 g"],
+   [160, "g", "daikon", "", "rzodkiew daikon", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [120, "ml", "warm water", "", "ciepła woda", ""],
+   [120, "ml", "rice vinegar", "", "ocet ryżowy", ""],
+   [3, "tbsp", "granulated sugar", "", "cukier", ""]
+  ]},
+  {"en": "For the sandwiches", "pl": "Kanapki", "items": [
+   [4, "", "baguettes", "short and light, about 110 g each", "bagietki", "krótkie i lekkie, po ok. 110 g"],
+   [60, "g", "mayonnaise", "", "majonez", ""],
+   [100, "g", "chicken liver pâté", "", "pasztet z wątróbki drobiowej", ""],
+   [2, "", "small cucumbers", "about 80 g each, cut lengthways into strips", "ogórki gruntowe", "po ok. 80 g, pokrojone wzdłuż w słupki"],
+   [25, "g", "fresh coriander", "in sprigs", "świeża kolendra", "w gałązkach"],
+   [1, "", "red chilli", "thinly sliced", "czerwona papryczka chili", "w cienkich plasterkach"],
+   [2, "tsp", "light soy sauce", "or Maggi seasoning", "jasny sos sojowy", "albo przyprawa Maggi"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Marinate the pork", "Slice the pork across the grain, 4 mm thick; 30 minutes in the freezer makes this easier. Mix the lemongrass, shallots, garlic, fish sauce, honey, oil and pepper, rub into the meat and leave in the fridge for at least 2 hours."],
+   "pl": ["Zamarynuj mięso", "Pokrój mięso w poprzek włókien w plasterki grubości 4 mm. Pójdzie łatwiej, jeśli wcześniej włożysz je na 30 minut do zamrażarki. Wymieszaj trawę cytrynową, szalotki, czosnek, sos rybny, miód, olej i pieprz, natrzyj mięso i wstaw do lodówki na co najmniej 2 godziny."]},
+  {"timer": 60,
+   "en": ["Pickle the carrot and daikon", "Cut the carrots and daikon into matchsticks, mix with the salt and leave for 10 minutes. Rinse and squeeze. Stir the sugar into the warm water until it dissolves, add the vinegar and pour over the vegetables. Leave for at least 60 minutes."],
+   "pl": ["Zrób pikle", "Marchewki i daikon pokrój w cienkie słupki, wymieszaj z solą i odstaw na 10 minut. Opłucz i odciśnij. Rozpuść cukier w ciepłej wodzie, dodaj ocet i zalej warzywa. Odstaw na co najmniej 60 minut."]},
+  {"timer": 12,
+   "en": ["Grill the pork", "Get a charcoal grill or ridged grill pan very hot. Shake the marinade off the meat and grill in 2 batches, 2–3 minutes on each side, until cooked through and charred at the edges. The honey burns easily, so watch it."],
+   "pl": ["Zgrilluj mięso", "Mocno rozgrzej grill albo patelnię grillową. Strząśnij z mięsa nadmiar marynaty i grilluj w 2 partiach, po 2–3 minuty z każdej strony, aż będzie gotowe w środku i przypieczone na brzegach. Pilnuj go, bo miód szybko się przypala."]},
+  {"timer": 5,
+   "en": ["Crisp the bread", "Heat the oven to 180°C fan and warm the baguettes for 4–5 minutes, until the crust crackles when pressed. Slit them along one side without cutting right through."],
+   "pl": ["Podpiecz bagietki", "Wstaw bagietki na 4–5 minut do piekarnika rozgrzanego do 180°C z termoobiegiem, aż skórka zacznie chrupać pod palcami. Natnij je wzdłuż z jednej strony, ale nie do końca."]},
+  {"timer": null,
+   "en": ["Spread and fill", "Spread one cut side with pâté and the other with mayonnaise. Lay in the cucumber, then the hot pork, and top with the drained pickles, coriander and chilli."],
+   "pl": ["Posmaruj i napełnij", "Jedną połówkę posmaruj pasztetem, drugą majonezem. Włóż ogórki, na nie gorące mięso, a na wierzch odsączone pikle, kolendrę i chili."]},
+  {"timer": null,
+   "en": ["Season and serve", "Sprinkle ½ teaspoon of soy sauce into each sandwich, press it shut and eat straight away, while the bread is crisp and the pork still hot."],
+   "pl": ["Skrop i podaj", "Skrop środek każdej kanapki ½ łyżeczki sosu sojowego, zamknij i lekko dociśnij. Jedz od razu, póki pieczywo chrupie, a mięso jest gorące."]}
+ ]
+}

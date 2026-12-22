@@ -1,0 +1,76 @@
+{
+ "slug": "che-chuoi",
+ "category": "Dessert",
+ "country": "Vietnam",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 35, "rest": 15},
+ "serves": 6,
+ "kcal_est": 400,
+ "en": {
+  "title": "Chè Chuối",
+  "subtitle": "Bananas and tapioca pearls in lightly salted coconut milk, with peanuts",
+  "cuisine": "Vietnamese",
+  "tags": ["coconut", "fruit", "vegan", "comfort food"],
+  "intro": "Somewhere between a pudding and a soup: soft bananas and springy tapioca pearls in thick coconut milk. A little salt keeps the sweetness in check, and crushed peanuts add crunch. In Vietnam it is an everyday afternoon sweet, eaten warm or straight from the fridge.",
+  "chef_tip": "In Vietnam they use small, starchy bananas that hold their shape well. Ordinary ones work too, as long as they are yellow without brown spots; overripe fruit falls apart in the pan.",
+  "make_ahead": "It keeps for 2 days in the fridge, but the pearls go on absorbing liquid. Loosen it with a little water or coconut milk when you reheat it.",
+  "pairing": "Jasmine tea, hot or iced.",
+  "inspired_by": "Vietnamese chè stalls and home kitchens"
+ },
+ "pl": {
+  "title": "Chè chuối",
+  "subtitle": "Banany i tapioka w lekko słonym mleczku kokosowym, z orzeszkami ziemnymi",
+  "cuisine": "wietnamska",
+  "tags": ["kokos", "owoce", "wegańskie", "comfort food"],
+  "intro": "Trochę budyń, trochę słodka zupa: miękkie banany i sprężyste kuleczki tapioki w gęstym mleczku kokosowym. Odrobina soli sprawia, że deser nie jest mdły, a orzeszki przyjemnie chrupią. W Wietnamie to zwykły podwieczorek, jedzony na ciepło albo prosto z lodówki.",
+  "chef_tip": "Wietnamczycy biorą małe, mączyste banany, które nie rozpadają się w garnku. Zwykłe też się nadają, byle były żółte i bez brązowych plamek. Bardzo dojrzałe zostaw na chlebek bananowy.",
+  "make_ahead": "Deser postoi w lodówce 2 dni, ale tapioka cały czas chłonie płyn. Przy podgrzewaniu dolej trochę wody albo mleczka kokosowego.",
+  "pairing": "Herbata jaśminowa, gorąca albo z lodem.",
+  "inspired_by": "wietnamskie stragany z chè i kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the bananas", "pl": "Banany", "items": [
+   [4, "", "ripe but firm bananas", "about 120 g each, peeled weight", "dojrzałe, ale jędrne banany", "po ok. 120 g bez skórki"],
+   [30, "g", "granulated sugar", "", "cukier", ""]
+  ]},
+  {"en": "For the tapioca", "pl": "Tapioka", "items": [
+   [80, "g", "small tapioca pearls", "about 3 mm", "perełki tapioki", "drobne, ok. 3 mm"],
+   [1200, "ml", "water", "for cooking", "woda", "do gotowania"]
+  ]},
+  {"en": "For the coconut soup", "pl": "Zupa kokosowa", "items": [
+   [400, "ml", "coconut milk", "full fat", "mleczko kokosowe", "pełnotłuste"],
+   [300, "ml", "water", "", "woda", ""],
+   [40, "g", "granulated sugar", "", "cukier", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "", "pandan leaf", "tied in a knot; optional", "liść pandanu", "zawiązany w supeł; opcjonalnie"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [90, "ml", "coconut cream", "", "śmietanka kokosowa", ""],
+   [50, "g", "roasted peanuts", "unsalted, roughly crushed", "prażone orzeszki ziemne", "niesolone, grubo posiekane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Sugar the bananas", "Peel the bananas and cut them on the diagonal into pieces about 2 cm thick. Sprinkle with 30 g of sugar, turn gently and leave for 15 minutes. The sugar draws out some juice and makes the fruit firmer."],
+   "pl": ["Zasyp banany cukrem", "Obierz banany i pokrój je ukośnie na kawałki grubości ok. 2 cm. Zasyp 30 g cukru, delikatnie wymieszaj i zostaw na 15 minut. Puszczą trochę soku i będą się mniej rozpadać."]},
+  {"timer": 15,
+   "en": ["Cook the tapioca pearls", "Bring 1200 ml of water to a rolling boil, pour in the pearls and stir at once so that they do not stick. Simmer for 12–15 minutes, stirring now and then, until they are clear with only a tiny white dot in the middle."],
+   "pl": ["Ugotuj tapiokę", "Zagotuj 1200 ml wody, wsyp tapiokę i od razu zamieszaj, żeby się nie posklejała. Gotuj na małym ogniu 12–15 minut, od czasu do czasu mieszając, aż kuleczki będą przezroczyste, z maleńką białą kropką w środku."]},
+  {"timer": null,
+   "en": ["Rinse the pearls", "Tip the pearls into a fine sieve and rinse them under cold water to wash off the starch. Drain well. The white dot will disappear when they are heated again."],
+   "pl": ["Przepłucz tapiokę", "Przelej tapiokę na gęste sito i przepłucz zimną wodą, żeby spłukać skrobię. Dobrze odcedź. Biała kropka zniknie przy ponownym podgrzaniu."]},
+  {"timer": 5,
+   "en": ["Warm the coconut milk", "In a clean pan combine the coconut milk, 300 ml of water, 40 g of sugar, the salt and the pandan leaf. Bring slowly to a simmer and cook gently for 5 minutes. A fierce boil would make the coconut milk split."],
+   "pl": ["Podgrzej mleczko kokosowe", "Do czystego garnka wlej mleczko kokosowe i 300 ml wody, dodaj 40 g cukru, sól i liść pandanu. Powoli doprowadź do wrzenia i gotuj 5 minut na małym ogniu. Mocno gotowane mleczko może się zważyć."]},
+  {"timer": 5,
+   "en": ["Cook the bananas", "Add the bananas with their juice and simmer for about 5 minutes, until soft but still whole. Do not stir; shake the pan instead."],
+   "pl": ["Dodaj banany", "Włóż banany razem z sokiem i gotuj ok. 5 minut, aż będą miękkie, ale jeszcze całe. Nie mieszaj łyżką, tylko co jakiś czas potrząśnij garnkiem."]},
+  {"timer": 2,
+   "en": ["Add the tapioca", "Stir in the drained pearls and heat for 2 minutes. Remove the pandan leaf. The soup will be thin at first and thicken as it cools."],
+   "pl": ["Dodaj tapiokę", "Wsyp odcedzoną tapiokę i podgrzewaj 2 minuty. Wyjmij liść pandanu. Zupa będzie z początku rzadka, ale zgęstnieje, gdy przestygnie."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle into 6 small bowls, top each with a spoonful of coconut cream and scatter over the peanuts. Serve warm, or chill it on hot days."],
+   "pl": ["Podaj", "Rozlej do 6 miseczek, na wierzch daj po łyżce śmietanki kokosowej i posyp orzeszkami. Podawaj na ciepło, a w upał prosto z lodówki."]}
+ ]
+}

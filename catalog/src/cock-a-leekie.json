@@ -1,0 +1,68 @@
+{
+ "slug": "cock-a-leekie",
+ "category": "Soup",
+ "country": "United Kingdom",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 115, "rest": 0},
+ "serves": 6,
+ "kcal_est": 360,
+ "en": {
+  "title": "Cock-a-Leekie",
+  "subtitle": "Scottish chicken and leek broth with pearl barley and prunes",
+  "cuisine": "British",
+  "tags": ["clear soup", "chicken", "high protein", "winter"],
+  "intro": "Scots serve cock-a-leekie at Burns Night in January and on St Andrew's Day, before the haggis. The broth is made with a whole chicken and a great many leeks, some simmered for flavour and some added late so that they stay green. Prunes are the old-fashioned part: a couple in each bowl give a dark, winey sweetness.",
+  "chef_tip": "For a completely clear broth, boil the barley separately in salted water and add it to the bowls. Keep the soup at a bare simmer throughout, as hard boiling makes it cloudy and dries out the breast meat.",
+  "make_ahead": "Cook the broth and shred the chicken a day ahead; next morning the fat lifts off the cold broth in one piece. The finished soup keeps for 3 days, but the barley swells, so add some water when reheating.",
+  "pairing": "A small glass of blended Scotch, or dry cider.",
+  "inspired_by": "Scottish Burns Night suppers"
+ },
+ "pl": {
+  "title": "Cock-a-leekie",
+  "subtitle": "Szkocki rosół z kurczaka i porów z kaszą perłową i suszonymi śliwkami",
+  "cuisine": "brytyjska",
+  "tags": ["zupa czysta", "kurczak", "dużo białka", "zima"],
+  "intro": "To szkocka odpowiedź na nasz rosół, tyle że zamiast włoszczyzny do garnka idą same pory, za to dużo. Zielone części oddają smak wywarowi, białe dodaje się pod koniec, żeby się nie rozgotowały. Do tego kasza perłowa i suszone śliwki, które dodają zupie lekkiej słodyczy. Szkoci podają ją zimą, zwłaszcza w styczniu na kolacji ku czci Roberta Burnsa.",
+  "chef_tip": "Jeśli zależy ci na zupełnie przejrzystej zupie, ugotuj kaszę osobno i dodaj ją dopiero na talerzach. Wywar niech tylko pyrka: mocno gotowany zmętnieje, a mięso z piersi wyschnie.",
+  "make_ahead": "Wywar ugotuj i obierz mięso dzień wcześniej, a rano zdejmiesz z zimnego zastygnięty tłuszcz. Gotowa zupa postoi w lodówce 3 dni. Kasza wypije część płynu, więc przy odgrzewaniu dolej wody.",
+  "pairing": "Kieliszek szkockiej whisky albo wytrawny cydr.",
+  "inspired_by": "szkockie kolacje w Noc Burnsa"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [1, "", "whole chicken", "about 1500 g", "kurczak (cały)", "ok. 1500 g"],
+   [4, "", "leeks", "about 1000 g in total, green and white parts separated", "pory", "łącznie ok. 1000 g, zielone części oddzielone od białych"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [3, "", "thyme sprigs", "", "gałązki tymianku", ""],
+   [1, "tsp", "black peppercorns", "", "ziarna czarnego pieprzu", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2500, "ml", "cold water", "", "zimna woda", ""]
+  ]},
+  {"en": "To finish", "pl": "Dodatki", "items": [
+   [90, "g", "pearl barley", "", "kasza jęczmienna perłowa", ""],
+   [100, "g", "prunes", "pitted, about 12", "suszone śliwki", "bez pestek, ok. 12 sztuk"],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Clean the leeks", "Slit the leeks lengthwise and rinse out the grit between the layers. Cut the green tops into large pieces for the broth. Slice the white and pale green parts into 1 cm rounds and set them aside."],
+   "pl": ["Oczyść pory", "Natnij pory wzdłuż i wypłucz piasek spomiędzy liści. Zielone części pokrój na duże kawałki, pójdą do wywaru. Białe i jasnozielone potnij w plasterki grubości 1 cm i odłóż na później."]},
+  {"timer": 70,
+   "en": ["Simmer the chicken", "Put the chicken in a large pot with the cold water and bring slowly to a simmer, skimming off the foam. Add the green leek tops, bay leaves, thyme, peppercorns and salt. Cook at a bare simmer for 70 minutes, until the leg pulls away easily and the thigh reaches 74°C at least."],
+   "pl": ["Ugotuj wywar", "Włóż kurczaka do dużego garnka, zalej zimną wodą, powoli doprowadź do wrzenia i zbierz szumowiny. Dorzuć zielone części porów, liście laurowe, tymianek, pieprz i sól. Gotuj 70 minut na małym ogniu, tak żeby tylko pyrkało. Udko powinno łatwo odchodzić, a mięso przy kości mieć co najmniej 74°C."]},
+  {"timer": null,
+   "en": ["Strain and shred", "Lift out the chicken and strain the broth into a clean pot, discarding the leek tops and herbs. Skim off most of the fat. When the chicken is cool enough to handle, remove the skin and bones and tear the meat into large shreds."],
+   "pl": ["Przecedź i obierz mięso", "Wyjmij kurczaka, a wywar przecedź do czystego garnka. Zielone części porów i przyprawy wyrzuć, z wierzchu zbierz większość tłuszczu. Gdy kurczak przestanie parzyć, zdejmij skórę, usuń kości, a mięso porwij na spore kawałki."]},
+  {"timer": 25,
+   "en": ["Cook the barley", "Rinse the barley under cold water until it runs clear. Tip it into the broth, bring back to a simmer and cook for 25 minutes, until almost tender."],
+   "pl": ["Ugotuj kaszę", "Kaszę opłucz pod zimną wodą, aż przestanie być mętna. Wsyp ją do wywaru, zagotuj i gotuj 25 minut na małym ogniu, aż będzie prawie miękka."]},
+  {"timer": 15,
+   "en": ["Add leeks and prunes", "Add the sliced leeks and the prunes, whole or halved. Simmer for 15 minutes, until the leeks are soft but still pale green and the prunes have plumped up. Return the chicken to the pot for the last few minutes to heat through."],
+   "pl": ["Dodaj pory i śliwki", "Dołóż pokrojone pory i śliwki, całe albo przekrojone na pół. Gotuj 15 minut: pory mają zmięknąć, ale zostać jasnozielone, a śliwki napęcznieć. Pod koniec włóż mięso, żeby się zagrzało."]},
+  {"timer": null,
+   "en": ["Season and serve", "Taste and add a little more salt if the broth needs it. Stir in the parsley and ladle into deep bowls, giving everyone chicken, leeks and 2 prunes."],
+   "pl": ["Dopraw i podaj", "Spróbuj i w razie potrzeby dosól. Wsyp natkę i rozlej zupę do głębokich talerzy, tak żeby każdy dostał mięso, pory i 2 śliwki."]}
+ ]
+}

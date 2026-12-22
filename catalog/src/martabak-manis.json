@@ -1,0 +1,72 @@
+{
+ "slug": "martabak-manis",
+ "category": "Dessert",
+ "country": "Indonesia",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 20, "rest": 60},
+ "serves": 8,
+ "kcal_est": 360,
+ "en": {
+  "title": "Martabak Manis",
+  "subtitle": "Thick honeycomb pancake with butter, chocolate sprinkles, peanuts and condensed milk",
+  "cuisine": "Indonesian",
+  "tags": ["pancakes", "chocolate", "nuts", "street food"],
+  "intro": "Martabak stalls open at dusk, and the queue is part of the evening. The sweet kind came with Chinese settlers from the island of Bangka: a thick yeast pancake full of long, open holes, buttered the moment it leaves the pan so that the butter runs right through. In East Java people ask for terang bulan, which means moonlight.",
+  "chef_tip": "The holes need two things: a properly hot, heavy pan when the batter goes in, and a very low flame after that. If the base browns before the top has set, slide a heat diffuser under the pan.",
+  "make_ahead": "The batter without the bicarbonate of soda can stand overnight in the fridge; bring it to room temperature and add the soda just before cooking. Once filled, the pancake is best within 2 hours.",
+  "pairing": "Unsweetened black coffee or strong hot tea; the filling has sugar enough for both.",
+  "inspired_by": "the evening martabak stalls of Bangka and Jakarta"
+ },
+ "pl": {
+  "title": "Martabak manis",
+  "subtitle": "Gruby drożdżowy naleśnik z dziurkami, z masłem, posypką czekoladową i orzeszkami",
+  "cuisine": "indonezyjska",
+  "tags": ["naleśniki", "czekolada", "orzechy", "street food"],
+  "intro": "Stoiska z martabakiem otwierają się o zmierzchu i od razu ustawia się do nich kolejka. Słodka wersja pochodzi od chińskich osadników z wyspy Bangka. Ciasto jest grube na dwa palce i całe w dziurkach jak plaster miodu, a masło, które rozsmarowuje się na nim od razu po zdjęciu z ognia, wsiąka aż do spodu. Na wschodzie Jawy prosi się o terang bulan, czyli światło księżyca.",
+  "chef_tip": "Dziurki powstaną, jeśli ciasto trafi na ciężką, porządnie rozgrzaną patelnię, a potem będzie się smażyć na najmniejszym ogniu. Gdy spód rumieni się szybciej, niż ścina się wierzch, podłóż pod patelnię płytkę rozpraszającą ciepło.",
+  "make_ahead": "Ciasto bez sody może stać przez noc w lodówce. Przed smażeniem ogrzej je do temperatury pokojowej i dopiero wtedy dodaj sodę. Gotowy martabak najlepiej zjeść w ciągu 2 godzin.",
+  "pairing": "Czarna kawa bez cukru albo mocna, gorąca herbata. Słodyczy w nadzieniu wystarczy.",
+  "inspired_by": "wieczorne stoiska z martabakiem na wyspie Bangka i w Dżakarcie"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [250, "g", "plain flour", "", "mąka pszenna", ""],
+   [40, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [0.5, "tsp", "instant dried yeast", "", "drożdże instant", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [320, "ml", "warm water", "about 35°C", "ciepła woda", "ok. 35°C"],
+   [1, "", "egg", "at room temperature", "jajko", "w temperaturze pokojowej"],
+   [0.5, "tsp", "bicarbonate of soda", "", "soda oczyszczona", ""],
+   [1, "tsp", "neutral oil", "for greasing the pan", "olej o neutralnym smaku", "do natłuszczenia patelni"]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [1, "tbsp", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [60, "g", "salted butter", "soft", "masło solone", "miękkie"],
+   [80, "g", "chocolate sprinkles", "", "posypka czekoladowa", ""],
+   [80, "g", "peanuts", "roasted, coarsely chopped", "orzeszki ziemne niesolone", "prażone, grubo posiekane"],
+   [100, "g", "sweetened condensed milk", "", "słodzone mleko skondensowane", ""],
+   [2, "tbsp", "sesame seeds", "", "sezam", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Mix and rest the batter", "Whisk the flour, 40 g of caster sugar, the yeast and salt in a bowl. Set aside 1 tablespoon of the warm water for later. Pour in the rest, add the egg and whisk for 3 minutes, until smooth and pourable like thick cream. Cover and leave somewhere warm for 60 minutes, until bubbly."],
+   "pl": ["Wymieszaj ciasto", "W misce połącz mąkę, 40 g cukru, drożdże i sól. Odłóż na później 1 łyżkę ciepłej wody, resztę wlej do mąki, dodaj jajko i ubijaj trzepaczką 3 minuty, aż ciasto będzie gładkie i lejące jak gęsta śmietana. Przykryj i odstaw w ciepłe miejsce na 60 minut, aż pojawią się bąbelki."]},
+  {"timer": 3,
+   "en": ["Toast the sesame", "Toast the sesame seeds in a dry pan over medium heat for about 3 minutes, shaking, until light golden. Tip them onto a plate and have the rest of the filling ready to hand, because everything goes quickly later."],
+   "pl": ["Upraż sezam", "Praż sezam na suchej patelni około 3 minut na średnim ogniu, potrząsając, aż lekko się zezłoci. Przesyp na talerzyk. Przygotuj w zasięgu ręki resztę nadzienia, bo potem wszystko dzieje się szybko."]},
+  {"timer": 5,
+   "en": ["Start the pancake", "Heat a heavy 24 cm pan, ideally cast iron or thick non-stick, over medium-low heat for 3–4 minutes and grease it thinly with the oil. Dissolve the bicarbonate of soda in the reserved water and stir it into the batter. Pour in all the batter and swirl it up the sides for a thin, crisp rim. Cook uncovered for about 5 minutes, until the surface is full of bubbles."],
+   "pl": ["Wlej ciasto na patelnię", "Ciężką patelnię o średnicy 24 cm, najlepiej żeliwną albo z grubym dnem, rozgrzewaj 3–4 minuty na średnio małym ogniu i cienko natłuść olejem. Rozpuść sodę w odłożonej wodzie i wmieszaj do ciasta. Wlej całe ciasto i zakręć patelnią, żeby na ściankach został cienki brzeg, który będzie chrupał. Smaż bez przykrycia około 5 minut, aż cały wierzch pokryje się bąbelkami."]},
+  {"timer": 8,
+   "en": ["Cover and set the top", "Sprinkle over the tablespoon of caster sugar, turn the heat to the lowest setting and cover. Cook for another 6–8 minutes, until the bubbles have opened into deep holes and the top is dry to the touch. Do not turn the pancake."],
+   "pl": ["Przykryj i dosmaż", "Posyp wierzch łyżką cukru, zmniejsz ogień do minimum i przykryj patelnię. Smaż jeszcze 6–8 minut, aż bąbelki pękną i zostawią głębokie dziurki, a wierzch przestanie się kleić. Naleśnika nie odwracaj."]},
+  {"timer": null,
+   "en": ["Butter and fill", "Lift the pancake onto a board, holes facing up. Straight away spread it with 45 g of the butter. Scatter over the chocolate sprinkles, peanuts and sesame seeds, right to the edge, and trickle the condensed milk on top."],
+   "pl": ["Posmaruj masłem i posyp", "Przełóż naleśnik na deskę dziurkami do góry. Od razu, póki gorący, rozsmaruj na nim 45 g masła. Aż po brzegi rozsyp posypkę czekoladową, orzeszki i sezam, a na koniec polej mlekiem skondensowanym."]},
+  {"timer": null,
+   "en": ["Fold and cut", "Cut the pancake in half and turn one half over onto the other, filling inside. Rub the crust with the remaining 15 g of butter. Cut into 8 pieces with a large knife and serve while the chocolate is melting."],
+   "pl": ["Złóż i pokrój", "Przekrój naleśnik na pół i nakryj jedną połowę drugą, nadzieniem do środka. Skórkę posmaruj pozostałymi 15 g masła. Dużym nożem pokrój całość na 8 kawałków i podawaj, zanim czekolada zastygnie."]}
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "slug": "halaszle",
+ "category": "Soup",
+ "country": "Hungary",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 130, "rest": 0},
+ "serves": 4,
+ "kcal_est": 450,
+ "en": {
+  "title": "Halászlé",
+  "subtitle": "Fiery red Hungarian fisherman's soup with carp, onions and a great deal of paprika",
+  "cuisine": "Hungarian",
+  "tags": ["fish", "spicy", "christmas", "slow-cooked"],
+  "intro": "Along the Danube and the Tisza, halászlé is cooked outdoors in a cauldron; at home it is the soup many families eat on Christmas Eve. This is the Szeged way: fish heads, bones and onions are boiled until they fall apart, then rubbed through a sieve, which thickens the broth without any flour. In Baja they skip the sieve and add noodles, and each town is sure the other has it wrong.",
+  "chef_tip": "Everything depends on the paprika, so open a fresh packet of real Hungarian or unsmoked Spanish sweet paprika. It should be bright red and smell sweet; brownish powder makes a brown, flat soup.",
+  "make_ahead": "The sieved broth can be made a day ahead, or frozen for up to 2 months. Poach the carp just before serving, because it falls to pieces when reheated.",
+  "pairing": "A fröccs, dry white wine topped up with soda water, or a light Kadarka from Szekszárd.",
+  "inspired_by": "fishermen's inns on the Tisza near Szeged"
+ },
+ "pl": {
+  "title": "Halászlé",
+  "subtitle": "Ognista węgierska zupa rybacka z karpiem, cebulą i dużą ilością mielonej papryki",
+  "cuisine": "węgierska",
+  "tags": ["ryby", "ostre", "Boże Narodzenie", "długo gotowane"],
+  "intro": "Nad Dunajem i Cisą gotuje się ją w kociołku na ogniu, a w wielu domach stoi na wigilijnym stole, tak jak u nas barszcz. To wersja z Segedynu: głowy, ości i cebula gotują się tak długo, aż się rozpadną, a potem przeciera się je przez sito i zupa gęstnieje bez grama mąki. W Bai niczego się nie przeciera, za to dodaje się makaron, a każde z tych miast uważa, że prawdziwe halászlé robi się tylko u niego.",
+  "chef_tip": "Tu wszystko zależy od papryki, więc otwórz nową paczkę dobrej, węgierskiej albo hiszpańskiej niewędzonej. Ma być jaskrawoczerwona i słodko pachnieć. Ze zbrązowiałej wyjdzie zupa bura i bez smaku.",
+  "make_ahead": "Przetarty wywar możesz ugotować dzień wcześniej albo zamrozić na 2 miesiące. Karpia włóż dopiero przed podaniem, bo przy odgrzewaniu się rozpada.",
+  "pairing": "Fröccs, czyli białe wytrawne wino z wodą sodową, albo lekka kadarka z Szekszárdu.",
+  "inspired_by": "rybackie gospody nad Cisą koło Segedynu"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [1000, "g", "fish heads and bones", "from the carp and other freshwater fish, gills and eyes removed", "głowy i ości rybne", "z karpia i innych ryb słodkowodnych, bez skrzeli i oczu"],
+   [4, "", "onions", "about 600 g in total, sliced", "cebule", "łącznie ok. 600 g, w piórkach"],
+   [2000, "ml", "water", "", "woda", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the fish and seasoning", "pl": "Ryba i przyprawy", "items": [
+   [800, "g", "carp", "scaled and gutted, in 4 steaks about 3 cm thick", "karp", "oskrobany i wypatroszony, w 4 dzwonkach grubości ok. 3 cm"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [4, "tbsp", "sweet paprika", "Hungarian if possible", "papryka słodka mielona", "najlepiej węgierska"],
+   [1, "tsp", "hot paprika", "more to taste", "papryka ostra mielona", "albo więcej, do smaku"],
+   [2, "", "pale green sweet peppers", "in rings; or 1 green pepper", "papryki białe węgierskie", "w krążkach; albo 1 zielona papryka"],
+   [200, "g", "tomatoes", "diced", "pomidory", "w kostce"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "white bread", "fresh, thickly sliced", "chleb pszenny", "świeży, w grubych kromkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Salt the carp", "Rinse the carp steaks and pat them dry. Make shallow cuts through the flesh every 3–4 mm on both sides, which breaks up the fine bones. Rub with 1.5 teaspoons of salt and keep in the fridge while the broth cooks."],
+   "pl": ["Posól karpia", "Opłucz dzwonka i osusz. Mięso ponacinaj płytko z obu stron co 3–4 mm, żeby poprzecinać drobne ości. Natrzyj 1,5 łyżeczki soli i trzymaj w lodówce, dopóki gotuje się wywar."]},
+  {"timer": 90,
+   "en": ["Boil the heads and onions", "Put the heads, bones and onions in a large pot and pour in the water. Bring to the boil, skim off the foam, add 2 teaspoons of salt and simmer for 90 minutes over medium-low heat, half covered. By then the onions should have dissolved and the heads should be falling apart."],
+   "pl": ["Ugotuj głowy z cebulą", "Do dużego garnka włóż głowy, ości i cebulę, wlej wodę. Zagotuj, zbierz pianę, dodaj 2 łyżeczki soli i gotuj 90 minut na niezbyt dużym ogniu, pod uchyloną pokrywką. Cebula powinna się rozgotować, a głowy rozpadać."]},
+  {"timer": null,
+   "en": ["Sieve the broth", "Pick out the largest bones. Rub the rest through a sieve a little at a time, pressing hard with a ladle, so that the onion and scraps of fish go through and only the bones stay behind. Work patiently: this pulp is what gives the soup its body. You should have about 1600 ml; top up with water if there is less."],
+   "pl": ["Przetrzyj wywar", "Wyjmij największe ości. Resztę przecieraj partiami przez sito, mocno dociskając chochlą, tak żeby cebula i kawałki ryby przeszły, a na sicie zostały same ości. Nie spiesz się, bo to ten przecier zagęszcza zupę. Powinno wyjść około 1600 ml, jeśli jest mniej, dolej wody."]},
+  {"timer": 10,
+   "en": ["Add the paprika", "Bring the broth back to a simmer and whisk in the sweet and hot paprika. Add the peppers and tomatoes and cook for 10 minutes. The soup should be deep red and noticeably hot."],
+   "pl": ["Dodaj paprykę", "Zagotuj przetarty wywar i trzepaczką wmieszaj słodką i ostrą paprykę. Dorzuć świeżą paprykę i pomidory, gotuj 10 minut. Zupa ma być intensywnie czerwona i wyraźnie ostra."]},
+  {"timer": 12,
+   "en": ["Poach the carp", "Slide the carp steaks into the soup in one layer; they should be just covered. Simmer gently for about 12 minutes, until the flesh is white at the bone. From now on do not stir, only shake the pot by its handles, or the fish will break up."],
+   "pl": ["Ugotuj karpia w zupie", "Włóż dzwonka do zupy, w jednej warstwie, tak żeby były ledwo przykryte. Gotuj około 12 minut na małym ogniu, aż mięso przy środkowej ości zbieleje. Od tej chwili nie mieszaj, tylko poruszaj garnkiem za uszy, inaczej ryba się rozpadnie."]},
+  {"timer": null,
+   "en": ["Serve", "Taste for salt and heat. Lift one steak into each deep plate, ladle the soup over it and put the bread on the table. Eat slowly and watch for bones; carp always has a few."],
+   "pl": ["Podaj", "Spróbuj, czy zupa jest dość słona i ostra. Do każdego głębokiego talerza przełóż po jednym dzwonku, zalej zupą i postaw na stole chleb. Jedz powoli i uważaj na ości, w karpiu zawsze jakieś są."]}
+ ]
+}

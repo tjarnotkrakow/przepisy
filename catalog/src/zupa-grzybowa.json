@@ -1,0 +1,69 @@
+{
+ "slug": "zupa-grzybowa",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 55, "rest": 30},
+ "serves": 4,
+ "kcal_est": 280,
+ "en": {
+  "title": "Zupa Grzybowa",
+  "subtitle": "Dried porcini soup with pearl barley, sour cream and dill",
+  "cuisine": "Polish",
+  "tags": ["mushrooms", "chowder", "christmas", "autumn"],
+  "intro": "A handful of dried mushrooms is enough for a whole pot of soup, because all their flavour goes into the soaking water. Pearl barley thickens it, sour cream rounds it off and dill keeps it fresh. In many homes it is served on Christmas Eve instead of barszcz.",
+  "chef_tip": "A mixture of dried mushrooms often tastes better than porcini alone; bay boletes make the darkest, strongest stock. Do not throw away the soaking water, but strain it well, as there is always some sand in it.",
+  "make_ahead": "It keeps for 3 days in the fridge and thickens as it stands, so thin it with hot water. Add the sour cream only to the portion you are about to eat.",
+  "pairing": "Dark rye bread with butter, and a glass of kefir or a dry cider.",
+  "inspired_by": "Polish Christmas Eve cooking"
+ },
+ "pl": {
+  "title": "Zupa grzybowa",
+  "subtitle": "Zupa z suszonych borowików z kaszą perłową, śmietaną i koperkiem",
+  "cuisine": "polska",
+  "tags": ["grzyby", "gęsta zupa", "Boże Narodzenie", "jesień"],
+  "intro": "Garść suszonych grzybów wystarczy na garnek zupy, bo prawie cały ich smak przechodzi do wody z moczenia. Kasza perłowa zagęszcza zupę, śmietana ją łagodzi, a koperek odświeża. W wielu domach to właśnie grzybowa, a nie barszcz, otwiera Wigilię.",
+  "chef_tip": "Mieszane grzyby są często lepsze niż same borowiki, a najciemniejszy i najmocniejszy wywar dają podgrzybki. Wody z moczenia nie wylewaj, tylko dokładnie przecedź, bo na dnie zawsze zostaje trochę piasku.",
+  "make_ahead": "W lodówce postoi 3 dni, ale zgęstnieje, więc rozrzedź ją gorącą wodą. Śmietaną zabielaj tylko tę porcję, którą zaraz podasz.",
+  "pairing": "Razowy chleb z masłem, do picia kefir albo wytrawny cydr.",
+  "inspired_by": "polska kuchnia wigilijna"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [40, "g", "dried porcini", "or mixed dried wild mushrooms", "suszone borowiki", "lub mieszane suszone grzyby leśne"],
+   [500, "ml", "water", "hot, for soaking the mushrooms", "woda", "gorąca, do namoczenia grzybów"],
+   [80, "g", "pearl barley", "rinsed", "kasza jęczmienna perłowa", "przepłukana"],
+   [1200, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [2, "tbsp", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "finely diced", "cebula", "drobno posiekana"],
+   [1, "", "carrot", "finely diced", "marchewka", "drobno pokrojona"],
+   [80, "g", "parsley root", "or parsnip, finely diced", "korzeń pietruszki", "drobno pokrojony"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [3, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "To finish", "pl": "Do podania", "items": [
+   [150, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [3, "tbsp", "fresh dill", "chopped, or parsley", "koperek", "posiekany, lub natka pietruszki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the mushrooms", "Pour the 500 ml of hot water over the dried mushrooms, cover and leave for 30 minutes. Lift them out, squeeze lightly and cut into strips. Strain the liquid through a fine sieve lined with kitchen paper and keep it."],
+   "pl": ["Namocz grzyby", "Zalej suszone grzyby 500 ml gorącej wody, przykryj i odstaw na 30 minut. Wyjmij, lekko odciśnij i pokrój w paski. Wodę przecedź przez sitko wyłożone ręcznikiem papierowym i zachowaj."]},
+  {"timer": 9,
+   "en": ["Fry the vegetables", "Melt the butter in a heavy pot. Fry the onion, carrot and parsley root over medium heat for about 7 minutes, until the onion is golden. Add the mushrooms and fry for 2 minutes more."],
+   "pl": ["Podsmaż warzywa", "Rozpuść masło w garnku z grubym dnem. Smaż cebulę, marchewkę i pietruszkę na średnim ogniu około 7 minut, aż cebula się zezłoci. Dodaj grzyby i smaż jeszcze 2 minuty."]},
+  {"timer": 40,
+   "en": ["Simmer the soup", "Add the barley, mushroom liquid, stock, bay leaves and allspice. Bring to the boil, then simmer over low heat, partly covered, for about 40 minutes, stirring from time to time. The barley and mushrooms should be soft."],
+   "pl": ["Ugotuj zupę", "Wsyp kaszę, wlej wodę z grzybów i bulion, dodaj liście laurowe i ziele angielskie. Zagotuj, a potem gotuj na małym ogniu około 40 minut, pod uchyloną pokrywką, od czasu do czasu mieszając. Kasza i grzyby mają być miękkie."]},
+  {"timer": null,
+   "en": ["Season", "Take out the bay leaves and allspice. Season with salt and plenty of pepper. If the soup has become too thick, add a little hot water."],
+   "pl": ["Dopraw", "Wyjmij liście laurowe i ziele angielskie. Dopraw zupę solą i sporą ilością pieprzu. Jeśli za bardzo zgęstniała, dolej trochę gorącej wody."]},
+  {"timer": null,
+   "en": ["Add the cream and serve", "Mix a few spoonfuls of hot soup into the sour cream, then stir it into the pot away from the heat. Do not let the soup boil again. Serve scattered with dill."],
+   "pl": ["Zabiel i podaj", "Zahartuj śmietanę kilkoma łyżkami gorącej zupy, zdejmij garnek z ognia i wlej ją, mieszając. Potem już nie gotuj. Podawaj posypaną koperkiem."]}
+ ]
+}

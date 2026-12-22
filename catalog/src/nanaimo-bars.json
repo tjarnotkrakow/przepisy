@@ -1,0 +1,73 @@
+{
+ "slug": "nanaimo-bars",
+ "category": "Dessert",
+ "country": "Canada",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 40, "cook": 10, "rest": 120},
+ "serves": 16,
+ "kcal_est": 360,
+ "en": {
+  "title": "Nanaimo Bars",
+  "subtitle": "No-bake squares with a cocoa and coconut base, yellow custard cream and dark chocolate",
+  "cuisine": "Canadian",
+  "tags": ["no-bake", "chocolate", "coconut", "make ahead"],
+  "intro": "These three-layer squares are named after Nanaimo, a harbour city on Vancouver Island in British Columbia. The base tastes of cocoa, coconut and walnuts, the middle is a sweet butter cream coloured yellow by custard powder, and the top is a thin sheet of chocolate that snaps. They are very sweet, so cut them small.",
+  "chef_tip": "Let the chocolate cool until it is barely warm before you spread it, or it will melt the custard layer. To cut clean squares, warm a long knife in hot water, dry it, and wipe it after every cut.",
+  "make_ahead": "Keep them in a closed box in the fridge for up to 5 days, or freeze for 2 months and thaw in the fridge.",
+  "pairing": "Strong black coffee or unsweetened tea.",
+  "inspired_by": "home baking from Vancouver Island"
+ },
+ "pl": {
+  "title": "Nanaimo bars",
+  "subtitle": "Kakaowo-kokosowy spód, żółty krem budyniowy i gorzka czekolada, bez pieczenia",
+  "cuisine": "kanadyjska",
+  "tags": ["bez pieczenia", "czekolada", "kokos", "do zrobienia wcześniej"],
+  "intro": "Nazwa pochodzi od portowego Nanaimo na wyspie Vancouver. W przekroju widać trzy warstwy: ciemny spód z herbatników, wiórków kokosowych i orzechów, maślany krem zabarwiony na żółto budyniem w proszku i cienką taflę czekolady, która pęka pod widelczykiem. Kroi się je w małe kostki, bo są naprawdę słodkie.",
+  "chef_tip": "Czekoladę rozsmaruj dopiero wtedy, gdy będzie ledwo ciepła, inaczej rozpuści krem. Do krojenia ogrzej długi nóż w gorącej wodzie, osusz go i wycieraj po każdym cięciu.",
+  "make_ahead": "Trzymaj je w lodówce w zamkniętym pudełku, do 5 dni. Można je też zamrozić na 2 miesiące i powoli rozmrozić w lodówce.",
+  "pairing": "Mocna czarna kawa albo niesłodzona herbata.",
+  "inspired_by": "domowe wypieki z wyspy Vancouver"
+ },
+ "ingredients": [
+  {"en": "Base", "pl": "Spód", "items": [
+   [115, "g", "unsalted butter", "", "masło", ""],
+   [50, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [30, "g", "unsweetened cocoa powder", "", "kakao", ""],
+   [1, "", "egg", "beaten", "jajko", "roztrzepane"],
+   [200, "g", "digestive biscuits", "crushed to fine crumbs", "herbatniki pełnoziarniste (digestive)", "drobno pokruszone"],
+   [75, "g", "desiccated coconut", "", "wiórki kokosowe", ""],
+   [50, "g", "walnuts", "finely chopped", "orzechy włoskie", "drobno posiekane"]
+  ]},
+  {"en": "Custard layer", "pl": "Krem", "items": [
+   [100, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [20, "g", "custard powder", "vanilla, unsweetened", "budyń waniliowy w proszku", "bez cukru"],
+   [240, "g", "icing sugar", "sifted", "cukier puder", "przesiany"],
+   [3, "tbsp", "double cream", "", "śmietanka 36%", ""]
+  ]},
+  {"en": "Topping", "pl": "Polewa", "items": [
+   [120, "g", "dark chocolate", "about 60% cocoa, chopped", "gorzka czekolada", "ok. 60% kakao, posiekana"],
+   [25, "g", "unsalted butter", "", "masło", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Line the tin", "Line a 20 cm square tin with baking paper, leaving some hanging over two sides so you can lift the slab out later. Mix the biscuit crumbs, coconut and walnuts in a large bowl."],
+   "pl": ["Przygotuj formę", "Kwadratową formę o boku 20 cm wyłóż papierem do pieczenia tak, żeby wystawał z dwóch stron. Ułatwi to potem wyjęcie całości. W dużej misce wymieszaj okruchy herbatników, kokos i orzechy."]},
+  {"timer": 3,
+   "en": ["Cook the cocoa mixture", "Melt the 115 g butter with the caster sugar and cocoa in a heatproof bowl over a pan of simmering water. Pour in the beaten egg, whisking all the time, and cook for about 3 minutes, until the mixture is as thick as hot custard and reaches 75°C. Take it off the heat."],
+   "pl": ["Podgrzej masę kakaową", "W misce ustawionej na garnku z lekko gotującą się wodą rozpuść 115 g masła z drobnym cukrem i kakao. Wlewaj jajko, cały czas mieszając trzepaczką, i podgrzewaj około 3 minut, aż masa zgęstnieje jak ciepły budyń i osiągnie 75°C. Zdejmij miskę z garnka."]},
+  {"timer": 30,
+   "en": ["Press in the base", "Pour the cocoa mixture over the crumbs and stir until everything is evenly dark and damp. Tip into the tin and press down firmly with the bottom of a glass. Chill for 30 minutes."],
+   "pl": ["Ugnieć spód", "Wlej masę kakaową do okruchów i mieszaj, aż wszystko będzie równomiernie ciemne i wilgotne. Przełóż do formy i mocno ugnieć dnem szklanki. Wstaw do lodówki na 30 minut."]},
+  {"timer": 30,
+   "en": ["Spread the custard layer", "Beat the 100 g soft butter with the custard powder for 2 minutes, until pale. Add the icing sugar in three parts and then the cream, and beat until light and spreadable. Smooth over the cold base and chill for 30 minutes, until firm to the touch."],
+   "pl": ["Rozsmaruj krem", "Miękkie masło (100 g) ucieraj z budyniem w proszku 2 minuty, aż zjaśnieje. W trzech porcjach dodaj cukier puder, potem śmietankę, i ubijaj, aż krem będzie puszysty. Wyrównaj go na zimnym spodzie i chłodź 30 minut, aż stwardnieje."]},
+  {"timer": 5,
+   "en": ["Pour on the chocolate", "Melt the chocolate with the 25 g butter over simmering water, stirring, for about 5 minutes. Leave to cool until barely warm but still liquid. Pour over the custard layer and tilt the tin to spread it in a thin, even sheet."],
+   "pl": ["Wylej czekoladę", "Nad parą rozpuść czekoladę z 25 g masła, mieszając, przez około 5 minut. Ostudź ją, aż będzie ledwo ciepła, ale nadal płynna. Wylej na krem i przechylaj formę, żeby polewa rozeszła się cienką, równą warstwą."]},
+  {"timer": 60,
+   "en": ["Chill and cut", "Chill for 60 minutes. Take the tin out 10 minutes before cutting so the chocolate does not crack. Lift out the slab with the paper and cut into 16 squares with a hot, dry knife."],
+   "pl": ["Schłodź i pokrój", "Chłodź 60 minut. Wyjmij formę z lodówki 10 minut przed krojeniem, wtedy czekolada nie będzie pękać. Wyciągnij całość za papier i pokrój gorącym, suchym nożem na 16 kostek."]}
+ ]
+}

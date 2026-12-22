@@ -1,0 +1,79 @@
+{
+ "slug": "ropa-vieja",
+ "category": "Main",
+ "country": "Cuba",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 185, "rest": 0},
+ "serves": 6,
+ "kcal_est": 650,
+ "en": {
+  "title": "Ropa Vieja",
+  "subtitle": "Shredded beef stewed with peppers, tomatoes, cumin and green olives",
+  "cuisine": "Cuban",
+  "tags": ["beef", "slow-cooked", "make ahead", "family dinner"],
+  "intro": "The tangle of beef threads and pepper strips does look like a pile of torn rags, and ropa vieja is Spanish for old clothes. The meat is simmered first, pulled apart and only then stewed in sofrito, with some of its own broth to loosen the sauce. Cubans eat it with white rice, black beans and fried ripe plantains.",
+  "chef_tip": "Flank steak has the long, straight fibres that give proper threads. Brisket tastes just as good but needs about 45 minutes longer in the pot. Pull the meat along the grain and keep the strands long; chopped beef turns this into a different dish.",
+  "make_ahead": "Like most stews it is better the next day and keeps for 3 days in the fridge or 3 months in the freezer. Save the leftover beef broth for soup.",
+  "pairing": "Black beans and fried plantains on the side, a cold lager to drink.",
+  "inspired_by": "home cooking in Havana"
+ },
+ "pl": {
+  "title": "Ropa vieja",
+  "subtitle": "Szarpana wołowina duszona z papryką, pomidorami, kuminem i zielonymi oliwkami",
+  "cuisine": "kubańska",
+  "tags": ["wołowina", "długo gotowane", "do zrobienia wcześniej", "rodzinny obiad"],
+  "intro": "Po polsku to „stare ubrania”, bo splątane włókna mięsa i paski papryki rzeczywiście wyglądają jak kupka podartych szmatek. Wołowinę najpierw się gotuje, potem rozrywa na włókna i dopiero wtedy dusi z warzywami, a część wywaru trafia do sosu. Kubańczycy podają ją z białym ryżem, czarną fasolą i smażonymi dojrzałymi plantanami.",
+  "chef_tip": "Łata ma długie, równe włókna, dzięki którym mięso ładnie się rozdziela. Mostek jest równie smaczny, ale gotuj go o jakieś 45 minut dłużej. Rozrywaj wołowinę wzdłuż włókien i nie siekaj jej, bo wyjdzie zupełnie inne danie.",
+  "make_ahead": "Jak większość gulaszów, najlepiej smakuje następnego dnia. W lodówce wytrzyma 3 dni, w zamrażarce 3 miesiące. Z reszty wywaru ugotuj zupę.",
+  "pairing": "Czarna fasola i smażone plantany, a do picia zimne jasne piwo.",
+  "inspired_by": "domowe obiady w Hawanie"
+ },
+ "ingredients": [
+  {"en": "For the beef", "pl": "Mięso", "items": [
+   [1000, "g", "flank steak", "in 2–3 large pieces; or beef brisket", "łata wołowa", "w 2–3 dużych kawałkach; albo mostek wołowy"],
+   [1800, "ml", "water", "", "woda", ""],
+   [1, "", "onion", "about 120 g, halved", "cebula", "ok. 120 g, przekrojona na pół"],
+   [1, "", "carrot", "about 100 g, cut into chunks", "marchewka", "ok. 100 g, w kawałkach"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [4, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [2, "", "onions", "about 300 g in total, thinly sliced", "cebule", "razem ok. 300 g, w cienkich piórkach"],
+   [1, "", "red pepper", "about 200 g, in strips", "czerwona papryka", "ok. 200 g, w paskach"],
+   [1, "", "green pepper", "about 200 g, in strips", "zielona papryka", "ok. 200 g, w paskach"],
+   [6, "", "garlic cloves", "finely chopped", "ząbków czosnku", "drobno posiekanych"],
+   [1.5, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1, "tsp", "dried oregano", "", "suszone oregano", ""],
+   [1, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [150, "ml", "dry white wine", "", "białe wino wytrawne", ""],
+   [400, "g", "tinned chopped tomatoes", "", "pomidory krojone z puszki", ""],
+   [100, "g", "green olives", "pitted, halved", "zielone oliwki", "bez pestek, przekrojone na pół"],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1000, "g", "cooked rice", "long-grain, hot; from about 360 g raw", "ugotowany ryż", "długoziarnisty, gorący; z ok. 360 g suchego"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Simmer the beef", "Put the flank steak in a large pot with the water, halved onion, carrot, bay leaves and salt. Bring to the boil, skim off the foam, then cover and simmer very gently for about 2 hours. The meat is ready when a fork twisted in it pulls the fibres apart."],
+   "pl": ["Ugotuj wołowinę", "Włóż mięso do dużego garnka, zalej wodą, dodaj przekrojoną cebulę, marchewkę, liście laurowe i sól. Zagotuj, zbierz szumowiny, przykryj i gotuj na małym ogniu około 2 godzin, tak żeby tylko pyrkało. Mięso jest gotowe, kiedy widelec bez trudu rozdziela włókna."]},
+  {"timer": null,
+   "en": ["Pull it into threads", "Lift out the beef and strain the broth; you will need 300 ml of it. Once the meat is cool enough to handle, pull it along the grain into strands about as thick as a matchstick. Remove any large pieces of fat."],
+   "pl": ["Rozdziel mięso na włókna", "Wyjmij wołowinę, a wywar przecedź; 300 ml zostaw do sosu. Kiedy mięso trochę przestygnie, rozrywaj je wzdłuż włókien na paski grubości zapałki. Większe kawałki tłuszczu wyrzuć."]},
+  {"timer": 12,
+   "en": ["Cook the sofrito", "Heat the olive oil in a wide pan over medium heat. Add the sliced onions and both peppers and cook for 12 minutes, stirring often, until soft and beginning to colour at the edges."],
+   "pl": ["Podsmaż warzywa", "Na szerokiej patelni albo w rondlu rozgrzej oliwę na średnim ogniu. Włóż cebulę w piórkach i obie papryki. Smaż 12 minut, często mieszając, aż warzywa zmiękną i zaczną się lekko rumienić na brzegach."]},
+  {"timer": 2,
+   "en": ["Add garlic and spices", "Stir in the garlic, cumin, oregano and tomato purée and fry for 2 minutes, until the purée darkens and smells sweet. Pour in the wine and let it bubble until almost gone."],
+   "pl": ["Dodaj czosnek i przyprawy", "Wrzuć czosnek, kumin, oregano i koncentrat. Smaż 2 minuty, aż koncentrat ściemnieje i zacznie słodko pachnieć. Wlej wino i poczekaj, aż prawie całe odparuje."]},
+  {"timer": 25,
+   "en": ["Stew the meat", "Add the tomatoes, the 300 ml of broth and the shredded beef. Simmer uncovered over low heat for 25 minutes, stirring from time to time. The sauce should coat the meat and leave only a little liquid in the pan."],
+   "pl": ["Duś mięso w sosie", "Dodaj pomidory, 300 ml wywaru i poszarpaną wołowinę. Duś 25 minut bez przykrycia na małym ogniu, od czasu do czasu mieszając. Sos ma oblepiać mięso, a na dnie może zostać tylko trochę płynu."]},
+  {"timer": 5,
+   "en": ["Finish with olives", "Stir in the olives and the pepper and cook for 5 more minutes. Taste before adding salt, since the olives and the broth are already salty. Serve with the hot rice."],
+   "pl": ["Dorzuć oliwki", "Wmieszaj oliwki i pieprz i duś jeszcze 5 minut. Zanim dosolisz, spróbuj, bo oliwki i wywar są już słone. Podawaj z gorącym ryżem."]}
+ ]
+}

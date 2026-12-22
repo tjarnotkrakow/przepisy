@@ -1,0 +1,77 @@
+{
+ "slug": "gyoza",
+ "category": "Starter",
+ "country": "Japan",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 40, "rest": 0},
+ "serves": 4,
+ "kcal_est": 510,
+ "en": {
+  "title": "Gyoza",
+  "subtitle": "Pork and cabbage dumplings, fried and steamed, with a crisp lacy base and ponzu",
+  "cuisine": "Japanese",
+  "tags": ["dumplings", "pork", "sharing", "fried"],
+  "intro": "Gyoza came to Japan from China, where they are called jiaozi. The Japanese version has a thinner wrapper and a finely chopped filling, and it is cooked in one pan: fried, steamed and fried again. A little starch in the water leaves a crisp lace that joins the dumplings together, known as hane, or wings.",
+  "chef_tip": "Asian shops sell the wrappers frozen; thaw them in the fridge overnight and keep them under a damp cloth while you work. A dumpling that is not sealed tightly will leak and stick to the pan.",
+  "make_ahead": "Freeze the raw dumplings in one layer on a tray, then pack them into a bag; they keep for 2 months. Cook from frozen, steaming them for 2 minutes longer.",
+  "pairing": "A cold Japanese lager, or iced green tea.",
+  "inspired_by": "Japanese home and izakaya cooking"
+ },
+ "pl": {
+  "title": "Gyoza",
+  "subtitle": "Pierożki z wieprzowiną i kapustą pekińską, z chrupiącą koronką od spodu i sosem ponzu",
+  "cuisine": "japońska",
+  "tags": ["pierożki", "wieprzowina", "do dzielenia się", "smażone"],
+  "intro": "Gyoza przywędrowały do Japonii z Chin, gdzie nazywają się jiaozi. Japońskie mają cieńsze ciasto i drobniej siekany farsz, a całość robi się na jednej patelni: najpierw pierożki się smaży, potem gotuje na parze, a na koniec jeszcze raz przysmaża. Odrobina skrobi w wodzie zostawia na dnie chrupiącą koronkę, która łączy pierożki. Japończycy mówią na nią hane, czyli skrzydełka.",
+  "chef_tip": "Gotowe płatki ciasta znajdziesz w zamrażarkach sklepów azjatyckich. Rozmrażaj je przez noc w lodówce, a podczas lepienia trzymaj pod wilgotną ściereczką. Sklejaj brzegi dokładnie, bo nieszczelny pierożek puści sok i przywrze do patelni.",
+  "make_ahead": "Surowe pierożki zamroź na tacy w jednej warstwie, a potem przesyp do woreczka – wytrzymają 2 miesiące. Smaż prosto z zamrażarki, tylko trzymaj je pod przykryciem o 2 minuty dłużej.",
+  "pairing": "Zimny japoński lager albo mrożona zielona herbata.",
+  "inspired_by": "japońska kuchnia domowa i bary izakaya"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [200, "g", "Chinese cabbage", "finely chopped", "kapusta pekińska", "drobno posiekana"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [300, "g", "pork mince", "from the shoulder, not too lean", "mielona wieprzowina", "z łopatki, nie za chuda"],
+   [2, "", "spring onions", "finely chopped", "dymki", "drobno posiekane"],
+   [1, "", "garlic clove", "finely grated", "ząbek czosnku", "drobno starty"],
+   [2, "tsp", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [1, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [2, "tsp", "sake", "", "sake", ""],
+   [2, "tsp", "toasted sesame oil", "", "prażony olej sezamowy", ""]
+  ]},
+  {"en": "For wrapping and frying", "pl": "Lepienie i smażenie", "items": [
+   [32, "", "gyoza wrappers", "round, about 9 cm across", "płaty na pierożki gyoza", "okrągłe, o średnicy ok. 9 cm"],
+   [240, "ml", "water", "plus a little for sealing", "woda", "plus trochę do sklejania"],
+   [4, "tsp", "cornflour", "", "skrobia kukurydziana", ""],
+   [4, "tbsp", "neutral oil", "such as rapeseed or sunflower", "olej o neutralnym smaku", "np. rzepakowy albo słonecznikowy"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [6, "tbsp", "ponzu", "", "sos ponzu", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Salt the cabbage", "Mix the chopped cabbage with the salt and leave for 10 minutes. Squeeze it hard in your hands or in a cloth: the more water comes out now, the firmer the filling will be, and the wrappers will not go soggy."],
+   "pl": ["Posól kapustę", "Posiekaną kapustę wymieszaj z solą i odstaw na 10 minut. Mocno odciśnij ją w dłoniach albo w ściereczce. Im więcej wody puści teraz, tym bardziej zwarty będzie farsz, a ciasto nie rozmoknie."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Put the pork, cabbage, spring onions, garlic, ginger, soy sauce, sake and sesame oil in a bowl. Stir hard in one direction for 2–3 minutes, until the meat is sticky and holds together. Keep in the fridge until you are ready to wrap."],
+   "pl": ["Wymieszaj farsz", "Włóż do miski mięso, kapustę, dymkę, czosnek, imbir, sos sojowy, sake i olej sezamowy. Mieszaj energicznie w jedną stronę przez 2–3 minuty, aż masa zrobi się lepka i zwarta. Do czasu lepienia trzymaj ją w lodówce."]},
+  {"timer": null,
+   "en": ["Shape the dumplings", "Lay a wrapper on your palm, put a heaped teaspoon of filling (about 14 g) in the middle and moisten the edge with water. Fold in half and make 5–6 small pleats in the front layer, pressing each one against the back. Stand the dumplings on a tray lined with baking paper and flatten the bases a little."],
+   "pl": ["Ulep pierożki", "Połóż płatek ciasta na dłoni, na środek nałóż czubatą łyżeczkę farszu (około 14 g) i zwilż brzeg wodą. Złóż na pół, a przednią warstwę ułóż w 5–6 małych fałdek, dociskając każdą do tylnej. Stawiaj pierożki na tacy wyłożonej papierem do pieczenia i lekko spłaszczaj im spody."]},
+  {"timer": 2,
+   "en": ["Fry the first side", "Stir the 240 ml water with the cornflour. Heat 1 tablespoon of oil in a non-stick pan over medium-high heat. Arrange 8 dumplings in it, almost touching, and fry for 2 minutes without moving them, until the bases are golden."],
+   "pl": ["Podsmaż spody", "Rozmieszaj 240 ml wody ze skrobią. Na patelni z nieprzywierającą powłoką rozgrzej 1 łyżkę oleju na średnio dużym ogniu. Ułóż 8 pierożków, prawie jeden przy drugim, i smaż 2 minuty bez ruszania, aż spody się zezłocą."]},
+  {"timer": 5,
+   "en": ["Steam the dumplings", "Stir the starch water again and pour 60 ml into the pan; it will spit. Cover at once and steam for 5 minutes over medium heat, until the wrappers are translucent and the pork is cooked through (74°C)."],
+   "pl": ["Ugotuj pierożki na parze", "Zamieszaj wodę ze skrobią i wlej 60 ml na patelnię. Uważaj, będzie pryskać. Od razu przykryj i gotuj na parze 5 minut na średnim ogniu, aż ciasto zrobi się półprzezroczyste, a mięso dojdzie (74°C w środku)."]},
+  {"timer": 3,
+   "en": ["Crisp the lace", "Take off the lid and fry for another 2–3 minutes, until the water has gone and the starch has set into a golden, crisp lace. Loosen the edges, put a plate over the pan and turn the dumplings out, lace side up."],
+   "pl": ["Zrumień koronkę", "Zdejmij pokrywkę i smaż jeszcze 2–3 minuty, aż woda odparuje, a skrobia zetnie się w złotą, chrupiącą koronkę. Podważ brzegi, przykryj patelnię talerzem i odwróć, tak żeby koronka była na wierzchu."]},
+  {"timer": null,
+   "en": ["Cook the rest and serve", "Wipe the pan and cook the remaining three batches in the same way, with 1 tablespoon of oil and 60 ml of starch water each. Serve each batch straight away, 8 dumplings per person in all, with ponzu for dipping."],
+   "pl": ["Usmaż resztę i podaj", "Wytrzyj patelnię i tak samo usmaż pozostałe trzy partie, za każdym razem na 1 łyżce oleju i z 60 ml wody ze skrobią. Każdą partię podawaj od razu, z sosem ponzu do maczania. Na osobę wypada po 8 pierożków."]}
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "gundel-palacsinta",
+ "category": "Dessert",
+ "country": "Hungary",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 40, "rest": 30},
+ "serves": 8,
+ "kcal_est": 555,
+ "en": {
+  "title": "Gundel palacsinta",
+  "subtitle": "Crêpes filled with walnuts, raisins and rum, with dark chocolate sauce",
+  "cuisine": "Hungarian",
+  "tags": ["pancakes", "nuts", "chocolate", "for guests"],
+  "intro": "The best-known dessert of the Gundel restaurant in Budapest is now on menus all over Hungary. The thin crêpes hold a paste of ground walnuts, cream, orange zest and raisins soaked in rum. Folded into triangles, they are crisped in butter and covered with a warm, not very sweet chocolate sauce.",
+  "chef_tip": "Grind the walnuts in short pulses with a spoonful of the measured sugar, so that they turn into a dry meal and not an oily paste. Restaurants sometimes pour warm rum over the pancakes and light it; at home they are just as good without the flame.",
+  "make_ahead": "Fill and fold the crêpes a day ahead and keep them covered in the fridge, then fry them just before serving. The sauce can be reheated slowly with a spoonful of milk.",
+  "pairing": "A small glass of sweet Tokaji Aszú, or a strong black coffee.",
+  "inspired_by": "the kitchen of the Gundel restaurant in Budapest"
+ },
+ "pl": {
+  "title": "Naleśniki Gundel",
+  "subtitle": "Cienkie naleśniki z orzechami włoskimi, rodzynkami i rumem, polane sosem z gorzkiej czekolady",
+  "cuisine": "węgierska",
+  "tags": ["naleśniki", "orzechy", "czekolada", "dla gości"],
+  "intro": "Najsłynniejszy deser budapeszteńskiej restauracji Gundel, dziś podawany na całych Węgrzech. W środku jest masa z mielonych orzechów, śmietanki, skórki pomarańczowej i rodzynek namoczonych w rumie. Złożone w trójkąty naleśniki podsmaża się na maśle, a potem polewa ciepłym, niezbyt słodkim sosem czekoladowym.",
+  "chef_tip": "Orzechy miel krótkimi seriami razem z łyżką odmierzonego cukru, wtedy wyjdzie sypka mączka, a nie tłusta pasta. W restauracjach naleśniki bywają jeszcze polewane rumem i podpalane przy stoliku, ale w domu spokojnie obejdzie się bez ognia.",
+  "make_ahead": "Naleśniki możesz nadziać i złożyć dzień wcześniej, a podsmażyć tuż przed podaniem. Trzymaj je w lodówce pod przykryciem. Sos podgrzej powoli z łyżką mleka.",
+  "pairing": "Kieliszek słodkiego tokaju aszú albo mocna czarna kawa.",
+  "inspired_by": "kuchnia restauracji Gundel w Budapeszcie"
+ },
+ "ingredients": [
+  {"en": "For the crêpes", "pl": "Naleśniki", "items": [
+   [150, "g", "plain flour", "sifted", "mąka pszenna", "typ 450 lub 500, przesiana"],
+   [2, "", "eggs", "", "jajka", ""],
+   [200, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [100, "ml", "sparkling water", "", "woda gazowana", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "tbsp", "neutral oil", "2 for the batter, 1 for greasing the pan", "olej o neutralnym smaku", "2 łyżki do ciasta, 1 do smarowania patelni"]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [40, "g", "raisins", "", "rodzynki", ""],
+   [3, "tbsp", "dark rum", "", "ciemny rum", ""],
+   [100, "ml", "whipping cream", "", "śmietanka 30%", ""],
+   [60, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [150, "g", "walnuts", "finely ground", "orzechy włoskie", "drobno zmielone"],
+   [2, "tsp", "orange zest", "from 1 unwaxed orange", "skórka otarta z pomarańczy", "z 1 wyszorowanej pomarańczy"],
+   [1, "pinch", "ground cinnamon", "", "cynamon mielony", ""]
+  ]},
+  {"en": "For the chocolate sauce", "pl": "Sos czekoladowy", "items": [
+   [150, "ml", "whipping cream", "", "śmietanka 30%", ""],
+   [50, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [100, "g", "dark chocolate", "60–70% cocoa, chopped", "gorzka czekolada", "60–70% kakao, posiekana"],
+   [1, "tbsp", "dark rum", "", "ciemny rum", ""]
+  ]},
+  {"en": "To finish", "pl": "Do podsmażenia", "items": [
+   [40, "g", "unsalted butter", "", "masło", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Mix the batter and soak the raisins", "Whisk the flour with the eggs, milk and salt until there are no lumps, then stir in 2 tablespoons of oil. Pour 3 tablespoons of rum over the raisins. Leave both to stand for 30 minutes."],
+   "pl": ["Zrób ciasto i namocz rodzynki", "Zmiksuj mąkę z jajkami, mlekiem i solą, tak żeby nie było grudek, i wmieszaj 2 łyżki oleju. Rodzynki zalej 3 łyżkami rumu. Jedno i drugie odstaw na 30 minut."]},
+  {"timer": 20,
+   "en": ["Fry the crêpes", "Stir the sparkling water into the batter just before frying. Heat a 22 cm pan, grease it thinly with oil and pour in a small ladleful of batter (about 65 ml). Fry for about 1 minute on each side, until lightly golden. Make 8 crêpes, stack them and cover with a plate so that they stay soft."],
+   "pl": ["Usmaż naleśniki", "Tuż przed smażeniem wmieszaj do ciasta wodę gazowaną. Rozgrzej patelnię o średnicy 22 cm, posmaruj ją cienko olejem i wlej małą chochelkę ciasta (około 65 ml). Smaż mniej więcej po 1 minucie z każdej strony, na jasnozłoty kolor. Usmaż 8 naleśników. Układaj je jeden na drugim i przykryj talerzem, żeby nie wyschły."]},
+  {"timer": 3,
+   "en": ["Cook the walnut filling", "Bring 100 ml of cream to the boil with the sugar. Add the ground walnuts, orange zest, cinnamon and the raisins with their rum, and stir over a low heat for 2–3 minutes. The filling should be thick but still easy to spread; loosen it with a spoonful of milk if it is stiff."],
+   "pl": ["Przygotuj farsz orzechowy", "Zagotuj 100 ml śmietanki z cukrem. Wsyp zmielone orzechy, dodaj skórkę pomarańczową, cynamon i rodzynki razem z rumem, po czym mieszaj 2–3 minuty na małym ogniu. Masa ma być gęsta, ale musi dać się rozsmarować. Zbyt sztywną rozrzedź łyżką mleka."]},
+  {"timer": null,
+   "en": ["Fill and fold", "Spread each crêpe with about 2 tablespoons of filling (45 g), leaving 1 cm clear around the edge. Fold in half and in half again, to make a triangle."],
+   "pl": ["Nadziej i złóż", "Na każdym naleśniku rozsmaruj około 2 łyżek farszu (45 g), zostawiając 1 cm wolnego brzegu. Złóż na pół i jeszcze raz na pół, w trójkąt."]},
+  {"timer": null,
+   "en": ["Make the chocolate sauce", "Heat 150 ml of cream with 50 ml of milk until it steams, take it off the heat and add the chopped chocolate. Wait 1 minute, stir from the middle outwards until smooth, then add the last tablespoon of rum. Keep it warm."],
+   "pl": ["Zrób sos czekoladowy", "Podgrzej 150 ml śmietanki z 50 ml mleka, aż zacznie parować. Zdejmij z ognia i wsyp posiekaną czekoladę. Po 1 minucie wymieszaj sos na gładko, zaczynając od środka, i wlej ostatnią łyżkę rumu. Trzymaj w cieple."]},
+  {"timer": 8,
+   "en": ["Crisp in butter and serve", "Melt half of the butter in a large pan over a medium heat and fry 4 folded crêpes for 1–2 minutes on each side, until the edges are crisp. Repeat with the rest of the butter and crêpes. Serve at once, 1 per person, with the warm sauce poured over."],
+   "pl": ["Podsmaż na maśle i podaj", "Na dużej patelni rozpuść połowę masła i na średnim ogniu smaż 4 złożone naleśniki po 1–2 minuty z każdej strony, aż brzegi będą chrupiące. Tak samo usmaż pozostałe na reszcie masła. Podawaj od razu, po 1 na osobę, polane ciepłym sosem."]}
+ ]
+}

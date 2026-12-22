@@ -1,0 +1,65 @@
+{
+ "slug": "celeri-remoulade",
+ "category": "Starter",
+ "country": "France",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 0, "rest": 60},
+ "serves": 4,
+ "kcal_est": 290,
+ "en": {
+  "title": "Céleri Rémoulade",
+  "subtitle": "Raw celeriac matchsticks in a sharp mustard mayonnaise with parsley",
+  "cuisine": "French",
+  "tags": ["salad", "no-cook", "vegetables", "budget"],
+  "intro": "Almost every French delicatessen sells this by the scoop, and plenty of bistros still list it among the starters. Celeriac is cut into thin matchsticks and dressed raw, so it stays crisp under a coat of mustardy mayonnaise. An hour in the fridge takes away its harsh edge without making it limp.",
+  "chef_tip": "Cut by hand or with a mandoline or julienne blade; a box grater tears the celeriac and makes it watery. The yolk is eaten raw, so use a very fresh egg, or start from 120 g of good bought mayonnaise and add the mustard and lemon.",
+  "make_ahead": "Good for up to 2 days in the fridge, though it is crispest on the first. Stir in the parsley just before serving.",
+  "pairing": "A cold Muscadet, or a dry cider from Normandy.",
+  "inspired_by": "Parisian bistros and delicatessens"
+ },
+ "pl": {
+  "title": "Céleri rémoulade",
+  "subtitle": "Surowy seler pokrojony w cienkie słupki, z musztardowym majonezem i natką",
+  "cuisine": "francuska",
+  "tags": ["sałatka", "bez gotowania", "warzywa", "tanie"],
+  "intro": "We francuskich delikatesach tę sałatkę sprzedaje się na wagę, a w bistrach zamawia na przystawkę. Od naszej surówki z selera różni ją przede wszystkim sos: gęsty majonez z dużą ilością musztardy dijon. Selera się nie gotuje, tylko kroi w cienkie słupki, dzięki czemu po godzinie w lodówce dalej chrupie.",
+  "chef_tip": "Krój nożem, na mandolinie albo na tarce do julienne. Na zwykłej tarce seler się poszarpie i puści dużo soku. Żółtko zostaje surowe, więc weź bardzo świeże jajko albo użyj 120 g dobrego majonezu ze słoika i dopraw go musztardą i cytryną.",
+  "make_ahead": "W lodówce wytrzyma 2 dni, ale najlepiej chrupie pierwszego dnia. Natkę dodaj tuż przed podaniem.",
+  "pairing": "Zimne muscadet albo wytrawny cydr z Normandii.",
+  "inspired_by": "paryskie bistra i delikatesy"
+ },
+ "ingredients": [
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [600, "g", "celeriac", "1 medium root, weighed unpeeled", "seler korzeniowy", "1 średnia bulwa, waga przed obraniem"],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [0.75, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [15, "g", "flat-leaf parsley", "leaves only, chopped", "natka pietruszki", "same listki, posiekane"]
+  ]},
+  {"en": "For the rémoulade", "pl": "Sos", "items": [
+   [1, "", "egg yolk", "very fresh, at room temperature", "żółtko", "z bardzo świeżego jajka, w temperaturze pokojowej"],
+   [25, "g", "Dijon mustard", "about 1½ tbsp", "musztarda dijon", "ok. 1½ łyżki"],
+   [100, "ml", "neutral oil", "such as sunflower, at room temperature", "olej o neutralnym smaku", "np. słonecznikowy, w temperaturze pokojowej"],
+   [30, "g", "crème fraîche", "or thick sour cream", "crème fraîche", "albo gęsta kwaśna śmietana"],
+   [null, "", "water", "1 tsp, only if the sauce splits", "woda", "1 łyżeczka, tylko gdyby sos się zwarzył"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Cut the celeriac", "Peel the celeriac thickly with a knife, cutting out any brown or spongy parts. Slice it 2 mm thick, stack a few slices at a time and cut them into matchsticks about 5 cm long."],
+   "pl": ["Pokrój selera", "Obierz selera nożem, nie żałując skórki, i wytnij brązowe albo gąbczaste miejsca. Pokrój go w plastry grubości 2 mm, układaj po kilka jeden na drugim i tnij w słupki długości ok. 5 cm."]},
+  {"timer": 15,
+   "en": ["Season with lemon and salt", "Toss the celeriac at once with the lemon juice and salt, which keep it white and soften it slightly. Leave for 15 minutes while you make the sauce, then pour off any liquid in the bowl."],
+   "pl": ["Skrop cytryną i posól", "Od razu wymieszaj selera z sokiem z cytryny i solą. Nie ściemnieje i trochę zmięknie. Odstaw na 15 minut, w tym czasie zrób sos, a potem odlej płyn, który zebrał się w misce."]},
+  {"timer": null,
+   "en": ["Make the mayonnaise", "Whisk the egg yolk with the mustard in a bowl. Add the oil a few drops at a time, whisking constantly; once the sauce thickens, pour in the rest in a thin stream. If it splits, whisk it a spoonful at a time into 1 tsp of water in a clean bowl."],
+   "pl": ["Ukręć majonez", "Rozetrzyj w misce żółtko z musztardą. Cały czas ubijając, dodawaj olej po kilka kropli, a gdy sos zgęstnieje, resztę wlewaj cienkim strumieniem. Jeśli się zwarzy, weź czystą miskę, wlej 1 łyżeczkę wody i ubijaj, dodając sos po łyżce."]},
+  {"timer": 45,
+   "en": ["Dress and chill", "Stir the crème fraîche and plenty of pepper into the mayonnaise. Mix with the celeriac until every strand is coated, cover and chill for 45 minutes."],
+   "pl": ["Wymieszaj i schłodź", "Do majonezu dodaj crème fraîche i sporo pieprzu. Wymieszaj z selerem tak, żeby sos oblepił każdy słupek, przykryj i wstaw na 45 minut do lodówki."]},
+  {"timer": null,
+   "en": ["Add the parsley", "Fold in the parsley, taste and adjust the salt and pepper. Serve cold, on its own with bread, or as the French often do, next to grated carrots and beetroot salad."],
+   "pl": ["Dodaj natkę", "Wmieszaj natkę, spróbuj i w razie potrzeby dopraw solą i pieprzem. Podawaj na zimno, z samym pieczywem albo po francusku, obok tartej marchewki i sałatki z buraków."]}
+ ]
+}

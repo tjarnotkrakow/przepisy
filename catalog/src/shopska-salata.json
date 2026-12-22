@@ -1,0 +1,64 @@
+{
+ "slug": "shopska-salata",
+ "category": "Starter",
+ "country": "Bulgaria",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 15, "rest": 10},
+ "serves": 4,
+ "kcal_est": 300,
+ "en": {
+  "title": "Shopska salata",
+  "subtitle": "Tomatoes, cucumber and roasted peppers under a heap of finely grated white cheese",
+  "cuisine": "Bulgarian",
+  "tags": ["salad", "vegetables", "summer", "cheese"],
+  "intro": "White, green and red like the Bulgarian flag, shopska opens almost every summer meal in the country and is traditionally eaten with a small glass of cold rakia. It is younger than people think: it spread in the second half of the 20th century from the restaurants of the state travel agency Balkantourist. The cheese goes on top, grated as fine as snow, and is not mixed in until you eat.",
+  "chef_tip": "Put the cheese in the freezer for 20 minutes before grating. Bulgarian sirene in brine is best; Balkan salad cheese or feta will do, but creamy ones only smear on the grater.",
+  "make_ahead": "Roast and peel the peppers up to 2 days ahead and keep them in the fridge. Cut the rest just before serving, because salted tomatoes soon give up their juice.",
+  "pairing": "Well-chilled rakia, or ayran if you prefer something without alcohol.",
+  "inspired_by": "Bulgarian taverns (mehana)"
+ },
+ "pl": {
+  "title": "Sałatka szopska",
+  "subtitle": "Pomidory, ogórek i pieczona papryka pod górką drobno startego białego sera",
+  "cuisine": "bułgarska",
+  "tags": ["sałatka", "warzywa", "lato", "ser"],
+  "intro": "Biała, zielona i czerwona, jak bułgarska flaga. Od szopskiej zaczyna się w Bułgarii prawie każdy letni obiad, a na stole stoi wtedy mały kieliszek zimnej rakii. Jest młodsza, niż się wydaje: rozpowszechniła się w drugiej połowie XX wieku dzięki restauracjom państwowego biura podróży Bałkanturist. Ser ściera się na wierzch, drobno jak śnieg, i miesza z warzywami dopiero na talerzu.",
+  "chef_tip": "Przed tarciem włóż ser na 20 minut do zamrażarki. Najlepsze jest bułgarskie sirene z zalewy, a w zastępstwie ser bałkański albo feta. Kremowy ser sałatkowy tylko rozmaże się na tarce.",
+  "make_ahead": "Paprykę możesz upiec i obrać do 2 dni wcześniej, trzymaj ją w lodówce. Resztę pokrój tuż przed podaniem, bo posolone pomidory szybko puszczają sok.",
+  "pairing": "Mocno schłodzona rakija, a bez alkoholu – ajran.",
+  "inspired_by": "bułgarskie mehany, czyli tradycyjne gospody"
+ },
+ "ingredients": [
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [2, "", "red peppers", "about 350 g in total, or green ones", "czerwone papryki", "razem około 350 g, mogą być też zielone"],
+   [600, "g", "tomatoes", "ripe, meaty", "pomidory", "dojrzałe, mięsiste"],
+   [1, "", "cucumber", "about 350 g", "ogórek szklarniowy", "około 350 g"],
+   [1, "", "red onion", "or 4 spring onions, thinly sliced", "czerwona cebula", "albo 4 dymki, cienko pokrojona"],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [200, "g", "Balkan white cheese", "sirene, or feta, well chilled", "ser bałkański sałatkowy", "najlepiej sirene, może być feta, dobrze schłodzony"]
+  ]},
+  {"en": "For the dressing", "pl": "Sos", "items": [
+   [3, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [1, "tbsp", "red wine vinegar", "", "ocet z czerwonego wina", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Roast the peppers", "Set the grill to its highest setting. Lay the whole peppers on a tray and grill for about 15 minutes, turning them a few times, until the skin is blistered and black in places."],
+   "pl": ["Upiecz paprykę", "Włącz grill w piekarniku na najwyższą temperaturę. Całe papryki połóż na blasze i piecz około 15 minut, obracając kilka razy, aż skórka pokryje się pęcherzami i miejscami sczernieje."]},
+  {"timer": 10,
+   "en": ["Steam and peel", "Put the peppers in a bowl, cover with a plate and leave for 10 minutes. The steam loosens the skin. Peel them, remove the seeds and cut the flesh into 2 cm pieces. Do not rinse them, or you will wash the flavour away."],
+   "pl": ["Obierz papryki", "Przełóż papryki do miski, przykryj talerzem i zostaw na 10 minut, a skórka odejdzie bez trudu. Obierz je, usuń pestki i pokrój w kawałki po 2 cm. Nie płucz, bo szkoda smaku."]},
+  {"timer": null,
+   "en": ["Cut the vegetables", "Cut the tomatoes into 2 cm chunks. Peel the cucumber if the skin is thick and dice it a little smaller. Put both in a wide bowl with the peppers, onion and half of the parsley."],
+   "pl": ["Pokrój warzywa", "Pomidory pokrój w kawałki po 2 cm, ogórek w trochę mniejszą kostkę; grubą skórkę wcześniej obierz. Wrzuć wszystko do szerokiej miski razem z papryką, cebulą i połową natki."]},
+  {"timer": null,
+   "en": ["Season just before serving", "Add the salt, vinegar and sunflower oil and toss gently with your hands or two spoons. Taste a piece of tomato, remembering that the cheese is salty too."],
+   "pl": ["Dopraw przed samym podaniem", "Dodaj sól, ocet i olej, po czym delikatnie wymieszaj dłońmi albo dwiema łyżkami. Spróbuj kawałka pomidora i pamiętaj, że ser też jest słony."]},
+  {"timer": null,
+   "en": ["Cover with cheese", "Divide the salad between 4 plates. Grate the cold cheese finely straight over each one, 50 g per person, so that it falls in a loose heap and hides the vegetables. Scatter over the rest of the parsley and serve at once."],
+   "pl": ["Przykryj serem", "Rozłóż sałatkę na 4 talerze. Na każdy zetrzyj na drobnych oczkach 50 g zimnego sera, tak żeby utworzył puszystą górkę i zakrył warzywa. Posyp resztą natki i od razu podawaj."]}
+ ]
+}

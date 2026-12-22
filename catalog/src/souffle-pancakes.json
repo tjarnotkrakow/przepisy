@@ -1,0 +1,70 @@
+{
+ "slug": "souffle-pancakes",
+ "category": "Dessert",
+ "country": "Japan",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 20, "cook": 17, "rest": 0},
+ "serves": 2,
+ "kcal_est": 520,
+ "en": {
+  "title": "Japanese Soufflé Pancakes",
+  "subtitle": "Very tall, wobbly pancakes made with meringue, with butter, maple syrup and berries",
+  "cuisine": "Japanese",
+  "tags": ["pancakes", "brunch", "eggs", "fruit"],
+  "intro": "Cafés in Tokyo and Osaka have weekend queues for these: pancakes 4 cm high that shake when the plate is put down. Inside they are closer to a soufflé than to an American pancake, moist and tasting mostly of egg and vanilla. The lift comes from firm meringue, and the rest is patience, because they cook under a lid over the smallest flame.",
+  "chef_tip": "Too much heat is the usual mistake: the outside browns, the middle stays liquid and the pancake collapses. If you have a pan thermometer, aim for 150°C. Chill the egg whites in the freezer for 10 minutes first; they give a finer, steadier foam.",
+  "make_ahead": "Nothing here waits well: the pancakes sink within minutes. You can weigh everything and wash the berries the evening before.",
+  "pairing": "Flat white, or black tea with lemon.",
+  "inspired_by": "Tokyo and Osaka pancake cafés"
+ },
+ "pl": {
+  "title": "Japońskie placuszki sufletowe",
+  "subtitle": "Wysokie i drżące, na pianie z białek, z masłem, syropem klonowym i owocami",
+  "cuisine": "japońska",
+  "tags": ["naleśniki", "na brunch", "jajka", "owoce"],
+  "intro": "Mają 4 cm wysokości i trzęsą się, kiedy stawia się talerz na stole. W weekendy ustawiają się po nie kolejki do kawiarni w Tokio i Osace. W środku bliżej im do sufletu niż do amerykańskich pancakes: są wilgotne i lekkie, smakują jajkiem i wanilią. Podnosi je sztywna piana z białek. Reszta to cierpliwość, bo smaży się je pod przykryciem, na najmniejszym ogniu.",
+  "chef_tip": "Najczęstszy błąd to za duży ogień: z wierzchu placuszki są już brązowe, w środku płynne, i zaraz opadają. Patelnia powinna mieć około 150°C. Białka włóż wcześniej na 10 minut do zamrażarki, piana będzie drobniejsza i trwalsza.",
+  "make_ahead": "Tych placuszków nie da się zrobić na zapas, bo opadają po kilku minutach. Wieczorem możesz najwyżej odważyć składniki i umyć owoce.",
+  "pairing": "Kawa z mlekiem albo czarna herbata z cytryną.",
+  "inspired_by": "kawiarnie w Tokio i Osace"
+ },
+ "ingredients": [
+  {"en": "For the pancakes", "pl": "Placuszki", "items": [
+   [3, "", "eggs", "size M, cold, separated", "jajka", "rozmiar M, zimne, żółtka oddzielone od białek"],
+   [2, "tbsp", "whole milk", "", "mleko 3,2%", ""],
+   [0.5, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [45, "g", "cake flour", "", "mąka tortowa", ""],
+   [0.5, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [0.5, "tsp", "lemon juice", "", "sok z cytryny", ""],
+   [40, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [2, "tsp", "rapeseed oil", "for the pan", "olej rzepakowy", "do posmarowania patelni"],
+   [2, "tbsp", "water", "for the steam", "woda", "do wytworzenia pary"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [20, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [3, "tbsp", "maple syrup", "", "syrop klonowy", ""],
+   [150, "g", "mixed berries", "such as raspberries and blueberries", "mieszanka świeżych owoców jagodowych", "np. maliny i borówki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the yolk batter", "Whisk the egg yolks with the milk and vanilla until slightly foamy. Sift in the cake flour and baking powder and stir until smooth and thick. The batter should run off the whisk in a heavy ribbon."],
+   "pl": ["Zrób masę z żółtek", "Rozmieszaj trzepaczką żółtka z mlekiem i wanilią, aż lekko się spienią. Przesiej mąkę tortową z proszkiem do pieczenia i mieszaj, dopóki masa nie będzie gładka. Powinna być gęsta i spływać z trzepaczki szeroką wstążką."]},
+  {"timer": 4,
+   "en": ["Whip the whites", "Beat the egg whites with the lemon juice until foamy. Add the sugar in three parts and go on beating for 3–4 minutes, until the meringue is glossy and stands in firm peaks whose tips just bend over. Stop there; dry, lumpy whites will not fold in."],
+   "pl": ["Ubij białka", "Zacznij ubijać białka z sokiem z cytryny, aż się spienią. Wsyp cukier w trzech porcjach i ubijaj jeszcze 3–4 minuty, aż piana będzie lśniąca i sztywna, z czubkami, które tylko lekko się zaginają. Wtedy przestań, bo przebita, sucha piana nie da się wmieszać."]},
+  {"timer": null,
+   "en": ["Fold together", "Stir a third of the meringue into the yolk batter with a whisk. Tip this back into the rest of the meringue and fold with a spatula, turning the bowl, just until no white streaks are left. The mixture should hold a heap on the spatula."],
+   "pl": ["Połącz masy", "Wmieszaj trzepaczką jedną trzecią piany w masę z żółtek. Przełóż wszystko do reszty piany i delikatnie mieszaj szpatułką od dołu, obracając miskę, aż znikną białe smugi. Masa ma być tak gęsta, żeby nie spływała ze szpatułki."]},
+  {"timer": 7,
+   "en": ["Cook the first side", "Warm a wide non-stick pan over the lowest heat for 3 minutes and wipe it with the rapeseed oil. Set 4 tall mounds of batter in it, using about two thirds of the mixture, then pile the rest on top. Add 1 tablespoon of the water to an empty spot, cover and cook for 6–7 minutes, until the base is golden and the sides are no longer wet."],
+   "pl": ["Usmaż z jednej strony", "Dużą patelnię z nieprzywierającą powłoką grzej 3 minuty na najmniejszym ogniu i posmaruj olejem. Nałóż 4 wysokie kopczyki, zużywając około dwóch trzecich masy, a resztę dołóż na wierzch. W puste miejsce wlej 1 łyżkę wody, przykryj i smaż 6–7 minut, aż spód będzie złoty, a boki przestaną być mokre."]},
+  {"timer": 6,
+   "en": ["Turn and finish", "Slide a thin spatula right under each pancake and roll it over gently. Add the second tablespoon of water, cover and cook for 5–6 minutes. The sides should be springy and dry to the touch, and nothing should stick to a skewer."],
+   "pl": ["Obróć i dosmaż", "Wsuń cienką łopatkę głęboko pod placuszek i powoli przetocz go na drugą stronę. Wlej drugą łyżkę wody, przykryj i smaż 5–6 minut. Boki mają być sprężyste i suche w dotyku, a patyczek wbity w środek czysty."]},
+  {"timer": null,
+   "en": ["Serve at once", "Put two pancakes on each plate, top with the butter, pour over the maple syrup and add the berries. Carry them to the table quickly, while they still wobble."],
+   "pl": ["Podaj od razu", "Połóż po dwa placuszki na talerzu, na wierzch daj masło, polej syropem klonowym i dodaj owoce. Szybko zanieś na stół, póki się trzęsą."]}
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "gazpacho",
+ "category": "Soup",
+ "country": "Spain",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 5, "rest": 120},
+ "serves": 4,
+ "kcal_est": 260,
+ "en": {
+  "title": "Gazpacho",
+  "subtitle": "Cold Andalusian soup of raw tomatoes, cucumber and pepper",
+  "cuisine": "Spanish",
+  "tags": ["cold soup", "summer", "vegetables", "vegan"],
+  "intro": "Andalusians keep a jug of gazpacho in the fridge all summer and drink it from a glass as often as they eat it from a bowl. Nothing is cooked: ripe tomatoes, cucumber, green pepper, bread, olive oil and vinegar go into the blender. Make it at the height of the tomato season, because there is nothing here to hide a bland one.",
+  "chef_tip": "Everything depends on the tomatoes: buy soft, heavy, fragrant ones and never keep them in the fridge. If they are a little bland, salt the cut pieces 15 minutes before blending.",
+  "make_ahead": "The soup keeps in a sealed jug in the fridge for up to 24 hours. Cut the garnish and fry the croutons just before serving.",
+  "pairing": "Chilled fino or manzanilla sherry, or water with cucumber and mint.",
+  "inspired_by": "Andalusian home cooking"
+ },
+ "pl": {
+  "title": "Gazpacho",
+  "subtitle": "Andaluzyjski chłodnik z surowych pomidorów, ogórka i papryki",
+  "cuisine": "hiszpańska",
+  "tags": ["chłodnik", "lato", "warzywa", "wegańskie"],
+  "intro": "W Andaluzji dzbanek gazpacho stoi w lodówce przez całe lato, a zupę równie często nalewa się do szklanki jak do miski. Niczego się tu nie gotuje: dojrzałe pomidory, ogórek, zielona papryka, chleb, oliwa i ocet lądują w blenderze. Rób je latem, kiedy pomidory są najlepsze, bo mdłych nic tu nie uratuje.",
+  "chef_tip": "Wszystko zależy od pomidorów. Kup miękkie, ciężkie i pachnące – najlepsze są malinowe w sierpniu – i nie trzymaj ich w lodówce. Jeśli są trochę mdłe, pokrój je i posól 15 minut przed miksowaniem.",
+  "make_ahead": "Zupa postoi w lodówce, w zamkniętym dzbanku, do 24 godzin. Warzywa do posypania pokrój, a grzanki usmaż tuż przed podaniem.",
+  "pairing": "Schłodzone sherry fino albo manzanilla, a bez alkoholu woda z ogórkiem i miętą.",
+  "inspired_by": "andaluzyjska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [80, "g", "white loaf", "2–3 days old, crusts removed", "biały chleb pszenny", "2–3-dniowy, bez skórki"],
+   [100, "ml", "cold water", "", "zimna woda", ""],
+   [800, "g", "very ripe tomatoes", "at room temperature", "bardzo dojrzałe pomidory", "w temperaturze pokojowej"],
+   [1, "", "cucumber", "about 200 g, peeled", "ogórek", "około 200 g, obrany"],
+   [100, "g", "green pepper", "deseeded", "zielona papryka", "bez gniazda nasiennego"],
+   [1, "", "medium garlic clove", "halved", "średni ząbek czosnku", "przekrojony na pół"],
+   [2, "tbsp", "sherry vinegar", "or red wine vinegar", "ocet sherry", "lub ocet z czerwonego wina"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [60, "g", "white loaf", "for croutons, optional", "biały chleb pszenny", "na grzanki, opcjonalnie"],
+   [1, "tbsp", "extra virgin olive oil", "for the croutons, plus a little to drizzle", "oliwa z oliwek extra virgin", "do grzanek, plus trochę do polania"],
+   [0.5, "", "cucumber", "about 100 g, finely diced", "ogórka", "około 100 g, pokrojonego w drobną kostkę"],
+   [0.5, "", "green pepper", "finely diced", "zielonej papryki", "pokrojonej w drobną kostkę"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Soak the bread", "Tear 80 g of the crustless loaf into pieces, pour over the cold water and leave for 5 minutes, until soft. The bread gives the soup body and keeps the oil from separating."],
+   "pl": ["Namocz chleb", "Porwij 80 g chleba na kawałki, zalej zimną wodą i odstaw na 5 minut, aż zmięknie. Dzięki niemu zupa będzie gęstsza, a oliwa się nie oddzieli."]},
+  {"timer": null,
+   "en": ["Cut the vegetables", "Quarter the tomatoes and cut out the hard cores. Halve the cucumber lengthways and scoop out any large seeds. Roughly chop the cucumber and the 100 g of green pepper."],
+   "pl": ["Pokrój warzywa", "Pomidory pokrój w ćwiartki i wytnij twarde części przy szypułkach. Ogórka przekrój wzdłuż i wyskrob duże pestki. Ogórka i 100 g papryki pokrój na duże kawałki."]},
+  {"timer": null,
+   "en": ["Blend", "Put the vegetables, garlic, vinegar, salt and the bread with its water into a blender. Blend on full power for 1–2 minutes, then pour in 3 tbsp of olive oil with the motor running. Work in two batches if the jug is small."],
+   "pl": ["Zmiksuj", "Włóż do blendera warzywa, czosnek, ocet, sól i chleb razem z wodą. Miksuj na najwyższych obrotach 1–2 minuty, a potem, nie wyłączając blendera, wlej 3 łyżki oliwy. Jeśli kielich jest mały, podziel wszystko na dwie porcje."]},
+  {"timer": null,
+   "en": ["Strain and season", "Press the soup through a sieve to catch the skins and seeds. Taste and add salt or vinegar if it seems flat. If it is too thick to drink, thin it with a little cold water."],
+   "pl": ["Przetrzyj i dopraw", "Przetrzyj zupę przez sito, żeby pozbyć się skórek i pestek. Spróbuj i jeśli jest mdła, dodaj soli albo octu. Gdyby wyszła za gęsta, rozrzedź ją odrobiną zimnej wody."]},
+  {"timer": 120,
+   "en": ["Chill", "Cover and refrigerate for at least 2 hours. Gazpacho has to be really cold, but do not put ice cubes in the bowls, because they water it down."],
+   "pl": ["Schłodź", "Przykryj i wstaw do lodówki co najmniej na 2 godziny. Gazpacho musi być naprawdę zimne, ale nie wrzucaj do misek lodu, bo je rozwodni."]},
+  {"timer": 3,
+   "en": ["Fry the croutons", "If you are making croutons, cut the remaining 60 g of bread into 1 cm cubes and fry in 1 tbsp of olive oil over medium heat for about 3 minutes, turning, until golden. Drain on kitchen paper."],
+   "pl": ["Usmaż grzanki", "Jeśli robisz grzanki, pokrój pozostałe 60 g chleba w kostkę 1 cm i smaż na 1 łyżce oliwy na średnim ogniu około 3 minut, często mieszając, aż się zezłocą. Odsącz na ręczniku papierowym."]},
+  {"timer": null,
+   "en": ["Serve", "Stir the soup and pour into chilled bowls or glasses. Top with the diced cucumber and pepper and the croutons, and finish with a few drops of olive oil."],
+   "pl": ["Podaj", "Zamieszaj zupę i rozlej do schłodzonych misek albo szklanek. Posyp ogórkiem i papryką pokrojonymi w kostkę, dorzuć grzanki i skrop oliwą."]}
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "slug": "mici",
+ "category": "Main",
+ "country": "Romania",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 35, "cook": 25, "rest": 720},
+ "serves": 4,
+ "kcal_est": 720,
+ "en": {
+  "title": "Mici",
+  "subtitle": "Skinless grilled beef and lamb sausages with garlic, thyme and allspice",
+  "cuisine": "Romanian",
+  "tags": ["beef", "lamb", "grill", "street food"],
+  "intro": "On the first of May half of Romania stands in the smoke of a grill, and mici, literally little ones, are the reason. They have no casing: bicarbonate of soda and garlicky stock worked into the meat make them springy and juicy, so they puff up over the coals. Eat them straight from the grill with mustard and white bread.",
+  "chef_tip": "Knead until the meat sticks to your hand when you turn it upside down; that is what keeps the sausages whole. The mince needs about 20% fat, so choose beef neck or chuck and don't go leaner.",
+  "make_ahead": "The mixture needs a night in the fridge and is still good after 2 days. Shaped raw mici can be frozen for 2 months; thaw them in the fridge before grilling.",
+  "pairing": "Cold lager, as at every Romanian barbecue, or homemade lemonade.",
+  "inspired_by": "Romanian May Day barbecues and market grills"
+ },
+ "pl": {
+  "title": "Mici",
+  "subtitle": "Kiełbaski bez osłonki z wołowiny i jagnięciny, z czosnkiem i tymiankiem, prosto z grilla",
+  "cuisine": "rumuńska",
+  "tags": ["wołowina", "jagnięcina", "z grilla", "street food"],
+  "intro": "Pierwszego maja pół Rumunii stoi w dymie z grilla, a na ruszcie leżą mici, dosłownie „malutkie”. To kuzynki bałkańskich ćevapi, tylko bardziej czosnkowe i doprawione tymiankiem, kolendrą i zielem angielskim. Dzięki sodzie i bulionowi, które wrabia się w mięso, kiełbaski rosną na ruszcie, są sprężyste i soczyste. Je się je z musztardą i białym chlebem.",
+  "chef_tip": "Wyrabiaj mięso, aż przestanie spadać z odwróconej dłoni – dzięki temu kiełbaski nie rozpadną się na ruszcie. Wołowina powinna mieć około 20% tłuszczu, więc poproś o zmielenie karku albo łopatki, a chudej nie bierz.",
+  "make_ahead": "Masa musi spędzić noc w lodówce, a po 2 dniach nadal jest dobra. Surowe, uformowane mici możesz zamrozić na 2 miesiące; przed grillowaniem rozmroź je w lodówce.",
+  "pairing": "Zimne jasne piwo, jak na każdym rumuńskim grillu, albo domowa lemoniada.",
+  "inspired_by": "rumuńska majówka i grille na targach"
+ },
+ "ingredients": [
+  {"en": "For the mici", "pl": "Mici", "items": [
+   [500, "g", "beef mince", "from neck or chuck, about 20% fat", "mielona wołowina", "z karku lub łopatki, ok. 20% tłuszczu"],
+   [300, "g", "lamb mince", "", "mielona jagnięcina", ""],
+   [120, "ml", "beef stock", "strong, unsalted if possible", "bulion wołowy", "mocny, najlepiej niesolony"],
+   [5, "", "garlic cloves", "", "ząbków czosnku", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "bicarbonate of soda", "level", "soda oczyszczona", "płaska łyżeczka"],
+   [2, "tsp", "dried thyme", "or dried summer savory", "suszony tymianek", "albo suszony cząber"],
+   [1, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [0.5, "tsp", "ground allspice", "", "ziele angielskie mielone", ""],
+   [1, "tsp", "black pepper", "freshly ground", "czarny pieprz mielony", "świeżo zmielony"],
+   [1, "tbsp", "sunflower oil", "for shaping and the grill", "olej słonecznikowy", "do formowania i na ruszt"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "tbsp", "Dijon mustard", "or another medium-hot one", "musztarda dijon", "albo sarepska"],
+   [300, "g", "white bread", "sliced", "chleb pszenny", "pokrojony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Make the garlic stock", "Crush the garlic to a paste with the salt. Warm the stock, stir in the garlic and leave for 15 minutes, then strain it, pressing the garlic hard. Chill the liquid; it should be cold when it meets the meat."],
+   "pl": ["Zrób bulion czosnkowy", "Utrzyj czosnek z solą na pastę. Podgrzej bulion, wmieszaj czosnek, odstaw na 15 minut, a potem przecedź i dobrze odciśnij. Schłodź płyn, bo do mięsa ma trafić zimny."]},
+  {"timer": 10,
+   "en": ["Knead the meat", "Mix the beef and lamb with the bicarbonate of soda, thyme, coriander, allspice and pepper. Knead for about 10 minutes, adding the garlic stock a few spoonfuls at a time, until it is all absorbed and the mixture is pale and sticky."],
+   "pl": ["Wyrób mięso", "Połącz wołowinę i jagnięcinę z sodą, tymiankiem, kolendrą, zielem angielskim i pieprzem. Wyrabiaj ręką około 10 minut i po kilka łyżek dolewaj bulion czosnkowy, aż mięso wchłonie cały, zjaśnieje i zacznie się lepić."]},
+  {"timer": 720,
+   "en": ["Rest overnight", "Press the mixture down, cover and chill for 12 hours. The soda works on the meat and the spices spread through it; mici cooked straight away are tough."],
+   "pl": ["Odstaw na noc", "Wyrównaj masę, przykryj i wstaw na 12 godzin do lodówki. W tym czasie soda zmiękczy mięso, a ono przejdzie smakiem przypraw. Mici upieczone od razu byłyby twarde."]},
+  {"timer": null,
+   "en": ["Shape", "Rub your hands with some of the sunflower oil and form 16 sausages of about 55 g, 9–10 cm long and 3 cm thick, with flat ends. Lay them on an oiled tray and take them out of the fridge 20 minutes before cooking."],
+   "pl": ["Uformuj kiełbaski", "Natłuść dłonie odrobiną oleju i uformuj 16 kiełbasek po około 55 g. Mają mieć 9–10 cm długości, 3 cm grubości i płaskie końce. Układaj je na natłuszczonej tacy. Z lodówki wyjmij je 20 minut przed grillowaniem."]},
+  {"timer": 12,
+   "en": ["Grill", "Heat a charcoal grill or a ridged pan until very hot and brush the bars with the remaining oil. Cook the mici in two batches for 10–12 minutes each, giving them a quarter turn every 3 minutes, until well browned and 74°C inside."],
+   "pl": ["Upiecz na grillu", "Mocno rozgrzej grill węglowy albo patelnię grillową i posmaruj ruszt resztą oleju. Piecz mici w dwóch partiach, każdą 10–12 minut, co 3 minuty obracając je o ćwierć obrotu. Mają być mocno rumiane, a w środku mieć 74°C."]},
+  {"timer": null,
+   "en": ["Serve at once", "Put 4 mici on each plate with a spoonful of mustard and slices of bread to catch the juices. Do not let them wait: they are best in the first five minutes."],
+   "pl": ["Podaj od razu", "Na każdy talerz połóż 4 mici, łyżkę musztardy i kromki chleba, w które wsiąknie sok. Nie zwlekaj z podaniem, bo mici najlepsze są przez pierwsze pięć minut."]}
+ ]
+}

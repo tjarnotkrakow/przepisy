@@ -1,0 +1,74 @@
+{
+ "slug": "jerk-chicken",
+ "category": "Main",
+ "country": "Jamaica",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 50, "rest": 720},
+ "serves": 4,
+ "kcal_est": 570,
+ "en": {
+  "title": "Jerk Chicken",
+  "subtitle": "Chicken legs marinated in allspice, Scotch bonnet and thyme, roasted until charred",
+  "cuisine": "Jamaican",
+  "tags": ["chicken", "spicy", "grill", "party"],
+  "intro": "In Jamaica jerk is sold by the roadside, chopped on a wooden block and wrapped in foil, and Boston Bay in the parish of Portland is the place best known for it. The marinade tastes of allspice, thyme and Scotch bonnet, hot and slightly sweet. Real jerk smokes over pimento wood, from the allspice tree; at home a hot oven and a few minutes under the grill do the charring.",
+  "chef_tip": "On a barbecue, cook the legs away from the coals under a lid for about 40 minutes, then char them over direct heat. A handful of soaked allspice berries and bay leaves on the coals gives a smoke close to pimento wood.",
+  "make_ahead": "The marinade keeps for a week in a jar in the fridge. The raw chicken can sit in it for up to 24 hours, or be frozen in it for 3 months.",
+  "pairing": "Rice cooked in coconut milk with beans, fried plantain and a cold Jamaican lager or ginger beer.",
+  "inspired_by": "roadside jerk stands of Portland, Jamaica"
+ },
+ "pl": {
+  "title": "Kurczak jerk",
+  "subtitle": "Ćwiartki kurczaka w ostrej marynacie z zielem angielskim, tymiankiem i papryczką scotch bonnet",
+  "cuisine": "jamajska",
+  "tags": ["kurczak", "ostre", "z grilla", "na imprezę"],
+  "intro": "Ziele angielskie, które my wrzucamy do rosołu po dwa ziarenka, na Jamajce sypie się do marynaty łyżkami, razem z tymiankiem i piekielnie ostrą papryczką scotch bonnet. Kurczaka jerk sprzedaje się tam przy drogach, porąbanego tasakiem i zawiniętego w folię. Tam piecze się go w dymie z drewna korzennika, czyli drzewa, które daje ziele angielskie. W domu wystarczy gorący piekarnik i kilka minut pod grillem.",
+  "chef_tip": "Na grillu piecz ćwiartki około 40 minut z boku, pod pokrywą, a dopiero na koniec przesuń nad żar. Garść namoczonego ziela angielskiego i liści laurowych rzucona na węgle da dym podobny do tego z drewna korzennika.",
+  "make_ahead": "Sama marynata wytrzyma w słoiku w lodówce tydzień. Surowe mięso może w niej leżeć do 24 godzin, a zamrożone razem z marynatą – 3 miesiące.",
+  "pairing": "Ryż ugotowany z fasolą w mleczku kokosowym, smażone plantany, do tego zimny lager albo piwo imbirowe.",
+  "inspired_by": "przydrożne budki z jerkiem w regionie Portland na Jamajce"
+ },
+ "ingredients": [
+  {"en": "For the marinade", "pl": "Marynata", "items": [
+   [6, "", "spring onions", "roughly chopped", "dymek", "grubo pokrojonych"],
+   [2, "", "Scotch bonnet chillies", "or habanero; 1 deseeded for a milder version", "papryczki scotch bonnet", "albo habanero; na łagodniejszą wersję 1 bez pestek"],
+   [4, "", "garlic cloves", "peeled", "ząbki czosnku", "obrane"],
+   [20, "g", "fresh ginger", "peeled and sliced", "świeży imbir", "obrany, pokrojony w plasterki"],
+   [10, "", "thyme sprigs", "leaves only", "gałązek tymianku", "same listki"],
+   [1.5, "tbsp", "ground allspice", "freshly ground if possible", "ziele angielskie mielone", "najlepiej świeżo zmielone"],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [0.5, "tsp", "ground cinnamon", "", "cynamon mielony", ""],
+   [0.5, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [2, "tbsp", "dark brown sugar", "", "ciemny brązowy cukier", ""],
+   [3, "tbsp", "soy sauce", "", "sos sojowy", ""],
+   [3, "tbsp", "lime juice", "from about 2 limes", "sok z limonki", "z ok. 2 limonek"],
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [1200, "g", "chicken legs", "4 legs, about 300 g each", "ćwiartki z kurczaka", "4 sztuki po ok. 300 g"],
+   [1, "", "lime", "cut into wedges, to serve", "limonka", "pokrojona w ósemki, do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Blend the marinade", "Put on gloves to handle the Scotch bonnets and remove their stalks. Blend them with the spring onions, garlic, ginger, thyme, allspice, pepper, cinnamon, nutmeg, sugar, soy sauce, lime juice, oil and salt to a thick, slightly coarse paste."],
+   "pl": ["Zmiksuj marynatę", "Załóż rękawiczki i usuń ogonki z papryczek. Zmiksuj je z dymką, czosnkiem, imbirem, tymiankiem, zielem angielskim, pieprzem, cynamonem, gałką, cukrem, sosem sojowym, sokiem z limonki, olejem i solą. Pasta ma być gęsta i niezupełnie gładka."]},
+  {"timer": 720,
+   "en": ["Marinate the chicken", "Cut 3 deep slashes in each leg, down to the bone. Set aside 3 tablespoons of the marinade in the fridge and rub the rest over the meat, into the cuts and under the skin. Cover and chill for 12 hours."],
+   "pl": ["Zamarynuj mięso", "Każdą ćwiartkę natnij głęboko w 3 miejscach, aż do kości. Odłóż do lodówki 3 łyżki marynaty, a resztą natrzyj mięso, także w nacięciach i pod skórą. Przykryj i wstaw do lodówki na 12 godzin."]},
+  {"timer": null,
+   "en": ["Heat the oven", "Heat the oven to 200°C fan and take the chicken out of the fridge. Line a tray with foil, put a rack on top and lay the legs on it skin side up, with space between them. Leave the marinade on the meat."],
+   "pl": ["Rozgrzej piekarnik", "Wyjmij kurczaka z lodówki i nastaw piekarnik na 200°C z termoobiegiem. Blachę wyłóż folią aluminiową, postaw na niej kratkę i ułóż ćwiartki skórą do góry, z odstępami. Marynaty nie ścieraj."]},
+  {"timer": 45,
+   "en": ["Roast the legs", "Roast for 45 minutes. After 25 minutes brush the legs with the marinade you set aside. The meat is done when the juices run clear and the thickest part of the thigh reaches at least 74°C; legs are even better at 80–85°C."],
+   "pl": ["Upiecz ćwiartki", "Piecz 45 minut. Po 25 minutach posmaruj mięso odłożoną marynatą. Kurczak jest gotowy, gdy sok jest przejrzysty, a najgrubsza część uda ma co najmniej 74°C. Przy 80–85°C ćwiartki są jeszcze lepsze, bo mięso łatwiej odchodzi od kości."]},
+  {"timer": 5,
+   "en": ["Char the skin", "Switch to the hottest grill setting and give the chicken 3–5 minutes, until the edges blacken in places. Stay by the oven: the sugar burns quickly."],
+   "pl": ["Przypal skórę", "Włącz grill na najwyższą moc i zostaw kurczaka na 3–5 minut, aż miejscami sczernieje. Nie odchodź od piekarnika, bo cukier z marynaty łatwo się pali."]},
+  {"timer": 5,
+   "en": ["Rest and chop", "Rest the legs for 5 minutes, then chop each into 3–4 pieces through the bone with a heavy knife, or serve them whole. Spoon over the juices from the tray and add the lime wedges."],
+   "pl": ["Porąb i podaj", "Odczekaj 5 minut i porąb każdą ćwiartkę ciężkim nożem na 3–4 części, razem z kością. Możesz też podać je w całości. Polej sokami z blachy i dołóż cząstki limonki."]}
+ ]
+}

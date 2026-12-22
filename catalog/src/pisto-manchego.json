@@ -1,0 +1,73 @@
+{
+ "slug": "pisto-manchego",
+ "category": "Main",
+ "country": "Spain",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 50, "rest": 0},
+ "serves": 4,
+ "kcal_est": 370,
+ "en": {
+  "title": "Pisto manchego with fried eggs",
+  "subtitle": "Slow-cooked peppers, courgettes and tomatoes topped with fried eggs",
+  "cuisine": "Spanish",
+  "tags": ["vegetables", "eggs", "summer", "budget"],
+  "intro": "Pisto comes from La Mancha and is close to ratatouille, usually without aubergine and cooked down for longer, until the vegetables are soft and the sauce is thick. There it is eaten hot or cold, as a side dish, on bread or, as here, for supper with a fried egg. The runny yolk is the sauce.",
+  "chef_tip": "Do not rush the onions and peppers: 15 minutes over a low heat makes them sweet. If the courgettes release a lot of water, turn up the heat and let it evaporate before the tomatoes go in.",
+  "make_ahead": "The pisto keeps in the fridge for up to 3 days and tastes better the next day. Fry the eggs just before serving.",
+  "pairing": "A chilled dry rosado from Navarra, or a light young Tempranillo.",
+  "inspired_by": "home cooking of La Mancha"
+ },
+ "pl": {
+  "title": "Pisto manchego z jajkami sadzonymi",
+  "subtitle": "Papryka, cukinia i pomidory duszone na gęsto, z jajkiem sadzonym",
+  "cuisine": "hiszpańska",
+  "tags": ["warzywa", "jajka", "lato", "tanie"],
+  "intro": "Pisto pochodzi z La Manchy i przypomina ratatouille, ale zwykle robi się je bez bakłażana i dusi dłużej, aż warzywa będą miękkie, a sos gęsty. Je się je na ciepło i na zimno: jako dodatek do mięsa, na chlebie albo – jak tutaj – na kolację z jajkiem sadzonym. Płynne żółtko robi za sos.",
+  "chef_tip": "Nie spiesz się z cebulą i papryką: potrzebują 15 minut na małym ogniu, żeby zrobiły się słodkie. Jeśli cukinia puści dużo wody, zwiększ ogień i odparuj ją, zanim dodasz pomidory. W sezonie zamiast puszki weź 500 g dojrzałych pomidorów, sparzonych i obranych.",
+  "make_ahead": "Pisto postoi w lodówce do 3 dni, a następnego dnia jest jeszcze lepsze. Jajka usmaż tuż przed podaniem.",
+  "pairing": "Schłodzone wytrawne wino różowe z Nawarry albo lekkie, młode tempranillo.",
+  "inspired_by": "kuchnia domowa La Manchy"
+ },
+ "ingredients": [
+  {"en": "For the pisto", "pl": "Pisto", "items": [
+   [3, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [2, "", "brown onions", "finely diced", "cebule", "pokrojone w drobną kostkę"],
+   [2, "", "red peppers", "deseeded and diced", "czerwone papryki", "bez gniazd nasiennych, pokrojone w kostkę"],
+   [1, "", "yellow pepper", "deseeded and diced", "żółta papryka", "bez gniazda nasiennego, pokrojona w kostkę"],
+   [2, "", "courgettes", "cut into 1.5 cm dice", "cukinie", "pokrojone w kostkę 1,5 cm"],
+   [2, "", "garlic cloves", "thinly sliced", "ząbki czosnku", "cienko pokrojone"],
+   [1, "tsp", "smoked paprika", "", "wędzona papryka w proszku", ""],
+   [400, "g", "tinned plum tomatoes", "with their juice", "pomidory w puszce (całe, obrane)", "razem z sokiem"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "", "eggs", "", "jajka", ""],
+   [2, "tbsp", "extra virgin olive oil", "for frying the eggs", "oliwa z oliwek extra virgin", "do smażenia jajek"],
+   [1, "tbsp", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [100, "g", "Manchego cheese", "coarsely grated, optional", "ser manchego", "starty na grubej tarce, opcjonalnie"],
+   [null, "", "crusty bread", "", "chrupiące pieczywo", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Soften the onions and peppers", "Heat 3 tbsp of olive oil in a wide, heavy pan over a low heat. Add the onions, peppers and a good pinch of salt and cook for about 15 minutes, stirring now and then, until soft and sweet but not browned."],
+   "pl": ["Zeszklij cebulę z papryką", "Rozgrzej 3 łyżki oliwy na szerokiej, ciężkiej patelni na małym ogniu. Wrzuć cebulę, paprykę i sporą szczyptę soli. Duś około 15 minut, mieszając od czasu do czasu, aż będą miękkie i słodkie, ale nie zrumienione."]},
+  {"timer": 10,
+   "en": ["Add the courgettes", "Add the courgettes and garlic, turn the heat up to medium and cook for 10 minutes, until the courgettes soften and most of their water has gone. Stir in the smoked paprika."],
+   "pl": ["Dodaj cukinię", "Dodaj cukinię i czosnek, zwiększ ogień do średniego i smaż 10 minut, aż cukinia zmięknie i odparuje większość wody. Wmieszaj wędzoną paprykę."]},
+  {"timer": 20,
+   "en": ["Cook down the tomatoes", "Add the tomatoes with their juice and crush them with a wooden spoon. Simmer uncovered over a low heat for 20 minutes, stirring every few minutes, until the sauce is thick and a spoon drawn across the pan leaves a trail."],
+   "pl": ["Duś z pomidorami", "Dodaj pomidory z sokiem i rozgnieć je drewnianą łyżką. Duś bez przykrycia na małym ogniu 20 minut, co kilka minut mieszając, aż sos zgęstnieje, a łyżka przeciągnięta po dnie zostawi ślad."]},
+  {"timer": null,
+   "en": ["Season", "Season with salt and black pepper. The pisto should hold together on a spoon but still be juicy; if it has dried out, loosen it with a spoonful or two of water."],
+   "pl": ["Dopraw", "Dopraw solą i pieprzem. Pisto ma się trzymać na łyżce, ale być soczyste; jeśli za bardzo odparowało, dolej łyżkę lub dwie wody."]},
+  {"timer": 3,
+   "en": ["Fry the eggs", "Heat the remaining 2 tbsp of olive oil in a separate frying pan over medium-high heat. Crack in the eggs and fry for 2–3 minutes, spooning the hot oil over the whites, until the edges are crisp and the yolks still runny. Season with salt."],
+   "pl": ["Usmaż jajka", "Na drugiej patelni rozgrzej pozostałe 2 łyżki oliwy na dość dużym ogniu. Wbij jajka i smaż 2–3 minuty, polewając białka gorącą oliwą, aż brzegi będą chrupiące, a żółtka jeszcze płynne. Posól."]},
+  {"timer": null,
+   "en": ["Serve", "Divide the hot pisto between plates and put a fried egg on each. Scatter with the parsley and, if you like, the Manchego. Serve with bread for mopping up the yolk."],
+   "pl": ["Podaj", "Rozłóż gorące pisto na talerze i na każdej porcji połóż jajko. Posyp natką, a jeśli chcesz, także serem manchego. Podaj z pieczywem, żeby było czym zebrać żółtko z talerza."]}
+ ]
+}

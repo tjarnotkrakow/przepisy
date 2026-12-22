@@ -1,0 +1,69 @@
+{
+ "slug": "green-borscht",
+ "category": "Soup",
+ "country": "Ukraine",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 30, "rest": 0},
+ "serves": 4,
+ "kcal_est": 340,
+ "en": {
+  "title": "Green Borscht",
+  "subtitle": "Sorrel and potato soup with hard-boiled egg, dill and sour cream",
+  "cuisine": "Ukrainian",
+  "tags": ["spring", "vegetables", "light", "eggs"],
+  "intro": "There is no beetroot here: this borscht gets its colour and its sharp taste from sorrel. Ukrainians cook it in spring, while the leaves are young and tender. Potatoes make it filling, and egg and sour cream, added in the bowl, soften the acidity.",
+  "chef_tip": "Always cook the potatoes until tender before the sorrel goes in, because acid stops them softening. Out of season use sorrel from a jar, but salt the soup only after tasting, as it is usually very salty.",
+  "make_ahead": "Cook the soup without the sorrel up to 1 day ahead. Reheat, add the sorrel and simmer for 3 minutes. Boil the eggs in advance too.",
+  "pairing": "Rye bread and butter, with a glass of kefir or bread kvass.",
+  "inspired_by": "Ukrainian spring cooking"
+ },
+ "pl": {
+  "title": "Zielony barszcz ukraiński",
+  "subtitle": "Zupa szczawiowa z ziemniakami, jajkiem na twardo, koperkiem i śmietaną",
+  "cuisine": "ukraińska",
+  "tags": ["wiosna", "warzywa", "lekkie", "jajka"],
+  "intro": "Buraków tu nie ma: kolor i kwaśny smak daje temu barszczowi szczaw. W Ukrainie gotuje się go wiosną, póki liście są młode i delikatne. Dzięki ziemniakom można się nim najeść, a jajko i śmietana, dodane dopiero na talerzu, łagodzą kwas.",
+  "chef_tip": "Ziemniaki ugotuj do miękkości, zanim dodasz szczaw, bo w kwaśnym wywarze zostaną twarde. Poza sezonem weź szczaw ze słoika, ale najpierw spróbuj zupy, a dopiero potem ją posól, bo taki szczaw bywa bardzo słony.",
+  "make_ahead": "Zupę bez szczawiu możesz ugotować 1 dzień wcześniej. Potem podgrzej ją, dodaj szczaw i gotuj 3 minuty. Jajka też możesz ugotować wcześniej.",
+  "pairing": "Chleb żytni z masłem, a do picia kefir albo kwas chlebowy.",
+  "inspired_by": "wiosenna kuchnia ukraińska"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [200, "g", "sorrel", "", "szczaw", ""],
+   [500, "g", "waxy potatoes", "peeled, in 1.5 cm dice", "ziemniaki sałatkowe", "obrane, w kostce 1,5 cm"],
+   [1, "", "onion", "finely diced", "cebula", "drobno pokrojona"],
+   [1, "", "carrot", "finely diced", "marchewka", "drobno pokrojona"],
+   [2, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [1200, "ml", "vegetable stock", "hot", "bulion warzywny", "gorący"],
+   [15, "g", "fresh dill", "chopped", "koperek", "posiekany"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "ground white pepper", "to taste", "biały pieprz mielony", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "", "eggs", "", "jajka", ""],
+   [120, "g", "sour cream", "", "kwaśna śmietana 18%", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 9,
+   "en": ["Boil the eggs", "Lower the eggs into boiling water and cook for 9 minutes. Cool under cold running water, peel and cut into quarters."],
+   "pl": ["Ugotuj jajka", "Włóż jajka do wrzątku i gotuj 9 minut. Ostudź pod zimną wodą, obierz i pokrój na ćwiartki."]},
+  {"timer": null,
+   "en": ["Prepare the sorrel", "Wash the sorrel in plenty of cold water and tear off the tough stalks. Roll the leaves up in bundles and cut across into thin ribbons."],
+   "pl": ["Przygotuj szczaw", "Szczaw umyj w dużej ilości zimnej wody i oderwij twarde ogonki. Zwiń liście w rulon i pokrój w cienkie paski."]},
+  {"timer": 6,
+   "en": ["Soften the vegetables", "Heat the oil in a pot over low heat. Cook the onion and carrot for about 6 minutes, stirring, until the onion is translucent but not brown."],
+   "pl": ["Zeszklij warzywa", "W garnku rozgrzej olej na małym ogniu. Włóż cebulę i marchewkę i smaż około 6 minut, mieszając, aż cebula się zeszkli. Nie powinna się zrumienić."]},
+  {"timer": 12,
+   "en": ["Cook the potatoes", "Add the potatoes, pour in the hot stock and bring to the boil. Cook over medium heat for about 12 minutes, until the potatoes are completely tender."],
+   "pl": ["Ugotuj ziemniaki", "Dodaj ziemniaki, zalej gorącym bulionem i zagotuj. Gotuj na średnim ogniu około 12 minut, aż ziemniaki będą zupełnie miękkie."]},
+  {"timer": 3,
+   "en": ["Add the sorrel", "Stir in the sorrel and simmer for 2–3 minutes. The leaves will turn from bright green to olive at once; that is normal and does not affect the taste."],
+   "pl": ["Dodaj szczaw", "Wsyp szczaw, zamieszaj i gotuj na małym ogniu 2–3 minuty. Liście od razu zmienią kolor z jasnozielonego na oliwkowy. Tak ma być, smakowi to nie szkodzi."]},
+  {"timer": null,
+   "en": ["Season and serve", "Take the pot off the heat, add the dill and season with salt and white pepper. Ladle into bowls and add 1 quartered egg and a spoonful of sour cream to each."],
+   "pl": ["Dopraw i podaj", "Zdejmij garnek z ognia, wsyp koperek, dopraw solą i białym pieprzem. Rozlej do talerzy, do każdego włóż 1 pokrojone jajko i łyżkę śmietany."]}
+ ]
+}

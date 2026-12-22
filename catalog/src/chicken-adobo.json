@@ -1,0 +1,70 @@
+{
+ "slug": "chicken-adobo",
+ "category": "Main",
+ "country": "Philippines",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 60, "rest": 0},
+ "serves": 4,
+ "kcal_est": 900,
+ "en": {
+  "title": "Chicken Adobo",
+  "subtitle": "Chicken thighs braised in vinegar, soy sauce and garlic, then browned and glazed",
+  "cuisine": "Filipino",
+  "tags": ["chicken", "family dinner", "make ahead", "rice"],
+  "intro": "Every Filipino family has its own adobo and will argue for it, but vinegar, garlic, bay and peppercorns are always there. Vinegar was used to keep meat from spoiling long before anyone had a fridge. The sauce is sour, salty and peppery at once, and there should be enough of it to soak into the rice.",
+  "chef_tip": "Do not stir or taste for the first 10 minutes after the vinegar comes to the boil. It smells harsh at first and mellows as it cooks. With 10% spirit vinegar, use half the amount and make up the rest with water.",
+  "make_ahead": "Adobo is better the next day and keeps for 4 days in the fridge. Warm it through slowly in its sauce with a splash of water.",
+  "pairing": "A cold light lager or iced tea with calamansi or lime.",
+  "inspired_by": "Filipino home cooking"
+ },
+ "pl": {
+  "title": "Adobo z kurczaka",
+  "subtitle": "Udka duszone w occie, sosie sojowym i czosnku, na koniec zrumienione i oblane gęstym sosem",
+  "cuisine": "filipińska",
+  "tags": ["kurczak", "rodzinny obiad", "do zrobienia wcześniej", "ryż"],
+  "intro": "Ile filipińskich domów, tyle przepisów na adobo, a każda rodzina broni swojego. Ocet, czosnek, liść laurowy i ziarna pieprzu są jednak zawsze. Zanim pojawiły się lodówki, ocet po prostu chronił mięso przed zepsuciem. Sos wychodzi kwaśny, słony i pieprzny, a ma go być tyle, żeby starczyło do polania ryżu.",
+  "chef_tip": "Przez pierwsze 10 minut od zagotowania nie mieszaj i nie próbuj sosu. Ocet najpierw ostro pachnie, potem łagodnieje. Zwykły ocet spirytusowy 10% jest dwa razy mocniejszy od trzcinowego, więc wlej o połowę mniej i uzupełnij wodą.",
+  "make_ahead": "Adobo najlepsze jest następnego dnia, a w lodówce postoi 4 dni. Odgrzewaj je powoli w sosie, z odrobiną wody.",
+  "pairing": "Zimne jasne piwo albo mrożona herbata z limonką.",
+  "inspired_by": "filipińska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the adobo", "pl": "Adobo", "items": [
+   [1200, "g", "bone-in chicken thighs", "8 pieces, about 150 g each", "udka kurczaka z kością i skórą", "8 sztuk, po ok. 150 g"],
+   [150, "ml", "cane vinegar", "or 5–6% apple cider or white wine vinegar", "ocet trzcinowy", "albo jabłkowy lub z białego wina, 5–6%"],
+   [80, "ml", "soy sauce", "", "sos sojowy", ""],
+   [250, "ml", "water", "", "woda", ""],
+   [10, "", "garlic cloves", "peeled and crushed", "ząbków czosnku", "obranych i zgniecionych"],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [2, "tsp", "black peppercorns", "half of them lightly crushed", "ziarna czarnego pieprzu", "połowa lekko utłuczona"],
+   [1, "tbsp", "light brown sugar", "", "jasny brązowy cukier", ""],
+   [2, "tbsp", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [320, "g", "jasmine rice", "", "ryż jaśminowy", ""],
+   [480, "ml", "water", "for the rice", "woda", "do ryżu"],
+   [2, "", "spring onions", "sliced", "dymki", "pokrojone w plasterki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Start the braise", "Lay the chicken skin side down in a wide pan that takes it in one layer. Add the vinegar, soy sauce, 250 ml of water, garlic, bay leaves and peppercorns. Bring to the boil and simmer uncovered for 10 minutes without stirring, until the vinegar no longer stings your nose."],
+   "pl": ["Zagotuj kurczaka w occie", "Ułóż udka skórą do dołu w szerokim garnku, w jednej warstwie. Dodaj ocet, sos sojowy, 250 ml wody, czosnek, liście laurowe i pieprz. Zagotuj i trzymaj na małym ogniu bez przykrycia 10 minut. Nie mieszaj, poczekaj, aż ocet przestanie gryźć w nos."]},
+  {"timer": 25,
+   "en": ["Simmer until tender", "Turn the thighs over, stir in the sugar and cover. Simmer over low heat for 25 minutes, until the meat gives easily when you press it and has reached at least 74°C next to the bone."],
+   "pl": ["Duś do miękkości", "Odwróć udka, wmieszaj cukier i przykryj garnek. Duś 25 minut na małym ogniu, aż mięso będzie wyraźnie miękkie, a przy kości osiągnie co najmniej 74°C."]},
+  {"timer": 25,
+   "en": ["Cook the rice", "Meanwhile rinse the rice until the water runs almost clear. Bring to the boil with 480 ml of water, cover and cook over the lowest heat for 12 minutes. Take off the heat and leave covered for 10 minutes."],
+   "pl": ["Ugotuj ryż", "Tymczasem płucz ryż, aż woda będzie prawie przejrzysta. Zalej go 480 ml wody, zagotuj, przykryj i gotuj 12 minut na najmniejszym ogniu. Zdejmij z ognia i zostaw pod przykryciem na 10 minut."]},
+  {"timer": 12,
+   "en": ["Reduce the sauce", "Lift out the chicken and pat it dry with kitchen paper. Skim most of the fat off the sauce, turn up the heat and boil for 10–12 minutes, until glossy and reduced by about half. The garlic can stay in."],
+   "pl": ["Odparuj sos", "Wyjmij kurczaka i osusz go ręcznikiem papierowym. Zbierz z sosu większość tłuszczu, zwiększ ogień i gotuj 10–12 minut, aż sos zacznie błyszczeć i zostanie go mniej więcej połowa. Czosnku nie wyjmuj."]},
+  {"timer": 6,
+   "en": ["Brown the chicken", "While the sauce reduces, heat the oil in a frying pan over medium-high heat. Fry the thighs skin side down for 4–5 minutes until deep brown, then turn and give them 1 minute more. Stand back a little, as the skin spits."],
+   "pl": ["Zrumień udka", "Gdy sos się redukuje, rozgrzej olej na patelni na średnio dużym ogniu. Smaż udka skórą do dołu 4–5 minut, aż mocno się zrumienią, potem odwróć je na 1 minutę. Uważaj, bo skóra pryska."]},
+  {"timer": 2,
+   "en": ["Glaze and serve", "Put the chicken in the reduced sauce and spoon it over for 2 minutes, until every piece is coated. Serve 2 thighs per person on the rice, with the rest of the sauce and the spring onions on top."],
+   "pl": ["Oblej sosem i podaj", "Włóż kurczaka do zredukowanego sosu i polewaj go łyżką przez 2 minuty, aż cały się nim pokryje. Podawaj po 2 udka na osobę, na ryżu, polane resztą sosu i posypane dymką."]}
+ ]
+}

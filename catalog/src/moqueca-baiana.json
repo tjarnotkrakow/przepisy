@@ -1,0 +1,77 @@
+{
+ "slug": "moqueca-baiana",
+ "category": "Main",
+ "country": "Brazil",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 30, "rest": 30},
+ "serves": 4,
+ "kcal_est": 790,
+ "en": {
+  "title": "Moqueca Baiana",
+  "subtitle": "White fish simmered in coconut milk with peppers, tomatoes and red palm oil",
+  "cuisine": "Brazilian",
+  "tags": ["fish", "coconut", "one pot", "for guests"],
+  "intro": "The fish stew of Bahia gets its orange colour and strong aroma from dendê, unrefined red palm oil. Coconut milk makes it mild, lime and coriander keep it fresh, and it cooks in half an hour. In the neighbouring state of Espírito Santo they cook moqueca without coconut milk or palm oil, and each side is sure that theirs is the only real one.",
+  "chef_tip": "Red palm oil is sold in African and Brazilian food shops and online. Without it, use rapeseed oil warmed briefly with a teaspoon of sweet paprika: the colour will be close, the taste milder.",
+  "make_ahead": "The sauce without the fish keeps for 2 days in the fridge. Heat it up and only then add the freshly marinated fish.",
+  "pairing": "A cold lager, a dry Albariño or coconut water.",
+  "inspired_by": "home cooking on the coast of Bahia"
+ },
+ "pl": {
+  "title": "Moqueca baiana",
+  "subtitle": "Biała ryba duszona w mleczku kokosowym z papryką, pomidorami i czerwonym olejem palmowym",
+  "cuisine": "brazylijska",
+  "tags": ["ryby", "kokos", "z jednego garnka", "dla gości"],
+  "intro": "Rybny gulasz z Bahii ma pomarańczowy kolor i mocny aromat dzięki dendê, czyli nierafinowanemu czerwonemu olejowi palmowemu. Mleczko kokosowe go łagodzi, limonka i kolendra odświeżają, a całość gotuje się pół godziny. W sąsiednim stanie Espírito Santo moquecę robi się bez mleczka kokosowego i bez oleju palmowego, a obie strony są pewne, że tylko ich wersja jest prawdziwa.",
+  "chef_tip": "Czerwony olej palmowy kupisz w sklepach z żywnością afrykańską lub brazylijską i przez internet. Zamiast niego możesz krótko podgrzać olej rzepakowy z łyżeczką słodkiej papryki: kolor będzie podobny, smak łagodniejszy.",
+  "make_ahead": "Sam sos, bez ryby, może stać w lodówce 2 dni. Podgrzej go i dopiero wtedy włóż świeżo zamarynowaną rybę.",
+  "pairing": "Zimny lager, wytrawne albariño albo woda kokosowa.",
+  "inspired_by": "kuchnia domowa z wybrzeża Bahii"
+ },
+ "ingredients": [
+  {"en": "For the fish", "pl": "Ryba", "items": [
+   [700, "g", "firm white fish fillets", "skinless, such as cod, hake or halibut; in large chunks", "filety z białej ryby", "bez skóry, np. dorsz, morszczuk lub halibut; w dużych kawałkach"],
+   [1, "", "lime", "juice only", "limonka", "sam sok"],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the stew", "pl": "Sos", "items": [
+   [3, "tbsp", "dendê oil", "unrefined red palm oil", "czerwony olej palmowy (dendê)", "nierafinowany"],
+   [1, "", "large onion", "sliced", "duża cebula", "pokrojona w piórka"],
+   [1, "", "red bell pepper", "cut into strips", "czerwona papryka", "pokrojona w paski"],
+   [1, "", "yellow bell pepper", "cut into strips", "żółta papryka", "pokrojona w paski"],
+   [4, "", "tomatoes", "diced, about 400 g in total", "pomidory", "pokrojone w kostkę, razem około 400 g"],
+   [1, "", "red chilli", "deseeded and finely chopped", "czerwona papryczka chili", "bez pestek, drobno posiekana"],
+   [400, "ml", "coconut milk", "full-fat", "mleczko kokosowe", "pełnotłuste"],
+   [30, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [2, "", "spring onions", "sliced", "dymki", "pokrojone w krążki"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [280, "g", "white rice", "rinsed", "biały ryż", "przepłukany"],
+   [560, "ml", "water", "for the rice", "woda", "do ryżu"],
+   [1, "", "lime", "cut into wedges", "limonka", "pokrojona w ćwiartki"],
+   [null, "", "farofa", "toasted cassava flour, optional", "farofa", "prażona mąka maniokowa, można pominąć"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Marinate the fish", "Mix the fish with the lime juice, garlic and salt. Cover and chill for 30 minutes, but no longer than 1 hour, or the acid will start to cook it."],
+   "pl": ["Zamarynuj rybę", "Wymieszaj rybę z sokiem z limonki, czosnkiem i solą. Przykryj i wstaw do lodówki na 30 minut, ale nie dłużej niż na 1 godzinę, bo kwas zacznie ścinać mięso."]},
+  {"timer": 15,
+   "en": ["Cook the rice", "Put the rice in a saucepan with the water and a pinch of salt. Bring to the boil, cover and cook over a very low heat for about 15 minutes. Leave covered until serving."],
+   "pl": ["Ugotuj ryż", "Wsyp ryż do garnka, wlej wodę i dodaj szczyptę soli. Zagotuj, przykryj i gotuj na bardzo małym ogniu około 15 minut. Do podania trzymaj pod przykryciem."]},
+  {"timer": 12,
+   "en": ["Soften the vegetables", "Heat 2 tablespoons of dendê oil in a wide, heavy pot. Fry the onion and peppers over a medium heat for about 6 minutes, until they start to soften. Add the tomatoes and chilli and cook for another 6 minutes, until the tomatoes break down."],
+   "pl": ["Podsmaż warzywa", "W szerokim garnku z grubym dnem rozgrzej 2 łyżki oleju dendê. Smaż cebulę i papryki na średnim ogniu około 6 minut, aż zaczną mięknąć. Dodaj pomidory i chili i duś kolejne 6 minut, aż pomidory się rozpadną."]},
+  {"timer": 5,
+   "en": ["Add the coconut milk", "Pour in the coconut milk, add half the coriander and simmer over a low heat for 5 minutes. Do not let it boil hard, or the milk may split. Taste for salt."],
+   "pl": ["Wlej mleczko kokosowe", "Wlej mleczko kokosowe, dodaj połowę kolendry i gotuj na małym ogniu 5 minut. Nie dopuść do mocnego wrzenia, bo mleczko może się rozwarstwić. Spróbuj, czy nie brakuje soli."]},
+  {"timer": 10,
+   "en": ["Simmer the fish", "Lay the fish in the sauce with its marinade and spoon some sauce over it. Cover and cook over a low heat for 8–10 minutes without stirring, until the fish is white all through and flakes easily. Shake the pot instead of using a spoon."],
+   "pl": ["Uduś rybę", "Włóż rybę razem z marynatą do sosu i polej ją sosem z wierzchu. Duś pod przykryciem na małym ogniu 8–10 minut, aż będzie biała w środku i zacznie się rozdzielać na płatki. Nie mieszaj, tylko potrząśnij garnkiem."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Drizzle with the remaining tablespoon of dendê oil and scatter with the spring onions and the rest of the coriander. Serve with the rice, lime wedges and farofa."],
+   "pl": ["Skrop olejem i podaj", "Polej pozostałą łyżką oleju dendê, posyp dymką i resztą kolendry. Podawaj z ryżem, ćwiartkami limonki i farofą."]}
+ ]
+}

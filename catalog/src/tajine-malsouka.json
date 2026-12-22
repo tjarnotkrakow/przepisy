@@ -1,0 +1,75 @@
+{
+ "slug": "tajine-malsouka",
+ "category": "Starter",
+ "country": "Tunisia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 60, "rest": 30},
+ "serves": 8,
+ "kcal_est": 390,
+ "en": {
+  "title": "Tajine Malsouka",
+  "subtitle": "Baked chicken, egg and cheese pie between layers of crisp paper-thin pastry",
+  "cuisine": "Tunisian",
+  "tags": ["pie", "chicken", "eggs", "party"],
+  "intro": "Order a tajine in Tunis and you will not get a Moroccan stew. Here the word means something close to a thick baked frittata, full of meat and cheese, and the malsouka version hides it under buttered pastry. It is cut into small squares and passed round before the couscous, hot or at room temperature.",
+  "chef_tip": "Let the chicken cool before you add the eggs, and cook its sauce right down. If it is hot the eggs scramble, and if it is wet the bottom pastry goes soggy.",
+  "make_ahead": "Baked squares keep for 2 days in the fridge; crisp them up for 10 minutes at 170°C fan. You can cook the chicken a day earlier and assemble the pie just before baking.",
+  "pairing": "Homemade lemonade with mint, or water with orange slices.",
+  "inspired_by": "Tunisian family parties and Ramadan tables"
+ },
+ "pl": {
+  "title": "Tajine malsouka",
+  "subtitle": "Zapiekanka z kurczaka, jajek i sera między warstwami chrupiącego, cieniutkiego ciasta",
+  "cuisine": "tunezyjska",
+  "tags": ["tarta i pieróg", "kurczak", "jajka", "na imprezę"],
+  "intro": "Kto zamówi w Tunisie tajine i liczy na gulasz z glinianego garnka jak w Maroku, ten się zdziwi. Tutaj to słowo oznacza coś w rodzaju grubej pieczonej frittaty z mięsem i serem, a w tej wersji masa jajeczna chowa się jeszcze między płatami maślanego ciasta. Kroi się ją w małe kwadraty i podaje przed kuskusem, na ciepło albo w temperaturze pokojowej.",
+  "chef_tip": "Zanim dodasz jajka, odparuj sos i ostudź kurczaka. W gorącym mięsie jajka od razu się zetną, a od zbyt mokrego farszu rozmięknie spód.",
+  "make_ahead": "Upieczone kwadraty postoją w lodówce 2 dni; żeby znów były chrupiące, wstaw je na 10 minut do piekarnika nagrzanego do 170°C z termoobiegiem. Kurczaka możesz przygotować dzień wcześniej, a całość złożyć tuż przed pieczeniem.",
+  "pairing": "Domowa lemoniada z miętą albo woda z plasterkami pomarańczy.",
+  "inspired_by": "tunezyjskie przyjęcia rodzinne i stoły w ramadanie"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "onion", "large, finely chopped, about 180 g", "cebula", "duża, drobno posiekana, ok. 180 g"],
+   [500, "g", "boneless chicken thighs", "in 1 cm dice", "filety z udek kurczaka", "w kostce 1 cm"],
+   [1, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [1.5, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [150, "ml", "water", "", "woda", ""],
+   [30, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [8, "", "eggs", "medium", "jajek", "średnich"],
+   [150, "g", "Gruyère", "or Emmental, coarsely grated", "gruyère", "albo ementaler, grubo starty"]
+  ]},
+  {"en": "For the pastry", "pl": "Ciasto", "items": [
+   [250, "g", "filo pastry", "about 10 sheets, 30 × 40 cm, or round malsouka", "ciasto filo", "ok. 10 arkuszy 30 × 40 cm albo okrągłe płaty malsouki"],
+   [70, "g", "unsalted butter", "melted", "masło", "roztopione"],
+   [1, "", "egg yolk", "beaten with 1 tsp of water", "żółtko", "roztrzepane z 1 łyżeczką wody"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Cook the chicken", "Heat the olive oil in a wide pan and soften the onion for 6–8 minutes over medium heat. Add the chicken, turmeric, coriander, pepper and salt and stir for 2 minutes. Pour in the water and simmer uncovered for 10 minutes, until the chicken is tender and the liquid has almost gone."],
+   "pl": ["Uduś kurczaka", "Rozgrzej oliwę na szerokiej patelni i na średnim ogniu zeszklij cebulę, 6–8 minut. Dodaj kurczaka, kurkumę, kolendrę, pieprz i sól, mieszaj 2 minuty. Wlej wodę i duś bez przykrycia 10 minut, aż mięso będzie miękkie, a płyn prawie całkiem odparuje."]},
+  {"timer": 20,
+   "en": ["Cool the filling", "Spread the chicken on a large plate and leave for 20 minutes, until barely warm. Meanwhile heat the oven to 170°C fan and brush a 20 × 30 cm baking dish with a little of the melted butter."],
+   "pl": ["Ostudź mięso", "Rozłóż kurczaka na dużym talerzu i zostaw na 20 minut, aż będzie najwyżej letni. W tym czasie rozgrzej piekarnik do 170°C z termoobiegiem i posmaruj odrobiną masła formę o wymiarach 20 × 30 cm."]},
+  {"timer": null,
+   "en": ["Mix in the eggs and cheese", "Beat the 8 eggs lightly in a large bowl. Stir in the cold chicken, the grated Gruyère and the parsley. The mixture should be thick but pourable."],
+   "pl": ["Dodaj jajka i ser", "W dużej misce lekko roztrzep 8 jajek. Wmieszaj zimnego kurczaka, starty ser i natkę. Masa powinna być gęsta, ale nadal lejąca."]},
+  {"timer": null,
+   "en": ["Line the dish", "Lay half of the filo sheets in the dish one by one, brushing each with butter and letting the edges hang over the sides. Keep the rest under a damp cloth, as filo dries out in minutes."],
+   "pl": ["Wyłóż formę ciastem", "Połowę arkuszy filo układaj w formie jeden na drugim, każdy smaruj masłem, a brzegi zostaw zwisające na zewnątrz. Resztę ciasta trzymaj pod wilgotną ściereczką, bo wysycha w kilka minut."]},
+  {"timer": null,
+   "en": ["Fill and cover", "Pour in the filling and level it. Fold the overhanging pastry over it. Fold the remaining sheets to the size of the dish and lay them on top, again brushing each with butter, then tuck in the edges. Brush the top with the egg yolk and score it lightly into squares."],
+   "pl": ["Nałóż farsz i przykryj", "Wlej masę, wyrównaj i załóż na nią zwisające brzegi ciasta. Pozostałe arkusze złóż do rozmiaru formy i ułóż na wierzchu, też smarując każdy masłem. Brzegi wsuń do środka. Posmaruj wierzch żółtkiem i płytko ponacinaj w kwadraty."]},
+  {"timer": 40,
+   "en": ["Bake", "Bake for 35–40 minutes, until the top is deep gold and crisp and a knife pushed into the middle comes out clean and hot. If the top colours too fast, cover it loosely with foil."],
+   "pl": ["Upiecz", "Piecz 35–40 minut, aż wierzch będzie mocno złoty i chrupiący, a nóż wbity w środek wyjdzie czysty i gorący. Jeśli ciasto rumieni się za szybko, przykryj je luźno folią aluminiową."]},
+  {"timer": 10,
+   "en": ["Rest and cut", "Leave for 10 minutes so that the filling settles, then cut along the lines into 24 squares of about 5 cm with a serrated knife. Serve 3 squares per person, hot or at room temperature."],
+   "pl": ["Odczekaj i pokrój", "Daj zapiekance postać 10 minut, żeby masa stężała. Potem nożem z ząbkami potnij ją po nacięciach na 24 kwadraty o boku około 5 cm. Podawaj na ciepło albo w temperaturze pokojowej, po 3 kawałki na osobę."]}
+ ]
+}

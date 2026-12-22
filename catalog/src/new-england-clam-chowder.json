@@ -1,0 +1,74 @@
+{
+ "slug": "new-england-clam-chowder",
+ "category": "Soup",
+ "country": "United States",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 50, "rest": 30},
+ "serves": 6,
+ "kcal_est": 520,
+ "en": {
+  "title": "New England Clam Chowder",
+  "subtitle": "A creamy clam and potato soup with crisp salt pork and oyster crackers",
+  "cuisine": "American",
+  "tags": ["chowder", "seafood", "potatoes", "comfort food"],
+  "intro": "The white chowder of the Massachusetts coast: clams, potatoes, onions, salt pork and cream. All the flavour comes from the liquid the clams give off as they open, so no stock cube is needed. There is no flour either: potatoes thicken the soup, which should coat the spoon but still pour easily.",
+  "chef_tip": "No fresh clams? Use 450 g of frozen clam meat and 900 ml of light fish stock instead, and start from the salt pork. Add the thawed clams at the very end, as they only need warming through.",
+  "make_ahead": "The base without cream and clams keeps for a day in the fridge; keep the clams in a separate box. Reheat gently and finish with both just before serving.",
+  "pairing": "A Chardonnay with a touch of oak, or dry cider.",
+  "inspired_by": "Home cooking of the Massachusetts coast"
+ },
+ "pl": {
+  "title": "New England clam chowder",
+  "subtitle": "Gęsta zupa z małży i ziemniaków ze śmietanką, skwarkami i krakersami",
+  "cuisine": "amerykańska",
+  "tags": ["gęsta zupa", "owoce morza", "ziemniaki", "comfort food"],
+  "intro": "Biała zupa z wybrzeża Massachusetts: małże, ziemniaki, cebula, solony boczek i śmietanka. Cały smak daje płyn, który małże puszczają przy otwieraniu, więc kostka rosołowa jest zbędna. Mąki też tu nie ma, zupę zagęszczają same ziemniaki. Powinna oblepiać łyżkę, ale dać się swobodnie nalać.",
+  "chef_tip": "Świeże małże bywają w większych sklepach rybnych, zwykle jako vongole. Jeśli ich nie znajdziesz, weź 450 g mrożonego mięsa małży i 900 ml lekkiego bulionu rybnego i zacznij od wytopienia boczku. Rozmrożone małże dodaj na samym końcu, bo mają się tylko zagrzać.",
+  "make_ahead": "Bazę bez śmietanki i małży możesz ugotować dzień wcześniej. Małże trzymaj w lodówce w osobnym pojemniku. Zupę podgrzej na małym ogniu i dopiero wtedy dodaj jedno i drugie.",
+  "pairing": "Lekko beczkowe chardonnay albo wytrawny cydr.",
+  "inspired_by": "kuchnia wybrzeża Massachusetts"
+ },
+ "ingredients": [
+  {"en": "For the chowder", "pl": "Zupa", "items": [
+   [3000, "g", "live littleneck or manila clams", "or other small clams", "żywe małże", "np. vongole"],
+   [750, "ml", "water", "for steaming the clams", "woda", "do ugotowania małży"],
+   [80, "g", "salt pork", "diced, or unsmoked bacon", "solony boczek", "pokrojony w kostkę; może być też surowy, niewędzony"],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [2, "", "large yellow onions", "finely diced", "duże cebule", "drobno posiekane"],
+   [3, "", "celery stalks", "diced", "łodygi selera naciowego", "pokrojone w kostkę"],
+   [600, "g", "waxy potatoes", "peeled, cut into 1 cm cubes", "ziemniaki sałatkowe", "obrane, w kostkę 1 cm"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [1, "tsp", "black peppercorns", "coarsely crushed", "ziarna czarnego pieprzu", "grubo rozgniecione"],
+   [375, "ml", "heavy cream", "at room temperature", "śmietanka 36%", "w temperaturze pokojowej"],
+   [null, "", "fine sea salt", "for soaking the clams, then to taste", "drobna sól morska", "do moczenia małży i do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "tbsp", "chives", "finely chopped, or flat-leaf parsley", "szczypiorek", "drobno posiekany, może być też natka pietruszki"],
+   [null, "", "oyster crackers", "or plain salted crackers", "krakersy ostrygowe (oyster crackers)", "albo zwykłe słone krakersy"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Clean the clams", "Scrub the clams under cold running water and throw out any that are cracked or stay open when tapped. Cover them with cold water, stir in 2 tablespoons of salt per litre and leave for 30 minutes so that they spit out their sand, then lift them out by hand, leaving the grit behind."],
+   "pl": ["Oczyść małże", "Wyszoruj małże pod zimną bieżącą wodą. Wyrzuć pęknięte i te, które nie zamykają się po stuknięciu. Resztę zalej zimną wodą, wsyp po 2 łyżki soli na każdy litr i zostaw na 30 minut, żeby wypluły piasek. Wyjmij je ręką, tak żeby piach został na dnie."]},
+  {"timer": 10,
+   "en": ["Steam them open", "Bring 750 ml of water to the boil in a large pot, add the clams, cover and cook over a high heat for 5–10 minutes, lifting them out as they open. Discard any that stay shut. Strain the liquid through a sieve lined with muslin or kitchen paper; you need about 900 ml, so top it up with water if necessary. Keep 12 clams in their shells, shell and chop the rest."],
+   "pl": ["Otwórz małże na parze", "Zagotuj w dużym garnku 750 ml wody, wsyp małże, przykryj i gotuj na dużym ogniu 5–10 minut, wyjmując te, które już się otworzyły. Te, które się nie otworzą, wyrzuć. Płyn przecedź przez sito wyłożone gazą albo ręcznikiem papierowym. Potrzebujesz ok. 900 ml, w razie czego dolej wody. Zostaw 12 małży w muszlach, resztę wyjmij i posiekaj."]},
+  {"timer": 8,
+   "en": ["Render the salt pork", "In a heavy pot, cook the salt pork over a medium heat for about 8 minutes, until the fat has melted and the pieces are golden and crisp. Lift them out with a slotted spoon and leave the fat in the pot."],
+   "pl": ["Wytop boczek", "W garnku z grubym dnem smaż boczek na średnim ogniu ok. 8 minut, aż tłuszcz się wytopi, a skwarki będą złote i chrupiące. Wyjmij je łyżką cedzakową, tłuszcz zostaw w garnku."]},
+  {"timer": 8,
+   "en": ["Soften the onions", "Add the butter, onions and celery and cook gently for about 8 minutes, stirring now and then, until soft and translucent. They should not brown."],
+   "pl": ["Zeszklij cebulę", "Dodaj masło, cebulę i seler naciowy. Smaż na małym ogniu ok. 8 minut, od czasu do czasu mieszając, aż warzywa zmiękną i się zeszklą. Nie powinny się zrumienić."]},
+  {"timer": 12,
+   "en": ["Cook the potatoes", "Add the potatoes, bay leaves and crushed pepper, then the strained clam liquid. Simmer for about 12 minutes, until the potatoes are tender. Take out the bay leaves and crush a few spoonfuls of potato against the side of the pot to thicken the soup."],
+   "pl": ["Ugotuj ziemniaki", "Dodaj ziemniaki, liście laurowe i rozgnieciony pieprz, wlej płyn z małży. Gotuj na małym ogniu ok. 12 minut, aż ziemniaki będą miękkie. Wyjmij liście laurowe, a kilka łyżek ziemniaków rozgnieć o ściankę garnka, żeby zupa zgęstniała."]},
+  {"timer": 3,
+   "en": ["Add the cream and clams", "Turn the heat to low, pour in the cream and warm the soup until it steams. Add the chopped clams and the 12 whole ones and heat for 3 minutes without boiling, or the clams will turn rubbery. Taste before you add salt: the clam liquid is salty already."],
+   "pl": ["Wlej śmietankę i dodaj małże", "Zmniejsz ogień, wlej śmietankę i podgrzewaj, aż zupa zacznie parować. Dodaj posiekane małże oraz 12 całych i trzymaj na ogniu jeszcze 3 minuty. Nie gotuj, bo małże zrobią się gumowate. Zanim posolisz, spróbuj: płyn z małży jest już słony."]},
+  {"timer": null,
+   "en": ["Serve", "Let the soup stand off the heat for a few minutes, then ladle it into warm bowls with 2 whole clams in each. Scatter over the crisp salt pork and chives and hand round the crackers."],
+   "pl": ["Podaj", "Zdejmij zupę z ognia i daj jej postać kilka minut. Rozlej do podgrzanych misek, do każdej włóż 2 małże w muszlach. Posyp skwarkami i szczypiorkiem, krakersy podaj osobno."]}
+ ]
+}

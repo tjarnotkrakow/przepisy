@@ -1,0 +1,69 @@
+{
+ "slug": "carbonara",
+ "category": "Main",
+ "country": "Italy",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 10, "cook": 20, "rest": 0},
+ "serves": 4,
+ "kcal_est": 800,
+ "en": {
+  "title": "Spaghetti alla Carbonara",
+  "subtitle": "Egg and pecorino sauce with crisp guanciale and plenty of black pepper",
+  "cuisine": "Italian",
+  "tags": ["pasta", "eggs", "quick"],
+  "intro": "There is no cream in a Roman carbonara: the sauce is egg, sharp sheep's cheese and a spoonful of pasta water, thickened by the heat of the spaghetti alone. It should be glossy and cling to every strand. The whole thing takes half an hour, and most of that is waiting for the water to boil.",
+  "chef_tip": "Heat is what ruins most carbonaras: if the pan is still over the flame when the eggs go in, you get scrambled eggs. Take it off the hob first and let the hot pasta do the thickening. If you cannot find guanciale, use pancetta or an unsmoked, fatty bacon.",
+  "make_ahead": "Carbonara cannot wait or be reheated. You can, however, grate the cheese and cut up the guanciale the day before and keep both in the fridge.",
+  "pairing": "A dry white from near Rome, such as Frascati; if you prefer red, a light, lightly chilled Cesanese.",
+  "inspired_by": "Roman trattorias"
+ },
+ "pl": {
+  "title": "Spaghetti alla carbonara",
+  "subtitle": "Makaron z sosem z jajek i pecorino, z chrupiącym guanciale i dużą ilością pieprzu",
+  "cuisine": "włoska",
+  "tags": ["makaron", "jajka", "szybkie"],
+  "intro": "W rzymskiej carbonarze nie ma śmietanki. Sos robi się z jajek, ostrego owczego sera i odrobiny wody z makaronu, a gęstnieje wyłącznie od ciepła spaghetti. Ma być lśniący i oblepiać każdą nitkę. Całość zajmuje pół godziny, z czego większość to czekanie, aż zagotuje się woda.",
+  "chef_tip": "Carbonarę najczęściej psuje za wysoka temperatura: jeśli wlejesz jajka na patelnię stojącą na ogniu, wyjdzie jajecznica. Najpierw zdejmij ją z palnika, a sos zgęstnieje od samego ciepła makaronu. Guanciale kupisz w delikatesach włoskich, a zastąpi je pancetta albo tłusty, niewędzony boczek.",
+  "make_ahead": "Carbonara nie może czekać i nie nadaje się do odgrzewania. Dzień wcześniej możesz za to zetrzeć sery i pokroić guanciale, a potem trzymać je w lodówce.",
+  "pairing": "Wytrawne białe wino spod Rzymu, na przykład frascati. Jeśli wolisz czerwone, wybierz lekkie, lekko schłodzone cesanese.",
+  "inspired_by": "kuchnia rzymskich trattorii"
+ },
+ "ingredients": [
+  {"en": "For the pasta", "pl": "Makaron", "items": [
+   [400, "g", "spaghetti", "bronze-cut if possible", "spaghetti", "najlepiej szorstkie, z napisem „trafilata al bronzo”"],
+   [null, "", "fine sea salt", "for the pasta water", "drobna sól morska", "do wody na makaron"],
+   [150, "g", "guanciale", "cut into thin strips", "guanciale", "pokrojone w cienkie paski"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [3, "", "eggs", "large, at room temperature", "jajka", "duże, w temperaturze pokojowej"],
+   [1, "", "egg yolk", "", "żółtko", ""],
+   [80, "g", "Pecorino Romano", "finely grated, plus extra to serve", "pecorino romano", "drobno starte, plus trochę do podania"],
+   [40, "g", "Parmigiano Reggiano", "finely grated", "parmigiano reggiano", "drobno starty"],
+   [2, "tsp", "black pepper", "coarsely cracked, plus extra to serve", "czarny pieprz", "grubo tłuczony, plus trochę do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Render the guanciale", "Spread the guanciale in a single layer in a large cold frying pan. Set it over medium-low heat and cook slowly for 6–8 minutes, turning now and then, until the fat has run and the meat is crisp at the edges. Lift the guanciale onto a plate and leave about 2 tbsp of the fat in the pan, off the heat."],
+   "pl": ["Wytop tłuszcz z guanciale", "Guanciale rozłóż w jednej warstwie na dużej, zimnej patelni i postaw na niewielkim ogniu. Smaż powoli 6–8 minut, od czasu do czasu mieszając, aż tłuszcz się wytopi, a brzegi pasków zrobią się chrupiące. Przełóż guanciale na talerz, na patelni zostaw około 2 łyżek tłuszczu i zdejmij ją z ognia."]},
+  {"timer": 2,
+   "en": ["Toast the pepper", "Toast the cracked black pepper in a small dry pan over medium heat for 1–2 minutes, shaking the pan all the time, until fragrant. Tip it into a small bowl straight away so that it does not burn."],
+   "pl": ["Upraż pieprz", "Pieprz wsyp na małą, suchą patelnię i praż na średnim ogniu 1–2 minuty, cały czas nią potrząsając, aż zacznie mocno pachnieć. Od razu przesyp do miseczki, żeby się nie przypalił."]},
+  {"timer": 8,
+   "en": ["Cook the spaghetti", "Bring a large pot of salted water to the boil. Cook the spaghetti for 1 minute less than the packet says, as it will finish in the sauce. Before draining, save 200 ml of the cooking water."],
+   "pl": ["Ugotuj spaghetti", "W dużym garnku zagotuj osoloną wodę. Gotuj spaghetti o 1 minutę krócej, niż podano na opakowaniu, bo dojdzie jeszcze w sosie. Przed odcedzeniem odlej 200 ml wody z gotowania."]},
+  {"timer": null,
+   "en": ["Mix the eggs and cheese", "While the pasta cooks, whisk the eggs, the extra yolk, the Pecorino Romano, the Parmigiano Reggiano and half the toasted pepper in a bowl until thick and even. Loosen with 1 tbsp of the warm pasta water."],
+   "pl": ["Wymieszaj jajka z serem", "Gdy makaron się gotuje, roztrzep w misce jajka, dodatkowe żółtko, oba sery i połowę uprażonego pieprzu na gęstą, jednolitą masę. Rozrzedź ją 1 łyżką ciepłej wody z makaronu."]},
+  {"timer": null,
+   "en": ["Coat the pasta in the fat", "Drain the spaghetti and put it straight into the pan with the guanciale fat. Toss over low heat for 30 seconds so that every strand is coated, then take the pan off the heat."],
+   "pl": ["Obtocz makaron w tłuszczu", "Odcedź spaghetti i od razu przełóż na patelnię z tłuszczem z guanciale. Mieszaj na małym ogniu przez 30 sekund, żeby tłuszcz pokrył każdą nitkę, po czym zdejmij patelnię z ognia."]},
+  {"timer": 2,
+   "en": ["Stir in the sauce", "Wait a few seconds, then pour the egg mixture over the pasta and toss quickly with tongs. Add the saved pasta water 1 tbsp at a time and keep tossing until the sauce is glossy and creamy. If it starts to set, stand the base of the pan in cold water for 10 seconds and carry on tossing."],
+   "pl": ["Dodaj sos", "Odczekaj kilka sekund, wlej masę jajeczną na makaron i szybko mieszaj szczypcami. Dolewaj po 1 łyżce odlanej wody i mieszaj dalej, aż sos będzie lśniący i kremowy. Jeśli zacznie się ścinać, zanurz spód patelni na 10 sekund w zimnej wodzie i nie przestawaj mieszać."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Scatter the crisp guanciale and the rest of the toasted pepper over the pasta. Serve at once in warmed bowls, with extra Pecorino Romano and black pepper on the table."],
+   "pl": ["Wykończ i podaj", "Posyp makaron chrupiącym guanciale i resztą uprażonego pieprzu. Podawaj od razu, na podgrzanych talerzach, a dodatkowe pecorino i pieprz postaw na stole."]}
+ ]
+}

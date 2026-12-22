@@ -1,0 +1,67 @@
+{
+ "slug": "salmorejo",
+ "category": "Soup",
+ "country": "Spain",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 10, "rest": 120},
+ "serves": 4,
+ "kcal_est": 430,
+ "en": {
+  "title": "Salmorejo",
+  "subtitle": "Thick cold tomato and bread soup from Córdoba with jamón and egg",
+  "cuisine": "Spanish",
+  "tags": ["cold soup", "summer", "eggs"],
+  "intro": "Salmorejo is gazpacho's thicker neighbour from Córdoba. There is no cucumber, pepper or water in it, just tomatoes, bread, garlic and plenty of olive oil, blended until pale orange and creamy. In Córdoba it is served as a starter, usually with chopped egg and jamón, and used as a dip for fried aubergines.",
+  "chef_tip": "Use plain white bread that is a few days old, without the crust. Fresh bread turns gluey in the blender.",
+  "make_ahead": "The soup keeps in a sealed container in the fridge for up to 24 hours. It thickens as it stands; loosen it with a spoonful of cold water if needed.",
+  "pairing": "Dry fino or a Montilla-Moriles, the local wine of Córdoba; otherwise a crisp Albariño.",
+  "inspired_by": "the tapas bars of Córdoba"
+ },
+ "pl": {
+  "title": "Salmorejo",
+  "subtitle": "Gęsty chłodnik z Kordoby z pomidorów i chleba, podawany z szynką i jajkiem",
+  "cuisine": "hiszpańska",
+  "tags": ["chłodnik", "lato", "jajka"],
+  "intro": "Salmorejo to gęstszy sąsiad gazpacho, rodem z Kordoby. Nie ma w nim ogórka, papryki ani wody: tylko pomidory, chleb, czosnek i dużo oliwy, zmiksowane na kremową, jasnopomarańczową zupę. W Kordobie podaje się je na początek posiłku, zwykle z siekanym jajkiem i szynką. Macza się w nim też smażone bakłażany.",
+  "chef_tip": "Weź zwykły biały chleb sprzed kilku dni i odkrój skórkę – ze świeżego zrobi się w blenderze klej. Zamiast jamón serrano może być każda dojrzewająca szynka, na przykład parmeńska.",
+  "make_ahead": "Zupa postoi w lodówce, w zamkniętym pojemniku, do 24 godzin. Z czasem gęstnieje, w razie potrzeby rozrzedź ją łyżką zimnej wody.",
+  "pairing": "Wytrawne fino albo montilla-moriles, czyli miejscowe wino z okolic Kordoby. Może być też rześkie albariño.",
+  "inspired_by": "bary tapas w Kordobie"
+ },
+ "ingredients": [
+  {"en": "For the salmorejo", "pl": "Salmorejo", "items": [
+   [900, "g", "very ripe tomatoes", "at room temperature", "bardzo dojrzałe pomidory", "w temperaturze pokojowej"],
+   [150, "g", "white loaf", "2–5 days old, crusts removed", "biały chleb pszenny", "2–5-dniowy, bez skórki"],
+   [1, "", "medium garlic clove", "halved, green shoot removed", "średni ząbek czosnku", "przekrojony, bez zielonego kiełka"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tbsp", "sherry vinegar", "", "ocet sherry", ""],
+   [100, "ml", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "", "eggs", "", "jajka", ""],
+   [80, "g", "jamón serrano", "thinly sliced, torn", "jamón serrano", "w cienkich plasterkach, porwany"],
+   [null, "", "extra virgin olive oil", "for drizzling", "oliwa z oliwek extra virgin", "do polania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Purée the tomatoes", "Quarter the tomatoes, cut out the hard cores and blend until smooth. Press through a sieve to remove the skins and seeds; it is much easier now than once the bread is in."],
+   "pl": ["Zmiksuj pomidory", "Pokrój pomidory w ćwiartki, wytnij twarde części przy szypułkach i zmiksuj na gładko. Przetrzyj przez sito, żeby pozbyć się skórek i pestek – teraz pójdzie to dużo łatwiej niż po dodaniu chleba."]},
+  {"timer": 10,
+   "en": ["Soak the bread", "Tear the crustless loaf into pieces and push it down into the tomato purée. Leave for 10 minutes, until soaked through. No water is needed."],
+   "pl": ["Namocz chleb", "Porwij chleb na kawałki i zanurz w przetartych pomidorach. Odstaw na 10 minut, aż dobrze nasiąknie. Wody nie trzeba dodawać."]},
+  {"timer": null,
+   "en": ["Blend with the oil", "Return everything to the blender with the garlic, salt and vinegar and blend on full power for 2 minutes. With the motor running, pour in the 100 ml of olive oil in a thin stream. The soup will thicken, turn orange and start to shine."],
+   "pl": ["Zmiksuj z oliwą", "Przelej wszystko z powrotem do blendera, dodaj czosnek, sól i ocet i miksuj na najwyższych obrotach 2 minuty. Nie wyłączając blendera, wlewaj cienkim strumieniem 100 ml oliwy. Zupa zgęstnieje, zrobi się pomarańczowa i zacznie błyszczeć."]},
+  {"timer": 120,
+   "en": ["Chill", "Taste and add salt if needed. Cover and refrigerate for at least 2 hours."],
+   "pl": ["Schłodź", "Spróbuj i w razie potrzeby dosól. Przykryj i wstaw do lodówki co najmniej na 2 godziny."]},
+  {"timer": 9,
+   "en": ["Boil the eggs", "Lower the eggs into boiling water and cook for 9 minutes. Cool them under cold running water, peel and chop."],
+   "pl": ["Ugotuj jajka", "Włóż jajka do wrzątku i gotuj 9 minut. Schłodź pod zimną bieżącą wodą, obierz i posiekaj."]},
+  {"timer": null,
+   "en": ["Serve", "Stir the salmorejo and pour into shallow bowls. Top with the chopped egg and torn jamón and drizzle with olive oil."],
+   "pl": ["Podaj", "Zamieszaj salmorejo i rozlej do płytkich misek. Na wierzchu ułóż siekane jajko i kawałki szynki, a na koniec skrop oliwą."]}
+ ]
+}

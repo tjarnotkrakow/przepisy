@@ -1,0 +1,78 @@
+{
+ "slug": "encebollado",
+ "category": "Soup",
+ "country": "Ecuador",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 70, "rest": 0},
+ "serves": 4,
+ "kcal_est": 690,
+ "en": {
+  "title": "Encebollado",
+  "subtitle": "Tuna and cassava soup from the coast, topped with lime-pickled red onion",
+  "cuisine": "Ecuadorian",
+  "tags": ["fish", "chowder", "spicy", "breakfast"],
+  "intro": "On the Ecuadorian coast this is breakfast, and in Guayaquil it is also the accepted cure for a late night. Cassava turns the tomato and cumin broth thick and slightly sweet, and the tuna is served in big flakes. The name means “with onions”: a generous heap of them, sharp with lime, goes on every bowl.",
+  "chef_tip": "Look for frozen peeled cassava in Asian and African shops; it saves half an hour of work. Cassava must never be eaten raw, so cook it until a fork goes in easily, and pull out the woody string from the middle.",
+  "make_ahead": "The broth with the cassava keeps for 2 days in the fridge. Store the tuna separately, warm it in the hot soup for a minute, and make the onions fresh.",
+  "pairing": "A cold lager or fresh orange juice, both of which are normal here at 9 in the morning.",
+  "inspired_by": "breakfast bars in Guayaquil"
+ },
+ "pl": {
+  "title": "Encebollado",
+  "subtitle": "Zupa z tuńczyka i manioku z czerwoną cebulą marynowaną w limonce",
+  "cuisine": "ekwadorska",
+  "tags": ["ryby", "gęsta zupa", "ostre", "na śniadanie"],
+  "intro": "Encebollado je się w Guayaquil rano, najchętniej po zarwanej nocy, bo uchodzi za najlepsze lekarstwo na kaca. Maniok zagęszcza pomidorowy wywar z kuminem i lekko go osładza, a tuńczyk trafia do miski w dużych płatkach. Nazwa znaczy tyle co „z cebulą” i rzeczywiście: na każdej porcji ląduje jej solidna garść, kwaśna od limonki.",
+  "chef_tip": "W sklepach azjatyckich i afrykańskich szukaj mrożonego, już obranego manioku, bo oszczędza pół godziny pracy. Surowego jeść nie wolno: gotuj go, aż widelec wejdzie bez oporu, i wyciągnij ze środka zdrewniałe włókno.",
+  "make_ahead": "Wywar z maniokiem postoi w lodówce 2 dni. Tuńczyka trzymaj osobno i zagrzej go przez minutę w gorącej zupie, a cebulę przygotuj świeżą.",
+  "pairing": "Zimny lager albo sok ze świeżych pomarańczy – w Ekwadorze jedno i drugie zamawia się do niej o 9 rano.",
+  "inspired_by": "bary śniadaniowe w Guayaquil"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [2, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [1, "", "onion", "about 150 g, chopped", "cebula", "około 150 g, posiekana"],
+   [400, "g", "tomatoes", "ripe, chopped", "pomidory", "dojrzałe, pokrojone"],
+   [1, "", "red chilli", "chopped, seeds left in if you like it hot", "czerwona papryczka chili", "posiekana, z pestkami, jeśli lubisz ostre"],
+   [2, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1200, "ml", "water", "", "woda", ""],
+   [40, "g", "fresh coriander", "stalks and leaves kept separate", "świeża kolendra", "osobno łodygi i liście"],
+   [600, "g", "yellowfin tuna", "or albacore, in thick steaks", "świeży tuńczyk", "w grubych stekach, może być też biały"],
+   [700, "g", "cassava", "frozen and peeled, or about 900 g fresh, peeled", "maniok", "mrożony, obrany, albo około 900 g świeżego, do obrania"]
+  ]},
+  {"en": "For the pickled onions", "pl": "Marynowana cebula", "items": [
+   [2, "", "red onions", "about 250 g in total, very thinly sliced", "czerwone cebule", "razem około 250 g, w bardzo cienkich piórkach"],
+   [4, "tbsp", "lime juice", "from about 3 limes", "sok z limonki", "z około 3 limonek"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [80, "g", "plantain chips", "salted; or cassava crisps", "chipsy z plantana", "solone; mogą być też z manioku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Fry the base", "Heat 2 tbsp of sunflower oil in a large pot and cook the onion over a medium heat for 6 minutes. Add the tomatoes, chilli, cumin and 1.5 tsp of salt and cook for another 6 minutes, until the tomatoes collapse into a sauce."],
+   "pl": ["Podsmaż warzywa", "W dużym garnku rozgrzej 2 łyżki oleju i smaż cebulę 6 minut na średnim ogniu. Dodaj pomidory, chili, kumin i 1,5 łyżeczki soli. Duś jeszcze 6 minut, aż pomidory rozpadną się na sos."]},
+  {"timer": 10,
+   "en": ["Poach the tuna", "Pour in the water, add the coriander stalks and bring to a simmer. Lower in the tuna and poach gently for about 10 minutes, until it flakes in the middle. Lift out onto a plate."],
+   "pl": ["Ugotuj tuńczyka", "Wlej wodę, wrzuć łodygi kolendry i doprowadź do lekkiego wrzenia. Włóż tuńczyka i trzymaj go na małym ogniu około 10 minut, aż w środku będzie się dzielił na płatki. Przełóż na talerz."]},
+  {"timer": null,
+   "en": ["Blend the broth", "Discard the coriander stalks. Blend the broth with the vegetables until smooth and pass it through a sieve back into the pot; this gives the soup its even orange colour."],
+   "pl": ["Zmiksuj wywar", "Wyrzuć łodygi kolendry. Resztę zmiksuj na gładko razem z warzywami i przetrzyj przez sitko z powrotem do garnka. Dzięki temu zupa będzie miała równy, pomarańczowy kolor."]},
+  {"timer": 35,
+   "en": ["Cook the cassava", "Cut the cassava into 4 cm chunks, add them to the broth and simmer, partly covered, for 30–35 minutes, until completely soft and splitting at the edges. Take out the chunks, remove the string from the centre and cut into bite-sized pieces. Crush about a quarter of them back into the broth to thicken it."],
+   "pl": ["Ugotuj maniok", "Pokrój maniok w kawałki po 4 cm, włóż do wywaru i gotuj pod uchyloną pokrywką 30–35 minut, aż będzie zupełnie miękki i zacznie pękać na brzegach. Wyjmij go, usuń włókna ze środka i pokrój na mniejsze kawałki. Mniej więcej jedną czwartą rozgnieć w wywarze, żeby zgęstniał."]},
+  {"timer": 10,
+   "en": ["Pickle the onions", "While the cassava cooks, rub the red onions with 0.5 tsp of salt, rinse under cold water and drain well. Mix with the lime juice, 1 tbsp of oil and half the coriander leaves, chopped. Leave for 10 minutes, until bright pink."],
+   "pl": ["Zamarynuj cebulę", "Gdy maniok się gotuje, natrzyj czerwoną cebulę 0,5 łyżeczki soli, przepłucz zimną wodą i dobrze odsącz. Wymieszaj z sokiem z limonki, 1 łyżką oleju i połową posiekanych liści kolendry. Odstaw na 10 minut, aż mocno się zaróżowi."]},
+  {"timer": 2,
+   "en": ["Put it together", "Break the tuna into large flakes. Return it to the pot with the cassava pieces and warm through for 2 minutes without boiling. Taste and add salt if needed."],
+   "pl": ["Połącz wszystko", "Podziel tuńczyka na duże płatki. Włóż go do garnka razem z kawałkami manioku i podgrzewaj 2 minuty, ale nie zagotuj. Spróbuj i w razie potrzeby dosól."]},
+  {"timer": null,
+   "en": ["Serve with onions", "Ladle into deep bowls, pile the pickled onions in the middle and scatter over the remaining coriander leaves. Serve the plantain chips on the side, to eat with the soup or crush into it."],
+   "pl": ["Podaj z cebulą", "Rozlej zupę do głębokich misek, na środku każdej ułóż kopczyk cebuli i posyp resztą liści kolendry. Chipsy z plantana podaj obok, do chrupania albo do pokruszenia na wierzch."]}
+ ]
+}

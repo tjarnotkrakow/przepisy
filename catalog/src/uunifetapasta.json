@@ -1,0 +1,66 @@
+{
+ "slug": "uunifetapasta",
+ "category": "Main",
+ "country": "Finland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 680,
+ "en": {
+  "title": "Uunifetapasta",
+  "subtitle": "Baked feta and cherry tomatoes crushed into a sauce for pasta",
+  "cuisine": "Finnish",
+  "tags": ["pasta", "cheese", "weeknight", "oven"],
+  "intro": "Two years before TikTok discovered it in 2021, this pasta was already all over Finnish food blogs. The oven does the work: a whole block of feta softens among bursting tomatoes, and a fork turns everything into a salty, slightly hot sauce. You need ten minutes of your own time and one dish.",
+  "chef_tip": "Use real feta made from sheep's and goat's milk, in a block. Polish salad cheese made from cow's milk goes grainy instead of creamy, and crumbled feta dries out.",
+  "make_ahead": "The baked sauce keeps for 3 days in the fridge; loosen it with hot pasta water. Mixed with pasta it is best eaten at once.",
+  "pairing": "A dry rosé or sparkling water with lemon.",
+  "inspired_by": "Finnish food blogs"
+ },
+ "pl": {
+  "title": "Uunifetapasta",
+  "subtitle": "Makaron z sosem z całej kostki fety pieczonej z pomidorkami, czosnkiem i chili",
+  "cuisine": "fińska",
+  "tags": ["makaron", "ser", "na co dzień", "z piekarnika"],
+  "intro": "Zanim w 2021 roku makaron z pieczoną fetą obiegł TikToka, Finowie znali go już od dwóch lat z rodzimych blogów kulinarnych. Przepis jest banalny: kostka sera i pomidorki idą do piekarnika, a po pół godziny rozgniata się je widelcem na sos. Wychodzi słony, lekko pikantny i kremowy, choć nie ma w nim ani kropli śmietanki.",
+  "chef_tip": "Kup prawdziwą fetę z mleka owczego i koziego, w kostce. Ser sałatkowy z krowiego mleka zrobi się grudkowaty zamiast kremowego, a pokruszona feta wyschnie.",
+  "make_ahead": "Sam sos wytrzyma w lodówce 3 dni; podgrzewając, rozrzedź go gorącą wodą z makaronu. Po wymieszaniu z makaronem zjedz danie od razu.",
+  "pairing": "Wytrawne różowe wino albo woda gazowana z cytryną.",
+  "inspired_by": "fińskie blogi kulinarne"
+ },
+ "ingredients": [
+  {"en": "For the baked feta", "pl": "Pieczona feta", "items": [
+   [500, "g", "cherry tomatoes", "", "pomidorki koktajlowe", ""],
+   [200, "g", "feta", "in one block, drained", "ser feta", "w kostce, odsączony"],
+   [80, "ml", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [3, "", "garlic cloves", "sliced", "ząbki czosnku", "w plasterkach"],
+   [1, "", "red chilli", "finely sliced, seeds removed for less heat", "czerwona papryczka chili", "drobno pokrojona, bez pestek będzie łagodniejsza"],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the pasta", "pl": "Makaron", "items": [
+   [350, "g", "penne", "or other short pasta", "penne", "albo inny krótki makaron"],
+   [3000, "ml", "water", "", "woda", ""],
+   [4, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [20, "g", "basil", "leaves only", "świeża bazylia", "same listki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Fill the baking dish", "Heat the oven to 200°C fan. Tip the tomatoes, garlic and chilli into a baking dish about 20 x 30 cm. Add ¼ teaspoon of salt and most of the olive oil, toss, and set the feta in the middle. Pour the last of the oil over the cheese and grind the pepper on top."],
+   "pl": ["Napełnij naczynie", "Rozgrzej piekarnik do 200°C z termoobiegiem. Do naczynia żaroodpornego o wymiarach około 20 x 30 cm wrzuć pomidorki, czosnek i chili. Dodaj ¼ łyżeczki soli i większość oliwy, po czym wymieszaj. Na środku połóż fetę, polej ją resztą oliwy i posyp pieprzem."]},
+  {"timer": 30,
+   "en": ["Bake the feta", "Bake for about 30 minutes, until the tomatoes have burst and the cheese is soft and golden at the corners. If it is still pale, give it 3 minutes under a hot grill."],
+   "pl": ["Upiecz fetę", "Piecz około 30 minut, aż pomidorki popękają, a ser zmięknie i zezłoci się na rogach. Jeśli jest blady, włącz na 3 minuty górną grzałkę."]},
+  {"timer": 10,
+   "en": ["Cook the pasta", "When the feta has been in for 15 minutes, bring the water to the boil with 4 teaspoons of salt. Cook the penne until just al dente, usually 10 minutes. Save 200 ml of the cooking water before you drain it."],
+   "pl": ["Ugotuj makaron", "Gdy feta piecze się od 15 minut, zagotuj wodę z 4 łyżeczkami soli. Ugotuj penne al dente, zwykle trwa to 10 minut. Przed odcedzeniem odlej 200 ml wody z gotowania."]},
+  {"timer": null,
+   "en": ["Crush the sauce", "Take the dish out of the oven and mash the feta and tomatoes with a fork, working in the oil and juices, until you have a pink, creamy sauce with a few pieces of tomato."],
+   "pl": ["Rozgnieć sos", "Wyjmij naczynie z piekarnika i rozgnieć widelcem fetę z pomidorkami, łącząc je z oliwą i sokiem. Sos ma być różowy i kremowy, z kawałkami pomidorów."]},
+  {"timer": null,
+   "en": ["Toss and serve", "Add the pasta to the dish with 100 ml of the saved water and toss until every piece is coated. Pour in more water if the sauce is stiff. Tear in the basil and serve straight from the dish."],
+   "pl": ["Wymieszaj i podaj", "Wsyp makaron do naczynia, wlej 100 ml odlanej wody i mieszaj, aż sos go oblepi. Jeśli jest za gęsty, dolej więcej. Dorzuć porwaną bazylię i postaw naczynie na stole."]}
+ ]
+}

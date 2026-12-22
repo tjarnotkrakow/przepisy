@@ -1,0 +1,73 @@
+{
+ "slug": "tsuivan",
+ "category": "Main",
+ "country": "Mongolia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 35, "rest": 30},
+ "serves": 4,
+ "kcal_est": 670,
+ "en": {
+  "title": "Tsuivan",
+  "subtitle": "Homemade flat noodles steamed over beef, cabbage and carrot in one pan",
+  "cuisine": "Mongolian",
+  "tags": ["noodles", "beef", "one pot", "family dinner"],
+  "intro": "The clever part of tsuivan is that the noodles never see a pot of water. They go in raw, on top of the meat and vegetables, and steam under the lid while the juices bubble beneath them. The result is chewy, slightly smoky from the pan and quite dry, closer to a stir-fry than to pasta in sauce.",
+  "chef_tip": "Keep the noodles on top of the vegetables, never in the liquid, or they will clump together. Use a heavy pan with a lid that closes tightly, and add water in small splashes only if you hear it frying again.",
+  "make_ahead": "Cut noodles, tossed with flour, can be frozen for 1 month and steamed from frozen for 3 minutes longer. Leftovers fry well the next day in a dry, hot pan.",
+  "pairing": "Salted milk tea, plus pickled cucumbers on the side.",
+  "inspired_by": "Weekday home cooking in Ulaanbaatar"
+ },
+ "pl": {
+  "title": "Tsuivan",
+  "subtitle": "Domowy makaron ugotowany na parze nad wołowiną, kapustą i marchewką, na jednej patelni",
+  "cuisine": "mongolska",
+  "tags": ["kluski i nudle", "wołowina", "z jednego garnka", "rodzinny obiad"],
+  "intro": "Makaronu na tsuivan nie gotuje się w wodzie. Surowe wstążki kładzie się na mięsie z warzywami i przykrywa, a one dochodzą w parze z tego, co dusi się pod spodem. Wychodzą sprężyste, przesiąknięte smakiem wołowiny i prawie bez sosu. W Mongolii to zwykły obiad w środku tygodnia.",
+  "chef_tip": "Makaron musi leżeć na warzywach, a nie w płynie, bo się sklei. Przyda się ciężka patelnia ze szczelną pokrywką. Wody dolewaj po odrobinie i tylko wtedy, gdy usłyszysz, że pod spodem znów zaczyna skwierczeć.",
+  "make_ahead": "Pokrojony makaron oprósz mąką i zamroź, można go trzymać 1 miesiąc. Nie rozmrażaj, tylko trzymaj na parze o 3 minuty dłużej. Resztki następnego dnia przysmaż na suchej, gorącej patelni.",
+  "pairing": "Słona herbata z mlekiem, a obok ogórki kiszone albo konserwowe.",
+  "inspired_by": "codzienna kuchnia domowa w Ułan Bator"
+ },
+ "ingredients": [
+  {"en": "For the noodles", "pl": "Makaron", "items": [
+   [350, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "typ 500 lub 550, plus trochę do podsypania"],
+   [175, "ml", "warm water", "", "ciepła woda", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tbsp", "neutral oil", "for brushing the dough", "olej o neutralnym smaku", "do posmarowania ciasta"]
+  ]},
+  {"en": "For the beef and vegetables", "pl": "Wołowina i warzywa", "items": [
+   [3, "tbsp", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"],
+   [500, "g", "beef topside", "cut across the grain into thin strips", "zrazowa wołowa", "pokrojona w poprzek włókien w cienkie paski"],
+   [1, "", "onion", "about 150 g, sliced", "cebula", "ok. 150 g, w piórkach"],
+   [2, "", "garlic cloves", "chopped", "ząbki czosnku", "posiekane"],
+   [2, "", "carrots", "about 200 g in total, cut into matchsticks", "marchewki", "łącznie ok. 200 g, w słupkach"],
+   [250, "g", "white cabbage", "cut into strips 1 cm wide", "biała kapusta", "w paskach szerokości 1 cm"],
+   [1, "", "red pepper", "about 180 g, cut into strips", "czerwona papryka", "ok. 180 g, w paskach"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [250, "ml", "water", "hot", "woda", "gorąca"],
+   [3, "", "spring onions", "cut into 3 cm lengths", "dymki", "pocięte na kawałki długości 3 cm"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the dough", "Mix the flour with 0.5 tsp of salt, add the warm water and knead for 8–10 minutes. The dough should be firm and smooth. Cover and rest for 30 minutes; use the time to cut the meat and vegetables."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z 0,5 łyżeczki soli, wlej ciepłą wodę i zagniataj 8–10 minut na twarde, gładkie ciasto. Przykryj i odstaw na 30 minut. Tyle akurat wystarczy, żeby pokroić mięso i warzywa."]},
+  {"timer": null,
+   "en": ["Cut the noodles", "Divide the dough in two and roll each piece out 2 mm thick. Brush the sheets with 1 tbsp of oil so the noodles stay separate, roll them up loosely and slice into noodles 5 mm wide. Shake them loose on a floured tray."],
+   "pl": ["Pokrój makaron", "Podziel ciasto na dwie części i rozwałkuj każdą na grubość 2 mm. Posmaruj płaty 1 łyżką oleju, żeby makaron się nie kleił, zwiń luźno i pokrój we wstążki szerokości 5 mm. Rozluźnij je palcami i rozłóż na tacy oprószonej mąką."]},
+  {"timer": 6,
+   "en": ["Brown the beef", "Heat the 3 tbsp of frying oil in a wide, heavy pan over a high heat. Fry the beef for 5–6 minutes, until its juice has boiled off and the strips are brown. Add the onion and garlic and fry for 2 minutes more."],
+   "pl": ["Zrumień wołowinę", "Na szerokiej, ciężkiej patelni rozgrzej na dużym ogniu 3 łyżki oleju do smażenia. Smaż mięso 5–6 minut, aż sok odparuje, a paski się zrumienią. Dorzuć cebulę i czosnek, smaż jeszcze 2 minuty."]},
+  {"timer": 5,
+   "en": ["Add the vegetables", "Add the carrots, cabbage and pepper with 1.5 tsp of salt and the black pepper. Fry for 5 minutes, stirring, until the cabbage begins to soften. Pour in the hot water; it should come about halfway up the vegetables, not cover them."],
+   "pl": ["Dodaj warzywa", "Włóż marchewkę, kapustę i paprykę, wsyp 1,5 łyżeczki soli i pieprz. Smaż 5 minut, mieszając, aż kapusta zacznie mięknąć. Wlej gorącą wodę. Ma sięgać mniej więcej do połowy warzyw, a nie je przykrywać."]},
+  {"timer": 15,
+   "en": ["Steam the noodles on top", "Level the vegetables and scatter the noodles over them in a loose, airy layer. Do not stir. Cover tightly and cook over a medium-low heat for 15 minutes. The noodles are done when they look glossy and no longer taste of flour."],
+   "pl": ["Ugotuj makaron na parze", "Wyrównaj warzywa i rozrzuć na nich makaron luźną warstwą. Nie mieszaj. Szczelnie przykryj i gotuj 15 minut na dość małym ogniu. Makaron jest gotowy, kiedy lekko się błyszczy i nie smakuje już mąką."]},
+  {"timer": 4,
+   "en": ["Toss and serve", "Take off the lid, turn the heat up and add the spring onions. Loosen the noodles with two forks and toss everything for 3–4 minutes, until the liquid has gone and the noodles start to catch in places. Serve straight from the pan."],
+   "pl": ["Wymieszaj i podaj", "Zdejmij pokrywkę, zwiększ ogień i dodaj dymkę. Rozdziel makaron dwoma widelcami i mieszaj wszystko 3–4 minuty, aż płyn odparuje, a wstążki miejscami się przyrumienią. Podawaj prosto z patelni."]}
+ ]
+}

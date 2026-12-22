@@ -1,0 +1,67 @@
+{
+ "slug": "arroz-doce",
+ "category": "Dessert",
+ "country": "Portugal",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 45, "rest": 30},
+ "serves": 6,
+ "kcal_est": 340,
+ "en": {
+  "title": "Arroz Doce",
+  "subtitle": "Portuguese rice pudding with lemon peel and cinnamon",
+  "cuisine": "Portuguese",
+  "tags": ["rice", "pudding", "comfort food", "budget"],
+  "intro": "Portuguese rice pudding is thicker than most and tastes of lemon peel and cinnamon rather than vanilla. The rice is first cooked in water, then fed with hot milk a little at a time, which makes it creamy without any cream. It is set out in shallow dishes and decorated with lines or initials in ground cinnamon, at Christmas, at weddings and on ordinary Sundays.",
+  "chef_tip": "Add the sugar only when the rice is completely soft. Sugar added early keeps the grains hard, however long you cook them.",
+  "make_ahead": "It keeps for 3 days in the fridge. It sets firm when cold, so stir in a splash of milk before serving or eat it as it is, the way many Portuguese like it.",
+  "pairing": "A small espresso or a glass of tawny port.",
+  "inspired_by": "Portuguese home cooking"
+ },
+ "pl": {
+  "title": "Arroz doce",
+  "subtitle": "Portugalski ryż na mleku ze skórką cytrynową i cynamonem",
+  "cuisine": "portugalska",
+  "tags": ["ryż", "pudding", "comfort food", "tanie"],
+  "intro": "Portugalski ryż na mleku jest gęstszy od naszego, a zamiast wanilii pachnie cytryną i cynamonem. Ryż gotuje się najpierw w wodzie, a potem dolewa się po trochu gorące mleko, więc deser jest kremowy bez śmietanki. W Portugalii rozkłada się go na płytkich talerzach i rysuje na wierzchu wzorki albo inicjały z cynamonu: na Boże Narodzenie, na weselu i w zwykłą niedzielę.",
+  "chef_tip": "Cukier dodaj dopiero wtedy, gdy ryż jest zupełnie miękki. Jeśli wsypiesz go za wcześnie, ziarna zostaną twarde, choćby gotowały się bardzo długo.",
+  "make_ahead": "W lodówce postoi 3 dni. Na zimno mocno tężeje, więc przed podaniem rozmieszaj go z odrobiną mleka albo jedz prosto z lodówki, wielu Portugalczyków właśnie taki lubi.",
+  "pairing": "Małe espresso albo kieliszek porto tawny.",
+  "inspired_by": "portugalska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the rice pudding", "pl": "Ryż na mleku", "items": [
+   [200, "g", "round-grain rice", "carolino or arborio", "ryż okrągłoziarnisty", "carolino lub arborio"],
+   [400, "ml", "water", "", "woda", ""],
+   [3, "", "strips of lemon peel", "wide, without the white pith", "paski skórki z cytryny", "szerokie, bez białej części"],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [1, "pinch", "fine sea salt", "", "sól", ""],
+   [1000, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [120, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [2, "", "egg yolks", "", "żółtka", ""]
+  ]},
+  {"en": "To finish", "pl": "Do posypania", "items": [
+   [1, "tsp", "ground cinnamon", "", "cynamon mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Cook the rice in water", "Put the rice, water, lemon peel, cinnamon stick and salt in a heavy-based pan. Bring to the boil and cook over low heat for about 10 minutes, stirring now and then, until almost all the water has been absorbed."],
+   "pl": ["Ugotuj ryż w wodzie", "Do garnka z grubym dnem wsyp ryż i sól, dodaj skórkę z cytryny i laskę cynamonu, wlej wodę. Zagotuj, zmniejsz ogień i gotuj około 10 minut, od czasu do czasu mieszając, aż ryż wchłonie prawie całą wodę."]},
+  {"timer": null,
+   "en": ["Heat the milk", "Set aside 50 ml of cold milk for the egg yolks. While the rice cooks, heat the rest in a second pan until it steams."],
+   "pl": ["Podgrzej mleko", "Odlej 50 ml zimnego mleka do żółtek. Kiedy ryż się gotuje, resztę podgrzej w drugim garnku, aż zacznie parować."]},
+  {"timer": 28,
+   "en": ["Add the milk gradually", "Pour a ladleful of hot milk over the rice and stir until it is mostly absorbed, then add the next. Carry on over low heat for 25–28 minutes, stirring often and right down to the bottom, until the rice is very soft and the mixture creamy but still pourable."],
+   "pl": ["Dolewaj mleko po trochu", "Wlej do ryżu chochlę gorącego mleka i mieszaj, a gdy ryż je wchłonie, dolej następną. Gotuj tak na małym ogniu 25–28 minut, często mieszając od samego dna, aż ryż będzie bardzo miękki, a całość kremowa, ale jeszcze lejąca."]},
+  {"timer": 5,
+   "en": ["Sweeten", "Stir in the caster sugar and cook for another 5 minutes. The pudding will first turn thinner and then thicken again."],
+   "pl": ["Dodaj cukier", "Wsyp cukier i gotuj jeszcze 5 minut, mieszając. Ryż najpierw się rozrzedzi, a potem znowu zgęstnieje."]},
+  {"timer": 2,
+   "en": ["Add the egg yolks", "Take the pan off the heat. Whisk the yolks with the reserved 50 ml of milk and a ladleful of the hot rice, then stir them into the pan. Return to the lowest heat for 2 minutes, stirring all the time and without letting it boil."],
+   "pl": ["Zaciągnij żółtkami", "Zdejmij garnek z ognia. Rozmieszaj żółtka z odłożonymi 50 ml mleka i chochlą gorącego ryżu, po czym wlej do garnka. Podgrzewaj jeszcze 2 minuty na najmniejszym ogniu, cały czas mieszając. Ryż nie może się już zagotować, bo żółtka się zetną."]},
+  {"timer": 30,
+   "en": ["Decorate and cool", "Take out the lemon peel and cinnamon stick. Spread the pudding in shallow bowls and leave for 30 minutes. Take pinches of ground cinnamon and draw lines on the surface by rubbing it between finger and thumb. Serve lukewarm or cold."],
+   "pl": ["Udekoruj i ostudź", "Wyjmij skórkę z cytryny i laskę cynamonu. Rozłóż ryż do płytkich miseczek i odstaw na 30 minut. Bierz mielony cynamon w dwa palce, rozcieraj go tuż nad ryżem i rysuj na wierzchu paski. Podawaj letni albo zimny."]}
+ ]
+}

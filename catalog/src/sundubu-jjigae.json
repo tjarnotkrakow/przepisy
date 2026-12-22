@@ -1,0 +1,78 @@
+{
+ "slug": "sundubu-jjigae",
+ "category": "Soup",
+ "country": "South Korea",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 35, "rest": 60},
+ "serves": 2,
+ "kcal_est": 610,
+ "en": {
+  "title": "Sundubu Jjigae",
+  "subtitle": "Fiery Korean stew of silken tofu, clams and a little pork, with an egg on top",
+  "cuisine": "Korean",
+  "tags": ["tofu", "seafood", "spicy", "one pot"],
+  "intro": "It reaches the table boiling so hard that you have to wait, and that is when you crack in the egg. Sundubu is the softest Korean tofu, never pressed, which breaks into warm, trembling spoonfuls. On its own it tastes of almost nothing; the clams, the anchovy stock and a red oil made from pork and chilli flakes give it all its flavour.",
+  "chef_tip": "Korean sundubu comes in a plastic tube from Asian grocers. Ordinary silken tofu is slightly firmer but works well. Cook the gochugaru over low heat only, as it burns within seconds and turns bitter.",
+  "make_ahead": "The stock and the chilli and pork base can be made 2 days ahead and chilled. After that the stew takes 10 minutes; do not reheat it with the clams and egg inside.",
+  "pairing": "A bowl of plain rice, some kimchi and cold barley tea or soju.",
+  "inspired_by": "Seoul's tofu stew restaurants"
+ },
+ "pl": {
+  "title": "Sundubu jjigae",
+  "subtitle": "Ostra zupa z jedwabistym tofu, małżami, odrobiną wieprzowiny i jajkiem",
+  "cuisine": "koreańska",
+  "tags": ["tofu", "owoce morza", "ostre", "z jednego garnka"],
+  "intro": "Wjeżdża na stół w kamiennej misce i jeszcze wtedy wrze tak mocno, że wbite w nią jajko ścina się na oczach gości. Sundubu to najdelikatniejsze koreańskie tofu, nieprasowane, które nabiera się łyżką jak budyń. Samo jest prawie bez smaku, więc cały aromat dają małże, wywar z suszonych rybek i olej, na którym smażyły się mięso i czerwone płatki chili.",
+  "chef_tip": "Koreańskie sundubu kupisz w sklepach azjatyckich, w miękkich plastikowych tubach. Zwykłe tofu jedwabiste jest trochę twardsze, ale też się nadaje. Gochugaru smaż tylko na małym ogniu, bo przypala się w kilka sekund i gorzknieje.",
+  "make_ahead": "Wywar oraz mięso z chili przygotujesz 2 dni wcześniej i przechowasz w lodówce, wtedy sama zupa zajmie 10 minut. Gotowej, z małżami i jajkiem, już nie odgrzewaj.",
+  "pairing": "Miska ryżu, trochę kimchi i zimna herbata jęczmienna albo soju.",
+  "inspired_by": "seulskie bary z zupą sundubu"
+ },
+ "ingredients": [
+  {"en": "For the stock", "pl": "Wywar", "items": [
+   [700, "ml", "water", "", "woda", ""],
+   [15, "g", "dried anchovies", "for stock, heads and guts removed", "suszone anchois", "do wywaru, bez głów i wnętrzności"],
+   [5, "g", "kombu", "", "kombu", ""]
+  ]},
+  {"en": "For the stew", "pl": "Zupa", "items": [
+   [300, "g", "clams", "in their shells; or mussels", "małże (vongole)", "w muszlach; albo omułki"],
+   [500, "ml", "cold water", "for purging the clams", "zimna woda", "do moczenia małży"],
+   [1, "tbsp", "fine sea salt", "for purging the clams", "drobna sól morska", "do moczenia małży"],
+   [1, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [1, "tbsp", "toasted sesame oil", "", "prażony olej sezamowy", ""],
+   [100, "g", "pork mince", "", "mielona wieprzowina", ""],
+   [1, "", "onion", "small, about 80 g, finely diced", "cebula", "mała, około 80 g, drobno pokrojona"],
+   [4, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [2, "tbsp", "gochugaru", "", "gochugaru", ""],
+   [1, "tbsp", "light soy sauce", "ideally Korean soup soy (guk-ganjang)", "jasny sos sojowy", "najlepiej koreański do zup (guk-ganjang)"],
+   [100, "g", "courgette", "cut into thin half-moons", "cukinia", "pokrojona w cienkie półplasterki"],
+   [600, "g", "silken tofu", "drained", "tofu jedwabiste", "odsączone"]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [2, "", "eggs", "", "jajka", ""],
+   [1, "", "spring onion", "finely sliced", "dymka", "cienko pokrojona"],
+   [null, "", "cooked rice", "", "ugotowany ryż", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Purge the clams", "Dissolve the salt in the 500 ml cold water, add the clams, cover and leave in the fridge for 60 minutes, so that they spit out their sand. Rinse them and throw away any that are broken or stay open when tapped."],
+   "pl": ["Oczyść małże", "Rozpuść sól w 500 ml zimnej wody, włóż małże, przykryj i wstaw do lodówki na 60 minut, żeby wypluły piasek. Opłucz je. Wyrzuć pęknięte oraz te, które po stuknięciu się nie zamykają."]},
+  {"timer": 15,
+   "en": ["Make the stock", "Put the 700 ml water, dried anchovies and kombu in a pan and heat slowly. Take out the kombu just before it boils and simmer the anchovies gently for 10 minutes. Strain; you need about 550 ml."],
+   "pl": ["Ugotuj wywar", "Wlej do garnka 700 ml wody, dodaj suszone anchois i kombu i powoli podgrzewaj. Tuż przed zagotowaniem wyjmij kombu, a rybki gotuj jeszcze 10 minut na małym ogniu. Przecedź. Potrzebujesz około 550 ml."]},
+  {"timer": 7,
+   "en": ["Fry the pork and chilli", "In a heavy pan or a stone pot, warm the rapeseed and sesame oils over medium heat. Fry the pork mince for 3 minutes, breaking it up, until no pink is left. Add the onion and garlic and fry for 3 minutes. Turn the heat to low, stir in the gochugaru and cook for 1 minute, until the oil is bright red."],
+   "pl": ["Podsmaż mięso z chili", "W garnku z grubym dnem albo w kamiennej misce rozgrzej na średnim ogniu oba oleje. Smaż mięso 3 minuty, rozdrabniając je łyżką, aż przestanie być różowe. Dodaj cebulę i czosnek, smaż następne 3 minuty. Zmniejsz ogień, wsyp gochugaru i mieszaj 1 minutę, aż olej zrobi się jaskrawoczerwony."]},
+  {"timer": 3,
+   "en": ["Add the stock and courgette", "Pour in the stock and soy sauce, scrape the bottom of the pan and bring to the boil. Add the courgette and cook for 3 minutes."],
+   "pl": ["Wlej wywar", "Dodaj wywar i sos sojowy, zeskrob z dna to, co przywarło, i zagotuj. Wrzuć cukinię i gotuj 3 minuty."]},
+  {"timer": 5,
+   "en": ["Add the tofu and clams", "Slide in the tofu in very large spoonfuls and tuck the clams between them. Boil for 4–5 minutes without stirring, until the clams open. Discard any that stay shut. Taste now; the clams are salty, so extra soy sauce is rarely needed."],
+   "pl": ["Dodaj tofu i małże", "Nakładaj tofu do garnka dużą łyżką, w wielkich kawałkach, a między nie wciśnij małże. Gotuj na sporym ogniu 4–5 minut bez mieszania, aż muszle się otworzą. Zamknięte wyrzuć. Dopiero teraz spróbuj: małże są słone, więc sosu sojowego raczej nie trzeba już dolewać."]},
+  {"timer": 1,
+   "en": ["Crack in the eggs", "While the stew is still boiling hard, crack in the 2 eggs side by side and scatter with the spring onion. For a runny yolk take it off the heat after 1 minute; for a firm one cover and leave for 3 minutes. Eat with rice."],
+   "pl": ["Wbij jajka", "Do mocno wrzącej zupy wbij obok siebie 2 jajka i posyp dymką. Jeśli żółtko ma być płynne, zdejmij garnek z ognia po 1 minucie, jeśli ścięte, przykryj go i odczekaj 3 minuty. Jedz z ryżem."]}
+ ]
+}

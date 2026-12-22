@@ -1,0 +1,75 @@
+{
+ "slug": "hobakjuk",
+ "category": "Soup",
+ "country": "South Korea",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 70, "rest": 0},
+ "serves": 4,
+ "kcal_est": 290,
+ "en": {
+  "title": "Hobakjuk (Pumpkin Porridge)",
+  "subtitle": "Smooth, mildly sweet pumpkin soup with chewy rice dumplings, red beans and pine nuts",
+  "cuisine": "Korean",
+  "tags": ["winter", "creamy soup", "autumn", "vegan"],
+  "intro": "Koreans have a whole family of soft porridges, juk, for breakfast, for the elderly and for bad stomachs. The pumpkin one is the sweetest of them, thickened with glutinous rice flour instead of cream, so it is glossy and slightly stretchy. The little dumplings floating in it are called saealsim, literally 'little bird's eggs'.",
+  "chef_tip": "Hokkaido squash is close to the Korean kind: dry, sweet and floury. Peel it all the same, because the skin would turn the soup brownish. With a watery pumpkin use 100 ml less water.",
+  "make_ahead": "The soup without dumplings keeps for 3 days in the fridge and thickens as it stands; loosen it with hot water. The beans can be cooked 3 days ahead.",
+  "pairing": "Mild pickled radish on the side, and barley tea.",
+  "inspired_by": "Korean porridge shops"
+ },
+ "pl": {
+  "title": "Hobakjuk (koreańska zupa dyniowa)",
+  "subtitle": "Gładka, lekko słodka zupa z dyni z kluseczkami ryżowymi, czerwoną fasolą i orzeszkami piniowymi",
+  "cuisine": "koreańska",
+  "tags": ["zima", "zupa krem", "jesień", "wegańskie"],
+  "intro": "Krem z dyni, ale zupełnie inny niż nasz: bez śmietanki i imbiru, lekko słodki, zagęszczony mąką z kleistego ryżu, od której robi się lśniący i odrobinę ciągliwy. Należy do juk, czyli koreańskich kleików, które je się na śniadanie albo gdy boli brzuch. W środku pływają małe kluseczki saealsim, dosłownie „ptasie jajeczka”.",
+  "chef_tip": "Hokkaido jest najbliższa koreańskiej dyni: sucha, słodka i mączysta. Tym razem ją obierz, bo od skórki zupa zbrązowieje. Jeśli masz dynię bardziej wodnistą, wlej o 100 ml wody mniej.",
+  "make_ahead": "Zupa bez klusek postoi w lodówce 3 dni. Zgęstnieje, więc przy odgrzewaniu rozrzedź ją gorącą wodą. Fasolę też możesz ugotować 3 dni wcześniej.",
+  "pairing": "Miseczka łagodnie marynowanej rzodkwi i herbata jęczmienna.",
+  "inspired_by": "koreańskie bary z kleikami"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [60, "g", "adzuki beans", "dried", "fasola adzuki", "sucha"],
+   [1500, "ml", "water", "for the beans", "woda", "do fasoli"],
+   [800, "g", "Hokkaido squash", "weighed without skin and seeds, from a squash of about 1200 g", "dynia hokkaido", "waga bez skórki i pestek, z dyni ważącej około 1200 g"],
+   [900, "ml", "water", "", "woda", ""],
+   [40, "g", "glutinous rice flour", "", "mąka z ryżu kleistego", ""],
+   [2, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the dumplings", "pl": "Kluseczki", "items": [
+   [80, "g", "glutinous rice flour", "", "mąka z ryżu kleistego", ""],
+   [70, "ml", "boiling water", "", "wrzątek", ""],
+   [1000, "ml", "water", "for boiling the dumplings", "woda", "do ugotowania kluseczek"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [1, "tbsp", "pine nuts", "", "orzeszki piniowe", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Cook the red beans", "Cover the adzuki beans with 500 ml of their water, bring to the boil and drain. Pour on the other 1000 ml and simmer for 50–60 minutes, until tender but whole, topping up if needed. Drain. They need no soaking, but old beans can take longer."],
+   "pl": ["Ugotuj fasolę", "Zalej fasolę adzuki 500 ml wody, zagotuj i odcedź. Wlej pozostałe 1000 ml wody i gotuj na małym ogniu 50–60 minut, aż ziarna będą miękkie, ale całe; w razie potrzeby dolej wody. Odcedź. Moczyć jej nie trzeba, za to stara fasola może gotować się dłużej."]},
+  {"timer": 20,
+   "en": ["Cook the pumpkin", "Meanwhile cut the peeled squash into 3 cm chunks and put it in a pan with 800 ml of the water. Bring to the boil, cover and simmer for 15–20 minutes, until it falls apart under a fork."],
+   "pl": ["Ugotuj dynię", "Tymczasem obraną dynię pokrój na kawałki 3 cm, włóż do garnka i zalej 800 ml wody. Zagotuj, przykryj i gotuj na małym ogniu 15–20 minut, aż będzie się rozpadać pod widelcem."]},
+  {"timer": null,
+   "en": ["Make the dumplings", "Mix the 80 g glutinous rice flour with the pinch of salt, pour in the boiling water and stir with a spoon. When you can touch it, knead into a smooth, soft dough. Roll into 20 balls the size of a hazelnut and cover them with a cloth."],
+   "pl": ["Zrób kluseczki", "Wymieszaj 80 g mąki z ryżu kleistego ze szczyptą soli, wlej wrzątek i zamieszaj łyżką. Gdy masa trochę przestygnie, zagnieć gładkie, miękkie ciasto. Ulep 20 kulek wielkości orzecha laskowego i przykryj je ściereczką."]},
+  {"timer": null,
+   "en": ["Blend and thicken", "Blend the squash with its cooking water until completely smooth. Mix the 40 g glutinous rice flour with the remaining 100 ml of cold water, leaving no lumps, and pour into the soup in a thin stream, stirring all the time."],
+   "pl": ["Zmiksuj i zagęść", "Zmiksuj dynię razem z wodą, w której się gotowała, na zupełnie gładki krem. Rozmieszaj 40 g mąki z ryżu kleistego w pozostałych 100 ml zimnej wody, tak żeby nie było grudek. Wlewaj cienką strużką do zupy, ciągle mieszając."]},
+  {"timer": 5,
+   "en": ["Simmer the porridge", "Cook over low heat for 5 minutes, stirring along the bottom, until the soup is glossy and coats the spoon. Stand back a little, because thick soup spits. Stir in the sugar and the 1 teaspoon of salt."],
+   "pl": ["Pogotuj zupę", "Gotuj na małym ogniu 5 minut, mieszając od dna, aż zupa zacznie błyszczeć i oblepi łyżkę. Uważaj na dłonie, bo gęsta zupa pryska. Dodaj cukier i 1 łyżeczkę soli."]},
+  {"timer": 3,
+   "en": ["Boil the dumplings", "Bring the 1000 ml water to the boil in a small pan and drop in the dumplings. When they float, after about 2 minutes, give them 1 minute more, then dip them in cold water so that they stay springy."],
+   "pl": ["Ugotuj kluseczki", "Zagotuj w małym garnku 1000 ml wody i wrzuć kluseczki. Gdy po około 2 minutach wypłyną, gotuj je jeszcze 1 minutę, a potem zanurz w zimnej wodzie, żeby zostały sprężyste."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle the soup into four bowls. Add 5 dumplings and a spoonful of red beans to each and scatter with the pine nuts. Serve warm rather than scalding hot, when the pumpkin tastes sweetest."],
+   "pl": ["Podaj", "Rozlej zupę do czterech miseczek. Do każdej dodaj 5 kluseczek i łyżkę czerwonej fasoli, posyp orzeszkami piniowymi. Najlepsza jest ciepła, nie parząca, wtedy najlepiej czuć słodycz dyni."]}
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "slug": "chapli-kebab",
+ "category": "Main",
+ "country": "Pakistan",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 25, "rest": 30},
+ "serves": 4,
+ "kcal_est": 820,
+ "en": {
+  "title": "Chapli kebab",
+  "subtitle": "Wide Peshawar beef patties with crushed coriander, tomato and dried pomegranate seeds",
+  "cuisine": "Pakistani",
+  "tags": ["beef", "fried", "street food", "family dinner"],
+  "intro": "Peshawar's kebab men slap the mince out by hand into rough discs, wider than a burger and half as thick, and slide them into shallow fat. The rim fries dark and crisp while the middle stays juicy. Whole coriander seeds, only cracked, and tart dried pomegranate make the taste quite unlike any other minced kebab.",
+  "chef_tip": "Squeeze the onion and seed the tomato, because a wet mixture falls apart in the pan. If you cannot get dried pomegranate seeds (anardana), use 2 teaspoons of sumac.",
+  "make_ahead": "Shape the patties without the tomato slices, layer with baking paper and keep for a day in the fridge or 2 months in the freezer. Thaw before frying.",
+  "pairing": "Salted lassi or green tea with cardamom, the usual drink in Peshawar.",
+  "inspired_by": "kebab stalls in Peshawar"
+ },
+ "pl": {
+  "title": "Chapli kebab",
+  "subtitle": "Duże, płaskie kotlety wołowe z Peszawaru z tłuczoną kolendrą, pomidorem i pestkami granatu",
+  "cuisine": "pakistańska",
+  "tags": ["wołowina", "smażone", "street food", "rodzinny obiad"],
+  "intro": "Kotlet mielony, tylko większy od naszego, cieńszy i dużo mocniej przyprawiony. W Peszawarze rozklepuje się go w dłoniach na nierówny placek i smaży na płytkim tłuszczu, aż brzegi będą ciemne i chrupiące, a środek zostanie soczysty. Kolendrę tłucze się grubo, żeby strzelała pod zębami, a suszone pestki granatu dodają kwasku.",
+  "chef_tip": "Odciśnij cebulę i usuń pestki z pomidora, bo z mokrej masy kotlety rozpadną się na patelni. Pestki granatu (anardana) kupisz w sklepie indyjskim lub online. Możesz je zastąpić 2 łyżeczkami sumaku.",
+  "make_ahead": "Uformuj kotlety bez plastrów pomidora i przełóż je papierem do pieczenia. W lodówce wytrzymają dzień, w zamrażarce 2 miesiące. Rozmroź przed smażeniem.",
+  "pairing": "Słone lassi albo zielona herbata z kardamonem, którą pije się do nich w Peszawarze.",
+  "inspired_by": "uliczne smażalnie w Peszawarze"
+ },
+ "ingredients": [
+  {"en": "For the kebabs", "pl": "Kotlety", "items": [
+   [1.5, "tbsp", "coriander seeds", "", "kolendra w ziarnach", ""],
+   [1.5, "tsp", "cumin seeds", "", "kmin rzymski (kumin)", ""],
+   [1, "tbsp", "dried pomegranate seeds", "anardana, from Indian shops", "suszone pestki granatu", "anardana, ze sklepu indyjskiego"],
+   [1, "", "onion", "finely chopped, about 120 g", "cebula", "drobno posiekana, ok. 120 g"],
+   [250, "g", "tomatoes", "2 firm ones", "pomidory", "2 twarde sztuki"],
+   [600, "g", "beef mince", "about 20% fat", "mielona wołowina", "z ok. 20% tłuszczu"],
+   [60, "g", "cornmeal", "", "mąka kukurydziana", ""],
+   [1, "", "egg", "", "jajko", ""],
+   [2, "", "green chillies", "finely chopped", "zielone papryczki chili", "drobno posiekane"],
+   [15, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [20, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [1, "tsp", "chilli flakes", "", "płatki chili", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [200, "ml", "neutral oil", "for shallow frying", "olej o neutralnym smaku", "do smażenia na płytkim tłuszczu"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "", "naan breads", "warm, about 90 g each", "chlebki naan", "ciepłe, po ok. 90 g"],
+   [200, "g", "plain yoghurt", "", "jogurt naturalny", ""],
+   [10, "g", "fresh mint", "leaves, chopped", "świeża mięta", "liście, posiekane"],
+   [1, "", "red onion", "in thin rings", "czerwona cebula", "w cienkich krążkach"],
+   [1, "", "lemon", "in wedges", "cytryna", "w cząstkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 2,
+   "en": ["Crush the spices", "Toast the coriander and cumin seeds in a dry pan over low heat for 1–2 minutes. Crush them with the dried pomegranate seeds in a mortar, just until the coriander breaks into halves and quarters. A fine powder would lose the crunch."],
+   "pl": ["Utłucz przyprawy", "Na suchej patelni, na małym ogniu, praż kolendrę i kumin 1–2 minuty. Utłucz je w moździerzu z suszonymi pestkami granatu, ale tylko tyle, żeby ziarna kolendry popękały na połówki i ćwiartki. Nie miel ich na proszek, bo mają chrupać."]},
+  {"timer": null,
+   "en": ["Dry the vegetables", "Squeeze the chopped onion hard in your hand or a cloth. Cut 8 thin slices from the tomatoes and keep them for the tops. Scoop the seeds out of what is left and chop the flesh finely; you need about 100 g."],
+   "pl": ["Osusz warzywa", "Posiekaną cebulę mocno odciśnij w dłoni albo w ściereczce. Z pomidorów odkrój 8 cienkich plastrów na wierzch kotletów. Z reszty usuń pestki, a miąższ drobno posiekaj. Potrzebujesz go około 100 g."]},
+  {"timer": 30,
+   "en": ["Mix and chill", "Put the beef, crushed spices, onion, chopped tomato, cornmeal, egg, green chillies, ginger, fresh coriander, chilli flakes and salt in a bowl. Knead for 3 minutes, until the mixture is sticky and holds together, then chill for 30 minutes."],
+   "pl": ["Wyrób mięso i schłodź", "Włóż do miski mięso, utłuczone przyprawy, cebulę, posiekane pomidory, mąkę kukurydzianą, jajko, zielone chili, imbir, świeżą kolendrę, płatki chili i sól. Wyrabiaj 3 minuty, aż masa zrobi się lepka i zwarta. Wstaw na 30 minut do lodówki."]},
+  {"timer": null,
+   "en": ["Shape the patties", "Divide the mixture into 8 balls of about 115 g. With wet hands pat each one out on baking paper to a rough disc 12 cm across and 1 cm thick; they shrink in the pan. Press a slice of tomato into the top."],
+   "pl": ["Uformuj kotlety", "Podziel masę na 8 kul po około 115 g. Mokrymi dłońmi rozklep każdą na papierze do pieczenia na nierówny placek o średnicy 12 cm i grubości 1 cm. Na patelni trochę się skurczy. W wierzch wciśnij plaster pomidora."]},
+  {"timer": 7,
+   "en": ["Fry until crisp", "Heat the oil in a wide pan to about 170°C. Fry the patties 2–3 at a time, plain side down, for 4 minutes, until the edges are dark brown. Turn carefully with two spatulas and fry the tomato side for 3 minutes; the middle should reach 74°C. Drain on kitchen paper."],
+   "pl": ["Usmaż na chrupko", "Na szerokiej patelni rozgrzej olej do około 170°C. Smaż po 2–3 kotlety naraz, najpierw stroną bez pomidora, 4 minuty, aż brzegi mocno zbrązowieją. Odwróć ostrożnie dwiema łopatkami i smaż jeszcze 3 minuty. W środku powinno być 74°C. Osącz na ręczniku papierowym."]},
+  {"timer": null,
+   "en": ["Serve hot", "Stir the mint into the yoghurt. Serve two kebabs per person straight away, on warm naan, with the red onion rings, minted yoghurt and lemon wedges."],
+   "pl": ["Podaj gorące", "Wymieszaj jogurt z miętą. Podawaj od razu, po dwa kotlety na osobę, na ciepłym naanie, z krążkami czerwonej cebuli, jogurtem miętowym i cząstkami cytryny."]}
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "mulligatawny",
+ "category": "Soup",
+ "country": "India",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 50, "rest": 0},
+ "serves": 6,
+ "kcal_est": 480,
+ "en": {
+  "title": "Mulligatawny",
+  "subtitle": "Anglo-Indian curried soup with chicken, red lentils, apple and coconut milk",
+  "cuisine": "Indian",
+  "tags": ["chowder", "curry", "lentils", "chicken"],
+  "intro": "The name comes from the Tamil for pepper water, a thin, fiery broth. British cooks in India turned it into something quite different: a thick, mildly spiced soup with meat, lentils and a sharp apple. Served over rice, it is filling enough to be the whole meal.",
+  "chef_tip": "Choose a tart apple such as Bramley or Granny Smith. The soup needs some sourness against the coconut milk; if it still tastes flat at the end, add more lemon juice rather than salt.",
+  "make_ahead": "The soup keeps for 3 days in the fridge and thickens as it stands, so thin it with stock or water. Cook the rice fresh.",
+  "pairing": "An off-dry Riesling, a pale ale or ginger beer.",
+  "inspired_by": "Anglo-Indian home cooking"
+ },
+ "pl": {
+  "title": "Mulligatawny",
+  "subtitle": "Anglo-indyjska zupa curry z kurczakiem, czerwoną soczewicą, jabłkiem i mlekiem kokosowym",
+  "cuisine": "indyjska",
+  "tags": ["gęsta zupa", "curry", "soczewica", "kurczak"],
+  "intro": "Nazwa pochodzi z języka tamilskiego i znaczy „pieprzna woda”, bo pierwowzorem był rzadki, bardzo ostry wywar. Brytyjczycy mieszkający w Indiach zrobili z niego coś zupełnie innego: gęstą, łagodnie przyprawioną zupę z mięsem, soczewicą i kwaśnym jabłkiem. Z ryżem na dnie miski wystarczy za cały obiad.",
+  "chef_tip": "Weź kwaśne jabłko, na przykład szarą renetę albo antonówkę. Zupa z mlekiem kokosowym potrzebuje kwasu; jeśli na koniec wydaje się mdła, dodaj raczej soku z cytryny niż soli.",
+  "make_ahead": "Zupa postoi w lodówce 3 dni. Z czasem gęstnieje, więc przy odgrzewaniu rozrzedź ją bulionem albo wodą. Ryż ugotuj świeży.",
+  "pairing": "Półwytrawny riesling, piwo pale ale albo piwo imbirowe.",
+  "inspired_by": "anglo-indyjska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [500, "g", "boneless chicken thigh", "cut into 2 cm cubes", "filety z udek kurczaka", "pokrojone w kostkę 2 cm"],
+   [2, "tbsp", "ghee", "or neutral oil", "ghee", "albo olej"],
+   [1, "tsp", "mustard seeds", "", "nasiona gorczycy", ""],
+   [2, "", "onions", "finely diced", "cebule", "drobno posiekane"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "tbsp", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [1, "tbsp", "curry powder", "medium hot", "curry w proszku", "średnio ostre"],
+   [1, "tsp", "ground cumin", "", "mielony kmin rzymski", ""],
+   [0.5, "tsp", "ground turmeric", "", "mielona kurkuma", ""],
+   [150, "g", "split red lentils", "rinsed", "czerwona soczewica", "przepłukana"],
+   [1, "", "apple", "large and tart, peeled and grated", "jabłko", "duże i kwaśne, obrane i starte"],
+   [400, "g", "tinned chopped tomatoes", "1 tin", "pomidory krojone z puszki", "1 puszka"],
+   [1200, "ml", "chicken stock", "", "bulion drobiowy", ""],
+   [200, "ml", "coconut milk", "full fat", "mleko kokosowe", "pełnotłuste"],
+   [1, "", "lemon", "juice only", "cytryna", "tylko sok"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [200, "g", "basmati rice", "dry weight", "ryż basmati", "waga suchego ryżu"],
+   [1, "tbsp", "ghee", "", "ghee", ""],
+   [10, "", "fresh curry leaves", "optional", "świeżych liści curry", "opcjonalnie"],
+   [2, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 6,
+   "en": ["Brown the chicken", "Season the chicken with salt and pepper. Heat 2 tbsp of ghee in a large, heavy pan over a medium-high heat and fry the chicken for 5–6 minutes, until golden. Lift onto a plate."],
+   "pl": ["Obsmaż kurczaka", "Dopraw kurczaka solą i pieprzem. W dużym garnku z grubym dnem rozgrzej 2 łyżki ghee na średnio dużym ogniu i smaż mięso 5–6 minut, aż się zrumieni. Odłóż na talerz."]},
+  {"timer": 9,
+   "en": ["Fry the onions and spices", "Lower the heat to medium and add the mustard seeds. When they start to pop, add the onions and fry for 6–8 minutes, until soft. Stir in the garlic, ginger, curry powder, cumin and turmeric and fry for 1 minute."],
+   "pl": ["Podsmaż cebulę z przyprawami", "Zmniejsz ogień do średniego i wsyp gorczycę. Gdy zacznie strzelać, dodaj cebulę i smaż 6–8 minut, aż zmięknie. Wmieszaj czosnek, imbir, curry, kmin i kurkumę i smaż 1 minutę."]},
+  {"timer": 25,
+   "en": ["Simmer the soup", "Add the lentils, apple, tomatoes and stock and return the chicken to the pan. Bring to the boil, then simmer over a low heat for 25 minutes, stirring now and then, until the lentils have fallen apart and the chicken is tender."],
+   "pl": ["Ugotuj zupę", "Dodaj soczewicę, jabłko, pomidory i bulion, a potem włóż z powrotem kurczaka. Zagotuj, a potem gotuj na małym ogniu 25 minut, mieszając od czasu do czasu, aż soczewica się rozpadnie, a mięso będzie miękkie."]},
+  {"timer": null,
+   "en": ["Cook the rice", "While the soup simmers, rinse the rice and cook it in salted water according to the packet. Drain, cover and keep warm."],
+   "pl": ["Ugotuj ryż", "Gdy zupa jest na ogniu, przepłucz ryż i ugotuj go w osolonej wodzie według przepisu na opakowaniu. Odcedź i trzymaj w cieple pod przykryciem."]},
+  {"timer": 3,
+   "en": ["Add the coconut milk", "Stir in the coconut milk and half the lemon juice and warm through for 3 minutes without letting it boil hard. Season with salt and pepper and add more lemon juice to taste."],
+   "pl": ["Wlej mleko kokosowe", "Wlej mleko kokosowe i połowę soku z cytryny i podgrzewaj 3 minuty, ale nie gotuj mocno. Dopraw solą i pieprzem, a potem dodaj jeszcze tyle soku z cytryny, ile lubisz."]},
+  {"timer": null,
+   "en": ["Fry the curry leaves", "Heat 1 tbsp of ghee in a small pan. Add the curry leaves, standing back because they spit, and fry for 20–30 seconds, until crisp. If you have no curry leaves, just melt the ghee."],
+   "pl": ["Podsmaż liście curry", "Na małej patelni rozgrzej 1 łyżkę ghee. Wrzuć liście curry, uważając, bo pryskają, i smaż 20–30 sekund, aż będą chrupiące. Jeśli nie masz liści curry, tylko rozpuść ghee."]},
+  {"timer": null,
+   "en": ["Serve", "Put a few spoonfuls of rice into each deep bowl and ladle over the soup. Spoon the ghee with the curry leaves on top and sprinkle with spring onions."],
+   "pl": ["Podaj", "Do każdej głębokiej miski włóż kilka łyżek ryżu i zalej zupą. Polej ghee z liśćmi curry i posyp dymką."]}
+ ]
+}

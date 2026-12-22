@@ -1,0 +1,66 @@
+{
+ "slug": "quesadilla-salvadorena",
+ "category": "Dessert",
+ "country": "El Salvador",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 55, "rest": 30},
+ "serves": 10,
+ "kcal_est": 370,
+ "en": {
+  "title": "Quesadilla salvadoreña",
+  "subtitle": "Sweet and salty rice flour cake with hard cheese, sour cream and sesame",
+  "cuisine": "Salvadoran",
+  "tags": ["cake", "cheese", "oven", "make ahead"],
+  "intro": "Forget the Mexican tortilla: in El Salvador a quesadilla is a cake, and you eat it with coffee. Salty aged cheese goes into a batter of rice flour, butter and sour cream, so the crumb is moist and slightly grainy, with a flavour like cheesecake and shortbread at once. Bakeries sell it in paper cases or by the slab, always with sesame on top.",
+  "chef_tip": "The original cheese is queso duro, dry and very salty. Parmesan is close enough; grate it as finely as you can, so that it melts into the batter. For strict vegetarians choose a hard cheese made with microbial rennet.",
+  "make_ahead": "Wrapped in baking paper and foil, the cake stays moist for 4 days at room temperature. It also freezes well in slices, for up to 2 months.",
+  "pairing": "Black coffee, preferably Salvadoran.",
+  "inspired_by": "Salvadoran bakeries and afternoon coffee"
+ },
+ "pl": {
+  "title": "Quesadilla salvadoreña",
+  "subtitle": "Słodko-słone ciasto z mąki ryżowej z twardym serem, śmietaną i sezamem",
+  "cuisine": "salwadorska",
+  "tags": ["ciasto", "ser", "z piekarnika", "do zrobienia wcześniej"],
+  "intro": "Z meksykańską tortillą z serem łączy ją tylko nazwa. W Salwadorze quesadilla to ciasto do kawy, ucierane z mąki ryżowej, masła, śmietany i mocno słonego, dojrzałego sera. Jest wilgotne, lekko ziarniste i smakuje trochę jak sernik, a trochę jak maślane ciastko. W cukierniach leży w papilotkach albo krojone z blachy, zawsze posypane sezamem.",
+  "chef_tip": "W oryginale jest queso duro, suchy i bardzo słony. Parmezan dobrze go zastępuje, tylko zetrzyj go jak najdrobniej, żeby stopił się w cieście. Jeśli pieczesz dla ścisłych wegetarian, wybierz twardy ser na podpuszczce mikrobiologicznej.",
+  "make_ahead": "Zawinięte w papier i folię aluminiową będzie wilgotne przez 4 dni w temperaturze pokojowej. Pokrojone na plastry możesz też zamrozić, nawet na 2 miesiące.",
+  "pairing": "Czarna kawa, najlepiej z Salwadoru.",
+  "inspired_by": "salwadorskie cukiernie i popołudniowa kawa"
+ },
+ "ingredients": [
+  {"en": "For the cake", "pl": "Ciasto", "items": [
+   [150, "g", "unsalted butter", "at room temperature, plus a little for the tin", "masło", "w temperaturze pokojowej, plus trochę do formy"],
+   [180, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [3, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [200, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [120, "g", "Parmesan", "very finely grated", "parmezan", "bardzo drobno starty"],
+   [200, "g", "rice flour", "ordinary, not glutinous", "mąka ryżowa", "zwykła, nie z ryżu kleistego"],
+   [2, "tsp", "baking powder", "", "proszek do pieczenia", ""]
+  ]},
+  {"en": "For the top", "pl": "Na wierzch", "items": [
+   [2, "tbsp", "sesame seeds", "", "sezam", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the tin", "Heat the oven to 160°C fan. Grease a loaf tin measuring about 25 × 11 cm and line it with baking paper that stands a little above the rim."],
+   "pl": ["Przygotuj formę", "Rozgrzej piekarnik do 160°C z termoobiegiem. Keksówkę o wymiarach około 25 × 11 cm posmaruj masłem i wyłóż papierem do pieczenia tak, żeby lekko wystawał ponad brzeg."]},
+  {"timer": null,
+   "en": ["Cream butter and sugar", "Beat the butter with the sugar for 4–5 minutes, until pale and fluffy. Beat in the eggs one at a time, waiting until each has disappeared before you add the next."],
+   "pl": ["Utrzyj masło z cukrem", "Masło ucieraj z cukrem 4–5 minut, aż zbieleje i zrobi się puszyste. Wbijaj po jednym jajku i za każdym razem miksuj, aż masa będzie jednolita."]},
+  {"timer": null,
+   "en": ["Add cream and cheese", "Mix in the sour cream and the grated Parmesan on low speed. The batter may look slightly curdled at this point; the flour will bring it back together."],
+   "pl": ["Dodaj śmietanę i ser", "Na wolnych obrotach wmieszaj śmietanę i starty parmezan. Masa może teraz wyglądać na lekko zwarzoną. To nic, po dodaniu mąki się połączy."]},
+  {"timer": null,
+   "en": ["Fold in the flour", "Mix the rice flour with the baking powder, sift it over the batter and fold it in for about 1 minute, until no dry flour is left. Rice flour has no gluten, so you cannot overmix it."],
+   "pl": ["Wsyp mąkę", "Mąkę ryżową wymieszaj z proszkiem do pieczenia, przesiej do masy i mieszaj około 1 minuty, aż znikną suche grudki. W mące ryżowej nie ma glutenu, więc ciasto nie stwardnieje od mieszania."]},
+  {"timer": 55,
+   "en": ["Bake", "Scrape the batter into the tin, level the top and scatter with the sesame seeds. Bake for 50–55 minutes, until a skewer comes out clean. If the top browns too fast, cover it loosely with foil after 35 minutes."],
+   "pl": ["Upiecz", "Przełóż ciasto do formy, wyrównaj wierzch i posyp sezamem. Piecz 50–55 minut, do suchego patyczka. Gdyby wierzch rumienił się za szybko, po 35 minutach przykryj go luźno folią aluminiową."]},
+  {"timer": 30,
+   "en": ["Cool and slice", "Leave the cake in the tin for 30 minutes, as it is fragile while hot. Lift it out by the paper and cut into 10 slices. It is good slightly warm and just as good the next day."],
+   "pl": ["Ostudź i pokrój", "Zostaw ciasto w formie na 30 minut, bo gorące łatwo się łamie. Wyjmij je za papier i pokrój na 10 plastrów. Smakuje lekko ciepłe i równie dobrze następnego dnia."]}
+ ]
+}

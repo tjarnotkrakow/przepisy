@@ -1,0 +1,70 @@
+{
+ "slug": "lablabi",
+ "category": "Soup",
+ "country": "Tunisia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 95, "rest": 720},
+ "serves": 4,
+ "kcal_est": 690,
+ "en": {
+  "title": "Lablabi",
+  "subtitle": "Garlicky chickpea broth with cumin and harissa, poured over stale bread and an egg",
+  "cuisine": "Tunisian",
+  "tags": ["beans", "budget", "winter", "breakfast"],
+  "intro": "On cold mornings in Tunis, lablabi shops hand you an empty bowl and a piece of yesterday's bread, and you tear it up yourself while you wait. Hot chickpeas and their broth go on top, then cumin, harissa, lemon, olive oil and a barely cooked egg. Stir it all together before the first spoonful: that is the whole point.",
+  "chef_tip": "Cook dried chickpeas rather than tinned ones, because the cooking water is the soup. If you must hurry, simmer 700 g of drained tinned chickpeas for 25 minutes in 1.5 litres of vegetable stock with the garlic and cumin.",
+  "make_ahead": "The chickpeas in their broth keep for 3 days in the fridge and freeze well. Bread, egg and seasoning go in only when you serve.",
+  "pairing": "A glass of hot mint tea afterwards, or orange juice if it is breakfast.",
+  "inspired_by": "the lablabi shops of Tunis"
+ },
+ "pl": {
+  "title": "Lablabi",
+  "subtitle": "Czosnkowa zupa z ciecierzycy z kminem rzymskim i harissą, na czerstwym chlebie, z jajkiem",
+  "cuisine": "tunezyjska",
+  "tags": ["strączki", "tanie", "zima", "na śniadanie"],
+  "intro": "W zimny poranek w barze z lablabi w Tunisie dostaje się pustą miskę i kawał wczorajszego chleba, który trzeba samemu porwać na kawałki. Na to idzie gorąca ciecierzyca z wywarem, kmin rzymski, harissa, cytryna, oliwa i ledwo ścięte jajko. Przed jedzeniem wszystko porządnie się miesza, bo dopiero wtedy lablabi smakuje tak, jak powinno.",
+  "chef_tip": "Weź suchą ciecierzycę, nie z puszki, bo zupą jest tu woda, w której się gotowała. W pośpiechu możesz gotować 700 g odsączonej ciecierzycy z puszki przez 25 minut w 1,5 litra bulionu warzywnego, z czosnkiem i kminem.",
+  "make_ahead": "Ciecierzyca w wywarze postoi w lodówce 3 dni i dobrze się mrozi. Chleb, jajko i przyprawy dodawaj dopiero w misce.",
+  "pairing": "Po jedzeniu szklanka gorącej herbaty z miętą, a do śniadania sok pomarańczowy.",
+  "inspired_by": "bary z lablabi w Tunisie"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [300, "g", "dried chickpeas", "", "sucha ciecierzyca", ""],
+   [0.5, "tsp", "bicarbonate of soda", "for soaking", "soda oczyszczona", "do moczenia"],
+   [2000, "ml", "water", "plus water for soaking and for the eggs", "woda", "i dodatkowo do moczenia oraz do jajek"],
+   [6, "", "garlic cloves", "finely grated", "ząbków czosnku", "drobno startych"],
+   [2, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "stale bread", "white, with a good crust, such as a day-old baguette", "czerstwe pieczywo", "białe, z chrupiącą skórką, np. wczorajsza bagietka"],
+   [4, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [4, "tsp", "harissa", "or more, to taste", "harissa", "albo więcej, do smaku"],
+   [2, "tbsp", "capers", "rinsed", "kapary", "opłukane"],
+   [4, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [1, "", "lemon", "cut into 4 wedges", "cytryna", "w 4 cząstkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the chickpeas", "The evening before, cover the chickpeas with plenty of cold water, stir in the bicarbonate of soda and leave for 12 hours. Drain and rinse them well."],
+   "pl": ["Namocz ciecierzycę", "Poprzedniego wieczoru zalej ciecierzycę dużą ilością zimnej wody, wmieszaj sodę i zostaw na 12 godzin. Potem odcedź i dokładnie przepłucz."]},
+  {"timer": 75,
+   "en": ["Simmer until tender", "Put the chickpeas in a large pot with the 2000 ml of water. Bring to the boil, skim off the foam, cover and simmer gently for 60–75 minutes. They are ready when you can crush one between two fingers without effort."],
+   "pl": ["Ugotuj do miękkości", "Przełóż ciecierzycę do dużego garnka, wlej 2000 ml wody i zagotuj. Zbierz pianę, przykryj i gotuj na małym ogniu 60–75 minut. Jest gotowa, kiedy ziarno bez wysiłku rozgnieciesz w palcach."]},
+  {"timer": 20,
+   "en": ["Season the broth", "Add the garlic, 1 teaspoon of the cumin and the salt and simmer uncovered for 20 minutes. The broth should be cloudy, fragrant and well salted, because the bread will soak up a lot of it. If it has reduced too much, top up with hot water: you need about 300 ml of liquid per person."],
+   "pl": ["Dopraw wywar", "Dodaj czosnek, 1 łyżeczkę kminu i sól. Gotuj bez przykrycia jeszcze 20 minut. Wywar ma być mętny, pachnący i porządnie słony, bo chleb sporo go wypije. Jeśli za bardzo odparował, dolej gorącej wody: na osobę potrzeba około 300 ml płynu."]},
+  {"timer": 6,
+   "en": ["Cook the eggs", "Towards the end, lower the eggs into boiling water and cook for 6 minutes, so that the white is set and the yolk still runs. Hold them under cold water for a moment and peel."],
+   "pl": ["Ugotuj jajka", "Pod koniec gotowania zupy włóż jajka do wrzątku i gotuj 6 minut: białko się zetnie, a żółtko zostanie płynne. Przelej je zimną wodą i obierz."]},
+  {"timer": null,
+   "en": ["Tear the bread", "Tear the bread into pieces the size of a walnut and divide it among 4 deep bowls. Ladle over the boiling hot chickpeas with their broth and wait a minute, until the bread is soft but not falling apart."],
+   "pl": ["Porwij chleb", "Porwij pieczywo na kawałki wielkości orzecha włoskiego i rozłóż do 4 głębokich misek. Zalej wrzącą zupą razem z ciecierzycą i odczekaj minutę, aż chleb zmięknie, ale się nie rozpadnie."]},
+  {"timer": null,
+   "en": ["Finish in the bowl", "Top each bowl with an egg, 1 teaspoon of harissa, a quarter of the capers and a pinch of the remaining cumin, then pour over 1 tablespoon of olive oil and squeeze in the lemon. Cut the egg open and stir everything well before eating."],
+   "pl": ["Wykończ w misce", "Do każdej miski włóż jajko, 1 łyżeczkę harissy i jedną czwartą kaparów. Oprósz resztą kminu, polej 1 łyżką oliwy i wyciśnij cząstkę cytryny. Rozkrój jajko i przed jedzeniem wszystko dokładnie wymieszaj."]}
+ ]
+}

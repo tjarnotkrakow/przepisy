@@ -1,0 +1,69 @@
+{
+ "slug": "lazaqiyat",
+ "category": "Dessert",
+ "country": "Jordan",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 45, "rest": 40},
+ "serves": 8,
+ "kcal_est": 430,
+ "en": {
+  "title": "Lazaqiyat",
+  "subtitle": "Stacked wholemeal pan breads soaked in ghee and honey, with sesame and walnuts",
+  "cuisine": "Jordanian",
+  "tags": ["pancakes", "honey", "nuts", "comfort food"],
+  "intro": "Jordanian villagers and Bedouin families bake these breads on a saj, a domed iron sheet set over the fire, and drench them in ghee and honey while they are still hot. An ordinary frying pan does the same job. The result sits somewhere between a pancake stack and a syrup cake: soft, sticky and nutty from the wholemeal flour.",
+  "chef_tip": "Stack the breads hot and brush each one straight away; cold bread does not take up the ghee. If the first one tears, the batter needs another spoonful of flour.",
+  "make_ahead": "Bake the breads a day ahead and keep them wrapped in the fridge. Warm them covered in the oven at 150°C fan for 10 minutes before you add the ghee and honey.",
+  "pairing": "Black tea with sage, or a glass of cold milk.",
+  "inspired_by": "village and Bedouin baking in Jordan"
+ },
+ "pl": {
+  "title": "Lazaqiyat",
+  "subtitle": "Cienkie placki z mąki pełnoziarnistej nasączone ghee i miodem, z sezamem i orzechami",
+  "cuisine": "jordańska",
+  "tags": ["naleśniki", "miód", "orzechy", "comfort food"],
+  "intro": "Na jordańskiej wsi i u Beduinów piecze się te placki na sadżu, wypukłej blasze ustawionej nad ogniem. W domu wystarczy zwykła patelnia. Gorące smaruje się ghee, polewa miodem i układa jeden na drugim, aż powstanie miękki, lepki stos do krojenia w trójkąty. Mąka pełnoziarnista daje orzechowy smak, dzięki czemu całość nie jest mdła.",
+  "chef_tip": "Smaruj placki od razu po zdjęciu z patelni, bo zimne nie wchłoną tłuszczu. Jeśli pierwszy się rwie, dodaj do ciasta jeszcze łyżkę mąki.",
+  "make_ahead": "Placki możesz usmażyć dzień wcześniej i trzymać zawinięte w lodówce. Przed nasączeniem podgrzej je pod przykryciem w piekarniku, 10 minut w 150°C z termoobiegiem.",
+  "pairing": "Czarna herbata z szałwią albo szklanka zimnego mleka.",
+  "inspired_by": "wiejskie i beduińskie wypieki z Jordanii"
+ },
+ "ingredients": [
+  {"en": "For the breads", "pl": "Placki", "items": [
+   [200, "g", "wholemeal flour", "", "mąka pszenna pełnoziarnista", ""],
+   [100, "g", "plain flour", "", "mąka pszenna", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [650, "ml", "warm water", "", "ciepła woda", ""],
+   [1, "tbsp", "neutral oil", "for the pan", "olej o neutralnym smaku", "do smarowania patelni"]
+  ]},
+  {"en": "For soaking and layering", "pl": "Do nasączenia i przełożenia", "items": [
+   [120, "g", "ghee", "", "ghee", ""],
+   [150, "g", "honey", "", "miód", ""],
+   [50, "ml", "water", "", "woda", ""],
+   [40, "g", "sesame seeds", "", "sezam", ""],
+   [80, "g", "walnuts", "finely chopped", "orzechy włoskie", "drobno posiekane"],
+   [1, "tsp", "ground cinnamon", "", "cynamon mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Mix the batter", "Whisk the wholemeal and plain flour with the salt and pour in the warm water gradually, until you have a smooth batter as thin as single cream. Leave for 30 minutes so the bran softens. Thin with a spoonful of water if it has thickened."],
+   "pl": ["Przygotuj ciasto", "Wymieszaj obie mąki z solą i stopniowo wlewaj ciepłą wodę. Ubijaj trzepaczką, aż powstanie gładkie ciasto, trochę rzadsze niż na naleśniki. Odstaw na 30 minut, żeby otręby zmiękły. Jeśli zgęstnieje, dolej łyżkę wody."]},
+  {"timer": 5,
+   "en": ["Toast the sesame", "Stir the sesame in a dry pan over a medium heat for 4–5 minutes, until golden. Tip it into a bowl and mix with the walnuts and cinnamon."],
+   "pl": ["Upraż sezam", "Praż sezam na suchej patelni, na średnim ogniu, 4–5 minut, aż się zezłoci. Mieszaj, bo łatwo go przypalić. Przesyp do miski i połącz z orzechami i cynamonem."]},
+  {"timer": 3,
+   "en": ["Melt the ghee and honey", "Warm the ghee in one small pan. In another, heat the honey with the water for 2–3 minutes until runny, but do not let it boil. Keep both warm next to the stove."],
+   "pl": ["Rozpuść ghee i miód", "Rozpuść ghee w jednym małym rondelku. W drugim podgrzewaj miód z wodą 2–3 minuty, aż zrobi się rzadki, ale nie dopuść do wrzenia. Postaw oba obok kuchenki, żeby nie wystygły."]},
+  {"timer": 36,
+   "en": ["Cook the breads", "Heat a 24 cm frying pan over a medium-high heat and wipe it with a little of the oil. Pour in about 75 ml of batter, tilt to spread it thinly and cook for 2 minutes, then 1 minute on the other side. Make about 12 breads this way."],
+   "pl": ["Usmaż placki", "Rozgrzej patelnię o średnicy 24 cm na dość dużym ogniu i przetrzyj odrobiną oleju. Wlej ok. 75 ml ciasta i przechyl patelnię, żeby rozlało się cienko. Smaż 2 minuty z jednej strony i 1 minutę z drugiej. Wyjdzie ok. 12 placków."]},
+  {"timer": null,
+   "en": ["Stack and soak", "Work as the breads come out of the pan. Lay one on a deep plate, brush it with ghee, drizzle with a tablespoon of the honey and sprinkle with some of the nut mixture. Repeat, keeping a handful of nuts for the top, and pour any remaining ghee and honey over the stack."],
+   "pl": ["Układaj i nasączaj", "Rób to na bieżąco, gdy kolejne placki schodzą z patelni. Połóż placek na głębokim talerzu, posmaruj ghee, polej łyżką miodu i posyp orzechami z sezamem. Powtarzaj, a garść orzechów zachowaj na wierzch. Resztą ghee i miodu polej cały stos."]},
+  {"timer": 10,
+   "en": ["Rest and cut", "Leave the stack for 10 minutes so the breads drink up the honey. Scatter with the reserved nuts, cut into 8 wedges with a sharp knife and serve warm."],
+   "pl": ["Odczekaj i pokrój", "Zostaw stos na 10 minut, żeby placki wciągnęły miód. Posyp odłożonymi orzechami, pokrój ostrym nożem na 8 kawałków, jak tort, i podawaj ciepłe."]}
+ ]
+}

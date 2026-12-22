@@ -1,0 +1,92 @@
+{
+ "slug": "dholl-puri",
+ "category": "Starter",
+ "country": "Mauritius",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 75, "cook": 75, "rest": 150},
+ "serves": 6,
+ "kcal_est": 610,
+ "en": {
+  "title": "Dholl Puri",
+  "subtitle": "Soft turmeric flatbreads filled with ground split peas, with bean curry and rougaille",
+  "cuisine": "Mauritian",
+  "tags": ["flatbread", "street food", "beans", "vegan"],
+  "intro": "In Mauritius you buy dholl puri from a street stall, always as a pair, warm and rolled up in paper. The bread is yellow with turmeric, thin enough to fold like a napkin, and holds a dry layer of ground split peas that tastes of cumin. Three things go inside: a mild bean curry, a tomato rougaille and a sharp coriander chutney.",
+  "chef_tip": "The peas must be dry when you grind them. Stop cooking while they still hold their shape and let them steam off in the sieve; a wet filling turns to paste and tears the dough.",
+  "make_ahead": "The ground peas keep for 2 days in the fridge, and so do the curry and the rougaille. Cooked breads can be frozen with baking paper between them and warmed in a dry pan.",
+  "pairing": "Alouda, the Mauritian milk drink with basil seeds, or a glass of cold water with lime.",
+  "inspired_by": "the dholl puri stalls of Port Louis"
+ },
+ "pl": {
+  "title": "Dholl puri",
+  "subtitle": "Miękkie placki z kurkumą i mielonym grochem, podawane z curry z fasoli i sosem rougaille",
+  "cuisine": "maurytyjska",
+  "tags": ["placki", "street food", "strączki", "wegańskie"],
+  "intro": "Na Mauritiusie dholl puri kupuje się na ulicy, zawsze po dwa, ciepłe i zawinięte w papier. Placki są żółte od kurkumy i tak cienkie, że składają się jak serwetka, a w środku mają warstwę sypkiego mielonego grochu z kuminem. Do tego trzy dodatki: łagodne curry z fasoli, pomidorowe rougaille i ostry chutney z kolendry.",
+  "chef_tip": "Groch musi być suchy, zanim trafi do malaksera. Zdejmij go z ognia, kiedy jeszcze trzyma kształt, i daj mu odparować na sicie. Z mokrego zrobi się pasta, która rozerwie ciasto.",
+  "make_ahead": "Mielony groch, curry i rougaille wytrzymają w lodówce 2 dni. Gotowe placki możesz zamrozić, przekładając je papierem do pieczenia, a potem odgrzać na suchej patelni.",
+  "pairing": "Alouda, czyli maurytyjski napój mleczny z nasionami bazylii, albo zimna woda z limonką.",
+  "inspired_by": "uliczne stoiska z dholl puri w Port Louis"
+ },
+ "ingredients": [
+  {"en": "For the breads", "pl": "Placki", "items": [
+   [250, "g", "yellow split peas", "", "żółty groch łuskany", ""],
+   [1500, "ml", "water", "plus more for soaking", "woda", "plus woda do moczenia"],
+   [1, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [2, "tsp", "ground cumin", "toasted in a dry pan", "kmin rzymski mielony (kumin)", "uprażony na suchej patelni"],
+   [500, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "typ 550, plus trochę do wałkowania"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [5, "tbsp", "neutral oil", "2 tbsp for the dough, 3 tbsp for frying", "olej o neutralnym smaku", "2 łyżki do ciasta, 3 łyżki do smażenia"]
+  ]},
+  {"en": "For the bean curry", "pl": "Curry z fasoli", "items": [
+   [1, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [8, "", "curry leaves", "optional; sold fresh or frozen in Asian shops", "liści curry", "opcjonalnie; świeże lub mrożone kupisz w sklepie azjatyckim"],
+   [1, "tbsp", "curry powder", "", "curry w proszku", ""],
+   [400, "g", "tinned white beans", "drained weight, ideally large butter beans", "biała fasola z puszki", "waga po odsączeniu, najlepiej duża, typu Piękny Jaś"],
+   [200, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "For the rougaille", "pl": "Rougaille", "items": [
+   [1, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [10, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [3, "", "thyme sprigs", "", "gałązki tymianku", ""],
+   [400, "g", "tinned chopped tomatoes", "", "pomidory krojone z puszki", ""]
+  ]},
+  {"en": "For the chutney", "pl": "Chutney z kolendry", "items": [
+   [40, "g", "fresh coriander", "leaves and thin stalks", "świeża kolendra", "listki i cienkie łodyżki"],
+   [2, "", "green chillies", "", "zielone papryczki chili", ""],
+   [2, "tbsp", "lime juice", "", "sok z limonki", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Soak and cook the peas", "Soak the split peas in cold water for 2 hours, then drain. Bring the 1500 ml water to the boil with the turmeric, add the peas and simmer for 25–30 minutes. They are ready when a pea crushes between your fingers but has not fallen apart."],
+   "pl": ["Namocz i ugotuj groch", "Zalej groch zimną wodą na 2 godziny, potem odcedź. Zagotuj 1500 ml wody z kurkumą, wsyp groch i gotuj na małym ogniu 25–30 minut. Jest gotowy, gdy daje się rozgnieść w palcach, ale jeszcze się nie rozpada."]},
+  {"timer": null,
+   "en": ["Grind the filling", "Drain the peas over a bowl and keep 300 ml of the yellow cooking water. Spread the peas in a wide sieve until cold and dry to the touch. Grind them in a food processor with the cumin and ½ teaspoon of the salt to a fine, loose powder, then sift out any hard bits."],
+   "pl": ["Zmiel farsz", "Odcedź groch nad miską i zachowaj 300 ml żółtej wody z gotowania. Rozłóż go na szerokim sicie, aż wystygnie i obeschnie. Zmiel w malakserze z kuminem i ½ łyżeczki soli na drobny, sypki proszek, a potem przesiej, żeby usunąć twarde kawałki."]},
+  {"timer": 30,
+   "en": ["Make the dough", "Mix the flour with ½ teaspoon of salt and 2 tablespoons of oil. Pour in about 280 ml of the lukewarm cooking water and knead for 8 minutes into a very soft, smooth dough; add the last 20 ml if it feels firm. Cover and rest for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z ½ łyżeczki soli i 2 łyżkami oleju. Wlej około 280 ml letniej wody z grochu i wyrabiaj 8 minut, aż ciasto będzie gładkie i bardzo miękkie. Jeśli jest zwarte, dolej ostatnie 20 ml. Przykryj i odstaw na 30 minut."]},
+  {"timer": 15,
+   "en": ["Cook the bean curry", "Fry the onion in 1 tablespoon of oil for 6 minutes, until soft. Stir in the curry leaves and curry powder for 30 seconds, then add the beans, the 200 ml water and ¼ teaspoon of salt. Simmer for 15 minutes and crush a few beans to thicken the sauce."],
+   "pl": ["Ugotuj curry", "W rondlu zeszklij cebulę na 1 łyżce oleju, zajmie to około 6 minut. Wrzuć liście curry i curry w proszku, a po 30 sekundach dodaj fasolę, 200 ml wody i ¼ łyżeczki soli. Gotuj 15 minut na małym ogniu, a na koniec rozgnieć kilka ziaren, żeby sos zgęstniał."]},
+  {"timer": 15,
+   "en": ["Cook the rougaille", "In a second pan, warm 1 tablespoon of oil with the garlic, ginger and thyme for 1 minute. Add the tomatoes and ¼ teaspoon of salt and cook over medium heat for 15 minutes, until thick and glossy. Take out the thyme stalks."],
+   "pl": ["Przygotuj rougaille", "W drugim rondlu podgrzewaj przez 1 minutę 1 łyżkę oleju z czosnkiem, imbirem i tymiankiem. Dodaj pomidory i ¼ łyżeczki soli. Gotuj 15 minut na średnim ogniu, aż sos wyraźnie zgęstnieje, i wyjmij łodyżki tymianku."]},
+  {"timer": null,
+   "en": ["Blend the chutney", "Blend the coriander with the chillies, lime juice, the remaining ½ teaspoon of salt and a spoonful of water to a coarse green sauce. Remove the chilli seeds first if you want it milder."],
+   "pl": ["Zmiksuj chutney", "Zmiksuj kolendrę z papryczkami, sokiem z limonki, pozostałą ½ łyżeczki soli i łyżką wody na zielony, niezbyt gładki sos. Jeśli wolisz łagodniejszy, wcześniej usuń z papryczek pestki."]},
+  {"timer": null,
+   "en": ["Fill and roll", "Divide the dough into 12 balls. Flatten one in your palm, shape it into a cup, press in about 4 tablespoons (40 g) of ground peas and pinch it shut. Dust with flour and roll gently, seam side down, to a thin round about 23 cm across. Repeat with the rest."],
+   "pl": ["Nadziej i rozwałkuj", "Podziel ciasto na 12 kulek. Każdą spłaszcz na dłoni, uformuj z niej miseczkę, wciśnij do środka około 4 łyżek (40 g) mielonego grochu i dokładnie zlep brzegi. Oprósz mąką i delikatnie rozwałkuj, zlepieniem do dołu, na cienki placek o średnicy około 23 cm."]},
+  {"timer": 2,
+   "en": ["Cook the breads", "Heat a flat pan over medium-high heat. Cook each bread for about 1 minute on each side, brushing it with a little of the remaining oil, until it puffs in places but stays pale. Stack the breads in a cloth so that the steam keeps them soft."],
+   "pl": ["Usmaż placki", "Rozgrzej płaską patelnię na średnio dużym ogniu. Smaż każdy placek około 1 minuty z każdej strony, smarując go odrobiną pozostałego oleju. Ma się miejscami wybrzuszyć, ale zostać jasny. Gotowe układaj jeden na drugim i przykrywaj ściereczką, wtedy pozostaną miękkie."]},
+  {"timer": null,
+   "en": ["Roll up and serve", "Lay 2 breads on top of each other, slightly overlapping. Spoon some curry, rougaille and chutney along the middle, roll up and eat at once, with your hands."],
+   "pl": ["Zawiń i podaj", "Ułóż 2 placki tak, żeby częściowo na siebie zachodziły. Na środek nałóż curry, rougaille i trochę chutneya, zwiń i jedz od razu, rękami."]}
+ ]
+}

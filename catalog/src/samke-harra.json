@@ -1,0 +1,81 @@
+{
+ "slug": "samke-harra",
+ "category": "Main",
+ "country": "Lebanon",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 25, "rest": 0},
+ "serves": 4,
+ "kcal_est": 800,
+ "en": {
+  "title": "Samke Harra",
+  "subtitle": "Baked sea bass under a hot tahini sauce with coriander, walnuts and pine nuts",
+  "cuisine": "Lebanese",
+  "tags": ["fish", "spicy", "oven", "for guests"],
+  "intro": "The name simply means \"hot fish\", with the heat coming from chilli. Along the Lebanese coast there are several versions, some with tomatoes and peppers; this is the one from Tripoli, with a thick tahini sauce full of coriander, garlic and walnuts. It is good straight from the oven and just as good at room temperature.",
+  "chef_tip": "Tahini goes stiff and grainy when the lemon juice hits it. Keep whisking and add the water slowly, and it turns pale and smooth. Take the dish out while the sauce is still loose; it sets as it cools and splits if it is baked too long.",
+  "make_ahead": "The sauce can be made a day ahead; loosen it with a spoonful or two of water. Leftover fish is good cold the next day in flatbread.",
+  "pairing": "A dry Lebanese white, or lemonade with mint.",
+  "inspired_by": "fish restaurants in the port of Tripoli"
+ },
+ "pl": {
+  "title": "Samke Harra",
+  "subtitle": "Pieczony labraks pod ostrym sosem z tahini, z kolendrą, orzechami włoskimi i piniowymi",
+  "cuisine": "libańska",
+  "tags": ["ryby", "ostre", "z piekarnika", "dla gości"],
+  "intro": "Samke harra to po prostu „ostra ryba”. Na libańskim wybrzeżu robi się ją na kilka sposobów, czasem z pomidorami i papryką. Ta wersja pochodzi z Trypolisu, tego libańskiego, i ma gęsty sos z tahini, pełen kolendry, czosnku i orzechów włoskich. Smakuje prosto z piekarnika, ale równie dobrze można ją podać wystudzoną, na półmisku obok innych przystawek.",
+  "chef_tip": "Po dodaniu soku z cytryny tahini zrobi się sztywne i grudkowate. Mieszaj dalej i powoli dolewaj wodę, aż sos zjaśnieje i będzie gładki. Wyjmij rybę z piekarnika, kiedy sos jest jeszcze luźny: zgęstnieje, gdy przestygnie, a pieczony za długo się zwarzy.",
+  "make_ahead": "Sos możesz zrobić dzień wcześniej, a przed użyciem rozrzedzić łyżką lub dwiema wody. Ryba, która zostanie, następnego dnia jest dobra na zimno, zawinięta w chlebek.",
+  "pairing": "Wytrawne białe wino z Libanu albo lemoniada z miętą.",
+  "inspired_by": "rybne restauracje w porcie w Trypolisie"
+ },
+ "ingredients": [
+  {"en": "For the fish", "pl": "Ryba", "items": [
+   [720, "g", "sea bass fillet", "4 pieces, or thick cod fillet", "filet z labraksa", "4 kawałki, może być też gruby filet z dorsza"],
+   [1, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [0.75, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [120, "g", "tahini", "well stirred", "tahini", "dobrze wymieszane"],
+   [80, "ml", "lemon juice", "from about 2 lemons", "sok z cytryny", "z ok. 2 cytryn"],
+   [130, "ml", "cold water", "", "zimna woda", ""],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [6, "", "garlic cloves", "finely chopped", "ząbków czosnku", "drobno posiekanych"],
+   [2, "", "red chillies", "finely chopped, with seeds", "czerwone papryczki chili", "drobno posiekane, z pestkami"],
+   [1.5, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [0.5, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [60, "g", "fresh coriander", "finely chopped", "świeża kolendra", "drobno posiekana"],
+   [60, "g", "walnuts", "chopped to coarse crumbs", "orzechy włoskie", "dość drobno posiekane"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [25, "g", "pine nuts", "", "orzeszki piniowe", ""],
+   [1, "tbsp", "olive oil", "for the pine nuts", "oliwa z oliwek", "do orzeszków"],
+   [1, "", "lemon", "cut into wedges", "cytryna", "w cząstkach"],
+   [4, "", "flatbreads", "about 60 g each", "podpłomyki (płaskie chlebki)", "po ok. 60 g"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Prepare the fish", "Heat the oven to 190°C fan. Pat the sea bass dry, run a finger over it to check for bones and rub it with 1 tablespoon of olive oil and the ¾ teaspoon of salt. Leave it on the counter for 15 minutes while you make the sauce."],
+   "pl": ["Przygotuj rybę", "Rozgrzej piekarnik do 190°C z termoobiegiem. Osusz rybę, przejedź po niej palcem, żeby sprawdzić, czy nie ma ości, i natrzyj 1 łyżką oliwy oraz ¾ łyżeczki soli. Zostaw na blacie na 15 minut, a w tym czasie zrób sos."]},
+  {"timer": 3,
+   "en": ["Toast the pine nuts", "Heat 1 tablespoon of olive oil in a pan and fry the pine nuts over medium heat for 2–3 minutes, stirring all the time, until golden. Tip them onto a plate straight away, as they burn in seconds."],
+   "pl": ["Zrumień orzeszki piniowe", "Rozgrzej na patelni 1 łyżkę oliwy i smaż orzeszki piniowe na średnim ogniu 2–3 minuty, cały czas mieszając, aż się zezłocą. Od razu przesyp je na talerz, bo przypalają się w kilka sekund."]},
+  {"timer": 4,
+   "en": ["Fry the garlic and herbs", "Heat 2 tablespoons of olive oil in the same pan. Fry the garlic and chillies over low heat for 2 minutes without browning them. Add the ground coriander, cumin and three quarters of the fresh coriander and stir for 2 minutes, until the leaves wilt."],
+   "pl": ["Podsmaż czosnek i zioła", "Na tej samej patelni rozgrzej 2 łyżki oliwy. Smaż czosnek i chili na małym ogniu 2 minuty, tak żeby się nie zrumieniły. Dodaj mieloną kolendrę, kumin i trzy czwarte świeżej kolendry. Mieszaj 2 minuty, aż listki zwiędną."]},
+  {"timer": null,
+   "en": ["Whisk the tahini sauce", "Whisk the tahini with the lemon juice, then add the cold water a little at a time until the sauce is as thick as pouring cream. Stir in the contents of the pan, the walnuts and the ½ teaspoon of salt. It should taste sharp, hot and garlicky."],
+   "pl": ["Zrób sos z tahini", "Rozmieszaj tahini z sokiem z cytryny, a potem dolewaj po trochu zimną wodę, aż sos będzie się lał jak gęsta śmietanka. Dodaj wszystko z patelni, orzechy włoskie i ½ łyżeczki soli. Sos powinien być kwaśny, ostry i mocno czosnkowy."]},
+  {"timer": 7,
+   "en": ["Start the fish", "Lay the fish skin side down in an ovenproof dish that holds it in one layer. Bake without the sauce for 5–7 minutes, depending on thickness, until the surface turns white. Pour off any liquid, which would thin the sauce."],
+   "pl": ["Podpiecz rybę", "Ułóż rybę skórą do dołu w jednej warstwie w naczyniu żaroodpornym. Piecz bez sosu 5–7 minut, zależnie od grubości, aż z wierzchu zbieleje. Zlej płyn, który puściła, żeby nie rozrzedził sosu."]},
+  {"timer": 10,
+   "en": ["Bake under the sauce", "Pour the sauce over the fish and return it to the oven for 8–10 minutes. It is ready when the sauce bubbles at the edges and the fish flakes under a fork."],
+   "pl": ["Zapiecz pod sosem", "Polej rybę sosem i wstaw z powrotem do piekarnika na 8–10 minut. Jest gotowa, gdy sos bulgocze przy brzegach, a mięso pod naciskiem widelca rozdziela się na płatki."]},
+  {"timer": 5,
+   "en": ["Finish and serve", "Let the dish stand for 5 minutes. Scatter with the pine nuts and the rest of the fresh coriander and serve with the lemon wedges and flatbreads."],
+   "pl": ["Posyp i podaj", "Odstaw naczynie na 5 minut. Posyp rybę orzeszkami piniowymi i resztą świeżej kolendry. Podaj z cząstkami cytryny i chlebkami."]}
+ ]
+}

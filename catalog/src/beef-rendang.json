@@ -1,0 +1,86 @@
+{
+ "slug": "beef-rendang",
+ "category": "Main",
+ "country": "Indonesia",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 40, "cook": 210, "rest": 15},
+ "serves": 6,
+ "kcal_est": 720,
+ "en": {
+  "title": "Beef Rendang",
+  "subtitle": "Beef simmered in coconut milk and spices until the sauce turns dark and almost dry",
+  "cuisine": "Indonesian",
+  "tags": ["beef", "slow-cooked", "coconut", "festive"],
+  "intro": "Rendang comes from the Minangkabau of West Sumatra, who cook it for weddings and feast days. It starts as a pale coconut stew; after more than three hours the liquid is gone and the beef is frying in the coconut oil left behind, coated in dark, clinging spices. That last stage makes it rendang, so do not stop while there is still sauce in the pot.",
+  "chef_tip": "Stay by the pot for the last half hour: stir every few minutes and scrape the base, as the spices burn easily once the liquid has gone. Galangal, lemongrass and lime leaves are sold frozen in Asian shops, and they work very well here.",
+  "make_ahead": "Rendang is better the next day and keeps for 5 days in the fridge or 3 months in the freezer. Reheat it gently with a splash of water.",
+  "pairing": "Steamed rice, sliced cucumber and unsweetened iced tea with lime.",
+  "inspired_by": "Minangkabau cooking of West Sumatra"
+ },
+ "pl": {
+  "title": "Rendang wołowy",
+  "subtitle": "Wołowina gotowana w mleczku kokosowym z przyprawami, aż sos ściemnieje i prawie zniknie",
+  "cuisine": "indonezyjska",
+  "tags": ["wołowina", "długo gotowane", "kokos", "na święta"],
+  "intro": "Rendang to popisowe danie ludu Minangkabau z zachodniej Sumatry, gotowane na wesela i większe święta. Zaczyna się jak jasny gulasz na mleczku kokosowym, ale po ponad trzech godzinach płyn znika, a mięso smaży się w tłuszczu, który wytopił się z mleczka. Wtedy oblepiają je ciemne, gęste przyprawy i dopiero to jest rendang, więc nie kończ, dopóki w garnku jest sos.",
+  "chef_tip": "Przez ostatnie pół godziny nie odchodź od garnka: mieszaj co kilka minut i zeskrobuj dno, bo bez płynu przyprawy łatwo się przypalają. Galangal, trawę cytrynową i liście limonki kaffir kupisz mrożone w sklepach azjatyckich i takie w zupełności wystarczą.",
+  "make_ahead": "Rendang najlepszy jest następnego dnia. W lodówce postoi 5 dni, w zamrażarce 3 miesiące. Podgrzewaj go powoli, z odrobiną wody.",
+  "pairing": "Podaj z ryżem i plasterkami ogórka, a do picia – niesłodzoną mrożoną herbatę z limonką.",
+  "inspired_by": "kuchnia Minangkabau z zachodniej Sumatry"
+ },
+ "ingredients": [
+  {"en": "For the spice paste", "pl": "Pasta z przypraw", "items": [
+   [8, "", "shallots", "about 200 g in total, roughly chopped", "szalotek", "łącznie ok. 200 g, grubo posiekanych"],
+   [6, "", "garlic cloves", "peeled", "ząbków czosnku", "obranych"],
+   [30, "g", "galangal", "sliced", "galangal", "pokrojony w plasterki"],
+   [20, "g", "fresh ginger", "sliced", "świeży imbir", "pokrojony w plasterki"],
+   [10, "", "dried red chillies", "large and mild, deseeded", "suszonych czerwonych papryczek chili", "dużych i łagodnych, bez pestek"],
+   [4, "", "candlenuts", "or macadamia nuts", "orzechy kemiri", "albo makadamia"],
+   [1, "tbsp", "coriander seeds", "", "kolendra w ziarnach", ""],
+   [1, "tsp", "cumin seeds", "", "kmin rzymski (kumin)", ""],
+   [1, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [3, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""]
+  ]},
+  {"en": "For the beef", "pl": "Mięso", "items": [
+   [1000, "g", "beef chuck", "cut into 4 cm cubes", "łopatka wołowa", "pokrojona w 4-centymetrową kostkę"],
+   [800, "ml", "coconut milk", "full-fat, 2 tins", "mleczko kokosowe", "pełnotłuste, 2 puszki"],
+   [200, "ml", "water", "", "woda", ""],
+   [3, "", "lemongrass stalks", "bruised", "łodygi trawy cytrynowej", "zgniecione"],
+   [6, "", "makrut lime leaves", "torn", "liści limonki kaffir", "porwanych"],
+   [3, "", "bay leaves", "Indonesian (daun salam) if you can find them", "liście laurowe", "najlepiej indonezyjskie daun salam"],
+   [2, "", "star anise", "whole", "anyż gwiazdkowy", "całe gwiazdki"],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [1, "tbsp", "tamarind paste", "", "pasta z tamaryndowca", ""],
+   [1, "tbsp", "palm sugar", "or brown sugar", "cukier palmowy", "albo brązowy"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [50, "g", "desiccated coconut", "unsweetened", "wiórki kokosowe", "niesłodzone"],
+   [null, "", "jasmine rice", "steamed, to serve", "ryż jaśminowy", "ugotowany, do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Soak the chillies", "Pour boiling water over the dried chillies and leave for 20 minutes to soften, then drain. Meanwhile toast the coriander and cumin seeds in a dry pan for about 2 minutes until fragrant."],
+   "pl": ["Namocz chili", "Zalej suszone papryczki wrzątkiem i odstaw na 20 minut, żeby zmiękły, a potem odcedź. W tym czasie praż kolendrę i kumin na suchej patelni około 2 minut, aż zapachną."]},
+  {"timer": null,
+   "en": ["Blend the paste", "Blend the shallots, garlic, galangal, ginger, soaked chillies, candlenuts, toasted seeds, turmeric and 1 tablespoon of the neutral oil to a smooth paste. Add a spoonful of water if the blades will not turn."],
+   "pl": ["Zmiksuj pastę", "Zmiksuj na gładko szalotki, czosnek, galangal, imbir, namoczone chili, orzechy kemiri, uprażone przyprawy, kurkumę i 1 łyżkę oleju. Jeśli ostrza nie chcą się obracać, dolej łyżkę wody."]},
+  {"timer": 10,
+   "en": ["Fry the paste", "Heat the remaining 2 tablespoons of oil in a wide, heavy pot over medium-low heat. Fry the paste with the lemongrass, lime leaves, bay leaves, star anise and cinnamon for about 10 minutes, stirring, until it darkens and the oil starts to separate."],
+   "pl": ["Usmaż pastę", "Rozgrzej pozostałe 2 łyżki oleju w szerokim garnku z grubym dnem. Smaż pastę na niedużym ogniu z trawą cytrynową, liśćmi limonki, liśćmi laurowymi, anyżem i cynamonem około 10 minut. Mieszaj, aż ściemnieje i zacznie oddzielać się od niej olej."]},
+  {"timer": 120,
+   "en": ["Simmer the beef", "Add the beef and stir to coat. Pour in the coconut milk and water and add the tamarind paste, palm sugar and salt. Bring to a gentle simmer and cook uncovered for about 2 hours, stirring every 15 minutes, until the beef is almost tender and the sauce is thick."],
+   "pl": ["Gotuj wołowinę", "Włóż mięso i wymieszaj z pastą. Wlej mleczko kokosowe i wodę, dodaj pastę z tamaryndowca, cukier palmowy i sól. Zagotuj, zmniejsz ogień i gotuj bez przykrycia około 2 godzin, tak żeby sos tylko pyrkał, mieszając co 15 minut, aż mięso będzie prawie miękkie, a sos gęsty."]},
+  {"timer": 8,
+   "en": ["Make the kerisik", "While the beef cooks, toast the desiccated coconut in a dry pan over low heat for about 8 minutes, stirring all the time, until evenly brown. Pound it in a mortar until it turns oily. This is kerisik, which thickens the rendang."],
+   "pl": ["Przygotuj kerisik", "Gdy mięso się gotuje, praż wiórki kokosowe na suchej patelni na małym ogniu około 8 minut, cały czas mieszając, aż równo zbrązowieją. Utłucz je w moździerzu, aż puszczą tłuszcz. Tak powstaje kerisik, którym zagęszcza się rendang."]},
+  {"timer": 75,
+   "en": ["Cook until dark and dry", "Stir in the kerisik and cook over low heat for another 60–75 minutes, stirring more and more often. First the oil will separate, then the beef will start to fry in it. The rendang is done when the meat is dark brown, tender and coated in a thick paste."],
+   "pl": ["Odparuj sos", "Wmieszaj kerisik i gotuj na małym ogniu jeszcze 60–75 minut, mieszając coraz częściej. Najpierw z sosu wytopi się tłuszcz, a potem mięso zacznie się w nim smażyć. Rendang jest gotowy, gdy wołowina jest ciemnobrązowa, miękka i oblepiona gęstą pastą."]},
+  {"timer": 15,
+   "en": ["Rest and serve", "Take the pot off the heat and leave for 15 minutes. Remove the lemongrass, cinnamon, star anise, bay leaves and lime leaves, taste for salt and serve with the steamed rice."],
+   "pl": ["Odstaw i podaj", "Zdejmij garnek z ognia i odstaw na 15 minut. Wyjmij trawę cytrynową, cynamon, anyż oraz liście laurowe i liście limonki. Spróbuj, w razie potrzeby dosól i podawaj z ryżem."]}
+ ]
+}

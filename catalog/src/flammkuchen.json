@@ -1,0 +1,73 @@
+{
+ "slug": "flammkuchen",
+ "category": "Starter",
+ "country": "Germany",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 20, "rest": 60},
+ "serves": 8,
+ "kcal_est": 360,
+ "en": {
+  "title": "Flammkuchen",
+  "subtitle": "Paper-thin tart from the Upper Rhine with crème fraîche, smoked bacon and onion",
+  "cuisine": "German",
+  "tags": ["flatbread", "oven", "sharing", "party"],
+  "intro": "They bake it on both sides of the Upper Rhine, in Alsace and in Baden: dough rolled as thin as it will go, a layer of crème fraîche, raw onion and smoked bacon. There is no yeast and no cheese, so nothing gets in the way of the crisp, blistered base. It goes on a board in the middle of the table and everyone takes a piece.",
+  "chef_tip": "Roll the dough thinner than seems sensible: if you can see the shadow of your hand through it, it is right. When it springs back, leave it for 5 minutes and try again.",
+  "make_ahead": "The dough can be made a day ahead and kept in the fridge, tightly wrapped. Take it out 30 minutes before rolling.",
+  "pairing": "A dry Riesling, a glass of Crémant d'Alsace or young, still cloudy wine in autumn.",
+  "inspired_by": "bakeries and wine taverns of Alsace and Baden"
+ },
+ "pl": {
+  "title": "Flammkuchen",
+  "subtitle": "Cienki podpłomyk znad Renu ze śmietaną, wędzonym boczkiem i cebulą",
+  "cuisine": "niemiecka",
+  "tags": ["placki", "z piekarnika", "do dzielenia się", "na imprezę"],
+  "intro": "Piecze się go po obu stronach górnego Renu, w Alzacji i w Badenii: cieniutko rozwałkowane ciasto, warstwa gęstej śmietany, surowa cebula i wędzony boczek. Bez drożdży i bez sera, za to ze spodem chrupiącym jak krakers. Kładzie się go na desce na środku stołu i każdy bierze po kawałku.",
+  "chef_tip": "Wałkuj cieniej, niż podpowiada rozsądek: przez ciasto ma być widać cień dłoni. Jeśli się kurczy, zostaw je na 5 minut i spróbuj jeszcze raz.",
+  "make_ahead": "Ciasto można zagnieść dzień wcześniej i szczelnie owinięte trzymać w lodówce. Wyjmij je 30 minut przed wałkowaniem.",
+  "pairing": "Wytrawny riesling albo kieliszek crémant d'Alsace, a jesienią młode, jeszcze mętne wino.",
+  "inspired_by": "piekarnie i winiarnie Alzacji i Badenii"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [300, "g", "plain flour", "plus extra for dusting", "mąka pszenna", "typ 500 lub 550, plus trochę do podsypania"],
+   [150, "ml", "warm water", "", "ciepła woda", ""],
+   [30, "ml", "olive oil", "", "oliwa z oliwek", ""],
+   [5, "g", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the topping", "pl": "Na wierzch", "items": [
+   [250, "g", "crème fraîche", "full fat", "crème fraîche", "albo gęsta śmietana 18%"],
+   [150, "g", "smoked bacon lardons", "or smoked bacon cut into thin strips", "wędzony boczek", "pokrojony w cienkie paseczki"],
+   [1, "", "onion", "sliced paper-thin", "cebula", "pokrojona w bardzo cienkie piórka"],
+   [1, "pinch", "ground nutmeg", "", "mielona gałka muszkatołowa", ""],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Make the dough", "Mix the flour and salt in a bowl, pour in the warm water and olive oil and bring together with your hands. Knead on the worktop for 5 minutes, until smooth and elastic."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj w misce mąkę z solą, wlej ciepłą wodę i oliwę i połącz wszystko ręką. Wyrabiaj na blacie 5 minut, aż ciasto będzie gładkie i sprężyste."]},
+  {"timer": 60,
+   "en": ["Rest the dough", "Divide the dough into 4 equal balls, cover with cling film and leave at room temperature for 1 hour. Without this rest it springs back and will not roll out thin."],
+   "pl": ["Odstaw ciasto", "Podziel ciasto na 4 równe kulki, przykryj folią spożywczą i zostaw w temperaturze pokojowej na 1 godzinę. Bez tego odpoczynku będzie się kurczyć i nie da się go cienko rozwałkować."]},
+  {"timer": 25,
+   "en": ["Heat the oven", "Meanwhile, set the oven to 240°C fan and put two baking trays inside, or a baking stone if you have one. Give them at least 25 minutes: the hotter the metal, the crisper the base."],
+   "pl": ["Rozgrzej piekarnik", "Ustaw piekarnik na 240°C z termoobiegiem i od razu włóż do środka dwie blachy albo kamień do pizzy. Muszą się nagrzewać co najmniej 25 minut: im gorętsza blacha, tym bardziej chrupiący spód."]},
+  {"timer": null,
+   "en": ["Season the crème fraîche", "Stir the nutmeg and plenty of black pepper into the crème fraîche. Do not add salt, because the bacon is salty enough."],
+   "pl": ["Dopraw śmietanę", "Wymieszaj crème fraîche z gałką muszkatołową i dużą ilością świeżo mielonego pieprzu. Soli nie dodawaj, bo boczek jest już wystarczająco słony."]},
+  {"timer": null,
+   "en": ["Roll out the dough", "Roll out one ball at a time on a floured worktop into an oval of roughly 30 × 20 cm, as thin as you can. Move it to a sheet of baking paper or a floured peel."],
+   "pl": ["Rozwałkuj ciasto", "Rozwałkuj kulki po kolei na oprószonym mąką blacie na owalne placki o wymiarach mniej więcej 30 × 20 cm, tak cienko, jak się da. Przełóż je na papier do pieczenia albo na oprószoną mąką łopatę do pizzy."]},
+  {"timer": null,
+   "en": ["Add the topping", "Spread each oval with a thin layer of crème fraîche, almost to the edge, and scatter with the onion and bacon. Go easy: under a thick topping the base steams instead of crisping."],
+   "pl": ["Nałóż dodatki", "Posmaruj placki cienką warstwą śmietany, prawie do samych brzegów, i rozrzuć na nich cebulę i boczek. Nie przesadzaj z ilością, bo pod grubą warstwą spód zmięknie, zamiast się przypiec."]},
+  {"timer": 10,
+   "en": ["Bake", "Slide two Flammkuchen at a time onto the hot trays and bake for 8–10 minutes, until the edges are dark in places and the bacon is crisp. Swap the trays halfway through."],
+   "pl": ["Upiecz", "Zsuń dwa placki na gorące blachy, po jednym na każdą, i piecz 8–10 minut, aż brzegi miejscami mocno się przypieką, a boczek będzie chrupiący. W połowie pieczenia zamień blachy miejscami."]},
+  {"timer": null,
+   "en": ["Cut and serve", "Cut into squares on a board and serve straight away, while the base is crisp. Bake the second pair while the first is being eaten."],
+   "pl": ["Pokrój i podaj", "Pokrój na desce na kwadraty i od razu podawaj, póki spód chrupie. Druga partia niech się piecze, kiedy goście jedzą pierwszą."]}
+ ]
+}

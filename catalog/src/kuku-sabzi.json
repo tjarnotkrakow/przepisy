@@ -1,0 +1,70 @@
+{
+ "slug": "kuku-sabzi",
+ "category": "Starter",
+ "country": "Iran",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 35, "cook": 25, "rest": 10},
+ "serves": 6,
+ "kcal_est": 260,
+ "en": {
+  "title": "Kuku Sabzi",
+  "subtitle": "Thick herb omelette with walnuts and barberries, cut into wedges",
+  "cuisine": "Persian",
+  "tags": ["eggs", "vegetables", "spring", "picnic"],
+  "intro": "Think of it as herbs held together by eggs, not an omelette with herbs in it. More than 300 g of greens go into six eggs, so each slice is dark green all the way through, with sour barberries and bits of walnut. Iranians make it for Nowruz, the spring new year, and put the leftovers in sandwiches.",
+  "chef_tip": "The herbs must be bone dry, or the kuku will be watery and fall apart when you turn it. Wash them early, spin them and spread them on a tea towel. Dried cranberries, chopped small, can replace the barberries.",
+  "make_ahead": "It is as good cold as warm and keeps for 3 days in the fridge. It does not freeze well.",
+  "pairing": "Thick yoghurt, radishes and flatbread, with a glass of black tea.",
+  "inspired_by": "the Nowruz table in Iranian homes"
+ },
+ "pl": {
+  "title": "Kuku Sabzi",
+  "subtitle": "Gruby omlet ziołowy z orzechami włoskimi i berberysem, krojony w trójkąty",
+  "cuisine": "perska",
+  "tags": ["jajka", "warzywa", "wiosna", "na piknik"],
+  "intro": "To raczej zioła sklejone jajkiem niż omlet z ziołami. Na sześć jajek idzie ponad 300 g zieleniny, więc kuku jest na przekroju ciemnozielone, z kwaśnym berberysem i kawałkami orzechów. Irańczycy smażą je na Nouruz, czyli wiosenny Nowy Rok, a co zostanie, wkładają następnego dnia do kanapek.",
+  "chef_tip": "Zioła muszą być zupełnie suche, inaczej kuku puści wodę i rozpadnie się przy obracaniu. Umyj je wcześniej, odwiruj i rozłóż na ściereczce. Berberys kupisz w sklepach z bakaliami i online, a zastąpi go drobno posiekana suszona żurawina.",
+  "make_ahead": "Na zimno smakuje równie dobrze jak na ciepło. W lodówce postoi 3 dni, ale do mrożenia się nie nadaje.",
+  "pairing": "Gęsty jogurt, rzodkiewki, płaski chlebek i szklanka czarnej herbaty.",
+  "inspired_by": "noworoczny stół w irańskich domach"
+ },
+ "ingredients": [
+  {"en": "For the kuku", "pl": "Kuku", "items": [
+   [100, "g", "flat-leaf parsley", "leaves and thin stalks", "natka pietruszki", "liście i cienkie łodyżki"],
+   [100, "g", "fresh coriander", "leaves and thin stalks", "świeża kolendra", "liście i cienkie łodyżki"],
+   [50, "g", "fresh dill", "without thick stalks", "koperek", "bez grubych łodyg"],
+   [75, "g", "chives", "or the green part of spring onions", "szczypiorek", "albo zielona część dymki"],
+   [20, "g", "barberries", "", "suszony berberys", ""],
+   [null, "", "cold water", "for soaking the barberries", "zimna woda", "do namoczenia berberysu"],
+   [6, "", "eggs", "medium", "jajek", "średnich"],
+   [1, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [1, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [1, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [50, "g", "walnuts", "roughly chopped", "orzechy włoskie", "grubo posiekane"],
+   [4, "tbsp", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Chop the herbs", "Wash the parsley, coriander, dill and chives and dry them thoroughly. Chop them finely with a sharp knife. A food processor works in short pulses, but stop before the herbs turn wet and pasty."],
+   "pl": ["Posiekaj zioła", "Umyj natkę, kolendrę, koperek i szczypiorek i bardzo dokładnie je osusz. Posiekaj drobno ostrym nożem. Możesz użyć malaksera, ale włączaj go tylko na chwilę, żeby z ziół nie zrobiła się mokra papka."]},
+  {"timer": 5,
+   "en": ["Soak the barberries", "Pick over the barberries for stalks and grit, cover with cold water and leave for 5 minutes. Drain and pat dry."],
+   "pl": ["Namocz berberys", "Przebierz berberys, bo trafiają się w nim ogonki i piasek. Zalej go zimną wodą na 5 minut, odcedź i osusz ręcznikiem papierowym."]},
+  {"timer": null,
+   "en": ["Mix the batter", "Beat the eggs with the flour, baking powder, turmeric, salt and pepper until smooth. Fold in the herbs, walnuts and barberries. The mixture will look like far too many herbs with a little egg; that is correct."],
+   "pl": ["Wymieszaj masę", "Roztrzep jajka z mąką, proszkiem do pieczenia, kurkumą, solą i pieprzem, żeby nie było grudek. Dodaj zioła, orzechy i berberys. Wyda ci się, że ziół jest o wiele za dużo, a jajek za mało. Tak ma być."]},
+  {"timer": 14,
+   "en": ["Cook the first side", "Heat 3 tablespoons of the oil in a 24 cm non-stick pan over medium heat. Add the mixture and level it with a spoon. Cover, turn the heat to low and cook for 12–14 minutes, until the edges are brown and the top is almost set."],
+   "pl": ["Usmaż spód", "Na patelni z nieprzywierającą powłoką o średnicy 24 cm rozgrzej 3 łyżki oleju na średnim ogniu. Wyłóż masę i wyrównaj łyżką. Przykryj, zmniejsz ogień i smaż 12–14 minut, aż brzegi zbrązowieją, a wierzch prawie się zetnie."]},
+  {"timer": 8,
+   "en": ["Turn it in wedges", "Cut the kuku into 6 wedges in the pan with a wooden or plastic spatula. Pour the last tablespoon of oil around the edge, turn the wedges one at a time and cook uncovered for 6–8 minutes, until the second side is brown."],
+   "pl": ["Obróć kawałki", "Podziel kuku na patelni na 6 trójkątów drewnianą lub plastikową łopatką. Przy brzegu wlej ostatnią łyżkę oleju, obróć kawałki jeden po drugim i smaż bez przykrycia 6–8 minut, aż zrumienią się z drugiej strony."]},
+  {"timer": 10,
+   "en": ["Rest and serve", "Lift the wedges onto kitchen paper and leave for 10 minutes, so they firm up. Serve warm, at room temperature or cold."],
+   "pl": ["Odczekaj i podaj", "Przełóż kuku na ręcznik papierowy i zostaw na 10 minut, żeby stężało. Podawaj na ciepło, w temperaturze pokojowej albo prosto z lodówki."]}
+ ]
+}

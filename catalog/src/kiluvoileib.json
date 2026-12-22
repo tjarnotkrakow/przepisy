@@ -1,0 +1,63 @@
+{
+ "slug": "kiluvoileib",
+ "category": "Starter",
+ "country": "Estonia",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 9, "rest": 0},
+ "serves": 6,
+ "kcal_est": 240,
+ "en": {
+  "title": "Kiluvõileib",
+  "subtitle": "Open rye sandwiches with spiced Baltic sprats, egg, radish and dill",
+  "cuisine": "Estonian",
+  "tags": ["sandwich", "party", "fish", "quick"],
+  "intro": "On 24 February, Independence Day, these little sandwiches turn up in Estonia at official receptions and on kitchen tables. The fish is kilu, the small Baltic sprat, cured raw in salt with allspice, pepper and bay, so it is soft, salty and spicy, nothing like a smoked sprat in oil. Dark bread, plenty of butter and a slice of egg balance the salt.",
+  "chef_tip": "Look for kilu in shops with Baltic or Scandinavian food; Swedish ansjovis is the same fish in a sweeter cure. Spiced herring fillets cut into narrow strips are a good stand-in. Tinned smoked sprats are not: they taste of oil and smoke.",
+  "make_ahead": "Boil the eggs and clean the fish a day ahead. Put the sandwiches together up to an hour before serving and keep them in the fridge under cling film, so that the egg does not dry out.",
+  "pairing": "A cold lager or a shot of chilled vodka; for something without alcohol, bread kvass.",
+  "inspired_by": "Estonian Independence Day tables"
+ },
+ "pl": {
+  "title": "Kiluvõileib",
+  "subtitle": "Estońskie kanapki na żytnim chlebie z korzennymi szprotami, jajkiem i koperkiem",
+  "cuisine": "estońska",
+  "tags": ["kanapka", "na imprezę", "ryby", "szybkie"],
+  "intro": "24 lutego, w Dzień Niepodległości, te małe kanapki pojawiają się w Estonii wszędzie: na oficjalnych przyjęciach i w domu, na kuchennym stole. Kilu to bałtycki szprot, solony na surowo z zielem angielskim, pieprzem i liściem laurowym. Mięso ma miękkie, słone i korzenne, zupełnie inne niż wędzone szprotki z puszki. Masła nie żałuj, bo razem z jajkiem łagodzi sól.",
+  "chef_tip": "Kilu bywa w sklepach z produktami z krajów bałtyckich i ze Skandynawii. Szwedzkie ansjovis to ta sama ryba, tylko w słodszej zalewie. Możesz też wziąć śledzia korzennego i pokroić go w wąskie paski. Wędzone szprotki w oleju smakują zupełnie inaczej, więc ich nie zastąpią.",
+  "make_ahead": "Jajka ugotuj i ryby oczyść dzień wcześniej. Kanapki złóż najwyżej godzinę przed podaniem i trzymaj w lodówce pod folią, żeby jajko nie obeschło.",
+  "pairing": "Zimny lager albo kieliszek zmrożonej wódki. Bez alkoholu – kwas chlebowy.",
+  "inspired_by": "estońskie stoły w Dzień Niepodległości"
+ },
+ "ingredients": [
+  {"en": "For the sandwiches", "pl": "Kanapki", "items": [
+   [240, "g", "rye bread", "dark, 6 slices about 1 cm thick", "chleb żytni", "ciemny, 6 kromek grubości około 1 cm"],
+   [60, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [4, "", "eggs", "", "jajka", ""],
+   [150, "g", "spiced Baltic sprat fillets", "24 small fillets, drained; or spiced herring in strips", "filety szprota w zalewie korzennej (kilu)", "24 małe filety, odsączone; albo śledź korzenny w paskach"]
+  ]},
+  {"en": "For the top", "pl": "Na wierzch", "items": [
+   [4, "", "radishes", "thinly sliced", "rzodkiewki", "w cienkich plasterkach"],
+   [2, "", "spring onions", "green parts, finely sliced", "dymki", "zielona część, drobno posiekana"],
+   [10, "g", "fresh dill", "small sprigs", "koperek", "małe gałązki"],
+   [1, "pinch", "black pepper", "freshly ground", "czarny pieprz mielony", "świeżo zmielony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 9,
+   "en": ["Boil the eggs", "Lower the eggs into boiling water and cook for 9 minutes, until the yolks are firm but not dry. Cool them under cold running water, peel them and cut each into 6 slices, 24 in all. A sharp knife wiped between cuts keeps the yolks in place."],
+   "pl": ["Ugotuj jajka", "Włóż jajka do wrzątku i gotuj 9 minut, aż żółtka się zetną, ale nie wyschną. Ostudź je pod zimną wodą, obierz i pokrój każde na 6 plasterków, razem 24. Żółtka nie będą się kruszyć, jeśli po każdym cięciu wytrzesz nóż."]},
+  {"timer": null,
+   "en": ["Prepare the fish", "Lay the sprat fillets on kitchen paper and pat them dry, so that the brine does not soak into the bread. If you bought whole sprats, take off the heads and tails, open them with your thumb and lift out the backbone. Wipe the fish rather than rinse it, or the spices go down the sink."],
+   "pl": ["Przygotuj ryby", "Rozłóż filety na papierowym ręczniku i osusz, żeby zalewa nie wsiąkała w chleb. Jeśli masz całe szproty, odetnij głowy i ogony, rozchyl rybę kciukiem i wyciągnij środkową ość. Nie płucz ich, tylko wytrzyj, inaczej spłuczesz przyprawy."]},
+  {"timer": null,
+   "en": ["Butter the bread", "Cut each slice of bread in half, which gives 12 pieces. Spread them with the butter right up to the edges, about 1 teaspoon on each."],
+   "pl": ["Posmaruj chleb", "Przekrój kromki na pół, żeby wyszło 12 kawałków. Posmaruj je masłem po same brzegi, po mniej więcej 1 łyżeczce na każdy."]},
+  {"timer": null,
+   "en": ["Put them together", "Lay 2 slices of egg on each piece of bread and 2 sprat fillets across the egg, silver side up. Tuck in a slice or two of radish."],
+   "pl": ["Ułóż dodatki", "Na każdym kawałku chleba połóż 2 plasterki jajka, a na nich 2 filety, srebrną stroną do góry. Obok wsuń plasterek lub dwa rzodkiewki."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Scatter over the spring onions and dill and add a little black pepper. No salt is needed, the fish has enough. Serve cold, 2 pieces per person."],
+   "pl": ["Posyp i podaj", "Posyp kanapki dymką i koperkiem, oprósz odrobiną pieprzu. Soli nie dodawaj, ryba ma jej dość. Podawaj na zimno, po 2 sztuki na osobę."]}
+ ]
+}

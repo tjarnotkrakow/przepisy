@@ -1,0 +1,77 @@
+{
+ "slug": "irish-seafood-chowder",
+ "category": "Soup",
+ "country": "Ireland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 40, "rest": 0},
+ "serves": 6,
+ "kcal_est": 530,
+ "en": {
+  "title": "Irish Seafood Chowder",
+  "subtitle": "Smoked haddock, salmon and mussels in a creamy potato and leek broth",
+  "cuisine": "Irish",
+  "tags": ["seafood", "fish", "chowder", "winter"],
+  "intro": "Most pubs on Ireland's west coast have their own chowder, usually with some smoked fish in it, and the smoke is what sets it apart from the American versions. Here smoked haddock, salmon and mussels are poached for a few minutes in a broth thickened by nothing more than potatoes and a little cream. With a slice of buttered brown soda bread it makes a full lunch.",
+  "chef_tip": "Smoked haddock is cold-smoked and still raw, so it cooks in the soup. If you can only find hot-smoked cod or haddock, flake it in together with the cream, just to warm through.",
+  "make_ahead": "The potato and leek base keeps for a day in the fridge. Reheat it gently and add the fish, mussels and cream just before serving.",
+  "pairing": "A dry white such as Muscadet or Grüner Veltliner, or a glass of Irish stout.",
+  "inspired_by": "Irish coastal pubs"
+ },
+ "pl": {
+  "title": "Irlandzki chowder z owocami morza",
+  "subtitle": "Gęsta zupa z wędzonym łupaczem, łososiem, mulami i ziemniakami",
+  "cuisine": "irlandzka",
+  "tags": ["owoce morza", "ryby", "gęsta zupa", "zima"],
+  "intro": "Na zachodnim wybrzeżu Irlandii niemal każdy pub gotuje chowder po swojemu. Zwykle trafia do niego wędzona ryba i to ona odróżnia go od amerykańskich wersji. Tutaj łupacz, łosoś i mule dochodzą przez kilka minut w wywarze, który zagęszczają tylko ziemniaki i odrobina śmietanki. Z kromką ciemnego chleba sodowego z masłem wystarczy za cały obiad.",
+  "chef_tip": "Potrzebny jest łupacz wędzony na zimno, czyli w środku surowy – ugotuje się w zupie. Jeśli znajdziesz tylko łupacza albo dorsza wędzonego na gorąco, podziel go na kawałki i dodaj razem ze śmietanką, żeby się jedynie zagrzał.",
+  "make_ahead": "Wywar z warzywami i ziemniakami możesz ugotować dzień wcześniej i trzymać w lodówce. Ryby, mule i śmietankę dodaj dopiero po podgrzaniu, tuż przed podaniem.",
+  "pairing": "Wytrawne białe wino, np. muscadet albo grüner veltliner, lub szklanka irlandzkiego stoutu.",
+  "inspired_by": "puby na zachodnim wybrzeżu Irlandii"
+ },
+ "ingredients": [
+  {"en": "For the chowder", "pl": "Zupa", "items": [
+   [30, "g", "butter", "", "masło", ""],
+   [1, "", "onion", "finely diced", "cebula", "drobno posiekana"],
+   [2, "", "carrots", "cut into small dice", "marchewki", "pokrojone w drobną kostkę"],
+   [2, "", "celery sticks", "diced", "łodygi selera naciowego", "pokrojone w kostkę"],
+   [1, "", "leek", "halved lengthwise, washed and sliced", "por", "przekrojony wzdłuż, umyty i pokrojony w półplasterki"],
+   [400, "g", "floury potatoes", "peeled, cut into 1 cm cubes", "ziemniaki mączyste", "obrane, pokrojone w kostkę o boku 1 cm"],
+   [750, "ml", "fish stock", "", "bulion rybny", ""],
+   [500, "g", "mussels", "scrubbed and debearded", "mule (omułki)", "wyszorowane, bez włókien wystających z muszli"],
+   [100, "ml", "dry white wine", "or water", "białe wino wytrawne", "albo woda"],
+   [250, "g", "smoked haddock fillet", "skinless, in large chunks", "filet z wędzonego łupacza", "bez skóry, w dużych kawałkach"],
+   [250, "g", "fresh salmon fillet", "skinless, in large chunks", "świeży filet z łososia", "bez skóry, w dużych kawałkach"],
+   [200, "ml", "single cream", "", "śmietanka 18%", ""],
+   [2, "tbsp", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "", "brown soda bread", "small loaf, about 400 g, sliced and toasted", "ciemny chleb sodowy", "mały bochenek, około 400 g, pokrojony i opieczony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Sweat the vegetables", "Melt the butter in a large, heavy-based pot over a low to medium heat. Add the onion, carrots, celery and leek with a pinch of salt and cook gently for 8–10 minutes, stirring now and then, until soft but not coloured."],
+   "pl": ["Podduś warzywa na maśle", "W dużym garnku z grubym dnem rozpuść masło na niewielkim ogniu. Dodaj cebulę, marchewki, seler naciowy, pora i szczyptę soli. Duś 8–10 minut, od czasu do czasu mieszając, aż warzywa zmiękną. Nie powinny się zrumienić."]},
+  {"timer": 15,
+   "en": ["Add the potatoes and stock", "Stir in the potatoes, pour in the fish stock and bring to a simmer. Cook for 12–15 minutes, until the cubes are tender but still hold their shape. Crush a few against the side of the pot to thicken the broth."],
+   "pl": ["Dodaj ziemniaki i bulion", "Wrzuć ziemniaki, wlej bulion rybny i zagotuj. Gotuj na małym ogniu 12–15 minut, aż ziemniaki będą miękkie, ale jeszcze się nie rozpadną. Kilka kostek rozgnieć łyżką o ściankę garnka, żeby zupa zgęstniała."]},
+  {"timer": 5,
+   "en": ["Steam the mussels", "Meanwhile, throw away any mussels with broken shells and any that stay open when tapped. Put the rest in a wide pan with the wine, cover and steam over a high heat for 4–5 minutes, shaking the pan once or twice, until they open. Discard any that stay closed."],
+   "pl": ["Ugotuj mule", "W tym czasie przejrzyj mule: wyrzuć te z pękniętą muszlą i te, które nie zamykają się po stuknięciu. Pozostałe włóż do szerokiego garnka, wlej wino, przykryj i gotuj na dużym ogniu 4–5 minut, raz czy dwa potrząsając garnkiem, aż się otworzą. Te, które się nie otworzyły, też wyrzuć."]},
+  {"timer": null,
+   "en": ["Strain the mussel liquor", "Lift out the mussels and pour their liquor through a fine sieve into the soup, leaving any grit behind in the pan. Pull most of the mussels from their shells and keep a few whole to go on top."],
+   "pl": ["Przecedź wywar z muli", "Wyjmij mule, a płyn spod nich przelej przez gęste sitko do zupy. Piasek, który osiadł na dnie, zostaw w garnku. Większość muli wyjmij z muszli, kilka zostaw w całości do dekoracji."]},
+  {"timer": 4,
+   "en": ["Poach the haddock", "Turn the heat down to low, add the smoked haddock and cook for 4 minutes without boiling, until the fish just starts to turn opaque. Stir as little as possible so the pieces stay whole."],
+   "pl": ["Włóż łupacza", "Zmniejsz ogień do minimum, włóż wędzonego łupacza i trzymaj w gorącej zupie 4 minuty, aż ryba zacznie bieleć. Zupa nie powinna wrzeć. Mieszaj jak najmniej, żeby kawałki się nie rozpadły."]},
+  {"timer": 4,
+   "en": ["Add the salmon and cream", "Add the salmon and the cream and heat for another 3–4 minutes, until the salmon flakes easily. Do not let the soup boil. Taste before you add salt, as the haddock and the mussel liquor are already salty, then grind in plenty of black pepper."],
+   "pl": ["Dodaj łososia i śmietankę", "Dodaj łososia, wlej śmietankę i podgrzewaj jeszcze 3–4 minuty, aż łosoś będzie łatwo dzielił się na płatki. Dalej pilnuj, żeby zupa się nie zagotowała. Zanim posolisz, spróbuj, bo łupacz i wywar z muli są słone. Na koniec dodaj sporo pieprzu."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Return the shelled mussels to the pot and stir in half of the parsley. Ladle into deep bowls, top with the mussels in their shells and the remaining parsley, and serve at once with toasted soda bread."],
+   "pl": ["Dokończ i podaj", "Włóż do zupy mule wyjęte z muszli i wmieszaj połowę natki pietruszki. Rozlej do głębokich misek, na wierzchu ułóż mule w muszlach i posyp resztą natki. Podaj od razu z opieczonym chlebem sodowym."]}
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "slug": "dark-chocolate-fondant",
+ "category": "Dessert",
+ "country": "France",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 25, "rest": 15},
+ "serves": 4,
+ "kcal_est": 700,
+ "en": {
+  "title": "Dark Chocolate Fondant",
+  "subtitle": "Small warm chocolate cakes with molten centres, salted caramel and crème fraîche",
+  "cuisine": "French",
+  "tags": ["chocolate", "caramel", "for guests", "oven"],
+  "intro": "A fondant is really a chocolate cake taken out of the oven too early, on purpose. The outside sets into a thin crust while the middle stays runny; a minute or two too long and you have an ordinary chocolate cake. Salted caramel and cold, slightly sour crème fraîche keep it from being too sweet.",
+  "chef_tip": "Every oven is different, so do a trial run a few days before you cook for guests and note the exact time. The fondant is ready when the edge feels firm and the middle gives under a fingertip.",
+  "make_ahead": "The filled ramekins keep for 24 hours in the fridge, covered; bake them straight from cold and add 1–2 minutes. The caramel keeps for 2 weeks in the fridge; warm it gently before serving.",
+  "pairing": "A small glass of tawny port, or an espresso.",
+  "inspired_by": "French patisserie and bistro cooking"
+ },
+ "pl": {
+  "title": "Fondant czekoladowy",
+  "subtitle": "Ciepłe babeczki czekoladowe z płynnym środkiem, słonym karmelem i crème fraîche",
+  "cuisine": "francuska",
+  "tags": ["czekolada", "karmel", "dla gości", "z piekarnika"],
+  "intro": "Fondant to w gruncie rzeczy ciasto czekoladowe celowo wyjęte z piekarnika za wcześnie. Z zewnątrz ma cienką skórkę, a środek wypływa na talerz. Wystarczy minuta lub dwie za długo i wychodzi zwykła babeczka. Dzięki słonemu karmelowi i zimnej, lekko kwaśnej crème fraîche deser nie jest za słodki.",
+  "chef_tip": "Każdy piekarnik grzeje trochę inaczej, więc kilka dni przed kolacją dla gości zrób próbę i zapisz dokładny czas. Fondant jest gotowy, gdy brzeg jest sprężysty, a środek ugina się pod palcem.",
+  "make_ahead": "Napełnione kokilki mogą stać pod przykryciem w lodówce 24 godziny. Piecz je wtedy prosto z zimna, o 1–2 minuty dłużej. Karmel wytrzyma w lodówce 2 tygodnie, przed podaniem lekko go podgrzej.",
+  "pairing": "Kieliszek porto tawny albo espresso.",
+  "inspired_by": "francuskie cukiernie i bistra"
+ },
+ "ingredients": [
+  {"en": "For the salted caramel", "pl": "Słony karmel", "items": [
+   [70, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [60, "ml", "double cream", "warm", "śmietanka 36%", "ciepła"],
+   [15, "g", "unsalted butter", "", "masło", ""],
+   [0.5, "tsp", "flaky sea salt", "plus a little to finish", "płatki soli morskiej", "i trochę do posypania"]
+  ]},
+  {"en": "For the fondants", "pl": "Fondanty", "items": [
+   [120, "g", "dark chocolate", "70%, chopped", "gorzka czekolada", "70%, posiekana"],
+   [90, "g", "unsalted butter", "cubed", "masło", "pokrojone w kostkę"],
+   [1, "tbsp", "cocoa powder", "for the ramekins", "kakao", "do obsypania kokilek"],
+   [3, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [70, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [40, "g", "plain flour", "", "mąka pszenna typ 450", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [100, "g", "crème fraîche", "cold; or thick soured cream", "crème fraîche", "zimna; może być gęsta śmietana 18%"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Make the salted caramel", "Melt the 70 g sugar for the caramel in a heavy-based pan over medium heat, swirling the pan instead of stirring, until deep amber. Take it off the heat and carefully pour in the warm cream; it will spit. Stir in the butter and ½ tsp flaky salt, return to the heat for 1 minute until smooth, then leave to cool."],
+   "pl": ["Zrób słony karmel", "W garnku z grubym dnem rozpuść na średnim ogniu 70 g cukru na karmel. Nie mieszaj, tylko poruszaj garnkiem, aż karmel będzie ciemnobursztynowy. Zdejmij z ognia i ostrożnie wlej ciepłą śmietankę, bo masa będzie pryskać. Dodaj masło i ½ łyżeczki płatków soli, podgrzewaj 1 minutę, aż sos będzie gładki, i odstaw do przestudzenia."]},
+  {"timer": null,
+   "en": ["Prepare the ramekins", "Soften 10 g of the butter for the fondants and use it to grease four ramekins of 150–180 ml, brushing upwards from the base. Dust them with cocoa and tap out the excess."],
+   "pl": ["Przygotuj kokilki", "Z masła na fondanty odłóż 10 g i poczekaj, aż zmięknie. Wysmaruj nim cztery kokilki o pojemności 150–180 ml, prowadząc pędzelek od dna ku górze. Obsyp je kakao i wytrząśnij nadmiar."]},
+  {"timer": null,
+   "en": ["Melt the chocolate", "Melt the chocolate with the remaining 80 g butter in a bowl set over barely simmering water, stirring until smooth. Take off the heat and leave until just warm."],
+   "pl": ["Rozpuść czekoladę", "Czekoladę i pozostałe 80 g masła rozpuść w misce ustawionej nad garnkiem z ledwo pyrkającą wodą. Mieszaj, aż masa będzie gładka, a potem zdejmij ją z ognia i lekko przestudź."]},
+  {"timer": null,
+   "en": ["Mix the batter", "Beat the eggs, sugar and fine salt with an electric whisk for 3 minutes, until pale and thick. Fold in the chocolate, then sift in the flour and fold just until no streaks remain. Divide between the ramekins."],
+   "pl": ["Wymieszaj masę", "Jajka z cukrem i drobną solą ubijaj mikserem 3 minuty, aż masa zjaśnieje i zgęstnieje. Delikatnie wmieszaj czekoladę. Przesiej mąkę do miski i mieszaj szpatułką tylko do połączenia składników. Rozłóż masę do kokilek."]},
+  {"timer": 15,
+   "en": ["Chill", "Chill the ramekins for 15 minutes, so the middle stays runny while the outside bakes. Meanwhile, heat the oven to 200°C fan with a baking tray inside."],
+   "pl": ["Schłodź", "Wstaw kokilki do lodówki na 15 minut, dzięki temu środek zostanie płynny. W tym czasie nagrzej piekarnik do 200°C z termoobiegiem, razem z blachą w środku."]},
+  {"timer": 11,
+   "en": ["Bake", "Put the ramekins on the hot tray and bake for 10–12 minutes. The edges should be firm and the top set, with a soft patch about 3 cm across in the middle. If your oven runs hot, check after 9 minutes."],
+   "pl": ["Upiecz", "Ustaw kokilki na gorącej blasze i piecz 10–12 minut. Brzegi mają być sprężyste, wierzch ścięty, a na środku powinno zostać miękkie miejsce o średnicy około 3 cm. Jeśli twój piekarnik mocno grzeje, zajrzyj po 9 minutach."]},
+  {"timer": 2,
+   "en": ["Turn out and serve", "Leave to stand for 2 minutes. Run a thin knife around the edge of each ramekin, cover with a plate and turn over. Serve at once with the salted caramel, a pinch of flaky salt and a spoonful of crème fraîche."],
+   "pl": ["Wyłóż i podaj", "Odczekaj 2 minuty. Przejedź cienkim nożem wzdłuż ścianek, przykryj każdą kokilkę talerzykiem i odwróć. Podawaj od razu, z karmelem, szczyptą płatków soli i łyżką crème fraîche."]}
+ ]
+}

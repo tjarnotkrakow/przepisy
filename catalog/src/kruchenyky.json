@@ -1,0 +1,71 @@
+{
+ "slug": "kruchenyky",
+ "category": "Main",
+ "country": "Ukraine",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 120, "rest": 0},
+ "serves": 4,
+ "kcal_est": 510,
+ "en": {
+  "title": "Kruchenyky",
+  "subtitle": "Beef rolls stuffed with mushrooms, onion and carrot in soured cream sauce",
+  "cuisine": "Ukrainian",
+  "tags": ["beef", "mushrooms", "rolls", "family dinner"],
+  "intro": "The name comes from the Ukrainian word for twisting or rolling. Slices of beef are beaten thin, wrapped around fried mushrooms with onion and carrot, and braised until they can be cut with a fork. Unlike German rouladen there is no mustard or gherkin inside, and the sauce is pale and slightly sour from the cream.",
+  "chef_tip": "Buy the beef in one piece and slice it across the grain; half an hour in the freezer makes it easier to cut evenly. The mushrooms have to be fried until dry, or the filling will steam the meat from inside and slip out.",
+  "make_ahead": "The rolls taste even better the next day. Braise them without the soured cream, keep them in their sauce for up to 2 days and add the cream when you reheat them.",
+  "pairing": "Mashed potatoes or buckwheat, a beetroot salad and a glass of light red wine or bread kvass.",
+  "inspired_by": "Ukrainian Sunday home cooking"
+ },
+ "pl": {
+  "title": "Kruczenyki",
+  "subtitle": "Zawijane zraziki wołowe z pieczarkami, cebulą i marchewką w sosie śmietanowym",
+  "cuisine": "ukraińska",
+  "tags": ["wołowina", "grzyby", "zawijane", "rodzinny obiad"],
+  "intro": "Kruczenyki to bliscy krewni naszych zrazów zawijanych, a nazwa wzięła się od kręcenia, czyli zwijania mięsa. W środku nie ma jednak ogórka ani musztardy, tylko podsmażone pieczarki z cebulą i marchewką, a sos jest jasny, na śmietanie. Po półtorej godziny duszenia rolady dają się kroić widelcem.",
+  "chef_tip": "Kup zrazówkę w jednym kawałku i krój w poprzek włókien. Pół godziny w zamrażarce wystarczy, żeby plastry wychodziły równe. Pieczarki smaż, aż będą suche, bo mokry farsz wypłynie z rolady.",
+  "make_ahead": "Na drugi dzień są jeszcze lepsze. Uduś je bez śmietany, przechowaj w sosie do 2 dni i zabiel dopiero przy odgrzewaniu.",
+  "pairing": "Ziemniaki purée albo kasza gryczana i buraczki. Do picia lekkie czerwone wino lub kwas chlebowy.",
+  "inspired_by": "ukraiński niedzielny obiad"
+ },
+ "ingredients": [
+  {"en": "For the rolls", "pl": "Rolady", "items": [
+   [640, "g", "beef topside", "in 8 slices of about 80 g", "zrazowa wołowa", "w 8 plastrach po ok. 80 g"],
+   [250, "g", "button mushrooms", "finely chopped", "pieczarki", "drobno posiekane"],
+   [2, "", "onions", "about 250 g in total, finely chopped", "cebule", "razem ok. 250 g, drobno posiekane"],
+   [1, "", "carrot", "about 100 g, coarsely grated", "marchewka", "ok. 100 g, starta na grubych oczkach"],
+   [2, "tbsp", "breadcrumbs", "", "bułka tarta", ""],
+   [2, "tbsp", "plain flour", "for dusting", "mąka pszenna", "do obtoczenia"],
+   [4, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [400, "ml", "beef stock", "hot", "bulion wołowy", "gorący"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [150, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [1, "tbsp", "fresh dill", "chopped", "koperek", "posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Fry the filling", "Heat 2 tablespoons of sunflower oil in a frying pan and soften the onions for 5 minutes. Take out half of them for the sauce. Add the mushrooms and carrot to the pan and fry for about 10 minutes over high heat, until all the moisture has gone. Stir in the breadcrumbs, 1/2 teaspoon of salt and half the pepper, and leave to cool."],
+   "pl": ["Usmaż farsz", "Rozgrzej na patelni 2 łyżki oleju i zeszklij cebulę, zajmie to 5 minut. Połowę odłóż do sosu. Do reszty wrzuć pieczarki i marchewkę, smaż około 10 minut na dużym ogniu, aż cała woda odparuje. Wmieszaj bułkę tartą, 1/2 łyżeczki soli i połowę pieprzu. Wystudź."]},
+  {"timer": null,
+   "en": ["Pound the meat", "Lay the beef slices between two sheets of cling film and beat them out to about 4 mm thick. Season with the remaining teaspoon of salt and the rest of the pepper."],
+   "pl": ["Rozbij mięso", "Ułóż plastry wołowiny między dwoma kawałkami folii spożywczej i rozbij tłuczkiem na grubość około 4 mm. Oprósz pozostałą łyżeczką soli i resztą pieprzu."]},
+  {"timer": null,
+   "en": ["Stuff and roll", "Divide the filling between the slices, leaving a border of about 1 cm. Fold in the long sides, roll up tightly and fasten with cocktail sticks or kitchen string. Dust the rolls lightly with the flour."],
+   "pl": ["Nałóż farsz i zwiń", "Rozłóż farsz na plastrach, zostawiając około 1 cm wolnego brzegu. Załóż boki do środka, zwiń ciasno i zepnij wykałaczkami albo obwiąż nitką. Oprósz rolady mąką."]},
+  {"timer": 8,
+   "en": ["Sear the rolls", "Heat the other 2 tablespoons of oil in a wide, heavy pan. Brown the rolls on all sides over medium-high heat, about 8 minutes, starting with the seam underneath so that it seals."],
+   "pl": ["Obsmaż rolady", "W szerokim garnku z grubym dnem rozgrzej pozostałe 2 łyżki oleju. Obsmaż rolady ze wszystkich stron na średnio dużym ogniu, około 8 minut. Najpierw połóż je złączeniem do dołu, żeby się nie rozwinęły."]},
+  {"timer": 90,
+   "en": ["Braise until tender", "Add the reserved onion, the bay leaves and the hot stock, scraping up the brown bits from the bottom. Cover and braise over very low heat for 90 minutes, turning the rolls once, until a fork goes in without effort."],
+   "pl": ["Duś do miękkości", "Dodaj odłożoną cebulę, liście laurowe i gorący bulion i zeskrob z dna to, co się przyrumieniło. Przykryj i duś 90 minut na bardzo małym ogniu. W połowie obróć rolady. Są gotowe, gdy widelec wchodzi bez oporu."]},
+  {"timer": 5,
+   "en": ["Finish with cream", "Lift out the rolls and remove the sticks or string. Stir a few spoonfuls of hot sauce into the soured cream, then pour it back into the pan. Return the rolls and warm through for 5 minutes without boiling, or the cream will split. Discard the bay leaves, sprinkle with dill and serve 2 rolls each."],
+   "pl": ["Zabiel sos", "Wyjmij rolady i usuń wykałaczki albo nitkę. Zahartuj śmietanę kilkoma łyżkami gorącego sosu i wlej do garnka. Włóż rolady z powrotem i podgrzewaj 5 minut, ale nie gotuj, bo śmietana się zwarzy. Wyrzuć liście laurowe, posyp koperkiem i podawaj po 2 na osobę."]}
+ ]
+}

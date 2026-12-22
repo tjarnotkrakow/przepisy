@@ -1,0 +1,69 @@
+{
+ "slug": "pikliz",
+ "category": "Starter",
+ "country": "Haiti",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 0, "rest": 1440},
+ "serves": 10,
+ "kcal_est": 35,
+ "en": {
+  "title": "Pikliz",
+  "subtitle": "Crunchy Haitian pickle of cabbage, carrot and Scotch bonnet in vinegar and lime",
+  "cuisine": "Haitian",
+  "tags": ["pickled", "spicy", "vegan", "no-cook"],
+  "intro": "A jar of pikliz stands in almost every Haitian fridge and comes out with anything fried: pork griot, plantain, fish, patties. Nothing is cooked and nothing ferments. Finely shredded vegetables sit in cold vinegar with a frightening amount of Scotch bonnet, and after a day the crunch is still there while the heat has spread through the whole jar.",
+  "chef_tip": "Slice everything as thinly as you can, on a mandoline if you own one. Four chillies are the Haitian standard; start with 1 or 2, deseeded, if you are not used to them. When the jar is empty, use the vinegar in marinades.",
+  "make_ahead": "It needs a day in the fridge and is at its best after 3–5 days. With clean spoons and vegetables covered by vinegar it keeps for 4 weeks.",
+  "pairing": "Griot, fried plantain, grilled sausages or a cheese toastie, and something cold to drink.",
+  "inspired_by": "Haitian home cooking"
+ },
+ "pl": {
+  "title": "Pikliz",
+  "subtitle": "Chrupiąca i bardzo ostra kapusta z marchewką i papryczką scotch bonnet w occie",
+  "cuisine": "haitańska",
+  "tags": ["marynowane", "ostre", "wegańskie", "bez gotowania"],
+  "intro": "Haitańczycy mają w lodówce słoik pikliz tak jak my ogórki konserwowe. Cienko poszatkowaną kapustę z marchewką zalewa się zimnym octem i dorzuca tyle papryczek scotch bonnet, że oczy łzawią. Nic się tu nie gotuje ani nie kisi, więc warzywa zostają chrupiące. Podaje się je do wszystkiego, co smażone, a najczęściej do wieprzowego griot.",
+  "chef_tip": "Krój jak najcieniej, najlepiej na szatkownicy. Cztery papryczki to haitańska norma, a na pierwszy raz wystarczą 1–2 bez pestek. Octu ze słoika nie wylewaj, przyda się do marynowania mięsa.",
+  "make_ahead": "Potrzebuje doby w lodówce, a najlepszy jest po 3–5 dniach. Wytrzyma 4 tygodnie, jeśli warzywa są przykryte zalewą, a ty nabierasz je czystą łyżką.",
+  "pairing": "Do griot, smażonych plantanów, kiełbasy z grilla, a nawet do tostów z serem. I koniecznie coś zimnego do picia.",
+  "inspired_by": "haitańska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the vegetables", "pl": "Warzywa", "items": [
+   [400, "g", "white cabbage", "cored, very finely shredded", "biała kapusta", "bez głąba, bardzo cienko poszatkowana"],
+   [2, "", "carrots", "about 80 g each, coarsely grated", "marchewki", "po ok. 80 g, starte na grubych oczkach"],
+   [1, "", "red pepper", "about 150 g, cut into thin strips", "czerwona papryka", "ok. 150 g, pokrojona w cienkie paski"],
+   [3, "", "shallots", "about 30 g each, thinly sliced", "szalotki", "po ok. 30 g, w cienkich plasterkach"],
+   [4, "", "Scotch bonnet chillies", "or habanero, thinly sliced", "papryczki scotch bonnet", "albo habanero, w cienkich plasterkach"]
+  ]},
+  {"en": "For the brine", "pl": "Zalewa", "items": [
+   [200, "ml", "white vinegar", "10% strength; with 5% vinegar use 400 ml and no water", "ocet spirytusowy", "10%; octu 5% daj 400 ml, już bez wody"],
+   [200, "ml", "cold water", "", "zimna woda", ""],
+   [4, "tbsp", "lime juice", "from about 2 limes", "sok z limonki", "z ok. 2 limonek"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [5, "", "cloves", "whole", "goździków", "w całości"],
+   [10, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Slice the chillies", "Put on gloves, cut off the stalks and slice the Scotch bonnets very thinly. Leave the seeds in for the full heat. Wash the knife and board straight away and keep your hands off your face."],
+   "pl": ["Pokrój papryczki", "Załóż rękawiczki, odetnij ogonki i pokrój papryczki w jak najcieńsze plasterki. Jeśli ma być naprawdę ostro, zostaw pestki. Od razu umyj nóż i deskę, a rękami nie dotykaj twarzy."]},
+  {"timer": null,
+   "en": ["Toss the vegetables", "Put the cabbage, carrots, red pepper, shallots and chillies in a large bowl. Mix with tongs or gloved hands until the colours are evenly spread. Do not squeeze the cabbage: it should stay crisp."],
+   "pl": ["Wymieszaj warzywa", "Włóż do dużej miski kapustę, marchewkę, paprykę, szalotki i papryczki. Wymieszaj szczypcami albo dłońmi w rękawiczkach. Kapusty nie ugniataj, bo ma zostać chrupiąca."]},
+  {"timer": null,
+   "en": ["Mix the brine", "Stir the vinegar, water, lime juice and salt in a jug for about a minute, until the salt has dissolved. There is no need to heat it."],
+   "pl": ["Przygotuj zalewę", "Wlej do dzbanka ocet, wodę i sok z limonki, wsyp sól i mieszaj około minuty, aż się rozpuści. Zalewy nie trzeba podgrzewać."]},
+  {"timer": null,
+   "en": ["Fill the jar", "Pack the vegetables into a clean, scalded 1.5-litre jar, scattering in the cloves and peppercorns as you go. Press down lightly and pour in the brine until everything is covered."],
+   "pl": ["Napełnij słoik", "Układaj warzywa w wyparzonym słoiku o pojemności 1,5 litra, a między warstwy wrzucaj goździki i ziarna pieprzu. Lekko dociśnij i wlej zalewę, tak żeby wszystko przykryła."]},
+  {"timer": 1440,
+   "en": ["Leave for a day", "Close the jar and put it in the fridge for 24 hours. Turn it upside down once or twice so that the chilli spreads through the cabbage."],
+   "pl": ["Odstaw na dobę", "Zakręć słoik i wstaw na 24 godziny do lodówki. W tym czasie raz czy dwa odwróć go do góry dnem, żeby ostrość rozeszła się po całej kapuście."]},
+  {"timer": null,
+   "en": ["Serve in small heaps", "Lift the pickle out of the brine with a fork and let it drip. Serve cold, 2–3 tablespoons per person, and return the jar to the fridge at once."],
+   "pl": ["Nakładaj po trochu", "Wyjmuj pikliz widelcem i daj mu ocieknąć. Podawaj na zimno, po 2–3 łyżki na osobę, a słoik od razu schowaj z powrotem do lodówki."]}
+ ]
+}

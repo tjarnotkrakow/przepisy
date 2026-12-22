@@ -1,0 +1,82 @@
+{
+ "slug": "bisque-de-crevettes",
+ "category": "Soup",
+ "country": "France",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 65, "rest": 0},
+ "serves": 4,
+ "kcal_est": 390,
+ "en": {
+  "title": "Bisque de Crevettes",
+  "subtitle": "Creamy prawn soup made from the roasted shells, with cognac and tarragon",
+  "cuisine": "French",
+  "tags": ["seafood", "creamy soup", "for guests", "festive"],
+  "intro": "A bisque gets its colour and flavour from the parts most people throw away. The prawn heads and shells are roasted in butter until they smell nutty, simmered with wine and vegetables, then blended and pushed through a sieve. A spoonful of rice thickens the soup in place of flour, as in the older recipes.",
+  "chef_tip": "Buy prawns with their heads on; frozen ones, thawed overnight in the fridge, are fine. The heads hold most of the flavour, and headless prawns make a much weaker soup. Press hard on the sieve, because the last spoonfuls are the best.",
+  "make_ahead": "The sieved soup without cream keeps for 2 days in the fridge or 2 months in the freezer. Add the cream when reheating, and fry the prawns at the last minute.",
+  "pairing": "A white Burgundy with a little oak, or a dry sherry.",
+  "inspired_by": "classic French restaurant cooking"
+ },
+ "pl": {
+  "title": "Bisque z krewetek",
+  "subtitle": "Kremowa zupa na prażonych pancerzach, z koniakiem i estragonem",
+  "cuisine": "francuska",
+  "tags": ["owoce morza", "zupa krem", "dla gości", "na święta"],
+  "intro": "Cały smak tej zupy siedzi w tym, co zwykle ląduje w koszu. Głowy i pancerze krewetek praży się na maśle, aż zapachną orzechami, gotuje z winem i warzywami, a potem miksuje i przeciera przez sito. Zagęszcza ją garstka ryżu, tak jak w dawnych przepisach, a nie zasmażka.",
+  "chef_tip": "Kup krewetki z głowami. Mogą być mrożone, wystarczy rozmrozić je przez noc w lodówce. To w głowach jest najwięcej smaku i bez nich zupa wyjdzie dużo słabsza. Przecierając, mocno dociskaj chochlą, bo to, co spłynie na końcu, jest najlepsze.",
+  "make_ahead": "Przetarta zupa bez śmietanki postoi 2 dni w lodówce albo 2 miesiące w zamrażarce. Śmietankę wlej przy odgrzewaniu, a krewetki usmaż tuż przed podaniem.",
+  "pairing": "Biały burgund, może być lekko beczkowy, albo wytrawne sherry.",
+  "inspired_by": "klasyczna kuchnia francuskich restauracji"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [700, "g", "raw shell-on prawns", "with heads, thawed if frozen", "surowe krewetki w pancerzach", "z głowami; mrożone wcześniej rozmroź"],
+   [1, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [3, "", "shallots", "about 100 g in total, chopped", "szalotki", "razem ok. 100 g, posiekane"],
+   [1, "", "carrot", "about 100 g, finely diced", "marchewka", "ok. 100 g, w drobnej kostce"],
+   [1, "", "celery stick", "finely diced", "łodyga selera naciowego", "w drobnej kostce"],
+   [2, "", "garlic cloves", "crushed", "ząbki czosnku", "zgniecione"],
+   [30, "g", "tomato purée", "about 2 tbsp", "koncentrat pomidorowy", "ok. 2 łyżki"],
+   [50, "ml", "Cognac", "or other brandy", "koniak", "albo brandy"],
+   [150, "ml", "dry white wine", "", "białe wino wytrawne", ""],
+   [1300, "ml", "fish stock", "or a light vegetable stock", "bulion rybny", "albo lekki warzywny"],
+   [45, "g", "pudding rice", "", "ryż okrągłoziarnisty", ""],
+   [1, "", "bay leaf", "", "liść laurowy", ""]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [100, "ml", "double cream", "", "śmietanka 36%", ""],
+   [1, "pinch", "cayenne pepper", "", "pieprz cayenne", ""],
+   [2, "tsp", "lemon juice", "", "sok z cytryny", ""],
+   [5, "g", "tarragon", "leaves only, chopped", "świeży estragon", "same listki, posiekane"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Peel the prawns", "Twist off the prawn heads and pull away the shells and tails, keeping them all. Slit the backs, remove the dark vein and put the meat in the fridge until the end."],
+   "pl": ["Obierz krewetki", "Oderwij krewetkom głowy, zdejmij pancerze i ogonki. Niczego nie wyrzucaj. Natnij grzbiety, usuń ciemną żyłkę, a mięso schowaj do lodówki – przyda się na końcu."]},
+  {"timer": 10,
+   "en": ["Roast the shells", "Heat the olive oil and 15 g of the butter in a wide, heavy pot over a medium-high heat. Add the heads and shells and roast for 8–10 minutes, stirring and crushing them with a wooden spoon, until deep orange and dry, with a nutty smell. Do not let them burn."],
+   "pl": ["Upraż pancerze", "W szerokim garnku z grubym dnem rozgrzej na średnio dużym ogniu oliwę i 15 g masła. Wrzuć głowy i pancerze i praż 8–10 minut. Mieszaj i rozgniataj je drewnianą łyżką, aż będą suche, ciemnopomarańczowe i zaczną pachnieć orzechami. Pilnuj, żeby się nie przypaliły."]},
+  {"timer": 8,
+   "en": ["Add the vegetables", "Turn the heat down to medium. Add the shallots, carrot, celery and garlic and cook for 6 minutes, until soft. Stir in the tomato purée and fry it for 2 minutes, until it darkens."],
+   "pl": ["Dorzuć warzywa", "Zmniejsz ogień do średniego. Dodaj szalotki, marchewkę, seler naciowy i czosnek i smaż 6 minut, aż zmiękną. Wmieszaj koncentrat i smaż jeszcze 2 minuty, aż ściemnieje."]},
+  {"timer": 5,
+   "en": ["Pour in the alcohol", "Take the pot off the heat, add the cognac, then put it back and let it bubble almost dry, scraping the base. Keep your face away, as the fumes can catch fire. Pour in the wine and boil for about 4 minutes, until reduced by half."],
+   "pl": ["Wlej koniak i wino", "Zdejmij garnek z ognia, wlej koniak, postaw z powrotem i odparuj prawie do sucha, zeskrobując osad z dna. Nie pochylaj się nad garnkiem, bo opary alkoholu mogą się zapalić. Dolej wino i gotuj ok. 4 minut, aż zostanie połowa."]},
+  {"timer": 30,
+   "en": ["Simmer with the rice", "Add the stock, rice and bay leaf. Bring to the boil, skim, then simmer gently for 30 minutes with the lid ajar. The rice should be soft enough to crush between your fingers."],
+   "pl": ["Gotuj z ryżem", "Wlej bulion, wsyp ryż, dodaj liść laurowy. Zagotuj, zbierz pianę i gotuj 30 minut na małym ogniu, pod uchyloną pokrywką. Ryż ma być tak miękki, żeby dał się rozgnieść w palcach."]},
+  {"timer": null,
+   "en": ["Blend and sieve", "Remove the bay leaf. Blend the soup in batches with the shells, in a strong blender filled only halfway, with the lid held down under a cloth. Rub it through a fine sieve into a clean pan, pressing until only a dry paste is left. Look for grit, and sieve a second time if you find any."],
+   "pl": ["Zmiksuj i przetrzyj", "Wyjmij liść laurowy. Miksuj zupę partiami, razem z pancerzami, w mocnym blenderze kielichowym, napełnionym tylko do połowy; pokrywę przytrzymaj przez ściereczkę. Przetrzyj przez gęste sito do czystego garnka, aż na sicie zostanie sucha papka. Jeśli wyczujesz drobinki pancerzy, przetrzyj jeszcze raz."]},
+  {"timer": 5,
+   "en": ["Finish the soup", "Stir in the cream and simmer very gently for 5 minutes. Season with the cayenne, lemon juice and salt. It is ready when it coats the back of a spoon."],
+   "pl": ["Dopraw zupę", "Wlej śmietankę i podgrzewaj 5 minut na bardzo małym ogniu. Dopraw pieprzem cayenne, sokiem z cytryny i solą. Zupa jest gotowa, gdy oblepia łyżkę."]},
+  {"timer": 3,
+   "en": ["Fry the prawns and serve", "Melt the remaining 25 g butter in a frying pan and fry the prawn meat with a little salt for 2–3 minutes, turning once, until pink and opaque. Divide among four warm bowls, pour in the bisque and scatter with tarragon."],
+   "pl": ["Usmaż krewetki i podaj", "Rozpuść na patelni pozostałe 25 g masła. Smaż mięso krewetek z odrobiną soli 2–3 minuty, raz odwracając, aż będzie różowe i nieprzezroczyste. Rozłóż do czterech podgrzanych miseczek, zalej zupą i posyp estragonem."]}
+ ]
+}

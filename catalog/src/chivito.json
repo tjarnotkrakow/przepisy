@@ -1,0 +1,84 @@
+{
+ "slug": "chivito",
+ "category": "Main",
+ "country": "Uruguay",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 55, "rest": 0},
+ "serves": 4,
+ "kcal_est": 1270,
+ "en": {
+  "title": "Chivito al plato",
+  "subtitle": "Thin beef fillet steak with ham, bacon, mozzarella and a fried egg, chips and potato salad",
+  "cuisine": "Uruguayan",
+  "tags": ["beef", "eggs", "potatoes", "fried"],
+  "intro": "Chivito means young goat, but there is none in it: this is a thin, tender beef steak under ham, melted mozzarella, bacon and a fried egg. In Uruguay it is best known as a sandwich. Al plato is the version without the bun, which leaves room for chips, salad and a spoonful of ensalada rusa. Skip lunch if you plan to finish it.",
+  "chef_tip": "Get the garnishes, bacon and chips ready first, because the steaks take 3 minutes and will not wait. Sirloin steak, beaten thin, is a good and cheaper alternative to fillet.",
+  "make_ahead": "The potato salad is better after a few hours in the fridge and keeps for 2 days. The chips can have their first frying 2 hours ahead.",
+  "pairing": "Uruguayan Tannat if you want wine, otherwise a cold lager.",
+  "inspired_by": "Bars and chivito houses in Montevideo"
+ },
+ "pl": {
+  "title": "Chivito al plato",
+  "subtitle": "Cienki stek z polędwicy z szynką, boczkiem, mozzarellą i jajkiem sadzonym, do tego frytki i sałatka",
+  "cuisine": "urugwajska",
+  "tags": ["wołowina", "jajka", "ziemniaki", "smażone"],
+  "intro": "Chivito to po hiszpańsku koźlątko, ale koźliny tu nie ma. Jest za to cienki stek z polędwicy, a na nim szynka, roztopiona mozzarella, boczek i jajko sadzone. Najczęściej wszystko trafia do bułki, a „al plato” oznacza wersję bez niej, na talerzu, za to z frytkami, sałatą i kopczykiem „ensalada rusa”, bliskiej krewnej naszej sałatki jarzynowej. Porcja jest urugwajska, czyli ogromna.",
+  "chef_tip": "Najpierw przygotuj dodatki, boczek i frytki, bo steki smażą się 3 minuty i nie mogą czekać. Zamiast polędwicy możesz wziąć tańszy rostbef, tylko rozbij go cienko.",
+  "make_ahead": "Sałatka ziemniaczana jest lepsza po kilku godzinach w lodówce i wytrzyma 2 dni. Pierwsze smażenie frytek możesz mieć za sobą 2 godziny wcześniej.",
+  "pairing": "Jeśli wino, to urugwajski tannat, a jeśli nie, to zimne jasne piwo.",
+  "inspired_by": "bary i chiviterías w Montevideo"
+ },
+ "ingredients": [
+  {"en": "For the potato salad", "pl": "Sałatka ziemniaczana", "items": [
+   [400, "g", "waxy potatoes", "peeled, in 1 cm cubes", "ziemniaki sałatkowe", "obrane, w kostce 1 cm"],
+   [1, "", "carrot", "in 1 cm cubes", "marchewka", "w kostce 1 cm"],
+   [80, "g", "frozen peas", "", "groszek mrożony", ""],
+   [70, "g", "mayonnaise", "", "majonez", ""],
+   [1, "tsp", "lemon juice", "", "sok z cytryny", ""]
+  ]},
+  {"en": "For the chips", "pl": "Frytki", "items": [
+   [700, "g", "floury potatoes", "peeled, in 1 cm batons", "ziemniaki mączyste", "obrane, w słupkach grubości 1 cm"],
+   [1000, "ml", "sunflower oil", "for deep-frying", "olej słonecznikowy", "do głębokiego smażenia"]
+  ]},
+  {"en": "For the chivito", "pl": "Chivito", "items": [
+   [480, "g", "beef fillet", "in 4 slices of 120 g", "polędwica wołowa", "w 4 plastrach po 120 g"],
+   [120, "g", "smoked bacon", "8 thin slices", "wędzony boczek", "8 cienkich plasterków"],
+   [100, "g", "cooked ham", "4 slices", "szynka gotowana", "4 plastry"],
+   [140, "g", "low-moisture mozzarella", "4 slices", "mozzarella w bloku", "4 plastry"],
+   [4, "", "eggs", "", "jajka", ""],
+   [1, "tbsp", "sunflower oil", "for the eggs and steaks", "olej słonecznikowy", "do jajek i steków"],
+   [2, "tsp", "fine sea salt", "divided", "drobna sól morska", "podzielona na 3 części"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "", "butterhead lettuce", "leaves separated", "sałata masłowa", "rozdzielona na liście"],
+   [300, "g", "tomatoes", "sliced", "pomidory", "w plastrach"],
+   [60, "g", "green olives", "pitted, halved", "zielone oliwki", "bez pestek, przekrojone na pół"],
+   [60, "g", "mayonnaise", "", "majonez", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Make the potato salad", "Put the cubed waxy potatoes and carrot in cold water with 1 tsp of salt, bring to the boil and simmer for 8–10 minutes, until tender but whole. Add the peas for the last 2 minutes. Drain, cool completely, then fold in 70 g of mayonnaise and the lemon juice. Chill."],
+   "pl": ["Zrób sałatkę", "Pokrojone ziemniaki sałatkowe i marchewkę zalej zimną wodą, dodaj 1 łyżeczkę soli, zagotuj i gotuj 8–10 minut, tak żeby warzywa były miękkie, ale całe. Na ostatnie 2 minuty wrzuć groszek. Odcedź, zupełnie wystudź i wymieszaj z 70 g majonezu i sokiem z cytryny. Wstaw do lodówki."]},
+  {"timer": 7,
+   "en": ["Fry the chips once", "Rinse the potato batons until the water runs clear and dry them very thoroughly in a tea towel. Heat the 1000 ml of oil to 140°C in a deep pan no more than half full. Fry the chips in two batches for 6–7 minutes each, until soft but still pale. Drain on a rack."],
+   "pl": ["Usmaż frytki pierwszy raz", "Płucz słupki ziemniaków, aż woda będzie przejrzysta, i bardzo dokładnie osusz je w ściereczce. W głębokim garnku, wypełnionym najwyżej do połowy, rozgrzej 1000 ml oleju do 140°C. Smaż frytki w dwóch partiach, po 6–7 minut, aż zmiękną, ale jeszcze się nie zrumienią. Odsącz na kratce."]},
+  {"timer": null,
+   "en": ["Flatten the steaks", "Lay the beef slices between sheets of baking paper and flatten them with a rolling pin or the smooth side of a mallet to 7–8 mm. Season both sides with ½ tsp of salt in all and some pepper. Arrange the lettuce, tomatoes and olives on four large plates."],
+   "pl": ["Rozbij steki", "Ułóż plastry polędwicy między arkuszami papieru do pieczenia i rozbij je wałkiem albo gładką stroną tłuczka na grubość 7–8 mm. Posól z obu stron, razem ½ łyżeczki soli, i popieprz. Na czterech dużych talerzach rozłóż sałatę, pomidory i oliwki."]},
+  {"timer": 6,
+   "en": ["Crisp the bacon", "Heat the oven to 100°C fan. Put the bacon in a large cold frying pan, set it over medium heat and fry for about 6 minutes, turning once, until crisp. Keep it warm in the oven and leave the fat in the pan."],
+   "pl": ["Podsmaż boczek", "Rozgrzej piekarnik do 100°C z termoobiegiem. Rozłóż boczek na dużej zimnej patelni, postaw ją na średnim ogniu i smaż około 6 minut, raz przewracając, aż będzie chrupiący. Wstaw go do piekarnika, żeby nie wystygł, a tłuszcz zostaw na patelni."]},
+  {"timer": 3,
+   "en": ["Fry the chips again", "Heat the deep oil to 185°C and fry the chips again, in two batches, for 2–3 minutes each, until golden and crisp. Drain, toss with the last ½ tsp of salt and keep warm in the oven with the bacon."],
+   "pl": ["Usmaż frytki drugi raz", "Rozgrzej olej w garnku do 185°C i smaż frytki ponownie, w dwóch partiach po 2–3 minuty, aż będą złote i chrupiące. Odsącz je, wymieszaj z ostatnią ½ łyżeczki soli i wstaw do piekarnika, obok boczku."]},
+  {"timer": 3,
+   "en": ["Cook the steaks", "Heat the bacon pan until very hot, with half the tablespoon of oil. Sear the steaks for 1½ minutes, two at a time if the pan is small, and turn them. Lay a slice of ham and a slice of mozzarella on each, cover and cook for 1–1½ minutes, until the cheese melts. The beef should still be pink."],
+   "pl": ["Usmaż steki", "Na patelnię po boczku wlej połowę łyżki oleju i mocno ją rozgrzej. Smaż steki 1½ minuty (na małej patelni po dwa) i przewróć. Na każdym połóż plaster szynki i plaster mozzarelli, przykryj i smaż jeszcze 1–1½ minuty, aż ser się roztopi. Mięso w środku powinno zostać różowe."]},
+  {"timer": 3,
+   "en": ["Fry the eggs and stack", "As soon as you have turned the steaks, fry the eggs in a second pan in the rest of the oil for about 3 minutes, until the whites are set and the yolks runny. Put a steak on each plate, top with 2 slices of bacon and an egg, and add the chips, a scoop of potato salad and a spoonful of the remaining 60 g of mayonnaise."],
+   "pl": ["Usmaż jajka i złóż danie", "Zaraz po przewróceniu steków wbij jajka na drugą patelnię z resztą oleju i smaż około 3 minut, aż białka się zetną, a żółtka zostaną płynne. Na każdy talerz połóż stek, na nim 2 plasterki boczku i jajko. Obok nałóż frytki, porcję sałatki i po łyżce majonezu (z pozostałych 60 g)."]}
+ ]
+}

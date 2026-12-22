@@ -1,0 +1,73 @@
+{
+ "slug": "tatar-wolowy",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 5, "rest": 15},
+ "serves": 2,
+ "kcal_est": 530,
+ "en": {
+  "title": "Tatar Wołowy",
+  "subtitle": "Hand-chopped raw beef with egg yolk, gherkins, mushrooms and onion",
+  "cuisine": "Polish",
+  "tags": ["beef", "no-cook", "for guests"],
+  "intro": "Polish tartare comes to the table unfinished: a mound of beef with a yolk on top, and small heaps of gherkin, pickled mushroom and onion around it. Everyone mixes in as much of each as they like. Chopping the meat by hand takes ten minutes and gives a far better result than a mincer, which turns it into paste.",
+  "chef_tip": "Buy the beef in one piece on the day you will eat it and tell the butcher it is for tartare. Topside or eye of round is cheaper than fillet and has more flavour, but trim it carefully.",
+  "make_ahead": "Dice the gherkins, mushrooms and onion a few hours ahead and keep them in the fridge. Chop the meat just before serving, and do not keep leftovers.",
+  "pairing": "Ice-cold vodka or a dry lager.",
+  "inspired_by": "Polish restaurants and home parties"
+ },
+ "pl": {
+  "title": "Tatar wołowy",
+  "subtitle": "Siekany nożem, z żółtkiem, ogórkiem kiszonym, grzybkami i cebulą",
+  "cuisine": "polska",
+  "tags": ["wołowina", "bez gotowania", "dla gości"],
+  "intro": "Mięso na środku, żółtko na wierzchu, a dookoła kupki ogórka, grzybków i cebuli, żeby każdy wymieszał tatara po swojemu. Siekanie nożem zajmuje dziesięć minut i naprawdę warto: mięso zostaje sprężyste, a maszynka zrobiłaby z niego pastę.",
+  "chef_tip": "Kup mięso w kawałku, w dniu podania, i powiedz rzeźnikowi, że to na tatara. Zamiast polędwicy możesz wziąć ligawę albo zrazową. Są tańsze i mają mocniejszy smak, tylko trzeba je dokładnie oczyścić z błon.",
+  "make_ahead": "Ogórki, grzybki i cebulę pokrój kilka godzin wcześniej i trzymaj w lodówce. Mięso siekaj tuż przed podaniem, a resztek nie przechowuj.",
+  "pairing": "Dobrze zmrożona wódka albo zimny pils.",
+  "inspired_by": "polskie restauracje i domowe przyjęcia"
+ },
+ "ingredients": [
+  {"en": "For the tartare", "pl": "Tatar", "items": [
+   [250, "g", "beef fillet", "very fresh, in one piece", "polędwica wołowa", "bardzo świeża, w kawałku"],
+   [1, "tbsp", "neutral oil", "", "olej rzepakowy", ""],
+   [1, "tsp", "wholegrain mustard", "or a medium-hot one", "musztarda", "sarepska lub gruboziarnista"],
+   [1, "tsp", "Worcestershire sauce", "", "sos Worcestershire", ""],
+   [null, "", "fine sea salt", "to taste", "sól", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"],
+   [2, "", "egg yolks", "from very fresh eggs, shells scalded", "żółtka", "z bardzo świeżych, sparzonych jajek"]
+  ]},
+  {"en": "Accompaniments", "pl": "Dodatki", "items": [
+   [2, "", "pickled cucumber", "small, about 80 g in total", "ogórki kiszone", "małe, łącznie ok. 80 g"],
+   [4, "", "pickled mushrooms", "", "marynowane grzybki", ""],
+   [0.5, "", "small red onion", "", "małej czerwonej cebuli", ""],
+   [1, "tbsp", "fresh parsley", "finely chopped", "natka pietruszki", "drobno posiekana"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "", "dark rye bread slices", "", "kromki ciemnego chleba żytniego", ""],
+   [1, "tbsp", "unsalted butter", "soft", "masło", "miękkie"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Chill the meat", "Put the beef in the freezer for 15 minutes. It will firm up without freezing and will be much easier to cut evenly. Chill two plates as well."],
+   "pl": ["Schłodź mięso", "Włóż polędwicę na 15 minut do zamrażarki. Nie zamarznie, tylko stwardnieje i łatwiej będzie ją równo pokroić. Schłodź też dwa talerze."]},
+  {"timer": null,
+   "en": ["Dice the accompaniments", "Cut the pickled cucumbers, mushrooms and onion into very small dice, keeping them separate. Press the cucumbers lightly in kitchen paper so that they do not flood the plate."],
+   "pl": ["Pokrój dodatki", "Ogórki, grzybki i cebulę pokrój w bardzo drobną kostkę, każdy składnik osobno. Ogórki lekko odciśnij w papierowym ręczniku, żeby nie puściły soku na talerz."]},
+  {"timer": null,
+   "en": ["Chop the beef", "Trim off any membrane. With a sharp knife cut the beef into thin slices, the slices into strips and the strips into dice of 3–4 mm, then run the knife through the heap a few times."],
+   "pl": ["Posiekaj mięso", "Usuń z mięsa błony. Ostrym nożem pokrój je w cienkie plastry, plastry w paski, a paski w kostkę wielkości 3–4 mm. Na koniec jeszcze kilka razy przesiekaj całość."]},
+  {"timer": null,
+   "en": ["Season", "Mix the beef with the oil, mustard, Worcestershire sauce, a good pinch of salt and pepper. Use a fork and a light hand. Taste: it should be well seasoned, but the accompaniments will add salt too."],
+   "pl": ["Dopraw", "Wymieszaj mięso widelcem z olejem, musztardą, sosem Worcestershire, pieprzem i sporą szczyptą soli. Mieszaj lekko, nie ugniataj. Spróbuj, ale pamiętaj, że ogórki i grzybki też są słone."]},
+  {"timer": 3,
+   "en": ["Toast the bread", "Toast the rye bread for 2–3 minutes in a dry frying pan or a toaster. Butter it while it is still warm and cut into fingers."],
+   "pl": ["Podpiecz chleb", "Opiekaj chleb 2–3 minuty na suchej patelni albo w tosterze. Jeszcze ciepły posmaruj masłem i pokrój w paski."]},
+  {"timer": null,
+   "en": ["Plate and serve", "Shape the beef into two mounds on the chilled plates, make a hollow in each and slip in a yolk. Arrange the cucumber, mushrooms, onion and parsley around it in small heaps. Serve at once with the bread. Raw meat and egg are not for pregnant women, small children or anyone with weak immunity."],
+   "pl": ["Ułóż na talerzach", "Na zimnych talerzach uformuj dwie porcje mięsa, w każdej zrób wgłębienie i włóż do niego żółtko. Dookoła ułóż kupki ogórków, grzybków, cebuli i natki. Podaj od razu, z chlebem. Surowe mięso i jajka nie są dla kobiet w ciąży, małych dzieci i osób z osłabioną odpornością."]}
+ ]
+}

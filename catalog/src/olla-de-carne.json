@@ -1,0 +1,76 @@
+{
+ "slug": "olla-de-carne",
+ "category": "Soup",
+ "country": "Costa Rica",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 35, "cook": 185, "rest": 0},
+ "serves": 6,
+ "kcal_est": 890,
+ "en": {
+  "title": "Olla de carne",
+  "subtitle": "Clear beef broth with short ribs, corn on the cob, cassava, chayote and plantain",
+  "cuisine": "Costa Rican",
+  "tags": ["clear soup", "beef", "slow-cooked", "family dinner"],
+  "intro": "Sunday lunch in a Costa Rican family often means one big pot. The broth is clear and tastes of beef and coriander, while the vegetables stay in pieces so large that you need a knife and fork: cassava, corn, chayote, green plantain, sweet potato. Meat and vegetables are piled on a plate with rice, and the broth is drunk from a bowl beside it.",
+  "chef_tip": "The order matters: hard, starchy vegetables go in first and sweet potato last. Kohlrabi can stand in for chayote and waxy potatoes for cassava, but add the potatoes together with the sweet potato. Culantro, the long-leaved herb, is worth using in place of part of the coriander.",
+  "make_ahead": "Cook the meat a day ahead and chill it in the broth; the fat sets on top and lifts off easily. Add the vegetables on the day.",
+  "pairing": "Lime squeezed into the broth, and tamarind drink or cold lager.",
+  "inspired_by": "Costa Rican family Sundays"
+ },
+ "pl": {
+  "title": "Olla de carne",
+  "subtitle": "Klarowny wywar na żeberkach wołowych z kukurydzą, maniokiem, kolczochem i plantanem",
+  "cuisine": "kostarykańska",
+  "tags": ["zupa czysta", "wołowina", "długo gotowane", "rodzinny obiad"],
+  "intro": "Niedzielny obiad w Kostaryce to często jeden wielki gar na całą rodzinę. Wywar jest czysty, wołowy, z kolendrą, trochę jak nasz rosół. Inne są za to warzywa: maniok, kukurydza, kolczoch, zielony plantan i batat, wszystkie w tak dużych kawałkach, że potrzebne są nóż i widelec. Mięso i warzywa kładzie się na talerzu z ryżem, a wywar popija z miseczki.",
+  "chef_tip": "Pilnuj kolejności: twarde, skrobiowe warzywa idą do garnka pierwsze, batat ostatni. Kolczoch możesz zastąpić kalarepą, a maniok ziemniakami sałatkowymi, tylko włóż je dopiero razem z batatem. Jeśli kupisz kolendrę długolistną (culantro), użyj jej zamiast części zwykłej.",
+  "make_ahead": "Mięso ugotuj dzień wcześniej i wstaw razem z wywarem do lodówki. Tłuszcz zastygnie na wierzchu i łatwo go zdjąć. Warzywa dodaj dopiero w dniu podania.",
+  "pairing": "Limonka wyciśnięta do wywaru, a do picia napój z tamaryndowca albo zimny lager.",
+  "inspired_by": "rodzinne niedziele w Kostaryce"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [1300, "g", "beef short ribs", "bone-in, 6 pieces; or 900 g of beef shin", "żeberka wołowe", "z kością, 6 kawałków; albo 900 g pręgi"],
+   [3000, "ml", "cold water", "", "zimna woda", ""],
+   [1, "", "onion", "about 150 g, halved", "cebula", "ok. 150 g, przekrojona na pół"],
+   [4, "", "garlic cloves", "lightly crushed", "ząbki czosnku", "lekko zgniecione"],
+   [2, "", "celery sticks", "in large pieces", "łodygi selera naciowego", "w dużych kawałkach"],
+   [1, "", "red pepper", "about 180 g, quartered", "czerwona papryka", "ok. 180 g, w ćwiartkach"],
+   [30, "g", "fresh coriander", "leaves and stalks separated", "świeża kolendra", "osobno łodyżki i listki"],
+   [1, "tbsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the vegetables", "pl": "Warzywa", "items": [
+   [400, "g", "cassava", "peeled weight, in 6 chunks; frozen is fine", "maniok", "waga po obraniu, w 6 kawałkach; może być mrożony"],
+   [1, "", "plantain", "green, about 250 g, peeled, in 6 pieces", "plantan", "zielony, ok. 250 g, obrany, w 6 kawałkach"],
+   [2, "", "corn cobs", "about 250 g each, each cut into 3", "kolby kukurydzy", "po ok. 250 g, każda pokrojona na 3 części"],
+   [3, "", "carrots", "about 250 g in total, halved", "marchewki", "razem ok. 250 g, przekrojone na pół"],
+   [2, "", "chayote", "about 500 g in total, peeled, stone removed, in large wedges", "chayote (kolczoch)", "razem ok. 500 g, obrane, bez pestki, w dużych cząstkach"],
+   [400, "g", "sweet potatoes", "peeled, in 6 chunks", "bataty", "obrane, w 6 kawałkach"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "long-grain rice", "", "ryż długoziarnisty", ""],
+   [2, "", "limes", "cut into wedges", "limonki", "pokrojone na cząstki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Start the broth", "Put the ribs in your largest pot, at least 8 litres, and pour over the cold water. Heat slowly for about 20 minutes, until it simmers, and skim off all the foam. This is what keeps the broth clear."],
+   "pl": ["Nastaw wywar", "Żeberka włóż do największego garnka, co najmniej 8-litrowego, i zalej zimną wodą. Podgrzewaj powoli, około 20 minut, aż woda zacznie pyrkać. Dokładnie zbierz pianę, bo od tego zależy, czy wywar będzie przejrzysty."]},
+  {"timer": 105,
+   "en": ["Simmer the meat", "Add the onion, garlic, celery, red pepper, coriander stalks and salt. Cover, leaving a gap, and simmer on low heat for 105 minutes, until the meat is tender but still on the bone."],
+   "pl": ["Gotuj mięso", "Dodaj cebulę, czosnek, seler naciowy, paprykę, łodyżki kolendry i sól. Przykryj, zostawiając szparę, i gotuj 105 minut na małym ogniu. Mięso ma być miękkie, ale nadal trzymać się kości."]},
+  {"timer": 25,
+   "en": ["Add the hard vegetables", "Take out the boiled onion, celery, red pepper and coriander stalks. Add the cassava, green plantain, corn and carrots, bring back to a simmer and cook for 25 minutes."],
+   "pl": ["Włóż twarde warzywa", "Wyłów rozgotowaną cebulę, seler, paprykę i łodyżki kolendry. Włóż maniok, zielony plantan, kukurydzę i marchewki, doprowadź do lekkiego wrzenia i gotuj 25 minut."]},
+  {"timer": 25,
+   "en": ["Add chayote and sweet potato", "Add the chayote and sweet potatoes and cook for 20–25 minutes more, without stirring, until a knife slides into everything. The cassava should be soft and slightly glassy at the edges, with no hard white centre."],
+   "pl": ["Dodaj kolczoch i bataty", "Dołóż kolczoch i bataty. Gotuj jeszcze 20–25 minut, nie mieszając, aż nóż będzie łatwo wchodził we wszystkie warzywa. Maniok ma być miękki, na brzegach lekko szklisty, bez twardego, białego środka."]},
+  {"timer": 25,
+   "en": ["Cook the rice", "Meanwhile, rinse the rice and put it in a pan with 600 ml of broth from the pot, strained. Bring to the boil, cover, cook on the lowest heat for 15 minutes and leave covered for another 10 minutes."],
+   "pl": ["Ugotuj ryż", "Wypłucz ryż i zalej go w osobnym garnku 600 ml przecedzonego wywaru z zupy. Zagotuj, przykryj i trzymaj 15 minut na najmniejszym ogniu, a potem 10 minut bez grzania, nie podnosząc pokrywki."]},
+  {"timer": null,
+   "en": ["Serve meat and broth apart", "Taste the broth and add salt if needed. Arrange a piece of meat and a piece of each vegetable on every plate, with rice. Ladle the broth into bowls, scatter with chopped coriander leaves and serve with lime wedges."],
+   "pl": ["Podaj mięso i wywar osobno", "Spróbuj wywaru i w razie potrzeby dosól. Na każdym talerzu ułóż kawałek mięsa, po kawałku każdego warzywa i ryż. Wywar rozlej do miseczek, posyp posiekanymi listkami kolendry i podaj z cząstkami limonki."]}
+ ]
+}

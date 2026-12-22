@@ -1,0 +1,76 @@
+{
+ "slug": "beshbarmak",
+ "category": "Main",
+ "country": "Kazakhstan",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 180, "rest": 30},
+ "serves": 6,
+ "kcal_est": 850,
+ "en": {
+  "title": "Beshbarmak",
+  "subtitle": "Boiled lamb on wide egg noodles with peppery onion broth",
+  "cuisine": "Kazakh",
+  "tags": ["lamb", "noodles", "sharing", "for guests"],
+  "intro": "The name means “five fingers”, as the nomads of the steppe ate it with their hands. A guest in a Kazakh home can expect one huge platter in the middle of the table: soft squares of noodle, meat that has simmered for hours, and onions softened in the fat from the broth. The broth itself, called sorpa, is drunk from bowls alongside.",
+  "chef_tip": "In Kazakhstan the platter would usually hold horse meat, with a rich sausage called kazy. Bone-in lamb shoulder comes closest at home; beef shin on the bone works too, but give it 3 hours. Keep the simmer gentle and the sorpa will stay clear.",
+  "make_ahead": "Cook the meat a day ahead and chill it in its broth; the fat sets on top and is easy to lift off for the onions. Cut noodle squares keep for a day in the fridge, dusted with flour between layers of paper.",
+  "pairing": "The hot broth is the drink here. Afterwards, strong black tea with milk.",
+  "inspired_by": "Kazakh family feasts"
+ },
+ "pl": {
+  "title": "Beszbarmak",
+  "subtitle": "Gotowana jagnięcina na szerokich płatach makaronu, z cebulą w pieprznym wywarze",
+  "cuisine": "kazachska",
+  "tags": ["jagnięcina", "kluski i nudle", "do dzielenia się", "dla gości"],
+  "intro": "Beszbarmak znaczy „pięć palców”, bo koczownicy na stepie jedli go rękami. Gdy do kazachskiego domu przychodzą goście, na środku stołu staje jeden wielki półmisek: miękkie kwadraty makaronu, na nich mięso gotowane przez kilka godzin i cebula duszona w tłuszczu z wywaru. Sam wywar, czyli sorpę, pije się obok z czarek.",
+  "chef_tip": "W Kazachstanie na półmisku leżałyby raczej konina i tłusta kiełbasa kazy. U nas najlepiej zastąpi je łopatka jagnięca z kością. Pręga wołowa też się nada, tylko gotuj ją 3 godziny. Wywar ma ledwo pyrkać, wtedy zostanie klarowny.",
+  "make_ahead": "Mięso ugotuj dzień wcześniej i wystudź w wywarze. Tłuszcz zastygnie na wierzchu i łatwo go zebrać do cebuli. Pokrojone ciasto, przesypane mąką i przełożone papierem, przeleży dobę w lodówce.",
+  "pairing": "Do picia przede wszystkim gorąca sorpa, a po jedzeniu mocna czarna herbata z mlekiem.",
+  "inspired_by": "kazachskie rodzinne przyjęcia"
+ },
+ "ingredients": [
+  {"en": "For the meat and broth", "pl": "Mięso i wywar", "items": [
+   [1800, "g", "lamb shoulder", "on the bone, in 3–4 large pieces", "łopatka jagnięca", "z kością, w 3–4 dużych kawałkach"],
+   [3000, "ml", "cold water", "", "zimna woda", ""],
+   [1, "", "onion", "peeled, whole", "cebula", "obrana, w całości"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [1, "tsp", "black peppercorns", "", "ziarna czarnego pieprzu", ""],
+   [2.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the noodles", "pl": "Makaron", "items": [
+   [400, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "plus trochę do podsypywania"],
+   [2, "", "eggs", "", "jajka", ""],
+   [110, "ml", "cold water", "", "zimna woda", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the onion broth", "pl": "Cebula w wywarze", "items": [
+   [2, "", "onions", "about 300 g in total, in rings", "cebule", "razem ok. 300 g, w krążkach"],
+   [1, "tsp", "black pepper", "coarsely ground", "czarny pieprz mielony", "grubo"],
+   [15, "g", "flat-leaf parsley", "or dill, chopped", "natka pietruszki", "posiekana, może być też koperek"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 150,
+   "en": ["Simmer the lamb", "Put the lamb in a large pot with 3 litres of cold water and bring slowly to the boil. Skim well. Add the whole onion, bay leaves, peppercorns and 2 1/2 teaspoons of salt, cover with the lid ajar and simmer very gently for 2 1/2 hours, until the meat comes away from the bone."],
+   "pl": ["Ugotuj jagnięcinę", "Włóż mięso do dużego garnka, zalej 3 litrami zimnej wody i powoli doprowadź do wrzenia. Dokładnie zbierz szumowiny. Dodaj całą cebulę, liście laurowe, ziarna pieprzu i 2 1/2 łyżeczki soli. Przykryj, zostawiając szparę, i gotuj 2 1/2 godziny na najmniejszym ogniu, aż mięso zacznie odchodzić od kości."]},
+  {"timer": 30,
+   "en": ["Knead the noodle dough", "Meanwhile mix the flour with 1 teaspoon of salt, add the eggs and 110 ml of water and knead for 10 minutes into a firm, smooth dough. Wrap and leave for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Gdy mięso się gotuje, wymieszaj mąkę z 1 łyżeczką soli, wbij jajka, wlej 110 ml wody i zagniataj 10 minut. Ciasto będzie twarde i gładkie. Owiń je i zostaw na 30 minut."]},
+  {"timer": null,
+   "en": ["Roll and cut", "Divide the dough into 3 pieces and roll each one out on a floured surface to about 1.5 mm. Cut into 8 cm squares and spread them out on a floured cloth, so that they dry a little and do not stick together."],
+   "pl": ["Rozwałkuj i pokrój", "Podziel ciasto na 3 części i każdą rozwałkuj na podsypanym blacie na grubość około 1,5 mm. Pokrój w kwadraty o boku 8 cm i rozłóż na ściereczce oprószonej mąką. Lekko obeschną i nie będą się kleić."]},
+  {"timer": null,
+   "en": ["Strain the broth", "Lift out the lamb, pull it off the bones in large pieces and keep it warm under foil with a ladle of broth. Spoon about 4 tablespoons of fat off the top of the broth into a small pan. Strain the broth into a wide pot, taste it for salt and keep it hot."],
+   "pl": ["Przecedź wywar", "Wyjmij jagnięcinę, obierz z kości w dużych kawałkach, podlej chochlą wywaru i trzymaj w cieple pod folią. Z wierzchu wywaru zbierz do rondelka około 4 łyżek tłuszczu. Wywar przecedź do szerokiego garnka, sprawdź, czy nie trzeba go dosolić, i trzymaj na małym ogniu."]},
+  {"timer": 8,
+   "en": ["Soften the onions", "Heat the fat, add the onion rings and cook for 3 minutes without browning. Pour in 300 ml of the hot broth, add the ground pepper, cover and simmer for 5 minutes. The onions should be soft but still hold their shape."],
+   "pl": ["Zmiękcz cebulę", "Rozgrzej tłuszcz, wrzuć krążki cebuli i smaż 3 minuty, nie rumieniąc. Wlej 300 ml gorącego wywaru, wsyp mielony pieprz i duś pod przykryciem 5 minut. Cebula ma zmięknąć, ale się nie rozpaść."]},
+  {"timer": 7,
+   "en": ["Boil the noodles in broth", "Bring the strained broth to a rolling boil. Drop in the noodle squares one at a time, in two or three batches, and cook each batch for 5–7 minutes, stirring now and then. Lift out with a slotted spoon."],
+   "pl": ["Ugotuj makaron w wywarze", "Doprowadź przecedzony wywar do mocnego wrzenia. Wrzucaj kwadraty ciasta pojedynczo, w dwóch lub trzech turach, i gotuj każdą 5–7 minut. Od czasu do czasu zamieszaj. Wyjmuj łyżką cedzakową."]},
+  {"timer": null,
+   "en": ["Build the platter", "Spread the noodles over a large warm platter and moisten with some of the onion broth. Pile the lamb in the middle, spoon over the onions with the rest of their liquid and scatter with parsley. Serve the remaining broth in small bowls."],
+   "pl": ["Ułóż na półmisku", "Rozłóż makaron na dużym, podgrzanym półmisku i polej częścią sosu cebulowego. Na środku ułóż jagnięcinę, na nią cebulę z resztą płynu i posyp natką. Pozostały wywar rozlej do czarek."]}
+ ]
+}

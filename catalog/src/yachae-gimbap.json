@@ -1,0 +1,75 @@
+{
+ "slug": "yachae-gimbap",
+ "category": "Starter",
+ "country": "South Korea",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 45, "rest": 30},
+ "serves": 4,
+ "kcal_est": 470,
+ "en": {
+  "title": "Vegetable gimbap",
+  "subtitle": "Sesame rice rolled in seaweed with spinach, carrot, omelette, burdock and yellow radish",
+  "cuisine": "Korean",
+  "tags": ["rolls", "picnic", "lunchbox", "rice"],
+  "intro": "School trips, train journeys and hikes in Korea mean a foil-wrapped roll of gimbap. It looks like sushi but tastes different: the rice is seasoned with sesame oil and salt instead of vinegar, every filling is cooked and seasoned on its own, and nobody dips the slices in anything. Crisp yellow radish gives the roll its sharp, sweet bite.",
+  "chef_tip": "Burdock is sold in Asian shops, often frozen and already cut. Matchsticks of parsley root work too and need only 8 minutes in the soy sauce. Simplest of all are strips of deseeded cucumber, salted for 10 minutes and squeezed dry.",
+  "make_ahead": "Prepare all the fillings a day ahead and keep them in the fridge; cook the rice fresh. Eat the rolls the same day at room temperature, because rice hardens in the fridge. Leftover slices are good dipped in beaten egg and fried.",
+  "pairing": "Barley tea, or a clear soup sipped from a cup.",
+  "inspired_by": "Korean picnic lunchboxes"
+ },
+ "pl": {
+  "title": "Yachae gimbap",
+  "subtitle": "Rolki z ryżu i wodorostów ze szpinakiem, marchewką, omletem, łopianem i żółtą rzodkwią",
+  "cuisine": "koreańska",
+  "tags": ["zawijane", "na piknik", "do pudełka", "ryż"],
+  "intro": "Szkolna wycieczka, podróż pociągiem, wyjście w góry – Koreańczyk ma wtedy w plecaku gimbap zawinięty w folię. Rolka przypomina sushi, ale smakuje inaczej: ryż doprawia się olejem sezamowym i solą, a nie octem, każdy dodatek przyrządza się osobno, a plasterków nie macza się w sosie. Chrupiąca żółta rzodkiew jest słodko-kwaśna i odświeża całość.",
+  "chef_tip": "Łopian znajdziesz w sklepach azjatyckich, często mrożony i już pokrojony. Możesz go zastąpić korzeniem pietruszki. Pokrój go w słupki i duś w sosie sojowym tylko 8 minut. Najprostsza wersja to paski ogórka bez pestek, posolone na 10 minut i dobrze odciśnięte.",
+  "make_ahead": "Dodatki przygotuj dzień wcześniej i trzymaj w lodówce, ryż ugotuj świeży. Rolki zjedz tego samego dnia, w temperaturze pokojowej, bo w lodówce ryż twardnieje. Jeśli coś zostanie, obtocz plasterki w jajku i usmaż.",
+  "pairing": "Herbata jęczmienna albo kubek czystej zupy do popijania.",
+  "inspired_by": "koreańskie pudełka piknikowe"
+ },
+ "ingredients": [
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [300, "g", "short-grain rice", "the kind used for sushi", "ryż krótkoziarnisty", "taki jak do sushi"],
+   [560, "ml", "water", "360 ml for the rice, 200 ml for the burdock", "woda", "360 ml do ryżu, 200 ml do łopianu"],
+   [5, "tsp", "toasted sesame oil", "for the rice, spinach and rolls", "prażony olej sezamowy", "do ryżu, szpinaku i posmarowania rolek"],
+   [1, "tsp", "fine sea salt", "for the rice, spinach, carrots and eggs", "drobna sól morska", "do ryżu, szpinaku, marchewki i jajek"],
+   [1, "tbsp", "sesame seeds", "toasted", "sezam", "uprażony"]
+  ]},
+  {"en": "For the filling", "pl": "Dodatki", "items": [
+   [150, "g", "burdock root", "peeled weight", "korzeń łopianu", "waga po obraniu"],
+   [2, "tbsp", "soy sauce", "", "sos sojowy", ""],
+   [1, "tbsp", "rice syrup", "or honey", "syrop ryżowy", "albo miód"],
+   [200, "g", "spinach", "", "szpinak", ""],
+   [2, "", "carrots", "about 200 g in total", "marchewki", "razem około 200 g"],
+   [3, "", "eggs", "", "jajka", ""],
+   [1, "tbsp", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"],
+   [120, "g", "pickled daikon", "yellow danmuji, in 4 long strips", "marynowana rzodkiew (danmuji, takuan)", "żółta, w 4 długich paskach"],
+   [4, "", "nori sheets", "the roasted kind sold for gimbap or sushi", "arkusze nori", "prażone, do gimbapu albo sushi"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Wash and soak the rice", "Rinse the rice in several changes of cold water until the water is almost clear. Cover with fresh cold water, leave for 30 minutes, then drain well in a sieve."],
+   "pl": ["Wypłucz i namocz ryż", "Płucz ryż w kilku zimnych wodach, aż woda będzie prawie przejrzysta. Zalej świeżą zimną wodą, odstaw na 30 minut i dobrze odsącz na sicie."]},
+  {"timer": 22,
+   "en": ["Cook the rice", "Put the rice in a pan with 360 ml of water, bring to the boil, cover tightly and cook over the lowest heat for 12 minutes. Take off the heat and leave covered for 10 minutes. Tip into a wide bowl, fold in 3 teaspoons of sesame oil, half the salt and the sesame seeds, and let it cool until just warm."],
+   "pl": ["Ugotuj ryż", "Zalej ryż 360 ml wody, zagotuj, szczelnie przykryj i gotuj 12 minut na najmniejszym ogniu. Zdejmij z ognia i zostaw pod przykryciem na 10 minut. Przełóż do szerokiej miski, delikatnie wymieszaj z 3 łyżeczkami oleju sezamowego, połową soli i sezamem. Niech przestygnie, aż będzie ledwo ciepły."]},
+  {"timer": 15,
+   "en": ["Braise the burdock", "Cut the burdock into long matchsticks, 3–4 mm thick, and rinse them. Simmer with the remaining 200 ml of water, the soy sauce and the rice syrup for about 15 minutes, until the sticks are tender but still have a bite and the liquid has boiled down to a glaze."],
+   "pl": ["Uduś łopian", "Pokrój łopian w długie słupki grubości 3–4 mm i opłucz. Gotuj je w pozostałych 200 ml wody z sosem sojowym i syropem ryżowym około 15 minut, aż zmiękną, ale będą jeszcze lekko chrupać, a płyn zgęstnieje i je oblepi."]},
+  {"timer": 1,
+   "en": ["Season the spinach", "Drop the spinach into boiling water for 30 seconds, drain and cool under cold water. Squeeze it as dry as you can, then mix with 1 teaspoon of sesame oil and a pinch of the salt. Wet spinach makes the seaweed tear."],
+   "pl": ["Dopraw szpinak", "Wrzuć szpinak do wrzątku na 30 sekund, odcedź i przelej zimną wodą. Odciśnij go tak mocno, jak się da, i wymieszaj z 1 łyżeczką oleju sezamowego i szczyptą soli. Od mokrego szpinaku wodorosty się rozrywają."]},
+  {"timer": null,
+   "en": ["Fry the carrots and omelette", "Cut the carrots into fine matchsticks and fry them in half the neutral oil with a pinch of salt for 3 minutes, until they bend. Take them out. Beat the eggs with the last of the salt, pour into the pan with the rest of the oil and cook over low heat into a flat omelette, turning it once. Cut into strips 1 cm wide."],
+   "pl": ["Usmaż marchewkę i omlet", "Marchewki pokrój w cienkie słupki i smaż 3 minuty na połowie oleju ze szczyptą soli, aż zrobią się giętkie. Zdejmij z patelni. Jajka roztrzep z resztą soli, wlej na resztę oleju i na małym ogniu usmaż płaski omlet, raz go odwracając. Pokrój w paski szerokości 1 cm."]},
+  {"timer": null,
+   "en": ["Roll the gimbap", "Lay a nori sheet shiny side down on a bamboo mat or a clean cloth. With damp fingers spread a quarter of the rice over it in a thin layer, leaving 3 cm bare at the far end. Lay a quarter of each filling and one strip of pickled daikon across the middle, lift the near edge over them and roll up tightly. Stick the end down with a few crushed grains of rice. Make 4 rolls."],
+   "pl": ["Zwiń rolki", "Połóż arkusz nori błyszczącą stroną do dołu na macie bambusowej albo czystej ściereczce. Wilgotnymi palcami rozłóż cienko ćwierć ryżu, zostawiając 3 cm wolnego brzegu po drugiej stronie. Na środku ułóż w poprzek po ćwierci każdego dodatku i pasek rzodkwi, zawiń bliższy brzeg i ciasno zroluj. Koniec przyklej kilkoma rozgniecionymi ziarnami ryżu. Zrób tak 4 rolki."]},
+  {"timer": null,
+   "en": ["Slice and serve", "Rest the rolls seam side down for a few minutes, then brush them with the last teaspoon of sesame oil. Cut into slices 1.5 cm thick with a sharp knife, wiping the blade with a damp cloth every few cuts."],
+   "pl": ["Pokrój i podaj", "Odłóż rolki na kilka minut łączeniem do dołu, a potem posmaruj je ostatnią łyżeczką oleju sezamowego. Krój ostrym nożem w plastry grubości 1,5 cm i co kilka cięć przecieraj ostrze wilgotną ściereczką."]}
+ ]
+}

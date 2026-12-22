@@ -1,0 +1,83 @@
+{
+ "slug": "roast-beef-yorkshire-puddings",
+ "category": "Main",
+ "country": "United Kingdom",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 40, "cook": 100, "rest": 60},
+ "serves": 6,
+ "kcal_est": 840,
+ "en": {
+  "title": "Roast Beef with Yorkshire Puddings",
+  "subtitle": "Pink roast topside with crisp batter puddings, roast potatoes and onion gravy",
+  "cuisine": "British",
+  "tags": ["beef", "roast", "family dinner", "potatoes"],
+  "intro": "This is the full British Sunday lunch: beef cut thin and pink, potatoes roasted in dripping, plenty of gravy and a sharp spoonful of horseradish. Yorkshire puddings are made from pancake batter poured into smoking-hot fat, so they climb up the tin and stay hollow in the middle. Fill that hollow with gravy.",
+  "chef_tip": "The puddings rise only if the fat is smoking hot and the oven door stays shut for the first 20 minutes. Take the beef's temperature in the thickest part: 50°C on leaving the oven gives pink meat, 55°C medium.",
+  "make_ahead": "The batter can be made the night before and kept in the fridge. Freeze any leftover puddings and reheat them for 5 minutes at 200°C fan. Cold beef keeps for 3 days and makes excellent sandwiches with horseradish.",
+  "pairing": "A pint of English bitter or a glass of claret.",
+  "inspired_by": "the British Sunday roast"
+ },
+ "pl": {
+  "title": "Roast beef z puddingami Yorkshire",
+  "subtitle": "Różowa pieczeń wołowa z chrupiącymi babeczkami z ciasta naleśnikowego, ziemniakami i sosem cebulowym",
+  "cuisine": "brytyjska",
+  "tags": ["wołowina", "pieczeń", "rodzinny obiad", "ziemniaki"],
+  "intro": "Tak wygląda porządny brytyjski obiad w niedzielę: cienko krojona różowa wołowina, ziemniaki pieczone w łoju, dużo sosu i łyżka ostrego chrzanu. Do tego puddingi Yorkshire, które z budyniem nie mają nic wspólnego. To ciasto naleśnikowe wlane do dymiącego tłuszczu. Rośnie wysoko, w środku zostaje puste i właśnie tam wlewa się sos.",
+  "chef_tip": "Puddingi urosną pod dwoma warunkami: tłuszcz musi dymić, a drzwiczek piekarnika nie wolno otwierać przez pierwsze 20 minut. Temperaturę mięsa mierz w najgrubszym miejscu. Wyjęte przy 50°C będzie różowe, przy 55°C średnio wypieczone.",
+  "make_ahead": "Ciasto na puddingi możesz zrobić poprzedniego wieczoru i trzymać w lodówce. Upieczone puddingi da się zamrozić, a potem odgrzać przez 5 minut w 200°C z termoobiegiem. Zimna pieczeń wytrzyma 3 dni i jest świetna na kanapki z chrzanem.",
+  "pairing": "Angielskie piwo typu bitter albo czerwone wino w stylu bordeaux.",
+  "inspired_by": "brytyjski niedzielny obiad"
+ },
+ "ingredients": [
+  {"en": "For the beef and gravy", "pl": "Mięso i sos", "items": [
+   [1200, "g", "beef topside", "one tied piece, or boned sirloin", "zrazowa wołowa", "w jednym kawałku, obwiązana, albo rostbef bez kości"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [2, "tsp", "English mustard", "or another hot mustard", "musztarda angielska", "albo inna ostra"],
+   [2, "", "onions", "about 300 g in total, thickly sliced", "cebule", "łącznie ok. 300 g, w grubych plastrach"],
+   [2, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [500, "ml", "beef stock", "hot", "bulion wołowy", "gorący"]
+  ]},
+  {"en": "For the potatoes", "pl": "Ziemniaki", "items": [
+   [1200, "g", "floury potatoes", "peeled, in 5 cm chunks", "ziemniaki mączyste", "obrane, w kawałkach po 5 cm"],
+   [2000, "ml", "cold water", "for the potatoes", "zimna woda", "do ziemniaków"],
+   [60, "g", "beef dripping", "or lard, goose fat or rapeseed oil", "topiony łój wołowy", "albo smalec, smalec gęsi lub olej rzepakowy"]
+  ]},
+  {"en": "For the Yorkshire puddings", "pl": "Puddingi Yorkshire", "items": [
+   [140, "g", "plain flour", "", "mąka pszenna", ""],
+   [4, "", "eggs", "medium", "jajka", "średnie"],
+   [200, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [30, "g", "beef dripping", "or rapeseed oil", "topiony łój wołowy", "albo olej rzepakowy"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [90, "g", "horseradish cream", "", "chrzan śmietankowy", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Season the beef, make the batter", "Rub the beef with 1 teaspoon of the salt, the pepper and the mustard and leave it at room temperature for 60 minutes. Whisk the 140 g flour with the eggs and a pinch of the remaining salt until smooth, then whisk in the milk. Pour into a jug and leave to rest as well."],
+   "pl": ["Natrzyj mięso, zrób ciasto", "Natrzyj wołowinę 1 łyżeczką soli, pieprzem i musztardą i zostaw na 60 minut w temperaturze pokojowej. Rozbij trzepaczką 140 g mąki z jajkami i szczyptą pozostałej soli na gładką masę, potem wlej mleko. Przelej ciasto do dzbanka i też odstaw."]},
+  {"timer": 20,
+   "en": ["Start the roast hot", "Heat the oven to 220°C fan. Spread the onions in a small roasting tin, sit the beef on top and roast for 20 minutes, until the outside is brown."],
+   "pl": ["Zacznij od wysokiej temperatury", "Rozgrzej piekarnik do 220°C z termoobiegiem. W małej brytfannie rozłóż cebulę, połóż na niej mięso i piecz 20 minut, aż zrumieni się z wierzchu."]},
+  {"timer": 8,
+   "en": ["Parboil the potatoes", "Meanwhile put the potatoes in a pan, cover with cold water, add the rest of the salt and bring to the boil. Simmer for 8 minutes, drain and let them steam dry. Put the lid back on and shake the pan so that the edges turn rough and floury. Melt the 60 g dripping in a second roasting tin in the oven."],
+   "pl": ["Obgotuj ziemniaki", "Tymczasem zalej ziemniaki zimną wodą, wsyp resztę soli i zagotuj. Gotuj 8 minut, odcedź i pozwól im odparować. Nakryj garnek i mocno nim potrząśnij, żeby brzegi ziemniaków zrobiły się szorstkie. W drugiej brytfannie rozpuść w piekarniku 60 g łoju."]},
+  {"timer": 40,
+   "en": ["Roast beef and potatoes", "Turn the oven down to 160°C fan. Turn the potatoes in the hot dripping and put them in beside the beef. Roast for about 40 minutes, turning the potatoes once, until the beef reaches 50°C in the middle. Start checking after 30 minutes, as thin joints cook faster."],
+   "pl": ["Piecz razem", "Zmniejsz temperaturę do 160°C z termoobiegiem. Obtocz ziemniaki w gorącym łoju i wstaw obok mięsa. Piecz około 40 minut, raz obracając ziemniaki, aż termometr w środku pieczeni pokaże 50°C. Zacznij sprawdzać po 30 minutach, bo cienki kawałek dojdzie szybciej."]},
+  {"timer": 35,
+   "en": ["Rest the beef", "Lift the beef onto a board, cover it loosely with foil and leave for 35 minutes while the puddings bake; the centre will rise by a few degrees and the juices will settle. Keep the onions in their tin. Move the potatoes to the bottom shelf and turn the oven up to 210°C fan."],
+   "pl": ["Odstaw mięso", "Przełóż pieczeń na deskę i luźno przykryj folią aluminiową. Niech odpoczywa 35 minut, aż upieką się puddingi: temperatura w środku wzrośnie jeszcze o kilka stopni, a przy krojeniu wypłynie mniej soku. Cebulę zostaw w brytfannie. Ziemniaki przestaw na najniższą półkę, a temperaturę zwiększ do 210°C z termoobiegiem."]},
+  {"timer": 22,
+   "en": ["Bake the puddings", "Divide the 30 g dripping between the 12 holes of a muffin tin and heat it in the oven for 10 minutes, until it smokes. Quickly pour in the batter, to just under half full, and shut the door. Bake for 20–24 minutes, until tall, brown and crisp. Take the potatoes out when they are golden all over."],
+   "pl": ["Upiecz puddingi", "Rozłóż 30 g łoju do 12 zagłębień formy na muffinki i wstaw ją do piekarnika na 10 minut, aż tłuszcz zacznie dymić. Szybko wlej ciasto, trochę poniżej połowy wysokości, i zamknij drzwiczki. Piecz 20–24 minuty, aż babeczki będą wysokie, mocno rumiane i chrupiące. Ziemniaki wyjmij, gdy zezłocą się ze wszystkich stron."]},
+  {"timer": 10,
+   "en": ["Make the gravy", "Set the tin with the onions on the hob over a medium heat and fry until dark gold. Stir in the 2 tablespoons of flour, cook for a minute and gradually whisk in the hot stock. Simmer for 10 minutes, add the juices from the resting beef and strain if you like a smooth gravy."],
+   "pl": ["Zrób sos", "Brytfannę z cebulą postaw na średnim ogniu i smaż, aż cebula będzie ciemnozłota. Wsyp 2 łyżki mąki, mieszaj przez minutę, po czym stopniowo wlej gorący bulion. Gotuj 10 minut i dolej sok, który wyciekł z mięsa. Jeśli wolisz gładki sos, przecedź go."]},
+  {"timer": null,
+   "en": ["Carve and serve", "Carve the beef thinly across the grain. Serve on warm plates with the potatoes, 2 Yorkshire puddings per person, plenty of gravy and the horseradish cream."],
+   "pl": ["Pokrój i podaj", "Pokrój mięso cienko, w poprzek włókien. Nakładaj na podgrzane talerze razem z ziemniakami i 2 puddingami na osobę, polej obficie sosem i dodaj chrzan."]}
+ ]
+}

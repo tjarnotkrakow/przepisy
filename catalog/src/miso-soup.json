@@ -1,0 +1,65 @@
+{
+ "slug": "miso-soup",
+ "category": "Soup",
+ "country": "Japan",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 20, "rest": 30},
+ "serves": 4,
+ "kcal_est": 90,
+ "en": {
+  "title": "Miso Soup",
+  "subtitle": "Kombu and shiitake dashi with white miso, silken tofu and wakame",
+  "cuisine": "Japanese",
+  "tags": ["vegan", "light", "clear soup", "tofu"],
+  "intro": "In Japan this soup turns up at breakfast, lunch and dinner, usually in a small bowl next to rice. Most cooks make the stock with bonito flakes; here kombu and dried shiitake do the job, so it is vegan and still full of flavour. It takes a few minutes of actual work.",
+  "chef_tip": "Do not let the soup boil once the miso is in, because it loses its aroma and turns grainy. White miso (shiro) is sold in the Asian section of larger supermarkets; brands differ in saltiness, so start with 3 tablespoons and taste.",
+  "make_ahead": "The stock keeps for 3 days in the fridge or 3 months in the freezer. Add the miso, tofu and wakame just before eating.",
+  "pairing": "Serve it with rice and pickled vegetables, and drink green tea.",
+  "inspired_by": "Japanese home cooking"
+ },
+ "pl": {
+  "title": "Zupa miso",
+  "subtitle": "Wywar z kombu i shiitake z białym miso, jedwabistym tofu i wakame",
+  "cuisine": "japońska",
+  "tags": ["wegańskie", "lekkie", "zupa czysta", "tofu"],
+  "intro": "W Japonii zupa miso pojawia się na śniadanie, obiad i kolację, zwykle w małej miseczce obok ryżu. Najczęściej gotuje się ją na płatkach bonito, czyli na suszonej rybie. Tutaj wywar jest z kombu i suszonych shiitake, więc zupa jest wegańska, a smaku jej nie brakuje. Samej pracy jest na kilka minut.",
+  "chef_tip": "Po dodaniu miso nie zagotowuj zupy, bo straci aromat i zrobi się grudkowata. Białe miso (shiro) kupisz w większych supermarketach na półce azjatyckiej. Pasty różnią się słonością, więc zacznij od 3 łyżek i spróbuj.",
+  "make_ahead": "Wywar postoi 3 dni w lodówce albo 3 miesiące w zamrażarce. Miso, tofu i wakame dodaj tuż przed jedzeniem.",
+  "pairing": "Podaj z ryżem i marynowanymi warzywami, a do picia zieloną herbatę.",
+  "inspired_by": "japońska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the dashi", "pl": "Wywar dashi", "items": [
+   [10, "g", "kombu", "dried, a sheet of about 10 × 10 cm", "kombu", "suszone, płat ok. 10 × 10 cm"],
+   [10, "g", "dried shiitake mushrooms", "", "suszone grzyby shiitake", ""],
+   [1100, "ml", "cold water", "", "zimna woda", ""]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [5, "g", "wakame", "", "suszone wakame", ""],
+   [300, "g", "silken tofu", "cut into 1.5 cm cubes", "tofu jedwabiste", "pokrojone w kostkę 1,5 cm"],
+   [4, "tbsp", "white miso", "", "białe miso", ""],
+   [2, "", "spring onions", "finely sliced", "dymki", "cienko pokrojone"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the kombu and mushrooms", "Put the kombu and dried shiitake in a saucepan, pour in the cold water and leave for 30 minutes. The white bloom on the kombu carries flavour, so do not rinse it off."],
+   "pl": ["Namocz kombu i grzyby", "Kombu i suszone shiitake włóż do garnka, zalej zimną wodą i odstaw na 30 minut. Nie zmywaj z kombu białego nalotu, bo to on daje smak."]},
+  {"timer": 8,
+   "en": ["Heat the stock", "Warm the pan slowly over medium-low heat, for about 8 minutes. When small bubbles appear at the bottom, but before the water boils, take the kombu out; boiled, it makes the stock bitter and slimy."],
+   "pl": ["Podgrzej wywar", "Podgrzewaj powoli na średnio małym ogniu, około 8 minut. Gdy przy dnie pojawią się małe bąbelki, ale zanim woda zawrze, wyjmij kombu. Ugotowane daje goryczkę, a wywar robi się śluzowaty."]},
+  {"timer": 10,
+   "en": ["Simmer the shiitake", "Leave the shiitake in the pan and simmer gently for 10 minutes. Lift them out, cut off the hard stems, slice the caps thinly and return them to the stock."],
+   "pl": ["Ugotuj shiitake", "Grzyby zostaw w garnku i gotuj 10 minut na małym ogniu. Wyjmij je, odetnij twarde trzonki, kapelusze pokrój w cienkie paski i wrzuć z powrotem do wywaru."]},
+  {"timer": 5,
+   "en": ["Soak the wakame", "Meanwhile, cover the wakame with cold water and leave for 5 minutes; it will swell to several times its size. Drain and squeeze it out, cutting up any large pieces."],
+   "pl": ["Namocz wakame", "Tymczasem zalej wakame zimną wodą na 5 minut – kilkakrotnie zwiększy objętość. Odcedź je, odciśnij, a większe kawałki pokrój."]},
+  {"timer": 2,
+   "en": ["Warm the tofu", "Slide the tofu and wakame into the stock and heat gently for 2 minutes. Stir as little as possible, because silken tofu breaks easily."],
+   "pl": ["Podgrzej tofu", "Ostrożnie włóż tofu i wakame do wywaru i podgrzewaj 2 minuty na małym ogniu. Mieszaj jak najmniej, bo jedwabiste tofu łatwo się rozpada."]},
+  {"timer": null,
+   "en": ["Add the miso and serve", "Take the pan off the heat. Mix the miso with a ladleful of hot stock in a small bowl until smooth, pour it back and stir gently. Ladle the soup into bowls, scatter with spring onions and eat straight away."],
+   "pl": ["Dodaj miso i podaj", "Zdejmij garnek z ognia. W miseczce rozmieszaj miso na gładko z chochlą gorącego wywaru, wlej z powrotem i delikatnie zamieszaj. Rozlej zupę do miseczek, posyp dymką i jedz od razu."]}
+ ]
+}

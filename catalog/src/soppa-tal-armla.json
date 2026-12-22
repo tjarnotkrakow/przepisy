@@ -1,0 +1,78 @@
+{
+ "slug": "soppa-tal-armla",
+ "category": "Soup",
+ "country": "Malta",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 40, "rest": 0},
+ "serves": 4,
+ "kcal_est": 470,
+ "en": {
+  "title": "Soppa tal-Armla",
+  "subtitle": "Maltese widow's soup of spring vegetables with a poached egg and fresh cheese",
+  "cuisine": "Maltese",
+  "tags": ["vegetables", "eggs", "spring", "one pot"],
+  "intro": "Armla means widow, and this was the soup of a household that could not afford meat: whatever vegetables were in season, plus an egg and a small fresh cheese for each person. Tomato purée turns the broth pink, kohlrabi and broad beans make it taste of spring. With the egg yolk stirred in and bread on the side it is a full supper, not a first course.",
+  "chef_tip": "Cut the vegetables into large, even pieces; this soup is meant to be chunky and should never be blended. Maltese ġbejniet are small rounds of fresh sheep's or goat's cheese. A firm fresh goat's cheese is the closest thing in Poland, and thick slices of drained ricotta work too.",
+  "make_ahead": "The vegetable soup keeps for 3 days in the fridge. Add the eggs and cheese only after reheating, straight before the meal.",
+  "pairing": "Crusty bread rubbed with tomato and olive oil, and a light dry white wine.",
+  "inspired_by": "Maltese village cooking"
+ },
+ "pl": {
+  "title": "Soppa tal-armla",
+  "subtitle": "Maltańska zupa wdowy z wiosennych warzyw, z jajkiem i świeżym serem",
+  "cuisine": "maltańska",
+  "tags": ["warzywa", "jajka", "wiosna", "z jednego garnka"],
+  "intro": "Armla to po maltańsku wdowa. Tak nazwano zupę z domów, w których na mięso nie starczało: do garnka szło to, co akurat rosło, a sytości dodawały jajko i mały świeży serek. Kalarepa, bób i groszek pachną wiosną, koncentrat barwi wywar na różowo. Kiedy rozbije się żółtko i sięgnie po chleb, robi się z tego cała kolacja.",
+  "chef_tip": "Warzywa pokrój w duże, równe kawałki i nie miksuj zupy, bo mają zostać w całości. Maltańskie ġbejniet to małe krążki świeżego sera owczego lub koziego. U nas najbliższy będzie zwarty kozi serek twarogowy, a w ostateczności grube plastry odsączonej ricotty.",
+  "make_ahead": "Sama zupa warzywna postoi w lodówce 3 dni. Jajka i ser dodaj po odgrzaniu, tuż przed jedzeniem.",
+  "pairing": "Chrupiący chleb natarty pomidorem i skropiony oliwą, do tego lekkie białe wino.",
+  "inspired_by": "wiejska kuchnia Malty"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [3, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "onion", "about 150 g, chopped", "cebula", "ok. 150 g, posiekana"],
+   [2, "", "garlic cloves", "sliced", "ząbki czosnku", "w plasterkach"],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [300, "g", "waxy potatoes", "peeled, in 3 cm chunks", "ziemniaki sałatkowe", "obrane, w kawałkach 3 cm"],
+   [2, "", "carrots", "about 150 g in total, in thick slices", "marchewki", "ok. 150 g razem, w grubych plasterkach"],
+   [1, "", "kohlrabi", "about 200 g, peeled, in 2 cm cubes", "kalarepa", "ok. 200 g, obrana, w kostce 2 cm"],
+   [1200, "ml", "vegetable stock", "hot", "bulion warzywny", "gorący"],
+   [300, "g", "cauliflower", "in florets", "kalafior", "podzielony na różyczki"],
+   [120, "g", "fresh broad beans", "young, podded weight; frozen are fine, slip off thick skins", "świeży bób", "młody, waga bez strąków; może być mrożony, grubą skórkę zdejmij"],
+   [100, "g", "frozen peas", "or fresh, podded", "groszek mrożony", "albo świeży, wyłuskany"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [4, "", "eggs", "very fresh", "jajka", "bardzo świeże"],
+   [200, "g", "fresh goat's cheese", "firm, in 4 rounds; in place of Maltese ġbejniet", "kozi serek twarogowy", "zwarty, w 4 krążkach; zamiast maltańskich ġbejniet"],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [null, "", "country bread", "crusty, to serve", "chleb wiejski", "chrupiący, do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 7,
+   "en": ["Soften the onion", "Heat the olive oil in a wide pot over medium heat and cook the onion for 6 minutes, until translucent. Add the garlic and stir for 1 minute."],
+   "pl": ["Zeszklij cebulę", "Rozgrzej oliwę w szerokim garnku na średnim ogniu i szklij cebulę 6 minut. Dorzuć czosnek i mieszaj jeszcze 1 minutę."]},
+  {"timer": 1,
+   "en": ["Fry the tomato purée", "Stir in the tomato purée and fry for 1 minute, until it darkens and coats the onion. This takes away its raw, tinny taste."],
+   "pl": ["Przesmaż koncentrat", "Dodaj koncentrat pomidorowy i smaż 1 minutę, mieszając, aż pociemnieje i oblepi cebulę. Dzięki temu straci surowy, metaliczny posmak."]},
+  {"timer": 12,
+   "en": ["Start with the hard vegetables", "Add the potatoes, carrots and kohlrabi and turn them in the oil. Pour in the hot stock, bring to the boil and simmer half-covered for 12 minutes."],
+   "pl": ["Ugotuj twarde warzywa", "Włóż ziemniaki, marchewki i kalarepę i wymieszaj, żeby pokryły się oliwą. Wlej gorący bulion, zagotuj, po czym gotuj na małym ogniu 12 minut pod uchyloną pokrywką."]},
+  {"timer": 10,
+   "en": ["Add the tender ones", "Add the cauliflower and broad beans and simmer for 7 minutes, then add the peas and cook for 3 minutes more. All the vegetables should be soft but whole. Season with salt and pepper."],
+   "pl": ["Dodaj resztę warzyw", "Dorzuć kalafior i bób, gotuj 7 minut, potem wsyp groszek i gotuj jeszcze 3 minuty. Warzywa mają być miękkie, ale całe. Dopraw solą i pieprzem."]},
+  {"timer": 4,
+   "en": ["Poach the eggs in the soup", "Turn the heat down until the surface barely moves. Break each egg into a cup and slide it in between the vegetables. Cover and cook for 4 minutes, until the whites are set and the yolks soft."],
+   "pl": ["Ugotuj jajka w zupie", "Zmniejsz ogień tak, żeby zupa ledwo pyrkała. Wbijaj jajka po jednym do filiżanki i wsuwaj między warzywa. Przykryj i gotuj 4 minuty: białka się zetną, żółtka zostaną miękkie."]},
+  {"timer": 2,
+   "en": ["Warm the cheese", "Lay the rounds of cheese on top of the vegetables, cover again and take the pot off the heat. After 2 minutes the cheese will be warm and soft at the edges but still in one piece."],
+   "pl": ["Podgrzej ser", "Na warzywach połóż krążki sera, przykryj i zdejmij garnek z ognia. Po 2 minutach ser będzie ciepły i miękki na brzegach, ale się nie rozpadnie."]},
+  {"timer": null,
+   "en": ["Serve", "Lift an egg and a round of cheese into each deep plate, ladle the soup around them and scatter with the parsley. Serve with crusty bread."],
+   "pl": ["Podaj", "Do każdego głębokiego talerza przełóż jajko i krążek sera, dookoła nalej zupy z warzywami i posyp natką. Podaj z chrupiącym chlebem."]}
+ ]
+}

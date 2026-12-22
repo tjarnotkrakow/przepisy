@@ -1,0 +1,74 @@
+{
+ "slug": "arepa-de-huevo",
+ "category": "Starter",
+ "country": "Colombia",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 35, "cook": 50, "rest": 10},
+ "serves": 6,
+ "kcal_est": 420,
+ "en": {
+  "title": "Arepa de Huevo",
+  "subtitle": "Fried corn cakes with a whole egg sealed inside, served with tomato hogao",
+  "cuisine": "Colombian",
+  "tags": ["fried", "street food", "eggs", "breakfast"],
+  "intro": "On Colombia's Caribbean coast these are fried in big pans by the roadside from early morning; the town of Luruaco even holds a festival for them. The arepa is fried once so that it puffs up like a pitta. Then you open a slit, pour in a raw egg, seal it and fry it again. The crust is crunchy, with a faint taste of anise.",
+  "chef_tip": "Everything depends on the first frying: keep spooning hot oil over the arepa and it will puff up and form a pocket. An arepa that stays flat has usually been rolled too thick or cracked at the edge. Do not try to fill a flat one: split it and eat it with hogao.",
+  "make_ahead": "The hogao keeps for 4 days in the fridge. The shaped raw arepas can wait for 3 hours between sheets of baking paper, covered with a damp cloth. Once filled, eat them straight away.",
+  "pairing": "Suero costeño, the coast's salty soured cream (thick soured cream with a pinch of salt comes close), and iced lemonade.",
+  "inspired_by": "street stalls on the Colombian Caribbean coast"
+ },
+ "pl": {
+  "title": "Arepa de huevo",
+  "subtitle": "Smażone placki kukurydziane z całym jajkiem w środku i pomidorowym sosem hogao",
+  "cuisine": "kolumbijska",
+  "tags": ["smażone", "street food", "jajka", "na śniadanie"],
+  "intro": "Jak jajko trafiło do środka? Placek smaży się najpierw sam, aż napuchnie jak pita. Wtedy nacina się go z boku, wlewa surowe jajko, zalepia dziurkę ciastem i smaży drugi raz. Na karaibskim wybrzeżu Kolumbii takie arepy sprzedaje się z ulicznych kotłów od samego rana, a miasteczko Luruaco urządza im nawet festiwal. Skórka jest chrupiąca, pachnie kukurydzą i lekko anyżem.",
+  "chef_tip": "Najważniejsze jest pierwsze smażenie. Polewaj placek z wierzchu gorącym olejem, a napuchnie i zrobi się w nim kieszeń. Jeśli został płaski, był za gruby albo miał pęknięty brzeg. Takiego nie napełniaj, tylko przekrój go i zjedz z hogao.",
+  "make_ahead": "Hogao przechowasz w lodówce do 4 dni. Surowe placki mogą poczekać 3 godziny, przełożone papierem do pieczenia i przykryte wilgotną ściereczką. Arepy z jajkiem jedz zaraz po usmażeniu.",
+  "pairing": "Na miejscu podaje się suero costeño, słoną kwaśną śmietanę. Zwykła gęsta śmietana ze szczyptą soli smakuje podobnie. Do picia lemoniada z lodem.",
+  "inspired_by": "uliczne stragany karaibskiego wybrzeża Kolumbii"
+ },
+ "ingredients": [
+  {"en": "For the arepas", "pl": "Arepy", "items": [
+   [200, "g", "precooked white cornmeal", "masarepa; the yellow kind if you can find it", "mąka kukurydziana na arepy (masarepa)", "najlepiej żółta; zwykła mąka kukurydziana się nie nadaje"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "aniseed", "whole seeds", "anyż", "całe ziarenka"],
+   [310, "ml", "warm water", "", "ciepła woda", ""],
+   [6, "", "eggs", "small, size S", "jajek", "małych, rozmiar S"],
+   [1000, "ml", "sunflower oil", "for deep-frying", "olej słonecznikowy", "do głębokiego smażenia"]
+  ]},
+  {"en": "For the hogao", "pl": "Hogao", "items": [
+   [2, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [4, "", "spring onions", "finely chopped", "dymki", "drobno posiekane"],
+   [2, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [400, "g", "tomatoes", "ripe, grated", "pomidory", "dojrzałe, starte na grubej tarce"],
+   [0.5, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Cook the hogao", "Heat 2 tablespoons of oil and soften the spring onions and garlic for 3 minutes. Add the tomatoes, cumin and half a teaspoon of salt and cook over a medium heat for about 15 minutes, until the sauce is thick and the oil shows at the edges. Leave to cool."],
+   "pl": ["Usmaż hogao", "Na 2 łyżkach oleju zeszklij dymkę z czosnkiem, około 3 minut. Dodaj pomidory, kumin i pół łyżeczki soli. Smaż na średnim ogniu około 15 minut, aż sos zgęstnieje, a na brzegach pokaże się olej. Odstaw do ostygnięcia."]},
+  {"timer": 10,
+   "en": ["Make the dough", "Mix the cornmeal with 1 tsp of salt, the sugar and aniseed. Pour in the warm water, stir and leave for 10 minutes to swell. Knead for 2 minutes until smooth and soft like modelling clay; wet your hands if it cracks."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj masarepę z 1 łyżeczką soli, cukrem i anyżem. Wlej ciepłą wodę, zamieszaj i zostaw na 10 minut, żeby mąka napęczniała. Zagniataj 2 minuty, aż ciasto będzie gładkie i miękkie jak plastelina. Jeśli pęka, zwilż dłonie wodą."]},
+  {"timer": null,
+   "en": ["Shape the discs", "Set aside a ball of dough the size of a walnut for sealing. Divide the rest into 6 balls and press each between two sheets of baking paper into a disc 12 cm across and 6–7 mm thick. Smooth any cracks in the edge with a wet finger."],
+   "pl": ["Uformuj placki", "Odłóż kawałek ciasta wielkości orzecha włoskiego do zalepiania. Resztę podziel na 6 kulek i każdą rozpłaszcz między dwoma arkuszami papieru do pieczenia na krążek o średnicy 12 cm i grubości 6–7 mm. Pęknięcia na brzegach wygładź mokrym palcem."]},
+  {"timer": 15,
+   "en": ["Fry until puffed", "Heat the 1000 ml of oil to 180°C in a wide, deep pan. Fry 2 arepas at a time for about 4 minutes, spooning oil over the top, until they puff up and are set but still pale. Drain and leave for 2 minutes, until you can hold them in a cloth."],
+   "pl": ["Usmaż pierwszy raz", "W szerokim, głębokim garnku rozgrzej 1000 ml oleju do 180°C. Smaż po 2 arepy, każdą partię około 4 minut, polewając je z wierzchu olejem, aż napuchną i stwardnieją, ale jeszcze się nie zrumienią. Osącz i odczekaj 2 minuty, aż da się je złapać przez ściereczkę."]},
+  {"timer": null,
+   "en": ["Pour in the egg", "Cut a slit 3–4 cm long in the edge of an arepa, where the pocket is. Break an egg into a cup, hold the arepa upright and pour the egg in. Press a flattened bit of the reserved dough over the slit and smooth it down."],
+   "pl": ["Wlej jajko", "Natnij brzeg arepy na długość 3–4 cm, tam gdzie zrobiła się kieszeń. Wbij jajko do filiżanki, ustaw placek pionowo i wlej je do środka. Szczelinę zalep rozpłaszczonym kawałkiem odłożonego ciasta i dobrze wygładź."]},
+  {"timer": 15,
+   "en": ["Fry a second time", "Slide each arepa back into the oil, sealed side first, as soon as it is filled. Fry at 180°C for 4–5 minutes, turning once, until deep golden; the white will be set and the yolk just soft. For a firm yolk allow 1 minute more."],
+   "pl": ["Usmaż drugi raz", "Każdą arepę wkładaj do oleju zaraz po napełnieniu, zalepionym brzegiem w dół. Smaż w 180°C 4–5 minut i raz odwróć. Gdy skórka mocno się zezłoci, białko będzie ścięte, a żółtko jeszcze miękkie. Jeśli wolisz twarde, dodaj 1 minutę."]},
+  {"timer": null,
+   "en": ["Drain and serve", "Drain on a rack or kitchen paper. Serve hot, one per person, with the hogao spooned on after the first bite. Be careful, as the filling holds its heat for a long time."],
+   "pl": ["Osącz i podaj", "Odsącz arepy na kratce albo na papierowym ręczniku. Podawaj gorące, po jednej na osobę. Hogao nakłada się łyżeczką do środka, już po odgryzieniu pierwszego kawałka. Uważaj, bo jajko w środku długo trzyma ciepło."]}
+ ]
+}

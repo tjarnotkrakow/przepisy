@@ -1,0 +1,66 @@
+{
+ "slug": "ballokume",
+ "category": "Dessert",
+ "country": "Albania",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 25, "rest": 45},
+ "serves": 16,
+ "kcal_est": 270,
+ "en": {
+  "title": "Ballokume",
+  "subtitle": "Large golden cornmeal biscuits with butter and vanilla, baked for Albania's Summer Day",
+  "cuisine": "Albanian",
+  "tags": ["biscuits", "festive", "spring", "make ahead"],
+  "intro": "On 14 March, Summer Day, when Albania greets the end of winter, people in Elbasan eat ballokume in the street and carry boxes of them home. The biscuits are as big as a palm, crisp at the edge and dense in the middle, with a clear taste of butter and maize. Traditionally the dough is beaten with a wooden spoon in a copper pot, long enough to make your arm ache.",
+  "chef_tip": "The cornmeal must be as fine as wheat flour. If yours feels gritty, blitz it in a blender in batches and sift it. Polenta will not work: the biscuits turn sandy and fall apart.",
+  "make_ahead": "They keep for a week in a closed tin and are at their best on the second day, when the middle has softened. The shaped raw biscuits can be frozen and baked from frozen, 3 minutes longer.",
+  "pairing": "Turkish-style coffee or a glass of cold milk.",
+  "inspired_by": "Summer Day baking in Elbasan"
+ },
+ "pl": {
+  "title": "Ballokume",
+  "subtitle": "Duże, złote ciastka z mąki kukurydzianej, masła i jajek, pieczone w Albanii na Dzień Lata",
+  "cuisine": "albańska",
+  "tags": ["ciasteczka", "na święta", "wiosna", "do zrobienia wcześniej"],
+  "intro": "14 marca Albańczycy obchodzą Dzień Lata, czyli koniec zimy. W Elbasanie je się wtedy ballokume prosto na ulicy, a do domu niesie całe pudełko. Ciastka są wielkie jak dłoń, z brzegu chrupiące, w środku zbite i wilgotne, wyraźnie maślane i kukurydziane. Tradycyjnie ciasto uciera się drewnianą łyżką w miedzianym kotle, tak długo, aż rozboli ręka.",
+  "chef_tip": "Mąka kukurydziana musi być drobna jak pszenna. Jeśli wyczuwasz pod palcami ziarenka, zmiel ją partiami w blenderze i przesiej. Kasza kukurydziana się nie nada, bo ciastka zgrzytałyby w zębach i się rozsypywały.",
+  "make_ahead": "W zamkniętej puszce wytrzymają tydzień, a najlepsze są drugiego dnia, gdy środek trochę zmięknie. Uformowane surowe ciastka możesz zamrozić i piec bez rozmrażania, o 3 minuty dłużej.",
+  "pairing": "Kawa po turecku albo szklanka zimnego mleka.",
+  "inspired_by": "wypieki na Dzień Lata w Elbasanie"
+ },
+ "ingredients": [
+  {"en": "For the biscuits", "pl": "Ciastka", "items": [
+   [200, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [300, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [2, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [2, "", "egg yolks", "at room temperature", "żółtka", "w temperaturze pokojowej"],
+   [2, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [400, "g", "cornmeal", "very fine, sifted", "mąka kukurydziana", "bardzo drobna, przesiana"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Beat the butter and sugar", "Beat the soft butter with the sugar for 8–10 minutes with an electric mixer, until almost white and fluffy. By hand allow twice as long. There is no baking powder here, so the air you beat in now is all the lift the biscuits get."],
+   "pl": ["Utrzyj masło z cukrem", "Miękkie masło ucieraj z cukrem mikserem przez 8–10 minut, aż będzie prawie białe i puszyste. Ręcznie potrwa to dwa razy dłużej. W cieście nie ma proszku do pieczenia, więc spulchni je tylko to powietrze, które teraz wtłoczysz mikserem."]},
+  {"timer": null,
+   "en": ["Add the eggs", "Add the eggs one at a time and then the yolks, beating for a minute after each. Mix in the vanilla and salt. If the mixture looks curdled, stir in a tablespoon of the cornmeal."],
+   "pl": ["Dodaj jajka", "Wbijaj po jednym jajku, potem dodaj żółtka i za każdym razem miksuj przez minutę. Wmieszaj wanilię i sól. Jeśli masa się zważy, dosyp łyżkę odmierzonej mąki kukurydzianej."]},
+  {"timer": 5,
+   "en": ["Work in the cornmeal", "Add the cornmeal in four parts, switching to a wooden spoon when the dough gets heavy. Then work it by hand for about 5 minutes, until it is smooth, soft and only slightly sticky."],
+   "pl": ["Dodaj mąkę", "Dodawaj mąkę kukurydzianą w czterech partiach, a gdy masa zgęstnieje, zamień mikser na drewnianą łyżkę. Na koniec wyrabiaj ręką około 5 minut, aż ciasto będzie gładkie, miękkie i tylko lekko lepkie."]},
+  {"timer": 30,
+   "en": ["Chill the dough", "Cover the bowl and put it in the fridge for 30 minutes. The cornmeal absorbs moisture during this time, and the biscuits spread less in the oven."],
+   "pl": ["Schłodź ciasto", "Przykryj miskę i wstaw do lodówki na 30 minut. Mąka kukurydziana wchłonie w tym czasie wilgoć i ciastka mniej się rozpłyną w piekarniku."]},
+  {"timer": null,
+   "en": ["Shape the biscuits", "Heat the oven to 170°C fan. Divide the dough into 16 pieces of about 65 g, roll into balls and flatten to 1.5 cm thick. Lay them well apart on two trays lined with baking paper, 8 on each. The edges will crack a little, which is normal."],
+   "pl": ["Uformuj ciastka", "Rozgrzej piekarnik do 170°C z termoobiegiem. Podziel ciasto na 16 części po około 65 g, zrób kulki i spłaszcz je do grubości 1,5 cm. Ułóż w dużych odstępach na dwóch blachach z papierem do pieczenia, po 8 na każdej. Brzegi trochę popękają, tak ma być."]},
+  {"timer": 25,
+   "en": ["Bake until just golden", "Bake both trays together for 20–25 minutes, swapping them halfway through. The biscuits should be golden at the edges and pale yellow in the middle, and still soft to the touch."],
+   "pl": ["Upiecz na jasnozłoto", "Piecz obie blachy naraz przez 20–25 minut, w połowie czasu zamień je miejscami. Ciastka mają być złote na brzegach, jasnożółte na środku i wciąż miękkie pod palcem."]},
+  {"timer": 15,
+   "en": ["Cool on the tray", "Leave the biscuits on the trays for 15 minutes. They are fragile while hot and firm up as they cool. Move to a rack and let them go completely cold."],
+   "pl": ["Ostudź na blasze", "Zostaw ciastka na blachach na 15 minut. Gorące są kruche i łatwo się łamią, a stygnąc, twardnieją. Potem przełóż je na kratkę i poczekaj, aż całkiem wystygną."]}
+ ]
+}

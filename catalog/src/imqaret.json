@@ -1,0 +1,75 @@
+{
+ "slug": "imqaret",
+ "category": "Dessert",
+ "country": "Malta",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 60, "cook": 30, "rest": 30},
+ "serves": 8,
+ "kcal_est": 640,
+ "en": {
+  "title": "Imqaret",
+  "subtitle": "Deep-fried date pastries with aniseed, orange and vanilla ice cream",
+  "cuisine": "Maltese",
+  "tags": ["pastry", "fried", "street food", "fruit"],
+  "intro": "You smell the aniseed before you see the stall. In Valletta and at village feasts imqaret are fried to order and handed over in a paper bag, far too hot to eat. The pastry is thin and blistered, the date filling soft, with orange and clove. Restaurants serve them with vanilla ice cream, which melts at once.",
+  "chef_tip": "Press the edges firmly and keep the filling away from them, because sugar that leaks into the oil burns and turns the whole batch bitter. Any that do open can be saved with a dab of water and a pinch.",
+  "make_ahead": "Freeze the raw pastries in one layer and fry them from frozen at 160°C for 6 minutes. The date paste keeps for a week in the fridge.",
+  "pairing": "Black tea with a slice of orange, or a small strong coffee.",
+  "inspired_by": "street stalls in Valletta"
+ },
+ "pl": {
+  "title": "Imqaret",
+  "subtitle": "Smażone ciastka z daktylami, anyżem i skórką pomarańczową, podawane z lodami",
+  "cuisine": "maltańska",
+  "tags": ["wypieki", "smażone", "street food", "owoce"],
+  "intro": "Najpierw czuć anyż, dopiero potem widać stragan. W Valletcie i na wiejskich odpustach imqaret smaży się na bieżąco i podaje w papierowej torebce, tak gorące, że trzeba chwilę odczekać. Ciasto jest cienkie i pełne pęcherzyków, a w środku kryje się miękka masa daktylowa z pomarańczą i goździkami. W restauracjach dostaniesz do nich gałkę lodów waniliowych.",
+  "chef_tip": "Porządnie zlepiaj brzegi i nie nakładaj nadzienia zbyt blisko nich. Jeśli daktyle wypłyną do oleju, cukier się przypali i zgorzknieje cała partia. Pęknięcie wystarczy zwilżyć wodą i zacisnąć palcami.",
+  "make_ahead": "Surowe ciastka zamroź w jednej warstwie i smaż prosto z zamrażarki, 6 minut w 160°C. Samą masę daktylową można trzymać w lodówce przez tydzień.",
+  "pairing": "Czarna herbata z plasterkiem pomarańczy albo mała mocna kawa.",
+  "inspired_by": "stragany na ulicach Valletty"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [300, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "typ 450–550, plus trochę do podsypania"],
+   [100, "g", "semolina", "fine", "kasza manna", "drobna"],
+   [40, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [80, "g", "unsalted butter", "cold, diced", "masło", "zimne, w kostkach"],
+   [2, "tbsp", "orange blossom water", "", "woda z kwiatu pomarańczy", ""],
+   [120, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [400, "g", "dried dates", "stoned, chopped", "suszone daktyle", "bez pestek, posiekane"],
+   [120, "ml", "water", "", "woda", ""],
+   [2, "tsp", "orange zest", "finely grated, from 1 unwaxed orange", "skórka otarta z pomarańczy", "drobno starta z 1 niewoskowanej pomarańczy"],
+   [1, "tsp", "aniseed", "lightly crushed", "anyż", "lekko utłuczony"],
+   [0.25, "tsp", "ground cloves", "", "goździki mielone", ""],
+   [1, "tbsp", "orange blossom water", "", "woda z kwiatu pomarańczy", ""]
+  ]},
+  {"en": "For frying and serving", "pl": "Smażenie i podanie", "items": [
+   [1000, "ml", "sunflower oil", "for deep-frying", "olej słonecznikowy", "do głębokiego smażenia"],
+   [400, "g", "vanilla ice cream", "", "lody waniliowe", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the dough", "Mix the flour, semolina, sugar and salt, then rub in the butter until it looks like breadcrumbs. Add 2 tbsp of orange blossom water and 120 ml of water and knead for 3–4 minutes to a smooth, firm dough. Wrap and rest for 30 minutes at room temperature, so the semolina softens."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę, kaszę mannę, cukier i sól, a potem rozetrzyj z masłem na kruszonkę. Dodaj 2 łyżki wody z kwiatu pomarańczy i 120 ml zwykłej wody i zagniataj 3–4 minuty, aż ciasto będzie gładkie i zwarte. Zawiń i odłóż na 30 minut w temperaturze pokojowej, żeby kasza zmiękła."]},
+  {"timer": 8,
+   "en": ["Cook the date filling", "Put the dates in a small pan with 120 ml of water, the orange zest, aniseed and cloves. Cook over low heat for about 8 minutes, mashing with a spoon, until you have a thick paste that holds its shape. Stir in 1 tbsp of orange blossom water and leave to cool."],
+   "pl": ["Ugotuj masę daktylową", "Włóż daktyle do rondelka, dodaj 120 ml wody, skórkę pomarańczową, anyż i goździki. Gotuj na małym ogniu około 8 minut, rozgniatając owoce łyżką, aż powstanie gęsta pasta, która trzyma kształt. Wmieszaj 1 łyżkę wody z kwiatu pomarańczy i ostudź."]},
+  {"timer": null,
+   "en": ["Roll out the strips", "Halve the dough. On a lightly floured surface roll each half into a rectangle about 45 × 20 cm and 3 mm thick, then cut it lengthwise in two. You will have 4 strips, each 10 cm wide."],
+   "pl": ["Rozwałkuj ciasto", "Podziel ciasto na pół. Każdą część rozwałkuj na lekko podsypanym blacie na prostokąt około 45 × 20 cm, grubości 3 mm, i przekrój wzdłuż na dwa pasy. Razem będą 4 pasy szerokości 10 cm."]},
+  {"timer": null,
+   "en": ["Fill and cut", "Divide the filling into 4 and roll each part with damp hands into a rope as long as the strips. Lay it just off centre, moisten the edges with water, fold the dough over and press to seal. Flatten slightly and cut each roll on the diagonal into 8 pieces, 32 in all."],
+   "pl": ["Nałóż nadzienie i pokrój", "Masę daktylową podziel na 4 części i wilgotnymi dłońmi uformuj z nich wałeczki tak długie jak pasy. Połóż je wzdłuż pasów, tuż obok środka, zwilż brzegi ciasta wodą, złóż pasy na pół i mocno sklej. Lekko spłaszcz i pokrój każdy na ukos na 8 kawałków, w sumie na 32."]},
+  {"timer": 16,
+   "en": ["Deep-fry the pastries", "Heat the sunflower oil to 170°C in a deep pan, no more than a third full. Fry 8 pieces at a time for about 4 minutes, turning once, until deep golden and blistered. The four batches take around 16 minutes. Drain on kitchen paper."],
+   "pl": ["Usmaż ciastka", "W głębokim garnku rozgrzej olej do 170°C; niech zajmuje najwyżej jedną trzecią wysokości. Smaż po 8 sztuk przez około 4 minuty, raz obracając, aż będą mocno złote i pokryją się pęcherzykami. Cztery partie zajmą około 16 minut. Odsącz na papierowym ręczniku."]},
+  {"timer": null,
+   "en": ["Serve warm", "Let the imqaret cool for 5 minutes, because the filling holds the heat for a long time. Serve 4 per person with a small scoop of vanilla ice cream alongside."],
+   "pl": ["Podaj na ciepło", "Odczekaj 5 minut, bo nadzienie długo trzyma temperaturę i łatwo się nim poparzyć. Podawaj po 4 ciastka na osobę, z małą gałką lodów waniliowych obok."]}
+ ]
+}

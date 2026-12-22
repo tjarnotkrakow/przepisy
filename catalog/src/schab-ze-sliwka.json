@@ -1,0 +1,76 @@
+{
+ "slug": "schab-ze-sliwka",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 90, "rest": 735},
+ "serves": 6,
+ "kcal_est": 490,
+ "en": {
+  "title": "Schab ze Śliwką",
+  "subtitle": "Roast pork loin with a core of prunes, marjoram and a white wine gravy",
+  "cuisine": "Polish",
+  "tags": ["pork", "roast", "for guests", "festive"],
+  "intro": "Cut into it and every slice has a dark, sticky circle of prune in the middle. That is why this roast turns up at christenings, Easter lunches and whenever the good plates come out. The prunes also do a job: loin is lean and dries out fast, and they feed it moisture from the inside. Leftovers, sliced cold, are better than any ham.",
+  "chef_tip": "Use a thermometer. At 65°C in the middle of the meat the loin is juicy; at 75°C it is dry, and no gravy will save it. If the prunes are hard, soak them in hot water for 10 minutes and pat dry.",
+  "make_ahead": "Marinate it the day before. The cooked roast keeps for 3 days in the fridge; slice it cold for sandwiches or warm the slices gently in the gravy.",
+  "pairing": "An off-dry Riesling, or a dry cider if you prefer apples with pork.",
+  "inspired_by": "Polish celebration lunches"
+ },
+ "pl": {
+  "title": "Schab ze śliwką",
+  "subtitle": "Pieczony w całości, z suszonymi śliwkami w środku i sosem na białym winie",
+  "cuisine": "polska",
+  "tags": ["wieprzowina", "pieczeń", "dla gości", "na święta"],
+  "intro": "Efektowny, a wcale nie trudny: wystarczy długi nóż i odrobina cierpliwości przy upychaniu śliwek. Każdy plaster ma potem w środku ciemne, słodkie kółko. Śliwki pilnują też, żeby chudy schab nie wysechł. Na obiad podaje się go gorący, z sosem, a następnego dnia kroi cienko na kanapki zamiast wędliny.",
+  "chef_tip": "Przyda się termometr. Schab wyjęty przy 65°C w środku mięsa jest soczysty, przy 75°C już suchy i żaden sos tego nie naprawi. Twarde śliwki namocz przez 10 minut w gorącej wodzie i osusz.",
+  "make_ahead": "Zamarynuj mięso poprzedniego dnia. Upieczone postoi w lodówce 3 dni: krój je na zimno do chleba albo podgrzej plastry w sosie na małym ogniu.",
+  "pairing": "Półwytrawny riesling albo wytrawny cydr, bo wieprzowina lubi jabłka.",
+  "inspired_by": "odświętne obiady w polskim domu"
+ },
+ "ingredients": [
+  {"en": "For the pork", "pl": "Mięso", "items": [
+   [1200, "g", "pork loin", "in one even piece", "schab bez kości", "w jednym równym kawałku"],
+   [180, "g", "prunes", "soft, pitted", "suszone śliwki", "miękkie, bez pestek"],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [2, "tbsp", "Dijon mustard", "or Polish sarepska", "musztarda dijon", "albo sarepska"],
+   [1, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [2, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For roasting and the gravy", "pl": "Pieczenie i sos", "items": [
+   [2, "", "onions", "about 100 g each, thickly sliced", "cebule", "po ok. 100 g, pokrojone w grube plastry"],
+   [150, "ml", "dry white wine", "", "białe wino wytrawne", ""],
+   [150, "ml", "water", "", "woda", ""],
+   [20, "g", "unsalted butter", "cold", "masło", "zimne"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Tunnel the loin", "Pat the meat dry. Push a long, narrow knife through the centre from one end and then from the other, so that the cuts meet, and turn it to open a tunnel about 2 cm wide. Widen it with the handle of a wooden spoon."],
+   "pl": ["Zrób tunel w schabie", "Osusz mięso. Długi, wąski nóż wbij w sam środek z jednej strony, potem z drugiej, tak żeby nacięcia się spotkały. Obróć nim, robiąc otwór szerokości około 2 cm, i poszerz go trzonkiem drewnianej łyżki."]},
+  {"timer": null,
+   "en": ["Push in the prunes", "Stuff the prunes into the tunnel one after another, pushing with the spoon handle from both ends, until they form a solid line with no gaps. Tie the loin with string every 4 cm so that it keeps its shape."],
+   "pl": ["Nadziej śliwkami", "Wkładaj śliwki jedna za drugą i dopychaj trzonkiem łyżki z obu stron, aż wypełnią cały tunel bez przerw. Obwiąż schab nicią kuchenną co 4 cm, żeby zachował kształt."]},
+  {"timer": 720,
+   "en": ["Marinate overnight", "Mix the garlic, mustard, marjoram, 1 tablespoon of the oil, the salt and the pepper into a paste. Rub it all over the meat, cover and leave in the fridge for 12 hours, or at least for 2 hours if you are short of time. Take it out while the oven heats."],
+   "pl": ["Zamarynuj na noc", "Rozetrzyj czosnek z musztardą, majerankiem, 1 łyżką oleju, solą i pieprzem. Natrzyj schab ze wszystkich stron, przykryj i wstaw do lodówki na 12 godzin, a kiedy brakuje czasu, choć na 2 godziny. Wyjmij go, gdy zaczniesz nagrzewać piekarnik."]},
+  {"timer": 8,
+   "en": ["Brown the meat", "Heat the oven to 160°C fan. Heat the remaining 1 tablespoon of oil in a large pan and brown the loin over a medium heat for 6–8 minutes, turning. Watch it closely, as mustard and garlic catch quickly."],
+   "pl": ["Obsmaż schab", "Rozgrzej piekarnik do 160°C z termoobiegiem. Na dużej patelni rozgrzej pozostałą 1 łyżkę oleju i obsmaż mięso na średnim ogniu 6–8 minut, obracając. Nie odchodź od kuchenki, bo musztarda i czosnek łatwo się przypalają."]},
+  {"timer": 70,
+   "en": ["Roast to 65°C", "Spread the onions in a roasting tin and set the loin on top. Pour the wine and water around it. Roast for 65–75 minutes, basting twice with the juices, until the meat reaches 65°C; push the thermometer into the pork, not the prunes."],
+   "pl": ["Upiecz do 65°C", "Rozłóż cebulę w brytfannie i połóż na niej schab. Obok wlej wino i wodę. Piecz 65–75 minut, w trakcie dwa razy polewając mięso sosem, aż osiągnie w środku 65°C. Termometr wbijaj w mięso, nie w śliwki."]},
+  {"timer": 15,
+   "en": ["Let it rest", "Move the loin to a board, cover loosely with foil and leave for 15 minutes. Cut straight away, it would leave its juice on the board."],
+   "pl": ["Daj mięsu odpocząć", "Przełóż schab na deskę, przykryj luźno folią i odczekaj 15 minut. Pokrojony od razu zostawiłby cały sok na desce."]},
+  {"timer": 5,
+   "en": ["Finish the gravy", "Pour the juices and onions into a small pan and boil for about 5 minutes, until slightly syrupy. Off the heat, whisk in the cold butter. Blend the sauce or leave the onions in pieces."],
+   "pl": ["Dokończ sos", "Przelej sos z cebulą do rondelka i gotuj około 5 minut, aż trochę zgęstnieje. Zdejmij z ognia i wmieszaj zimne masło. Możesz go zmiksować albo zostawić z kawałkami cebuli."]},
+  {"timer": null,
+   "en": ["Slice and serve", "Remove the string and cut the loin into 12 slices about 1.5 cm thick, 2 per person. Spoon the hot gravy over them. Potatoes or kopytka and beetroot go well on the side."],
+   "pl": ["Pokrój i podaj", "Zdejmij nić i pokrój schab na 12 plastrów grubości około 1,5 cm, po 2 na osobę. Polej gorącym sosem. Do tego ziemniaki albo kopytka i buraczki."]}
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "slug": "pajeon",
+ "category": "Starter",
+ "country": "South Korea",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 20, "rest": 0},
+ "serves": 4,
+ "kcal_est": 310,
+ "en": {
+  "title": "Pajeon",
+  "subtitle": "Crisp spring onion pancakes with a soy and vinegar dip",
+  "cuisine": "Korean",
+  "tags": ["pancakes", "fried", "snack", "vegan"],
+  "intro": "In Korea, rain means pajeon: people say the batter hitting the hot pan sounds like raindrops. The pancake is packed with spring onions, with just enough batter to hold them together, crisp at the edges and softer in the middle. It is cut into pieces, set in the middle of the table and dipped in a sharp soy sauce.",
+  "chef_tip": "The liquid should be ice-cold and the pan well heated, with more oil than you would use for ordinary pancakes. That, together with the rice flour, is what makes the edges crisp.",
+  "make_ahead": "Cut the spring onions and mix the sauce a few hours ahead. Mix the batter just before frying, or the bubbles from the water will be gone.",
+  "pairing": "Makgeolli is the classic choice; a cold lager or barley tea is good too.",
+  "inspired_by": "Korean home cooking"
+ },
+ "pl": {
+  "title": "Pajeon",
+  "subtitle": "Chrupiące placki z dymką i sosem sojowym z octem do maczania",
+  "cuisine": "koreańska",
+  "tags": ["naleśniki", "smażone", "przekąska", "wegańskie"],
+  "intro": "Kiedy w Korei pada, smaży się pajeon – mówi się, że ciasto wylane na gorącą patelnię szumi jak deszcz. Dymki jest w nim dużo, a ciasta tylko tyle, żeby ją skleić. Brzegi są chrupiące, środek bardziej miękki. Placek kroi się na kawałki, stawia na środku stołu i macza w sosie sojowym z octem.",
+  "chef_tip": "Woda ma być lodowata, patelnia dobrze rozgrzana, a oleju trzeba więcej niż do zwykłych naleśników. Dzięki temu i dzięki mące ryżowej brzegi będą chrupiące. Najlepsza jest cienka dymka; grubsze cebulki przekrój wzdłuż.",
+  "make_ahead": "Dymkę możesz pokroić, a sos wymieszać kilka godzin wcześniej. Ciasto zrób tuż przed smażeniem, bo z wody ucieknie gaz.",
+  "pairing": "Klasycznie makgeolli, ale pasuje też zimny lager albo herbata jęczmienna.",
+  "inspired_by": "koreańska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the pancakes", "pl": "Placki", "items": [
+   [250, "g", "spring onions", "trimmed, thick bulbs halved lengthways", "dymka", "oczyszczona, grubsze cebulki przekrojone wzdłuż"],
+   [150, "g", "plain flour", "", "mąka pszenna", ""],
+   [30, "g", "rice flour", "", "mąka ryżowa", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [150, "ml", "cold water", "from the fridge", "zimna woda", "z lodówki"],
+   [100, "ml", "ice-cold sparkling water", "", "lodowata woda gazowana", ""],
+   [4, "tbsp", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"]
+  ]},
+  {"en": "For the dipping sauce", "pl": "Sos do maczania", "items": [
+   [3, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [1, "tbsp", "rice vinegar", "", "ocet ryżowy", ""],
+   [1, "tsp", "toasted sesame seeds", "", "prażony sezam", ""],
+   [1, "", "red chilli", "thinly sliced, deseeded for less heat", "czerwona papryczka chili", "cienko pokrojona, bez pestek, jeśli ma być łagodniej"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Cut the spring onions", "Finely slice about 1 tbsp of the green tops for the sauce. Cut all the rest, white and green, into 5 cm lengths."],
+   "pl": ["Pokrój dymkę", "Odkrój trochę szczypioru i drobno posiekaj: potrzebujesz około 1 łyżki do sosu. Całą resztę, białą i zieloną, pokrój na kawałki długości 5 cm."]},
+  {"timer": null,
+   "en": ["Mix the sauce", "Stir together the soy sauce, rice vinegar, sesame seeds, chilli and the chopped spring onion tops. Set aside while you fry."],
+   "pl": ["Zrób sos", "Wymieszaj sos sojowy z octem ryżowym, sezamem, chili i posiekanym szczypiorem. Odstaw na czas smażenia."]},
+  {"timer": null,
+   "en": ["Mix the batter", "Whisk the plain flour, rice flour and salt with the cold water until smooth. Pour in the sparkling water and stir only briefly; a few small lumps do no harm. The batter should be like pouring cream."],
+   "pl": ["Wymieszaj ciasto", "Wymieszaj trzepaczką obie mąki i sól z zimną wodą na gładkie ciasto. Wlej wodę gazowaną i zamieszaj tylko kilka razy, drobne grudki nie przeszkadzają. Ciasto ma się lać jak śmietanka."]},
+  {"timer": 5,
+   "en": ["Fry the first side", "Heat 1 tbsp of the oil in a 24–26 cm frying pan over medium-high heat until it shimmers. Spread half the spring onions over the pan and pour half the batter over and between them. Fry for 4–5 minutes, until the underside is golden and the edges are dry."],
+   "pl": ["Usmaż pierwszą stronę", "Na patelni o średnicy 24–26 cm mocno rozgrzej 1 łyżkę oleju na dość dużym ogniu. Rozłóż połowę dymki i zalej ją połową ciasta, tak żeby wypełniło przerwy. Smaż 4–5 minut, aż spód się zezłoci, a brzegi będą suche."]},
+  {"timer": 4,
+   "en": ["Turn and fry the second side", "Turn the pancake with a wide spatula, or with the help of a plate, and pour another 1 tbsp of oil around the edge. Press down and fry for 3–4 minutes, until crisp."],
+   "pl": ["Odwróć i dosmaż", "Odwróć placek szeroką łopatką albo za pomocą talerza i wlej przy brzegu jeszcze 1 łyżkę oleju. Dociśnij i smaż 3–4 minuty, aż będzie chrupiący."]},
+  {"timer": 9,
+   "en": ["Fry the second pancake", "Slide the first pancake onto a rack so that it stays crisp. Fry the second in the same way with the rest of the spring onions, batter and oil."],
+   "pl": ["Usmaż drugi placek", "Pierwszy placek zsuń na kratkę, na talerzu by zmiękł. Tak samo usmaż drugi z reszty dymki, ciasta i oleju."]},
+  {"timer": null,
+   "en": ["Cut and serve", "Cut the pancakes into squares or wedges and serve at once, while the edges are still crisp, with the sauce in small bowls for dipping."],
+   "pl": ["Pokrój i podaj", "Pokrój placki w kwadraty albo trójkąty i podaj od razu, dopóki brzegi są chrupiące, z sosem w małych miseczkach."]}
+ ]
+}

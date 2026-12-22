@@ -1,0 +1,74 @@
+{
+ "slug": "matapa",
+ "category": "Main",
+ "country": "Mozambique",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 115, "rest": 0},
+ "serves": 6,
+ "kcal_est": 760,
+ "en": {
+  "title": "Matapa",
+  "subtitle": "Cassava leaves stewed with ground peanuts and coconut milk, topped with garlic prawns",
+  "cuisine": "Mozambican",
+  "tags": ["seafood", "coconut", "nuts", "slow-cooked"],
+  "intro": "Along the coast of Mozambique, matapa begins with the thud of a tall wooden mortar in which cassava leaves are pounded with garlic. They then simmer for a long time with ground peanuts and coconut milk, until the pot holds a thick, dark green stew, nutty and slightly sweet. Prawns or crab go in where the sea is close.",
+  "chef_tip": "Frozen pounded cassava leaves are sold in African and some Asian shops, often as feuilles de manioc or saka-saka. Never eat them raw or half-cooked: they contain compounds that release cyanide, and the hour of open boiling is there to remove them.",
+  "make_ahead": "The stew without prawns tastes even better the next day and freezes well for 2 months. Fry the prawns fresh, just before serving.",
+  "pairing": "A cold lager, or coconut water with a squeeze of lime.",
+  "inspired_by": "home cooking in southern Mozambique"
+ },
+ "pl": {
+  "title": "Matapa",
+  "subtitle": "Liście manioku duszone z orzeszkami ziemnymi i mleczkiem kokosowym, z krewetkami",
+  "cuisine": "mozambicka",
+  "tags": ["owoce morza", "kokos", "orzechy", "długo gotowane"],
+  "intro": "Gęsta, ciemnozielona, orzechowa i lekko słodka od kokosa – z wyglądu matapa przypomina szpinak, ale smakuje zupełnie inaczej. W Mozambiku liście manioku tłucze się z czosnkiem w wysokim drewnianym moździerzu, a potem długo gotuje z mielonymi orzeszkami. Na wybrzeżu dodaje się do nich krewetki albo kraba.",
+  "chef_tip": "Mrożone tłuczone liście manioku kupisz w sklepach afrykańskich i niektórych azjatyckich, często pod nazwą „saka-saka”. Nie wolno ich jeść na surowo ani niedogotowanych, bo zawierają związki, z których uwalnia się cyjanowodór. Dlatego przez pierwszą godzinę gotują się bez przykrycia.",
+  "make_ahead": "Sama matapa, bez krewetek, następnego dnia jest jeszcze lepsza, a w zamrażarce wytrzyma 2 miesiące. Krewetki usmaż tuż przed podaniem.",
+  "pairing": "Zimny lager albo woda kokosowa z sokiem z limonki.",
+  "inspired_by": "domowa kuchnia południowego Mozambiku"
+ },
+ "ingredients": [
+  {"en": "For the matapa", "pl": "Matapa", "items": [
+   [600, "g", "cassava leaves", "frozen, pounded; or 500 g kale and 200 g spinach, finely chopped", "liście manioku", "mrożone, tłuczone; albo 500 g jarmużu i 200 g szpinaku, drobno posiekane"],
+   [1200, "ml", "water", "", "woda", ""],
+   [200, "g", "peanuts", "raw, skinned", "orzeszki ziemne niesolone", "surowe, bez skórki"],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [400, "ml", "coconut milk", "full-fat", "mleczko kokosowe", "pełnotłuste"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the prawns", "pl": "Krewetki", "items": [
+   [600, "g", "raw prawns", "peeled weight, large", "surowe krewetki obrane", "duże"],
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "", "red chilli", "finely chopped", "czerwona papryczka chili", "drobno posiekana"],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [450, "g", "long-grain rice", "", "ryż długoziarnisty", ""],
+   [900, "ml", "water", "", "woda", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Boil the leaves", "Put the cassava leaves in a large pot with the 1200 ml water and bring to the boil. Simmer uncovered for 60 minutes, stirring now and then and topping up with hot water if the pot runs dry. Kale with spinach needs only 20 minutes and 500 ml water."],
+   "pl": ["Ugotuj liście", "Włóż liście manioku do dużego garnka, wlej 1200 ml wody i zagotuj. Gotuj bez przykrycia na małym ogniu 60 minut. Co jakiś czas zamieszaj, a jeśli woda wyparuje, dolej wrzątku. Jarmużowi ze szpinakiem wystarczy 20 minut i 500 ml wody."]},
+  {"timer": null,
+   "en": ["Grind the peanuts", "While the leaves cook, grind the peanuts in a food processor in short bursts, to the texture of fine breadcrumbs. Stop before they turn into butter."],
+   "pl": ["Zmiel orzeszki", "Gdy liście się gotują, zmiel orzeszki w malakserze, włączając go na krótko kilka razy. Mają wyglądać jak drobna bułka tarta. Nie miel dłużej, bo wyjdzie masło orzechowe."]},
+  {"timer": 40,
+   "en": ["Simmer with peanuts and coconut", "Stir the ground peanuts, onion, the 4 crushed garlic cloves, the coconut milk and 1 teaspoon of the salt into the leaves. Cook over low heat for 40 minutes, stirring often, because peanuts catch easily. The stew is ready when it is thick and beads of oil appear on top."],
+   "pl": ["Duś z orzeszkami i kokosem", "Dodaj do liści zmielone orzeszki, cebulę, 4 przeciśnięte ząbki czosnku, mleczko kokosowe i 1 łyżeczkę soli. Duś 40 minut na małym ogniu i często mieszaj, bo orzeszki łatwo się przypalają. Matapa jest gotowa, gdy zgęstnieje, a na wierzchu pokażą się kropelki tłuszczu."]},
+  {"timer": 25,
+   "en": ["Cook the rice", "Meanwhile, rinse the rice. Bring the 900 ml water to the boil with ½ teaspoon of salt, add the rice, cover and cook over the lowest heat for 15 minutes. Leave it covered for another 10 minutes off the heat."],
+   "pl": ["Ugotuj ryż", "W tym czasie opłucz ryż. Zagotuj 900 ml wody z ½ łyżeczki soli, wsyp ryż, przykryj i gotuj 15 minut na najmniejszym ogniu. Zdejmij z ognia i zostaw pod przykryciem jeszcze na 10 minut."]},
+  {"timer": 5,
+   "en": ["Fry the prawns", "Pat the prawns dry and season with the last ½ teaspoon of salt. Fry them in hot oil for 1–2 minutes on each side, until pink and firm. Add the chopped garlic and chilli for the last 30 seconds, then take the pan off the heat and pour in the lemon juice."],
+   "pl": ["Usmaż krewetki", "Osusz krewetki i dopraw pozostałą ½ łyżeczki soli. Smaż na rozgrzanym oleju 1–2 minuty z każdej strony, aż będą różowe i sprężyste. Na ostatnie 30 sekund dorzuć posiekany czosnek i papryczkę. Zdejmij patelnię z ognia i wlej sok z cytryny."]},
+  {"timer": null,
+   "en": ["Serve", "Taste the stew for salt. Stir half of the prawns and their garlicky oil into it, spoon it over the rice and put the remaining prawns on top. In Mozambique it is also eaten with xima, a stiff white maize porridge."],
+   "pl": ["Podaj", "Spróbuj, czy matapa jest dość słona. Wmieszaj połowę krewetek razem z czosnkowym olejem z patelni, nałóż na ryż, a resztę krewetek ułóż na wierzchu. W Mozambiku zamiast ryżu często podaje się ximę, gęstą papkę z białej mąki kukurydzianej."]}
+ ]
+}

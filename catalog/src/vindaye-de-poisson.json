@@ -1,0 +1,75 @@
+{
+ "slug": "vindaye-de-poisson",
+ "category": "Main",
+ "country": "Mauritius",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 20, "rest": 270},
+ "serves": 4,
+ "kcal_est": 720,
+ "en": {
+  "title": "Vindaye de Poisson",
+  "subtitle": "Fried tuna in a mustard, turmeric and vinegar pickle with small onions",
+  "cuisine": "Mauritian",
+  "tags": ["fish", "pickled", "make ahead", "summer"],
+  "intro": "Vindaye shares its roots with vindaloo, but on Mauritius it went its own way: crushed mustard seeds, plenty of turmeric, and onions that stay slightly crunchy. The fish is fried first and then left in the warm pickle for a few hours. It is eaten at room temperature, with rice or stuffed into a piece of baguette.",
+  "chef_tip": "Tuna is the usual choice, but cod loin, monkfish or swordfish work too. Avoid thin, flaky fillets, which break up when you turn them in the pickle.",
+  "make_ahead": "Best the next day. It keeps for 3 days in a glass or ceramic dish in the fridge; take it out 30 minutes before eating.",
+  "pairing": "A cold light lager or a dry white with good acidity, such as Sauvignon Blanc.",
+  "inspired_by": "Mauritian Creole home cooking"
+ },
+ "pl": {
+  "title": "Vindaye de poisson",
+  "subtitle": "Smażony tuńczyk w zalewie z gorczycy, kurkumy i octu, z małymi cebulkami",
+  "cuisine": "maurytyjska",
+  "tags": ["ryby", "marynowane", "do zrobienia wcześniej", "lato"],
+  "intro": "Kto lubi rybę w occie, szybko polubi też vindaye. To kuzyn indyjskiego vindaloo, tyle że zamiast ostrej pasty jest tu tłuczona gorczyca, dużo kurkumy i cebulki, które zostają lekko chrupiące. Usmażona ryba leży kilka godzin w zalewie, a potem je się ją w temperaturze pokojowej: z ryżem albo w kawałku bagietki.",
+  "chef_tip": "Zamiast tuńczyka możesz wziąć polędwicę z dorsza, żabnicę albo miecznika. Cienkie, delikatne filety się nie sprawdzą, bo rozpadną się przy mieszaniu z zalewą.",
+  "make_ahead": "Najlepsza jest następnego dnia. W szklanym lub ceramicznym naczyniu postoi w lodówce 3 dni; wyjmij ją 30 minut przed jedzeniem.",
+  "pairing": "Zimne jasne piwo albo białe wytrawne wino o wyraźnej kwasowości, na przykład sauvignon blanc.",
+  "inspired_by": "kreolska kuchnia domowa z Mauritiusa"
+ },
+ "ingredients": [
+  {"en": "For the fish", "pl": "Ryba", "items": [
+   [700, "g", "yellowfin tuna", "in steaks, cut into 3 cm chunks", "świeży tuńczyk", "w stekach, pokrojony w kawałki po 3 cm"],
+   [100, "ml", "neutral oil", "for frying the fish and the onions", "olej o neutralnym smaku", "do smażenia ryby i cebulek"]
+  ]},
+  {"en": "For the pickle", "pl": "Zalewa", "items": [
+   [3, "tbsp", "yellow mustard seeds", "", "gorczyca biała", ""],
+   [2, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [2, "tbsp", "white vinegar", "10% strength; with 5% vinegar use 4 tbsp and only 2 tbsp water", "ocet spirytusowy", "10%; octu winnego daj 4 łyżki, a wody tylko 2"],
+   [4, "tbsp", "water", "", "woda", ""],
+   [300, "g", "pearl onions", "peeled and halved; or small shallots", "małe cebulki (perłowe)", "obrane i przekrojone na pół; mogą być małe szalotki"],
+   [6, "", "garlic cloves", "sliced", "ząbków czosnku", "pokrojonych w plasterki"],
+   [15, "g", "fresh ginger", "cut into thin matchsticks", "świeży imbir", "pokrojony w cienkie słupki"],
+   [4, "", "green chillies", "slit lengthways", "zielone papryczki chili", "nacięte wzdłuż"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [800, "g", "cooked rice", "", "ugotowany ryż", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Mix the mustard paste", "Crush the mustard seeds coarsely in a mortar or spice grinder. Stir in 1½ teaspoons of the turmeric, the vinegar and the water, and leave for 10 minutes to thicken."],
+   "pl": ["Przygotuj pastę z gorczycy", "Utłucz gorczycę w moździerzu albo krótko zmiel, tak żeby zostały większe kawałki. Dodaj 1½ łyżeczki kurkumy, ocet i wodę, wymieszaj i odstaw na 10 minut, żeby pasta zgęstniała."]},
+  {"timer": null,
+   "en": ["Season the fish", "Pat the tuna very dry with kitchen paper. Rub it with 1 teaspoon of the salt and the remaining ½ teaspoon of turmeric."],
+   "pl": ["Dopraw rybę", "Bardzo dokładnie osusz tuńczyka papierowym ręcznikiem, bo mokry będzie pryskał. Natrzyj go 1 łyżeczką soli i pozostałą ½ łyżeczki kurkumy."]},
+  {"timer": 10,
+   "en": ["Fry the fish", "Heat the oil in a wide frying pan. Fry the tuna in two batches over medium-high heat, 4–5 minutes in all for each batch, turning the pieces, until golden outside and just cooked through. Lift it out into a glass or ceramic dish."],
+   "pl": ["Usmaż rybę", "Rozgrzej olej na szerokiej patelni. Smaż tuńczyka w dwóch partiach na średnio dużym ogniu, każdą łącznie 4–5 minut, obracając kawałki, aż się zezłocą i dojdą w środku. Przełóż go do szklanego lub ceramicznego naczynia."]},
+  {"timer": 6,
+   "en": ["Fry the onions", "Pour off all but about 4 tablespoons of the oil. Fry the onions for 4 minutes, until glossy but still firm. Add the garlic, ginger and chillies and fry for another 2 minutes without letting the garlic brown."],
+   "pl": ["Podsmaż cebulki", "Zostaw na patelni około 4 łyżek oleju, resztę odlej. Smaż cebulki 4 minuty: mają się zeszklić, ale pozostać jędrne. Dorzuć czosnek, imbir i papryczki i smaż jeszcze 2 minuty, pilnując, żeby czosnek nie zbrązowiał."]},
+  {"timer": 2,
+   "en": ["Add the paste", "Lower the heat, stir in the mustard paste and the remaining 1 teaspoon of salt, and cook for 2 minutes. The oil should turn deep yellow and the sharp smell of raw mustard should fade."],
+   "pl": ["Dodaj pastę", "Zmniejsz ogień, dodaj pastę z gorczycy i pozostałą 1 łyżeczkę soli. Smaż 2 minuty, aż olej zrobi się intensywnie żółty, a ostry zapach surowej gorczycy osłabnie."]},
+  {"timer": 240,
+   "en": ["Leave to pickle", "Spoon the hot pickle over the tuna and turn the pieces gently until coated. As soon as it has cooled, cover and put in the fridge for at least 4 hours, turning the fish once."],
+   "pl": ["Zostaw w zalewie", "Wyłóż gorącą zalewę na tuńczyka i ostrożnie obróć kawałki, żeby każdy się nią pokrył. Gdy tylko ryba wystygnie, przykryj ją i wstaw do lodówki na co najmniej 4 godziny. W tym czasie raz ją przemieszaj."]},
+  {"timer": 30,
+   "en": ["Serve", "Take the vindaye out of the fridge 30 minutes before eating, so that the oil turns liquid again. Taste for salt and serve with warm rice, spooning the mustardy onions over the top."],
+   "pl": ["Podaj", "Wyjmij vindaye z lodówki 30 minut przed jedzeniem, żeby olej znów zrobił się płynny. Sprawdź, czy nie brakuje soli. Podawaj z ciepłym ryżem, a na wierzch nałóż cebulki z gorczycą."]}
+ ]
+}

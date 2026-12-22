@@ -1,0 +1,81 @@
+{
+ "slug": "lomo-saltado",
+ "category": "Main",
+ "country": "Peru",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 50, "rest": 20},
+ "serves": 4,
+ "kcal_est": 870,
+ "en": {
+  "title": "Lomo Saltado",
+  "subtitle": "Peruvian stir-fried beef with red onion, tomato, soy sauce, chips and rice",
+  "cuisine": "Peruvian",
+  "tags": ["beef", "fried", "potatoes", "rice"],
+  "intro": "Chinese immigrants brought the wok and soy sauce to Peru; the ají amarillo, tomatoes and potatoes were already there. The result is a stir-fry served with chips and rice on one plate. Everything happens fast and over a high heat, so the beef stays pink and the onion keeps its crunch.",
+  "chef_tip": "Fry the beef in two batches in a pan that is already smoking. With too much meat at once the pan cools down, juice runs out and the beef boils instead of browning.",
+  "make_ahead": "Cut the vegetables and fry the chips the first time up to 4 hours ahead. The second frying and the stir-fry itself have to be done just before eating.",
+  "pairing": "Cold lager, or a young, light red wine served slightly chilled.",
+  "inspired_by": "Chifa, the Chinese-Peruvian cooking of Lima"
+ },
+ "pl": {
+  "title": "Lomo saltado",
+  "subtitle": "Peruwiańska wołowina z woka z czerwoną cebulą, pomidorami, frytkami i ryżem",
+  "cuisine": "peruwiańska",
+  "tags": ["wołowina", "smażone", "ziemniaki", "ryż"],
+  "intro": "Wok i sos sojowy przywieźli do Peru chińscy imigranci, a ají amarillo, pomidory i ziemniaki były już na miejscu. Tak powstała wołowina z woka podawana na jednym talerzu z frytkami i ryżem. Smaży się ją krótko i na bardzo dużym ogniu, dzięki czemu mięso zostaje różowe, a cebula chrupie.",
+  "chef_tip": "Mięso smaż w dwóch partiach, na patelni tak gorącej, że aż dymi. Jeśli wrzucisz wszystko naraz, patelnia ostygnie, mięso puści sok i zacznie się gotować, zamiast się rumienić.",
+  "make_ahead": "Warzywa możesz pokroić, a frytki usmażyć pierwszy raz nawet 4 godziny wcześniej. Drugie smażenie frytek i samą wołowinę zostaw na ostatnią chwilę.",
+  "pairing": "Zimny lager albo młode, lekkie czerwone wino, podane lekko schłodzone.",
+  "inspired_by": "chifa, czyli chińsko-peruwiańska kuchnia Limy"
+ },
+ "ingredients": [
+  {"en": "For the beef", "pl": "Wołowina", "items": [
+   [500, "g", "beef fillet", "or sirloin, trimmed", "polędwica wołowa", "lub rostbef, bez błon i tłuszczu"],
+   [1, "tbsp", "soy sauce", "", "sos sojowy", ""],
+   [1, "tsp", "ground cumin", "", "mielony kmin rzymski", ""],
+   [0.5, "tsp", "black pepper", "freshly ground", "czarny pieprz", "świeżo mielony"],
+   [3, "tbsp", "vegetable oil", "for the wok", "olej roślinny", "do woka"]
+  ]},
+  {"en": "For the vegetables and sauce", "pl": "Warzywa i sos", "items": [
+   [2, "", "red onions", "cut into thick wedges", "czerwone cebule", "pokrojone w grube piórka"],
+   [3, "", "garlic cloves", "thinly sliced", "ząbki czosnku", "w cienkich plasterkach"],
+   [1, "", "aji amarillo pepper", "deseeded, in strips; or 1 tbsp ají amarillo paste", "papryczka ají amarillo", "bez pestek, w paskach; lub 1 łyżka pasty ají amarillo"],
+   [3, "", "ripe tomatoes", "deseeded, cut into wedges", "dojrzałe pomidory", "bez pestek, w cząstkach"],
+   [3, "tbsp", "soy sauce", "", "sos sojowy", ""],
+   [2, "tbsp", "red wine vinegar", "", "ocet z czerwonego wina", ""],
+   [2, "", "spring onions", "cut into 3 cm lengths", "dymki", "pokrojone na kawałki długości 3 cm"],
+   [15, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"]
+  ]},
+  {"en": "For the chips and rice", "pl": "Frytki i ryż", "items": [
+   [600, "g", "floury potatoes", "", "mączyste ziemniaki", ""],
+   [750, "ml", "sunflower oil", "for deep frying", "olej słonecznikowy", "do smażenia frytek"],
+   [240, "g", "white rice", "", "biały ryż", ""],
+   [400, "ml", "water", "for the rice", "woda", "do ryżu"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Marinate the beef", "Slice the beef across the grain into strips about 1 cm thick and 5 cm long. Mix with 1 tbsp soy sauce, the cumin and the pepper and leave for 20 minutes at room temperature."],
+   "pl": ["Zamarynuj mięso", "Pokrój wołowinę w poprzek włókien na paski grubości około 1 cm i długości 5 cm. Wymieszaj z 1 łyżką sosu sojowego, kminem rzymskim i pieprzem. Zostaw na 20 minut w temperaturze pokojowej."]},
+  {"timer": null,
+   "en": ["Fry the chips once", "Peel the potatoes and cut them into chips 1 cm thick. Rinse and dry thoroughly in a tea towel. Heat the sunflower oil in a deep pan to 160°C and fry the chips in two batches for 5–6 minutes each, until soft but still pale. Drain on kitchen paper."],
+   "pl": ["Usmaż frytki pierwszy raz", "Obierz ziemniaki i pokrój we frytki grubości 1 cm. Opłucz i dokładnie osusz w ściereczce. W głębokim garnku rozgrzej olej słonecznikowy do 160°C i smaż frytki w dwóch partiach, po 5–6 minut, aż będą miękkie, ale jeszcze blade. Odsącz na ręczniku papierowym."]},
+  {"timer": 12,
+   "en": ["Cook the rice", "Rinse the rice until the water runs clear. Bring to the boil with the 400 ml water and a pinch of salt, cover and cook over the lowest heat for 12 minutes. Turn off the heat and leave covered until you serve."],
+   "pl": ["Ugotuj ryż", "Płucz ryż, aż woda będzie przejrzysta. Zalej 400 ml wody, dodaj szczyptę soli i zagotuj. Przykryj i gotuj 12 minut na najmniejszym ogniu. Wyłącz palnik i nie podnoś pokrywki aż do podania."]},
+  {"timer": null,
+   "en": ["Fry the chips again", "Heat the same oil to 190°C and fry the chips in two batches for 2–3 minutes each, until golden and crisp. Drain, salt at once and keep warm in the oven at 100°C."],
+   "pl": ["Usmaż frytki drugi raz", "Rozgrzej ten sam olej do 190°C i smaż frytki w dwóch partiach, po 2–3 minuty, aż będą złote i chrupiące. Odsącz, od razu posól i trzymaj w piekarniku nagrzanym do 100°C."]},
+  {"timer": null,
+   "en": ["Sear the beef", "Heat a wok or your largest heavy frying pan until it smokes. Add 1 tbsp vegetable oil and half the beef in a single layer. Leave for 1 minute, turn and fry for 30–60 seconds more: brown outside, pink inside. Tip onto a plate and repeat with another tablespoon of oil and the rest of the beef."],
+   "pl": ["Obsmaż mięso", "Rozgrzej wok albo największą ciężką patelnię, aż zacznie dymić. Wlej 1 łyżkę oleju roślinnego i połóż połowę mięsa w jednej warstwie. Nie ruszaj przez 1 minutę, potem obróć i smaż jeszcze 30–60 sekund: z wierzchu ma być brązowe, w środku różowe. Przełóż na talerz i powtórz z kolejną łyżką oleju i resztą mięsa."]},
+  {"timer": 3,
+   "en": ["Stir-fry the vegetables", "Pour the last tablespoon of oil into the wok and stir-fry the onions for 1 minute. Add the garlic and ají amarillo, and after 30 seconds the tomatoes. Pour the 3 tbsp soy sauce and the vinegar down the sides of the wok and toss for 1 minute."],
+   "pl": ["Usmaż warzywa", "Wlej do woka ostatnią łyżkę oleju i smaż cebulę 1 minutę, cały czas mieszając. Dodaj czosnek i ají amarillo, a po 30 sekundach pomidory. Wlej po ściankach 3 łyżki sosu sojowego i ocet i smaż jeszcze 1 minutę."]},
+  {"timer": null,
+   "en": ["Combine and serve", "Return the beef and its juices to the wok, add the spring onions and coriander and toss for 30 seconds. Taste; it will probably not need salt. Divide the chips between four plates, spoon the beef and sauce over them and serve at once with the rice."],
+   "pl": ["Połącz i podaj", "Włóż mięso z powrotem do woka razem z sokiem, który puściło, dodaj dymkę i kolendrę i mieszaj 30 sekund. Spróbuj, raczej nie trzeba już dosalać. Rozłóż frytki na czterech talerzach, na nich mięso z sosem, obok ryż. Podawaj od razu."]}
+ ]
+}

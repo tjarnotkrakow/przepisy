@@ -1,0 +1,74 @@
+{
+ "slug": "kuih-seri-muka",
+ "category": "Dessert",
+ "country": "Malaysia",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 70, "rest": 420},
+ "serves": 8,
+ "kcal_est": 390,
+ "en": {
+  "title": "Kuih Seri Muka",
+  "subtitle": "Steamed two-layer cake of salted coconut sticky rice and green pandan custard",
+  "cuisine": "Malaysian",
+  "tags": ["steamed", "coconut", "custard", "ramadan"],
+  "intro": "Kuih are the small sweet things Malaysians buy by the piece at about four in the afternoon, and this one is easy to spot by its two layers. White glutinous rice, cooked with coconut milk and salt, forms the base; a smooth custard coloured green with pandan juice sets on top of it. You need the salty rice as much as the sweet top.",
+  "chef_tip": "The custard goes onto hot, firmly pressed rice, otherwise the layers part when you cut them. Steam over a gentle flame with a cloth under the lid, as strong heat and dripping water leave the surface pitted.",
+  "make_ahead": "Soak the rice overnight and make the pandan juice a day ahead. The cake is best on the day it is made; the rice hardens in the fridge, but 5 minutes of steaming softens it again.",
+  "pairing": "Black tea or thick kopi with condensed milk.",
+  "inspired_by": "afternoon kuih stalls in Malaysia"
+ },
+ "pl": {
+  "title": "Kuih seri muka",
+  "subtitle": "Dwuwarstwowe ciasto na parze: słony ryż kleisty z kokosem i zielony krem z pandanem",
+  "cuisine": "malezyjska",
+  "tags": ["na parze", "kokos", "krem", "ramadan"],
+  "intro": "Kuih to drobne słodkości, które Malezyjczycy kupują na sztuki około czwartej po południu. Seri muka poznasz od razu po dwóch warstwach: na dole biały ryż kleisty gotowany na parze z mleczkiem kokosowym, na górze gładki krem, zielony od soku z liści pandanu. Ryż jest wyraźnie słony, wierzch słodki i dopiero razem smakują tak, jak trzeba.",
+  "chef_tip": "Krem wylewaj na gorący, mocno ubity ryż, inaczej warstwy rozejdą się przy krojeniu. Gotuj na małym ogniu, a pokrywkę owiń ściereczką. Od zbyt silnej pary i kapiącej wody na wierzchu robią się dziury.",
+  "make_ahead": "Ryż możesz namoczyć na noc, a sok z pandanu zrobić dzień wcześniej. Ciasto najlepiej zjeść tego samego dnia. W lodówce ryż twardnieje, ale 5 minut na parze przywraca mu miękkość.",
+  "pairing": "Czarna herbata albo mocna kawa ze słodzonym mlekiem skondensowanym.",
+  "inspired_by": "popołudniowe stoiska z kuih w Malezji"
+ },
+ "ingredients": [
+  {"en": "For the rice layer", "pl": "Warstwa ryżowa", "items": [
+   [300, "g", "glutinous rice", "", "ryż kleisty", ""],
+   [180, "ml", "coconut milk", "full-fat", "mleczko kokosowe", "pełnotłuste"],
+   [0.75, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "", "pandan leaves", "tied in a knot", "liście pandanu", "związane w supeł"],
+   [1, "tsp", "neutral oil", "for greasing the tin", "olej o neutralnym smaku", "do natłuszczenia formy"]
+  ]},
+  {"en": "For the pandan layer", "pl": "Krem pandanowy", "items": [
+   [12, "", "pandan leaves", "fresh or frozen, cut up", "liści pandanu", "świeżych lub mrożonych, pokrojonych"],
+   [130, "ml", "water", "", "woda", ""],
+   [3, "", "eggs", "", "jajka", ""],
+   [150, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [30, "g", "rice flour", "", "mąka ryżowa", ""],
+   [20, "g", "cornflour", "", "skrobia kukurydziana", ""],
+   [250, "ml", "coconut milk", "full-fat", "mleczko kokosowe", "pełnotłuste"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 240,
+   "en": ["Soak the rice", "Rinse the glutinous rice until the water is almost clear. Cover with plenty of cold water and leave for 4 hours or overnight, then drain well. A grain should break easily between your fingers; unsoaked rice stays hard however long you steam it."],
+   "pl": ["Namocz ryż", "Płucz ryż kleisty, aż woda będzie prawie czysta. Zalej go dużą ilością zimnej wody, odstaw na 4 godziny albo na noc i dobrze odcedź. Ziarno powinno łatwo pękać w palcach. Nienamoczony ryż zostanie twardy, nawet jeśli długo postoi na parze."]},
+  {"timer": 25,
+   "en": ["Steam the rice", "Grease a 20 cm square tin with the oil. Spread the rice in it, pour over 180 ml of coconut milk mixed with ¾ teaspoon of salt and tuck in the 2 knotted pandan leaves. Steam, covered, over boiling water for 25 minutes, until the grains are tender and the milk has been absorbed."],
+   "pl": ["Ugotuj ryż na parze", "Kwadratową formę o boku 20 cm natłuść olejem. Rozłóż w niej ryż, zalej 180 ml mleczka kokosowego wymieszanego z ¾ łyżeczki soli i wsuń między ziarna 2 związane liście pandanu. Gotuj na parze pod przykryciem 25 minut, aż ryż będzie miękki i wchłonie całe mleczko."]},
+  {"timer": 5,
+   "en": ["Press it flat", "Take out the leaves and fluff the rice. Press it down very firmly and evenly with a spatula or a piece of banana leaf, right into the corners. Steam for another 5 minutes and keep it hot until the custard is ready."],
+   "pl": ["Ubij ryż", "Wyjmij liście i spulchnij ryż widelcem. Potem bardzo mocno i równo ubij go łopatką, także w rogach. Gotuj na parze jeszcze 5 minut i trzymaj w cieple, aż krem będzie gotowy."]},
+  {"timer": null,
+   "en": ["Make the pandan juice", "Blend the 12 pandan leaves with the water for a full minute, until the leaves are reduced to a green pulp. Squeeze through a fine cloth. You need 120 ml of juice, so top it up with water if it falls short."],
+   "pl": ["Zrób sok z pandanu", "Miksuj 12 liści pandanu z wodą przez całą minutę, aż powstanie zielona papka. Wyciśnij ją przez gęstą ściereczkę. Potrzebujesz 120 ml soku, w razie czego uzupełnij wodą."]},
+  {"timer": 6,
+   "en": ["Thicken the custard", "Whisk the eggs with the sugar without making foam. Whisk in the rice flour, cornflour and a pinch of salt, then the pandan juice and 250 ml of coconut milk. Strain into a pan and stir over low heat for 5–6 minutes, just until it is as thick as single cream. Take it off before it forms lumps."],
+   "pl": ["Podgrzej krem", "Rozmieszaj jajka z cukrem, nie ubijając piany. Dodaj mąkę ryżową, skrobię i szczyptę soli, a potem sok z pandanu i 250 ml mleczka kokosowego. Przecedź do rondla i mieszaj na małym ogniu 5–6 minut, tylko do chwili, gdy krem zgęstnieje jak śmietanka. Zdejmij, zanim pojawią się grudki."]},
+  {"timer": 30,
+   "en": ["Steam the top layer", "Pour the warm custard over the hot rice through the sieve and prick any bubbles. Wrap the lid in a cloth and steam over low heat for 30 minutes, until the top is set and only trembles slightly in the middle. A skewer should come out without liquid custard on it."],
+   "pl": ["Gotuj wierzch na parze", "Wylej ciepły krem przez sito na gorący ryż i przekłuj pęcherzyki powietrza. Owiń pokrywkę ściereczką i gotuj na parze 30 minut na małym ogniu, aż wierzch się zetnie i będzie tylko lekko drżał pośrodku. Na wbitym patyczku nie powinno być płynnego kremu."]},
+  {"timer": 180,
+   "en": ["Cool and cut", "Leave the cake to cool in the tin at room temperature for 3 hours; warm custard smears. Run a knife round the edge and cut into 16 diamonds or squares, wiping an oiled blade after every cut. Serve 2 pieces per person."],
+   "pl": ["Ostudź i pokrój", "Zostaw ciasto w formie na 3 godziny w temperaturze pokojowej, bo ciepły krem się maże. Oddziel brzegi nożem i pokrój na 16 rombów albo kwadratów, naoliwionym ostrzem, które wycierasz po każdym cięciu. Podaj po 2 kawałki na osobę."]}
+ ]
+}

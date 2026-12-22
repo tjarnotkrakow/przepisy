@@ -1,0 +1,64 @@
+{
+ "slug": "sigara-boregi",
+ "category": "Starter",
+ "country": "Turkey",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 15, "rest": 0},
+ "serves": 4,
+ "kcal_est": 560,
+ "en": {
+  "title": "Sigara Böreği",
+  "subtitle": "Crisp fried pastry rolls filled with feta and parsley",
+  "cuisine": "Turkish",
+  "tags": ["fried", "cheese", "party", "sharing"],
+  "intro": "The name means “cigarette pastry”, because the rolls are long and thin. Inside there is salty white cheese with parsley, outside several layers of paper-thin pastry that fry crisp in a few minutes. In Turkey they turn up at breakfast, with afternoon tea and among the meze.",
+  "chef_tip": "Turkish shops sell yufka cut into triangles especially for these rolls. It is a little thicker than filo and tears less; roll it from the wide end towards the point. Do not overfill, or the cheese will leak into the oil.",
+  "make_ahead": "Fill and roll them up to 1 day ahead and keep in the fridge, covered with a damp cloth. They also freeze well: fry straight from frozen, about 1 minute longer.",
+  "pairing": "Black tea, ayran or a cold lager.",
+  "inspired_by": "Turkish home cooking and meze"
+ },
+ "pl": {
+  "title": "Sigara böreği",
+  "subtitle": "Tureckie smażone ruloniki z ciasta filo z fetą i natką pietruszki",
+  "cuisine": "turecka",
+  "tags": ["smażone", "ser", "na imprezę", "do dzielenia się"],
+  "intro": "Nazwa znaczy „papierosowy börek”, bo ruloniki są długie i cienkie. W środku jest słony biały ser z natką, na zewnątrz kilka warstw cieniutkiego ciasta, które w parę minut smaży się na chrupko. W Turcji jada się je na śniadanie, do popołudniowej herbaty i wśród innych przystawek, czyli meze.",
+  "chef_tip": "W tureckich sklepach szukaj ciasta yufka pokrojonego w trójkąty: jest trochę grubsze niż filo i mniej się rwie. Zwijaj je od szerokiego boku do czubka. Nie nakładaj za dużo farszu, bo ser wypłynie do oleju.",
+  "make_ahead": "Zwinięte ruloniki wytrzymają 1 dzień w lodówce, przykryte wilgotną ściereczką. Można je też zamrozić i smażyć prosto z zamrażarki, około 1 minuty dłużej.",
+  "pairing": "Czarna herbata, ajran albo zimne jasne piwo.",
+  "inspired_by": "turecka kuchnia domowa i meze"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [200, "g", "feta", "drained and crumbled", "ser feta", "odsączony i pokruszony"],
+   [100, "g", "kashar", "or gouda, coarsely grated", "ser kaşar", "albo gouda, starty na grubych oczkach"],
+   [20, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [1, "", "egg", "yolk and white separated", "jajko", "osobno żółtko i białko"]
+  ]},
+  {"en": "For rolling and frying", "pl": "Zwijanie i smażenie", "items": [
+   [250, "g", "filo pastry", "1 pack, thawed if frozen", "ciasto filo", "1 opakowanie, mrożone rozmroź"],
+   [500, "ml", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the filling", "Mix the feta, grated kashar, parsley and egg yolk with a fork. Do not add salt, as the feta is salty enough. Beat the egg white lightly in a cup; it will be the glue."],
+   "pl": ["Przygotuj farsz", "Wymieszaj widelcem fetę, starty ser, natkę i żółtko. Nie sól, feta jest wystarczająco słona. Białko lekko roztrzep w filiżance, posłuży za klej."]},
+  {"timer": null,
+   "en": ["Cut the filo", "Cut the filo into 16 strips about 15 cm wide and 30 cm long. Keep them stacked under a damp cloth and take out one at a time, because filo dries out and cracks within minutes."],
+   "pl": ["Potnij ciasto", "Potnij ciasto filo na 16 pasków o szerokości około 15 cm i długości 30 cm. Trzymaj je w stosie pod wilgotną ściereczką i wyjmuj po jednym, bo filo wysycha i pęka w kilka minut."]},
+  {"timer": null,
+   "en": ["Roll", "Place a strip with the short side towards you. Lay 1 tbsp of filling along that side in a thin line, stopping 2 cm from the edges. Fold in the long sides, roll up tightly and seal the end with egg white. Repeat with the rest."],
+   "pl": ["Zwiń ruloniki", "Połóż pasek krótszym bokiem do siebie. Wzdłuż tego boku ułóż cienki wałeczek z 1 łyżki farszu, zostawiając po 2 cm wolnego z obu stron. Załóż dłuższe boki do środka, zwiń ciasno i sklej koniec białkiem. Tak samo zwiń pozostałe."]},
+  {"timer": null,
+   "en": ["Heat the oil", "Pour the oil into a pan about 20 cm across; it should be about 1.5 cm deep. Heat to 175°C. A scrap of filo should sizzle at once and turn golden in about 20 seconds."],
+   "pl": ["Rozgrzej olej", "Wlej olej do rondla o średnicy około 20 cm; warstwa powinna mieć około 1,5 cm. Rozgrzej do 175°C. Skrawek ciasta wrzucony na próbę ma od razu zaskwierczeć i zrumienić się w około 20 sekund."]},
+  {"timer": 3,
+   "en": ["Fry", "Put in 5–6 rolls, seam side down, and fry for about 3 minutes, turning, until golden all over. Drain on a rack or kitchen paper and fry the rest in the same way."],
+   "pl": ["Usmaż", "Włóż 5–6 ruloników łączeniem do dołu i smaż około 3 minut, obracając, aż zezłocą się ze wszystkich stron. Odsącz na kratce lub ręczniku papierowym. Pozostałe usmaż tak samo."]},
+  {"timer": null,
+   "en": ["Serve", "Pile the rolls on a plate and serve hot, while the pastry is crisp and the cheese soft. Allow 4 per person."],
+   "pl": ["Podaj", "Ułóż ruloniki na talerzu i podawaj gorące, póki ciasto jest chrupiące, a ser miękki. Na osobę przypadają 4 sztuki."]}
+ ]
+}

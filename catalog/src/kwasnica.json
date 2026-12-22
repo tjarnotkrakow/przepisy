@@ -1,0 +1,68 @@
+{
+ "slug": "kwasnica",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 130, "rest": 0},
+ "serves": 6,
+ "kcal_est": 390,
+ "en": {
+  "title": "Kwaśnica",
+  "subtitle": "Clear, very sour sauerkraut soup with smoked ribs, from the Polish highlands",
+  "cuisine": "Polish",
+  "tags": ["fermented", "clear soup", "winter", "slow-cooked"],
+  "intro": "Highlanders get cross when visitors call this cabbage soup kapuśniak. Kwaśnica has no carrots and no flour to thicken it, just well-fermented sauerkraut, its juice, meat on the bone and time. The broth should be thin, smoky and sour enough to make you sit up, which is exactly what you want after a day in the snow.",
+  "chef_tip": "Do not rinse the sauerkraut and check the label: you want cabbage and salt only, with no vinegar. If the soup is not sour enough at the end, add more juice from another pack of sauerkraut rather than lemon.",
+  "make_ahead": "Cook it a day ahead, without the potatoes; it improves overnight and keeps for 4 days in the fridge. Boil the potatoes fresh.",
+  "pairing": "Rye bread on the side and a small glass of chilled śliwowica, or hot tea.",
+  "inspired_by": "home cooking of the Podhale region"
+ },
+ "pl": {
+  "title": "Kwaśnica",
+  "subtitle": "Góralska zupa z kiszonej kapusty na wędzonych żeberkach, z ziemniakami",
+  "cuisine": "polska",
+  "tags": ["z kiszonką", "zupa czysta", "zima", "długo gotowane"],
+  "intro": "Na Podhalu lepiej nie mówić, że to kapuśniak. Do kwaśnicy nie daje się marchewki ani zasmażki. Wystarczy dobrze ukiszona kapusta, sok z niej, mięso z kością i dwie godziny na małym ogniu. Wywar ma być rzadki, pachnący dymem i tak kwaśny, że aż się człowiek otrząśnie. Po dniu na nartach trudno o coś lepszego.",
+  "chef_tip": "Kapusty nie płucz i sprawdź etykietę: w składzie ma być kapusta i sól, bez octu. Jeżeli na koniec zupa wydaje się za mało kwaśna, dolej soku z drugiej paczki kapusty, a nie z cytryny.",
+  "make_ahead": "Ugotuj ją dzień wcześniej, ale bez ziemniaków. Odgrzana jest lepsza, a w lodówce wytrzyma 4 dni. Ziemniaki gotuj na świeżo.",
+  "pairing": "Pajda żytniego chleba i kieliszek zimnej śliwowicy, a dla kierowców gorąca herbata.",
+  "inspired_by": "kuchnia domowa Podhala"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [800, "g", "smoked pork ribs", "cut between the bones", "wędzone żeberka", "pocięte między kośćmi"],
+   [2300, "ml", "cold water", "", "zimna woda", ""],
+   [20, "g", "dried wild mushrooms", "rinsed", "suszone grzyby leśne", "opłukane"],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [5, "", "allspice berries", "", "ziaren ziela angielskiego", ""],
+   [1, "tsp", "black peppercorns", "", "ziarna czarnego pieprzu", ""],
+   [900, "g", "sauerkraut", "very sour, weighed with its juice", "kiszona kapusta", "mocno kwaśna, ważona razem z sokiem"],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "roztarte"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [700, "g", "potatoes", "peeled, cut into large cubes", "ziemniaki", "obrane, pokrojone w grubą kostkę"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Start the ribs", "Put the ribs in a large pan with the cold water. Bring slowly to the boil and skim. Add the dried mushrooms, bay leaves, allspice and peppercorns, cover loosely and simmer over a low heat for 1 hour."],
+   "pl": ["Nastaw żeberka", "Włóż żeberka do dużego garnka, zalej zimną wodą, powoli zagotuj i zbierz pianę. Dodaj suszone grzyby, liście laurowe, ziele angielskie i pieprz. Przykryj, zostawiając szparę, i gotuj na małym ogniu 1 godzinę."]},
+  {"timer": null,
+   "en": ["Prepare the sauerkraut", "Squeeze the sauerkraut over a bowl and save every drop of the juice. Cut through the cabbage a few times, so that the strands fit on a spoon."],
+   "pl": ["Przygotuj kapustę", "Odciśnij kapustę nad miską i zachowaj cały sok. Potnij ją z grubsza nożem, żeby długie nitki nie spadały z łyżki."]},
+  {"timer": 60,
+   "en": ["Simmer with the cabbage", "Add the cabbage to the ribs and simmer for 1 hour more. It should be tender but not mushy, and the meat should come away from the bone."],
+   "pl": ["Gotuj z kapustą", "Dorzuć kapustę do żeberek i gotuj jeszcze 1 godzinę. Ma być miękka, ale nie rozgotowana, a mięso powinno łatwo odchodzić od kości."]},
+  {"timer": 20,
+   "en": ["Boil the potatoes separately", "About 25 minutes before the soup is ready, boil the potatoes in lightly salted water for 15–20 minutes, until tender, and drain. In the sour soup they would stay hard for ages, so they need their own pan."],
+   "pl": ["Ugotuj osobno ziemniaki", "Mniej więcej 25 minut przed końcem ugotuj ziemniaki w lekko osolonej wodzie, 15–20 minut, do miękkości. Odcedź. W kwaśnym wywarze długo byłyby twarde, dlatego potrzebują własnego garnka."]},
+  {"timer": 5,
+   "en": ["Sharpen and season", "Stir in the garlic and add the reserved juice little by little, tasting as you go, until the soup is properly sour. Simmer for 5 minutes. Salt it only now, as the ribs and the cabbage are salty already."],
+   "pl": ["Dopraw sokiem i czosnkiem", "Dodaj czosnek, a potem wlewaj po trochu sok z kapusty i próbuj, aż zupa będzie naprawdę kwaśna. Pogotuj 5 minut. Posól dopiero teraz, bo żeberka i kapusta są już słone."]},
+  {"timer": null,
+   "en": ["Serve hot", "Take out the bay leaves. Divide the potatoes and ribs between six deep bowls and ladle the soup with the cabbage and mushrooms over them. The meat can also be taken off the bone and returned to the pan."],
+   "pl": ["Podaj gorącą", "Wyjmij liście laurowe. Rozłóż ziemniaki i żeberka do sześciu głębokich talerzy i zalej zupą z kapustą i grzybami. Jeśli wolisz jeść samą łyżką, obierz mięso z kości i wrzuć je z powrotem do garnka."]}
+ ]
+}

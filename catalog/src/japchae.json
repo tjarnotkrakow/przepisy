@@ -1,0 +1,81 @@
+{
+ "slug": "japchae",
+ "category": "Main",
+ "country": "South Korea",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 30, "rest": 0},
+ "serves": 4,
+ "kcal_est": 430,
+ "en": {
+  "title": "Japchae",
+  "subtitle": "Chewy sweet potato noodles with shiitake and vegetables in a sesame-soy sauce",
+  "cuisine": "Korean",
+  "tags": ["noodles", "vegetables", "for guests", "make ahead"],
+  "intro": "Koreans make japchae for holidays, birthdays and weddings, because it looks festive and waits patiently on the table. The noodles are made from sweet potato starch: glassy, springy and very good at soaking up soy sauce and sesame oil. The vegetables are fried one after another, so each keeps its own colour and bite.",
+  "chef_tip": "Do not fry all the vegetables together: they release water and stew. It is quicker than it sounds, as each batch needs only about 2 minutes in the same pan.",
+  "make_ahead": "Japchae can stand at room temperature for up to 2 hours and keeps in the fridge for 2 days. The noodles harden when cold, so warm them in a pan with a spoonful of water.",
+  "pairing": "Makgeolli, a light lager or cold barley tea.",
+  "inspired_by": "the Korean holiday table"
+ },
+ "pl": {
+  "title": "Japchae",
+  "subtitle": "Sprężysty makaron z batatów z shiitake i warzywami w sosie sojowo-sezamowym",
+  "cuisine": "koreańska",
+  "tags": ["kluski i nudle", "warzywa", "dla gości", "do zrobienia wcześniej"],
+  "intro": "W Korei japchae robi się na święta, urodziny i wesela: ładnie wygląda, a w dodatku może spokojnie poczekać na gości. Makaron ze skrobi z batatów jest przezroczysty, sprężysty i świetnie chłonie sos sojowy i olej sezamowy. Warzywa smaży się po kolei, dzięki czemu każde zachowuje kolor i zostaje jędrne.",
+  "chef_tip": "Nie wrzucaj wszystkich warzyw naraz, bo puszczą wodę i zaczną się dusić. To trwa krócej, niż się wydaje: każda porcja potrzebuje około 2 minut na tej samej patelni. Makaron z batatów znajdziesz w sklepie azjatyckim pod nazwą dangmyeon.",
+  "make_ahead": "Japchae może stać w temperaturze pokojowej do 2 godzin, a w lodówce wytrzyma 2 dni. Zimny makaron twardnieje, więc odgrzej go na patelni z łyżką wody.",
+  "pairing": "Makgeolli, lekki lager albo zimna herbata jęczmienna.",
+  "inspired_by": "koreański stół świąteczny"
+ },
+ "ingredients": [
+  {"en": "For the noodles", "pl": "Makaron", "items": [
+   [250, "g", "sweet potato glass noodles (dangmyeon)", "", "makaron z batatów (dangmyeon)", ""],
+   [1, "tbsp", "toasted sesame oil", "", "prażony olej sezamowy", ""]
+  ]},
+  {"en": "For the vegetables", "pl": "Warzywa", "items": [
+   [150, "g", "shiitake mushrooms", "fresh, stems removed, sliced", "grzyby shiitake", "świeże, bez trzonków, pokrojone w paski"],
+   [10, "g", "wood ear mushrooms", "dried", "grzyby mun", "suszone"],
+   [1, "", "carrot", "peeled, cut into thin matchsticks", "marchewka", "obrana, pokrojona w cienkie słupki"],
+   [1, "", "courgette", "cut into thin matchsticks", "cukinia", "pokrojona w cienkie słupki"],
+   [100, "g", "onion", "thinly sliced", "cebula", "pokrojona w cienkie piórka"],
+   [100, "g", "spinach", "tough stems removed", "szpinak", "bez twardych łodyg"],
+   [1, "", "egg", "optional, for omelette strips", "jajko", "opcjonalnie, na paski omletu"],
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [3, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [1, "tbsp", "toasted sesame oil", "", "prażony olej sezamowy", ""],
+   [1, "tbsp", "caster sugar", "", "drobny cukier", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [1, "tbsp", "toasted sesame seeds", "", "prażony sezam", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Soak the wood ears", "Cover the dried wood ear mushrooms with warm water and leave for 20 minutes, until soft and springy. Drain, cut off the tough base and slice into strips. Meanwhile cut the vegetables."],
+   "pl": ["Namocz grzyby mun", "Zalej grzyby mun ciepłą wodą i odstaw na 20 minut, aż zmiękną i zrobią się sprężyste. Odcedź, odetnij twarde nasady i pokrój w paski. W tym czasie pokrój warzywa."]},
+  {"timer": null,
+   "en": ["Blanch the spinach", "Bring a large pot of water to the boil. Dip the spinach in it for 30 seconds, lift out with a slotted spoon and cool under cold water. Keep the pot of water for the noodles. Squeeze the spinach dry, cut into 5 cm lengths and season with a pinch of salt."],
+   "pl": ["Zblanszuj szpinak", "Zagotuj wodę w dużym garnku. Wrzuć szpinak na 30 sekund, wyjmij łyżką cedzakową i przelej zimną wodą. Wody nie wylewaj, przyda się do makaronu. Szpinak mocno odciśnij, pokrój na kawałki 5 cm i dopraw szczyptą soli."]},
+  {"timer": 6,
+   "en": ["Cook the noodles", "Boil the noodles in the same water for 5–6 minutes, or as the packet says, until translucent and chewy. Drain, rinse under cold water and snip two or three times with scissors. Toss with 1 tbsp of sesame oil so they do not stick."],
+   "pl": ["Ugotuj makaron", "W tej samej wodzie gotuj makaron 5–6 minut albo tyle, ile podaje opakowanie – ma być przezroczysty i sprężysty. Odcedź, przelej zimną wodą i potnij nożyczkami w dwóch lub trzech miejscach. Wymieszaj z 1 łyżką oleju sezamowego, żeby się nie skleił."]},
+  {"timer": 12,
+   "en": ["Fry the vegetables one by one", "Heat a little of the neutral oil in a frying pan over medium-high heat. Fry the onion for 2 minutes, until translucent, and tip into a large bowl. Do the same with the carrot, courgette, shiitake and wood ears, adding a little oil each time. Season the mushrooms with 1 tbsp of soy sauce and the other vegetables with a pinch of salt."],
+   "pl": ["Usmaż warzywa po kolei", "Rozgrzej na patelni trochę oleju na dość dużym ogniu. Smaż cebulę 2 minuty, aż się zeszkli, i przełóż do dużej miski. Tak samo usmaż osobno marchewkę, cukinię, shiitake i grzyby mun, za każdym razem dolewając odrobinę oleju. Grzyby dopraw 1 łyżką sosu sojowego, a pozostałe warzywa szczyptą soli."]},
+  {"timer": 3,
+   "en": ["Make the omelette strips", "If using the egg, beat it with a pinch of salt and pour it into a lightly oiled pan in a thin layer. Cook over medium heat for 1–2 minutes, until set, then turn for 30 seconds. Roll up and slice into thin strips."],
+   "pl": ["Zrób paski omletu", "Jeśli używasz jajka, roztrzep je ze szczyptą soli i wylej cienką warstwą na natłuszczoną patelnię. Smaż na średnim ogniu 1–2 minuty, aż się zetnie, odwróć i smaż jeszcze 30 sekund. Zwiń w rulon i pokrój w cienkie paski."]},
+  {"timer": null,
+   "en": ["Season the noodles", "Stir 3 tbsp of soy sauce, 1 tbsp of sesame oil and the sugar in a small bowl until the sugar dissolves. Return the noodles to the pan, pour over the sauce and toss over medium heat for 1–2 minutes, until they have absorbed it and turned glossy."],
+   "pl": ["Dopraw makaron", "W miseczce wymieszaj 3 łyżki sosu sojowego, 1 łyżkę oleju sezamowego i cukier, aż się rozpuści. Przełóż makaron na patelnię, wlej sos i mieszaj na średnim ogniu 1–2 minuty, aż makaron go wchłonie i zacznie błyszczeć."]},
+  {"timer": null,
+   "en": ["Combine and serve", "Add the noodles and spinach to the bowl of vegetables and mix gently with your hands or tongs. Taste and add salt if needed. Top with the omelette strips and sesame seeds and serve warm or at room temperature."],
+   "pl": ["Wymieszaj i podaj", "Dodaj makaron i szpinak do miski z warzywami i delikatnie wymieszaj ręką lub szczypcami. Spróbuj, w razie potrzeby dosól. Posyp paskami omletu i sezamem. Podawaj na ciepło albo w temperaturze pokojowej."]}
+ ]
+}

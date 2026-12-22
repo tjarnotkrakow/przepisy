@@ -1,0 +1,89 @@
+{
+ "slug": "nihari",
+ "category": "Main",
+ "country": "Pakistan",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 300, "rest": 0},
+ "serves": 6,
+ "kcal_est": 780,
+ "en": {
+  "title": "Beef nihari",
+  "subtitle": "Beef shin simmered for hours with fennel, ginger and long pepper, in a glossy red sauce",
+  "cuisine": "Pakistani",
+  "tags": ["beef", "slow-cooked", "stew", "spicy"],
+  "intro": "The word goes back to Arabic nahar, day or morning, and in Karachi people still queue for nihari at breakfast, after the pots have stood on a low fire all night. The shin turns so soft that it can be torn with bread. Flour gives the sauce its body, marrow makes it richer, and a spoonful of red spiced fat goes on at the end.",
+  "chef_tip": "Do not throw away the red fat you skim off: called tari, it carries most of the colour and aroma. Those who want a leaner bowl simply take less of it.",
+  "make_ahead": "Even better the next day. Keep it in the fridge for 3 days or freeze it for 3 months; loosen with a little hot water, as the flour thickens it further.",
+  "pairing": "Strong black tea with milk, as at breakfast in Karachi.",
+  "inspired_by": "nihari houses of Karachi"
+ },
+ "pl": {
+  "title": "Nihari wołowe",
+  "subtitle": "Pręga gotowana kilka godzin z koprem włoskim, imbirem i pieprzem długim, w gęstym czerwonym sosie",
+  "cuisine": "pakistańska",
+  "tags": ["wołowina", "długo gotowane", "gulasz", "ostre"],
+  "intro": "W Karaczi nihari pyrka w garnkach przez całą noc, a rano ustawia się po nie kolejka. Sama nazwa pochodzi od arabskiego nahar, czyli dzień albo poranek. Pręga robi się tak miękka, że rwie się ją kawałkiem chleba, a sos, zagęszczony mąką i szpikiem, klei się do palców. U nas to raczej obiad na zimową niedzielę niż śniadanie.",
+  "chef_tip": "Nie wyrzucaj czerwonego tłuszczu zebranego z wierzchu. To tari, w nim siedzi większość koloru i zapachu. Kto woli chudszą porcję, niech po prostu weźmie go mniej.",
+  "make_ahead": "Następnego dnia jest jeszcze lepsze. W lodówce postoi 3 dni, w zamrażarce 3 miesiące. Przy odgrzewaniu dolej trochę gorącej wody, bo mąka dalej zagęszcza sos.",
+  "pairing": "Mocna czarna herbata z mlekiem, jak przy śniadaniu w Karaczi.",
+  "inspired_by": "bary z nihari w Karaczi"
+ },
+ "ingredients": [
+  {"en": "For the spice mix", "pl": "Mieszanka przypraw", "items": [
+   [1.5, "tbsp", "fennel seeds", "", "nasiona kopru włoskiego", ""],
+   [1, "tbsp", "coriander seeds", "", "kolendra w ziarnach", ""],
+   [2, "tsp", "cumin seeds", "", "kmin rzymski (kumin)", ""],
+   [1, "tsp", "black peppercorns", "", "ziarna czarnego pieprzu", ""],
+   [2, "", "long pepper", "pippali, whole spikes; or ½ teaspoon more black peppercorns", "kłosy pieprzu długiego", "pippali; albo dodatkowe ½ łyżeczki czarnego pieprzu w ziarnach"],
+   [6, "", "green cardamom pods", "", "kardamon zielony (strąki)", ""],
+   [2, "", "black cardamom pods", "seeds only", "kardamon czarny (strąki)", "same nasiona"],
+   [6, "", "cloves", "", "goździków", ""],
+   [0.25, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [1.5, "tsp", "ground ginger", "", "imbir mielony", ""],
+   [1, "tbsp", "Kashmiri chilli powder", "or 2 teaspoons sweet and 1 teaspoon hot paprika", "chili kaszmirskie mielone", "albo 2 łyżeczki słodkiej i 1 łyżeczka ostrej papryki"]
+  ]},
+  {"en": "For the stew", "pl": "Gulasz", "items": [
+   [1000, "g", "beef shin", "boneless, in 6 large pieces", "pręga wołowa", "bez kości, w 6 dużych kawałkach"],
+   [600, "g", "beef marrow bones", "cut into short lengths by the butcher", "kości szpikowe wołowe", "pocięte przez rzeźnika na krótkie kawałki"],
+   [80, "g", "ghee", "", "ghee", ""],
+   [3, "tbsp", "ginger-garlic paste", "or 20 g each of garlic and ginger, grated", "pasta imbirowo-czosnkowa", "albo po 20 g startego czosnku i imbiru"],
+   [2.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [2200, "ml", "water", "", "woda", ""],
+   [60, "g", "atta flour", "or fine wholemeal flour", "mąka atta", "albo drobno mielona pszenna pełnoziarnista"],
+   [200, "ml", "cold water", "", "zimna woda", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [30, "g", "fresh ginger", "in fine matchsticks", "świeży imbir", "w cienkich słupkach"],
+   [2, "", "green chillies", "thinly sliced", "zielone papryczki chili", "w cienkich plasterkach"],
+   [20, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [2, "", "limes", "in wedges", "limonki", "w cząstkach"],
+   [6, "", "naan breads", "warm, about 90 g each", "chlebków naan", "ciepłych, po ok. 90 g"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 2,
+   "en": ["Grind the spice mix", "Toast the fennel, coriander and cumin seeds, both peppers, both cardamoms and the cloves in a dry pan over low heat for 2 minutes. Cool, grind finely and mix with the nutmeg, ground ginger and chilli powder."],
+   "pl": ["Zmiel przyprawy", "Na suchej patelni, na małym ogniu, praż 2 minuty koper włoski, kolendrę, kumin, oba rodzaje pieprzu, oba kardamony i goździki. Ostudź, zmiel na drobny proszek, dodaj gałkę muszkatołową, mielony imbir i chili."]},
+  {"timer": 12,
+   "en": ["Brown the shin", "Heat the ghee in a large, heavy pot and brown the beef in two batches, 5–6 minutes each, until dark on both sides. Return all the meat to the pot, add the ginger-garlic paste and stir for 1 minute over low heat."],
+   "pl": ["Obsmaż pręgę", "W dużym garnku z grubym dnem rozgrzej ghee i obsmaż mięso w dwóch partiach, po 5–6 minut, aż z obu stron mocno zbrązowieje. Przełóż całe mięso z powrotem do garnka, dodaj pastę imbirowo-czosnkową i mieszaj 1 minutę na małym ogniu."]},
+  {"timer": 15,
+   "en": ["Add spices, bones and water", "Sprinkle in the spice mix and salt and stir for 30 seconds, until the ghee turns red. Add the marrow bones, bay leaves, cinnamon and 2200 ml of water. Bring slowly to the boil, about 15 minutes, and skim off the grey foam but not the red fat."],
+   "pl": ["Dodaj przyprawy, kości i wodę", "Wsyp zmielone przyprawy i sól, mieszaj 30 sekund, aż ghee się zaczerwieni. Dołóż kości szpikowe, liście laurowe i cynamon, wlej 2200 ml wody. Powoli doprowadź do wrzenia, co potrwa około 15 minut. Zbierz szarą pianę, ale czerwony tłuszcz zostaw."]},
+  {"timer": 240,
+   "en": ["Simmer for four hours", "Cover, leaving a small gap, and cook over the lowest heat for 240 minutes, with only a bubble or two breaking the surface. Turn the meat once an hour and top up with hot water if it shows above the liquid. It is done when a fork twists through it with no effort."],
+   "pl": ["Gotuj cztery godziny", "Przykryj, zostawiając małą szparę, i gotuj 240 minut na najmniejszym ogniu, tak żeby tylko pyrkało. Co godzinę obróć mięso, a jeśli wystaje ponad płyn, dolej gorącej wody. Pręga jest gotowa, kiedy widelec przekręca się w niej bez oporu."]},
+  {"timer": 5,
+   "en": ["Skim off the red fat", "Take the pot off the heat for 5 minutes. Ladle the red fat from the surface into a small bowl and keep it warm. Lift out the bones, knock the marrow back into the pot and remove the bay leaves and cinnamon."],
+   "pl": ["Zbierz czerwony tłuszcz", "Zdejmij garnek z ognia na 5 minut. Zbierz chochlą czerwony tłuszcz do miseczki i trzymaj w cieple. Wyjmij kości, wytrząśnij szpik do sosu, wyłów też liście laurowe i cynamon."]},
+  {"timer": 25,
+   "en": ["Thicken with atta", "Whisk the atta into 200 ml of cold water until there are no lumps. Pour it into the simmering stew in a thin stream, moving the liquid with a ladle around the meat. Cook for 25 minutes over low heat, stirring along the bottom, until glossy and as thick as pouring cream."],
+   "pl": ["Zagęść mąką", "Rozmieszaj mąkę atta w 200 ml zimnej wody, tak żeby nie było grudek. Wlewaj cienkim strumieniem do lekko gotującego się sosu i mieszaj chochlą, omijając mięso. Gotuj 25 minut na małym ogniu, zgarniając z dna, aż sos będzie lśniący i gęsty jak śmietanka."]},
+  {"timer": null,
+   "en": ["Serve with the garnishes", "Taste for salt. Put a piece of shin in each bowl, pour the sauce around it and spoon over some of the red fat. Top with ginger, green chillies and coriander, and serve with lime wedges and hot naan."],
+   "pl": ["Podaj z dodatkami", "Sprawdź, czy sos jest dość słony. Do każdej miski włóż kawałek pręgi, zalej sosem i polej odrobiną czerwonego tłuszczu. Posyp imbirem, zielonym chili i kolendrą. Podaj z cząstkami limonki i gorącym naanem."]}
+ ]
+}

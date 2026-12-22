@@ -1,0 +1,67 @@
+{
+ "slug": "banh-chuoi-nuong",
+ "category": "Dessert",
+ "country": "Vietnam",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 55, "rest": 140},
+ "serves": 12,
+ "kcal_est": 310,
+ "en": {
+  "title": "Bánh Chuối Nướng",
+  "subtitle": "Baked banana bread pudding with coconut milk and condensed milk",
+  "cuisine": "Vietnamese",
+  "tags": ["pudding", "fruit", "coconut", "budget"],
+  "intro": "Bananas gone black and yesterday's baguette: southern Vietnam turns both into a cake. The bread is soaked in coconut milk until it falls apart, so the result is closer to a firm, slightly springy pudding than to a sponge. Slices of banana caramelise on top, and the cake is at its best cold, cut into squares.",
+  "chef_tip": "Wait until the banana skins are more black than yellow. Under-ripe fruit tastes of nothing here and can turn grey in the oven, whereas really ripe bananas go amber and sticky.",
+  "make_ahead": "Bake it the day before, as it cuts far better cold. It keeps for 4 days in the fridge; a few minutes in a dry pan bring back the caramelised surface.",
+  "pairing": "Vietnamese black coffee over ice, or jasmine tea.",
+  "inspired_by": "Market bakers of southern Vietnam"
+ },
+ "pl": {
+  "title": "Bánh chuối nướng",
+  "subtitle": "Wietnamskie ciasto z bananów i czerstwego pieczywa, z mleczkiem kokosowym",
+  "cuisine": "wietnamska",
+  "tags": ["pudding", "owoce", "kokos", "tanie"],
+  "intro": "Poczerniałe banany i wczorajsza bagietka to na południu Wietnamu gotowy powód, żeby upiec ciasto. Pieczywo moczy się w mleczku kokosowym, aż się rozpadnie, więc wychodzi coś bliższego zwartemu, lekko sprężystemu puddingowi niż biszkoptowi. Na wierzchu karmelizują się plastry bananów. Najlepsze jest zimne, pokrojone w kwadraty.",
+  "chef_tip": "Poczekaj, aż skórka bananów będzie bardziej czarna niż żółta. Niedojrzałe są tu bez smaku i mogą w piekarniku zszarzeć, a dojrzałe robią się bursztynowe i lepkie.",
+  "make_ahead": "Upiecz je dzień wcześniej, bo zimne kroi się dużo lepiej. W lodówce wytrzyma 4 dni. Kawałek podgrzany przez kilka minut na suchej patelni znów ma skarmelizowany wierzch.",
+  "pairing": "Czarna wietnamska kawa z lodem albo herbata jaśminowa.",
+  "inspired_by": "wypieki z targów południowego Wietnamu"
+ },
+ "ingredients": [
+  {"en": "For the bananas", "pl": "Banany", "items": [
+   [8, "", "bananas", "very ripe, about 110 g each without skin", "bananów", "bardzo dojrzałych, po ok. 110 g bez skórki"],
+   [80, "g", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""]
+  ]},
+  {"en": "For the batter", "pl": "Masa", "items": [
+   [300, "g", "white bread", "stale: baguette, rolls or a plain loaf", "chleb pszenny", "czerstwy; może być bagietka albo bułki"],
+   [400, "ml", "coconut milk", "full fat", "mleczko kokosowe", "pełnotłuste"],
+   [150, "g", "sweetened condensed milk", "", "słodzone mleko skondensowane", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "", "eggs", "", "jajka", ""],
+   [50, "g", "unsalted butter", "melted", "masło", "roztopione"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Sugar the bananas", "Peel the bananas. Cut 3 of them lengthways into slices 5 mm thick, for the top, and the other 5 across into rounds 1 cm thick. Keep them in two bowls. Turn the long slices in 20 g of the sugar and the rounds in 40 g of the sugar with the vanilla, and leave for 20 minutes."],
+   "pl": ["Zasyp banany cukrem", "Obierz banany. Na wierzch pokrój 3 z nich wzdłuż, w plastry grubości 5 mm. Pozostałe 5 pokrój w krążki grubości 1 cm i trzymaj w osobnej misce. Długie plastry obtocz w 20 g cukru, a krążki wymieszaj z 40 g cukru i wanilią. Odstaw na 20 minut."]},
+  {"timer": 20,
+   "en": ["Soak the bread", "Trim very hard crusts and tear the bread into small pieces. Warm the coconut milk with the condensed milk and salt until steaming, pour over the bread and leave for 20 minutes, while the bananas stand. Mash with a fork until no dry lumps are left."],
+   "pl": ["Namocz pieczywo", "Odkrój bardzo twarde skórki, a resztę porwij na małe kawałki. Podgrzej mleczko kokosowe z mlekiem skondensowanym i solą, aż zacznie parować, i zalej nim pieczywo. Odstaw na 20 minut, tyle samo co banany. Rozgnieć widelcem, żeby nie zostały suche grudki."]},
+  {"timer": null,
+   "en": ["Mix the batter", "Heat the oven to 170°C fan. Beat the eggs with 40 g of the melted butter and stir into the bread. Fold in the banana rounds with all their juice."],
+   "pl": ["Wymieszaj masę", "Rozgrzej piekarnik do 170°C z termoobiegiem. Roztrzep jajka z 40 g roztopionego masła i wmieszaj do pieczywa. Dodaj krążki bananów razem z sokiem, który puściły, i delikatnie wymieszaj."]},
+  {"timer": null,
+   "en": ["Fill the tin", "Line a 20 × 30 cm tin with baking paper, trim it level with the rim and brush with a little of the remaining butter. Spread the batter in it and lay the long banana slices side by side on top. Brush with the rest of the butter and sprinkle with the last 20 g of sugar."],
+   "pl": ["Napełnij formę", "Formę o wymiarach 20 × 30 cm wyłóż papierem do pieczenia, przytnij go równo z brzegiem i posmaruj odrobiną pozostałego masła. Wyłóż masę, wyrównaj i ułóż na niej długie plastry bananów, jeden obok drugiego. Posmaruj je resztą masła i posyp ostatnimi 20 g cukru."]},
+  {"timer": 55,
+   "en": ["Bake", "Bake for 50–55 minutes, until the bananas are deep amber and a skewer comes out moist but without raw batter. If the top is still pale, put it under the grill for the last 3 minutes."],
+   "pl": ["Upiecz", "Piecz 50–55 minut, aż banany będą ciemnobursztynowe, a wbity patyczek wyjdzie wilgotny, ale bez surowej masy. Jeśli wierzch jest jeszcze blady, na ostatnie 3 minuty włącz górny grill."]},
+  {"timer": 120,
+   "en": ["Cool and cut", "Leave in the tin for at least 2 hours, until completely cold; hot from the oven it is soft and will not hold its shape. Lift out by the paper and cut into 12 squares."],
+   "pl": ["Ostudź i pokrój", "Zostaw ciasto w formie na co najmniej 2 godziny, aż całkiem wystygnie. Prosto z piekarnika jest za miękkie i się rozpada. Wyjmij je razem z papierem i pokrój na 12 kwadratów."]}
+ ]
+}

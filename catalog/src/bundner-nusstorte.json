@@ -1,0 +1,73 @@
+{
+ "slug": "bundner-nusstorte",
+ "category": "Dessert",
+ "country": "Switzerland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 55, "rest": 300},
+ "serves": 14,
+ "kcal_est": 460,
+ "en": {
+  "title": "Bündner Nusstorte",
+  "subtitle": "Closed shortcrust tart filled with walnuts in chewy cream caramel",
+  "cuisine": "Swiss",
+  "tags": ["nuts", "caramel", "pie", "make ahead"],
+  "intro": "Visitors to the Engadin valley take this tart home as a souvenir, and it travels well: it is flat, sturdy and keeps for weeks. Under a plain, crumbly lid there is a dense layer of walnuts in caramel made with cream and honey. It is very filling, so it is cut into narrow slices and eaten with coffee.",
+  "chef_tip": "Take the caramel off the heat when it is the colour of amber or strong tea: paler is merely sweet, darker turns bitter. Warm the cream before you pour it in, or the caramel will seize and spit much more.",
+  "make_ahead": "Bake it at least a day ahead, as the crust softens slightly and the tart slices cleanly. Wrapped in baking paper and kept in a tin in a cool place, it lasts 2 weeks.",
+  "pairing": "Strong coffee, or a small glass of sweet dessert wine.",
+  "inspired_by": "the pastry shops of the Engadin"
+ },
+ "pl": {
+  "title": "Bündner Nusstorte",
+  "subtitle": "Szwajcarska tarta z kruchego ciasta z orzechami włoskimi w ciągnącym się karmelu",
+  "cuisine": "szwajcarska",
+  "tags": ["orzechy", "karmel", "tarta i pieróg", "do zrobienia wcześniej"],
+  "intro": "Z Engadyny przywozi się ją w walizce, bo jest płaska, solidna i całymi tygodniami się nie psuje. Pod gładkim, kruchym wierzchem kryje się gruba warstwa orzechów w karmelu ze śmietanką i miodem. Ciasto jest bardzo sycące, więc kroi się je w wąskie kawałki i podaje do kawy.",
+  "chef_tip": "Zdejmij karmel z ognia, gdy będzie miał kolor bursztynu albo mocnej herbaty. Jaśniejszy jest tylko słodki, ciemniejszy robi się gorzki. Śmietankę wlewaj podgrzaną, bo od zimnej karmel twardnieje w bryłę i mocno pryska.",
+  "make_ahead": "Upiecz ją przynajmniej dzień wcześniej: ciasto lekko zmięknie i da się równo kroić. Zawinięta w papier do pieczenia, w puszce i w chłodnym miejscu, wytrzyma 2 tygodnie.",
+  "pairing": "Mocna kawa albo mały kieliszek słodkiego wina deserowego.",
+  "inspired_by": "cukiernie Engadyny"
+ },
+ "ingredients": [
+  {"en": "For the pastry", "pl": "Kruche ciasto", "items": [
+   [300, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "typ 450, plus trochę do podsypania"],
+   [120, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [160, "g", "unsalted butter", "150 g cold and cubed, 10 g for the tin", "masło", "150 g zimnego w kostce i 10 g do formy"],
+   [1, "", "egg", "", "jajko", ""]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [250, "g", "granulated sugar", "", "cukier", ""],
+   [200, "ml", "double cream", "warmed", "śmietanka 36%", "podgrzana"],
+   [40, "g", "honey", "", "miód", ""],
+   [300, "g", "walnuts", "very roughly chopped", "orzechy włoskie", "bardzo grubo posiekane"]
+  ]},
+  {"en": "For the glaze", "pl": "Do posmarowania", "items": [
+   [1, "", "egg", "beaten", "jajko", "roztrzepane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Make the pastry", "Rub the flour, caster sugar, salt and 150 g of cold butter together until the mixture looks like breadcrumbs. Add 1 egg and press quickly into a smooth dough. Divide it into two pieces, one of about 400 g and one of about 220 g, flatten and wrap them, and chill for 1 hour."],
+   "pl": ["Zagnieć kruche ciasto", "Rozetrzyj mąkę, drobny cukier, sól i 150 g zimnego masła na grube okruchy. Wbij 1 jajko i szybko zlep gładkie ciasto. Podziel je na dwie części, około 400 g i 220 g, spłaszcz, zawiń w folię i wstaw do lodówki na 1 godzinę."]},
+  {"timer": 10,
+   "en": ["Cook the caramel", "Spread the granulated sugar in a wide, heavy pan and melt it over a medium heat, swirling now and then, until it is amber; this takes 8–10 minutes. Do not leave it for a moment, as hot sugar burns badly."],
+   "pl": ["Zrób karmel", "Rozsyp zwykły cukier na dnie szerokiego garnka z grubym dnem i rozpuszczaj na średnim ogniu przez 8–10 minut, poruszając co jakiś czas garnkiem, aż nabierze bursztynowego koloru. Nie odchodź od kuchenki, bo gorący cukier mocno parzy."]},
+  {"timer": 5,
+   "en": ["Add cream, honey and nuts", "Take the pan off the heat and pour in the warm cream in a thin stream; it will foam up. Return it to a low heat and stir for 4–5 minutes, until every lump of caramel has melted. Stir in the honey and walnuts and leave the filling to cool until lukewarm."],
+   "pl": ["Dodaj śmietankę, miód i orzechy", "Zdejmij garnek z ognia i wlewaj ciepłą śmietankę cienkim strumieniem. Karmel mocno się spieni. Postaw go znowu na małym ogniu i mieszaj 4–5 minut, aż rozpuszczą się wszystkie grudki. Wmieszaj miód i orzechy, a potem ostudź masę, żeby była letnia."]},
+  {"timer": null,
+   "en": ["Line the tin", "Grease a 24 cm springform tin with the remaining 10 g of butter. On a floured surface roll the larger piece of dough into a 30 cm circle, line the tin with it and press it 3 cm up the sides. Prick the base with a fork. Roll the smaller piece into a 24 cm circle. Heat the oven to 170°C fan."],
+   "pl": ["Wyłóż formę", "Tortownicę o średnicy 24 cm wysmaruj pozostałymi 10 g masła. Większą część ciasta rozwałkuj na podsypanym mąką blacie na koło o średnicy 30 cm i wyłóż nim formę, dociskając do boków na wysokość 3 cm. Nakłuj spód widelcem. Z mniejszej części rozwałkuj koło o średnicy 24 cm. Rozgrzej piekarnik do 170°C z termoobiegiem."]},
+  {"timer": null,
+   "en": ["Fill and close", "Spread the filling evenly in the pastry case. Fold the edge of the dough in over the nuts and brush it with beaten egg. Lay the lid on top and press the rim down with a fork. Brush the lid with egg and prick it in several places, so that the steam can escape."],
+   "pl": ["Napełnij i zamknij", "Rozłóż równo masę orzechową. Wystający brzeg ciasta zawiń na nadzienie i posmaruj roztrzepanym jajkiem. Przykryj drugim kołem i dociśnij je na obwodzie widelcem. Posmaruj wierzch jajkiem i nakłuj w kilku miejscach, żeby para miała którędy uciec."]},
+  {"timer": 40,
+   "en": ["Bake", "Bake in the lower third of the oven at 170°C fan for about 40 minutes, until the lid is an even golden brown. Run a knife around the edge while the tart is still warm, in case any caramel has leaked."],
+   "pl": ["Upiecz", "Piecz w dolnej części piekarnika, w 170°C z termoobiegiem, około 40 minut, aż wierzch równomiernie się zezłoci. Póki tarta jest ciepła, przejedź nożem wzdłuż brzegu, bo jeśli wyciekło trochę karmelu, po ostygnięciu przyklei się do formy."]},
+  {"timer": 240,
+   "en": ["Cool completely", "Leave the tart in the tin for at least 4 hours, until the caramel has set; warm, it would run out. Cut into 14 narrow slices with a heavy, sharp knife."],
+   "pl": ["Wystudź tartę", "Zostaw tartę w formie na co najmniej 4 godziny, żeby karmel stężał. Z ciepłej po prostu by wypłynął. Pokrój ciężkim, ostrym nożem na 14 wąskich kawałków."]}
+ ]
+}

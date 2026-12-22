@@ -1,0 +1,74 @@
+{
+ "slug": "bolon-de-verde",
+ "category": "Starter",
+ "country": "Ecuador",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 50, "rest": 0},
+ "serves": 4,
+ "kcal_est": 500,
+ "en": {
+  "title": "Bolón de verde",
+  "subtitle": "Crisp green plantain balls with white cheese and a fresh chilli sauce",
+  "cuisine": "Ecuadorian",
+  "tags": ["breakfast", "cheese", "fried", "snack"],
+  "intro": "“Verde” is what Ecuadorians call an unripe plantain, and on the coast it takes the place of bread at breakfast. Here it is boiled, mashed with butter and salty cheese, and rolled into balls that crisp up in the pan. Inside they are dense and a little nutty. Strong black coffee goes with them, and often a fried egg.",
+  "chef_tip": "Mash the plantains while they are hot and add a splash of their cooking water; once cold they turn hard and crumbly. Look for completely green ones in Asian shops and larger supermarkets, because yellow plantains are sweet and too soft.",
+  "make_ahead": "Shape the balls a day ahead and keep them in the fridge, tightly covered. Fry them straight from the fridge over a lower heat, 5 minutes longer.",
+  "pairing": "Black coffee at breakfast, a cold lager later in the day.",
+  "inspired_by": "breakfasts on the Ecuadorian coast"
+ },
+ "pl": {
+  "title": "Bolón de verde",
+  "subtitle": "Chrupiące kule z zielonych plantanów z białym serem i świeżym sosem chili",
+  "cuisine": "ekwadorska",
+  "tags": ["na śniadanie", "ser", "smażone", "przekąska"],
+  "intro": "Verde, czyli „zielony”, to po ekwadorsku niedojrzały plantan. Na wybrzeżu zastępuje rano pieczywo: gotuje się go, ugniata z masłem i słonym serem, formuje w kule i przysmaża na chrupko. W środku są zwarte, z lekko orzechowym posmakiem. Do tego mocna czarna kawa, często też jajko sadzone.",
+  "chef_tip": "Ugniataj plantany, póki są gorące, i podlewaj wodą z gotowania, bo zimne twardnieją i się kruszą. Zupełnie zielone znajdziesz w sklepach azjatyckich i większych marketach. Żółte się nie nadają, są słodkie i za miękkie.",
+  "make_ahead": "Kule możesz ulepić dzień wcześniej i trzymać szczelnie przykryte w lodówce. Smaż prosto z lodówki, na mniejszym ogniu i o 5 minut dłużej.",
+  "pairing": "Rano czarna kawa, po południu zimny lager.",
+  "inspired_by": "śniadania na wybrzeżu Ekwadoru"
+ },
+ "ingredients": [
+  {"en": "For the plantain balls", "pl": "Kule", "items": [
+   [3, "", "plantains", "completely green, about 300 g each with skin", "plantany", "zupełnie zielone, po około 300 g ze skórką"],
+   [1, "tsp", "fine sea salt", "for the cooking water", "drobna sól morska", "do gotowania"],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [1, "tsp", "achiote paste", "or 0.5 tsp sweet paprika", "pasta achiote", "albo 0,5 łyżeczki słodkiej papryki"],
+   [1, "", "onion", "small, about 80 g, finely chopped", "cebula", "mała, około 80 g, drobno posiekana"],
+   [130, "g", "queso fresco", "crumbled; or Balkan white cheese", "queso fresco", "pokruszone; albo ser bałkański sałatkowy"],
+   [3, "tbsp", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"]
+  ]},
+  {"en": "For the ají sauce", "pl": "Sos ají", "items": [
+   [2, "", "red chillies", "deseeded for a milder sauce", "czerwone papryczki chili", "bez pestek, jeśli sos ma być łagodniejszy"],
+   [20, "g", "fresh coriander", "leaves and thin stalks", "świeża kolendra", "liście i cienkie łodyżki"],
+   [2, "tbsp", "lime juice", "", "sok z limonki", ""],
+   [3, "tbsp", "water", "", "woda", ""],
+   [1, "", "spring onion", "finely chopped", "dymka", "drobno posiekana"],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Boil the plantains", "Cut off the tips, slit the skins lengthwise and prise them off with your thumb. Cut each plantain into 4 pieces, cover with water, add 1 tsp of salt and boil for 25–30 minutes, until a knife goes in without resistance. Keep a cup of the water."],
+   "pl": ["Ugotuj plantany", "Odetnij końce, natnij skórki wzdłuż i podważ je kciukiem. Każdy plantan pokrój na 4 kawałki, zalej wodą, dodaj 1 łyżeczkę soli i gotuj 25–30 minut, aż nóż będzie wchodził bez oporu. Zachowaj szklankę wody z gotowania."]},
+  {"timer": null,
+   "en": ["Blend the ají", "Blend the chillies, coriander, lime juice, 3 tbsp of water and 0.25 tsp of salt to a thin sauce with small flecks. Stir in the spring onion and leave to stand."],
+   "pl": ["Zmiksuj sos ají", "Zmiksuj chili, kolendrę, sok z limonki, 3 łyżki wody i 0,25 łyżeczki soli na rzadki sos z drobnymi kawałkami. Wmieszaj dymkę i odstaw."]},
+  {"timer": 6,
+   "en": ["Cook the onion in butter", "Melt the butter in a small pan, stir in the achiote until it dissolves, and cook the onion over a low heat for 6 minutes, until soft."],
+   "pl": ["Zeszklij cebulę na maśle", "W rondelku rozpuść masło, rozmieszaj w nim pastę achiote i smaż cebulę na małym ogniu 6 minut, aż będzie miękka."]},
+  {"timer": null,
+   "en": ["Mash while hot", "Drain the plantains and mash them straight away with the orange butter and onion. Add 3–5 tbsp of the cooking water, a little at a time, until the mash holds together like firm dough. A few lumps are fine."],
+   "pl": ["Ugnieć na gorąco", "Odcedź plantany i od razu ugnieć z pomarańczowym masłem i cebulą. Dolewaj po trochu 3–5 łyżek wody z gotowania, aż masa da się zlepić jak zwarte ciasto. Kilka grudek nie przeszkadza."]},
+  {"timer": null,
+   "en": ["Shape the balls", "Work the queso fresco through the mash with your hands. With damp palms, press and roll the mixture into 8 tight balls, about 105 g each, closing any cracks, or they will fall apart in the pan."],
+   "pl": ["Uformuj kule", "Wgnieć queso fresco w masę rękami. Zwilżonymi dłońmi ulep 8 zwartych kul, po około 105 g każda. Pęknięcia dokładnie zalep, inaczej kule rozpadną się na patelni."]},
+  {"timer": 12,
+   "en": ["Crisp in the pan", "Heat the sunflower oil in a wide pan over a medium heat. Fry the balls for 10–12 minutes, turning them every 2 minutes, until they are golden and crisp all over."],
+   "pl": ["Przysmaż na chrupko", "Na szerokiej patelni rozgrzej olej na średnim ogniu. Smaż kule 10–12 minut i obracaj je co 2 minuty, aż będą ze wszystkich stron złociste i chrupiące."]},
+  {"timer": null,
+   "en": ["Serve hot", "Drain briefly on kitchen paper and serve at once, 2 balls per person. Break them open at the table and spoon the ají over the inside."],
+   "pl": ["Podaj gorące", "Odsącz kule na papierowym ręczniku i od razu podawaj, po 2 na osobę. Najlepiej rozłamać je przy stole i polać środek sosem ají."]}
+ ]
+}

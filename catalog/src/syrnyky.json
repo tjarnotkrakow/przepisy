@@ -1,0 +1,64 @@
+{
+ "slug": "syrnyky",
+ "category": "Dessert",
+ "country": "Ukraine",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 20, "rest": 15},
+ "serves": 4,
+ "kcal_est": 560,
+ "en": {
+  "title": "Syrnyky",
+  "subtitle": "Pan-fried curd cheese cakes with sour cream and raspberry jam",
+  "cuisine": "Ukrainian",
+  "tags": ["breakfast", "fritters", "cheese", "family dinner"],
+  "intro": "These small, thick cakes are made almost entirely of curd cheese, with just enough flour to hold them together. They fry to a thin golden crust and stay soft and slightly tangy inside. In Ukraine they are a weekend breakfast as often as a pudding, always with sour cream and something fruity.",
+  "chef_tip": "Choose dry curd cheese in a block, not the smooth kind from a tub. If it is moist, wrap it in muslin and leave it under a weight for 30 minutes; extra flour would only make the cakes tough.",
+  "make_ahead": "Shaped syrnyky keep for 12 hours in the fridge on a floured board, covered. You can also freeze them raw and fry from frozen over low heat, under a lid.",
+  "pairing": "Black tea with lemon or homemade fruit kompot.",
+  "inspired_by": "Ukrainian family breakfasts"
+ },
+ "pl": {
+  "title": "Syrniki",
+  "subtitle": "Placuszki z twarogu ze śmietaną i dżemem malinowym",
+  "cuisine": "ukraińska",
+  "tags": ["na śniadanie", "kotleciki i racuchy", "ser", "rodzinny obiad"],
+  "intro": "Małe, grube placuszki prawie z samego twarogu, z odrobiną mąki, która trzyma je w całości. Po usmażeniu mają cienką złotą skórkę, a w środku są miękkie i lekko kwaskowe. W Ukrainie jada się je na weekendowe śniadanie równie często jak na deser, zawsze ze śmietaną i czymś owocowym.",
+  "chef_tip": "Kup twaróg w kostce, suchy i zwarty, a nie z wiaderka. Jeśli jest wilgotny, zawiń go w gazę i odstaw na 30 minut pod obciążeniem. Nie dosypuj mąki, bo syrniki wyjdą twarde.",
+  "make_ahead": "Uformowane syrniki postoją w lodówce 12 godzin, na desce oprószonej mąką i pod przykryciem. Można je też zamrozić na surowo i smażyć bez rozmrażania, na małym ogniu pod pokrywką.",
+  "pairing": "Czarna herbata z cytryną albo domowy kompot.",
+  "inspired_by": "ukraińskie rodzinne śniadania"
+ },
+ "ingredients": [
+  {"en": "For the syrnyky", "pl": "Syrniki", "items": [
+   [500, "g", "twaróg", "semi-fat curd cheese in a block, dry", "twaróg półtłusty", "w kostce, suchy"],
+   [1, "", "egg", "", "jajko", ""],
+   [3, "tbsp", "caster sugar", "", "drobny cukier", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [100, "g", "plain flour", "70 g for the dough, 30 g for coating", "mąka pszenna", "70 g do masy, 30 g do obtoczenia"],
+   [3, "tbsp", "rapeseed oil", "for frying", "olej rzepakowy", "do smażenia"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [200, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [4, "tbsp", "raspberry jam", "or sour cherry jam", "dżem malinowy", "albo wiśniowy"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mash the cheese", "Press the curd cheese through a sieve or mash it very thoroughly with a fork, until no large lumps are left. The finer the cheese, the smoother the syrnyky."],
+   "pl": ["Rozgnieć twaróg", "Przetrzyj twaróg przez sito albo bardzo dokładnie rozgnieć go widelcem, żeby nie było dużych grudek. Im drobniejszy ser, tym gładsze syrniki."]},
+  {"timer": 15,
+   "en": ["Mix the dough", "Add the egg, sugar, vanilla and salt and stir. Mix in 70 g of flour, just until combined; the dough should be soft and a little sticky. Chill for 15 minutes so that it firms up."],
+   "pl": ["Wymieszaj masę", "Dodaj jajko, cukier, wanilię i sól, wymieszaj. Wsyp 70 g mąki i połącz składniki, ale nie wyrabiaj. Masa ma być miękka i lekko się kleić. Wstaw ją na 15 minut do lodówki, żeby stężała."]},
+  {"timer": null,
+   "en": ["Shape", "Put the remaining 30 g of flour on a plate. Divide the dough into 12 pieces, roll into balls with damp hands, flatten to about 2 cm thick and turn in the flour. Tap off the excess."],
+   "pl": ["Uformuj placuszki", "Pozostałe 30 g mąki wysyp na talerz. Podziel masę na 12 części, wilgotnymi dłońmi uformuj kulki, spłaszcz je na grubość około 2 cm i obtocz w mące. Nadmiar strzepnij."]},
+  {"timer": 16,
+   "en": ["Fry", "Heat half the oil in a large pan over medium-low heat. Fry 6 syrnyky for about 4 minutes on each side, until golden brown. Add the remaining oil and fry the second batch. If they colour too fast, lower the heat, as the middle needs time to set."],
+   "pl": ["Usmaż", "Na dużej patelni rozgrzej połowę oleju na niezbyt dużym ogniu. Smaż 6 syrników po około 4 minuty z każdej strony, aż się zrumienią. Dolej resztę oleju i usmaż drugą partię. Jeśli ciemnieją za szybko, zmniejsz ogień, bo środek musi zdążyć się ściąć."]},
+  {"timer": null,
+   "en": ["Serve", "Serve 3 syrnyky per person, warm, with the sour cream and 1 tbsp of raspberry jam each."],
+   "pl": ["Podaj", "Podawaj ciepłe, po 3 na osobę, ze śmietaną i 1 łyżką dżemu malinowego na porcję."]}
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "slug": "dahi-baray",
+ "category": "Starter",
+ "country": "Pakistan",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 35, "rest": 350},
+ "serves": 6,
+ "kcal_est": 380,
+ "en": {
+  "title": "Dahi baray",
+  "subtitle": "Soft lentil dumplings under cold yoghurt with tamarind and green chutney",
+  "cuisine": "Pakistani",
+  "tags": ["ramadan", "lentils", "fritters", "make ahead"],
+  "intro": "In Pakistan a bowl of dahi baray is a fixture of the Ramadan table, cool and soft after a day without food or water. The dumplings are fried, then soaked in water, which sounds odd until you taste them: they lose their oil and drink up yoghurt instead. Sweet-sour tamarind, green chutney and roasted cumin go on top.",
+  "chef_tip": "Whip the lentil paste until a little of it floats in a glass of water. That trapped air is the only raising agent, and without it the dumplings stay hard in the middle.",
+  "make_ahead": "Fry the dumplings up to 2 days ahead and keep them in the fridge, or freeze for 2 months; soak them in warm water before serving. Both chutneys keep for 4–5 days.",
+  "pairing": "Water with lemon and mint, or a cold salted lassi.",
+  "inspired_by": "iftar tables in Karachi and Lahore"
+ },
+ "pl": {
+  "title": "Dahi baray",
+  "subtitle": "Miękkie kotleciki z soczewicy pod zimnym jogurtem, z sosem z tamaryndowca i zielonym chutneyem",
+  "cuisine": "pakistańska",
+  "tags": ["ramadan", "soczewica", "kotleciki i racuchy", "do zrobienia wcześniej"],
+  "intro": "Usmażyć coś na chrupko i zaraz wrzucić do wody? Tutaj właśnie o to chodzi. Kotleciki oddają olej, miękną, a potem nasiąkają zimnym jogurtem. W Pakistanie dahi baray stoją na stole przez cały ramadan, bo po dniu postu są chłodne i lekkie. Na wierzch idzie słodko-kwaśny tamaryndowiec, zielony chutney i prażony kumin.",
+  "chef_tip": "Masę ubijaj tak długo, aż jej odrobina wypłynie w szklance wody. Nie ma tu proszku do pieczenia, spulchnia ją samo powietrze. Ze słabo ubitej wyjdą kotleciki twarde w środku.",
+  "make_ahead": "Kotleciki możesz usmażyć 2 dni wcześniej i trzymać w lodówce albo zamrozić na 2 miesiące. Przed podaniem namocz je w ciepłej wodzie. Oba sosy postoją 4–5 dni.",
+  "pairing": "Woda z cytryną i miętą albo zimne słone lassi.",
+  "inspired_by": "domowy iftar w Karaczi i Lahaurze"
+ },
+ "ingredients": [
+  {"en": "For the dumplings", "pl": "Kotleciki", "items": [
+   [150, "g", "urad dal", "skinned white lentils, from Indian shops", "urad dal (łuskany)", "biały, ze sklepu indyjskiego albo online"],
+   [75, "g", "split mung beans", "skinned (moong dal)", "łuskana fasola mung", "czyli moong dal"],
+   [100, "ml", "cold water", "", "zimna woda", ""],
+   [10, "g", "fresh ginger", "", "świeży imbir", ""],
+   [1, "", "green chilli", "", "zielona papryczka chili", ""],
+   [1, "tsp", "cumin seeds", "", "kmin rzymski (kumin)", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [600, "ml", "neutral oil", "for deep-frying", "olej o neutralnym smaku", "do głębokiego smażenia"]
+  ]},
+  {"en": "For the chutneys", "pl": "Chutneye", "items": [
+   [40, "g", "tamarind paste", "", "pasta z tamaryndowca", ""],
+   [60, "g", "dark brown sugar", "", "ciemny brązowy cukier", ""],
+   [150, "ml", "water", "", "woda", ""],
+   [0.5, "tsp", "ground ginger", "", "imbir mielony", ""],
+   [30, "g", "fresh coriander", "leaves and thin stalks", "świeża kolendra", "liście i cienkie łodyżki"],
+   [10, "g", "fresh mint", "leaves", "świeża mięta", "same liście"],
+   [1, "", "green chilli", "", "zielona papryczka chili", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [2, "tbsp", "water", "", "woda", ""]
+  ]},
+  {"en": "For the yoghurt and topping", "pl": "Jogurt i posypka", "items": [
+   [750, "g", "plain yoghurt", "full-fat, cold", "jogurt naturalny", "pełnotłusty, zimny"],
+   [100, "ml", "whole milk", "cold", "mleko 3,2%", "zimne"],
+   [1, "tbsp", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1.5, "tsp", "cumin seeds", "", "kmin rzymski (kumin)", ""],
+   [1, "tsp", "chaat masala", "", "chaat masala", ""],
+   [0.5, "tsp", "Kashmiri chilli powder", "or sweet paprika with a pinch of hot", "chili kaszmirskie mielone", "albo słodka papryka ze szczyptą ostrej"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 300,
+   "en": ["Soak the lentils", "Rinse the urad dal and mung beans until the water runs clear, cover with plenty of cold water and leave for 5 hours. They are ready when a grain splits easily under a fingernail."],
+   "pl": ["Namocz soczewicę", "Urad dal i łuskaną fasolę mung płucz, aż woda będzie czysta. Zalej dużą ilością zimnej wody i zostaw na 5 godzin. Ziarno jest gotowe, gdy łatwo pęka pod paznokciem."]},
+  {"timer": 8,
+   "en": ["Make both chutneys", "Simmer the tamarind paste, brown sugar, 150 ml of water and ground ginger for about 8 minutes, until it coats a spoon, then cool. Blend the coriander, mint, 1 green chilli, lemon juice and 2 tablespoons of water to a smooth green sauce. Season each with a pinch of the salt for the yoghurt."],
+   "pl": ["Zrób oba chutneye", "Pastę z tamaryndowca, brązowy cukier, 150 ml wody i mielony imbir gotuj na małym ogniu około 8 minut, aż sos zacznie oblepiać łyżkę. Ostudź. Kolendrę, miętę, 1 zieloną papryczkę chili, sok z cytryny i 2 łyżki wody zmiksuj na gładki zielony sos. Do każdego dodaj szczyptę soli z tej odmierzonej do jogurtu."]},
+  {"timer": null,
+   "en": ["Blend and whip the paste", "Drain the lentils well. Blend with the ginger, 1 green chilli and as much of the 100 ml of cold water as the blades need. Tip into a bowl, add 1 teaspoon of cumin seeds and 1 teaspoon of salt and whip with a hand mixer for 4–5 minutes, until pale and fluffy. A drop should float in water."],
+   "pl": ["Zmiksuj i ubij masę", "Dobrze odcedź soczewicę. Zmiksuj ją z imbirem i 1 zieloną papryczką chili, dolewając ze 100 ml zimnej wody tylko tyle, ile potrzebuje blender. Przełóż do miski, dodaj 1 łyżeczkę kuminu oraz 1 łyżeczkę soli i ubijaj mikserem 4–5 minut, aż masa zbieleje i zrobi się puszysta. Kropla powinna pływać po wodzie."]},
+  {"timer": 6,
+   "en": ["Fry the dumplings", "Heat the oil to 165°C in a small, deep pan, about 18 cm across. With two wet spoons drop in heaped tablespoons of paste, 6 at a time, and fry for 5–6 minutes, turning, until golden and light. Drain on kitchen paper. You should get 18."],
+   "pl": ["Usmaż kotleciki", "W małym, głębokim garnku o średnicy około 18 cm rozgrzej olej do 165°C. Dwiema mokrymi łyżkami nabieraj czubate porcje masy i kładź na olej, po 6 naraz. Smaż 5–6 minut, obracając, aż będą złote i lekkie. Osącz na ręczniku papierowym. Powinno wyjść 18 sztuk."]},
+  {"timer": 20,
+   "en": ["Soak them in water", "Put the dumplings in a bowl of lukewarm water and weigh them down with a plate for 20 minutes. They swell and soften. Press each one gently between your palms to squeeze out the water without breaking it."],
+   "pl": ["Namocz w wodzie", "Włóż kotleciki do miski z letnią wodą i dociśnij talerzem. Po 20 minutach napęcznieją i zmiękną. Każdy ściśnij delikatnie między dłońmi, żeby wypuścił wodę, ale się nie rozpadł."]},
+  {"timer": 30,
+   "en": ["Cover with yoghurt", "Whisk the yoghurt with the milk, caster sugar and the rest of the salt until it pours like single cream. Lay the dumplings in a wide dish, pour the yoghurt over them and chill for 30 minutes."],
+   "pl": ["Zalej jogurtem", "Roztrzep jogurt z mlekiem, drobnym cukrem i resztą soli, aż będzie lał się jak rzadka śmietana. Ułóż kotleciki w szerokim naczyniu, zalej jogurtem i wstaw na 30 minut do lodówki."]},
+  {"timer": null,
+   "en": ["Season and serve", "Toast 1½ teaspoons of cumin seeds in a dry pan for 1–2 minutes, until they darken, and crush them. Spoon both chutneys over the yoghurt and sprinkle with the cumin, chaat masala and chilli powder. Serve cold, three dumplings each."],
+   "pl": ["Dopraw i podaj", "Na suchej patelni praż 1½ łyżeczki kuminu przez 1–2 minuty, aż ściemnieje, i utłucz w moździerzu. Polej jogurt oboma chutneyami, posyp kuminem, chaat masalą i chili. Podawaj na zimno, po trzy kotleciki na osobę."]}
+ ]
+}

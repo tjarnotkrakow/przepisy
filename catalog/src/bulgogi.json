@@ -1,0 +1,79 @@
+{
+ "slug": "bulgogi",
+ "category": "Main",
+ "country": "South Korea",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 15, "rest": 275},
+ "serves": 4,
+ "kcal_est": 470,
+ "en": {
+  "title": "Bulgogi",
+  "subtitle": "Thin slices of pear-marinated beef, seared fast and wrapped in crisp lettuce",
+  "cuisine": "Korean",
+  "tags": ["beef", "grill", "sharing", "for guests"],
+  "intro": "The name means 'fire meat', and the method is as direct as it sounds: wafer-thin beef, a sweet soy marinade and the hottest pan or grill you can manage. Grated Asian pear sweetens the meat and its enzymes tenderise it. Everyone wraps their own slices in cold lettuce with a pinch of sesame salt.",
+  "chef_tip": "If you cannot find an Asian pear, use a ripe ordinary one: the sweetness is the same, it only tenderises a little less, which hardly matters with slices this thin.",
+  "make_ahead": "The beef can marinate for up to 24 hours. The marinade on its own keeps in the fridge for 2 days.",
+  "pairing": "Well-chilled soju or a light lager. For something soft, cold barley tea.",
+  "inspired_by": "Korean table barbecue"
+ },
+ "pl": {
+  "title": "Bulgogi",
+  "subtitle": "Cienkie plasterki wołowiny w marynacie z gruszką, szybko smażone i zawijane w sałatę",
+  "cuisine": "koreańska",
+  "tags": ["wołowina", "z grilla", "do dzielenia się", "dla gości"],
+  "intro": "„Bulgogi” znaczy „ogniste mięso”: to cieniutko pokrojona wołowina w słodkiej marynacie z sosem sojowym, smażona krótko na bardzo gorącej patelni albo grillu. Starta gruszka dosładza mięso, a jej enzymy je zmiękczają. Przy stole każdy sam zawija plasterki w zimną, chrupiącą sałatę i posypuje solą z sezamem.",
+  "chef_tip": "Gruszka nashi bywa w większych supermarketach i sklepach azjatyckich. Jeśli jej nie znajdziesz, weź dojrzałą konferencję: zmiękcza mięso trochę słabiej, ale przy tak cienkich plasterkach nie robi to różnicy.",
+  "make_ahead": "Mięso może leżeć w marynacie do 24 godzin. Sama marynata wytrzyma w lodówce 2 dni.",
+  "pairing": "Dobrze schłodzone soju albo jasny lager. Bez alkoholu: zimna herbata jęczmienna.",
+  "inspired_by": "koreański grill przy stole"
+ },
+ "ingredients": [
+  {"en": "For the marinade", "pl": "Marynata", "items": [
+   [1, "", "Korean pear or Asian pear", "peeled, finely grated", "gruszka azjatycka (nashi)", "obrana, drobno starta"],
+   [6, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [2, "tbsp", "toasted sesame oil", "", "prażony olej sezamowy", ""],
+   [2, "tbsp", "mirin", "", "mirin", ""],
+   [1, "tbsp", "brown sugar", "", "brązowy cukier", ""],
+   [4, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "tsp", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [2, "tbsp", "toasted sesame seeds", "", "prażony sezam", ""],
+   [0.5, "tsp", "coarsely ground black pepper", "", "grubo mielony czarny pieprz", ""]
+  ]},
+  {"en": "For the beef", "pl": "Wołowina", "items": [
+   [700, "g", "beef sirloin", "in one piece, trimmed of silverskin", "rostbef wołowy", "w jednym kawałku, oczyszczony z błon"],
+   [1, "tbsp", "neutral oil", "for the grill or pan", "olej o neutralnym smaku", "do posmarowania rusztu lub patelni"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [200, "g", "romaine lettuce", "leaves separated, washed and dried", "sałata rzymska", "liście umyte i osuszone"],
+   [150, "g", "butter lettuce", "leaves separated, washed and dried", "sałata masłowa", "liście umyte i osuszone"],
+   [1, "", "cucumber", "thinly sliced", "ogórek", "cienko pokrojony"],
+   [2, "tsp", "toasted sesame seeds", "", "prażony sezam", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 35,
+   "en": ["Part-freeze and slice the beef", "Put the beef in the freezer for 30–40 minutes, until firm but not frozen solid; it is then much easier to cut thinly. With a very sharp knife slice it across the grain, 2–3 mm thick, into pieces about 5 cm long."],
+   "pl": ["Podmroź i pokrój mięso", "Włóż wołowinę do zamrażarki na 30–40 minut. Ma stwardnieć, ale nie zamarznąć na kość, wtedy łatwo ją cienko pokroić. Bardzo ostrym nożem krój w poprzek włókien na plasterki grubości 2–3 mm i długości około 5 cm."]},
+  {"timer": null,
+   "en": ["Mix the marinade", "Whisk the grated pear, with its juice, with the soy sauce, sesame oil, mirin, brown sugar, garlic, ginger, black pepper and 2 tbsp of the sesame seeds until the sugar dissolves."],
+   "pl": ["Wymieszaj marynatę", "Startą gruszkę razem z sokiem wymieszaj z sosem sojowym, olejem sezamowym, mirinem, cukrem, czosnkiem, imbirem, pieprzem i 2 łyżkami sezamu. Mieszaj, aż cukier się rozpuści."]},
+  {"timer": 240,
+   "en": ["Marinate the beef", "Add the beef to the marinade and mix with your hands so that every slice is coated and none stick together. Cover and refrigerate for at least 4 hours, or overnight."],
+   "pl": ["Zamarynuj mięso", "Włóż plasterki do marynaty i wymieszaj ręką, rozdzielając te, które się skleiły. Przykryj i wstaw do lodówki co najmniej na 4 godziny, a jeśli możesz – na całą noc."]},
+  {"timer": null,
+   "en": ["Set out the wraps", "Arrange the lettuce and cucumber on a platter. Lightly crush the remaining 2 tsp of sesame seeds with the salt in a mortar and tip into a small bowl. Do this now, because the beef cooks in minutes."],
+   "pl": ["Przygotuj dodatki", "Ułóż na półmisku sałatę i ogórka. Pozostałe 2 łyżeczki sezamu utrzyj lekko z solą w moździerzu i przesyp do miseczki. Zrób to teraz, bo mięso usmaży się w kilka minut."]},
+  {"timer": 5,
+   "en": ["Heat the grill or pan", "Heat a grill, a cast-iron griddle pan or a heavy frying pan over the highest heat for about 5 minutes, until it just begins to smoke. Brush with the oil."],
+   "pl": ["Rozgrzej grill lub patelnię", "Rozgrzewaj grill, żeliwną patelnię grillową albo zwykłą ciężką patelnię na największym ogniu przez około 5 minut, aż zacznie lekko dymić. Posmaruj olejem."]},
+  {"timer": 10,
+   "en": ["Sear in batches", "Lift the beef out of the marinade, let the excess drip off and lay the slices in a single layer. Cook for 60–90 seconds, until charred at the edges, then turn and give them another 30–60 seconds. Wipe any burnt marinade off the pan and repeat with the rest."],
+   "pl": ["Smaż partiami", "Wyjmuj mięso z marynaty, poczekaj, aż ocieknie, i układaj plasterki w jednej warstwie. Smaż 60–90 sekund, aż brzegi mocno się przypieką, potem odwróć i smaż jeszcze 30–60 sekund. Przed następną partią zetrzyj z patelni przypaloną marynatę."]},
+  {"timer": null,
+   "en": ["Wrap and eat", "Bring the beef to the table at once. Lay a lettuce leaf in your palm, add two or three slices of beef, some cucumber and a pinch of sesame salt, fold it up and eat it in one go."],
+   "pl": ["Zawijaj i jedz", "Od razu podaj mięso na stół. Połóż na dłoni liść sałaty, na nim dwa lub trzy plasterki wołowiny, trochę ogórka i szczyptę soli z sezamem, zawiń i zjedz."]}
+ ]
+}

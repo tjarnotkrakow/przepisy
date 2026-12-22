@@ -1,0 +1,72 @@
+{
+ "slug": "tub-tim-krob",
+ "category": "Dessert",
+ "country": "Thailand",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 20, "rest": 60},
+ "serves": 6,
+ "kcal_est": 330,
+ "en": {
+  "title": "Tub Tim Krob",
+  "subtitle": "Ruby-red water chestnuts in a chewy coat, with coconut milk, jackfruit and crushed ice",
+  "cuisine": "Thai",
+  "tags": ["coconut", "vegan", "summer", "fruit"],
+  "intro": "The Thai name means crisp rubies, and the cubes really do look like pomegranate seeds. Each one is a piece of water chestnut that stays crunchy, wrapped in a thin, bouncy layer of tapioca. They float in cold, faintly salted coconut milk with pandan syrup and a lot of ice, which is what you want in Bangkok in April, when it is 38°C.",
+  "chef_tip": "Drain the water chestnuts but do not dry them completely; a wet surface is what the starch clings to. Beetroot colours them well and cannot be tasted under the coconut and pandan.",
+  "make_ahead": "Syrup and coconut milk keep for 2 days in the fridge. The rubies are good for about 4 hours in a little syrup; after that, and especially in the fridge, their coat turns hard.",
+  "pairing": "Nothing more than cold water or a cup of green tea; the bowl is both dessert and drink.",
+  "inspired_by": "Dessert stalls at Thai markets"
+ },
+ "pl": {
+  "title": "Tub tim krob",
+  "subtitle": "Czerwone kasztany wodne w sprężystej otoczce, z mleczkiem kokosowym, jackfruitem i lodem",
+  "cuisine": "tajska",
+  "tags": ["kokos", "wegańskie", "lato", "owoce"],
+  "intro": "„Chrupiące rubiny”, bo tak się tłumaczy nazwę, wyglądają jak pestki granatu. W środku jest kosteczka kasztana wodnego, chrupiąca i soczysta, a na niej cienka, sprężysta warstwa tapioki. Pływają w zimnym, leciutko słonym mleczku kokosowym z syropem pandanowym i mnóstwem lodu. W kwietniu w Bangkoku, przy 38°C, trudno o lepszy deser.",
+  "chef_tip": "Kasztany odsącz, ale nie osuszaj do końca, bo skrobia trzyma się tylko mokrej powierzchni. Burak ładnie je zabarwi, a pod kokosem i pandanem nikt go nie wyczuje.",
+  "make_ahead": "Syrop i mleczko kokosowe postoją w lodówce 2 dni. Same rubiny zjedz w ciągu 4 godzin i trzymaj je w odrobinie syropu poza lodówką, bo w zimnie otoczka twardnieje.",
+  "pairing": "Wystarczy zimna woda albo zielona herbata, bo to deser i napój w jednym.",
+  "inspired_by": "stoiska z deserami na tajskich targach"
+ },
+ "ingredients": [
+  {"en": "For the rubies", "pl": "Rubiny", "items": [
+   [100, "g", "beetroot", "raw, peeled and grated; or a few drops of red food colouring", "buraki", "surowe, obrane i starte; albo kilka kropli czerwonego barwnika"],
+   [200, "ml", "cold water", "for the colouring", "zimna woda", "do barwienia"],
+   [300, "g", "water chestnuts", "peeled weight, or drained from a tin", "kasztany wodne", "waga po obraniu albo odsączeniu z puszki"],
+   [120, "g", "tapioca starch", "", "skrobia z tapioki", ""],
+   [1500, "ml", "water", "for cooking, plus a bowl of iced water", "woda", "do gotowania; przygotuj też miskę wody z lodem"]
+  ]},
+  {"en": "For the syrup and coconut milk", "pl": "Syrop i mleczko", "items": [
+   [120, "g", "granulated sugar", "", "cukier", ""],
+   [120, "ml", "water", "", "woda", ""],
+   [2, "", "pandan leaves", "each tied in a knot; or ½ tsp pandan or vanilla extract", "liście pandanu", "każdy związany w supeł; albo ½ łyżeczki ekstraktu z pandanu lub wanilii"],
+   [400, "ml", "coconut milk", "full fat", "mleczko kokosowe", "pełnotłuste"],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [150, "g", "ripe jackfruit", "sweet, tinned in syrup, drained weight, cut into strips", "dojrzały jackfruit", "słodki, z puszki w syropie, waga po odsączeniu, pokrojony w paski"],
+   [400, "g", "ice", "crushed", "lód", "pokruszony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Colour the water chestnuts", "Mix the grated beetroot with the 200 ml of cold water, leave for 5 minutes and strain. Cut the water chestnuts into 7–8 mm cubes and soak them in the red juice for 25 minutes, stirring now and then."],
+   "pl": ["Zabarw kasztany", "Starte buraki zalej 200 ml zimnej wody, odczekaj 5 minut i przecedź. Kasztany wodne pokrój w kostkę 7–8 mm, włóż do czerwonego soku i mocz 25 minut. Od czasu do czasu zamieszaj."]},
+  {"timer": 5,
+   "en": ["Make the syrup", "Bring the sugar, the 120 ml of water and one pandan leaf to the boil and simmer for 5 minutes. Take out the leaf and leave the syrup to cool."],
+   "pl": ["Ugotuj syrop", "Cukier, 120 ml wody i jeden liść pandanu zagotuj i trzymaj na małym ogniu 5 minut. Wyjmij liść, a syrop odstaw do ostygnięcia."]},
+  {"timer": 60,
+   "en": ["Warm and chill the coconut milk", "Heat the coconut milk with the salt and the other pandan leaf until it steams, stirring; it must not boil, or the fat will separate. Remove the leaf. Chill the milk and the syrup for 60 minutes."],
+   "pl": ["Podgrzej i schłodź mleczko", "Podgrzewaj mleczko kokosowe z solą i drugim liściem pandanu, mieszając, aż zacznie parować. Nie gotuj go, bo tłuszcz się oddzieli. Wyjmij liść, a mleczko i syrop wstaw na 60 minut do lodówki."]},
+  {"timer": null,
+   "en": ["Coat with starch", "Drain the water chestnuts, leaving them wet. Shake them in a bag or bowl with half the tapioca starch, wait 2 minutes until it looks damp, then add the rest and shake again. Tip into a sieve and knock off the loose starch."],
+   "pl": ["Obtocz w skrobi", "Odsącz kasztany, ale zostaw je mokre. Wsyp do woreczka lub miski razem z połową skrobi z tapioki i potrząśnij. Poczekaj 2 minuty, aż skrobia zwilgotnieje, dodaj resztę i potrząśnij jeszcze raz. Przesyp na sito i strząśnij nadmiar."]},
+  {"timer": 6,
+   "en": ["Boil in batches", "Bring the 1500 ml of water to a rolling boil. Drop in a third of the cubes, stir so that they do not stick, and cook for about 2 minutes, until they float and the coating turns glassy. Scoop into iced water and cook the other two batches."],
+   "pl": ["Ugotuj w trzech partiach", "Doprowadź 1500 ml wody do mocnego wrzenia. Wrzuć jedną trzecią kostek, zamieszaj, żeby się nie skleiły, i gotuj około 2 minut, aż wypłyną, a otoczka zrobi się szklista. Przełóż je łyżką cedzakową do wody z lodem i ugotuj pozostałe dwie partie."]},
+  {"timer": null,
+   "en": ["Assemble the bowls", "Drain the rubies and turn them in 2 tablespoons of the syrup. Divide between 6 glass bowls with the jackfruit. Pour over the coconut milk, sweeten with the remaining syrup to taste and pile the crushed ice on top. Serve at once."],
+   "pl": ["Złóż deser", "Odcedź rubiny i wymieszaj je z 2 łyżkami syropu. Rozłóż do 6 szklanych miseczek, dodaj jackfruita i zalej mleczkiem kokosowym. Dosłodź do smaku resztą syropu, na wierzch nasyp pokruszonego lodu i od razu podaj."]}
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "wild-mushroom-risotto",
+ "category": "Main",
+ "country": "Italy",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 45, "rest": 20},
+ "serves": 4,
+ "kcal_est": 670,
+ "en": {
+  "title": "Wild Mushroom Risotto",
+  "subtitle": "Carnaroli rice in porcini stock with fried mushrooms and Parmesan crisps",
+  "cuisine": "Italian",
+  "tags": ["rice", "mushrooms", "autumn", "for guests"],
+  "intro": "Dried porcini give the stock, fresh mushrooms go in fried and browned, and butter and Parmesan bring it all together at the end. The risotto should be loose enough to spread slowly across the plate. A few drops of truffle oil are optional and enough; the mushrooms have plenty of flavour of their own.",
+  "chef_tip": "Out of season, frozen wild mushrooms from the supermarket work well: fry them straight from the freezer over high heat until the water has gone. Clean fresh ones with a brush or a damp cloth, and rinse them quickly only if they are sandy.",
+  "make_ahead": "The porcini stock and the crisps can be made a day ahead; keep the stock in the fridge and the crisps in an airtight tin. The risotto itself should be eaten as soon as it is ready.",
+  "pairing": "A Nebbiolo from Piedmont, or an unoaked Chardonnay if you prefer white.",
+  "inspired_by": "Autumn cooking of Piedmont"
+ },
+ "pl": {
+  "title": "Risotto z grzybami leśnymi",
+  "subtitle": "Ryż carnaroli w wywarze z borowików, ze smażonymi grzybami i chipsami z parmezanu",
+  "cuisine": "włoska",
+  "tags": ["ryż", "grzyby", "jesień", "dla gości"],
+  "intro": "Suszone borowiki idą do wywaru, świeże grzyby mocno się podsmaża, a na koniec wszystko łączą masło i parmezan. Gotowe risotto powinno być na tyle luźne, żeby samo powoli rozpływało się po talerzu. Oliwę truflową możesz pominąć. Jeśli ją dodajesz, wystarczy kilka kropel, bo grzyby same mają dużo smaku.",
+  "chef_tip": "Poza sezonem użyj mrożonych grzybów leśnych: wrzuć je prosto z zamrażarki na mocno rozgrzaną patelnię i smaż, aż odparuje cała woda. Świeże oczyść pędzelkiem lub wilgotną ściereczką, a płucz, i to szybko, tylko wtedy, gdy są zapiaszczone.",
+  "make_ahead": "Wywar i chipsy z parmezanu możesz zrobić dzień wcześniej. Wywar trzymaj w lodówce, a chipsy w szczelnej puszce. Samo risotto trzeba zjeść od razu po ugotowaniu.",
+  "pairing": "Nebbiolo z Piemontu, a jeśli wolisz białe wino, niebeczkowane chardonnay.",
+  "inspired_by": "jesienna kuchnia Piemontu"
+ },
+ "ingredients": [
+  {"en": "For the porcini stock", "pl": "Wywar z borowików", "items": [
+   [25, "g", "dried porcini", "", "suszone borowiki", ""],
+   [500, "ml", "boiling water", "", "wrzątek", ""],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [750, "ml", "vegetable stock", "lightly salted", "bulion warzywny", "lekko osolony"]
+  ]},
+  {"en": "For the Parmesan crisps", "pl": "Chipsy z parmezanu", "items": [
+   [40, "g", "parmesan", "finely grated", "parmezan", "drobno starty"],
+   [1, "pinch", "black pepper", "freshly ground", "czarny pieprz", "świeżo mielony"]
+  ]},
+  {"en": "For the risotto", "pl": "Risotto", "items": [
+   [3, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [300, "g", "mixed wild mushrooms", "ceps, bay boletes or chanterelles; or chestnut and oyster mushrooms", "mieszane grzyby leśne", "borowiki, podgrzybki, kurki; poza sezonem brązowe pieczarki i boczniaki"],
+   [2, "", "thyme sprigs", "leaves picked", "gałązki tymianku", "same listki"],
+   [1, "", "garlic clove", "finely sliced", "ząbek czosnku", "cienko pokrojony"],
+   [20, "g", "unsalted butter", "for the shallot", "masło", "do szalotki"],
+   [1, "", "shallot", "finely diced", "szalotka", "drobno pokrojona"],
+   [320, "g", "carnaroli rice", "or arborio", "ryż carnaroli", "albo arborio"],
+   [120, "ml", "dry white wine", "", "białe wino wytrawne", ""],
+   [60, "g", "parmesan", "finely grated", "parmezan", "drobno starty"],
+   [40, "g", "unsalted butter", "cold, cubed", "masło", "zimne, pokrojone w kostkę"],
+   [null, "", "flaky sea salt", "to taste", "sól morska w płatkach", "do smaku"],
+   [null, "", "black pepper", "freshly ground, to taste", "czarny pieprz", "świeżo mielony, do smaku"],
+   [null, "", "truffle oil", "a few drops, optional", "oliwa truflowa", "kilka kropel, można pominąć"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Make the porcini stock", "Pour the boiling water over the dried porcini and bay leaf and leave for 20 minutes. Lift out the mushrooms and chop them roughly. Strain the liquid through a coffee filter or a cloth to catch the grit, combine it with the vegetable stock and keep it hot in a pan over low heat."],
+   "pl": ["Zrób wywar z borowików", "Suszone borowiki i liść laurowy zalej wrzątkiem i zostaw na 20 minut. Grzyby wyjmij i grubo posiekaj. Płyn przecedź przez filtr do kawy albo ściereczkę, żeby zatrzymać piasek, wlej do bulionu warzywnego i trzymaj w garnku na małym ogniu, żeby był gorący."]},
+  {"timer": 7,
+   "en": ["Bake the Parmesan crisps", "Heat the oven to 190°C fan. Make 8 thin rounds of grated Parmesan (40 g in all) on a tray lined with baking paper and sprinkle with black pepper. Bake for 5–7 minutes until bubbling and golden at the edges. Leave on the tray; they crisp up as they cool."],
+   "pl": ["Upiecz chipsy", "Nagrzej piekarnik do 190°C z termoobiegiem. Na blasze wyłożonej papierem do pieczenia usyp 8 cienkich krążków ze startego parmezanu (łącznie 40 g) i oprósz pieprzem. Piecz 5–7 minut, aż ser zacznie bąbelkować i zezłoci się przy brzegach. Zostaw je na blasze. Gdy wystygną, zrobią się chrupiące."]},
+  {"timer": 10,
+   "en": ["Fry the mushrooms", "Tear or slice the wild mushrooms. Heat 2 tbsp of the olive oil in a wide heavy pan over high heat and fry them in one layer for 3 minutes without stirring. Add the rest of the oil, the thyme and garlic and cook for 5–7 minutes more, until the liquid has gone and the mushrooms are browned and cooked through. Tip into a bowl."],
+   "pl": ["Podsmaż grzyby", "Świeże grzyby porwij lub pokrój. W szerokim garnku z grubym dnem rozgrzej na dużym ogniu 2 łyżki oliwy i smaż je w jednej warstwie 3 minuty bez mieszania. Dodaj resztę oliwy, tymianek i czosnek i smaż jeszcze 5–7 minut, aż sok odparuje, a grzyby będą rumiane i miękkie. Przełóż do miski."]},
+  {"timer": 5,
+   "en": ["Toast the rice", "Turn the heat down to medium. Melt 20 g of butter in the same pan and cook the shallot for 2 minutes until soft. Add the rice and stir for 2–3 minutes until the grains are hot and glassy at the edges."],
+   "pl": ["Podsmaż ryż", "Zmniejsz ogień do średniego. W tym samym garnku rozpuść 20 g masła i przez 2 minuty zeszklij szalotkę. Wsyp ryż i mieszaj 2–3 minuty, aż ziarna będą gorące i szkliste przy brzegach."]},
+  {"timer": 2,
+   "en": ["Add the wine", "Pour in the white wine and stir until it has almost all evaporated and no longer smells sharp, about 2 minutes. Add only a little salt at this point: the stock and the Parmesan will bring more."],
+   "pl": ["Wlej wino", "Wlej wino i mieszaj około 2 minut, aż prawie całe odparuje i przestanie ostro pachnieć. Na razie posól tylko odrobinę, bo słone będą też bulion i parmezan."]},
+  {"timer": 18,
+   "en": ["Add the stock", "Stir in the chopped porcini, then add the hot stock a ladle at a time, letting the rice absorb most of it before adding the next. Keep stirring often. After 16–18 minutes the rice should be tender with a slight bite. Stir in the fried mushrooms for the last 3 minutes."],
+   "pl": ["Dolewaj wywar", "Dodaj posiekane borowiki, a potem dolewaj po chochli gorącego wywaru, za każdym razem czekając, aż ryż wchłonie prawie cały płyn. Często mieszaj. Po 16–18 minutach ryż powinien być miękki, ale jeszcze lekko sprężysty w środku. Na ostatnie 3 minuty wrzuć podsmażone grzyby."]},
+  {"timer": 2,
+   "en": ["Beat in the butter and cheese", "Take the pan off the heat. Add 60 g of Parmesan and the cold butter and stir hard for a minute until glossy. Cover and leave for 2 minutes, then taste for salt and pepper. If the risotto is too thick, loosen it with a splash of hot stock."],
+   "pl": ["Wmieszaj masło i ser", "Zdejmij garnek z ognia, dodaj 60 g parmezanu oraz zimne masło i energicznie mieszaj przez minutę, aż risotto będzie lśniące. Przykryj na 2 minuty, spróbuj, dopraw solą i pieprzem. Jeśli jest za gęste, dolej odrobinę gorącego wywaru."]},
+  {"timer": null,
+   "en": ["Serve", "Spoon the risotto onto warm plates and tap the base of each one so that the rice spreads out. Add a few drops of truffle oil if you like, top each portion with two Parmesan crisps and eat straight away."],
+   "pl": ["Podaj", "Nałóż risotto na podgrzane talerze i lekko nimi potrząśnij, żeby ryż się rozpłynął. Jeśli chcesz, dodaj kilka kropel oliwy truflowej. Na każdej porcji połóż dwa chipsy z parmezanu i podawaj od razu."]}
+ ]
+}

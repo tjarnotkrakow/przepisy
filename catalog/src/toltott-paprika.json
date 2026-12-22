@@ -1,0 +1,81 @@
+{
+ "slug": "toltott-paprika",
+ "category": "Main",
+ "country": "Hungary",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 75, "rest": 0},
+ "serves": 4,
+ "kcal_est": 800,
+ "en": {
+  "title": "Töltött paprika",
+  "subtitle": "Pale Hungarian peppers stuffed with pork and rice, simmered in a slightly sweet tomato sauce",
+  "cuisine": "Hungarian",
+  "tags": ["pork", "sauce", "summer", "family dinner"],
+  "intro": "When the pale yellow peppers pile up on Hungarian markets in July, this is what most of them are for. They have thin walls and a mild, fresh taste, and they cook in the sauce until they can be cut with a fork. The tomato sauce is thin, deliberately sweet and scented with celery leaves, and everyone argues over how much sugar belongs in it.",
+  "chef_tip": "Fill the peppers loosely, up to about 1 cm below the rim. The rice swells as it cooks, and an overfilled pepper splits. Any spare filling goes into the sauce as small meatballs.",
+  "make_ahead": "It keeps for 3 days in the fridge, and the sauce improves overnight. It also freezes well for 2 months without the potatoes. Reheat slowly, with a splash of water.",
+  "pairing": "A dry Hungarian rosé, a light Kadarka or cold water with lemon.",
+  "inspired_by": "summer lunches in Hungarian homes"
+ },
+ "pl": {
+  "title": "Töltött paprika",
+  "subtitle": "Jasna węgierska papryka faszerowana wieprzowiną i ryżem, w lekko słodkim sosie pomidorowym",
+  "cuisine": "węgierska",
+  "tags": ["wieprzowina", "z sosem", "lato", "rodzinny obiad"],
+  "intro": "W lipcu na węgierskich targach leżą góry jasnożółtej papryki i większość kończy właśnie tak. Ma cienkie ścianki i łagodny smak, a po godzinie w sosie da się ją kroić widelcem. Sos nie przypomina włoskiego: jest rzadszy, pachnie liśćmi selera i ma być słodki. Każda węgierska rodzina spiera się o to, ile wsypać cukru.",
+  "chef_tip": "Nie upychaj farszu, zostaw około 1 cm wolnego do brzegu. Ryż pęcznieje i przepełniona papryka pęknie. Z farszu, który zostanie, ulep małe pulpety i ugotuj je w tym samym sosie.",
+  "make_ahead": "W lodówce wytrzyma 3 dni, a sos po nocy jest nawet lepszy. Bez ziemniaków możesz ją też zamrozić na 2 miesiące. Odgrzewaj powoli, z odrobiną wody.",
+  "pairing": "Wytrawne węgierskie różowe, lekka kadarka albo zimna woda z cytryną.",
+  "inspired_by": "letnie obiady w węgierskich domach"
+ },
+ "ingredients": [
+  {"en": "For the stuffed peppers", "pl": "Papryka i farsz", "items": [
+   [8, "", "pale green sweet peppers", "Hungarian wax type, about 100 g each", "papryk białych węgierskich", "jasnożółtych, po ok. 100 g"],
+   [80, "g", "long-grain rice", "", "ryż długoziarnisty", ""],
+   [500, "g", "pork mince", "from the shoulder", "mielona wieprzowina", "z łopatki"],
+   [1, "", "onion", "very finely chopped", "cebula", "bardzo drobno posiekana"],
+   [2, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [1, "", "egg", "", "jajko", ""],
+   [2, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [3, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [700, "g", "passata", "", "passata pomidorowa", ""],
+   [600, "ml", "water", "", "woda", ""],
+   [2, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [10, "g", "celery leaves", "one small bunch, tied together; or lovage, but only half as much", "liście selera", "mały pęczek, związany nitką; albo lubczyk, ale o połowę mniej"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [800, "g", "potatoes", "peeled", "ziemniaki", "obrane"],
+   [1, "tsp", "fine sea salt", "for the potato water", "drobna sól morska", "do gotowania ziemniaków"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 6,
+   "en": ["Parboil the rice", "Boil the rice in plenty of water for 6 minutes, so that it is still hard in the middle, then drain and rinse under the cold tap. It will finish cooking inside the peppers and soak up the meat juices."],
+   "pl": ["Podgotuj ryż", "Gotuj ryż 6 minut w dużej ilości wody, żeby w środku był jeszcze twardy. Odcedź i przelej zimną wodą. Dojdzie w papryce i wchłonie sok z mięsa."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Knead the pork with the rice, onion, garlic, egg, paprika, pepper and 1.5 teaspoons of salt for 2 minutes, until it holds together. Add 2–3 tablespoons of water if it feels stiff."],
+   "pl": ["Przygotuj farsz", "Mięso, ryż, cebulę, czosnek, jajko, mieloną paprykę, pieprz i 1,5 łyżeczki soli wyrabiaj ręką 2 minuty, aż masa będzie zwarta. Jeśli wyjdzie twarda, dodaj 2–3 łyżki wody."]},
+  {"timer": null,
+   "en": ["Fill the peppers", "Cut out the stalks of the peppers with a small knife and shake out the seeds. Fill them loosely with the mixture, leaving about 1 cm free at the top. Roll any leftover filling into walnut-sized balls."],
+   "pl": ["Nadziej papryki", "Małym nożem wytnij z papryk ogonki i wytrzep pestki. Włóż farsz luźno, zostawiając od góry około 1 cm wolnego. Z reszty zrób kulki wielkości orzecha włoskiego."]},
+  {"timer": 8,
+   "en": ["Start the sauce", "In a wide pot heat the sunflower oil, add the flour and stir for 2 minutes over medium heat, until it smells nutty but stays pale. Whisk in the passata and then the water, a little at a time. Add the sugar, 1 teaspoon of salt and the celery leaves and bring to the boil."],
+   "pl": ["Zrób sos", "W szerokim garnku rozgrzej olej, wsyp mąkę i mieszaj 2 minuty na średnim ogniu. Zasmażka ma być jasna i lekko pachnieć orzechami. Mieszając trzepaczką, wlej passatę, a potem po trochu wodę. Dodaj cukier, 1 łyżeczkę soli i liście selera, zagotuj."]},
+  {"timer": 55,
+   "en": ["Simmer the peppers", "Lay the peppers and any meatballs in the sauce, which should come almost to the top of them. Cover, leaving a gap, and simmer over low heat for 55 minutes. Turn the peppers once and shake the pot now and then, since the sauce likes to catch. They are done when soft, with the filling at 74°C or more."],
+   "pl": ["Gotuj paprykę w sosie", "Włóż do sosu papryki i pulpety; płyn powinien sięgać prawie do ich wierzchu. Gotuj 55 minut na małym ogniu pod uchyloną pokrywką. Raz obróć papryki i co jakiś czas potrząśnij garnkiem, bo sos lubi przywierać. Są gotowe, gdy zmiękną, a farsz ma w środku co najmniej 74°C."]},
+  {"timer": 20,
+   "en": ["Boil the potatoes", "About 25 minutes before the peppers are done, put the potatoes in cold water with 1 teaspoon of salt, bring to the boil and cook for about 20 minutes, until tender. Drain and let the steam escape."],
+   "pl": ["Ugotuj ziemniaki", "Mniej więcej 25 minut przed końcem zalej ziemniaki zimną wodą, dodaj 1 łyżeczkę soli i zagotuj. Gotuj około 20 minut, do miękkości. Odcedź i odparuj."]},
+  {"timer": null,
+   "en": ["Adjust and serve", "Take out the celery leaves and taste the sauce: it should be sweet first and then gently sour. Serve 2 peppers per person with the potatoes and plenty of sauce to mash them into."],
+   "pl": ["Dopraw i podaj", "Wyjmij liście selera i spróbuj sosu: najpierw powinno być czuć słodycz, potem lekki kwas. Podawaj po 2 papryki na osobę, z ziemniakami i dużą ilością sosu, żeby było w czym je rozgniatać."]}
+ ]
+}

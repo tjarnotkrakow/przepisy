@@ -1,0 +1,64 @@
+{
+ "slug": "kepta-duona",
+ "category": "Starter",
+ "country": "Lithuania",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 20, "rest": 0},
+ "serves": 6,
+ "kcal_est": 460,
+ "en": {
+  "title": "Kepta Duona",
+  "subtitle": "Fried dark rye bread rubbed with garlic, with a warm cheese and soured cream sauce",
+  "cuisine": "Lithuanian",
+  "tags": ["fried", "snack", "party", "quick"],
+  "intro": "Order a beer in Vilnius and a stack of these will probably follow. Dense black rye is cut into sticks, fried hard on the outside and rubbed with raw garlic while it is still hot. Some bars bury the bread under cheese, others give you a bowl of warm sauce for dipping, as here.",
+  "chef_tip": "The bread matters more than anything else. Use a heavy, moist rye loaf, a day or two old; light rye made with wheat flour drinks oil like a sponge.",
+  "make_ahead": "Cut the bread and grate the cheese in advance, but fry at the last minute. If the sticks have gone cold, 4 minutes in a 180°C fan oven will bring the crunch back.",
+  "pairing": "A dark Lithuanian beer, or bread kvass.",
+  "inspired_by": "the beer bars of Vilnius and Kaunas"
+ },
+ "pl": {
+  "title": "Kepta duona",
+  "subtitle": "Smażone paluszki z ciemnego żytniego chleba natarte czosnkiem, z ciepłym sosem serowym",
+  "cuisine": "litewska",
+  "tags": ["smażone", "przekąska", "na imprezę", "szybkie"],
+  "intro": "W wileńskim barze trafia na stół razem z pierwszym piwem i znika przed drugim. To zwykły ciemny chleb żytni pokrojony w słupki, usmażony na chrupko i natarty surowym czosnkiem, póki jest gorący. Jedni zasypują go tartym serem, inni podają sos do maczania. Tu jest sos.",
+  "chef_tip": "Wszystko zależy od chleba. Weź ciężki, wilgotny razowiec, najlepiej wczorajszy albo przedwczorajszy. Lekki chleb pszenno-żytni nasiąknie olejem jak gąbka.",
+  "make_ahead": "Chleb pokrój i ser zetrzyj wcześniej, ale smaż tuż przed podaniem. Zimne paluszki odzyskają chrupkość po 4 minutach w piekarniku, w 180°C z termoobiegiem.",
+  "pairing": "Ciemne litewskie piwo albo kwas chlebowy.",
+  "inspired_by": "piwiarnie Wilna i Kowna"
+ },
+ "ingredients": [
+  {"en": "For the bread", "pl": "Chleb", "items": [
+   [400, "g", "rye bread", "dark and dense, 1–2 days old, unsliced", "chleb żytni", "ciemny, zwarty, w całości, sprzed 1–2 dni"],
+   [120, "ml", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia, np. rzepakowy"],
+   [3, "", "garlic cloves", "peeled and halved", "ząbki czosnku", "obrane i przekrojone na pół"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the cheese sauce", "pl": "Sos serowy", "items": [
+   [120, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [1, "tsp", "cornflour", "", "skrobia kukurydziana", ""],
+   [120, "g", "Gouda", "mature, finely grated; Lithuanian Džiugas is even better", "gouda", "dojrzała, drobno starta; jeszcze lepszy litewski Džiugas"],
+   [80, "g", "mayonnaise", "", "majonez", ""],
+   [10, "g", "chives", "finely chopped", "szczypiorek", "drobno posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Cut the bread", "Trim off the hardest crusts and cut the bread into slices 1.5 cm thick, then into sticks 1.5 cm wide and as long as a finger. If the loaf feels very moist, leave the sticks on a rack while you make the sauce."],
+   "pl": ["Pokrój chleb", "Odetnij najtwardsze skórki. Chleb pokrój na kromki grubości 1,5 cm, a potem w słupki szerokie na 1,5 cm i długie jak palec. Jeśli chleb jest bardzo wilgotny, rozłóż słupki na kratce i niech obeschną, gdy robisz sos."]},
+  {"timer": 5,
+   "en": ["Make the sauce", "Stir the soured cream with the cornflour in a small pan until there are no lumps. Warm over low heat, stirring, until it thickens slightly, then add the grated Gouda by the handful and let it melt. Take off the heat, stir in the mayonnaise and most of the chives and keep warm. Do not boil it, or the mayonnaise will split."],
+   "pl": ["Zrób sos", "W rondelku rozmieszaj śmietanę ze skrobią, żeby nie było grudek. Podgrzewaj na małym ogniu, mieszając, aż lekko zgęstnieje, potem dorzucaj garściami startą goudę i czekaj, aż się roztopi. Zdejmij z ognia, dodaj majonez i większość szczypiorku. Trzymaj w cieple, ale nie gotuj, bo majonez się zwarzy."]},
+  {"timer": 4,
+   "en": ["Fry the bread", "Heat the oil in a wide frying pan over medium-high heat to about 175°C; a crumb should sizzle at once. Fry the sticks in 3 batches for 3–4 minutes each, turning, until all sides are crisp and noticeably darker."],
+   "pl": ["Usmaż paluszki", "Na szerokiej patelni rozgrzej olej do około 175°C, na średnio dużym ogniu. Wrzucony okruszek powinien od razu zaskwierczeć. Smaż słupki w 3 partiach, po 3–4 minuty, obracając, aż ze wszystkich stron będą chrupiące i wyraźnie ciemniejsze."]},
+  {"timer": null,
+   "en": ["Rub with garlic", "Lift each batch onto kitchen paper for a few seconds only. While the bread is still very hot, rub it with the cut side of the garlic and sprinkle with the salt. The rough fried surface works like a grater."],
+   "pl": ["Natrzyj czosnkiem", "Każdą partię odłóż na ręcznik papierowy dosłownie na kilka sekund. Gorący chleb nacieraj przekrojonym czosnkiem i posyp solą. Szorstka, usmażona powierzchnia działa jak tarka."]},
+  {"timer": null,
+   "en": ["Stack and serve", "Pile the sticks up crosswise on a warm plate, sprinkle with the rest of the chives and serve straight away with the warm sauce."],
+   "pl": ["Ułóż i podaj", "Ułóż paluszki na podgrzanym talerzu w stosik, warstwami na krzyż, i posyp resztą szczypiorku. Podawaj od razu z ciepłym sosem."]}
+ ]
+}

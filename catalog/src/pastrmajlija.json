@@ -1,0 +1,74 @@
+{
+ "slug": "pastrmajlija",
+ "category": "Main",
+ "country": "North Macedonia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 35, "rest": 75},
+ "serves": 4,
+ "kcal_est": 860,
+ "en": {
+  "title": "Pastrmajlija",
+  "subtitle": "Long oval flatbread topped with diced pork in paprika and lard, with a baked egg",
+  "cuisine": "Macedonian",
+  "tags": ["flatbread", "pork", "eggs", "street food"],
+  "intro": "The town of Štip holds a festival every autumn for this flatbread, and every bakery there has its own way of cutting the meat. There is no tomato sauce and no cheese, so it only looks like a pizza. Small cubes of salted pork roast directly on the dough and their fat runs into it; the egg goes on for the last few minutes.",
+  "chef_tip": "Traditional pastrma is meat salted and left to dry for a few days. If you have time, mix the pork with its teaspoon of salt the evening before, leave it uncovered in the fridge and add no more salt the next day. Pork neck is juicier than loin and works just as well.",
+  "make_ahead": "The dough can prove slowly in the fridge overnight; take it out an hour before shaping. Baked flatbreads are best straight from the oven, though leftovers without egg reheat well in 5 minutes at 200°C fan.",
+  "pairing": "A cold lager, or drinking yoghurt if you eat it for breakfast.",
+  "inspired_by": "the bakeries of Štip"
+ },
+ "pl": {
+  "title": "Pastrmajlija",
+  "subtitle": "Podłużny placek drożdżowy z kawałkami wieprzowiny w papryce i smalcu, zapieczony z jajkiem",
+  "cuisine": "macedońska",
+  "tags": ["placki", "wieprzowina", "jajka", "street food"],
+  "intro": "Miasto Sztip co roku jesienią urządza temu plackowi festiwal, a każda tamtejsza piekarnia po swojemu kroi mięso. Pizzę przypomina tylko z wyglądu, bo nie ma tu ani sosu pomidorowego, ani sera. Drobna kostka posolonej wieprzowiny piecze się prosto na cieście i oddaje mu tłuszcz, a na ostatnie minuty wbija się jajko.",
+  "chef_tip": "Dawna pastrma to mięso nasolone i podsuszane przez kilka dni. Jeśli masz czas, wymieszaj wieprzowinę z odmierzoną łyżeczką soli już wieczorem, zostaw na noc w lodówce bez przykrycia i następnego dnia nie dosalaj. Karkówka też się nada, a jest soczystsza od schabu.",
+  "make_ahead": "Ciasto może rosnąć przez noc w lodówce, wyjmij je godzinę przed formowaniem. Placki są najlepsze prosto z pieca. Jeśli coś zostanie, odgrzewaj 5 minut w 200°C z termoobiegiem, najlepiej placki bez jajka.",
+  "pairing": "Zimny lager, a jeśli jesz ją na śniadanie, jogurt pitny.",
+  "inspired_by": "piekarnie w Sztipie"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "strong white flour", "plus a little for shaping", "mąka pszenna chlebowa", "i trochę do podsypania"],
+   [7, "g", "instant dried yeast", "", "drożdże instant", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [310, "ml", "warm water", "", "ciepła woda", ""],
+   [2, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""]
+  ]},
+  {"en": "For the topping", "pl": "Na wierzch", "items": [
+   [500, "g", "pork loin", "cut into 1 cm cubes", "schab bez kości", "pokrojony w kostkę 1 cm"],
+   [50, "g", "lard", "melted", "smalec", "roztopiony"],
+   [2, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [4, "", "eggs", "", "jajka", ""],
+   [100, "g", "pickled chillies", "whole, to serve", "marynowane ostre papryczki", "całe, do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the dough", "Mix the flour, yeast, sugar and 1.5 teaspoons of salt. Add the warm water and sunflower oil and knead for 8–10 minutes, until the dough is soft and elastic and comes away from the bowl."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę, drożdże, cukier i 1,5 łyżeczki soli. Dolej ciepłą wodę i olej, wyrabiaj 8–10 minut, aż ciasto będzie miękkie, sprężyste i zacznie odchodzić od miski."]},
+  {"timer": 60,
+   "en": ["Prove, and season the pork", "Cover the dough and leave it in a warm place for 60 minutes, until doubled in size. Meanwhile mix the pork with the lard, paprika, 1 teaspoon of salt and the pepper, and leave it to stand at room temperature while the dough rises."],
+   "pl": ["Odstaw ciasto, dopraw mięso", "Przykryj ciasto i zostaw w cieple na 60 minut, aż podwoi objętość. Tymczasem wymieszaj wieprzowinę ze smalcem, papryką, 1 łyżeczką soli i pieprzem. Niech postoi w temperaturze pokojowej, dopóki ciasto rośnie."]},
+  {"timer": 15,
+   "en": ["Shape long ovals", "Put a baking tray in the oven and heat it to 230°C fan. Divide the dough into 4 pieces of about 210 g. Stretch each one into an oval about 35 cm long and 14 cm wide, with a slightly thicker rim, and lay it on baking paper. Leave for 15 minutes."],
+   "pl": ["Uformuj podłużne placki", "Wstaw blachę do piekarnika i rozgrzej go do 230°C z termoobiegiem. Podziel ciasto na 4 części po około 210 g. Każdą rozciągnij w owal długości około 35 cm i szerokości 14 cm, z trochę grubszym brzegiem, i połóż na papierze do pieczenia. Odstaw na 15 minut."]},
+  {"timer": null,
+   "en": ["Add the meat", "Spread the pork over the ovals in a single layer, together with all the fat from the bowl. Press the cubes lightly into the dough and brush the rims with what is left on the spoon."],
+   "pl": ["Rozłóż mięso", "Rozłóż wieprzowinę na plackach w jednej warstwie i polej całym tłuszczem z miski. Lekko wciśnij kawałki mięsa w ciasto, a tym, co zostało na łyżce, posmaruj brzegi."]},
+  {"timer": 12,
+   "en": ["Bake two at a time", "Slide two flatbreads with their paper onto the hot tray and bake for 10–12 minutes, until the rims are golden and the pork is sizzling and browned at the edges."],
+   "pl": ["Piecz po dwa", "Zsuń dwa placki razem z papierem na gorącą blachę i piecz 10–12 minut, aż brzegi się zezłocą, a mięso zacznie skwierczeć i się przyrumieni."]},
+  {"timer": 5,
+   "en": ["Bake the egg", "Pour 1 lightly beaten egg along the middle of each flatbread, or crack it on whole. Bake for another 4–5 minutes, until the white has set. The pork should have reached at least 70°C. Repeat with the remaining flatbreads and eggs."],
+   "pl": ["Zapiecz z jajkiem", "Na środek każdego placka wylej 1 lekko roztrzepane jajko albo po prostu je wbij. Piecz jeszcze 4–5 minut, aż białko się zetnie. Mięso ma mieć w środku co najmniej 70°C. Tak samo upiecz pozostałe placki z jajkami."]},
+  {"timer": null,
+   "en": ["Cut and serve", "Cut each flatbread across into strips 3 cm wide and serve hot, with the pickled chillies on the side. Eat it with your hands, as they do in Štip."],
+   "pl": ["Pokrój i podaj", "Pokrój placki w poprzek na paski szerokości 3 cm i podawaj gorące, z marynowanymi papryczkami. Jedz rękami, tak jak w Sztipie."]}
+ ]
+}

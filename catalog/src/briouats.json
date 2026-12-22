@@ -1,0 +1,81 @@
+{
+ "slug": "briouats",
+ "category": "Starter",
+ "country": "Morocco",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 40, "rest": 20},
+ "serves": 6,
+ "kcal_est": 350,
+ "en": {
+  "title": "Briouats",
+  "subtitle": "Fried filo triangles filled with cinnamon-spiced beef and toasted almonds",
+  "cuisine": "Moroccan",
+  "tags": ["pastry", "fried", "beef", "for guests"],
+  "intro": "In Morocco these little parcels appear at weddings, holidays and whenever guests are expected. The pastry shatters, the filling is soft and warm with cinnamon and cumin, and the toasted almonds add crunch. Folding is the only fiddly part, and it is the same few turns 24 times over.",
+  "chef_tip": "For a lighter version, brush the parcels with olive oil and bake them at 180°C fan for 15–18 minutes, until golden. They will be a little drier than fried ones, but just as crisp.",
+  "make_ahead": "The filling keeps for 2 days in the fridge. Folded, uncooked briouats can be frozen in a single layer; fry them from frozen, allowing 1–2 minutes longer.",
+  "pairing": "Sweet mint tea, or a lemonade with plenty of mint.",
+  "inspired_by": "Moroccan holiday and wedding tables"
+ },
+ "pl": {
+  "title": "Briouats",
+  "subtitle": "Smażone trójkąty z ciasta filo z wołowiną, cynamonem i prażonymi migdałami",
+  "cuisine": "marokańska",
+  "tags": ["wypieki", "smażone", "wołowina", "dla gości"],
+  "intro": "W Maroku podaje się je na weselach, w święta i zawsze wtedy, gdy mają przyjść goście. Pod kruchym, chrupiącym ciastem jest miękki farsz z wołowiny, pachnący cynamonem i kminem rzymskim, a w nim prażone migdały. Najwięcej zachodu wymaga składanie, ale to 24 razy ten sam prosty ruch.",
+  "chef_tip": "Jeśli nie chcesz smażyć, posmaruj trójkąty oliwą i piecz 15–18 minut w 180°C z termoobiegiem, aż się zrumienią. Wyjdą trochę suchsze, ale równie chrupiące.",
+  "make_ahead": "Farsz postoi w lodówce 2 dni. Złożone, surowe briouats możesz zamrozić w jednej warstwie i smażyć bez rozmrażania, o 1–2 minuty dłużej.",
+  "pairing": "Słodka herbata z miętą albo lemoniada z dużą ilością mięty.",
+  "inspired_by": "marokańskie stoły świąteczne i weselne"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [50, "g", "raw almonds", "coarsely chopped", "migdały", "grubo posiekane"],
+   [1, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "medium onion", "finely diced", "średnia cebula", "drobno posiekana"],
+   [2, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "tsp", "ground cinnamon", "", "mielony cynamon", ""],
+   [1, "tsp", "ground cumin", "", "mielony kmin rzymski", ""],
+   [0.5, "tsp", "sweet paprika", "", "słodka papryka w proszku", ""],
+   [0.25, "tsp", "ground cayenne pepper", "", "mielona papryka cayenne", ""],
+   [300, "g", "beef mince", "", "mielona wołowina", ""],
+   [1, "tbsp", "tomato paste", "", "koncentrat pomidorowy", ""],
+   [2, "tbsp", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz", "do smaku"]
+  ]},
+  {"en": "For assembling and frying", "pl": "Składanie i smażenie", "items": [
+   [6, "", "filo pastry sheets", "about 30 × 40 cm, thawed if frozen", "arkuszy ciasta filo", "około 30 × 40 cm, mrożone wcześniej rozmroź"],
+   [1, "", "egg", "beaten", "jajko", "roztrzepane"],
+   [600, "ml", "sunflower oil", "for deep frying", "olej słonecznikowy", "do smażenia"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "harissa", "to serve", "harissa", "do podania"],
+   [null, "", "lemon wedges", "to serve", "cząstki cytryny", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 4,
+   "en": ["Toast the almonds", "Toast the almonds in a dry frying pan over a medium heat for 3–4 minutes, shaking the pan, until golden. They burn quickly, so tip them onto a plate as soon as they colour."],
+   "pl": ["Upraż migdały", "Praż migdały na suchej patelni na średnim ogniu 3–4 minuty i potrząsaj patelnią, aż się zezłocą. Łatwo je przypalić, więc od razu przesyp na talerz."]},
+  {"timer": null,
+   "en": ["Cook the filling", "Heat the olive oil in the same pan and soften the onion for 5 minutes. Add the garlic, cinnamon, cumin, paprika and cayenne and stir for 30 seconds. Add the beef, break it up with a spoon and fry for 8–10 minutes, until browned and dry. Stir in the tomato paste and cook for 1 minute, then add the almonds and parsley. Season well with salt and pepper."],
+   "pl": ["Usmaż farsz", "Na tej samej patelni rozgrzej oliwę i smaż cebulę 5 minut, aż zmięknie. Dodaj czosnek, cynamon, kmin rzymski, paprykę i cayenne i mieszaj 30 sekund. Dołóż mięso, rozdrobnij je łyżką i smaż 8–10 minut, aż się zrumieni, a płyn odparuje. Wmieszaj koncentrat, smaż jeszcze 1 minutę, dodaj migdały i natkę. Dopraw solą i pieprzem."]},
+  {"timer": 20,
+   "en": ["Cool the filling", "Spread the filling out on a large plate and leave for about 20 minutes, until cold. Warm filling makes the filo soggy and it tears."],
+   "pl": ["Ostudź farsz", "Rozłóż farsz na dużym talerzu i zostaw na około 20 minut, aż będzie zimny. Od ciepłego farszu filo mięknie i się rwie."]},
+  {"timer": null,
+   "en": ["Cut the filo", "Stack the filo sheets and cut them lengthways into 4 strips, each about 7 cm wide and 40 cm long. You will have 24 strips. Keep them under a damp tea towel while you work, because filo dries out and cracks within minutes."],
+   "pl": ["Potnij ciasto", "Ułóż arkusze filo jeden na drugim i potnij wzdłuż na 4 paski szerokości około 7 cm i długości 40 cm. Razem wyjdą 24. Trzymaj je pod wilgotną ściereczką, bo filo wysycha i pęka w kilka minut."]},
+  {"timer": null,
+   "en": ["Fold the triangles", "Lay one strip in front of you and brush the far end with egg. Put 1 tbsp filling at the near end and fold one corner over it to make a triangle. Keep folding the triangle over itself along the strip, then press down the end brushed with egg to seal. Repeat with the rest."],
+   "pl": ["Złóż trójkąty", "Połóż przed sobą pasek ciasta i posmaruj jajkiem jego dalszy koniec. Na bliższym połóż 1 łyżkę farszu i przykryj go rogiem ciasta, tak żeby powstał trójkąt. Składaj trójkąt dalej, raz w jedną, raz w drugą stronę, aż do końca paska, i dociśnij brzeg posmarowany jajkiem. Tak samo złóż pozostałe."]},
+  {"timer": null,
+   "en": ["Fry", "Heat the sunflower oil to 180°C in a deep, heavy pan. Fry the briouats 6 at a time for 3–4 minutes, turning once, until deep golden. Lift out onto a rack or kitchen paper. Let the oil come back to temperature before the next batch."],
+   "pl": ["Usmaż", "W głębokim garnku z grubym dnem rozgrzej olej słonecznikowy do 180°C. Smaż po 6 sztuk przez 3–4 minuty, raz obracając, aż będą mocno złote. Wyjmuj na kratkę albo ręcznik papierowy. Przed każdą następną partią odczekaj, aż olej znów się rozgrzeje."]},
+  {"timer": null,
+   "en": ["Serve", "Serve the briouats straight away, while the pastry is crisp, with harissa for dipping and lemon wedges to squeeze over."],
+   "pl": ["Podaj", "Podawaj od razu, póki ciasto jest chrupiące, z harissą do maczania i cząstkami cytryny do skropienia."]}
+ ]
+}

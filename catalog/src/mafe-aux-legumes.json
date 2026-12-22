@@ -1,0 +1,77 @@
+{
+ "slug": "mafe-aux-legumes",
+ "category": "Main",
+ "country": "Senegal",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 65, "rest": 0},
+ "serves": 6,
+ "kcal_est": 700,
+ "en": {
+  "title": "Mafé aux Légumes",
+  "subtitle": "Thick peanut and tomato stew with sweet potato, cabbage, aubergine and okra over rice",
+  "cuisine": "Senegalese",
+  "tags": ["stew", "vegan", "make ahead", "vegetables"],
+  "intro": "Peanuts are Senegal's great cash crop, and mafé is what happens to them at lunchtime. Usually there is beef or lamb in the pot, but the sauce is so filling that a version with vegetables alone lacks nothing. It tastes of roasted nuts and tomato, with gentle heat from a chilli that stays whole.",
+  "chef_tip": "Buy peanut butter made of peanuts and nothing else; sugar and palm fat spoil the sauce. Mafé is ready when small beads of reddish oil rise to the surface, a sign every Senegalese cook waits for.",
+  "make_ahead": "It is even better the next day and keeps for 4 days in the fridge. The sauce sets when cold, so loosen it with a splash of water when you reheat it.",
+  "pairing": "Cold ginger juice with lemon, or a bitter pale ale.",
+  "inspired_by": "West African home cooking"
+ },
+ "pl": {
+  "title": "Mafé z warzywami",
+  "subtitle": "Gęsty gulasz orzechowo-pomidorowy z batatem, kapustą, bakłażanem i okrą, podany z ryżem",
+  "cuisine": "senegalska",
+  "tags": ["gulasz", "wegańskie", "do zrobienia wcześniej", "warzywa"],
+  "intro": "Senegal orzeszkami ziemnymi stoi, więc nic dziwnego, że trafiają też do obiadu. Zwykle w mafé jest wołowina albo jagnięcina, ale sos jest tak sycący, że w wersji z samymi warzywami nikomu mięsa nie brakuje. Smakuje prażonymi orzeszkami i pomidorem, a cała papryczka w garnku daje tylko łagodną ostrość.",
+  "chef_tip": "Kup masło orzechowe, które ma w składzie same orzeszki, bo cukier i olej palmowy psują sos. Mafé jest gotowe, gdy na powierzchni pojawią się krople czerwonawego tłuszczu. Senegalskie kucharki właśnie na nie czekają.",
+  "make_ahead": "Drugiego dnia jest jeszcze lepsze, a w lodówce postoi 4 dni. Zimny sos tężeje, więc przy odgrzewaniu dolej trochę wody.",
+  "pairing": "Zimny sok imbirowy z cytryną albo piwo pale ale z wyraźną goryczką.",
+  "inspired_by": "domowa kuchnia Afryki Zachodniej"
+ },
+ "ingredients": [
+  {"en": "For the peanut sauce", "pl": "Sos orzechowy", "items": [
+   [3, "tbsp", "groundnut oil", "or rapeseed", "olej arachidowy", "albo rzepakowy"],
+   [2, "", "onions", "about 300 g in total, chopped", "cebule", "razem ok. 300 g, posiekane"],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "zmiażdżone"],
+   [70, "g", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [200, "g", "peanut butter", "smooth, unsweetened, 100% peanuts", "masło orzechowe", "gładkie, niesłodzone, 100% orzeszków"],
+   [1200, "ml", "vegetable stock", "hot", "bulion warzywny", "gorący"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [1, "", "Scotch bonnet chilli", "left whole", "papryczka scotch bonnet", "w całości; może być habanero"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the vegetables", "pl": "Warzywa", "items": [
+   [3, "", "carrots", "about 300 g in total, in thick chunks", "marchewki", "razem ok. 300 g, w grubych kawałkach"],
+   [400, "g", "white cabbage", "cut into 6 wedges", "biała kapusta", "pokrojona na 6 cząstek"],
+   [500, "g", "sweet potatoes", "peeled, in 4 cm chunks", "bataty", "obrane, w kawałkach po 4 cm"],
+   [1, "", "aubergine", "about 300 g, in 4 cm chunks", "bakłażan", "ok. 300 g, w kawałkach po 4 cm"],
+   [150, "g", "okra", "stalks trimmed; frozen is fine", "okra", "bez ogonków; może być mrożona"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [450, "g", "long-grain rice", "rinsed", "ryż długoziarnisty", "opłukany"],
+   [750, "ml", "water", "", "woda", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Fry the base", "Heat the groundnut oil in a large, heavy pot and soften the onions for 8–10 minutes. Add the garlic and tomato purée and fry for another 5 minutes, stirring all the time, until the purée darkens and sticks a little."],
+   "pl": ["Podsmaż cebulę i koncentrat", "W dużym garnku z grubym dnem rozgrzej olej i szklij cebulę 8–10 minut. Dołóż czosnek i koncentrat. Smaż jeszcze 5 minut, cały czas mieszając, aż koncentrat ściemnieje i zacznie lekko przywierać."]},
+  {"timer": null,
+   "en": ["Loosen the peanut butter", "Whisk the peanut butter with 300 ml of the hot stock until smooth, then pour it into the pot with the remaining 900 ml. Add the bay leaves, whole chilli, salt and pepper and bring to the boil, stirring, as peanut sauce catches easily."],
+   "pl": ["Rozprowadź masło orzechowe", "Masło orzechowe rozmieszaj trzepaczką z 300 ml gorącego bulionu na gładki krem. Wlej do garnka razem z pozostałymi 900 ml. Dodaj liście laurowe, całą papryczkę, sól i pieprz. Zagotuj, mieszając, bo ten sos łatwo się przypala."]},
+  {"timer": 15,
+   "en": ["Start the firm vegetables", "Put in the carrots and cabbage wedges and turn the heat down low. Cover, leaving a small gap, and simmer for 15 minutes. Stir the bottom now and then."],
+   "pl": ["Włóż twarde warzywa", "Do sosu włóż marchewkę i cząstki kapusty, a ogień zmniejsz. Przykryj, zostawiając szparę, i gotuj 15 minut. Od czasu do czasu przejedź łyżką po dnie."]},
+  {"timer": 20,
+   "en": ["Add the soft ones", "Add the sweet potatoes and aubergine and cook for 20 minutes more, until a knife goes through the sweet potato without resistance. If the sauce becomes too thick to cover the vegetables, add a little water."],
+   "pl": ["Dodaj bataty i bakłażana", "Dorzuć bataty i bakłażana, gotuj kolejne 20 minut, aż nóż wejdzie w batata bez oporu. Jeśli sos zgęstnieje tak, że nie przykrywa warzyw, dolej odrobinę wody."]},
+  {"timer": 15,
+   "en": ["Cook the rice", "While the vegetables simmer, bring the rice to the boil with 750 ml water. Cover, cook over the lowest heat for 15 minutes and leave to stand, still covered."],
+   "pl": ["Ugotuj ryż", "Tymczasem zagotuj ryż w 750 ml wody. Przykryj i gotuj 15 minut na najmniejszym ogniu, a potem zostaw pod pokrywką, żeby doszedł."]},
+  {"timer": 10,
+   "en": ["Finish with okra", "Lay the okra on top and simmer uncovered for 10 minutes, until tender but still whole and until beads of oil appear on the sauce. Remove the chilli and bay leaves, taste for salt and ladle the stew over the rice."],
+   "pl": ["Dołóż okrę", "Na wierzchu ułóż okrę i gotuj 10 minut bez przykrycia. Ma zmięknąć, ale zostać w całości, a na sosie powinny pojawić się krople tłuszczu. Wyjmij papryczkę i liście laurowe, spróbuj, czy sos jest dość słony, i nałóż gulasz na ryż."]}
+ ]
+}

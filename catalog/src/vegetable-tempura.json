@@ -1,0 +1,84 @@
+{
+ "slug": "vegetable-tempura",
+ "category": "Main",
+ "country": "Japan",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 40, "rest": 30},
+ "serves": 4,
+ "kcal_est": 800,
+ "en": {
+  "title": "Vegetable Tempura",
+  "subtitle": "Vegetables and shiitake in thin, crisp batter, with rice and tentsuyu sauce",
+  "cuisine": "Japanese",
+  "tags": ["fried", "vegetables", "rice"],
+  "intro": "Good tempura is light: a thin, pale, brittle coat with a vegetable inside that has just turned tender. It takes ice-cold batter that is barely mixed, hot oil and small batches. Dip each piece in warm tentsuyu with grated daikon, which freshens the palate after fried food.",
+  "chef_tip": "Mix the batter only when the oil is hot, and leave the lumps in: warm or well-beaten batter develops gluten and fries up chewy. If you cannot find daikon, use grated white radish.",
+  "make_ahead": "Tentsuyu keeps for 3 days in a jar in the fridge; warm it before serving. The vegetables can be cut a few hours ahead, but the batter and the frying cannot wait.",
+  "pairing": "Cold dry sake, a light lager or hot green tea.",
+  "inspired_by": "Japanese tempura restaurants and home kitchens"
+ },
+ "pl": {
+  "title": "Tempura warzywna",
+  "subtitle": "Batat, bakłażan, cukinia i shiitake w cienkim, chrupiącym cieście, z ryżem i sosem tentsuyu",
+  "cuisine": "japońska",
+  "tags": ["smażone", "warzywa", "ryż"],
+  "intro": "Dobra tempura jest lekka: cienkie, jasne, kruche ciasto, a w środku warzywo, które ledwo zdążyło zmięknąć. Potrzeba do tego lodowatego, prawie niewymieszanego ciasta, gorącego oleju i smażenia małymi partiami. Każdy kawałek macza się w ciepłym sosie tentsuyu z tartym daikonem, który odświeża smak po smażonym.",
+  "chef_tip": "Ciasto mieszaj dopiero wtedy, gdy olej jest już gorący, i zostaw w nim grudki. Ciepłe albo dokładnie wymieszane robi się po usmażeniu gumowate. Daikon możesz zastąpić zwykłą białą rzodkwią.",
+  "make_ahead": "Tentsuyu postoi w słoiku w lodówce 3 dni, przed podaniem je podgrzej. Warzywa można pokroić kilka godzin wcześniej, ale ciasto i smażenie zostaw na ostatnią chwilę.",
+  "pairing": "Zimne wytrawne sake, lekki lager albo gorąca zielona herbata.",
+  "inspired_by": "japońskie bary z tempurą i kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the tentsuyu sauce", "pl": "Sos tentsuyu", "items": [
+   [350, "ml", "cold water", "", "zimna woda", ""],
+   [5, "g", "kombu", "dried", "kombu", "suszone"],
+   [5, "g", "dried shiitake mushrooms", "", "suszone grzyby shiitake", ""],
+   [75, "ml", "soy sauce", "", "sos sojowy", ""],
+   [75, "ml", "mirin", "", "mirin", ""],
+   [120, "g", "daikon", "finely grated", "rzodkiew daikon", "drobno starta"],
+   [10, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"]
+  ]},
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [250, "g", "short-grain rice", "such as sushi rice", "ryż krótkoziarnisty", "np. do sushi"],
+   [300, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "For the vegetables", "pl": "Warzywa", "items": [
+   [1, "", "sweet potato", "about 300 g, peeled", "batat", "ok. 300 g, obrany"],
+   [1, "", "aubergine", "about 250 g", "bakłażan", "ok. 250 g"],
+   [1, "", "courgette", "about 250 g", "cukinia", "ok. 250 g"],
+   [8, "", "shiitake mushrooms", "stems removed", "świeżych grzybów shiitake", "bez trzonków"],
+   [1, "", "egg yolk", "cold", "żółtko", "zimne"],
+   [170, "g", "plain flour", "chilled, 20 g of it for dusting", "mąka pszenna", "schłodzona, w tym 20 g do oprószenia"],
+   [30, "g", "rice flour", "chilled", "mąka ryżowa", "schłodzona"],
+   [250, "ml", "iced water", "", "lodowata woda", ""],
+   [1000, "ml", "neutral oil", "for deep-frying, such as sunflower or rapeseed", "olej o neutralnym smaku", "np. rzepakowy, do głębokiego smażenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the kombu and rice", "Put the kombu and dried shiitake in a pan with the 350 ml cold water. Rinse the rice several times until the water is almost clear, drain and cover with the 300 ml water in a second pan. Leave both for 30 minutes."],
+   "pl": ["Namocz kombu i ryż", "Kombu i suszone shiitake włóż do rondelka i zalej 350 ml zimnej wody. Ryż opłucz kilka razy, aż woda będzie prawie przejrzysta, odcedź i w drugim garnku zalej 300 ml wody. Odstaw jedno i drugie na 30 minut."]},
+  {"timer": 5,
+   "en": ["Make the tentsuyu", "Heat the kombu water slowly and take the kombu out just before it boils. Add the soy sauce and mirin and simmer for 5 minutes. Strain and keep warm. Squeeze the grated daikon lightly and put it in a small bowl with the ginger."],
+   "pl": ["Zrób tentsuyu", "Wodę z kombu powoli podgrzewaj i tuż przed zagotowaniem wyjmij glony. Wlej sos sojowy i mirin i gotuj na małym ogniu 5 minut. Przecedź i trzymaj w cieple. Starty daikon lekko odciśnij i przełóż do miseczki razem z imbirem."]},
+  {"timer": 22,
+   "en": ["Cook the rice", "Cover the rice and bring it to the boil in its soaking water. Turn the heat to the lowest setting and cook for 12 minutes without lifting the lid, then take it off the heat and leave covered for another 10 minutes."],
+   "pl": ["Ugotuj ryż", "Ryż zagotuj pod przykryciem w wodzie, w której się moczył. Zmniejsz ogień do minimum i gotuj 12 minut, nie podnosząc pokrywki, a potem zdejmij z ognia i zostaw pod przykryciem jeszcze na 10 minut."]},
+  {"timer": null,
+   "en": ["Cut the vegetables", "Slice the sweet potato into 4 mm rounds and the aubergine and courgette into 7 mm slices on the diagonal. Leave the shiitake caps whole. Pat everything thoroughly dry and dust lightly with 20 g of the flour, so that the batter clings."],
+   "pl": ["Pokrój warzywa", "Batat pokrój w krążki o grubości 4 mm, a bakłażana i cukinię w ukośne plastry o grubości 7 mm. Kapelusze shiitake zostaw w całości. Wszystko dokładnie osusz i lekko oprósz 20 g mąki, żeby ciasto się trzymało."]},
+  {"timer": 10,
+   "en": ["Heat the oil", "Pour the oil into a deep, heavy pan so that it is at least 5 cm deep and no more than half fills it, and heat to 170°C. Without a thermometer, test with a small cube of bread: it should sizzle at once and turn golden in about 1 minute."],
+   "pl": ["Rozgrzej olej", "Wlej olej do głębokiego garnka z grubym dnem: powinien mieć co najmniej 5 cm głębokości, ale sięgać najwyżej do połowy garnka. Rozgrzej do 170°C. Jeśli nie masz termometru, wrzuć kostkę chleba: powinna od razu zaskwierczeć i zrumienić się w mniej więcej 1 minutę."]},
+  {"timer": null,
+   "en": ["Mix the batter", "When the oil is ready, stir the egg yolk into the iced water. Tip in the remaining 150 g of plain flour and the rice flour and mix with chopsticks in 10 or so quick strokes. The batter should be thin, with lumps and streaks of dry flour."],
+   "pl": ["Wymieszaj ciasto", "Gdy olej jest gotowy, rozmieszaj żółtko z lodowatą wodą. Wsyp pozostałe 150 g mąki pszennej i mąkę ryżową i zamieszaj pałeczkami, mniej więcej 10 szybkich ruchów. Ciasto ma być rzadkie, z grudkami i smugami suchej mąki."]},
+  {"timer": null,
+   "en": ["Fry the tempura", "Dip the vegetables in the batter one by one, let the excess drip off and slide them into the oil, 5–6 pieces at a time. Fry the sweet potato for 3–4 minutes at 170°C, then raise the heat to 180°C and fry the rest for about 2 minutes. The coating should be crisp and pale gold. Drain on a rack, not in a pile."],
+   "pl": ["Usmaż tempurę", "Zanurzaj warzywa w cieście po jednym, strząśnij nadmiar i wkładaj do oleju po 5–6 kawałków. Batat smaż 3–4 minuty w 170°C, potem podgrzej olej do 180°C i resztę warzyw smaż około 2 minut. Ciasto ma być chrupiące i jasnozłote. Odsączaj na kratce, nie układaj na sobie."]},
+  {"timer": null,
+   "en": ["Serve", "Serve batch by batch, straight from the pan, with bowls of rice and warm tentsuyu. Stir some daikon and ginger into the sauce and dip each piece just before eating."],
+   "pl": ["Podaj", "Podawaj partiami, od razu po usmażeniu, z miseczkami ryżu i ciepłym tentsuyu. Do sosu wmieszaj trochę daikonu z imbirem i maczaj w nim każdy kawałek tuż przed zjedzeniem."]}
+ ]
+}

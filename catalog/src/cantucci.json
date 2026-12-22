@@ -1,0 +1,64 @@
+{
+ "slug": "cantucci",
+ "category": "Dessert",
+ "country": "Italy",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 40, "rest": 10},
+ "serves": 10,
+ "kcal_est": 290,
+ "en": {
+  "title": "Cantucci",
+  "subtitle": "Twice-baked Tuscan biscuits with whole almonds and orange zest",
+  "cuisine": "Italian",
+  "tags": ["biscuits", "nuts", "make ahead", "christmas"],
+  "intro": "The dough goes into the oven as logs, comes out, is sliced on the diagonal and goes back in to dry. That second baking makes cantucci so hard that in Prato they are dipped in sweet vin santo, or in coffee. There is no butter or oil in the dough, so they keep for weeks and travel well as a present.",
+  "chef_tip": "Slice the logs while still warm, with a sharp serrated knife and a sawing motion. Cold logs crumble and hot ones tear, so 10 minutes on the rack is about right.",
+  "make_ahead": "In a tightly closed tin they stay crisp for 3–4 weeks. If they soften, dry them in the oven for 5 minutes at 150°C fan.",
+  "pairing": "A small glass of vin santo for dipping. Sweet Marsala, tokaj or an espresso will do just as well.",
+  "inspired_by": "Bakeries of Prato"
+ },
+ "pl": {
+  "title": "Cantucci",
+  "subtitle": "Toskańskie ciasteczka z całymi migdałami i skórką pomarańczową, pieczone dwa razy",
+  "cuisine": "włoska",
+  "tags": ["ciasteczka", "orzechy", "do zrobienia wcześniej", "Boże Narodzenie"],
+  "intro": "Najpierw piecze się całe wałki, potem kroi się je na ukos i kromeczki wracają do pieca, żeby wyschły. Po drugim pieczeniu cantucci są tak twarde, że w Prato macza się je w słodkim vin santo, a w domu śmiało można w kawie. W cieście nie ma masła ani oleju, więc długo się nie psują i świetnie nadają się na prezent.",
+  "chef_tip": "Krój wałki jeszcze ciepłe, ostrym nożem z ząbkami, piłując, a nie naciskając. Zimne się kruszą, gorące rwą, dlatego 10 minut na kratce to w sam raz.",
+  "make_ahead": "W szczelnej puszce są chrupiące przez 3–4 tygodnie. Gdyby zmiękły, podsusz je 5 minut w 150°C z termoobiegiem.",
+  "pairing": "Mały kieliszek vin santo do maczania. Równie dobrze sprawdzi się słodka marsala, tokaj albo espresso.",
+  "inspired_by": "piekarnie w Prato"
+ },
+ "ingredients": [
+  {"en": "For the biscuits", "pl": "Ciasteczka", "items": [
+   [200, "g", "almonds", "whole, skin on", "migdały", "całe, w skórce"],
+   [270, "g", "plain flour", "plus a little for shaping", "mąka pszenna", "plus trochę do formowania"],
+   [170, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "", "eggs", "large, at room temperature", "jajka", "duże, w temperaturze pokojowej"],
+   [1, "tbsp", "honey", "", "miód", ""],
+   [2, "tsp", "orange zest", "from 1 orange", "skórka otarta z pomarańczy", "z 1 pomarańczy"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the dry ingredients", "Heat the oven to 170°C fan and line a large tray with baking paper. Mix the flour, sugar, baking powder and salt in a bowl. The almonds go in raw and whole; they roast during the two bakings."],
+   "pl": ["Wymieszaj suche składniki", "Rozgrzej piekarnik do 170°C z termoobiegiem, a dużą blachę wyłóż papierem do pieczenia. W misce wymieszaj mąkę, cukier, proszek do pieczenia i sól. Migdałów nie praż, bo zrumienią się w cieście."]},
+  {"timer": null,
+   "en": ["Make the dough", "Beat the eggs with the honey and orange zest and pour into the flour. Stir with a spoon, then with your hand, until the dough comes together. Work in the almonds. The dough should be sticky; if it is still crumbly after a minute, add a teaspoon of water."],
+   "pl": ["Zagnieć ciasto", "Roztrzep jajka z miodem i skórką pomarańczową, wlej do mąki. Mieszaj łyżką, a potem ręką, aż składniki się połączą, i na koniec wgnieć migdały. Ciasto powinno się lepić. Jeśli po minucie dalej się kruszy, dodaj łyżeczkę wody."]},
+  {"timer": null,
+   "en": ["Shape the logs", "With floured hands, roll the dough into 3 logs, about 22 cm long and 4 cm wide. Lay them on the tray at least 6 cm apart, because they spread, and flatten them a little."],
+   "pl": ["Uformuj wałki", "Dłońmi oprószonymi mąką uformuj 3 wałki długości około 22 cm i szerokości 4 cm. Ułóż je na blasze co najmniej 6 cm od siebie, bo urosną na boki, i lekko spłaszcz."]},
+  {"timer": 22,
+   "en": ["Bake the first time", "Bake for 20–22 minutes, until the logs are pale gold, cracked on top and firm when pressed. Move them to a rack and leave for 10 minutes. Lower the oven to 150°C fan."],
+   "pl": ["Upiecz pierwszy raz", "Piecz 20–22 minuty, aż wałki będą jasnozłote, popękane z wierzchu i sprężyste pod palcem. Przełóż je na kratkę i odczekaj 10 minut. Zmniejsz temperaturę piekarnika do 150°C z termoobiegiem."]},
+  {"timer": 16,
+   "en": ["Slice and bake again", "Cut the logs on the diagonal into slices about 1.5 cm thick; you will get around 40. Lay them cut side down on the tray and bake for 8 minutes, turn over and bake for another 8 minutes, until dry and golden."],
+   "pl": ["Pokrój i upiecz ponownie", "Pokrój wałki na ukos w kromki grubości około 1,5 cm. Wyjdzie ich mniej więcej 40. Połóż je na blasze przecięciem do dołu i piecz 8 minut, potem odwróć i piecz kolejne 8 minut, aż będą suche i złote."]},
+  {"timer": null,
+   "en": ["Cool completely", "Leave the cantucci on the rack until cold; they become really hard only then. Count on 4 per person."],
+   "pl": ["Wystudź", "Zostaw cantucci na kratce do całkowitego wystygnięcia, bo dopiero wtedy twardnieją. Na osobę licz 4 sztuki."]}
+ ]
+}

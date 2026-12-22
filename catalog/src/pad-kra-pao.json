@@ -1,0 +1,73 @@
+{
+ "slug": "pad-kra-pao",
+ "category": "Main",
+ "country": "Thailand",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 30, "rest": 0},
+ "serves": 2,
+ "kcal_est": 740,
+ "en": {
+  "title": "Pad Kra Pao",
+  "subtitle": "Minced chicken stir-fried with chilli, garlic and holy basil, on rice with a fried egg",
+  "cuisine": "Thai",
+  "tags": ["quick", "spicy", "chicken", "street food"],
+  "intro": "When Thais cannot decide what to have for lunch, they order this. The meat spends only a few minutes in the wok, and the holy basil goes in at the very end, off the heat, giving off a peppery smell close to cloves. The egg is fried in plenty of oil so that the white turns brown and lacy while the yolk stays runny enough to coat the rice.",
+  "chef_tip": "Holy basil (krapao) has slightly hairy, jagged leaves and is sold in Asian shops, often frozen. Thai basil tastes more of aniseed but is the best stand-in; Mediterranean basil is a last resort.",
+  "make_ahead": "The sauce, garlic and chillies can be ready a day ahead, and rice cooked the day before reheats well. The stir-fry itself takes 5 minutes, so cook it just before eating.",
+  "pairing": "Iced water or a light Thai lager; a few slices of cucumber on the side cool the chilli.",
+  "inspired_by": "Bangkok's made-to-order lunch counters"
+ },
+ "pl": {
+  "title": "Pad kra pao",
+  "subtitle": "Mielony kurczak z woka z chili, czosnkiem i świętą bazylią, na ryżu z sadzonym jajkiem",
+  "cuisine": "tajska",
+  "tags": ["szybkie", "ostre", "kurczak", "street food"],
+  "intro": "Gdy Taj nie wie, co zjeść na obiad, zamawia pad kra pao. Mięso jest w woku tylko kilka minut, a na koniec, już poza ogniem, dorzuca się garść świętej bazylii, która pachnie pieprzem i goździkami. Do tego jajko smażone w dużej ilości oleju: białko ma brązowe, chrupiące brzegi, a płynne żółtko służy za sos do ryżu.",
+  "chef_tip": "Święta bazylia (krapao) ma lekko owłosione, ząbkowane listki; w sklepach azjatyckich bywa też mrożona. Najlepiej zastąpi ją bazylia tajska, choć mocniej pachnie anyżem. Zwykłą weź tylko w ostateczności.",
+  "make_ahead": "Sos, czosnek i chili przygotujesz dzień wcześniej, wczorajszy ryż też się nada. Samo smażenie trwa 5 minut, więc zostaw je na ostatnią chwilę.",
+  "pairing": "Woda z lodem albo lekkie tajskie piwo, a obok kilka plasterków ogórka dla ochłody.",
+  "inspired_by": "bary z obiadami na zamówienie w Bangkoku"
+ },
+ "ingredients": [
+  {"en": "For the rice and eggs", "pl": "Ryż i jajka", "items": [
+   [160, "g", "jasmine rice", "", "ryż jaśminowy", ""],
+   [240, "ml", "water", "for the rice", "woda", "do ryżu"],
+   [2, "", "eggs", "", "jajka", ""],
+   [180, "ml", "neutral oil", "for frying the eggs; most of it stays in the pan", "olej o neutralnym smaku", "do smażenia jajek; większość zostanie w woku"]
+  ]},
+  {"en": "For the stir-fry", "pl": "Kurczak z bazylią", "items": [
+   [6, "", "garlic cloves", "", "ząbków czosnku", ""],
+   [5, "", "bird's eye chillies", "use 2 for a milder dish", "papryczek chili bird's eye", "do łagodniejszej wersji wystarczą 2"],
+   [300, "g", "chicken mince", "from the thigh if possible", "mielone mięso z kurczaka", "najlepiej z udek"],
+   [40, "g", "holy basil", "leaves only; or Thai basil", "bazylia święta (tulsi)", "same listki; albo bazylia tajska"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [1, "tbsp", "oyster sauce", "", "sos ostrygowy", ""],
+   [1, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [1, "tsp", "dark soy sauce", "", "ciemny sos sojowy", ""],
+   [1, "tsp", "palm sugar", "grated, or ordinary sugar", "cukier palmowy", "starty, albo zwykły cukier"],
+   [3, "tbsp", "water", "", "woda", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 22,
+   "en": ["Cook the rice", "Rinse the rice until the water runs almost clear. Bring to the boil with the 240 ml of water, cover and cook over the lowest heat for 12 minutes. Take off the heat and leave covered for 10 minutes."],
+   "pl": ["Ugotuj ryż", "Płucz ryż, aż woda będzie prawie przejrzysta. Zalej go 240 ml wody, zagotuj, przykryj i gotuj 12 minut na najmniejszym ogniu. Zdejmij z palnika i zostaw pod pokrywką na 10 minut."]},
+  {"timer": null,
+   "en": ["Pound the garlic and mix the sauce", "Pound the garlic and chillies together in a mortar to a rough paste, or chop them finely. In a small bowl stir together the oyster sauce, fish sauce, dark soy sauce, sugar and 3 tablespoons of water."],
+   "pl": ["Utłucz czosnek i zmieszaj sos", "Czosnek i chili utłucz razem w moździerzu na grubą pastę albo drobno posiekaj. W miseczce wymieszaj sos ostrygowy, rybny i ciemny sojowy z cukrem i 3 łyżkami wody."]},
+  {"timer": 3,
+   "en": ["Fry the eggs", "Heat the oil in a wok to 180°C; a drop of egg white should sizzle and puff at once. Slip in the eggs one at a time and fry each for 1–1½ minutes, spooning hot oil over the white, until the edges are brown and crisp and the yolk is still soft. Drain on kitchen paper."],
+   "pl": ["Usmaż jajka", "Rozgrzej olej w woku do 180°C: kropla białka powinna od razu zaskwierczeć i napęcznieć. Smaż jajka pojedynczo, po 1–1½ minuty, polewając białko gorącym olejem, aż brzegi będą brązowe i chrupiące, a żółtko nadal płynne. Odsącz na ręczniku papierowym."]},
+  {"timer": 3,
+   "en": ["Stir-fry the chicken", "Pour the oil into a heatproof bowl, leaving about 1 tablespoon in the wok. Fry the garlic and chilli over medium heat for 20 seconds; open a window, because the fumes sting. Turn the heat to high, add the chicken and stir-fry for 2–3 minutes, breaking it up, until no pink is left."],
+   "pl": ["Podsmaż kurczaka", "Zlej olej do żaroodpornej miski, zostawiając w woku około 1 łyżki. Smaż czosnek z chili 20 sekund na średnim ogniu; otwórz okno, bo opary drapią w gardle. Zwiększ ogień do dużego, dodaj mięso i smaż 2–3 minuty, rozbijając grudki, aż nigdzie nie będzie różowe."]},
+  {"timer": 1,
+   "en": ["Add the sauce and basil", "Pour in the sauce and cook for 1 minute, until it coats the meat and leaves only a little liquid in the wok. Turn off the heat, throw in the basil and toss until the leaves have just wilted."],
+   "pl": ["Dodaj sos i bazylię", "Wlej sos i smaż jeszcze 1 minutę, aż oblepi mięso, a na dnie zostanie tylko trochę płynu. Wyłącz ogień, wrzuć bazylię i zamieszaj kilka razy, żeby listki zwiędły."]},
+  {"timer": null,
+   "en": ["Serve", "Spoon the rice on to 2 plates, add the chicken with its juices and lay a fried egg on top. Eat at once, breaking the yolk over the rice."],
+   "pl": ["Podaj", "Nałóż ryż na 2 talerze, dodaj kurczaka z sosem, a na wierzchu połóż jajko. Jedz od razu, mieszając płynne żółtko z ryżem."]}
+ ]
+}

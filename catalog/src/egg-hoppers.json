@@ -1,0 +1,73 @@
+{
+ "slug": "egg-hoppers",
+ "category": "Starter",
+ "country": "Sri Lanka",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 35, "rest": 150},
+ "serves": 4,
+ "kcal_est": 490,
+ "en": {
+  "title": "Egg Hoppers",
+  "subtitle": "Bowl-shaped rice and coconut pancakes with a soft egg and hot onion relish",
+  "cuisine": "Sri Lankan",
+  "tags": ["pancakes", "eggs", "breakfast", "street food"],
+  "intro": "After dark, hopper stands in Colombo work six or eight little pans at once, swirling batter with one hand and cracking eggs with the other. The rim comes out thin and brittle, the bottom stays spongy and faintly sour from the yeast. One egg hopper and one plain is a sensible order, since the plain one mops up the yolk.",
+  "chef_tip": "A hopper pan is a tiny wok with a lid; any small non-stick wok, 18–20 cm across, will do. The first hopper usually sticks, so treat it as the cook's share.",
+  "make_ahead": "Make the batter the evening before without the coconut milk and leave it in the fridge. Add the coconut milk and salt an hour before frying.",
+  "pairing": "Ceylon tea with milk in the morning, a cold lager in the evening.",
+  "inspired_by": "the night-time hopper stands of Colombo"
+ },
+ "pl": {
+  "title": "Hoppersy z jajkiem",
+  "subtitle": "Miseczki z ciasta ryżowo-kokosowego z miękkim jajkiem i ostrą cebulą z limonką",
+  "cuisine": "lankijska",
+  "tags": ["naleśniki", "jajka", "na śniadanie", "street food"],
+  "intro": "Wieczorem w Kolombo sprzedawcy hoppersów obsługują po kilka patelenek naraz: jedną ręką rozprowadzają ciasto, drugą wbijają jajka. Brzeg wychodzi cienki i kruchy jak koronka, a spód zostaje puszysty i lekko kwaskowy od drożdży. Rozsądnie jest zamówić jeden z jajkiem i jeden bez, bo tym drugim najlepiej zbiera się żółtko.",
+  "chef_tip": "Prawdziwa patelnia do hoppersów to mały wok z pokrywką. Wystarczy zwykły mały wok z powłoką nieprzywierającą, o średnicy 18–20 cm. Pierwszy placek zwykle się nie udaje i należy się kucharzowi.",
+  "make_ahead": "Ciasto bez mleczka kokosowego możesz nastawić wieczorem i zostawić w lodówce. Mleczko i sól dodaj na godzinę przed smażeniem.",
+  "pairing": "Rano herbata cejlońska z mlekiem, wieczorem zimny lager.",
+  "inspired_by": "wieczorne stragany w Kolombo"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [250, "g", "rice flour", "fine", "mąka ryżowa", "drobna"],
+   [3, "g", "instant dried yeast", "about 1 tsp", "drożdże instant", "ok. 1 łyżeczki"],
+   [2, "tsp", "granulated sugar", "", "cukier", ""],
+   [250, "ml", "warm water", "", "ciepła woda", ""],
+   [300, "ml", "coconut milk", "full-fat, shaken", "mleczko kokosowe", "pełnotłuste, wstrząśnięte"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the onion relish", "pl": "Ostra cebula (lunu miris)", "items": [
+   [1, "", "red onion", "about 100 g, finely chopped", "czerwona cebula", "ok. 100 g, drobno posiekana"],
+   [1, "tbsp", "chilli flakes", "", "płatki chili", ""],
+   [0.5, "tsp", "coarse sea salt", "", "gruba sól morska", ""],
+   [1, "tbsp", "lime juice", "", "sok z limonki", ""]
+  ]},
+  {"en": "For frying", "pl": "Smażenie", "items": [
+   [1, "tbsp", "coconut oil", "", "olej kokosowy", ""],
+   [4, "", "eggs", "", "jajka", ""],
+   [1, "pinch", "black pepper", "", "czarny pieprz mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Start the batter", "Mix the rice flour, yeast and sugar in a large bowl. Whisk in the warm water until there are no lumps. Cover and leave in a warm place for 2 hours, until the surface is covered in small bubbles and smells slightly sour."],
+   "pl": ["Nastaw ciasto", "W dużej misce wymieszaj mąkę ryżową, drożdże i cukier. Wlej ciepłą wodę i mieszaj trzepaczką, aż nie będzie grudek. Przykryj i odstaw w ciepłe miejsce na 2 godziny, aż na powierzchni pojawi się dużo drobnych bąbelków, a ciasto zacznie lekko kwaśno pachnieć."]},
+  {"timer": 30,
+   "en": ["Add the coconut milk", "Stir in the coconut milk and the fine salt and leave for another 30 minutes. The batter should be as thin as single cream; if it is thicker, add a spoonful or two of water."],
+   "pl": ["Dolej mleczko kokosowe", "Wlej mleczko kokosowe, dodaj drobną sól, wymieszaj i odstaw na kolejne 30 minut. Ciasto ma być rzadkie jak śmietanka do kawy. Jeśli jest gęstsze, dodaj łyżkę lub dwie wody."]},
+  {"timer": null,
+   "en": ["Pound the relish", "Pound the chilli flakes with the coarse salt in a mortar. Add the onion and crush it until it is wet and red but still has some shape. Stir in the lime juice. In Sri Lanka dried Maldive fish goes in too; this version leaves it out."],
+   "pl": ["Utrzyj ostrą cebulę", "Rozetrzyj w moździerzu płatki chili z grubą solą. Dodaj cebulę i ucieraj, aż puści sok i zabarwi się na czerwono, ale nie rób z niej papki. Wlej sok z limonki. Na Sri Lance dorzuca się jeszcze suszoną rybę z Malediwów, tutaj jest wersja bez niej."]},
+  {"timer": null,
+   "en": ["Swirl the batter", "Heat a small non-stick wok over a medium heat and wipe it with a little coconut oil on kitchen paper. Stir the batter, pour in about 80 ml and at once lift and tilt the pan in a circle, so that a thin layer climbs the sides and the rest settles at the bottom."],
+   "pl": ["Rozprowadź ciasto", "Mały wok z powłoką nieprzywierającą rozgrzej na średnim ogniu i przetrzyj papierowym ręcznikiem z odrobiną oleju kokosowego. Zamieszaj ciasto, wlej około 80 ml i od razu zakręć wokiem. Cienka warstwa ma zostać na ściankach, a reszta spłynąć na dno."]},
+  {"timer": 4,
+   "en": ["Cook with the egg", "Break one of the eggs into the middle, cover with a lid and cook for 3–4 minutes over a medium-low heat, until the white is set, the yolk is still soft and the rim is brown and comes away from the pan. Season with a little pepper and slide out with a thin spatula."],
+   "pl": ["Usmaż z jajkiem", "Na środek wbij jajko, przykryj wok i smaż 3–4 minuty na niedużym ogniu. Białko ma się ściąć, żółtko zostać miękkie, a brzeg zbrązowieć i odejść od ścianek. Oprósz odrobiną pieprzu i zsuń na talerz cienką łopatką."]},
+  {"timer": null,
+   "en": ["Make the rest and serve", "Make 3 more egg hoppers and 4 plain ones, which take about 3 minutes each, wiping the wok with oil every time. Serve them as they come out, one of each per person, with a spoonful of onion relish."],
+   "pl": ["Usmaż resztę i podaj", "Zrób jeszcze 3 hoppersy z jajkiem i 4 bez jajka, te drugie smaż około 3 minut. Przed każdym przetrzyj wok olejem. Podawaj prosto z ognia, po jednym z każdego rodzaju na osobę, z łyżką ostrej cebuli."]}
+ ]
+}

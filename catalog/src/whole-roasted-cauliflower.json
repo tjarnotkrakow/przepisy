@@ -1,0 +1,74 @@
+{
+ "slug": "whole-roasted-cauliflower",
+ "category": "Starter",
+ "country": "Israel",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 55, "rest": 10},
+ "serves": 4,
+ "kcal_est": 380,
+ "en": {
+  "title": "Whole Roasted Cauliflower with Tahini",
+  "subtitle": "Boiled whole, roasted until dark brown, with lemony tahini and grated tomato",
+  "cuisine": "Israeli",
+  "tags": ["vegan", "vegetables", "oven", "sharing"],
+  "intro": "Chef Eyal Shani made this famous in Tel Aviv, where a whole cauliflower, leaves and all, arrives at the table wrapped in paper and people pull it apart with their fingers. It is boiled first, so the core goes soft as butter, then roasted very hot until the outside is brown and sweet. The leaves turn crisp and are usually eaten first.",
+  "chef_tip": "Drying matters more than anything else: a wet cauliflower steams instead of browning. Choose a head with fresh green leaves and leave the stalk on, trimmed flat, so that it stands up.",
+  "make_ahead": "Boil the cauliflower the day before and keep it uncovered in the fridge; it will brown even better. The tahini sauce keeps for 3 days, and a spoonful of water loosens it again.",
+  "pairing": "Warm pitta to mop up the plate, and a cold lager or lemonade with mint.",
+  "inspired_by": "Tel Aviv restaurant cooking"
+ },
+ "pl": {
+  "title": "Kalafior pieczony w całości z tahini",
+  "subtitle": "Najpierw ugotowany, potem upieczony na ciemny brąz, z cytrynowym tahini i tartym pomidorem",
+  "cuisine": "izraelska",
+  "tags": ["wegańskie", "warzywa", "z piekarnika", "do dzielenia się"],
+  "intro": "W Tel Awiwie rozsławił go szef kuchni Eyal Shani: cały kalafior, razem z liśćmi, wjeżdża na stół w papierze i każdy odrywa sobie różyczki palcami. Najpierw się go gotuje, żeby głąb zmiękł, a potem wstawia do bardzo gorącego piekarnika, żeby z wierzchu zrobił się brązowy i słodki. O chrupiące listki zwykle toczy się walka.",
+  "chef_tip": "Kalafior musi być naprawdę suchy, bo mokry będzie się w piekarniku dusił, zamiast rumienić. Wybierz główkę ze świeżymi zielonymi liśćmi, a głąb tylko równo przytnij, żeby stała prosto.",
+  "make_ahead": "Ugotuj kalafior dzień wcześniej i wstaw bez przykrycia do lodówki, zrumieni się wtedy jeszcze lepiej. Sos tahini wytrzyma 3 dni; gdy zgęstnieje, rozmieszaj go z łyżką wody.",
+  "pairing": "Ciepła pita do wycierania talerza i zimne jasne piwo albo lemoniada z miętą.",
+  "inspired_by": "restauracje Tel Awiwu"
+ },
+ "ingredients": [
+  {"en": "For the cauliflower", "pl": "Kalafior", "items": [
+   [1200, "g", "cauliflower", "1 large head with its leaves", "kalafior", "1 duża główka z liśćmi"],
+   [4000, "ml", "water", "", "woda", ""],
+   [2, "tbsp", "coarse sea salt", "for the cooking water", "gruba sól morska", "do gotowania"],
+   [3, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "tsp", "flaky sea salt", "or more coarse salt", "sól morska w płatkach", "albo gruba sól"]
+  ]},
+  {"en": "For the tahini sauce", "pl": "Sos tahini", "items": [
+   [100, "g", "tahini", "well stirred", "tahini", "dobrze wymieszane"],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [1, "", "garlic clove", "finely grated", "ząbek czosnku", "drobno starty"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [100, "ml", "iced water", "", "woda z lodem", ""]
+  ]},
+  {"en": "For the grated tomato", "pl": "Tarty pomidor", "items": [
+   [250, "g", "tomatoes", "2 ripe ones", "pomidory", "2 dojrzałe"],
+   [1, "", "green chilli", "finely chopped", "zielona papryczka chili", "drobno posiekana"],
+   [1, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 14,
+   "en": ["Boil it whole", "Bring the water to the boil with the coarse salt in your largest pot. Trim the stalk but keep the leaves. Lower the cauliflower in head down, cover and simmer for 12–14 minutes, until a skewer slides into the core with only slight resistance."],
+   "pl": ["Ugotuj w całości", "W największym garnku zagotuj wodę z grubą solą. Przytnij głąb, ale liście zostaw. Włóż kalafior różyczkami do dołu, przykryj i gotuj na małym ogniu 12–14 minut, aż patyczek wejdzie w głąb prawie bez oporu."]},
+  {"timer": 10,
+   "en": ["Let it steam dry", "Lift the cauliflower out with two slotted spoons and stand it upright on a rack. Leave for 10 minutes, until the surface is dry and matt. Heat the oven to 230°C fan."],
+   "pl": ["Niech odparuje", "Wyjmij kalafior dwiema łyżkami cedzakowymi i postaw na kratce. Po 10 minutach powinien być z wierzchu suchy i matowy. Piekarnik rozgrzej do 230°C z termoobiegiem."]},
+  {"timer": 40,
+   "en": ["Roast until dark", "Set the cauliflower on a baking tray, rub it all over with the 3 tablespoons of olive oil, leaves included, and sprinkle with the flaky salt. Roast for 35–40 minutes, until deep brown with a few nearly black spots. If the leaves burn too fast, cover them with foil."],
+   "pl": ["Upiecz na ciemno", "Postaw kalafior na blasze, wetrzyj w niego 3 łyżki oliwy, także w liście, i posyp solą w płatkach. Piecz 35–40 minut, aż będzie ciemnobrązowy, miejscami prawie czarny. Gdyby liście za szybko się przypalały, osłoń je folią aluminiową."]},
+  {"timer": null,
+   "en": ["Whisk the tahini", "Mix the tahini with the lemon juice, garlic and ½ teaspoon of fine salt. It will seize into a stiff paste, which is normal. Whisk in the iced water a little at a time until the sauce is pale and runs slowly off the spoon."],
+   "pl": ["Rozmieszaj tahini", "Połącz tahini z sokiem z cytryny, czosnkiem i ½ łyżeczki drobnej soli. Pasta najpierw stężeje, tak ma być. Wlewaj po trochu wodę z lodem i ubijaj trzepaczką, aż sos zjaśnieje i zacznie powoli spływać z łyżki."]},
+  {"timer": null,
+   "en": ["Grate the tomatoes", "Halve the tomatoes and rub the cut sides on a coarse grater until only the skins are left in your hand. Stir the pulp with the green chilli, extra virgin olive oil and ¼ teaspoon of salt."],
+   "pl": ["Zetrzyj pomidory", "Przekrój pomidory na pół i trzyj miąższem na grubych oczkach tarki, aż w dłoni zostanie sama skórka. Miąższ wymieszaj z zielonym chili, oliwą extra virgin i ¼ łyżeczki soli."]},
+  {"timer": null,
+   "en": ["Serve it whole", "Spread half the tahini on a plate and stand the hot cauliflower on it. Put the rest of the tahini and the tomato in bowls alongside. Cut into 4 wedges at the table, or let everyone tear off their own pieces."],
+   "pl": ["Podaj w całości", "Połowę tahini rozsmaruj na talerzu i postaw na nim gorący kalafior. Resztę sosu i pomidory podaj w miseczkach. Przy stole pokrój główkę na 4 części albo pozwól wszystkim jeść rękami."]}
+ ]
+}

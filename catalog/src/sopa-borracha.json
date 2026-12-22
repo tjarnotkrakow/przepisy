@@ -1,0 +1,75 @@
+{
+ "slug": "sopa-borracha",
+ "category": "Dessert",
+ "country": "Panama",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 40, "rest": 300},
+ "serves": 10,
+ "kcal_est": 420,
+ "en": {
+  "title": "Sopa Borracha",
+  "subtitle": "Cubes of sponge soaked in spiced rum syrup with raisins and prunes",
+  "cuisine": "Panamanian",
+  "tags": ["cake", "party", "make ahead", "festive"],
+  "intro": "“Drunken soup” is really a cake: plain sponge cut into cubes and drenched in a syrup of rum, sweet wine, cinnamon and cloves. In Panama it is handed round in small cups at weddings, and in many families it also appears at Christmas. Each spoonful is wet, cold and strong, with soft prunes at the bottom.",
+  "chef_tip": "The sponge must be fully cooled, even a day old, and the syrup only warm. Hot syrup on fresh cake gives you a paste. The alcohol is not cooked off, so make a separate cup with apple juice for children and drivers.",
+  "make_ahead": "It is better on the second day and keeps for 5 days in the fridge, tightly covered. The sponge can be baked 2 days ahead or frozen for a month.",
+  "pairing": "Strong black coffee without sugar.",
+  "inspired_by": "Panamanian wedding parties"
+ },
+ "pl": {
+  "title": "Sopa borracha",
+  "subtitle": "Kostki biszkoptu nasączone korzennym syropem z rumem, z rodzynkami i suszonymi śliwkami",
+  "cuisine": "panamska",
+  "tags": ["ciasto", "na imprezę", "do zrobienia wcześniej", "na święta"],
+  "intro": "„Pijana zupa” to tak naprawdę ciasto: zwykły biszkopt pokrojony w kostkę i zalany syropem z rumu, słodkiego wina, cynamonu i goździków. W Panamie roznosi się go w małych kubeczkach na weselach, a w wielu domach robi się go też na Boże Narodzenie. Jest mokry, zimny i porządnie mocny, a na dnie czekają miękkie śliwki.",
+  "chef_tip": "Biszkopt musi zupełnie wystygnąć, najlepszy jest wczorajszy, a syrop ma być najwyżej ciepły. Gorący syrop i świeże ciasto dadzą papkę. Alkohol tu nie odparowuje, więc dla dzieci i kierowców zrób osobną porcję z sokiem jabłkowym.",
+  "make_ahead": "Drugiego dnia jest lepsza niż pierwszego, a szczelnie przykryta postoi w lodówce 5 dni. Biszkopt możesz upiec 2 dni wcześniej albo zamrozić na miesiąc.",
+  "pairing": "Mocna czarna kawa bez cukru.",
+  "inspired_by": "panamskie wesela"
+ },
+ "ingredients": [
+  {"en": "For the sponge", "pl": "Biszkopt", "items": [
+   [5, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [150, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [150, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the syrup", "pl": "Syrop", "items": [
+   [600, "ml", "water", "", "woda", ""],
+   [350, "g", "granulated sugar", "", "cukier", ""],
+   [2, "", "cinnamon sticks", "", "laski cynamonu", ""],
+   [6, "", "cloves", "", "goździki", ""],
+   [1, "", "lemon", "unwaxed", "cytryna", "niewoskowana"],
+   [100, "g", "raisins", "", "rodzynki", ""],
+   [150, "g", "prunes", "pitted, halved", "suszone śliwki", "bez pestek, przekrojone na pół"],
+   [150, "ml", "dark rum", "", "ciemny rum", ""],
+   [150, "ml", "Marsala", "sweet; or sweet sherry or another sweet fortified wine", "marsala", "słodka; albo inne słodkie wino wzmacniane, np. sherry cream"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Whisk the eggs", "Heat the oven to 170°C fan and line the base of a 20 × 30 cm tin with baking paper. Whisk the eggs with the caster sugar and salt at high speed for 8 minutes, until pale, thick and tripled in volume. The mixture should fall from the whisk in a ribbon that stays on the surface."],
+   "pl": ["Ubij jajka", "Rozgrzej piekarnik do 170°C z termoobiegiem, a dno blaszki 20 × 30 cm wyłóż papierem do pieczenia. Całe jajka z drobnym cukrem i solą ubijaj 8 minut na wysokich obrotach, aż masa będzie jasna, gęsta i trzy razy większa. Ma spływać z trzepaczki wstążką, która przez chwilę zostaje na powierzchni."]},
+  {"timer": 25,
+   "en": ["Bake the sponge", "Sift the flour and baking powder over the eggs in 3 additions, folding each one in with a spatula. Spread the batter in the tin and bake for 22–25 minutes, until golden and a skewer comes out clean. Turn out onto a rack and leave to cool completely."],
+   "pl": ["Upiecz biszkopt", "Mąkę z proszkiem do pieczenia przesiej na masę w 3 partiach, za każdym razem delikatnie mieszając szpatułką. Przełóż ciasto do blaszki i piecz 22–25 minut, aż się zezłoci, a patyczek wyjdzie suchy. Wyjmij z formy i zostaw na kratce, żeby zupełnie wystygło."]},
+  {"timer": 10,
+   "en": ["Boil the syrup", "Pare 3 wide strips of zest from the lemon and squeeze out 2 tablespoons of juice. Put the water, granulated sugar, cinnamon, cloves and zest in a pan, bring to the boil and simmer for 10 minutes."],
+   "pl": ["Ugotuj syrop", "Z cytryny zetnij obieraczką 3 szerokie paski skórki i wyciśnij 2 łyżki soku. Do rondla wlej wodę, wsyp cukier, dodaj cynamon, goździki i skórkę z cytryny. Zagotuj, a potem gotuj 10 minut na małym ogniu."]},
+  {"timer": 5,
+   "en": ["Soften the fruit", "Add the raisins and prunes to the syrup and simmer for 5 more minutes, until they swell. Take the pan off the heat, stir in the lemon juice and leave until just warm, about 45 minutes."],
+   "pl": ["Zmiękcz owoce", "Wrzuć do syropu rodzynki i śliwki i gotuj jeszcze 5 minut, aż napęcznieją. Zdejmij rondel z ognia, wlej sok z cytryny i odstaw na około 45 minut. Syrop ma być tylko lekko ciepły."]},
+  {"timer": null,
+   "en": ["Add the alcohol", "Pour the rum and Marsala into the warm syrup and stir. Fish out the cinnamon, cloves and lemon zest."],
+   "pl": ["Wlej alkohol", "Do letniego syropu wlej rum i marsalę, zamieszaj. Wyłów cynamon, goździki i skórkę z cytryny."]},
+  {"timer": null,
+   "en": ["Soak the cake", "Cut the sponge into 3 cm cubes and spread them in a deep dish, in no more than 2 layers. Ladle the syrup and fruit over slowly, so that every cube gets wet. Press the cake down lightly with the spoon, but do not stir it."],
+   "pl": ["Nasącz ciasto", "Biszkopt pokrój w kostkę o boku 3 cm i ułóż w głębokim naczyniu, najwyżej w 2 warstwach. Powoli polewaj go syropem z owocami, chochla po chochli, żeby każdy kawałek był mokry. Lekko dociśnij ciasto łyżką, ale nie mieszaj."]},
+  {"timer": 240,
+   "en": ["Chill and serve", "Cover and chill for at least 4 hours, preferably overnight. Spoon into 10 small cups or glasses with some fruit and a little syrup in each, and serve cold."],
+   "pl": ["Schłodź i podaj", "Przykryj i wstaw do lodówki na co najmniej 4 godziny, a najlepiej na całą noc. Rozłóż do 10 filiżanek albo szklaneczek, do każdej z owocami i odrobiną syropu. Podawaj na zimno."]}
+ ]
+}

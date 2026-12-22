@@ -1,0 +1,75 @@
+{
+ "slug": "zupa-pomidorowa",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 40, "rest": 0},
+ "serves": 6,
+ "kcal_est": 280,
+ "en": {
+  "title": "Zupa Pomidorowa",
+  "subtitle": "Tomato soup on chicken stock with soured cream and thin egg noodles",
+  "cuisine": "Polish",
+  "tags": ["weeknight", "family dinner", "pasta", "vegetables"],
+  "intro": "Sunday's chicken broth becomes Monday's tomato soup: that is how most Polish children meet it, and for many it stays the favourite for life. The colour is orange rather than red, because soured cream goes in at the end and takes the edge off the tomatoes. Thin noodles are the usual choice, though some families swear by rice.",
+  "chef_tip": "Cook the noodles separately and add them to each bowl. Left in the pan they drink up the soup overnight. If you have broth left from Sunday, use it here; nothing improves this soup more.",
+  "make_ahead": "Without cream and noodles the soup keeps for 3 days in the fridge or 3 months in the freezer. Reheat it, then stir in the cream.",
+  "pairing": "A glass of kompot or apple juice, as at a family lunch.",
+  "inspired_by": "Polish home cooking on a Monday"
+ },
+ "pl": {
+  "title": "Zupa pomidorowa",
+  "subtitle": "Na bulionie z kurczaka, zabielana śmietaną, z cienkim makaronem",
+  "cuisine": "polska",
+  "tags": ["na co dzień", "rodzinny obiad", "makaron", "warzywa"],
+  "intro": "W poniedziałek pomidorowa, bo w niedzielę był rosół. Na dobrym bulionie nie trzeba jej ratować kostką ani zagęszczać mąką: wystarczy passata, trochę koncentratu i zmiksowane warzywa. Śmietana łagodzi kwaśność pomidorów i daje ten pomarańczowy kolor, który pamięta się z dzieciństwa. Spór o to, czy lepsza z makaronem, czy z ryżem, zostawiamy domownikom.",
+  "chef_tip": "Makaron gotuj osobno i nakładaj od razu na talerze. Zostawiony w garnku do jutra wypije pół zupy. Jeśli został ci niedzielny rosół, użyj go zamiast bulionu.",
+  "make_ahead": "Zupa bez śmietany i makaronu postoi w lodówce 3 dni, a w zamrażarce 3 miesiące. Zabiel ją dopiero po podgrzaniu.",
+  "pairing": "Kompot, jak u babci, albo sok jabłkowy.",
+  "inspired_by": "poniedziałkowy obiad w polskim domu"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [2, "", "carrots", "about 100 g each, sliced", "marchewki", "po ok. 100 g, pokrojone w plasterki"],
+   [100, "g", "celeriac", "cut into small cubes", "seler korzeniowy", "pokrojony w drobną kostkę"],
+   [60, "g", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [1500, "ml", "chicken stock", "or leftover rosół", "bulion drobiowy", "albo rosół z poprzedniego dnia"],
+   [500, "g", "passata", "", "passata pomidorowa", ""],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [3, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [150, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [1, "tsp", "fine sea salt", "less if the stock is salty", "drobna sól morska", "mniej, jeśli bulion jest słony"],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [180, "g", "egg noodles", "very thin, for soup", "makaron jajeczny", "cienkie nitki"],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Sweat the vegetables", "Melt the butter in a large pan over a medium-low heat. Add the carrots and celeriac and cook for 8 minutes, stirring, until the edges soften but do not brown."],
+   "pl": ["Podduś warzywa", "W dużym garnku roztop masło, wrzuć marchewki i seler. Duś na niedużym ogniu 8 minut, mieszając, aż warzywa zmiękną po brzegach. Nie powinny się zrumienić."]},
+  {"timer": 2,
+   "en": ["Fry the tomato purée", "Stir in the tomato purée and fry for 2 minutes, until it darkens slightly. This takes away its raw, tinny taste."],
+   "pl": ["Podsmaż koncentrat", "Dodaj koncentrat i smaż 2 minuty, ciągle mieszając, aż lekko ściemnieje. Zupa nie będzie wtedy smakowała surowym koncentratem z puszki."]},
+  {"timer": 20,
+   "en": ["Simmer the soup", "Pour in the stock and passata and add the bay leaf, allspice and sugar. Bring to the boil, cover loosely and simmer over a low heat for 20 minutes, until the carrots are completely soft."],
+   "pl": ["Ugotuj zupę", "Wlej bulion i passatę, dodaj liść laurowy, ziele angielskie i cukier. Zagotuj, przykryj, zostawiając szparę, i gotuj na małym ogniu 20 minut, aż marchewka będzie zupełnie miękka."]},
+  {"timer": null,
+   "en": ["Cook the noodles", "While the soup simmers, cook the noodles in salted water according to the packet, usually 3–4 minutes. Drain and rinse briefly so that they do not stick together."],
+   "pl": ["Ugotuj makaron", "W tym czasie ugotuj makaron w osolonej wodzie według przepisu na opakowaniu, zwykle 3–4 minuty. Odcedź go i krótko przepłucz, żeby się nie skleił."]},
+  {"timer": null,
+   "en": ["Blend until smooth", "Fish out the bay leaf and allspice berries. Blend the soup with a stick blender until smooth, then season with the salt and pepper. If it is thicker than single cream, loosen it with a little hot water."],
+   "pl": ["Zmiksuj na gładko", "Wyłów liść laurowy i ziele angielskie. Zmiksuj zupę blenderem na gładko, dopraw solą i pieprzem. Gdyby wyszła gęsta jak sos, rozrzedź ją odrobiną gorącej wody."]},
+  {"timer": 2,
+   "en": ["Add the cream", "Whisk the sour cream with a ladleful of hot soup, then another, and pour the mixture back into the pan. Warm for 2 minutes over the lowest heat without letting it boil, or the cream may split."],
+   "pl": ["Zabiel śmietaną", "Śmietanę zahartuj: rozmieszaj ją z chochlą gorącej zupy, potem z drugą i dopiero wtedy wlej do garnka. Podgrzewaj 2 minuty na najmniejszym ogniu. Nie gotuj, bo śmietana może się zwarzyć."]},
+  {"timer": null,
+   "en": ["Serve", "Divide the noodles between six bowls, ladle the hot soup over them and sprinkle with parsley."],
+   "pl": ["Podaj z makaronem", "Rozłóż makaron do sześciu talerzy, zalej gorącą zupą i posyp natką pietruszki."]}
+ ]
+}

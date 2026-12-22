@@ -1,0 +1,80 @@
+{
+ "slug": "galaktoboureko",
+ "category": "Dessert",
+ "country": "Greece",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 45, "cook": 90, "rest": 180},
+ "serves": 12,
+ "kcal_est": 510,
+ "en": {
+  "title": "Galaktoboureko",
+  "subtitle": "Semolina custard baked in buttered filo and soaked in lemon and cinnamon syrup",
+  "cuisine": "Greek",
+  "tags": ["custard", "pastry", "citrus", "for guests"],
+  "intro": "Greek pastry shops sell galaktoboureko by the square, straight from the tin: thin, crisp filo on the outside, thick vanilla and semolina custard inside, the whole thing soaked in syrup scented with lemon peel and cinnamon. It takes an afternoon, but none of the steps is hard. The one rule is to pour cold syrup over hot pastry.",
+  "chef_tip": "Cold syrup on hot pastry: that is what keeps the filo crisp. If both are hot, the top goes soggy; if both are cold, the syrup stays on the surface.",
+  "make_ahead": "It is best on the day it is baked, while the filo is crisp, but it keeps in the fridge for up to 3 days. Take it out half an hour before serving.",
+  "pairing": "Strong Greek coffee, or a small glass of chilled tsipouro.",
+  "inspired_by": "Greek pastry shops"
+ },
+ "pl": {
+  "title": "Galaktoboureko",
+  "subtitle": "Krem z kaszy manny zapiekany w maślanym cieście filo, nasączony syropem cytrynowym z cynamonem",
+  "cuisine": "grecka",
+  "tags": ["krem", "wypieki", "cytrusy", "dla gości"],
+  "intro": "W greckich cukierniach galaktoboureko sprzedaje się na kawałki, prosto z blachy: na zewnątrz cienkie, chrupiące filo, w środku gęsty waniliowy krem z kaszy manny, a wszystko nasączone syropem pachnącym cytryną i cynamonem. Pracy jest na całe popołudnie, ale żaden etap nie jest trudny. Trzeba pamiętać tylko o jednym: zimny syrop, gorące ciasto.",
+  "chef_tip": "Gorące ciasto polewaj zimnym syropem, wtedy filo zostanie chrupiące. Gdy jedno i drugie jest gorące, wierzch rozmięknie, a gdy jedno i drugie zimne – syrop nie wsiąknie.",
+  "make_ahead": "Najlepsze jest w dniu pieczenia, dopóki filo chrupie, ale w lodówce postoi do 3 dni. Wyjmij je pół godziny przed podaniem.",
+  "pairing": "Mocna kawa po grecku albo mały kieliszek schłodzonego tsipouro.",
+  "inspired_by": "greckie cukiernie"
+ },
+ "ingredients": [
+  {"en": "For the lemon syrup", "pl": "Syrop cytrynowy", "items": [
+   [400, "g", "caster sugar", "", "drobny cukier", ""],
+   [400, "ml", "water", "", "woda", ""],
+   [1, "", "lemon", "unwaxed, peel only, in wide strips", "cytryna", "niewoskowana, sama skórka w szerokich paskach"],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [2, "tbsp", "fresh lemon juice", "from the same lemon", "sok z cytryny", "z tej samej cytryny"]
+  ]},
+  {"en": "For the semolina custard", "pl": "Krem", "items": [
+   [1000, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [150, "g", "fine semolina", "", "kasza manna", ""],
+   [200, "g", "caster sugar", "", "drobny cukier", ""],
+   [2, "", "eggs", "", "jajka", ""],
+   [4, "", "egg yolks", "", "żółtka", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the filo layers", "pl": "Warstwy ciasta", "items": [
+   [12, "", "filo sheets", "about 300 g in total, at room temperature", "arkuszy ciasta filo", "razem ok. 300 g, w temperaturze pokojowej"],
+   [200, "g", "unsalted butter", "melted", "masło niesolone", "roztopione"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Make the syrup", "Put 400 g sugar, the water, lemon peel and cinnamon stick in a saucepan and heat, stirring, until the sugar dissolves. Bring to the boil and simmer for 15 minutes. Take off the heat, add the lemon juice and leave to cool completely."],
+   "pl": ["Ugotuj syrop", "Wsyp do rondla 400 g cukru, wlej wodę, dodaj skórkę z cytryny i cynamon. Podgrzewaj, mieszając, aż cukier się rozpuści. Zagotuj i trzymaj na małym ogniu 15 minut. Zdejmij z ognia, wlej sok z cytryny i odstaw, żeby syrop całkiem wystygł."]},
+  {"timer": 6,
+   "en": ["Cook the semolina", "Heat the milk with the salt and 100 g of the custard sugar in a heavy-based pan until it steams. Whisk in the semolina in a thin stream and cook over a medium-low heat for about 6 minutes, stirring all the time, until thick. Take off the heat."],
+   "pl": ["Ugotuj kaszę", "Podgrzej w garnku z grubym dnem mleko z solą i 100 g cukru odmierzonego na krem. Kiedy zacznie parować, wsyp cienkim strumieniem kaszę mannę, cały czas mieszając trzepaczką. Gotuj na małym ogniu około 6 minut, nie przerywając mieszania, aż masa zgęstnieje. Zdejmij z ognia."]},
+  {"timer": 2,
+   "en": ["Add the eggs", "Whisk the eggs, yolks and vanilla with the remaining 100 g of sugar. Whisk in about 300 ml of the hot semolina, a ladleful at a time, then pour it all back into the pan. Stir over a low heat for 2 minutes. Cover with cling film touching the surface and cool until lukewarm."],
+   "pl": ["Dodaj jajka", "Ubij trzepaczką jajka i żółtka z wanilią i pozostałymi 100 g cukru. Zahartuj je: wmieszaj, chochla po chochli, około 300 ml gorącej kaszy, a potem przelej wszystko z powrotem do garnka. Mieszaj na małym ogniu jeszcze 2 minuty. Przykryj folią spożywczą, tak żeby dotykała kremu, i odstaw, aż będzie letni."]},
+  {"timer": null,
+   "en": ["Line the tin", "Heat the oven to 170°C fan and brush a 30 × 25 cm tin with butter. Lay 6 sheets of filo in it one at a time, brushing each with melted butter and turning it a little, so that the edges hang over every side. Keep the remaining sheets under a damp cloth."],
+   "pl": ["Wyłóż blachę ciastem", "Nagrzej piekarnik do 170°C z termoobiegiem. Blachę 30 × 25 cm posmaruj masłem i układaj w niej po jednym 6 arkuszy filo. Każdy posmaruj masłem i połóż trochę pod kątem do poprzedniego, żeby brzegi zwisały z każdej strony. Resztę ciasta trzymaj pod wilgotną ściereczką."]},
+  {"timer": null,
+   "en": ["Fill and cover", "Spread the custard over the filo and fold the overhanging edges in over it. Cover with the other 6 sheets, brushing each with butter, and tuck the edges down the sides of the tin. Brush the top with the rest of the butter."],
+   "pl": ["Nałóż krem i przykryj", "Rozprowadź krem na cieście i zawiń na niego zwisające brzegi. Przykryj pozostałymi 6 arkuszami, każdy smarując masłem, a ich brzegi wsuń w dół, między ciasto a ścianki blachy. Wierzch posmaruj resztą masła."]},
+  {"timer": 60,
+   "en": ["Score and bake", "With a sharp knife score the top sheets into 12 pieces, without cutting down into the custard. Sprinkle the top with a few drops of water so the filo does not curl. Bake on the middle shelf for 55–60 minutes, until deep golden and crisp."],
+   "pl": ["Natnij i upiecz", "Ostrym nożem natnij wierzchnie arkusze na 12 porcji, ale nie wbijaj ostrza w krem. Skrop wierzch kilkoma kroplami wody, żeby filo się nie zwijało. Piecz na środkowej półce 55–60 minut, aż ciasto mocno się zezłoci i będzie chrupiące."]},
+  {"timer": null,
+   "en": ["Pour over the syrup", "Remove the lemon peel and cinnamon from the cold syrup. As soon as the tin comes out of the oven, ladle the syrup slowly and evenly over the hot pastry. It should sizzle."],
+   "pl": ["Polej syropem", "Wyjmij z zimnego syropu skórkę i cynamon. Zaraz po wyjęciu blachy z piekarnika polewaj gorące ciasto syropem, powoli i równo, chochla po chochli. Powinno zasyczeć."]},
+  {"timer": 180,
+   "en": ["Let it set", "Leave uncovered at room temperature for about 3 hours, until the custard is firm and the syrup has soaked in. Cut along the scored lines and serve."],
+   "pl": ["Odstaw, żeby stężało", "Zostaw ciasto bez przykrycia w temperaturze pokojowej na około 3 godziny, aż krem stężeje, a syrop wsiąknie. Pokrój wzdłuż nacięć i podaj."]}
+ ]
+}

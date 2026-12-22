@@ -1,0 +1,68 @@
+{
+ "slug": "zurcher-geschnetzeltes",
+ "category": "Main",
+ "country": "Switzerland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 25, "rest": 0},
+ "serves": 4,
+ "kcal_est": 520,
+ "en": {
+  "title": "Zürcher Geschnetzeltes",
+  "subtitle": "Strips of veal with button mushrooms in a white wine and cream sauce",
+  "cuisine": "Swiss",
+  "tags": ["veal", "mushrooms", "sauce", "for guests"],
+  "intro": "Zurich's best-known dish is ready in under an hour: the veal is cut into thin strips, which is what Geschnetzeltes means, and fried for barely two minutes. The sauce of wine, stock and cream is made in the same pan, so it picks up everything the veal leaves behind. Older versions include veal kidney; most cooks now use mushrooms alone and serve the dish with a crisp rösti.",
+  "chef_tip": "Fry the veal in small batches in a very hot pan. If the pan is crowded, the strips release their juice, stew in it and turn grey and tough. Pork tenderloin cut the same way is a cheaper stand-in.",
+  "make_ahead": "Slice the veal, mushrooms and shallots a few hours ahead and keep them covered in the fridge. The finished dish does not reheat well, because the thin strips toughen.",
+  "pairing": "A dry white from Lake Zurich, such as Räuschling, or a Pinot Blanc.",
+  "inspired_by": "the restaurants of Zurich"
+ },
+ "pl": {
+  "title": "Zürcher Geschnetzeltes",
+  "subtitle": "Cielęcina po zurychsku: paski mięsa i pieczarki w sosie z białego wina i śmietanki",
+  "cuisine": "szwajcarska",
+  "tags": ["cielęcina", "grzyby", "z sosem", "dla gości"],
+  "intro": "Najbardziej znane danie Zurychu robi się w niecałą godzinę. Cielęcinę kroi się w cienkie paski (stąd nazwa Geschnetzeltes) i smaży najwyżej dwie minuty, a sos z wina, bulionu i śmietanki powstaje na tej samej patelni. Dawniej dodawano też cielęcą nerkę, dziś zwykle wystarczają pieczarki. Najlepiej smakuje z chrupiącym rösti.",
+  "chef_tip": "Smaż mięso małymi porcjami na mocno rozgrzanej patelni. Stłoczone puści sok, zacznie się dusić i wyjdzie szare i twarde. Zamiast cielęciny możesz użyć polędwiczki wieprzowej, będzie taniej.",
+  "make_ahead": "Mięso, pieczarki i szalotki pokrój kilka godzin wcześniej i trzymaj pod przykryciem w lodówce. Gotowej potrawy lepiej nie odgrzewać, bo cienkie paski twardnieją.",
+  "pairing": "Wytrawne białe wino znad Jeziora Zuryskiego, na przykład räuschling, albo pinot blanc.",
+  "inspired_by": "restauracje Zurychu"
+ },
+ "ingredients": [
+  {"en": "For the veal", "pl": "Mięso", "items": [
+   [600, "g", "veal leg", "cut across the grain into thin strips", "udziec cielęcy", "w cienkich paskach, krojony w poprzek włókien"],
+   [2, "tbsp", "clarified butter", "", "masło klarowane", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.25, "tsp", "ground white pepper", "", "biały pieprz mielony", ""]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [2, "", "shallots", "about 40 g each, finely chopped", "szalotki", "po ok. 40 g, drobno posiekane"],
+   [300, "g", "button mushrooms", "sliced", "pieczarki", "w plasterkach"],
+   [1, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [150, "ml", "dry white wine", "", "białe wino wytrawne", ""],
+   [150, "ml", "veal stock", "or light beef stock", "bulion cielęcy", "albo lekki wołowy"],
+   [200, "ml", "double cream", "", "śmietanka 36%", ""],
+   [1, "tsp", "lemon zest", "", "skórka otarta z cytryny", ""],
+   [10, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 6,
+   "en": ["Sear the veal", "Pat the veal dry. Heat a third of the clarified butter in a wide pan until very hot and fry a third of the meat for 1–2 minutes, until browned in places but still pink inside. Move it to a plate and repeat twice. Season the meat with the salt and pepper only now."],
+   "pl": ["Obsmaż cielęcinę", "Osusz mięso papierem. Na szerokiej patelni mocno rozgrzej jedną trzecią masła klarowanego i wrzuć jedną trzecią mięsa. Smaż 1–2 minuty, aż miejscami się zrumieni, ale w środku będzie jeszcze różowe. Przełóż na talerz i powtórz z resztą. Dopiero teraz posól i popieprz."]},
+  {"timer": 8,
+   "en": ["Cook the mushrooms", "Lower the heat to medium, add the butter and soften the shallots for 2 minutes. Add the mushrooms and fry for about 6 minutes, until their liquid has gone and they begin to colour."],
+   "pl": ["Podsmaż pieczarki", "Zmniejsz ogień do średniego, dodaj masło i przez 2 minuty szklij szalotki. Dorzuć pieczarki i smaż około 6 minut, aż odparuje z nich woda i zaczną się rumienić."]},
+  {"timer": 4,
+   "en": ["Reduce the wine", "Dust the mushrooms with the flour and stir for 30 seconds. Pour in the wine, scrape up the brown bits from the pan and let it boil for 3–4 minutes, until reduced by half."],
+   "pl": ["Zredukuj wino", "Oprósz pieczarki mąką i mieszaj przez 30 sekund. Wlej wino i zeskrob z dna to, co przywarło. Gotuj 3–4 minuty, aż zostanie połowa płynu."]},
+  {"timer": 5,
+   "en": ["Make the cream sauce", "Add the stock and cream and simmer for about 5 minutes, until the sauce coats the back of a spoon. Stir in the lemon zest and taste for salt."],
+   "pl": ["Dodaj śmietankę", "Wlej bulion i śmietankę. Gotuj na małym ogniu około 5 minut, aż sos będzie oblepiał łyżkę. Dodaj skórkę z cytryny i sprawdź, czy nie brakuje soli."]},
+  {"timer": 2,
+   "en": ["Warm the veal and serve", "Return the veal with its juices to the pan and heat for 1–2 minutes over a low heat without boiling, just until the strips are cooked through. Scatter with the parsley and serve at once, with rösti or buttered noodles."],
+   "pl": ["Podgrzej mięso i podaj", "Włóż cielęcinę z powrotem na patelnię razem z sokiem, który puściła. Podgrzewaj 1–2 minuty na małym ogniu, nie dopuszczając do wrzenia, tylko do chwili, gdy mięso dojdzie w środku. Posyp natką i od razu podawaj, z rösti albo kluskami z masłem."]}
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "slug": "tiroler-grostl",
+ "category": "Main",
+ "country": "Austria",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 55, "rest": 60},
+ "serves": 4,
+ "kcal_est": 690,
+ "en": {
+  "title": "Tiroler Gröstl",
+  "subtitle": "Tyrolean fry-up of potatoes, roast beef, bacon and onion, with a fried egg",
+  "cuisine": "Austrian",
+  "tags": ["potatoes", "beef", "eggs", "comfort food"],
+  "intro": "In Tyrol the Sunday roast comes back on Monday as Gröstl: cold meat and boiled potatoes fried until crisp, with bacon, onion and plenty of caraway. Mountain huts serve it to skiers straight from the iron pan. The fried egg on top takes the place of a sauce, so keep its yolk runny.",
+  "chef_tip": "Fry the potatoes separately from the onions and meat, which give off moisture. A heavy iron or steel pan and a little patience between turns do more for the crust than extra fat.",
+  "make_ahead": "Boil the potatoes the day before and chill them in their skins; cold ones slice neatly and brown better. The dish itself should be eaten straight from the pan.",
+  "pairing": "An Austrian Märzen or another malty lager, with a white cabbage and caraway salad on the side.",
+  "inspired_by": "Tyrolean mountain hut cooking"
+ },
+ "pl": {
+  "title": "Tiroler Gröstl",
+  "subtitle": "Tyrolska patelnia z ziemniakami, pieczenią wołową, boczkiem i jajkiem sadzonym",
+  "cuisine": "austriacka",
+  "tags": ["ziemniaki", "wołowina", "jajka", "comfort food"],
+  "intro": "W Tyrolu niedzielna pieczeń wraca w poniedziałek na patelnię. Zimne mięso i ugotowane ziemniaki smaży się na chrupko z boczkiem, cebulą i solidną porcją kminku, a w górskich schroniskach podaje narciarzom prosto na żeliwnej patelni. Sosu nie ma. Zastępuje go płynne żółtko sadzonego jajka.",
+  "chef_tip": "Ziemniaki smaż osobno, bo cebula i mięso puszczają wilgoć i z chrupiącej skórki nic nie wyjdzie. Lepiej rzadziej mieszać, niż dolewać tłuszczu. Najlepsza jest ciężka patelnia z żeliwa albo stali.",
+  "make_ahead": "Ugotuj ziemniaki dzień wcześniej i schowaj do lodówki w łupinach. Zimne równo się kroją i ładniej rumienią. Samo danie jedz prosto z patelni.",
+  "pairing": "Austriackie piwo marcowe albo inny słodowy lager, a obok surówka z białej kapusty z kminkiem.",
+  "inspired_by": "kuchnia tyrolskich schronisk"
+ },
+ "ingredients": [
+  {"en": "For the pan", "pl": "Patelnia", "items": [
+   [800, "g", "waxy potatoes", "similar in size", "ziemniaki sałatkowe", "podobnej wielkości"],
+   [400, "g", "cooked roast beef", "cold; roast pork or boiled beef is just as good", "pieczeń wołowa", "zimna; może być też wieprzowa albo sztuka mięsa z rosołu"],
+   [150, "g", "smoked bacon", "in 1 cm strips", "wędzony boczek", "w paskach szerokości 1 cm"],
+   [2, "", "onions", "about 120 g each, sliced", "cebule", "po ok. 120 g, w piórkach"],
+   [50, "g", "clarified butter", "", "masło klarowane", ""],
+   [2, "tsp", "caraway seeds", "lightly crushed", "kminek", "lekko roztarty"],
+   [1, "tsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1, "tsp", "fine sea salt", "plus more for the potato water", "drobna sól morska", "plus trochę do gotowania ziemniaków"],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "", "eggs", "", "jajka", ""],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Boil the potatoes", "Put the unpeeled potatoes in salted cold water, bring to the boil and cook for 20–25 minutes, until a knife goes in with slight resistance. Drain and leave to go completely cold, at least 1 hour."],
+   "pl": ["Ugotuj ziemniaki", "Zalej ziemniaki w łupinach zimną osoloną wodą i gotuj 20–25 minut od zagotowania. Nóż ma wchodzić z lekkim oporem. Odcedź i zupełnie wystudź, co potrwa co najmniej 1 godzinę."]},
+  {"timer": null,
+   "en": ["Slice everything", "Peel the potatoes and cut them into slices 5 mm thick. Cut the roast beef into strips or thin pieces about 3 cm long and trim off any hard fat."],
+   "pl": ["Pokrój składniki", "Obierz ziemniaki i pokrój w plasterki grubości 5 mm. Pieczeń pokrój w paski albo cienkie kawałki długości około 3 cm i odkrój twardy tłuszcz."]},
+  {"timer": 13,
+   "en": ["Fry the bacon, onions and meat", "Start the bacon in a large cold pan and fry it over a medium heat for 5 minutes, until its fat runs. Add the onions and cook for 5 minutes, until golden at the edges. Add the meat and fry for 3 minutes more, then tip everything into a bowl."],
+   "pl": ["Podsmaż boczek, cebulę i mięso", "Boczek połóż na dużej zimnej patelni i smaż 5 minut na średnim ogniu, aż wytopi się tłuszcz. Dorzuć cebulę i smaż 5 minut, żeby zezłociła się na brzegach. Dodaj mięso, podsmażaj jeszcze 3 minuty i przełóż wszystko do miski."]},
+  {"timer": 12,
+   "en": ["Crisp the potatoes", "Melt 40 g of the clarified butter in the same pan over a medium-high heat. Spread out the potatoes and leave them alone for 4 minutes, until the undersides are brown. Turn them with a metal spatula and fry for another 8 minutes, turning only 2 or 3 times."],
+   "pl": ["Zrumień ziemniaki", "Na tej samej patelni rozgrzej 40 g masła klarowanego na średnio dużym ogniu. Rozłóż ziemniaki i przez 4 minuty ich nie ruszaj, aż przyrumienią się od spodu. Przewróć je metalową łopatką i smaż jeszcze 8 minut, mieszając najwyżej 2 lub 3 razy."]},
+  {"timer": 2,
+   "en": ["Season the pan", "Return the bacon, onions and meat to the potatoes. Add the caraway, marjoram, salt and pepper and fry together for 2 minutes. Taste before you add more salt, because the bacon brings its own."],
+   "pl": ["Połącz i dopraw", "Przełóż boczek, cebulę i mięso z powrotem do ziemniaków. Wsyp kminek, majeranek, sól i pieprz i smaż razem 2 minuty. Zanim dosolisz, spróbuj, bo boczek też jest słony."]},
+  {"timer": 3,
+   "en": ["Fry the eggs and serve", "In a second pan, heat the remaining 10 g of clarified butter and fry the eggs for about 3 minutes, until the whites are set and the yolks still liquid. Lay an egg on each portion, scatter with parsley and serve at once."],
+   "pl": ["Usmaż jajka i podaj", "Na drugiej patelni rozgrzej pozostałe 10 g masła klarowanego i smaż jajka sadzone około 3 minut. Białko ma się ściąć, a żółtko pozostać płynne. Połóż po jajku na każdej porcji, posyp natką i od razu podawaj."]}
+ ]
+}

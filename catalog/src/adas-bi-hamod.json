@@ -1,0 +1,71 @@
+{
+ "slug": "adas-bi-hamod",
+ "category": "Soup",
+ "country": "Lebanon",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 45, "rest": 0},
+ "serves": 4,
+ "kcal_est": 440,
+ "en": {
+  "title": "Adas bi Hamod",
+  "subtitle": "Lentil soup with Swiss chard and potato, sharp with lemon, garlic and coriander",
+  "cuisine": "Lebanese",
+  "tags": ["lentils", "vegan", "budget", "one pot"],
+  "intro": "The name means “lentils with lemon”, and the lemon really does lead: the soup should be sharp enough to wake you up. Lentils and potato make it thick, chard adds something green, and garlic fried with fresh coriander goes in at the end. It is an everyday Lebanese soup that needs only bread on the side.",
+  "chef_tip": "Add the lemon juice only when the lentils are soft, because acid stops them from softening. If you cannot find chard, use spinach and add it for the last 2 minutes.",
+  "make_ahead": "The soup keeps for 3 days in the fridge and thickens as it stands, so thin it with water when you reheat it. Freshen it with a little more lemon juice.",
+  "pairing": "Warm pitta, olives and a jug of mint lemonade.",
+  "inspired_by": "Lebanese home cooking"
+ },
+ "pl": {
+  "title": "Adas bi hamod",
+  "subtitle": "Zupa z soczewicy z boćwiną i ziemniakami, mocno cytrynowa, z czosnkiem i kolendrą",
+  "cuisine": "libańska",
+  "tags": ["soczewica", "wegańskie", "tanie", "z jednego garnka"],
+  "intro": "Nazwa znaczy „soczewica z cytryną” i cytryna naprawdę gra tu pierwsze skrzypce: zupa ma być porządnie kwaśna. Soczewica i ziemniaki ją zagęszczają, boćwina dodaje zieleni, a na koniec do garnka trafia czosnek podsmażony ze świeżą kolendrą. W Libanie gotuje się ją na co dzień i je po prostu z chlebem.",
+  "chef_tip": "Sok z cytryny dodaj dopiero wtedy, gdy soczewica jest miękka, bo w kwaśnym wywarze przestaje mięknąć. Boćwinę poza sezonem zastąp szpinakiem i wrzuć go na ostatnie 2 minuty.",
+  "make_ahead": "W lodówce postoi 3 dni. Z czasem gęstnieje, więc przy odgrzewaniu dolej wody i dopraw ją świeżym sokiem z cytryny.",
+  "pairing": "Ciepła pita, oliwki i dzbanek lemoniady z miętą.",
+  "inspired_by": "libańska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [250, "g", "brown lentils", "or green, rinsed", "brązowa soczewica", "albo zielona, opłukana"],
+   [1, "", "onion", "finely chopped", "cebula", "drobno pokrojona"],
+   [250, "g", "potatoes", "peeled, in 1.5 cm cubes", "ziemniaki", "obrane, pokrojone w kostkę 1,5 cm"],
+   [300, "g", "Swiss chard", "stems and leaves separated, sliced", "boćwina", "łodygi i liście pokrojone osobno"],
+   [1400, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [5, "", "garlic cloves", "finely chopped", "ząbków czosnku", "drobno posiekanych"],
+   [30, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [75, "ml", "lemon juice", "from about 2 lemons", "sok z cytryny", "z ok. 2 cytryn"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 6,
+   "en": ["Soften the onion", "Heat 2 tablespoons of olive oil in a large pot over medium heat. Add the onion and a pinch of salt and cook for 5 minutes, until translucent. Stir in the cumin and cook for 1 more minute."],
+   "pl": ["Zeszklij cebulę", "W dużym garnku rozgrzej 2 łyżki oliwy na średnim ogniu. Dodaj cebulę i szczyptę soli i smaż 5 minut, aż się zeszkli. Wsyp kumin i smaż jeszcze 1 minutę."]},
+  {"timer": 20,
+   "en": ["Cook the lentils", "Add the lentils and stock and bring to the boil. Skim off the foam, cover partly and simmer over low heat for 20 minutes, until the lentils are almost soft."],
+   "pl": ["Ugotuj soczewicę", "Dodaj soczewicę i bulion i zagotuj. Zbierz pianę, zmniejsz ogień i gotuj 20 minut pod uchyloną pokrywką, aż soczewica będzie prawie miękka."]},
+  {"timer": 12,
+   "en": ["Add the potatoes and stems", "Add the potatoes and sliced chard stems and cook for 10–12 minutes, until the potatoes are tender and the lentils start to fall apart and thicken the soup."],
+   "pl": ["Dodaj ziemniaki i łodygi", "Wrzuć ziemniaki i pokrojone łodygi boćwiny. Gotuj 10–12 minut, aż ziemniaki zmiękną, a soczewica zacznie się rozpadać i zagęści zupę."]},
+  {"timer": 5,
+   "en": ["Add the leaves", "Stir in the chard leaves and cook for 5 minutes. If the soup is too thick, add a little hot water."],
+   "pl": ["Dodaj liście", "Wmieszaj liście boćwiny i gotuj 5 minut. Jeśli zupa jest za gęsta, dolej trochę gorącej wody."]},
+  {"timer": 1,
+   "en": ["Fry the garlic and coriander", "Heat the other 2 tablespoons of olive oil in a small pan over low heat. Fry the garlic for about 1 minute, until fragrant but not brown, then add most of the coriander and take the pan off the heat as soon as it wilts."],
+   "pl": ["Podsmaż czosnek z kolendrą", "Na małej patelni rozgrzej na małym ogniu pozostałe 2 łyżki oliwy. Smaż czosnek około 1 minuty, aż zapachnie, ale nie pozwól mu się zrumienić. Dodaj większość kolendry i zdejmij patelnię z ognia, gdy tylko zwiędnie."]},
+  {"timer": null,
+   "en": ["Season and serve", "Stir the garlic and coriander into the soup along with the lemon juice. Season with salt and pepper and taste: it should be clearly sour. Ladle into bowls and scatter with the rest of the coriander."],
+   "pl": ["Dopraw i podaj", "Wmieszaj do zupy czosnek z kolendrą i sok z cytryny. Dopraw solą i pieprzem i spróbuj: kwaśny smak ma być wyraźny. Rozlej do misek i posyp resztą kolendry."]}
+ ]
+}

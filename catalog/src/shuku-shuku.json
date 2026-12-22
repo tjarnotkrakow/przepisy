@@ -1,0 +1,62 @@
+{
+ "slug": "shuku-shuku",
+ "category": "Dessert",
+ "country": "Nigeria",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 20, "rest": 15},
+ "serves": 8,
+ "kcal_est": 290,
+ "en": {
+  "title": "Shuku Shuku",
+  "subtitle": "Small baked coconut balls bound with egg yolks and rolled in breadcrumbs",
+  "cuisine": "Nigerian",
+  "tags": ["coconut", "biscuits", "quick", "party"],
+  "intro": "Five basic ingredients, one bowl and twenty minutes in the oven: this is the coconut sweet Nigerian families bake for birthdays and tea. Egg yolks hold the coconut together and give the inside its yellow colour, while a coat of breadcrumbs turns thin and crisp. Shuku shuku are chewier than coconut macaroons, which are made with whites.",
+  "chef_tip": "If the mixture crumbles when you squeeze it, add another teaspoon of water and wait five minutes. Desiccated coconut varies a lot in dryness, and a cracked ball will fall apart in the oven.",
+  "make_ahead": "They keep for 5 days in an airtight tin. Unbaked balls freeze well: bake them straight from the freezer and give them 3 minutes longer.",
+  "pairing": "Strong black tea with milk, or a small cup of coffee.",
+  "inspired_by": "Nigerian home baking"
+ },
+ "pl": {
+  "title": "Shuku Shuku",
+  "subtitle": "Nigeryjskie kulki kokosowe na żółtkach, pieczone w cieniutkiej panierce z bułki tartej",
+  "cuisine": "nigeryjska",
+  "tags": ["kokos", "ciasteczka", "szybkie", "na imprezę"],
+  "intro": "Kuzynki naszych kokosanek, tyle że robi się je z żółtek, a nie z białek. Dzięki temu są w środku żółte, zwarte i miękkie, a bułka tarta, w której się je obtacza, przypieka się na chrupko. W Nigerii pojawiają się na dziecięcych urodzinach i do popołudniowej herbaty. Wystarczy jedna miska i jedna blacha.",
+  "chef_tip": "Wiórki wiórkom nierówne, jedne są suche, inne wilgotniejsze. Jeśli masa kruszy się przy ściskaniu, dodaj łyżeczkę wody i odczekaj pięć minut, bo popękana kulka rozsypie się w piekarniku.",
+  "make_ahead": "W szczelnej puszce poleżą 5 dni. Surowe kulki można zamrozić i piec prosto z zamrażarki, tylko o 3 minuty dłużej.",
+  "pairing": "Mocna czarna herbata z mlekiem albo mała kawa.",
+  "inspired_by": "nigeryjskie wypieki domowe"
+ },
+ "ingredients": [
+  {"en": "For the coconut mixture", "pl": "Masa kokosowa", "items": [
+   [200, "g", "desiccated coconut", "unsweetened, fine", "wiórki kokosowe", "niesłodzone, drobne"],
+   [100, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [60, "g", "self-raising flour", "or plain flour with ½ tsp baking powder", "mąka pszenna z proszkiem do pieczenia", "albo zwykła mąka z ½ łyżeczki proszku"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [4, "", "egg yolks", "", "żółtka", ""],
+   [3, "tbsp", "water", "", "woda", ""]
+  ]},
+  {"en": "For the coating", "pl": "Panierka", "items": [
+   [50, "g", "breadcrumbs", "fine", "bułka tarta", "drobna"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the dry ingredients", "Heat the oven to 170°C fan and line a baking tray with baking paper. Stir the coconut, sugar, self-raising flour and salt together in a bowl, rubbing out any lumps of flour with your fingers."],
+   "pl": ["Wymieszaj suche składniki", "Rozgrzej piekarnik do 170°C z termoobiegiem, blachę wyłóż papierem do pieczenia. W misce wymieszaj wiórki, cukier, mąkę i sól. Grudki mąki rozetrzyj palcami."]},
+  {"timer": 15,
+   "en": ["Bind with egg yolks", "Beat the egg yolks with the water and pour them over the coconut. Work the mixture with your hand until it is evenly yellow. Leave for 15 minutes, so that the coconut takes up the moisture and the mixture can be shaped."],
+   "pl": ["Dodaj żółtka", "Żółtka roztrzep z wodą i wlej do miski. Ugniataj ręką, aż masa będzie równomiernie żółta, i zostaw ją na 15 minut. Wiórki wciągną wilgoć i wtedy kulki dadzą się lepić."]},
+  {"timer": null,
+   "en": ["Shape the balls", "Take level tablespoons of the mixture, about 20 g each, and squeeze them firmly before rolling them between your palms. You should have 24 balls the size of a walnut."],
+   "pl": ["Ulep kulki", "Nabieraj po płaskiej łyżce masy (około 20 g), najpierw mocno ściśnij ją w garści, a potem utocz w dłoniach. Powinny wyjść 24 kulki wielkości orzecha włoskiego."]},
+  {"timer": null,
+   "en": ["Roll in breadcrumbs", "Tip the breadcrumbs onto a plate. Dampen your hands, roll each ball between them once more, then turn it in the crumbs and press lightly so they stick. Set the balls on the tray 3 cm apart."],
+   "pl": ["Obtocz w bułce tartej", "Bułkę tartą wysyp na talerz. Zwilżonymi dłońmi jeszcze raz obtocz każdą kulkę, potem przeturlaj ją w bułce i lekko dociśnij panierkę. Układaj na blasze co 3 cm."]},
+  {"timer": 20,
+   "en": ["Bake until golden", "Bake for 18–20 minutes, turning the tray once, until the balls are golden and firm outside. They will still feel soft in the middle and set as they cool. Leave on the tray until just warm, then serve 3 per person."],
+   "pl": ["Upiecz na złoto", "Piecz 18–20 minut, w połowie obracając blachę, aż kulki się zezłocą i stwardnieją z wierzchu. W środku będą jeszcze miękkie, stężeją po ostygnięciu. Zdejmij je z blachy, gdy będą letnie. Na osobę przypadają 3 sztuki."]}
+ ]
+}

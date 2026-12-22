@@ -1,0 +1,70 @@
+{
+ "slug": "garantita",
+ "category": "Starter",
+ "country": "Algeria",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 45, "rest": 75},
+ "serves": 8,
+ "kcal_est": 410,
+ "en": {
+  "title": "Garantita",
+  "subtitle": "Soft baked chickpea custard with a browned top, served in baguette with harissa",
+  "cuisine": "Algerian",
+  "tags": ["street food", "sandwich", "budget", "oven"],
+  "intro": "Garantita, or karantika, is the cheap hot lunch of Oran. The name goes back to the Spanish word caliente, “hot”, and that is how it is sold: cut from a big tray, dusted with cumin, smeared with harissa and pushed into a piece of baguette. Chickpea flour, water, oil and egg bake into two layers, a thin brown skin and a trembling custard below.",
+  "chef_tip": "The batter looks alarmingly thin, almost like milk, and that is correct: it sets in the oven. Do not add more flour, or you will get a dense cake instead of a custard.",
+  "make_ahead": "The batter can stand in the fridge overnight; whisk it again before baking. Leftover slabs are good fried in a dry pan the next day.",
+  "pairing": "Something cold and fizzy: lemonade or a fiery non-alcoholic ginger beer.",
+  "inspired_by": "Street vendors of Oran"
+ },
+ "pl": {
+  "title": "Garantita",
+  "subtitle": "Kremowy wypiek z mąki z ciecierzycy z rumianą skórką, podany w bagietce z harissą",
+  "cuisine": "algierska",
+  "tags": ["street food", "kanapka", "tanie", "z piekarnika"],
+  "intro": "Tani i ciepły obiad na ulicach Oranu wygląda tak: sprzedawca kroi garantitę na wielkiej blasze, posypuje ją kuminem, smaruje harissą i wciska w kawałek bagietki. Nazwa, zapisywana też jako karantika, wywodzi się od hiszpańskiego „caliente”, czyli gorący. Z mąki z ciecierzycy, wody, oliwy i jajka wychodzi coś między budyniem a omletem, z cienką brązową skórką na wierzchu.",
+  "chef_tip": "Masa jest rzadka prawie jak mleko i tak ma być, bo zetnie się dopiero w piekarniku. Nie dosypuj mąki, inaczej zamiast kremowego środka wyjdzie zbity placek.",
+  "make_ahead": "Masa może stać w lodówce całą noc, przed pieczeniem tylko ją rozmieszaj. Kawałki, które zostaną, następnego dnia zrumień na suchej patelni.",
+  "pairing": "Coś zimnego z bąbelkami: lemoniada albo ostre piwo imbirowe bez alkoholu.",
+  "inspired_by": "uliczni sprzedawcy z Oranu"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Masa", "items": [
+   [250, "g", "gram flour", "sifted", "mąka z ciecierzycy", "przesiana"],
+   [1000, "ml", "water", "", "woda", ""],
+   [100, "ml", "olive oil", "plus a little for the tin", "oliwa z oliwek", "i odrobina do formy"],
+   [2, "", "eggs", "", "jajka", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "", "baguettes", "about 250 g each", "bagietki", "po ok. 250 g"],
+   [3, "tbsp", "harissa", "", "harissa", ""],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the batter", "Put the gram flour, water, olive oil, 1 of the eggs, the salt and 1 teaspoon of cumin in a tall jug. Blend with a hand blender for about a minute, until there are no lumps left."],
+   "pl": ["Zmiksuj masę", "Do wysokiego naczynia wsyp mąkę z ciecierzycy, wlej wodę i oliwę, wbij 1 jajko, dodaj sól i 1 łyżeczkę kuminu. Miksuj blenderem ręcznym mniej więcej minutę, aż znikną wszystkie grudki."]},
+  {"timer": 60,
+   "en": ["Let the flour swell", "Cover and leave for 60 minutes at room temperature. The flour swells and loses its raw, beany taste. Skim off the foam that has collected on top."],
+   "pl": ["Odstaw na godzinę", "Przykryj i zostaw na 60 minut w temperaturze pokojowej. Mąka napęcznieje i nie będzie smakować surowizną. Zbierz pianę, która wypłynie na wierzch."]},
+  {"timer": null,
+   "en": ["Heat the tin", "Heat the oven to 220°C fan. Oil a metal tin of about 20 × 30 cm generously and put it in the oven for 5 minutes. A hot tin gives the garantita a crust underneath and stops it sticking."],
+   "pl": ["Rozgrzej formę", "Nastaw piekarnik na 220°C z termoobiegiem. Metalową formę o wymiarach około 20 × 30 cm obficie wysmaruj oliwą i wstaw na 5 minut do piekarnika. W gorącej formie spód się przyrumieni i nie przywrze."]},
+  {"timer": 15,
+   "en": ["Start it hot", "Stir the batter well, because the flour settles, and pour it into the hot tin; it should be 2–2.5 cm deep. Bake for 15 minutes, until the surface has set enough to hold a brush."],
+   "pl": ["Zacznij w wysokiej temperaturze", "Porządnie zamieszaj masę, bo mąka opada na dno, i wlej ją do gorącej formy na wysokość 2–2,5 cm. Piecz 15 minut, aż wierzch zetnie się na tyle, że da się go posmarować pędzelkiem."]},
+  {"timer": 30,
+   "en": ["Glaze and finish", "Beat the second egg and brush it over the top. Lower the oven to 190°C and bake for 25–30 minutes more, until the top is brown in patches and the middle wobbles only slightly."],
+   "pl": ["Posmaruj jajkiem i dopiecz", "Roztrzep drugie jajko i posmaruj nim wierzch. Zmniejsz temperaturę do 190°C i piecz jeszcze 25–30 minut, aż pojawią się brązowe plamy, a środek będzie się już tylko lekko trząsł."]},
+  {"timer": 15,
+   "en": ["Let it settle", "Leave the garantita in the tin for 15 minutes. Straight from the oven it is too soft to cut; as it cools a little it firms up into slabs that are still creamy inside."],
+   "pl": ["Daj jej stężeć", "Zostaw garantitę w formie na 15 minut. Prosto z piekarnika jest za miękka do krojenia. Gdy trochę przestygnie, da się podzielić na kawałki, a w środku nadal będzie kremowa."]},
+  {"timer": null,
+   "en": ["Fill the baguettes", "Cut each baguette into 4 and split the pieces, and cut the garantita into 8 slabs. Spread the bread with harissa, put a slab in each piece and dust with the last teaspoon of cumin. Eat while warm."],
+   "pl": ["Włóż do bagietki", "Każdą bagietkę podziel na 4 części i rozetnij, garantitę pokrój na 8 kawałków. Posmaruj pieczywo harissą, do każdej części włóż kawałek i oprósz ostatnią łyżeczką kuminu. Jedz, póki ciepłe."]}
+ ]
+}

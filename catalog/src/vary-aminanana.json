@@ -1,0 +1,70 @@
+{
+ "slug": "vary-aminanana",
+ "category": "Soup",
+ "country": "Madagascar",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 45, "rest": 0},
+ "serves": 4,
+ "kcal_est": 285,
+ "en": {
+  "title": "Vary amin'anana",
+  "subtitle": "Soupy rice with ginger and chopped greens, with a fresh tomato and chilli salad",
+  "cuisine": "Malagasy",
+  "tags": ["rice", "vegan", "light", "breakfast"],
+  "intro": "\"Rice with greens\" is the literal meaning, and in Madagascar, where rice is on the table at every meal, it is what you eat first thing in the morning or on a tired evening. The grains cook in plenty of water until they burst and thicken it, and the leaves go in for the last few minutes. It is mild and gingery, so a spoonful of sharp tomato salad does it a lot of good.",
+  "chef_tip": "Do not rinse the rice: here the starch is welcome, because it thickens the soup. Mix at least one mild leaf, such as spinach, with a peppery one, such as rocket or watercress.",
+  "make_ahead": "The rice drinks up liquid as it stands. If you cook it ahead, keep it in the fridge for 1 day without the greens and reheat with about 200 ml of water per 2 portions.",
+  "pairing": "Hot ginger tea with vanilla or a cup of weak black tea.",
+  "inspired_by": "Malagasy breakfasts"
+ },
+ "pl": {
+  "title": "Vary amin'anana",
+  "subtitle": "Ryż ugotowany na rzadko z imbirem i zieleniną, do tego ostra sałatka z pomidorów",
+  "cuisine": "malgaska",
+  "tags": ["ryż", "wegańskie", "lekkie", "na śniadanie"],
+  "intro": "Na Madagaskarze ryż jest na stole przy każdym posiłku, także rano. „Ryż z zieleniną”, bo tyle znaczy ta nazwa, jada się na śniadanie albo wieczorem, gdy nie ma się siły na gotowanie. Ziarna pękają w dużej ilości wody i same ją zagęszczają, a liście trafiają do garnka na ostatnie minuty. Całość jest łagodna i imbirowa, dlatego dobrze jej robi łyżka kwaśnych pomidorów z chili.",
+  "chef_tip": "Ryżu tym razem nie płucz, bo skrobia zagęści zupę. Połącz liście łagodne, na przykład szpinak, z ostrzejszymi w smaku: rukolą, rukwią wodną, a wiosną nawet z liśćmi rzodkiewki.",
+  "make_ahead": "Ryż nawet po ugotowaniu dalej wchłania wodę. Jeśli gotujesz go na zapas, trzymaj w lodówce 1 dzień, bez zieleniny, a przy odgrzewaniu dolej mniej więcej 200 ml wody na 2 porcje.",
+  "pairing": "Gorąca herbata imbirowa z wanilią albo słaba czarna.",
+  "inspired_by": "malgaskie śniadania"
+ },
+ "ingredients": [
+  {"en": "For the rice", "pl": "Ryż z zieleniną", "items": [
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [4, "", "spring onions", "sliced, white and green parts separately", "dymki", "pokrojone, biała i zielona część osobno"],
+   [2, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [20, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [200, "g", "jasmine rice", "or broken rice, unrinsed", "ryż jaśminowy", "albo łamany, nie płucz"],
+   [1800, "ml", "water", "", "woda", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "", "pak choi", "chopped, about 250 g in total", "kapusty pak choi", "posiekane, razem ok. 250 g"],
+   [100, "g", "spinach", "coarsely chopped", "szpinak", "grubo posiekany"],
+   [50, "g", "rocket", "or watercress, coarsely chopped", "rukola", "albo rukiew wodna, grubo posiekana"]
+  ]},
+  {"en": "For the tomato salad", "pl": "Sałatka z pomidorów", "items": [
+   [300, "g", "tomatoes", "finely diced", "pomidory", "w drobną kostkę"],
+   [1, "", "shallot", "finely chopped", "szalotka", "drobno posiekana"],
+   [1, "", "green chilli", "finely chopped", "zielona papryczka chili", "drobno posiekana"],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 3,
+   "en": ["Fry the aromatics", "Heat the oil in a large pot over a medium heat. Add the white parts of the spring onions, the garlic and the ginger and fry for 2–3 minutes, stirring, until they smell good but have not browned."],
+   "pl": ["Podsmaż imbir i czosnek", "W dużym garnku rozgrzej olej na średnim ogniu. Wrzuć białe części dymek, czosnek i imbir. Smaż 2–3 minuty, mieszając, aż zapachną, ale jeszcze się nie zrumienią."]},
+  {"timer": 32,
+   "en": ["Simmer the rice", "Add the rice and stir for 1 minute. Pour in the water, add 1.5 teaspoons of salt and bring to the boil. Lower the heat, half-cover the pot and simmer for 30 minutes, stirring now and then, until the grains have burst and the liquid is cloudy and lightly thickened."],
+   "pl": ["Gotuj ryż", "Wsyp ryż i mieszaj 1 minutę. Wlej wodę, dodaj 1,5 łyżeczki soli i zagotuj. Zmniejsz ogień, przykryj garnek, zostawiając szparę, i gotuj 30 minut, od czasu do czasu mieszając, aż ziarna popękają, a płyn zmętnieje i lekko zgęstnieje."]},
+  {"timer": null,
+   "en": ["Mix the tomato salad", "While the rice cooks, combine the tomatoes, shallot, chilli, lemon juice and a quarter of a teaspoon of salt. Leave at room temperature so that the juices run. In Madagascar this is called lasary voatabia."],
+   "pl": ["Wymieszaj pomidory", "Gdy ryż się gotuje, połącz pomidory z szalotką, chili, sokiem z cytryny i ćwiercią łyżeczki soli. Zostaw w temperaturze pokojowej, żeby puściły sok. Na Madagaskarze ta sałatka nazywa się lasary voatabia."]},
+  {"timer": 5,
+   "en": ["Add the greens", "Stir the pak choi into the rice and cook for 3 minutes. Add the spinach and rocket and cook for 2 minutes more, uncovered, until wilted and still green. The dish should flow from the ladle; add a little hot water if it has become too thick."],
+   "pl": ["Dodaj liście", "Wrzuć do ryżu pak choi i gotuj 3 minuty. Dodaj szpinak z rukolą i gotuj bez przykrycia jeszcze 2 minuty, aż zwiędną, ale zostaną zielone. Całość powinna spływać z chochli. Jeśli za bardzo zgęstniała, dolej trochę gorącej wody."]},
+  {"timer": null,
+   "en": ["Serve hot", "Taste for salt and ladle into four bowls. Scatter with the green parts of the spring onions and put a spoonful of tomato salad on top; pass the rest round in a small dish."],
+   "pl": ["Podaj gorące", "Spróbuj, czy nie brakuje soli, i rozlej do czterech misek. Posyp zieloną częścią dymek, na wierzch daj po łyżce sałatki z pomidorów, a resztę postaw na stole."]}
+ ]
+}

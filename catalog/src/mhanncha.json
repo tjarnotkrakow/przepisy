@@ -1,0 +1,72 @@
+{
+ "slug": "mhanncha",
+ "category": "Dessert",
+ "country": "Morocco",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 40, "rest": 45},
+ "serves": 8,
+ "kcal_est": 490,
+ "en": {
+  "title": "M'hanncha",
+  "subtitle": "Coiled filo pastry with almond paste, cinnamon and orange blossom honey",
+  "cuisine": "Moroccan",
+  "tags": ["pastry", "nuts", "honey", "festive"],
+  "intro": "The name comes from the Arabic word for snake, and one look at the coil explains it. Thin ropes of almond paste are rolled in buttered filo, joined into a large spiral, baked until crisp and brushed with warm honey. Moroccans serve it at weddings and other celebrations, in small pieces, with green tea and mint.",
+  "chef_tip": "Work with one sheet of filo at a time and keep the rest under a damp tea towel, as it dries out in minutes. If the pastry cracks while you are coiling it, patch it with a buttered scrap of filo.",
+  "make_ahead": "Shape the coil up to a day ahead, brush it with butter, cover tightly and keep in the fridge. Once baked, it stays good for 3 days at room temperature.",
+  "pairing": "Hot green tea with plenty of fresh mint.",
+  "inspired_by": "Moroccan celebration baking"
+ },
+ "pl": {
+  "title": "M'hanncha",
+  "subtitle": "Spirala z ciasta filo z masą migdałową, cynamonem i wodą z kwiatu pomarańczy, polana miodem",
+  "cuisine": "marokańska",
+  "tags": ["wypieki", "orzechy", "miód", "na święta"],
+  "intro": "Nazwa pochodzi od arabskiego słowa oznaczającego węża i wystarczy spojrzeć na ciasto, żeby wiedzieć dlaczego. Cienkie wałeczki masy migdałowej zawija się w posmarowane masłem filo, układa w dużą spiralę, piecze na chrupko i smaruje ciepłym miodem. W Maroku podaje się ją na weselach i przy innych uroczystych okazjach, pokrojoną na małe kawałki, z zieloną herbatą z miętą.",
+  "chef_tip": "Wyjmuj po jednym arkuszu filo, a resztę trzymaj pod wilgotną ściereczką, bo ciasto wysycha w kilka minut. Jeśli przy zwijaniu pęknie, zaklej dziurę skrawkiem filo posmarowanym masłem.",
+  "make_ahead": "Spiralę możesz uformować dzień wcześniej, posmarować masłem, szczelnie przykryć i wstawić do lodówki. Upieczona zachowa świeżość przez 3 dni w temperaturze pokojowej.",
+  "pairing": "Gorąca zielona herbata z dużą ilością świeżej mięty.",
+  "inspired_by": "marokańskie wypieki na uroczyste okazje"
+ },
+ "ingredients": [
+  {"en": "For the almond paste", "pl": "Masa migdałowa", "items": [
+   [300, "g", "ground almonds", "", "mielone migdały", ""],
+   [100, "g", "caster sugar", "", "drobny cukier", ""],
+   [1, "tsp", "ground cinnamon", "", "mielony cynamon", ""],
+   [30, "g", "unsalted butter", "melted", "masło", "roztopione"],
+   [1, "", "egg", "beaten", "jajko", "roztrzepane"],
+   [2, "tbsp", "orange blossom water", "", "woda z kwiatu pomarańczy", ""]
+  ]},
+  {"en": "For the pastry", "pl": "Ciasto", "items": [
+   [6, "", "sheets of filo pastry", "about 30 × 40 cm", "arkuszy ciasta filo", "o wymiarach ok. 30 × 40 cm"],
+   [80, "g", "unsalted butter", "melted", "masło", "roztopione"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [120, "g", "runny honey", "", "płynny miód", ""],
+   [1, "tbsp", "orange blossom water", "", "woda z kwiatu pomarańczy", ""],
+   [20, "g", "flaked almonds", "toasted", "płatki migdałów", "uprażone"],
+   [1, "pinch", "ground cinnamon", "", "mielony cynamon", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the almond paste", "Mix the ground almonds, sugar and 1 tsp cinnamon. Add the melted butter, egg and 2 tbsp orange blossom water and knead briefly into a smooth paste. Cover and chill for 30 minutes, so that it is easier to roll."],
+   "pl": ["Przygotuj masę migdałową", "Wymieszaj mielone migdały, cukier i 1 łyżeczkę cynamonu. Dodaj roztopione masło, jajko i 2 łyżki wody z kwiatu pomarańczy i krótko zagnieć na gładką masę. Przykryj i wstaw na 30 minut do lodówki. Schłodzoną masę łatwiej formować."]},
+  {"timer": null,
+   "en": ["Roll the ropes", "Divide the paste into 6 equal pieces. With damp hands, roll each one into a rope about 1.5 cm thick and slightly shorter than the long side of the filo sheet."],
+   "pl": ["Uformuj wałeczki", "Podziel masę na 6 równych części. Zwilżonymi dłońmi uformuj z każdej wałeczek grubości około 1,5 cm, trochę krótszy niż dłuższy bok arkusza filo."]},
+  {"timer": null,
+   "en": ["Wrap in filo", "Heat the oven to 160°C fan. Brush a sheet of filo with melted butter, lay a rope of paste along the long edge and roll it up, not too tightly. Do the same with the remaining sheets and paste, saving about 2 tbsp of the butter for the top."],
+   "pl": ["Zawiń w filo", "Rozgrzej piekarnik do 160°C z termoobiegiem. Arkusz filo posmaruj roztopionym masłem, wzdłuż dłuższego boku połóż wałeczek masy i zwiń, ale niezbyt ciasno. Tak samo zrób z pozostałymi arkuszami i masą. Około 2 łyżek masła zachowaj na wierzch."]},
+  {"timer": null,
+   "en": ["Shape the coil", "Gently push the ends of each roll towards the middle, so that the pastry wrinkles slightly and bends without tearing. Coil the first roll in the centre of a tray lined with baking parchment and add the others end to end, building a spiral about 26 cm across. Tuck the last end underneath."],
+   "pl": ["Ułóż spiralę", "Każdy rulon delikatnie ściśnij od końców do środka, żeby ciasto lekko się zmarszczyło. Dzięki temu przy zginaniu nie popęka. Pierwszy zwiń w ślimaka na środku blachy wyłożonej papierem do pieczenia i dokładaj kolejne, koniec do końca, aż powstanie spirala o średnicy około 26 cm. Ostatni koniec podwiń pod spód."]},
+  {"timer": 40,
+   "en": ["Bake the coil", "Brush the top with the rest of the butter. Bake for 35–40 minutes, until the pastry is evenly golden and crisp, including the middle of the coil."],
+   "pl": ["Upiecz spiralę", "Wierzch posmaruj resztą masła. Piecz 35–40 minut, aż ciasto będzie równomiernie złote i chrupiące, także w środku spirali."]},
+  {"timer": 15,
+   "en": ["Glaze and serve", "Gently warm the honey with 1 tbsp orange blossom water; it must not boil. Brush it all over the hot pastry, scatter with the flaked almonds and dust with a pinch of cinnamon. Leave for 15 minutes, then cut into wedges or short pieces."],
+   "pl": ["Posmaruj miodem i podaj", "Miód lekko podgrzej z 1 łyżką wody z kwiatu pomarańczy, ale go nie zagotuj. Posmaruj nim całe gorące ciasto, posyp płatkami migdałów i oprósz szczyptą cynamonu. Odczekaj 15 minut i pokrój w trójkąty albo krótkie kawałki."]}
+ ]
+}

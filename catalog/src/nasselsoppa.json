@@ -1,0 +1,69 @@
+{
+ "slug": "nasselsoppa",
+ "category": "Soup",
+ "country": "Sweden",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 30, "rest": 0},
+ "serves": 4,
+ "kcal_est": 310,
+ "en": {
+  "title": "Nässelsoppa",
+  "subtitle": "Swedish nettle soup with potatoes, soft-boiled egg and crème fraîche",
+  "cuisine": "Swedish",
+  "tags": ["spring", "creamy soup", "vegetables", "eggs"],
+  "intro": "Swedes make this soup in April and May, when the first nettles come up. It tastes a little like spinach, only stronger and more herbal. Potatoes give it body, and a soft-boiled egg turns it into a light lunch.",
+  "chef_tip": "Pick only the top few leaves of young plants before they flower, well away from roads and fields that are sprayed. Wear gloves until the nettles are blanched: hot water takes the sting out.",
+  "make_ahead": "Without the eggs and crème fraîche the soup keeps for a day in the fridge. Blanched, squeezed nettles can be frozen for the winter.",
+  "pairing": "Dry cider or elderflower cordial with sparkling water.",
+  "inspired_by": "Swedish spring cooking"
+ },
+ "pl": {
+  "title": "Nässelsoppa",
+  "subtitle": "Szwedzka zupa krem z młodej pokrzywy z ziemniakami i jajkiem na miękko",
+  "cuisine": "szwedzka",
+  "tags": ["wiosna", "zupa krem", "warzywa", "jajka"],
+  "intro": "Szwedzi gotują ją w kwietniu i maju, gdy wyrastają pierwsze pokrzywy. Smakuje trochę jak szpinakowa, tylko mocniej i wyraźnie ziołowo. Ziemniaki ją zagęszczają, a z jajkiem na miękko wystarczy za lekki obiad.",
+  "chef_tip": "Zrywaj tylko kilka górnych listków młodych roślin, zanim zakwitną, z dala od dróg i pryskanych pól. Rękawiczki zdejmij dopiero po sparzeniu liści – potem pokrzywa już nie parzy.",
+  "make_ahead": "Bez jajek i śmietany zupa postoi dzień w lodówce. Sparzoną i odciśniętą pokrzywę możesz też zamrozić na zimę.",
+  "pairing": "Wytrawny cydr albo syrop z kwiatów czarnego bzu z wodą gazowaną.",
+  "inspired_by": "szwedzka kuchnia wiosenna"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [200, "g", "young nettle tops", "washed, thick stalks removed", "wierzchołki młodej pokrzywy", "umyte, bez grubych łodyg"],
+   [20, "g", "butter", "", "masło", ""],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [2, "", "medium potatoes", "about 300 g in total, peeled, cut into 1.5 cm cubes", "średnie ziemniaki", "łącznie ok. 300 g, obrane, pokrojone w kostkę 1,5 cm"],
+   [900, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [1, "pinch", "ground nutmeg", "", "mielona gałka muszkatołowa", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground white pepper", "to taste", "świeżo mielony biały pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [120, "ml", "crème fraîche", "or soured cream", "crème fraîche", "lub śmietana 18%"],
+   [null, "", "chives", "finely snipped", "szczypiorek", "drobno posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 2,
+   "en": ["Blanch the nettles", "Wearing gloves, drop the nettles into a large pan of boiling salted water and blanch for 1–2 minutes. Drain, cool under cold running water, squeeze out well and chop roughly."],
+   "pl": ["Sparz pokrzywę", "Załóż rękawiczki, wrzuć pokrzywę do dużego garnka z wrzącą, osoloną wodą i gotuj 1–2 minuty. Odcedź, przelej zimną wodą, dobrze odciśnij i grubo posiekaj."]},
+  {"timer": 5,
+   "en": ["Soften the onion", "Melt the butter in a medium pan over low heat. Add the onion and a pinch of salt and cook for about 5 minutes, until translucent but not coloured."],
+   "pl": ["Zeszklij cebulę", "W średnim garnku rozpuść masło na małym ogniu. Dodaj cebulę i szczyptę soli, smaż około 5 minut, aż się zeszkli, ale nie zrumieni."]},
+  {"timer": 15,
+   "en": ["Cook the potatoes", "Add the potatoes and pour in the stock. Bring to the boil, lower the heat and simmer for 12–15 minutes, until the potatoes are completely soft."],
+   "pl": ["Ugotuj ziemniaki", "Dodaj ziemniaki i wlej bulion. Zagotuj, zmniejsz ogień i gotuj 12–15 minut, aż ziemniaki będą całkiem miękkie."]},
+  {"timer": 6,
+   "en": ["Boil the eggs", "Meanwhile lower the eggs into gently boiling water and cook for 6 minutes. Cool under cold running water, peel and halve."],
+   "pl": ["Ugotuj jajka", "Tymczasem włóż jajka do lekko wrzącej wody i gotuj 6 minut. Schłodź pod zimną bieżącą wodą, obierz i przekrój na połówki."]},
+  {"timer": 2,
+   "en": ["Add the nettles and blend", "Add the nettles to the potatoes, simmer for 2 minutes and blend until smooth. Season with nutmeg, white pepper and salt. If the soup is too thick, thin it with a little hot water. Do not boil it for long after blending, or it will lose its green colour."],
+   "pl": ["Dodaj pokrzywę i zmiksuj", "Dodaj pokrzywę do ziemniaków, gotuj 2 minuty i zmiksuj na gładko. Dopraw gałką, białym pieprzem i solą. Zbyt gęstą zupę rozrzedź odrobiną gorącej wody. Po zmiksowaniu nie gotuj jej długo, bo straci zielony kolor."]},
+  {"timer": null,
+   "en": ["Serve", "Pour the soup into warmed bowls. Add 2 tablespoons of crème fraîche and two egg halves to each and sprinkle with chives."],
+   "pl": ["Podaj", "Nalej zupę do podgrzanych talerzy. Do każdego dodaj 2 łyżki crème fraîche i dwie połówki jajka, posyp szczypiorkiem."]}
+ ]
+}

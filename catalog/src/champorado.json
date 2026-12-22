@@ -1,0 +1,62 @@
+{
+ "slug": "champorado",
+ "category": "Dessert",
+ "country": "Philippines",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 5, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 410,
+ "en": {
+  "title": "Champorado",
+  "subtitle": "Warm sticky rice porridge with dark chocolate and a swirl of evaporated milk",
+  "cuisine": "Filipino",
+  "tags": ["porridge", "chocolate", "breakfast", "one pot"],
+  "intro": "Rainy mornings in the Philippines call for champorado, a bowl of sticky rice boiled soft with chocolate. The name goes back to Mexican champurrado, a hot chocolate thickened with maize, which reached Manila in Spanish times and swapped maize for rice. It is dark and not very sweet; the cold milk poured on top does the rest. Some people eat it with salty dried fish on the side.",
+  "chef_tip": "The proper chocolate is tablea, unsweetened discs of ground roasted cacao. If you find them, use 80 g in place of both the cocoa and the dark chocolate. Only glutinous rice gives the right stickiness; pudding rice makes a decent but looser porridge.",
+  "make_ahead": "It thickens to a solid as it stands. Leftovers keep for 3 days in the fridge; warm them with a good splash of water or milk, stirring until loose again.",
+  "pairing": "Black coffee.",
+  "inspired_by": "Filipino family breakfasts"
+ },
+ "pl": {
+  "title": "Champorado",
+  "subtitle": "Ciepły kleisty ryż na czekoladowo, polany niesłodzonym mlekiem skondensowanym",
+  "cuisine": "filipińska",
+  "tags": ["kasza", "czekolada", "na śniadanie", "z jednego garnka"],
+  "intro": "Leje od rana, więc na śniadanie będzie champorado – tak to działa na Filipinach. Kleisty ryż gotuje się z kakao i czekoladą, aż zrobi się gęsty jak budyń, a potem polewa zimnym mlekiem. Pomysł przypłynął z Meksyku, gdzie champurrado to gorąca czekolada zagęszczana kukurydzą. Słodyczy jest tu niewiele, a niektórzy zagryzają champorado słoną suszoną rybą.",
+  "chef_tip": "Prawdziwe champorado robi się z tablei, czyli krążków z mielonego ziarna kakaowca, bez cukru. Jeśli je zdobędziesz, daj 80 g zamiast kakao i czekolady. Ryż kleisty kupisz w sklepach azjatyckich i większych supermarketach. Ze zwykłym okrągłoziarnistym deser też będzie smaczny, tylko rzadszy.",
+  "make_ahead": "Im dłużej stoi, tym bardziej tężeje. Resztę przechowasz w lodówce 3 dni, a przy podgrzewaniu dolej sporo wody albo mleka i mieszaj, aż znów będzie luźne.",
+  "pairing": "Czarna kawa.",
+  "inspired_by": "rodzinne śniadania na Filipinach"
+ },
+ "ingredients": [
+  {"en": "For the porridge", "pl": "Ryż na czekoladowo", "items": [
+   [200, "g", "glutinous rice", "", "ryż kleisty", ""],
+   [1200, "ml", "water", "", "woda", ""],
+   [40, "g", "unsweetened cocoa powder", "", "kakao", ""],
+   [80, "g", "granulated sugar", "", "cukier", ""],
+   [50, "g", "dark chocolate", "at least 70% cocoa, chopped", "gorzka czekolada", "min. 70% kakao, posiekana"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [160, "ml", "evaporated milk", "cold", "mleko skondensowane niesłodzone", "zimne"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Rinse the rice", "Rinse the rice in a sieve under cold running water until the water is only slightly cloudy. Some starch should stay on the grains, because it thickens the porridge."],
+   "pl": ["Opłucz ryż", "Płucz ryż na sicie pod zimną wodą, aż będzie spływać tylko lekko mętna. Nie musi być całkiem czysta, bo to skrobia zagęści całość."]},
+  {"timer": 20,
+   "en": ["Cook the rice", "Put the rice and 1100 ml of the water in a heavy-based pan and bring to the boil. Turn the heat down low and simmer uncovered for 18–20 minutes, stirring often, until the grains are soft and beginning to burst."],
+   "pl": ["Ugotuj ryż", "Wsyp ryż do garnka z grubym dnem, wlej 1100 ml wody i zagotuj. Zmniejsz ogień i gotuj bez przykrycia 18–20 minut, często mieszając, aż ziarna zmiękną i zaczną pękać."]},
+  {"timer": null,
+   "en": ["Mix the cocoa", "Meanwhile stir the cocoa powder, sugar and salt with the remaining 100 ml of water to a smooth, runny paste. Dry cocoa tipped straight into the pan would form lumps."],
+   "pl": ["Rozprowadź kakao", "W tym czasie wymieszaj kakao z cukrem, solą i pozostałymi 100 ml wody na gładką, lejącą pastę. Kakao wsypane prosto do garnka zbiłoby się w grudki."]},
+  {"timer": 7,
+   "en": ["Add the chocolate", "Stir the cocoa paste into the rice and simmer for 5–7 minutes, scraping the bottom, as it catches easily now. Take off the heat, add the dark chocolate and stir until it has melted and the porridge is glossy."],
+   "pl": ["Dodaj czekoladę", "Wlej pastę kakaową do ryżu i gotuj 5–7 minut. Mieszaj aż do dna, bo teraz łatwo się przypala. Zdejmij garnek z ognia, wrzuć gorzką czekoladę i mieszaj, aż się rozpuści, a całość zacznie błyszczeć."]},
+  {"timer": null,
+   "en": ["Serve with milk", "The porridge should fall slowly from the spoon; if it is stiffer, loosen it with a little hot water. Ladle into 4 bowls and swirl 40 ml of cold evaporated milk into each. Eat while hot."],
+   "pl": ["Podaj z mlekiem", "Champorado powinno powoli spadać z łyżki. Jeśli jest za gęste, dolej trochę gorącej wody. Rozłóż do 4 misek, każdą porcję polej 40 ml zimnego mleka i jedz, póki gorące."]}
+ ]
+}

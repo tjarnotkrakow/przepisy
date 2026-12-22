@@ -1,0 +1,77 @@
+{
+ "slug": "enchiladas-suizas",
+ "category": "Main",
+ "country": "Mexico",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 60, "rest": 0},
+ "serves": 4,
+ "kcal_est": 850,
+ "en": {
+  "title": "Enchiladas suizas",
+  "subtitle": "Corn tortillas filled with chicken, baked in creamy tomatillo salsa under melted cheese",
+  "cuisine": "Mexican",
+  "tags": ["chicken", "cheese", "oven", "family dinner"],
+  "intro": "\"Swiss\" here means cream and cheese, not Switzerland. These enchiladas are a classic of Mexico City cafés, milder than most: the sharp green tomatillo salsa is softened with cream, poured over rolled tortillas and browned in the oven. Unlike plain enchiladas verdes, which are only dipped in salsa, they come to the table bubbling in their dish.",
+  "chef_tip": "The quick fry in oil matters: it keeps the tortillas from turning to mush under the sauce. Jarred or tinned tomatillos are fine and already soft, so they need only 3 minutes in the pan. Green tomatoes with a good squeeze of lime are a usable substitute.",
+  "make_ahead": "Poach the chicken and make the salsa up to 2 days ahead, but add the cream when you reheat it. Fill and bake the enchiladas just before eating; they go soft if they stand.",
+  "pairing": "A light lager, or a dry white wine such as Sauvignon Blanc.",
+  "inspired_by": "old-style cafés of Mexico City"
+ },
+ "pl": {
+  "title": "Enchiladas suizas",
+  "subtitle": "Tortille kukurydziane z kurczakiem, zapiekane pod serem w śmietankowej salsie z tomatillo",
+  "cuisine": "meksykańska",
+  "tags": ["kurczak", "ser", "z piekarnika", "rodzinny obiad"],
+  "intro": "„Suizas” znaczy szwajcarskie, ale chodzi tylko o to, że jest w nich dużo śmietanki i sera. To klasyka kawiarni w mieście Meksyk i jedna z łagodniejszych enchilad: kwaśną zieloną salsę miesza się ze śmietanką, polewa nią zwinięte tortille i zapieka. Zwykłe enchiladas verdes tylko macza się w salsie, a te wjeżdżają na stół prosto z piekarnika, jeszcze bulgoczące.",
+  "chef_tip": "Nie pomijaj krótkiego smażenia tortilli, bo bez niego rozmiękną pod sosem na papkę. Tomatillo z puszki albo słoika jest już miękkie i wystarczą mu 3 minuty w garnku. Możesz też użyć zielonych, niedojrzałych pomidorów i dodać więcej limonki.",
+  "make_ahead": "Kurczaka i salsę przygotuj nawet 2 dni wcześniej, ale śmietankę wlej dopiero przy podgrzewaniu. Zwijaj i zapiekaj tuż przed podaniem, bo gotowe enchilady szybko miękną.",
+  "pairing": "Lekki lager albo białe wytrawne wino, na przykład sauvignon blanc.",
+  "inspired_by": "dawne kawiarnie miasta Meksyk"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [500, "g", "chicken breast", "", "filet z piersi kurczaka", ""],
+   [900, "ml", "water", "", "woda", ""],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [1.5, "tsp", "fine sea salt", "1 teaspoon for the poaching water, the rest for the salsa", "drobna sól morska", "1 łyżeczka do gotowania mięsa, reszta do salsy"]
+  ]},
+  {"en": "For the green salsa", "pl": "Zielona salsa", "items": [
+   [600, "g", "tomatillos", "husked, or jarred or tinned (drained weight)", "tomatillo", "świeże, bez łusek, albo ze słoika lub puszki (waga po odsączeniu)"],
+   [2, "", "jalapeños", "stalks removed", "papryczki jalapeño", "bez ogonków"],
+   [1, "", "white onion", "about 120 g, halved", "biała cebula", "około 120 g, przekrojona na pół"],
+   [2, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [30, "g", "fresh coriander", "", "świeża kolendra", ""],
+   [200, "ml", "whipping cream", "", "śmietanka 30%", ""],
+   [1, "tbsp", "lime juice", "", "sok z limonki", ""]
+  ]},
+  {"en": "For assembling", "pl": "Tortille i ser", "items": [
+   [12, "", "corn tortillas", "12–15 cm across", "tortilli kukurydzianych", "o średnicy 12–15 cm"],
+   [60, "ml", "neutral oil", "for frying the tortillas and the salsa", "olej o neutralnym smaku", "do smażenia tortilli i salsy"],
+   [200, "g", "mild melting cheese", "such as Oaxaca, Gouda or mozzarella, grated", "łagodny żółty ser", "oaxaca, gouda albo mozzarella w bloku, starty"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Poach the chicken", "Bring the water to the boil with the bay leaf, half the onion and 1 teaspoon of salt. Add the chicken, lower the heat so the water barely moves and cook for about 15 minutes, until it reaches 74°C inside. Lift it out, let it cool a little and shred it. Set aside 200 ml of the broth and leave the rest in the pan."],
+   "pl": ["Ugotuj kurczaka", "Zagotuj wodę z liściem laurowym, połową cebuli i 1 łyżeczką soli. Włóż kurczaka, zmniejsz ogień, tak żeby woda ledwo mrugała, i gotuj około 15 minut, aż mięso będzie miało w środku 74°C. Wyjmij je, lekko ostudź i porozrywaj na włókna. Odlej 200 ml wywaru do salsy, resztę zostaw w garnku."]},
+  {"timer": 10,
+   "en": ["Cook the tomatillos", "Bring the broth in the pan back to the boil, add the fresh tomatillos and the jalapeños and simmer for 8–10 minutes, until the tomatillos turn olive green and soft but do not burst. If your tomatillos are from a jar, cook the jalapeños alone and add them for the last 3 minutes. Drain, throw away the bay leaf and keep the cooked onion."],
+   "pl": ["Ugotuj tomatillo", "Zagotuj wywar, który został w garnku, wrzuć świeże tomatillo i jalapeño i gotuj 8–10 minut na małym ogniu. Mają zmięknąć i zrobić się oliwkowe, ale nie popękać. Jeśli masz tomatillo ze słoika, gotuj same jalapeño, a tomatillo dorzuć na ostatnie 3 minuty. Odcedź, wyrzuć liść laurowy, a ugotowaną cebulę zostaw."]},
+  {"timer": 8,
+   "en": ["Make the creamy salsa", "Blend the tomatillos, jalapeños and cooked onion with the garlic, two thirds of the coriander, the remaining salt and the 200 ml of broth you set aside. Heat 1 tablespoon of the oil in a wide pan, pour in the salsa and simmer for 8 minutes. Lower the heat, stir in the cream and lime juice and warm through without boiling."],
+   "pl": ["Przygotuj salsę ze śmietanką", "Zmiksuj tomatillo, jalapeño i ugotowaną cebulę z czosnkiem, dwiema trzecimi kolendry, resztą soli i odlanymi 200 ml wywaru. Na szerokiej patelni rozgrzej 1 łyżkę oleju, wlej salsę i gotuj 8 minut. Zmniejsz ogień, wmieszaj śmietankę i sok z limonki, podgrzej, ale już nie zagotowuj."]},
+  {"timer": null,
+   "en": ["Fry the tortillas", "Heat the oven to 200°C fan. Heat the rest of the oil in a small pan and fry the tortillas one at a time for about 5 seconds on each side, just until they are soft and flexible. Stack them on kitchen paper."],
+   "pl": ["Podsmaż tortille", "Rozgrzej piekarnik do 200°C z termoobiegiem. Na małej patelni rozgrzej resztę oleju i wkładaj tortille pojedynczo, po około 5 sekund z każdej strony. Mają tylko zmięknąć i dać się zginać. Odkładaj je na papierowy ręcznik."]},
+  {"timer": null,
+   "en": ["Fill and roll", "Mix the chicken with 4 tablespoons of the salsa. Spread a ladle of salsa over the bottom of a baking dish about 20 × 30 cm. Put a heaped tablespoon of chicken on each tortilla, roll it up and lay it in the dish, seam down, close to the next one."],
+   "pl": ["Zwiń enchilady", "Wymieszaj kurczaka z 4 łyżkami salsy. Dno naczynia do zapiekania o wymiarach około 20 × 30 cm polej chochlą salsy. Na każdą tortillę nałóż czubatą łyżkę mięsa, zwiń i układaj łączeniem do dołu, jedna przy drugiej."]},
+  {"timer": 15,
+   "en": ["Bake until golden", "Pour over the remaining salsa, making sure the ends are covered, and scatter with the cheese. Bake for 12–15 minutes, until the sauce bubbles at the edges and the cheese has brown spots."],
+   "pl": ["Zapiecz", "Polej enchilady resztą salsy, pamiętając o końcach, i posyp serem. Zapiekaj 12–15 minut, aż sos zacznie bulgotać przy brzegach, a ser miejscami się zrumieni."]},
+  {"timer": null,
+   "en": ["Garnish and serve", "Slice the other half of the onion into very thin rings and chop the remaining coriander. Scatter both over the enchiladas and serve straight from the dish, 3 per person."],
+   "pl": ["Posyp i podaj", "Drugą połowę cebuli pokrój w bardzo cienkie krążki, a resztę kolendry posiekaj. Rozsyp je na wierzchu i podawaj prosto z naczynia, po 3 enchilady na osobę."]}
+ ]
+}

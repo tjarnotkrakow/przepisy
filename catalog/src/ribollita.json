@@ -1,0 +1,75 @@
+{
+ "slug": "ribollita",
+ "category": "Soup",
+ "country": "Italy",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 85, "rest": 45},
+ "serves": 6,
+ "kcal_est": 430,
+ "en": {
+  "title": "Ribollita",
+  "subtitle": "Thick Tuscan soup of bread, cannellini beans, cavolo nero and cabbage",
+  "cuisine": "Italian",
+  "tags": ["beans", "bread", "vegetables", "winter"],
+  "intro": "The name means 'boiled again'. Tuscan cooks thickened yesterday's bean and cabbage soup with stale bread and put it back on the heat, and that second cooking is what makes it. The result is closer to a stew than a soup: you can nearly stand a spoon in it. Good olive oil on top is part of the recipe, not a garnish.",
+  "chef_tip": "The bread should be plain, dense and a few days old. Tuscan bread is made without salt; a wheat sourdough loaf works just as well, but go easy on the salt in the soup. Curly kale can replace the cavolo nero, and any tinned white beans the cannellini.",
+  "make_ahead": "Ribollita is better on the second day. It keeps for 3 days in the fridge; reheat it in a covered pan over low heat with a splash of water, or fry it in olive oil until it forms a crust.",
+  "pairing": "A Chianti Classico or another Sangiovese with good acidity.",
+  "inspired_by": "Tuscan farmhouse cooking"
+ },
+ "pl": {
+  "title": "Ribollita",
+  "subtitle": "Gęsta toskańska zupa z chlebem, białą fasolą, jarmużem i kapustą",
+  "cuisine": "włoska",
+  "tags": ["strączki", "pieczywo", "warzywa", "zima"],
+  "intro": "Ribollita znaczy „ugotowana drugi raz”. W Toskanii wczorajszą zupę z fasoli i kapusty zagęszczano czerstwym chlebem i znów stawiano na ogniu. Właśnie po tym drugim gotowaniu jest najlepsza i tak gęsta, że łyżka niemal w niej stoi. Na wierzch nie żałuj dobrej oliwy, bez niej to nie to samo.",
+  "chef_tip": "Chleb powinien być zwykły, zwarty i kilkudniowy. Toskański wypieka się bez soli, ale z powodzeniem zastąpi go pszenny chleb na zakwasie. Wtedy ostrożniej sól zupę. Zamiast cavolo nero weź zwykły jarmuż, a zamiast cannellini dowolną białą fasolę z puszki.",
+  "make_ahead": "Ribollita jest najlepsza następnego dnia, a w lodówce wytrzyma 3 dni. Podgrzewaj ją pod przykryciem na małym ogniu, z odrobiną wody, albo podsmaż na oliwie, aż zrobi się chrupiąca skórka.",
+  "pairing": "Chianti Classico albo inne sangiovese o wyraźnej kwasowości.",
+  "inspired_by": "wiejska kuchnia Toskanii"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [3, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [1, "", "onion", "finely diced", "cebula", "drobno pokrojona"],
+   [2, "", "carrots", "peeled and diced", "marchewki", "obrane i pokrojone w kostkę"],
+   [2, "", "celery sticks", "diced", "łodygi selera naciowego", "pokrojone w kostkę"],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [300, "g", "savoy cabbage", "cored and shredded", "kapusta włoska", "bez głąba, poszatkowana"],
+   [200, "g", "cavolo nero", "stalks removed, leaves shredded", "jarmuż toskański (cavolo nero)", "bez łodyg, liście pokrojone w paski"],
+   [800, "g", "tinned cannellini beans", "2 tins, liquid reserved", "fasola cannellini z puszki", "2 puszki, zalewę zachowaj"],
+   [1200, "ml", "vegetable stock", "lightly salted", "bulion warzywny", "lekko osolony"],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "freshly ground, to taste", "czarny pieprz", "świeżo mielony, do smaku"]
+  ]},
+  {"en": "For the bread layers", "pl": "Warstwy chleba", "items": [
+   [250, "g", "stale Tuscan bread", "torn into 3 cm pieces, crusts on", "czerstwy chleb toskański", "porwany na kawałki po 3 cm, ze skórką"],
+   [2, "tbsp", "extra virgin olive oil", "plus more to serve", "oliwa z oliwek extra virgin", "plus trochę do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Soften the vegetables", "Heat 3 tbsp of the olive oil in a large ovenproof pot with a heavy base over medium heat. Add the onion, carrots and celery with a pinch of salt and cook gently for 8–10 minutes until soft but not browned."],
+   "pl": ["Podduś warzywa", "W dużym garnku z grubym dnem, który można wstawić do piekarnika, rozgrzej 3 łyżki oliwy na średnim ogniu. Dodaj cebulę, marchewki, seler naciowy i szczyptę soli. Smaż powoli 8–10 minut, aż warzywa zmiękną, ale się nie zrumienią."]},
+  {"timer": 5,
+   "en": ["Add the cabbage and cavolo nero", "Stir in the tomato purée and fry for a minute. Add the savoy cabbage and cavolo nero in handfuls and stir for about 5 minutes until they have wilted and fit comfortably in the pot."],
+   "pl": ["Dodaj kapustę i jarmuż", "Wmieszaj koncentrat pomidorowy i smaż przez minutę. Dorzucaj garściami kapustę włoską i jarmuż i mieszaj około 5 minut, aż zwiędną i wyraźnie zmniejszą objętość."]},
+  {"timer": null,
+   "en": ["Add the beans and stock", "Drain the beans, keeping the liquid. Mash about half of them with a fork and add them to the pot with the whole beans, the bean liquid, the stock and the bay leaf. Bring to the boil, then turn the heat down."],
+   "pl": ["Dodaj fasolę i bulion", "Odcedź fasolę, zachowując zalewę. Mniej więcej połowę rozgnieć widelcem. Włóż do garnka całą i rozgniecioną fasolę, wlej zalewę i bulion, dodaj liść laurowy. Zagotuj i zmniejsz ogień."]},
+  {"timer": 40,
+   "en": ["Simmer the soup", "Simmer half covered over low heat for 40 minutes, stirring now and then, until the cabbage is completely soft and the soup is thick. Take out the bay leaf and season with salt and plenty of black pepper."],
+   "pl": ["Ugotuj zupę", "Gotuj na małym ogniu, nie domykając pokrywki, przez 40 minut. Od czasu do czasu zamieszaj. Kapusta ma być zupełnie miękka, a zupa gęsta. Wyjmij liść laurowy, dopraw solą i dużą ilością czarnego pieprzu."]},
+  {"timer": 30,
+   "en": ["Layer in the bread", "Ladle half the soup into a bowl. Spread half the bread over the soup left in the pot, cover with the soup from the bowl, then add the rest of the bread and press it down so that it is partly soaked. Drizzle with 2 tbsp of olive oil and leave to stand for 30 minutes."],
+   "pl": ["Przełóż zupę chlebem", "Połowę zupy odlej do miski. Na zupie, która została w garnku, rozłóż połowę chleba i zalej ją zupą z miski. Na wierzchu ułóż resztę chleba i lekko wciśnij, żeby częściowo nasiąkł. Skrop 2 łyżkami oliwy i odstaw na 30 minut."]},
+  {"timer": 30,
+   "en": ["Cook it a second time", "Heat the oven to 180°C fan. Bake the pot, uncovered, for 25–30 minutes until the soup bubbles around the edges and the bread on top is golden and crisp."],
+   "pl": ["Zapiecz zupę", "Nagrzej piekarnik do 180°C z termoobiegiem. Wstaw garnek bez przykrywki i piecz 25–30 minut, aż zupa zacznie bulgotać przy brzegach, a chleb na wierzchu się zezłoci i będzie chrupiący."]},
+  {"timer": 15,
+   "en": ["Rest and serve", "Let the ribollita stand for 15 minutes; it will thicken further. Serve in deep bowls with a generous drizzle of olive oil and more black pepper."],
+   "pl": ["Odstaw i podaj", "Zostaw ribollitę na 15 minut, przez ten czas jeszcze zgęstnieje. Podawaj w głębokich miskach, obficie polaną oliwą i oprószoną czarnym pieprzem."]}
+ ]
+}

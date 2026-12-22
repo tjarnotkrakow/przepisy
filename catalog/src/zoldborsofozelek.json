@@ -1,0 +1,66 @@
+{
+ "slug": "zoldborsofozelek",
+ "category": "Main",
+ "country": "Hungary",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 25, "rest": 0},
+ "serves": 4,
+ "kcal_est": 410,
+ "en": {
+  "title": "Zöldborsófőzelék",
+  "subtitle": "Hungarian creamed peas with parsley and a fried egg on top",
+  "cuisine": "Hungarian",
+  "tags": ["vegetables", "eggs", "quick", "weeknight"],
+  "intro": "Főzelék is a Hungarian category of its own: a single vegetable, cooked and bound with a little flour, thicker than soup and looser than a purée. Peas are the version most children grow up with, sweet and green, with a lot of parsley. A fried egg makes it a meal, and the yolk is part of the sauce.",
+  "chef_tip": "Keep back a handful of peas, crush them with a fork and stir them in at the end. The sauce turns greener and thicker, and you need less flour.",
+  "make_ahead": "It keeps for 2 days in the fridge and thickens as it stands; loosen it with a few spoonfuls of milk when you warm it up. Fry the eggs at the last moment.",
+  "pairing": "A light, dry Olaszrizling, or elderflower cordial with soda water.",
+  "inspired_by": "weekday lunches in Hungarian homes"
+ },
+ "pl": {
+  "title": "Zöldborsófőzelék",
+  "subtitle": "Węgierski zielony groszek w białym sosie z natką pietruszki i jajkiem sadzonym",
+  "cuisine": "węgierska",
+  "tags": ["warzywa", "jajka", "szybkie", "na co dzień"],
+  "intro": "Węgrzy mają na to osobne słowo: főzelék, czyli jedno warzywo ugotowane i zaciągnięte mąką, gęstsze niż zupa, a rzadsze niż purée. U nas groszek z zasmażką leży obok kotleta, tam jest całym obiadem. Wystarczy położyć na nim jajko sadzone i przebić żółtko.",
+  "chef_tip": "Odłóż garść ugotowanego groszku, rozgnieć go widelcem i wmieszaj na końcu. Sos będzie bardziej zielony i gęsty, a mąki wystarczy mniej.",
+  "make_ahead": "W lodówce postoi 2 dni. Z czasem gęstnieje, więc przy odgrzewaniu dolej kilka łyżek mleka. Jajka usmaż w ostatniej chwili.",
+  "pairing": "Lekki, wytrawny olaszrizling albo syrop z kwiatów czarnego bzu z wodą gazowaną.",
+  "inspired_by": "codzienne obiady w węgierskich domach"
+ },
+ "ingredients": [
+  {"en": "For the peas", "pl": "Groszek", "items": [
+   [800, "g", "frozen peas", "no need to thaw; in June use the same weight of fresh, shelled peas", "groszek mrożony", "bez rozmrażania; w czerwcu tyle samo świeżego, wyłuskanego"],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [2, "tsp", "granulated sugar", "", "cukier", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [200, "ml", "water", "", "woda", ""],
+   [30, "g", "plain flour", "", "mąka pszenna", ""],
+   [300, "ml", "whole milk", "cold", "mleko 3,2%", "zimne"],
+   [20, "g", "flat-leaf parsley", "leaves only, finely chopped", "natka pietruszki", "same listki, drobno posiekane"]
+  ]},
+  {"en": "For the eggs", "pl": "Jajka sadzone", "items": [
+   [4, "", "eggs", "", "jajka", ""],
+   [1, "tbsp", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Cook the peas", "Melt 10 g of the butter in a wide pan. Add the frozen peas, sugar and salt and stir for 2–3 minutes, until they start to thaw and turn glossy. Pour in the water, bring to the boil, cover and simmer for 4–5 minutes, just until tender. Fresh peas may need twice as long."],
+   "pl": ["Ugotuj groszek", "W szerokim rondlu rozpuść 10 g masła. Wsyp mrożony groszek, cukier i sól, mieszaj 2–3 minuty, aż zacznie się rozmrażać i błyszczeć. Wlej wodę, zagotuj, przykryj i gotuj 4–5 minut na małym ogniu, tylko do miękkości. Świeży może potrzebować dwa razy więcej czasu."]},
+  {"timer": 6,
+   "en": ["Make the white sauce", "In a small pan melt the other 30 g of butter, stir in the flour and cook for 1 minute without letting it colour. Take off the heat and whisk in the cold milk, first by the spoonful and then in a thin stream. Return to the heat and stir until it thickens, about 4 minutes."],
+   "pl": ["Zrób biały sos", "W małym rondelku rozpuść pozostałe 30 g masła, wsyp mąkę i smaż 1 minutę, tak żeby się nie zrumieniła. Zdejmij z ognia i wlewaj zimne mleko, najpierw po łyżce, potem cienkim strumieniem, cały czas mieszając trzepaczką. Postaw z powrotem na ogniu i mieszaj około 4 minut, aż zgęstnieje."]},
+  {"timer": 4,
+   "en": ["Bring them together", "Stir the sauce into the peas along with their cooking liquid. Simmer for 4 minutes over low heat, until the taste of flour has gone and the mixture falls slowly from the spoon. Thin it with a little milk or water if it is too stiff."],
+   "pl": ["Połącz groszek z sosem", "Wlej sos do groszku, nie odlewając wody z gotowania. Gotuj 4 minuty na małym ogniu, aż zniknie smak mąki, a całość będzie powoli spływać z łyżki. Jeśli wyjdzie za gęsta, dolej trochę mleka albo wody."]},
+  {"timer": null,
+   "en": ["Add the parsley", "Take the pan off the heat and stir in the parsley. Taste: it should be a little sweet, but not like a pudding. Add a pinch more salt if the peas are very sweet."],
+   "pl": ["Wsyp natkę", "Zdejmij rondel z ognia i wmieszaj natkę. Spróbuj: ma być lekko słodkie, ale nie deserowe. Jeśli groszek jest bardzo słodki, dodaj jeszcze szczyptę soli."]},
+  {"timer": 3,
+   "en": ["Fry the eggs and serve", "Heat the sunflower oil in a frying pan over medium heat, crack in the eggs and fry for about 3 minutes, until the whites are set and the yolks still runny. Spoon the peas into deep plates, put an egg on each and grind pepper over the top."],
+   "pl": ["Usmaż jajka i podaj", "Rozgrzej olej na patelni, na średnim ogniu, wbij jajka i smaż około 3 minut, aż białka się zetną, a żółtka zostaną płynne. Nałóż groszek do głębokich talerzy, na każdy połóż jajko i oprósz pieprzem."]}
+ ]
+}

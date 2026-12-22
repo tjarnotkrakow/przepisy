@@ -1,0 +1,83 @@
+{
+ "slug": "vepro-knedlo-zelo",
+ "category": "Main",
+ "country": "Czechia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 60, "cook": 180, "rest": 0},
+ "serves": 6,
+ "kcal_est": 950,
+ "en": {
+  "title": "Vepřo knedlo zelo",
+  "subtitle": "Caraway roast pork with sweet-and-sour braised sauerkraut and sliced bread dumplings",
+  "cuisine": "Czech",
+  "tags": ["pork", "roast", "family dinner", "fermented"],
+  "intro": "Pork, dumpling, cabbage: the name is simply the shopping list, shortened the way Czechs say it. There is no cream and no thick gravy here, only the dark juices from the roasting tin, sharp with garlic and caraway, which the fluffy dumplings soak up like a sponge. It is Sunday lunch in every part of the country and a weekday special in the pubs.",
+  "chef_tip": "Never thicken the juices with flour; they should stay thin and strong. If the liquid boils away during roasting, add 100 ml of hot water at once, because burnt onion turns the whole sauce bitter.",
+  "make_ahead": "The cabbage is better reheated, so cook it a day or two ahead. The dumplings can be steamed in the morning, sliced and warmed over steam for 5 minutes. Roast the pork on the day.",
+  "pairing": "A well-hopped Czech lager, poured with a thick head.",
+  "inspired_by": "Czech pubs and Sunday lunches"
+ },
+ "pl": {
+  "title": "Vepřo knedlo zelo",
+  "subtitle": "Czeska pieczeń wieprzowa z kminkiem, duszoną kiszoną kapustą i knedlikiem",
+  "cuisine": "czeska",
+  "tags": ["wieprzowina", "pieczeń", "rodzinny obiad", "z kiszonką"],
+  "intro": "Wieprzowina, knedlik, kapusta – cały przepis mieści się w nazwie. Nie ma tu śmietany ani zawiesistego sosu, jest tylko ciemny sok spod pieczeni, mocno czosnkowy i kminkowy, który knedlik chłonie jak gąbka. Kapusta wychodzi łagodniejsza i słodsza niż nasza zasmażana. W Czechach je się to w niedzielę u rodziców, a w tygodniu w gospodzie, jako danie dnia.",
+  "chef_tip": "Nie zagęszczaj sosu mąką, powinien być rzadki i mocny w smaku. Gdy płyn w trakcie pieczenia się wygotuje, od razu dolej 100 ml gorącej wody. Przypalona cebula jest gorzka i zepsuje cały sos.",
+  "make_ahead": "Kapustę ugotuj dzień lub dwa wcześniej, odgrzewana jest lepsza. Knedliki możesz zrobić rano, pokroić, a przed obiadem podgrzać 5 minut na parze. Mięso upiecz w dniu podania.",
+  "pairing": "Mocno chmielony czeski lager z gęstą pianą.",
+  "inspired_by": "czeskie gospody i niedzielne obiady"
+ },
+ "ingredients": [
+  {"en": "For the roast", "pl": "Pieczeń", "items": [
+   [1400, "g", "pork shoulder", "boneless, with a layer of fat; or pork neck", "łopatka wieprzowa", "bez kości, z warstwą tłuszczu; albo karkówka"],
+   [6, "", "garlic cloves", "crushed", "ząbków czosnku", "przeciśniętych przez praskę"],
+   [1, "tbsp", "caraway seeds", "", "kminek", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "", "onions", "about 250 g in total, thickly sliced", "cebule", "razem około 250 g, w grubych plastrach"],
+   [400, "ml", "water", "hot", "woda", "gorąca"]
+  ]},
+  {"en": "For the cabbage", "pl": "Kapusta", "items": [
+   [900, "g", "sauerkraut", "drained", "kiszona kapusta", "odciśnięta"],
+   [40, "g", "lard", "", "smalec", ""],
+   [1, "", "onion", "about 120 g, finely chopped", "cebula", "około 120 g, drobno posiekana"],
+   [1, "tsp", "caraway seeds", "", "kminek", ""],
+   [2, "tbsp", "granulated sugar", "", "cukier", ""],
+   [300, "ml", "water", "", "woda", ""],
+   [1, "tbsp", "plain flour", "", "mąka pszenna", ""]
+  ]},
+  {"en": "For the bread dumplings", "pl": "Knedliki", "items": [
+   [450, "g", "plain flour", "slightly gritty if you can find it", "mąka pszenna", "najlepiej krupczatka typ 500"],
+   [20, "g", "fresh yeast", "or 7 g instant dried yeast", "świeże drożdże", "albo 7 g drożdży instant"],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [220, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [1, "", "egg", "", "jajko", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "", "white rolls", "a day old, about 100 g in total, in 1 cm cubes", "kajzerki", "wczorajsze, razem około 100 g, w kostce 1 cm"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Season the pork", "Heat the oven to 160°C fan. Score the fat in a criss-cross pattern. Rub the pork all over with the garlic, 1 tablespoon of caraway and 2 teaspoons of salt. Spread the thick onion slices in a roasting tin, set the meat on them, fat side up, and pour the 400 ml of hot water around it."],
+   "pl": ["Natrzyj mięso", "Nagrzej piekarnik do 160°C z termoobiegiem. Natnij tłuszcz w kratkę. Natrzyj całe mięso czosnkiem, 1 łyżką kminku i 2 łyżeczkami soli. W brytfannie rozłóż grube plastry cebuli, połóż na nich mięso tłuszczem do góry i wlej obok 400 ml gorącej wody."]},
+  {"timer": 120,
+   "en": ["Roast it covered", "Cover the tin with a lid or foil and roast for 2 hours, basting two or three times with the juices. Check that there is always some liquid at the bottom."],
+   "pl": ["Piecz pod przykryciem", "Przykryj brytfannę pokrywą lub folią i piecz 2 godziny. Dwa, trzy razy polej mięso sokiem i pilnuj, żeby na dnie zawsze było trochę płynu."]},
+  {"timer": 60,
+   "en": ["Make the dumpling dough", "As soon as the pork is in the oven, stir the yeast and 1 teaspoon of sugar into the milk and leave for 10 minutes, until it foams. Add the 450 g of flour, the egg and 1½ teaspoons of salt, knead for 10 minutes until smooth, then work in the cubes of white roll. Cover and leave to rise for 1 hour."],
+   "pl": ["Zagnieć ciasto na knedliki", "Gdy tylko wstawisz mięso, rozmieszaj w mleku drożdże i 1 łyżeczkę cukru i odczekaj 10 minut, aż się spienią. Dodaj 450 g mąki, jajko i 1½ łyżeczki soli, wyrabiaj 10 minut na gładkie ciasto, a na końcu wgnieć kostki bułki. Przykryj i zostaw na 1 godzinę do wyrośnięcia."]},
+  {"timer": 45,
+   "en": ["Braise the cabbage", "Melt the lard in a pot and fry the chopped onion for 6 minutes, until golden. Add 2 tablespoons of sugar and let it colour lightly, then stir in the sauerkraut, 1 teaspoon of caraway and 300 ml of water. Cover and simmer for 35 minutes. Dust with the tablespoon of flour, stir and cook for 4 more minutes, until glossy and hardly runny."],
+   "pl": ["Uduś kapustę", "W garnku rozgrzej smalec i smaż posiekaną cebulę 6 minut, aż się zezłoci. Wsyp 2 łyżki cukru i poczekaj, aż lekko się skarmelizuje. Dodaj kapustę, 1 łyżeczkę kminku i 300 ml wody. Duś pod przykryciem 35 minut. Oprósz łyżką mąki, wymieszaj i gotuj jeszcze 4 minuty, aż kapusta będzie lśniąca, a płynu prawie nie zostanie."]},
+  {"timer": 40,
+   "en": ["Brown the roast", "Take off the lid, baste the pork and raise the heat to 190°C fan. Roast for another 30–40 minutes, until the top is deep brown and a fork slides in easily (about 90°C inside)."],
+   "pl": ["Zrumień pieczeń", "Zdejmij pokrywę, polej mięso sokiem i zwiększ temperaturę do 190°C z termoobiegiem. Piecz jeszcze 30–40 minut, aż wierzch mocno się zrumieni, a widelec wejdzie w mięso bez oporu (około 90°C w środku)."]},
+  {"timer": 20,
+   "en": ["Steam the dumplings", "Meanwhile shape the dough into two loaves about 18 cm long, cover and leave for 15 minutes. Steam them in a steamer lined with baking paper over boiling water for 20 minutes, without lifting the lid. Prick them at once in several places with a skewer to let the steam out."],
+   "pl": ["Ugotuj knedliki na parze", "Tymczasem uformuj z ciasta dwa wałki długości około 18 cm, przykryj i zostaw na 15 minut. Gotuj je na parze, na sitku wyłożonym papierem do pieczenia, przez 20 minut i nie podnoś pokrywki. Zaraz po wyjęciu nakłuj je patyczkiem w kilku miejscach, żeby uszła para."]},
+  {"timer": 15,
+   "en": ["Rest the meat and serve", "Leave the pork on a board for 15 minutes. Strain the roasting juices, pressing the onions through the sieve, and skim off some of the fat. Slice the meat 1 cm thick and cut the dumplings with a thread. Serve pork, cabbage and 4 slices of dumpling on each plate, with the juices over the meat and dumplings."],
+   "pl": ["Odczekaj i podaj", "Przełóż mięso na deskę i zostaw na 15 minut. Sos przecedź, przecierając cebulę przez sito, i zbierz część tłuszczu. Pokrój mięso na plastry grubości 1 cm, a knedliki krój nitką. Na każdym talerzu połóż mięso, kapustę i 4 plastry knedlika. Sosem polej mięso i knedliki."]}
+ ]
+}

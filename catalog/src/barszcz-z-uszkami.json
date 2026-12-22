@@ -1,0 +1,86 @@
+{
+ "slug": "barszcz-z-uszkami",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 75, "cook": 85, "rest": 60},
+ "serves": 6,
+ "kcal_est": 260,
+ "en": {
+  "title": "Barszcz with Uszka",
+  "subtitle": "Clear beetroot soup on fermented beetroot juice, with tiny mushroom dumplings",
+  "cuisine": "Polish",
+  "tags": ["christmas", "clear soup", "dumplings", "fermented"],
+  "intro": "This is the soup that opens Christmas Eve supper in many Polish homes: clear, ruby red, sharp from fermented beetroot juice and scented with garlic, marjoram and dried mushrooms. In it float uszka, 'little ears', filled with porcini and onion. It takes an afternoon, but most of the work can be done ahead.",
+  "chef_tip": "Buy unpasteurised fermented beetroot juice from the fridge; it is far more lively than the shelf kind. Or make it: cover 500 g of sliced beetroot, garlic and allspice with a litre of water mixed with a tablespoon of salt, keep the beetroot under the surface and leave for 5–7 days at room temperature.",
+  "make_ahead": "The beetroot stock keeps for 2 days in the fridge; add the fermented juice when you reheat it. Freeze raw uszka on a tray, then bag them for up to 2 months.",
+  "pairing": "On Christmas Eve, dried-fruit kompot; on other days a dry cider.",
+  "inspired_by": "Polish Christmas Eve cooking"
+ },
+ "pl": {
+  "title": "Barszcz z uszkami",
+  "subtitle": "Czysty barszcz czerwony na zakwasie, z uszkami z farszem z suszonych grzybów",
+  "cuisine": "polska",
+  "tags": ["Boże Narodzenie", "zupa czysta", "pierożki", "z kiszonką"],
+  "intro": "Czysty, rubinowy, kwaskowaty od zakwasu, pachnący czosnkiem, majerankiem i grzybami – taki powinien być barszcz na Wigilię. Do niego uszka z borowikami i cebulą, najlepiej tak małe, żeby zjeść je na raz. Pracy jest na całe popołudnie, ale prawie wszystko można zrobić wcześniej.",
+  "chef_tip": "Kup niepasteryzowany zakwas z lodówki, jest dużo lepszy niż ten z półki. Możesz też nastawić własny: 500 g buraków w plastrach, czosnek i ziele angielskie zalej litrem wody wymieszanej z łyżką soli. Dociśnij buraki, żeby nie wystawały ponad wodę, i odstaw na 5–7 dni w temperaturze pokojowej.",
+  "make_ahead": "Wywar z buraków postoi w lodówce 2 dni; zakwas dodaj dopiero przy podgrzewaniu. Surowe uszka zamroź na tacce i przesyp do woreczka, wytrzymają 2 miesiące.",
+  "pairing": "Na Wigilię kompot z suszu, w inne dni wytrawny cydr.",
+  "inspired_by": "polska kuchnia wigilijna"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Barszcz", "items": [
+   [1000, "g", "beetroot", "peeled and thinly sliced", "buraki", "obrane, pokrojone w cienkie plasterki"],
+   [2000, "ml", "cold water", "", "zimna woda", ""],
+   [1, "", "carrot", "sliced", "marchewka", "pokrojona w plasterki"],
+   [80, "g", "parsley root", "or parsnip, sliced", "korzeń pietruszki", "pokrojony w plasterki"],
+   [100, "g", "celeriac", "sliced", "seler korzeniowy", "pokrojony w plasterki"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [5, "", "allspice berries", "", "ziaren ziela angielskiego", ""],
+   [1, "tbsp", "white wine vinegar", "", "ocet z białego wina", ""],
+   [500, "ml", "fermented beetroot juice", "unpasteurised", "zakwas buraczany", "niepasteryzowany"],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "roztarte"],
+   [1, "tsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [30, "g", "dried porcini", "or dried bay boletes", "suszone borowiki", "lub podgrzybki"],
+   [400, "ml", "water", "hot, for soaking the mushrooms", "woda", "gorąca, do namoczenia grzybów"],
+   [1, "", "onion", "finely diced", "cebula", "drobno posiekana"],
+   [2, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [2, "tbsp", "breadcrumbs", "", "bułka tarta", ""]
+  ]},
+  {"en": "For the dough", "pl": "Ciasto na uszka", "items": [
+   [200, "g", "plain flour", "plus extra for dusting", "mąka pszenna", "typ 500, plus trochę do podsypywania"],
+   [1, "", "egg", "", "jajko", ""],
+   [60, "ml", "warm water", "", "ciepła woda", ""],
+   [1, "pinch", "fine sea salt", "plus more for the cooking water", "drobna sól morska", "plus sól do gotowania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak and cook the mushrooms", "Pour 400 ml of hot water over the dried mushrooms and soak for 30 minutes, then simmer them in the same water for 15 minutes. Lift out the mushrooms. Strain the liquid through a coffee filter and keep it for the soup."],
+   "pl": ["Namocz i ugotuj grzyby", "Suszone grzyby zalej 400 ml gorącej wody, odstaw na 30 minut, a potem gotuj w tej samej wodzie 15 minut. Wyjmij grzyby, a wywar przecedź przez filtr do kawy i zachowaj do barszczu."]},
+  {"timer": 60,
+   "en": ["Simmer the beetroot", "Put the beetroot, carrot, parsley root, celeriac, bay leaves and allspice in a large pot. Add the cold water and vinegar, which keeps the colour bright. Bring slowly to a simmer and cook over the lowest heat for 60 minutes without letting it boil hard."],
+   "pl": ["Ugotuj wywar z buraków", "Włóż do dużego garnka buraki, marchewkę, pietruszkę, seler, liście laurowe i ziele angielskie. Wlej zimną wodę i ocet, który pomoże zachować kolor. Powoli podgrzej i gotuj 60 minut na najmniejszym ogniu, tak żeby wywar tylko pyrkał."]},
+  {"timer": 30,
+   "en": ["Knead the dough", "Mix the flour with the pinch of salt, add the egg and pour in the warm water little by little. Knead for 8 minutes into a smooth, firm dough. Cover and rest for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę ze szczyptą soli, dodaj jajko i stopniowo wlej ciepłą wodę. Wyrabiaj 8 minut, aż ciasto będzie gładkie i zwarte. Przykryj i odstaw na 30 minut."]},
+  {"timer": null,
+   "en": ["Make the filling", "Fry the onion in the oil until golden. Chop the mushrooms very finely, add them to the pan and fry for 2 minutes. Stir in the breadcrumbs, season well with salt and pepper and leave to cool."],
+   "pl": ["Przygotuj farsz", "Cebulę zrumień na oleju. Grzyby bardzo drobno posiekaj, dorzuć na patelnię i smaż 2 minuty. Wymieszaj z bułką tartą, mocno dopraw solą i pieprzem i ostudź."]},
+  {"timer": null,
+   "en": ["Shape the uszka", "Roll out the dough in batches as thinly as you can, no more than 1.5 mm, and cut out circles or squares about 5 cm across. Put ½ tsp of filling on each, fold in half and seal, then bring the two corners together and pinch. You should get about 70."],
+   "pl": ["Ulep uszka", "Partiami wałkuj ciasto jak najcieniej, najwyżej na 1,5 mm, i wycinaj krążki o średnicy około 5 cm albo kwadraty tej samej wielkości. Na każdym połóż ½ łyżeczki farszu, złóż na pół i zlep, a potem połącz ze sobą dwa rogi. Powinno wyjść około 70 uszek."]},
+  {"timer": null,
+   "en": ["Finish the soup", "Strain the beetroot stock into a clean pot and add the mushroom liquid. Stir in the garlic, marjoram, sugar and fermented beetroot juice. Heat until it steams but do not let it boil, or it will turn brown. Season with salt and pepper; it should be both sharp and slightly sweet."],
+   "pl": ["Dopraw barszcz", "Przecedź wywar z buraków do czystego garnka i wlej wywar z grzybów. Dodaj czosnek, majeranek, cukier i zakwas. Podgrzewaj, aż zacznie parować, ale nie doprowadzaj do wrzenia, bo barszcz zbrązowieje. Dopraw solą i pieprzem; ma być kwaśny i odrobinę słodki."]},
+  {"timer": 3,
+   "en": ["Boil the uszka and serve", "Cook the uszka in batches in plenty of boiling salted water, 2–3 minutes from when they float. Lift out with a slotted spoon, divide between bowls and pour over the hot soup."],
+   "pl": ["Ugotuj uszka i podaj", "Gotuj uszka partiami w dużej ilości osolonego wrzątku, 2–3 minuty od wypłynięcia. Wyjmuj łyżką cedzakową, rozkładaj na talerze i zalewaj gorącym barszczem."]}
+ ]
+}

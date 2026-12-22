@@ -1,0 +1,70 @@
+{
+ "slug": "tarhana-corbasi",
+ "category": "Soup",
+ "country": "Turkey",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 30, "rest": 30},
+ "serves": 4,
+ "kcal_est": 270,
+ "en": {
+  "title": "Tarhana Çorbası",
+  "subtitle": "Smooth, tangy soup of dried fermented wheat and yoghurt with mint butter and croutons",
+  "cuisine": "Turkish",
+  "tags": ["winter", "ramadan", "budget", "weeknight"],
+  "intro": "At the end of summer many Turkish families still make tarhana: a dough of flour, yoghurt, tomatoes and peppers that ferments for days, then is dried and rubbed to a powder. In winter a few spoonfuls make a pan of soup, sour like yoghurt, a little spicy and as smooth as cream. It is also a common way to open a Ramadan supper.",
+  "chef_tip": "Tarhana is sold in Turkish shops and online. For a milder stand-in, mix 60 g plain flour with 100 g thick yoghurt and 1 tbsp Turkish pepper paste, cover and leave at room temperature overnight, then use the paste in place of the soaked powder.",
+  "make_ahead": "The soup keeps for 3 days in the fridge; loosen it with water as you warm it. Dry tarhana lasts for months in an airtight jar.",
+  "pairing": "Lemon wedges, warm flatbread and black tea afterwards.",
+  "inspired_by": "Turkish winter store cupboards"
+ },
+ "pl": {
+  "title": "Tarhana çorbası",
+  "subtitle": "Gładka, kwaskowata zupa z suszonego zaczynu z mąki i jogurtu, z masłem miętowym i grzankami",
+  "cuisine": "turecka",
+  "tags": ["zima", "ramadan", "tanie", "na co dzień"],
+  "intro": "Tarhana to domowa zupa w proszku. Pod koniec lata w tureckich domach zagniata się mąkę z jogurtem, pomidorami i papryką, zostawia na kilka dni, żeby skwaśniała, a potem suszy i rozciera. Zimą wystarczy parę łyżek na garnek. Zupa wychodzi kremowa, przyjemnie kwaśna i lekko pikantna, a w ramadanie często jest pierwszym daniem po zachodzie słońca.",
+  "chef_tip": "Tarhanę kupisz w sklepach tureckich i przez internet. Łagodniejszy zamiennik zrobisz w domu: wymieszaj 60 g mąki pszennej ze 100 g gęstego jogurtu i 1 łyżką tureckiej pasty paprykowej, przykryj i zostaw na noc w temperaturze pokojowej. Taką pastę dodaj do zupy zamiast namoczonego proszku.",
+  "make_ahead": "Ugotowana zupa wytrzyma w lodówce 3 dni, przy odgrzewaniu rozrzedź ją wodą. Sucha tarhana w szczelnym słoiku postoi wiele miesięcy.",
+  "pairing": "Cząstki cytryny i ciepły płaski chlebek, a potem czarna herbata.",
+  "inspired_by": "zimowa spiżarnia w tureckim domu"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [100, "g", "tarhana powder", "from a Turkish shop", "tarhana w proszku", "ze sklepu tureckiego"],
+   [300, "ml", "warm water", "", "ciepła woda", ""],
+   [20, "g", "unsalted butter", "", "masło", ""],
+   [2, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [1, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [1000, "ml", "vegetable stock", "cold or lukewarm", "bulion warzywny", "zimny albo letni"],
+   [0.5, "tsp", "fine sea salt", "only if needed", "drobna sól morska", "tylko jeśli trzeba"]
+  ]},
+  {"en": "Croutons and mint butter", "pl": "Grzanki i masło miętowe", "items": [
+   [100, "g", "stale bread", "white, in 1 cm cubes", "czerstwe pieczywo", "pszenne, w kostce 1 cm"],
+   [1, "tbsp", "olive oil", "for frying", "oliwa z oliwek", "do smażenia"],
+   [20, "g", "unsalted butter", "", "masło", ""],
+   [1, "tsp", "dried mint", "", "suszona mięta", ""],
+   [1, "tsp", "Aleppo pepper", "or mild chilli flakes", "papryka Aleppo (pul biber)", "lub łagodne płatki chili"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the tarhana", "Stir the tarhana powder into the warm water and leave for 30 minutes. It will swell and soften; whisk until no lumps are left."],
+   "pl": ["Namocz tarhanę", "Wsyp tarhanę do ciepłej wody, zamieszaj i odstaw na 30 minut. Proszek napęcznieje i zmięknie. Rozbij trzepaczką wszystkie grudki."]},
+  {"timer": 5,
+   "en": ["Fry the croutons", "Heat the olive oil in a frying pan over a medium heat and toss the bread cubes in it for about 5 minutes, until golden on all sides. Tip them out on to a plate."],
+   "pl": ["Usmaż grzanki", "Rozgrzej oliwę na patelni i smaż kostki chleba na średnim ogniu około 5 minut, często mieszając, aż zrumienią się ze wszystkich stron. Przełóż je na talerz."]},
+  {"timer": 2,
+   "en": ["Fry the tomato purée", "Melt 20 g of butter in a saucepan over a medium heat. Stir in the garlic, then after a few seconds the tomato purée, and fry for 2 minutes, until the butter turns red."],
+   "pl": ["Przesmaż koncentrat", "W garnku roztop 20 g masła na średnim ogniu. Wrzuć czosnek, po kilku sekundach dodaj koncentrat i smaż 2 minuty, mieszając, aż masło zrobi się czerwone."]},
+  {"timer": 8,
+   "en": ["Bring it slowly to the boil", "Take the pan off the heat, whisk in the soaked tarhana and gradually pour in the stock. Return it to a medium heat and stir without stopping until it boils, about 8 minutes. If you walk away, it will catch or go lumpy."],
+   "pl": ["Powoli zagotuj", "Zdejmij garnek z ognia, wmieszaj trzepaczką namoczoną tarhanę i stopniowo wlej bulion. Postaw z powrotem na średnim ogniu i mieszaj bez przerwy, aż zupa się zagotuje, czyli około 8 minut. Nie odchodź od garnka: tarhana łatwo się przypala i zbija w grudki."]},
+  {"timer": 12,
+   "en": ["Simmer until smooth", "Turn the heat down and simmer for 12 minutes, stirring often. The soup should coat the spoon like single cream; add a little water if it is thicker. Taste before salting, as tarhana and stock are often salty already."],
+   "pl": ["Gotuj, aż będzie gładka", "Zmniejsz ogień i gotuj 12 minut, często mieszając. Zupa powinna lekko oblepiać łyżkę, jak płynna śmietanka. Jeśli jest gęstsza, dolej trochę wody. Spróbuj, zanim posolisz, bo i tarhana, i bulion bywają słone."]},
+  {"timer": null,
+   "en": ["Finish with mint butter", "Melt the other 20 g of butter in a small pan. When it foams, take it off the heat and stir in the mint and Aleppo pepper. Pour the soup into bowls, trickle over the butter and scatter with croutons."],
+   "pl": ["Dodaj masło miętowe", "Drugie 20 g masła roztop na małej patelni. Gdy się spieni, zdejmij z ognia i wsyp miętę oraz paprykę Aleppo. Rozlej zupę do misek, polej pachnącym masłem i posyp grzankami."]}
+ ]
+}

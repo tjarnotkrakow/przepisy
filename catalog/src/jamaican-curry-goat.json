@@ -1,0 +1,81 @@
+{
+ "slug": "jamaican-curry-goat",
+ "category": "Main",
+ "country": "Jamaica",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 175, "rest": 480},
+ "serves": 6,
+ "kcal_est": 670,
+ "en": {
+  "title": "Jamaican Curry Goat",
+  "subtitle": "Goat on the bone braised with curry powder, allspice, thyme and potatoes, with rice",
+  "cuisine": "Jamaican",
+  "tags": ["goat", "curry", "slow-cooked", "party"],
+  "intro": "No big Jamaican party goes without a pot of curry goat, whether it is a wedding or a wake. Curry reached the island with Indian indentured workers in the 19th century and took on local thyme, allspice and Scotch bonnet. The sauce is yellow, thin enough to soak into the rice, and thickened only by potatoes that fall apart in it.",
+  "chef_tip": "Jamaican curry powder is heavy on turmeric and has little or no chilli in it. If you cannot find it, take an ordinary mild curry powder and add 1 tsp of turmeric. Farm shops and halal butchers sell goat; lamb shoulder is the best substitute. Keep the bones: they give the sauce its body.",
+  "make_ahead": "It tastes better the next day. It keeps for 3 days in the fridge and 3 months in the freezer, though the potatoes turn a little grainy after freezing.",
+  "pairing": "Fried plantain and a sharp cabbage salad on the side, with a cold lager or ginger beer.",
+  "inspired_by": "Jamaican weddings and Sunday cooking"
+ },
+ "pl": {
+  "title": "Jamajskie curry z kozy",
+  "subtitle": "Kozina z kością duszona z curry, zielem angielskim, tymiankiem i ziemniakami, z ryżem",
+  "cuisine": "jamajska",
+  "tags": ["koźlina", "curry", "długo gotowane", "na imprezę"],
+  "intro": "Czy to wesele, czy stypa, na Jamajce musi stanąć na stole wielki gar curry z kozy. Przyprawę przywieźli na wyspę w XIX wieku robotnicy kontraktowi z Indii, a miejscowi dorzucili tymianek, ziele angielskie i papryczkę scotch bonnet. Sos jest żółty i dość rzadki, żeby ryż miał co wchłaniać, a zagęszczają go tylko rozgotowane ziemniaki.",
+  "chef_tip": "W jamajskiej mieszance curry jest dużo kurkumy, a chili mało albo wcale. Zamiast niego weź zwykłe łagodne curry i dodaj 1 łyżeczkę kurkumy. Koziny szukaj u rolników i w sklepach halal, a jeśli się nie uda, kup łopatkę jagnięcą. Kości zostaw, bo od nich sos jest treściwy.",
+  "make_ahead": "Następnego dnia smakuje lepiej. W lodówce wytrzyma 3 dni, w zamrażarce 3 miesiące, tylko ziemniaki będą po rozmrożeniu trochę mączyste.",
+  "pairing": "Smażone plantany i kwaśna surówka z kapusty, do picia zimny lager albo piwo imbirowe.",
+  "inspired_by": "jamajskie wesela i niedzielne obiady"
+ },
+ "ingredients": [
+  {"en": "For the marinade", "pl": "Marynata", "items": [
+   [1800, "g", "goat meat", "shoulder or leg on the bone, cut into 4 cm pieces; or lamb shoulder", "kozina", "łopatka lub udziec z kością, w kawałkach po 4 cm; albo łopatka jagnięca"],
+   [3, "tbsp", "curry powder", "Jamaican, or a mild one", "curry w proszku", "jamajskie albo zwykłe łagodne"],
+   [1, "tsp", "ground allspice", "", "ziele angielskie mielone", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [2.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "", "onions", "about 150 g each, chopped", "cebule", "po ok. 150 g, posiekane"],
+   [4, "", "spring onions", "sliced", "dymki", "pokrojone"],
+   [6, "", "garlic cloves", "crushed", "ząbków czosnku", "zmiażdżonych"],
+   [20, "g", "fresh ginger", "grated", "świeży imbir", "starty"],
+   [6, "", "thyme sprigs", "", "gałązek tymianku", ""]
+  ]},
+  {"en": "For the braise", "pl": "Duszenie", "items": [
+   [3, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [2, "tbsp", "curry powder", "", "curry w proszku", ""],
+   [1000, "ml", "water", "hot", "woda", "gorąca"],
+   [1, "", "Scotch bonnet chilli", "or habanero, left whole", "papryczka scotch bonnet", "albo habanero, w całości"],
+   [400, "g", "potatoes", "peeled, cut into 3 cm chunks", "ziemniaki", "obrane, w kawałkach po 3 cm"]
+  ]},
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [450, "g", "long-grain rice", "rinsed", "ryż długoziarnisty", "przepłukany"],
+   [800, "ml", "water", "", "woda", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 480,
+   "en": ["Season the meat", "Put the meat in a large bowl with 3 tablespoons of curry powder, the allspice, pepper, 2.5 tsp of salt, the onions, spring onions, garlic, ginger and thyme. Rub everything in with gloved hands, cover and chill for 8 hours or overnight."],
+   "pl": ["Natrzyj mięso przyprawami", "Włóż mięso do dużej miski z 3 łyżkami curry, zielem angielskim, pieprzem, 2,5 łyżeczki soli, cebulą, dymką, czosnkiem, imbirem i tymiankiem. Wetrzyj wszystko w rękawiczkach, bo curry barwi dłonie. Przykryj i wstaw do lodówki na 8 godzin albo na noc."]},
+  {"timer": 2,
+   "en": ["Toast the curry powder", "Shake the onions and herbs off the meat and keep them. Heat the oil in a large heavy pot over medium heat, stir in the remaining 2 tablespoons of curry powder and cook for 1–2 minutes, until it darkens a shade and smells nutty. Do not let it go brown."],
+   "pl": ["Podpraż curry", "Strząśnij z mięsa cebulę i zioła, ale ich nie wyrzucaj. W dużym garnku z grubym dnem rozgrzej olej na średnim ogniu, wsyp pozostałe 2 łyżki curry i smaż 1–2 minuty, aż lekko ściemnieje i zacznie mocno pachnieć. Nie może zbrązowieć, bo będzie gorzkie."]},
+  {"timer": 15,
+   "en": ["Brown the goat", "Add the meat in two batches and brown it in the curry oil, about 7 minutes per batch, turning often. Return all of it to the pot with the onions and herbs from the marinade and cook for a minute more."],
+   "pl": ["Obsmaż mięso", "Mięso obsmażaj w oleju z curry w dwóch partiach, po około 7 minut, często obracając. Potem włóż całość z powrotem do garnka, dorzuć cebulę i zioła z marynaty i smaż jeszcze minutę."]},
+  {"timer": 120,
+   "en": ["Braise slowly", "Pour in the hot water, scrape the bottom of the pot and add the whole Scotch bonnet. Cover and simmer over low heat for 2 hours, stirring now and then without bursting the chilli. Lamb needs only about 90 minutes. Add a splash of water if the meat is no longer half covered."],
+   "pl": ["Duś na małym ogniu", "Wlej gorącą wodę, zeskrob to, co przywarło do dna, i włóż całą papryczkę. Duś pod przykryciem na małym ogniu 2 godziny. Mieszaj od czasu do czasu, ale tak, żeby papryczka nie pękła. Jagnięcinie wystarczy około 90 minut. Dolej trochę wody, gdy mięso nie będzie zanurzone przynajmniej do połowy."]},
+  {"timer": 30,
+   "en": ["Add the potatoes", "Stir in the potatoes and cook with the lid off for 30 minutes. The meat should come off the bone when pressed with a spoon, and some of the potatoes should break up and thicken the sauce."],
+   "pl": ["Dodaj ziemniaki", "Dorzuć ziemniaki i gotuj bez przykrycia 30 minut. Mięso ma odchodzić od kości pod naciskiem łyżki, a część ziemniaków powinna się rozpaść i zagęścić sos."]},
+  {"timer": 25,
+   "en": ["Cook the rice", "While the potatoes cook, bring the rice, 800 ml of water and 1 tsp of salt to the boil in another pan. Cover, cook over the lowest heat for 15 minutes, then leave off the heat for 10 minutes with the lid on and fluff with a fork."],
+   "pl": ["Ugotuj ryż", "Kiedy dochodzą ziemniaki, zagotuj w drugim garnku ryż z 800 ml wody i 1 łyżeczką soli. Przykryj, gotuj 15 minut na najmniejszym ogniu, potem zdejmij z kuchenki i zostaw pod pokrywką na 10 minut. Rozluźnij widelcem."]},
+  {"timer": null,
+   "en": ["Serve", "Fish out the Scotch bonnet and the bare thyme stalks and taste for salt. Spoon the curry over the rice with plenty of sauce, and warn everybody about the small bones."],
+   "pl": ["Podaj", "Wyłów papryczkę i gołe gałązki tymianku, sprawdź, czy sos jest dość słony. Nakładaj curry na ryż, nie żałując sosu, i uprzedź gości o drobnych kościach."]}
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "klimbisupp",
+ "category": "Soup",
+ "country": "Estonia",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 85, "rest": 0},
+ "serves": 6,
+ "kcal_est": 430,
+ "en": {
+  "title": "Klimbisupp",
+  "subtitle": "Chicken soup with root vegetables and soft flour dumplings dropped from a spoon",
+  "cuisine": "Estonian",
+  "tags": ["clear soup", "chicken", "family dinner"],
+  "intro": "Klimbid are the laziest dumplings there are: a thick batter of flour, egg and milk, scooped with a wet teaspoon straight into the pot. In five minutes they swell up, soft and buttery, and make a chicken soup filling enough for a whole meal. Some Estonian families also drop them into hot sweetened milk, but the version with broth, carrots and leek is the one for dinner.",
+  "chef_tip": "The batter should fall off the spoon in a lump, not run. Cook one dumpling first: if it breaks up, add a spoonful of flour, and if it is hard, a splash of milk. For a perfectly clear soup, boil the dumplings in salted water in a separate pan.",
+  "make_ahead": "The broth with the chicken keeps for 3 days in the fridge. Make the dumplings on the day, because they swell and turn heavy when they stand in the soup overnight.",
+  "pairing": "A slice of buttered rye bread and a glass of cold milk or light beer.",
+  "inspired_by": "Estonian grandmothers' cooking"
+ },
+ "pl": {
+  "title": "Klimbisupp",
+  "subtitle": "Estońska zupa z kurczaka z warzywami i maślanymi kluskami kładzionymi",
+  "cuisine": "estońska",
+  "tags": ["zupa czysta", "kurczak", "rodzinny obiad"],
+  "intro": "Klimbid robi się tak jak nasze kluski kładzione: gęste ciasto z mąki, jajka i mleka nabiera się mokrą łyżeczką i wrzuca prosto do garnka. Po pięciu minutach są pulchne i maślane, a zwykła zupa na kurczaku wystarcza za cały obiad. W niektórych estońskich domach gotuje się je też na słodkim mleku.",
+  "chef_tip": "Ciasto ma spadać z łyżki jednym kawałkiem, a nie spływać. Najpierw ugotuj jedną kluskę na próbę. Gdy się rozpada, dosyp łyżkę mąki; gdy jest twarda, dolej trochę mleka. Jeśli zależy ci na klarownej zupie, ugotuj kluski osobno w osolonej wodzie.",
+  "make_ahead": "Wywar z mięsem wytrzyma w lodówce 3 dni. Kluski zrób w dniu podania, bo przez noc napęcznieją w zupie i zrobią się ciężkie.",
+  "pairing": "Kromka żytniego chleba z masłem i szklanka zimnego mleka albo jasne piwo.",
+  "inspired_by": "kuchnia estońskich babć"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1000, "g", "chicken legs", "3 large", "ćwiartki z kurczaka", "3 duże"],
+   [2300, "ml", "cold water", "", "zimna woda", ""],
+   [1, "", "onion", "about 120 g, halved", "cebula", "około 120 g, przekrojona na pół"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [6, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "", "carrots", "about 250 g in total, sliced", "marchewki", "razem około 250 g, w plasterkach"],
+   [400, "g", "potatoes", "peeled, in 2 cm dice", "ziemniaki", "obrane, w kostce 2 cm"],
+   [1, "", "leek", "white and pale green part, about 150 g, sliced", "por", "biała i jasnozielona część, około 150 g, w krążkach"],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]},
+  {"en": "For the dumplings", "pl": "Kluski", "items": [
+   [150, "g", "plain flour", "", "mąka pszenna", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "", "egg", "", "jajko", ""],
+   [100, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [25, "g", "unsalted butter", "melted and cooled", "masło", "roztopione i ostudzone"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 50,
+   "en": ["Make the broth", "Put the chicken in a large pot with the cold water and bring slowly to a simmer. Skim off the foam, then add the onion, bay leaves, peppercorns and 2 teaspoons of salt. Cook over a low heat, half covered, for 45–50 minutes, until the meat comes away from the bone easily."],
+   "pl": ["Ugotuj wywar", "Włóż ćwiartki do dużego garnka, zalej zimną wodą i powoli doprowadź do wrzenia. Zbierz szumowiny, dodaj cebulę, liście laurowe, ziarna pieprzu i 2 łyżeczki soli. Gotuj na małym ogniu pod uchyloną pokrywką 45–50 minut, aż mięso zacznie łatwo odchodzić od kości."]},
+  {"timer": null,
+   "en": ["Strip the chicken", "Lift out the chicken and strain the broth into a clean pot. When the meat is cool enough to handle, throw away the skin and bones and tear the meat into pieces that fit on a spoon."],
+   "pl": ["Oddziel mięso od kości", "Wyjmij ćwiartki, a wywar przecedź do czystego garnka. Gdy kurczak trochę przestygnie, zdejmij skórę, wyjmij kości i podziel mięso na kawałki, które zmieszczą się na łyżce."]},
+  {"timer": 12,
+   "en": ["Cook the vegetables", "Bring the broth back to a simmer, add the carrots and potatoes and cook for 7 minutes. Add the leek and cook for another 5 minutes, until everything is just tender."],
+   "pl": ["Dodaj warzywa", "Zagotuj wywar, wrzuć marchewkę i ziemniaki i gotuj 7 minut. Dodaj por i gotuj jeszcze 5 minut, aż warzywa będą prawie miękkie."]},
+  {"timer": null,
+   "en": ["Beat the batter", "Meanwhile mix the flour with ½ teaspoon of salt in a bowl. Beat in the egg, milk and melted butter with a wooden spoon until the batter is smooth, thick and sticky. Let it stand until the vegetables are done."],
+   "pl": ["Zrób ciasto na kluski", "W tym czasie wymieszaj w misce mąkę z ½ łyżeczki soli. Dodaj jajko, mleko i masło, wyrób drewnianą łyżką na gładkie, gęste, lepkie ciasto. Niech postoi, aż zmiękną warzywa."]},
+  {"timer": 6,
+   "en": ["Drop in the dumplings", "Turn the heat down so that the soup barely simmers. Dip a teaspoon in the hot broth, scoop up a slightly heaped spoonful of batter and slide it into the soup; dip the spoon again before each one. You should get about 30. Cover and cook for 5–6 minutes, until they float and are no longer doughy inside."],
+   "pl": ["Wrzuć kluski", "Zmniejsz ogień, zupa ma tylko lekko pyrkać. Zanurz łyżeczkę w gorącym wywarze, nabierz lekko czubatą łyżeczkę ciasta i zsuń je do garnka. Przed każdą kluską znowu zmocz łyżeczkę. Powinno wyjść około 30 sztuk. Przykryj i gotuj 5–6 minut, aż wypłyną i w środku nie będą już surowe."]},
+  {"timer": 2,
+   "en": ["Finish the soup", "Return the chicken to the pot and heat through for 2 minutes. Taste for salt, stir in the parsley and ladle into deep bowls, with about 5 dumplings in each."],
+   "pl": ["Dodaj mięso i podaj", "Włóż mięso z powrotem do garnka i podgrzewaj 2 minuty. Spróbuj, czy zupa jest dość słona, i wsyp natkę. Rozlej do głębokich talerzy, po około 5 klusek na porcję."]}
+ ]
+}

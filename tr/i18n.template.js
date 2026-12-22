@@ -2,6 +2,9 @@
 // Generated from tr/ui-en.json + tr/ui-pl.json by tr/build-i18n.py – edit those, not the dictionaries below.
 const DICT = __DICT__;
 
+/** Continent -> country keys (tr/countries.json); labels are 'continent.<id>' and 'country.<Name>'. */
+export const CONTINENTS = __CONTINENTS__;
+
 const KEY = 'mm.lang';
 let lang = (() => {
   try {

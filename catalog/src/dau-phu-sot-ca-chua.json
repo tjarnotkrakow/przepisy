@@ -1,0 +1,72 @@
+{
+ "slug": "dau-phu-sot-ca-chua",
+ "category": "Main",
+ "country": "Vietnam",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 35, "rest": 15},
+ "serves": 4,
+ "kcal_est": 590,
+ "en": {
+  "title": "Đậu Phụ Sốt Cà Chua",
+  "subtitle": "Fried tofu in fresh tomato sauce with spring onions and rice",
+  "cuisine": "Vietnamese",
+  "tags": ["tofu", "vegan", "weeknight", "budget"],
+  "intro": "Ordinary family cooking in Vietnam: fried tofu simmered for a moment in a thick sauce of fresh tomatoes. The crust soaks up the sauce while the middle stays soft. It takes a few cheap ingredients, one frying pan and a pan of rice.",
+  "chef_tip": "Dry tofu fries better and spits less, so do not hurry the pressing. Choose plain firm tofu; the silken kind falls apart in the pan.",
+  "make_ahead": "The sauce can be made a day ahead and reheated. Fry the tofu just before serving, as it goes soft in the fridge.",
+  "pairing": "Cold lager or green tea.",
+  "inspired_by": "Vietnamese home cooking"
+ },
+ "pl": {
+  "title": "Tofu w sosie pomidorowym",
+  "subtitle": "Smażone tofu po wietnamsku, ze świeżymi pomidorami, dymką i ryżem",
+  "cuisine": "wietnamska",
+  "tags": ["tofu", "wegańskie", "na co dzień", "tanie"],
+  "intro": "Zwykły wietnamski obiad: usmażone na złoto tofu chwilę dusi się w gęstym sosie ze świeżych pomidorów. Skórka nasiąka sosem, a środek zostaje miękki. Wystarczy kilka tanich składników, jedna patelnia i garnek ryżu.",
+  "chef_tip": "Suche tofu lepiej się rumieni i mniej pryska, więc nie skracaj odciskania. Kup naturalne twarde tofu, zwykle sprzedawane w kostkach po 180–200 g. Jedwabiste rozpadnie się na patelni.",
+  "make_ahead": "Sos możesz ugotować dzień wcześniej i podgrzać. Tofu usmaż tuż przed podaniem, bo w lodówce zmięknie.",
+  "pairing": "Zimny lager albo zielona herbata.",
+  "inspired_by": "wietnamska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the tofu and rice", "pl": "Tofu i ryż", "items": [
+   [400, "g", "firm tofu", "", "twarde tofu", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "tbsp", "vegetable oil", "for frying", "olej rzepakowy", "do smażenia"],
+   [300, "g", "jasmine rice", "", "ryż jaśminowy", ""],
+   [450, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [500, "g", "ripe tomatoes", "about 4, chopped", "dojrzałe pomidory", "ok. 4 sztuki, pokrojone w kostkę"],
+   [4, "", "spring onions", "white and green parts sliced separately", "dymki", "białe i zielone części pokrojone osobno"],
+   [2, "", "shallots", "finely chopped", "szalotki", "drobno posiekane"],
+   [1, "tbsp", "vegetable oil", "", "olej rzepakowy", ""],
+   [2, "tbsp", "tomato paste", "", "koncentrat pomidorowy", ""],
+   [150, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [1, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [1, "tsp", "sugar", "", "cukier", ""],
+   [null, "", "ground black pepper", "to taste", "mielony czarny pieprz", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Press the tofu", "Wrap the tofu in kitchen paper, put a heavy pan on top and leave for 15 minutes. Cut it into 3 cm cubes, pat dry and sprinkle with the salt."],
+   "pl": ["Odciśnij tofu", "Zawiń tofu w ręcznik papierowy, przyciśnij ciężkim garnkiem i zostaw na 15 minut. Pokrój w kostkę 3 cm, osusz i posól."]},
+  {"timer": 15,
+   "en": ["Cook the rice", "Rinse the rice until the water runs clear. Put it in a pan with 450 ml of water, bring to the boil, cover and cook over the lowest heat for 12–15 minutes, until the water has been absorbed. Take it off the heat and leave covered until the tofu is ready."],
+   "pl": ["Ugotuj ryż", "Płucz ryż, aż woda będzie czysta. Zalej go 450 ml wody, zagotuj, przykryj i gotuj na najmniejszym ogniu 12–15 minut, aż wchłonie całą wodę. Zdejmij z ognia i trzymaj pod przykryciem, aż tofu będzie gotowe."]},
+  {"timer": 10,
+   "en": ["Fry the tofu", "Heat 3 tablespoons of vegetable oil in a large frying pan over a medium-high heat. Fry the tofu in a single layer for 8–10 minutes, turning the pieces so that they brown on most sides. Leave each side alone until it comes away from the pan. Lift out on to kitchen paper."],
+   "pl": ["Usmaż tofu", "Rozgrzej 3 łyżki oleju na dużej patelni, na średnio dużym ogniu. Smaż tofu w jednej warstwie 8–10 minut, obracając kawałki, aż zezłocą się niemal z każdej strony. Nie ruszaj ich, dopóki same nie odejdą od patelni. Odsącz na ręczniku papierowym."]},
+  {"timer": 3,
+   "en": ["Fry the shallots", "Add 1 tablespoon of oil to the pan and fry the shallots and the white parts of the spring onions for 2 minutes over a medium heat. Stir in the tomato paste and fry for another minute."],
+   "pl": ["Podsmaż szalotki i dymkę", "Wlej na patelnię 1 łyżkę oleju i podsmażaj szalotki z białą częścią dymki 2 minuty na średnim ogniu. Dodaj koncentrat i smaż, mieszając, jeszcze minutę."]},
+  {"timer": 10,
+   "en": ["Cook down the tomatoes", "Add the tomatoes and cook for 8–10 minutes, stirring now and then, until they collapse into a thick sauce. Pour in the stock and soy sauce, add the sugar and some pepper, and simmer for 3 minutes more."],
+   "pl": ["Uduś pomidory", "Dodaj pomidory i duś 8–10 minut, od czasu do czasu mieszając, aż się rozpadną i zrobi się z nich gęsty sos. Wlej bulion i sos sojowy, dodaj cukier i pieprz. Gotuj jeszcze 3 minuty."]},
+  {"timer": 2,
+   "en": ["Add the tofu and serve", "Return the tofu to the pan, turn it gently in the sauce and simmer for 2 minutes. Scatter over the green parts of the spring onions and serve with the rice."],
+   "pl": ["Dodaj tofu i podaj", "Włóż tofu do sosu, delikatnie wymieszaj i duś 2 minuty. Posyp zieloną częścią dymki i podaj z ryżem."]}
+ ]
+}

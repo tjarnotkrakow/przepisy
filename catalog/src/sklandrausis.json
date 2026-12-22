@@ -1,0 +1,80 @@
+{
+ "slug": "sklandrausis",
+ "category": "Starter",
+ "country": "Latvia",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 50, "rest": 30},
+ "serves": 6,
+ "kcal_est": 370,
+ "en": {
+  "title": "Sklandrausis",
+  "subtitle": "Small open rye tarts from Courland with a layer of potato and a layer of sweet carrot",
+  "cuisine": "Latvian",
+  "tags": ["pie", "vegetables", "potatoes", "make ahead"],
+  "intro": "A crust of rye flour without any yeast, mashed potato underneath, carrot on top: this is how they bake in Courland, in western Latvia, and the name is protected in the EU as a traditional speciality. The carrot is lightly sweetened and scented with caraway, which puts the tart somewhere between a snack and a cake. It is eaten cold, with a glass of milk.",
+  "chef_tip": "Rye dough has no stretch and cracks if it is dry. Use warm water, roll it between two sheets of baking paper and patch any tears with a damp finger. The crust should be hard to the touch when it leaves the oven; it softens as it cools.",
+  "make_ahead": "They taste better the next day, when the filling has softened the base. Keep in the fridge for up to 3 days and take them out half an hour before serving.",
+  "pairing": "Cold milk, kefir or unsweetened black tea.",
+  "inspired_by": "Farmhouse baking in Courland"
+ },
+ "pl": {
+  "title": "Sklandrausis",
+  "subtitle": "Żytnie tartaletki z Kurlandii z ziemniakami i słodkawą marchewką",
+  "cuisine": "łotewska",
+  "tags": ["tarta i pieróg", "warzywa", "ziemniaki", "do zrobienia wcześniej"],
+  "intro": "Żytnia skorupka bez drożdży, w środku tłuczone ziemniaki, na nich marchewka z odrobiną cukru i kminkiem. Tak piecze się w Kurlandii, na zachodzie Łotwy, a nazwa jest chroniona w Unii jako gwarantowana tradycyjna specjalność. To trochę przekąska, a trochę ciastko. Je się je na zimno i popija mlekiem.",
+  "chef_tip": "Ciasto żytnie jest nieelastyczne, a przesuszone pęka. Zagniataj je na ciepłej wodzie, wałkuj między dwoma arkuszami papieru do pieczenia, a pęknięcia zalep mokrym palcem. Po wyjęciu z piekarnika brzegi są twarde, ale zmiękną, gdy tartaletki ostygną.",
+  "make_ahead": "Najlepsze są na drugi dzień, kiedy spód trochę zmięknie od nadzienia. W lodówce wytrzymają 3 dni; wyjmij je pół godziny przed jedzeniem.",
+  "pairing": "Zimne mleko, kefir albo gorzka czarna herbata.",
+  "inspired_by": "wiejskie wypieki Kurlandii"
+ },
+ "ingredients": [
+  {"en": "For the rye dough", "pl": "Ciasto żytnie", "items": [
+   [260, "g", "rye flour", "wholemeal, 10 g of it for rolling", "mąka żytnia", "razowa typ 2000, z tego 10 g do podsypywania"],
+   [50, "g", "unsalted butter", "melted", "masło", "roztopione"],
+   [120, "ml", "warm water", "", "ciepła woda", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the potato layer", "pl": "Warstwa ziemniaczana", "items": [
+   [350, "g", "floury potatoes", "weighed unpeeled", "ziemniaki mączyste", "waga przed obraniem"],
+   [1, "", "egg yolk", "", "żółtko", ""],
+   [20, "g", "unsalted butter", "", "masło", ""],
+   [2, "tbsp", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the carrot layer", "pl": "Warstwa marchewkowa", "items": [
+   [5, "", "carrots", "about 500 g in total", "marchewek", "razem około 500 g"],
+   [1, "", "egg", "", "jajko", ""],
+   [2, "tbsp", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [2, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1, "tbsp", "semolina", "", "kasza manna", ""],
+   [1, "tsp", "caraway seeds", "", "kminek", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the top", "pl": "Na wierzch", "items": [
+   [4, "tbsp", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [2, "tsp", "granulated sugar", "", "cukier", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Boil the vegetables", "Peel the potatoes and carrots. Boil them in separate pans, the potatoes in even chunks and the carrots in thick slices, for 20–25 minutes, until a knife slides in easily. Drain both well and let the steam escape for a few minutes."],
+   "pl": ["Ugotuj warzywa", "Obierz ziemniaki i marchewki. Ugotuj je w osobnych garnkach: ziemniaki w równych kawałkach, marchewkę w grubych plastrach, 20–25 minut, aż nóż wejdzie bez oporu. Odcedź i zostaw na kilka minut, żeby odparowały."]},
+  {"timer": 30,
+   "en": ["Make the dough", "Stir 250 g of the rye flour with the salt, add the melted butter and the warm water and work it into a smooth, pliable dough, like modelling clay. Wrap it and leave for 30 minutes, so that the bran takes up the water."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj 250 g mąki żytniej z solą, wlej roztopione masło i ciepłą wodę. Zagnieć gładkie, plastyczne ciasto, w dotyku podobne do plasteliny. Owiń je i odstaw na 30 minut, żeby otręby wchłonęły wodę."]},
+  {"timer": null,
+   "en": ["Mix the fillings", "Mash the potatoes with the yolk, butter, 2 tablespoons of sour cream and the salt. Blend or finely mash the carrots, then beat in the egg, 2 tablespoons of sour cream, 2 tablespoons of sugar, the semolina, caraway and a pinch of salt. Both should hold their shape on a spoon."],
+   "pl": ["Przygotuj nadzienia", "Ziemniaki utłucz z żółtkiem, masłem, 2 łyżkami śmietany i solą. Marchewkę zmiksuj albo drobno rozgnieć, potem wymieszaj z jajkiem, 2 łyżkami śmietany, 2 łyżkami cukru, kaszą manną, kminkiem i szczyptą soli. Obie masy powinny trzymać kształt na łyżce."]},
+  {"timer": null,
+   "en": ["Shape the cases", "Heat the oven to 190°C fan and line two trays with baking paper. Dust the worktop with the rest of the flour, roll the dough 2 mm thick and cut out 12 rounds about 11 cm across, using a saucer; re-roll the scraps. Turn up the edges by 1.5 cm and pinch them into small pleats, to make shallow cups."],
+   "pl": ["Uformuj spody", "Nagrzej piekarnik do 190°C z termoobiegiem i wyłóż dwie blachy papierem. Blat oprósz resztą mąki, rozwałkuj ciasto na grubość 2 mm i wytnij 12 krążków o średnicy około 11 cm, obrysowując nożem spodek; ścinki zagnieć i rozwałkuj jeszcze raz. Podnieś brzegi na 1,5 cm i pozaszczypuj je w fałdki, tak żeby powstały płytkie miseczki."]},
+  {"timer": null,
+   "en": ["Fill them", "Spread a heaped tablespoon of potato in each case, then cover it with about 2 tablespoons of carrot, up to the rim. Stir the remaining 4 tablespoons of sour cream with the 2 teaspoons of sugar and brush it over the carrot."],
+   "pl": ["Nałóż nadzienie", "Do każdej miseczki włóż czubatą łyżkę ziemniaków, wyrównaj i przykryj mniej więcej 2 łyżkami marchewki, po sam brzeg. Pozostałe 4 łyżki śmietany wymieszaj z 2 łyżeczkami cukru i posmaruj wierzch."]},
+  {"timer": 25,
+   "en": ["Bake and cool", "Bake for 22–25 minutes, until the crust is dry and firm and the carrot has set, with a few brown patches. Move to a wire rack and leave to cool completely. Serve 2 tarts per person."],
+   "pl": ["Upiecz i ostudź", "Piecz 22–25 minut, aż brzegi będą suche i twarde, a marchewka się zetnie i miejscami przyrumieni. Przełóż na kratkę i zostaw do całkowitego ostygnięcia. Podaj po 2 sztuki na osobę."]}
+ ]
+}

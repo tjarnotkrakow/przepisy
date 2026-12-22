@@ -1,0 +1,93 @@
+{
+ "slug": "feijoada",
+ "category": "Main",
+ "country": "Brazil",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 45, "cook": 180, "rest": 720},
+ "serves": 8,
+ "kcal_est": 900,
+ "en": {
+  "title": "Feijoada",
+  "subtitle": "Black beans stewed with salted and smoked meats, served with rice, greens, farofa and orange",
+  "cuisine": "Brazilian",
+  "tags": ["beans", "pork", "slow-cooked", "for guests"],
+  "intro": "In Brazil feijoada is a long lunch, often on a Saturday, after which nobody plans anything. The beans cook slowly with salted beef, pork and smoked sausage until the sauce is dark and thick. The sides are part of the dish: white rice, greens fried with garlic, toasted cassava flour and slices of orange, which balance the fat.",
+  "chef_tip": "The ears and tail make the sauce thick, but they are optional: use 300 g more smoked ribs, or a piece of smoked pork knuckle. Do not add salt until the end, because the meats give off plenty.",
+  "make_ahead": "Feijoada is even better the next day and keeps for 3 days in the fridge; it also freezes well. Loosen it with a little water when you reheat it. Fry the greens and farofa fresh.",
+  "pairing": "A caipirinha or a cold lager; without alcohol, water with lime.",
+  "inspired_by": "Brazilian Saturday lunches"
+ },
+ "pl": {
+  "title": "Feijoada",
+  "subtitle": "Czarna fasola duszona z solonym i wędzonym mięsem, z ryżem, jarmużem, farofą i pomarańczą",
+  "cuisine": "brazylijska",
+  "tags": ["strączki", "wieprzowina", "długo gotowane", "dla gości"],
+  "intro": "W Brazylii feijoada to długi obiad, często sobotni, po którym nikt już niczego nie planuje. Fasola gotuje się powoli z soloną wołowiną, wieprzowiną i wędzoną kiełbasą, aż sos zrobi się ciemny i gęsty. Dodatki są równie ważne: biały ryż, jarmuż z czosnkiem, prażona mąka maniokowa i plasterki pomarańczy, które dobrze robią tłustemu mięsu.",
+  "chef_tip": "Uszy i ogon zagęszczają sos, ale można się bez nich obejść: daj wtedy 300 g więcej wędzonych żeberek albo kawałek wędzonej golonki. Sól dodaj dopiero na końcu, bo mięso odda jej sporo do sosu.",
+  "make_ahead": "Następnego dnia feijoada jest jeszcze lepsza. Wytrzyma 3 dni w lodówce i dobrze się mrozi, a przy odgrzewaniu dolej trochę wody. Jarmuż i farofę zrób na świeżo.",
+  "pairing": "Caipirinha albo zimny lager, a bez alkoholu woda z limonką.",
+  "inspired_by": "brazylijskie sobotnie obiady"
+ },
+ "ingredients": [
+  {"en": "For the beans and meat", "pl": "Fasola i mięso", "items": [
+   [500, "g", "black beans", "dried", "czarna fasola", "sucha"],
+   [200, "g", "dried beef", "salted Brazilian carne seca, or salt beef; in large cubes", "suszona wołowina", "solona, brazylijska carne seca, albo surowa peklowana wołowina; w dużej kostce"],
+   [150, "g", "pork ears", "salted or fresh, cleaned, cut into strips", "uszy wieprzowe", "solone lub świeże, oczyszczone, pokrojone w paski"],
+   [150, "g", "pork tail", "salted or fresh, cut into pieces", "ogon wieprzowy", "solony lub świeży, pokrojony na kawałki"],
+   [150, "g", "smoked pork ribs", "cut into single ribs", "wędzone żeberka", "podzielone na pojedyncze kostki"],
+   [200, "g", "smoked sausage", "sliced; linguiça in Brazil", "kiełbasa wędzona", "np. podwawelska, w plasterkach; w Brazylii linguiça"],
+   [200, "g", "smoked bacon", "diced", "wędzony boczek", "pokrojony w kostkę"],
+   [2500, "ml", "water", "", "woda", ""],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [2, "", "onions", "finely chopped", "cebule", "drobno posiekane"],
+   [6, "", "garlic cloves", "finely chopped", "ząbków czosnku", "drobno posiekanych"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "For the farofa", "pl": "Farofa", "items": [
+   [150, "g", "fine cassava flour", "farinha de mandioca, not tapioca starch", "mąka z manioku", "farinha de mandioca, nie skrobia (tapioka)"],
+   [40, "g", "butter", "", "masło", ""],
+   [1, "", "small onion", "finely chopped", "mała cebula", "drobno posiekana"],
+   [2, "tbsp", "fresh parsley", "finely chopped", "natka pietruszki", "drobno posiekana"]
+  ]},
+  {"en": "For the rice and greens", "pl": "Ryż i jarmuż", "items": [
+   [400, "g", "long-grain white rice", "rinsed", "biały ryż długoziarnisty", "przepłukany"],
+   [800, "ml", "water", "for the rice", "woda", "do ryżu"],
+   [400, "g", "collard greens", "or kale; stalks removed, very finely shredded", "jarmuż", "bez łodyg, bardzo cienko pokrojony"],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [2, "", "garlic cloves", "sliced", "ząbki czosnku", "pokrojone w plasterki"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [3, "", "oranges", "peeled and sliced", "pomarańcze", "obrane i pokrojone w plasterki"],
+   [2, "", "limes", "cut into wedges", "limonki", "pokrojone w ćwiartki"],
+   [null, "", "hot pepper sauce", "ideally made with malagueta chillies", "ostry sos paprykowy", "najlepiej z papryczek malagueta"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Soak the beans and meat", "The day before, cover the beans with plenty of cold water. Put the dried beef, ears and tail in a second bowl of cold water. Leave both in the fridge for at least 12 hours and change the water on the meat 2–3 times."],
+   "pl": ["Namocz fasolę i mięso", "Dzień wcześniej zalej fasolę dużą ilością zimnej wody. Suszoną wołowinę, uszy i ogon włóż do drugiej miski z zimną wodą. Zostaw wszystko w lodówce na co najmniej 12 godzin, a mięsu 2–3 razy zmień wodę."]},
+  {"timer": 10,
+   "en": ["Blanch the meat", "Drain the beef, ears and tail, cover with fresh water in a pot, bring to the boil and cook for 10 minutes. Drain and rinse."],
+   "pl": ["Obgotuj mięso", "Odcedź wołowinę, uszy i ogon, zalej w garnku świeżą wodą, zagotuj i gotuj 10 minut. Odcedź i przepłucz."]},
+  {"timer": 90,
+   "en": ["Cook the beans with the meat", "Put the drained beans in a large pot with the blanched meat and bay leaves and pour in 2500 ml of water. Bring to the boil, skim, then simmer half covered for about 90 minutes, until the beans start to soften."],
+   "pl": ["Ugotuj fasolę z mięsem", "Odcedzoną fasolę włóż do dużego garnka razem z obgotowanym mięsem i liśćmi laurowymi, wlej 2500 ml wody. Zagotuj, zbierz pianę i gotuj na małym ogniu pod uchyloną pokrywką około 90 minut, aż fasola zacznie mięknąć."]},
+  {"timer": 15,
+   "en": ["Fry the bacon and onions", "Cook the bacon in a dry frying pan until the fat runs. Add the sausage and brown it, then the 2 chopped onions and fry until soft. Add the 6 chopped garlic cloves and fry for 1 minute. Add 2 ladlefuls of beans from the pot and mash them in the pan."],
+   "pl": ["Podsmaż boczek i cebulę", "Na suchej patelni wytop tłuszcz z boczku. Dorzuć kiełbasę i zrumień, potem dodaj 2 posiekane cebule i smaż, aż się zeszklą. Wrzuć 6 posiekanych ząbków czosnku i smaż jeszcze 1 minutę. Dodaj 2 chochle fasoli z garnka i rozgnieć ją na patelni."]},
+  {"timer": 60,
+   "en": ["Finish the stew", "Tip the contents of the pan into the pot, add the smoked ribs and simmer uncovered for about 60 minutes, stirring now and then. The beans and meat should be soft and the sauce thick. Season with pepper, and with salt only if needed."],
+   "pl": ["Duś, aż sos zgęstnieje", "Przełóż zawartość patelni do garnka, dodaj wędzone żeberka i gotuj bez przykrycia około 60 minut, mieszając od czasu do czasu. Fasola i mięso mają być miękkie, a sos gęsty. Dopraw pieprzem, a solą tylko w razie potrzeby."]},
+  {"timer": 15,
+   "en": ["Cook the rice and greens", "Cook the rice in 800 ml of lightly salted water, covered, over a low heat for about 15 minutes. Meanwhile heat the olive oil in a large pan, fry the sliced garlic briefly, add the greens and toss for 3–4 minutes, until soft but still bright green. Season with salt."],
+   "pl": ["Ugotuj ryż i podsmaż jarmuż", "Ryż ugotuj pod przykryciem w 800 ml lekko osolonej wody, na małym ogniu, około 15 minut. W tym czasie rozgrzej oliwę na dużej patelni, krótko podsmaż czosnek w plasterkach, dodaj jarmuż i smaż 3–4 minuty, aż zmięknie, ale zostanie zielony. Posól."]},
+  {"timer": 8,
+   "en": ["Toast the farofa", "Melt the butter in a frying pan and fry the small onion until golden. Add the cassava flour and stir over a medium heat for 5–6 minutes, until it is lightly browned and crumbly. Season with salt and stir in the parsley."],
+   "pl": ["Upraż farofę", "Na patelni roztop masło i zrumień na nim małą cebulę na złoto. Wsyp mąkę maniokową i praż na średnim ogniu 5–6 minut, cały czas mieszając, aż lekko się zrumieni i będzie sypka. Posól i dodaj natkę."]},
+  {"timer": null,
+   "en": ["Serve", "Take out the bay leaves. Serve the feijoada with the rice, greens and farofa, with orange slices, lime wedges and hot sauce on the side."],
+   "pl": ["Podaj z dodatkami", "Wyjmij liście laurowe. Podawaj feijoadę z ryżem, jarmużem i farofą, a obok postaw plasterki pomarańczy, ćwiartki limonki i ostry sos."]}
+ ]
+}

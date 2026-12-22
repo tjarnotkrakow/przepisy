@@ -1,0 +1,71 @@
+{
+ "slug": "hotteok",
+ "category": "Dessert",
+ "country": "South Korea",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 25, "rest": 70},
+ "serves": 8,
+ "kcal_est": 350,
+ "en": {
+  "title": "Hotteok",
+  "subtitle": "Yeasted pancakes filled with melted brown sugar, cinnamon and nuts",
+  "cuisine": "Korean",
+  "tags": ["street food", "fried", "winter", "nuts"],
+  "intro": "In Korea these pancakes are winter street food, fried to order and handed over in a paper cup, because the filling runs. Inside the thin, chewy dough the brown sugar melts into a cinnamon syrup thick with nuts. A little glutinous rice flour gives the dough its pull, and flattening the pancakes in the pan makes them crisp.",
+  "chef_tip": "Keep the edges of the dough free of sugar when you seal the balls, or they will not stick together and the syrup will leak and burn in the pan.",
+  "make_ahead": "The dough can rise slowly in the fridge overnight. Take it out 30 minutes before shaping. Fried hotteok reheat well in a dry frying pan over low heat.",
+  "pairing": "Roasted barley tea (boricha) or a glass of cold milk.",
+  "inspired_by": "the winter street stalls of Seoul"
+ },
+ "pl": {
+  "title": "Hotteok",
+  "subtitle": "Koreańskie placki drożdżowe nadziewane brązowym cukrem, cynamonem i orzechami",
+  "cuisine": "koreańska",
+  "tags": ["street food", "smażone", "zima", "orzechy"],
+  "intro": "W Korei to zimowy przysmak z ulicy: placki smaży się na oczach klienta i podaje w papierowym kubku, bo nadzienie cieknie po palcach. Pod cienkim, ciągnącym się ciastem brązowy cukier topi się w cynamonowy syrop pełen orzechów. Ciasto jest sprężyste dzięki odrobinie mąki z ryżu kleistego, a chrupiące z wierzchu, bo placki rozpłaszcza się dopiero na patelni.",
+  "chef_tip": "Zlepiając kulki, pilnuj, żeby cukier nie dostał się na brzegi. Inaczej ciasto się nie sklei, a syrop wypłynie i przypali się na patelni.",
+  "make_ahead": "Ciasto może wyrastać powoli przez noc w lodówce. Wyjmij je 30 minut przed formowaniem. Usmażone placki dobrze się odgrzewają na suchej patelni, na małym ogniu.",
+  "pairing": "Herbata z prażonego jęczmienia (boricha) albo szklanka zimnego mleka.",
+  "inspired_by": "zimowe stragany uliczne w Seulu"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [300, "g", "plain flour", "", "mąka pszenna typ 550", ""],
+   [50, "g", "glutinous rice flour", "from an Asian shop", "mąka z ryżu kleistego", "ze sklepu azjatyckiego"],
+   [7, "g", "instant dry yeast", "1 sachet", "drożdże instant", "1 saszetka"],
+   [1, "tbsp", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [0.5, "tsp", "fine sea salt", "", "sól", ""],
+   [230, "ml", "lukewarm water", "", "letnia woda", ""]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [120, "g", "dark brown sugar", "such as muscovado", "ciemny brązowy cukier", "np. muscovado"],
+   [30, "g", "walnuts", "finely chopped", "orzechy włoskie", "drobno posiekane"],
+   [2, "tbsp", "roasted peanuts", "unsalted, finely chopped", "prażone orzeszki ziemne", "niesolone, drobno posiekane"],
+   [1, "tsp", "ground cinnamon", "", "cynamon mielony", ""]
+  ]},
+  {"en": "For frying", "pl": "Do smażenia", "items": [
+   [100, "ml", "neutral oil", "plus a little for your hands", "olej rzepakowy", "i trochę do natłuszczenia rąk"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Knead the dough", "Mix the plain and glutinous rice flour with the yeast, sugar and salt. Pour in the lukewarm water and stir with a spoon, then knead for about 8 minutes, until smooth. The dough should be soft and slightly sticky; do not add more flour."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę pszenną i ryżową z drożdżami, cukrem i solą. Wlej letnią wodę, połącz wszystko łyżką, a potem wyrabiaj około 8 minut, aż ciasto będzie gładkie. Ma być miękkie i trochę się kleić, nie dosypuj mąki."]},
+  {"timer": 60,
+   "en": ["Let it rise", "Cover the bowl and leave in a warm place for about 60 minutes, until the dough has doubled in size."],
+   "pl": ["Odstaw do wyrośnięcia", "Przykryj miskę i odstaw w ciepłe miejsce na około 60 minut, aż ciasto podwoi objętość."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Mix the brown sugar with the cinnamon, walnuts and peanuts, rubbing out any lumps of sugar with your fingers. The nuts thicken the syrup, so chop them finely."],
+   "pl": ["Przygotuj nadzienie", "Wymieszaj brązowy cukier z cynamonem, orzechami włoskimi i orzeszkami ziemnymi. Grudki cukru rozetrzyj palcami. Orzechy posiekaj naprawdę drobno, bo to one zagęszczają syrop."]},
+  {"timer": 10,
+   "en": ["Fill the dough", "Oil your hands, knock back the dough and divide it into 8 pieces of about 75 g. Flatten each on your palm to a circle of about 10 cm, put a heaped tablespoon of filling, about 20 g, in the middle, gather the edges and pinch them firmly together. Leave the balls seam side down for 10 minutes."],
+   "pl": ["Nadziej ciasto", "Natłuść ręce, odgazuj ciasto i podziel je na 8 części po około 75 g. Każdą rozpłaszcz na dłoni na krążek wielkości około 10 cm, na środek nałóż czubatą łyżkę nadzienia, około 20 g, zbierz brzegi do góry i mocno zlep. Odłóż kulki zlepieniem do dołu na 10 minut."]},
+  {"timer": 7,
+   "en": ["Fry and flatten", "Heat 3 tbsp of the oil in a frying pan over medium-low heat. Put in 2–3 balls, seam side down, and fry for 1 minute. Turn them over and press with an oiled spatula into pancakes about 1 cm thick. Fry for 3 minutes, turn again and fry for another 2–3 minutes, until both sides are golden. Repeat, adding oil for each batch."],
+   "pl": ["Smaż i spłaszczaj", "Na patelni rozgrzej 3 łyżki oleju na niezbyt dużym ogniu. Połóż 2–3 kulki zlepieniem do dołu i smaż 1 minutę. Odwróć je i natłuszczoną łopatką rozpłaszcz na placki grubości około 1 cm. Smaż 3 minuty, znowu odwróć i smaż jeszcze 2–3 minuty, aż obie strony będą złote. Przy kolejnych partiach dolewaj oleju."]},
+  {"timer": null,
+   "en": ["Serve", "Drain on kitchen paper and wait 2–3 minutes before the first bite: the melted sugar is far hotter than the dough. Eat while the filling is still runny."],
+   "pl": ["Podaj", "Odsącz placki na papierowym ręczniku i odczekaj 2–3 minuty, zanim spróbujesz. Roztopiony cukier jest dużo gorętszy niż ciasto i łatwo się poparzyć. Jedz, póki nadzienie jest płynne."]}
+ ]
+}

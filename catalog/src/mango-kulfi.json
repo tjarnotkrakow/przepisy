@@ -1,0 +1,65 @@
+{
+ "slug": "mango-kulfi",
+ "category": "Dessert",
+ "country": "India",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 50, "rest": 390},
+ "serves": 6,
+ "kcal_est": 330,
+ "en": {
+  "title": "Mango Kulfi",
+  "subtitle": "Dense Indian ice cream of slowly reduced milk, mango, cardamom and saffron",
+  "cuisine": "Indian",
+  "tags": ["frozen", "fruit", "summer", "make ahead"],
+  "intro": "Kulfi is not churned like ordinary ice cream. Milk is simmered down to half its volume and frozen as it is, which makes it denser, slower to melt and a little like toffee in flavour. Cardamom and saffron are the classic flavourings; mango adds colour and a slight sharpness.",
+  "chef_tip": "Tinned Alphonso or Kesar mango pulp from an Asian shop gives a better flavour than most fresh mangoes sold in Europe. It is often sweetened: if so, use only 60 g of sugar.",
+  "make_ahead": "In the freezer the kulfi keeps for a month, well covered. Take it out 5 minutes before serving.",
+  "pairing": "Cold salted lassi, or unsweetened tea with mint.",
+  "inspired_by": "sweet shops and street stalls of northern India"
+ },
+ "pl": {
+  "title": "Kulfi z mango",
+  "subtitle": "Gęste indyjskie lody z odparowanego mleka, mango, kardamonu i szafranu",
+  "cuisine": "indyjska",
+  "tags": ["mrożone", "owoce", "lato", "do zrobienia wcześniej"],
+  "intro": "W odróżnieniu od zwykłych lodów kulfi się nie kręci. Mleko gotuje się powoli, aż zostanie go połowa, i po prostu zamraża. Dzięki temu lody są gęste, wolno się topią i smakują trochę jak krówki. Klasyczne przyprawy to kardamon i szafran, a mango daje kolor i lekką kwaskowatość.",
+  "chef_tip": "Pulpa z mango Alphonso lub Kesar w puszce, ze sklepu z azjatycką żywnością, ma więcej smaku niż większość świeżych owoców w naszych sklepach. Często jest już słodzona: wtedy dodaj tylko 60 g cukru.",
+  "make_ahead": "Dobrze przykryte kulfi możesz trzymać w zamrażarce miesiąc. Wyjmij je 5 minut przed podaniem.",
+  "pairing": "Zimne słone lassi albo niesłodzona herbata z miętą.",
+  "inspired_by": "cukiernie i uliczne stoiska północnych Indii"
+ },
+ "ingredients": [
+  {"en": "For the kulfi", "pl": "Kulfi", "items": [
+   [1000, "ml", "whole milk", "", "mleko pełne", ""],
+   [1, "pinch", "saffron threads", "", "nitki szafranu", ""],
+   [6, "", "green cardamom pods", "lightly crushed", "strąków zielonego kardamonu", "lekko rozgniecionych"],
+   [120, "g", "caster sugar", "", "drobny cukier", ""],
+   [100, "ml", "double cream", "", "śmietanka 36%", ""],
+   [300, "g", "ripe mango pulp", "tinned, or 2 ripe mangoes, blended", "pulpa z mango", "z puszki albo 2 dojrzałe owoce, zmiksowane"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [40, "g", "shelled pistachios", "unsalted, roughly chopped", "pistacje łuskane", "niesolone, grubo posiekane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Soak the saffron", "Warm 2 tbsp of the milk, add the saffron and set aside until the milk turns yellow."],
+   "pl": ["Namocz szafran", "Podgrzej 2 łyżki mleka, wrzuć szafran i odstaw, aż mleko zrobi się żółte."]},
+  {"timer": 40,
+   "en": ["Reduce the milk", "Pour the rest of the milk into a wide, heavy pan, add the cardamom pods and bring to the boil. Simmer over a medium-low heat for 35–40 minutes, stirring often and scraping the bottom and sides, until about 500 ml is left."],
+   "pl": ["Odparuj mleko", "Resztę mleka wlej do szerokiego garnka z grubym dnem, dodaj kardamon i zagotuj. Gotuj na niezbyt dużym ogniu 35–40 minut, często mieszając i zeskrobując mleko z dna i ścianek, aż zostanie około 500 ml."]},
+  {"timer": 5,
+   "en": ["Add the sugar and cream", "Stir in the sugar, the cream and the saffron milk and simmer for another 5 minutes. Taste: the mixture should be a little too sweet, because freezing dulls the sweetness."],
+   "pl": ["Dodaj cukier i śmietankę", "Dodaj cukier, śmietankę i mleko z szafranem i gotuj jeszcze 5 minut. Spróbuj: masa powinna być trochę za słodka, bo po zamrożeniu słodycz słabnie."]},
+  {"timer": 30,
+   "en": ["Cool and add the mango", "Leave to cool for 30 minutes. Strain through a sieve to remove the cardamom, then whisk in the mango pulp until smooth. The mango goes in last because hot milk may curdle with fruit."],
+   "pl": ["Ostudź i dodaj mango", "Odstaw masę na 30 minut do ostygnięcia. Przelej przez sitko, żeby pozbyć się kardamonu, i wmieszaj trzepaczką pulpę z mango. Mango dodaje się na końcu, bo gorące mleko mogłoby się od owoców zważyć."]},
+  {"timer": 360,
+   "en": ["Freeze", "Pour into 6 moulds of about 150 ml, such as kulfi moulds, small cups or ice-lolly moulds. Cover and freeze for at least 6 hours. In a 1-litre loaf tin the kulfi needs a whole night."],
+   "pl": ["Zamroź", "Rozlej masę do 6 foremek o pojemności około 150 ml; mogą to być foremki do kulfi, małe kubeczki albo foremki do lodów na patyku. Przykryj i mroź co najmniej 6 godzin. W keksówce o pojemności 1 litra kulfi potrzebuje całej nocy."]},
+  {"timer": null,
+   "en": ["Unmould and serve", "Dip each mould in hot water for 10 seconds, run a knife around the edge and turn the kulfi out onto a plate. Sprinkle with the chopped pistachios and serve at once."],
+   "pl": ["Wyjmij z foremek i podaj", "Zanurz foremkę na 10 sekund w gorącej wodzie, przejedź nożem wzdłuż brzegu i wyłóż kulfi na talerzyk. Posyp posiekanymi pistacjami i od razu podaj."]}
+ ]
+}

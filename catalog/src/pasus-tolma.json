@@ -1,0 +1,85 @@
+{
+ "slug": "pasus-tolma",
+ "category": "Starter",
+ "country": "Armenia",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 70, "cook": 155, "rest": 720},
+ "serves": 8,
+ "kcal_est": 380,
+ "en": {
+  "title": "Pasus Tolma",
+  "subtitle": "Cold cabbage rolls filled with beans, chickpeas, lentils, bulgur and herbs",
+  "cuisine": "Armenian",
+  "tags": ["vegan", "rolls", "beans", "make ahead"],
+  "intro": "Pasus tolma is the Lenten version of Armenia's stuffed leaves, made without meat, butter or eggs, and it also stands on many New Year tables. The filling is mostly pulses, bound with a little bulgur and fried onion. Prunes and lemon in the pot make it gently sour, and it is eaten cold, when the rolls are firm enough to slice.",
+  "chef_tip": "Cook the pulses until soft, but not falling apart, because they hardly change inside the rolls. Do not swap in smoked prunes, which take over the whole pot. In Armenia sour dried plums or sheets of plum leather are used, so tkemali is a good stand-in: add 2 tbsp in place of the lemon juice.",
+  "make_ahead": "This dish asks to be made in advance: it is best after a night in the fridge and keeps for 4 days, covered with its juices.",
+  "pairing": "Lavash and a glass of pomegranate juice or dry pomegranate wine.",
+  "inspired_by": "Armenian Lenten and New Year tables"
+ },
+ "pl": {
+  "title": "Pasus tolma",
+  "subtitle": "Gołąbki na zimno z fasolą, ciecierzycą, soczewicą, bulgurem i ziołami",
+  "cuisine": "ormiańska",
+  "tags": ["wegańskie", "zawijane", "strączki", "do zrobienia wcześniej"],
+  "intro": "Postne gołąbki po ormiańsku: bez mięsa, bez masła i, co dla nas dziwne, podawane na zimno. Farsz to głównie strączki, połączone odrobiną bulguru i smażoną cebulą. Do garnka wkłada się suszone śliwki i wlewa sok z cytryny, stąd lekko kwaśny smak. Ormianie jedzą je w Wielkim Poście, ale też na Nowy Rok.",
+  "chef_tip": "Strączki ugotuj do miękkości, ale nie na papkę, bo w gołąbkach już prawie się nie zmienią. Nie używaj śliwek wędzonych, bo zagłuszą całą resztę. W Armenii dodaje się kwaśne suszone śliwki albo płaty suszonego przecieru ze śliwek. Podobny smak da tkemali: 2 łyżki zamiast soku z cytryny.",
+  "make_ahead": "To danie wręcz trzeba zrobić wcześniej. Najlepsze jest po nocy w lodówce, a zalane własnym sosem wytrzyma w niej 4 dni.",
+  "pairing": "Lawasz i szklanka soku z granatów albo wytrawne wino z granatów.",
+  "inspired_by": "ormiański stół postny i noworoczny"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [100, "g", "dried chickpeas", "", "sucha ciecierzyca", ""],
+   [100, "g", "dried red kidney beans", "", "czerwona fasola sucha", ""],
+   [100, "g", "brown lentils", "or green", "brązowa soczewica", "albo zielona"],
+   [100, "g", "coarse bulgur", "", "bulgur gruby", ""],
+   [null, "", "water", "for soaking and boiling", "woda", "do moczenia i gotowania"],
+   [70, "ml", "sunflower oil", "", "olej słonecznikowy", ""],
+   [3, "", "onions", "about 400 g in total, finely chopped", "cebule", "ok. 400 g łącznie, drobno posiekane"],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [0.5, "tsp", "chilli flakes", "", "płatki chili", ""],
+   [1, "tsp", "dried mint", "", "suszona mięta", ""],
+   [25, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [25, "g", "fresh dill", "finely chopped", "koperek", "drobno posiekany"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For rolling and simmering", "pl": "Zawijanie i duszenie", "items": [
+   [1500, "g", "white cabbage", "1 loose, flat head", "biała kapusta", "1 luźna, płaska główka"],
+   [100, "g", "prunes", "pitted, not smoked", "suszone śliwki", "bez pestek, niewędzone"],
+   [500, "ml", "boiling water", "", "wrzątek", ""],
+   [30, "ml", "sunflower oil", "", "olej słonecznikowy", ""],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "", "lemon", "cut into wedges", "cytryna", "pokrojona w cząstki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 75,
+   "en": ["Cook the pulses", "Soak the chickpeas and beans together in plenty of water for 10 hours. Drain, cover with fresh water and boil hard for 10 minutes, which kidney beans need to be safe. Simmer for 45 minutes, add the lentils and cook for 20 minutes more, until everything is just soft. Drain well."],
+   "pl": ["Ugotuj strączki", "Namocz ciecierzycę i fasolę razem, w dużej ilości wody, na 10 godzin. Odcedź, zalej świeżą wodą i gotuj 10 minut na dużym ogniu – bez tego czerwona fasola może zaszkodzić. Zmniejsz ogień i gotuj 45 minut, potem dodaj soczewicę i gotuj jeszcze 20 minut, aż wszystko będzie akurat miękkie. Dobrze odcedź."]},
+  {"timer": 15,
+   "en": ["Soften the cabbage", "Cut the core out of the cabbage and lower the head into a large pan of boiling water. As the outer leaves soften, peel them off with tongs, for about 15 minutes in all. You need 24 leaves; cut very large ones in half. Shave the thick ribs flat and keep the scraps."],
+   "pl": ["Sparz kapustę", "Wytnij głąb i włóż całą główkę do dużego garnka z wrzątkiem. Gdy zewnętrzne liście zmiękną, zdejmuj je kolejno szczypcami, potrwa to w sumie około 15 minut. Potrzebujesz 24 liści, a bardzo duże możesz przekroić na pół. Zetnij na płasko grube nerwy, a niewykorzystane kawałki kapusty zachowaj."]},
+  {"timer": 12,
+   "en": ["Fry the onions", "Heat 70 ml of sunflower oil in a wide pan over a medium heat and cook the onions for 10 minutes, until golden. Stir in the tomato purée, paprika and chilli flakes and fry for 2 minutes."],
+   "pl": ["Usmaż cebulę", "Na szerokiej patelni rozgrzej 70 ml oleju słonecznikowego i smaż cebulę na średnim ogniu 10 minut, aż się zezłoci. Dodaj koncentrat, paprykę i płatki chili, smaż jeszcze 2 minuty."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Combine the pulses, raw bulgur, fried onions with all their oil, mint, parsley, dill, 2 tsp of salt and the black pepper. Crush a few of the beans with a fork as you mix, so that the filling holds together. The bulgur will swell in the pot."],
+   "pl": ["Wymieszaj farsz", "Połącz strączki z surowym bulgurem, cebulą i całym olejem z patelni. Dodaj miętę, natkę, koperek, 2 łyżeczki soli i pieprz. Mieszając, rozgnieć widelcem część fasoli, żeby farsz się trzymał. Bulgur napęcznieje w garnku."]},
+  {"timer": null,
+   "en": ["Roll the leaves", "Put a heaped tablespoon of filling, about 50 g, at the base of each leaf. Fold it over once, tuck in the sides and roll up, but not too tightly, as the bulgur needs room. You should have 24 rolls."],
+   "pl": ["Zawiń gołąbki", "U nasady każdego liścia połóż czubatą łyżkę farszu, około 50 g. Zawiń raz, złóż boki do środka i zwiń do końca. Nie rób tego zbyt ciasno, bo bulgur potrzebuje miejsca. Powinny wyjść 24 sztuki."]},
+  {"timer": 50,
+   "en": ["Simmer under a plate", "Line a wide pan with the cabbage scraps. Pack in the rolls seam side down and tuck the prunes between them. Mix the boiling water with 30 ml of oil, the lemon juice and ½ tsp of salt and pour it over. Press a plate on top, cover and simmer gently for 50 minutes."],
+   "pl": ["Duś pod talerzem", "Dno szerokiego garnka wyłóż resztkami kapusty. Ułóż gołąbki ciasno, łączeniem do dołu, a między nie powtykaj śliwki. Wrzątek wymieszaj z 30 ml oleju, sokiem z cytryny i ½ łyżeczki soli i wlej do garnka. Dociśnij gołąbki talerzem, przykryj i duś na małym ogniu 50 minut."]},
+  {"timer": 120,
+   "en": ["Cool and serve", "Leave the rolls to cool in the pan with the plate on, then chill; allow at least 2 hours in all. Serve three per person with a prune or two, a spoonful of the juices and a wedge of lemon."],
+   "pl": ["Wystudź i podaj", "Zostaw gołąbki pod talerzem, aż przestygną, i wstaw do lodówki. Całe studzenie zajmie co najmniej 2 godziny. Podawaj po trzy na osobę, ze śliwkami, łyżką sosu z garnka i cząstką cytryny."]}
+ ]
+}

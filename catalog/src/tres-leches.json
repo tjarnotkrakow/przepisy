@@ -1,0 +1,75 @@
+{
+ "slug": "tres-leches",
+ "category": "Dessert",
+ "country": "Mexico",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 30, "rest": 240},
+ "serves": 10,
+ "kcal_est": 520,
+ "en": {
+  "title": "Tres Leches Cake",
+  "subtitle": "Sponge soaked in three kinds of milk, with whipped cream and cinnamon",
+  "cuisine": "Mexican",
+  "tags": ["cake", "make ahead", "party", "for guests"],
+  "intro": "A light sponge takes in almost a litre of evaporated milk, condensed milk and cream, and still holds its shape when you cut it. In Mexico it is a classic birthday cake, served straight from the dish and very cold. It needs a few hours in the fridge, so the easiest plan is to make it the day before a party.",
+  "chef_tip": "Pour the milk over in three or four goes, waiting a few minutes each time. Most of it will vanish into the sponge and the rest will form a sauce at the bottom, which is how it should be.",
+  "make_ahead": "Soak the sponge up to 2 days ahead and keep it covered in the fridge. Add the whipped cream and cinnamon on the day you serve it.",
+  "pairing": "Black coffee or unsweetened hibiscus tea, as the cake is sweet enough on its own.",
+  "inspired_by": "Mexican birthday tables"
+ },
+ "pl": {
+  "title": "Tres leches",
+  "subtitle": "Biszkopt nasączony trzema rodzajami mleka, z bitą śmietaną i cynamonem",
+  "cuisine": "meksykańska",
+  "tags": ["ciasto", "do zrobienia wcześniej", "na imprezę", "dla gości"],
+  "intro": "Lekki biszkopt wchłania prawie litr mieszanki z dwóch rodzajów mleka i śmietanki, a mimo to po pokrojeniu trzyma kształt. W Meksyku to klasyczne ciasto urodzinowe, podawane mocno schłodzone, prosto z formy. Musi postać kilka godzin w lodówce, więc wygodnie zrobić je dzień przed przyjęciem.",
+  "chef_tip": "Mleko wlewaj na trzy lub cztery razy i za każdym razem odczekaj kilka minut. Większość wsiąknie, a reszta zostanie na dnie jako sos – tak właśnie ma być.",
+  "make_ahead": "Biszkopt możesz nasączyć nawet 2 dni wcześniej i trzymać pod przykryciem w lodówce. Bitą śmietanę i cynamon dodaj w dniu podania.",
+  "pairing": "Czarna kawa albo niesłodzony napar z hibiskusa, bo samo ciasto jest już wystarczająco słodkie.",
+  "inspired_by": "meksykańskie przyjęcia urodzinowe"
+ },
+ "ingredients": [
+  {"en": "For the sponge", "pl": "Biszkopt", "items": [
+   [5, "", "large eggs", "at room temperature, separated", "dużych jajek", "w temperaturze pokojowej, osobno białka i żółtka"],
+   [150, "g", "caster sugar", "", "drobny cukier", ""],
+   [1, "tsp", "pure vanilla extract", "", "ekstrakt z wanilii", ""],
+   [120, "g", "plain flour", "", "mąka pszenna typ 450", ""],
+   [1, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the milk soak", "pl": "Mleko do nasączenia", "items": [
+   [400, "ml", "evaporated milk", "unsweetened, from a tin or carton", "mleko zagęszczone niesłodzone", "z puszki lub kartonika"],
+   [400, "g", "sweetened condensed milk", "1 tin", "słodzone mleko skondensowane", "1 puszka"],
+   [180, "ml", "double cream", "", "śmietanka 36%", ""]
+  ]},
+  {"en": "For the topping", "pl": "Na wierzch", "items": [
+   [300, "ml", "double cream", "well chilled", "śmietanka 36%", "mocno schłodzona"],
+   [2, "tbsp", "icing sugar", "", "cukier puder", ""],
+   [1, "tsp", "ground cinnamon", "for dusting", "mielony cynamon", "do oprószenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Beat the yolks", "Heat the oven to 160°C fan and line the base of a 23 × 33 cm baking dish or tin with baking parchment; leave the sides ungreased. Beat the egg yolks with 100 g of the sugar and the vanilla for 4–5 minutes, until pale and thick."],
+   "pl": ["Ubij żółtka", "Rozgrzej piekarnik do 160°C z termoobiegiem. Dno formy lub naczynia o wymiarach 23 × 33 cm wyłóż papierem do pieczenia, boków nie smaruj. Żółtka ubijaj ze 100 g cukru i wanilią przez 4–5 minut, aż masa będzie jasna i gęsta."]},
+  {"timer": null,
+   "en": ["Whisk the egg whites", "In a clean bowl, with clean beaters, whisk the egg whites to soft peaks. Add the remaining 50 g sugar a spoonful at a time and keep whisking until the foam is firm and glossy."],
+   "pl": ["Ubij białka", "W czystej misce, czystymi końcówkami miksera ubij białka na miękką pianę. Dosypuj po łyżce pozostałe 50 g cukru i ubijaj dalej, aż piana będzie sztywna i lśniąca."]},
+  {"timer": null,
+   "en": ["Fold the batter", "Stir a third of the egg whites into the yolks to loosen them. Sift over the flour, baking powder and salt, add the rest of the whites and fold together with a large spoon, lifting from the bottom, until you see no more dry flour."],
+   "pl": ["Połącz masy", "Wymieszaj jedną trzecią piany z żółtkami, żeby masa zrobiła się luźniejsza. Przesiej na wierzch mąkę z proszkiem do pieczenia i solą, dodaj resztę piany i mieszaj dużą łyżką, zagarniając masę od dna, tylko do chwili, gdy zniknie sucha mąka."]},
+  {"timer": 30,
+   "en": ["Bake the sponge", "Spread the batter in the dish and level the top. Bake for 25–30 minutes, until golden and springy; a skewer pushed into the centre should come out dry. Leave in the dish for 1 hour, until completely cool."],
+   "pl": ["Upiecz biszkopt", "Przełóż ciasto do formy i wyrównaj wierzch. Piecz 25–30 minut, aż biszkopt będzie złoty i sprężysty, a patyczek wbity w środek wyjdzie suchy. Zostaw w formie na 1 godzinę, do całkowitego wystudzenia."]},
+  {"timer": null,
+   "en": ["Mix the three milks", "Whisk the evaporated milk, condensed milk and 180 ml cream in a jug until smooth. Run a knife around the edge of the cold sponge and prick it all over with a fork, right down to the base."],
+   "pl": ["Wymieszaj mleko ze śmietanką", "W dzbanku wymieszaj mleko zagęszczone, słodzone mleko skondensowane i 180 ml śmietanki. Wystudzony biszkopt obkrój nożem wzdłuż brzegów i gęsto nakłuj widelcem aż do dna."]},
+  {"timer": 180,
+   "en": ["Soak the sponge", "Pour the milk over the sponge slowly, in three or four goes, not forgetting the edges and corners. Cover the dish and chill for at least 3 hours, preferably overnight."],
+   "pl": ["Nasącz biszkopt", "Polewaj biszkopt mlekiem powoli, na trzy lub cztery razy, nie pomijając brzegów i rogów. Przykryj formę i wstaw do lodówki na co najmniej 3 godziny, a najlepiej na całą noc."]},
+  {"timer": null,
+   "en": ["Top and serve", "Whip the remaining 300 ml cream with the icing sugar until it just holds its shape. Spread it over the cake, dust with cinnamon and cut into squares. Serve cold, spooning over some of the milk from the bottom of the dish."],
+   "pl": ["Dodaj śmietanę i podaj", "Pozostałe 300 ml śmietanki ubij z cukrem pudrem, ale nie na sztywno – ma tylko trzymać kształt. Rozsmaruj ją na biszkopcie, wierzch oprósz cynamonem i pokrój ciasto w kwadraty. Podawaj na zimno, polane mlekiem, które zebrało się na dnie formy."]}
+ ]
+}

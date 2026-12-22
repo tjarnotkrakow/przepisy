@@ -1,0 +1,69 @@
+{
+ "slug": "kedgeree",
+ "category": "Main",
+ "country": "United Kingdom",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 40, "rest": 0},
+ "serves": 4,
+ "kcal_est": 580,
+ "en": {
+  "title": "Kedgeree",
+  "subtitle": "Curried basmati rice with smoked haddock, boiled eggs, butter and parsley",
+  "cuisine": "British",
+  "tags": ["rice", "fish", "high protein", "brunch"],
+  "intro": "Kedgeree grew out of Indian khichri, rice cooked with lentils. The British in India dropped the lentils, added smoked fish and eggs, and brought it home as a breakfast dish for country houses. Today it is more often brunch or a quick supper: buttery yellow rice with mild curry, big flakes of haddock and plenty of lemon.",
+  "chef_tip": "Look for undyed smoked haddock. With hot-smoked cod or trout, which is easier to buy in Poland, skip the poaching: cook the rice in 450 ml of fish stock and just warm the flaked fish through at the end.",
+  "make_ahead": "Boil the eggs and poach the fish the day before. Cool leftover kedgeree quickly, keep it in the fridge for 1 day at most and reheat it until steaming.",
+  "pairing": "Strong Assam tea at breakfast, a pale ale in the evening.",
+  "inspired_by": "Anglo-Indian breakfast tables"
+ },
+ "pl": {
+  "title": "Kedgeree",
+  "subtitle": "Ryż basmati z curry, wędzonym łupaczem, jajkami na twardo i natką",
+  "cuisine": "brytyjska",
+  "tags": ["ryż", "ryby", "dużo białka", "na brunch"],
+  "intro": "Zaczęło się od indyjskiego khichri, czyli ryżu gotowanego z soczewicą. Brytyjczycy w Indiach zrezygnowali z soczewicy, dorzucili wędzoną rybę i jajka, a potem przywieźli to danie do domu i jadali na śniadanie. Dziś robi się je raczej na brunch albo szybką kolację. Ryż jest maślany i żółty od curry, ryba zostaje w dużych płatkach, a całość odświeża sporo cytryny.",
+  "chef_tip": "Wędzonego łupacza trudno u nas dostać. Zamiast niego weź dorsza lub pstrąga wędzonego na gorąco, ale nie gotuj go: ryż przygotuj na 450 ml bulionu rybnego, a rybę tylko zagrzej na końcu.",
+  "make_ahead": "Jajka i rybę możesz ugotować dzień wcześniej. Gotowe danie szybko wystudź i trzymaj w lodówce najwyżej 1 dzień, a odgrzewaj porządnie, aż będzie parować.",
+  "pairing": "Rano mocna herbata assam, wieczorem piwo pale ale.",
+  "inspired_by": "śniadania w brytyjskich domach w Indiach"
+ },
+ "ingredients": [
+  {"en": "For the fish and eggs", "pl": "Ryba i jajka", "items": [
+   [500, "g", "smoked haddock", "undyed fillet, skin on", "wędzony łupacz", "niebarwiony filet ze skórą"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [650, "ml", "water", "for the fish, plus more for the eggs", "woda", "do ryby, plus trochę do jajek"],
+   [4, "", "eggs", "medium", "jajka", "średnie"]
+  ]},
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "about 150 g, finely chopped", "cebula", "ok. 150 g, drobno posiekana"],
+   [1, "tbsp", "curry powder", "mild or medium", "curry w proszku", "łagodne lub średnio ostre"],
+   [300, "g", "basmati rice", "", "ryż basmati", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [1, "", "lemon", "half juiced, half in wedges", "cytryna", "z połowy sok, druga połowa w cząstkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Poach the haddock", "Lay the fish in a wide pan with the bay leaves and the 650 ml water. Bring just to a simmer and cook very gently for 8 minutes, until the flesh turns opaque and separates into flakes. Lift out the fish. Strain the liquid and measure 450 ml for the rice."],
+   "pl": ["Ugotuj rybę", "Ułóż łupacza na szerokiej patelni, dodaj liście laurowe i 650 ml wody. Podgrzej, a gdy woda ledwo zacznie pyrkać, gotuj 8 minut na małym ogniu. Mięso ma zbieleć i dzielić się na płatki. Wyjmij rybę, wywar przecedź i odmierz 450 ml do ryżu."]},
+  {"timer": 9,
+   "en": ["Boil the eggs", "Meanwhile lower the eggs into a small pan of boiling water and cook for 9 minutes, so that the yolks are set but still moist in the middle. Cool them in cold water, peel and cut into quarters."],
+   "pl": ["Ugotuj jajka", "W tym samym czasie włóż jajka do wrzątku i gotuj 9 minut. Żółtko będzie ścięte, ale w środku jeszcze wilgotne. Schłodź je w zimnej wodzie, obierz i pokrój na ćwiartki."]},
+  {"timer": 8,
+   "en": ["Fry the onion and curry", "Rinse the rice in a sieve until the water runs clear. Wipe the fish pan, melt 30 g of the butter in it and soften the onion over a low heat for 8 minutes. Add the curry powder and stir for 1 minute, until it smells toasted."],
+   "pl": ["Podsmaż cebulę z curry", "Ryż płucz na sicie, aż woda będzie czysta. Wytrzyj patelnię po rybie, rozpuść na niej 30 g masła i na małym ogniu zeszklij cebulę, około 8 minut. Wsyp curry i mieszaj przez 1 minutę, aż mocno zapachnie."]},
+  {"timer": 12,
+   "en": ["Cook the rice", "Stir in the rice until every grain is coated in butter. Pour in the 450 ml of fish liquid, add the salt and bring to the boil. Cover tightly and cook over a very low heat for 12 minutes, then leave off the heat, still covered, for 5 minutes."],
+   "pl": ["Ugotuj ryż", "Dodaj ryż i mieszaj, aż ziarna obtoczą się w maśle. Wlej 450 ml wywaru z ryby, posól i zagotuj. Szczelnie przykryj i gotuj 12 minut na bardzo małym ogniu, potem zostaw pod przykryciem poza palnikiem na 5 minut."]},
+  {"timer": null,
+   "en": ["Fold in the fish", "While the rice rests, peel off the fish skin, remove any bones and break the flesh into large flakes. Fluff the rice with a fork, add the remaining butter, the lemon juice and most of the parsley, then fold in the haddock gently so that the flakes stay whole."],
+   "pl": ["Dodaj rybę", "Gdy ryż odpoczywa, zdejmij z ryby skórę, usuń ości i podziel mięso na duże płatki. Spulchnij ryż widelcem, dodaj resztę masła, sok z cytryny i większość natki. Rybę wmieszaj na końcu, ostrożnie, żeby się nie rozpadła."]},
+  {"timer": null,
+   "en": ["Top with eggs and serve", "Spoon the kedgeree onto a warm dish and arrange the egg quarters on top. Scatter with the rest of the parsley and serve with the lemon wedges."],
+   "pl": ["Ułóż jajka i podaj", "Przełóż wszystko na podgrzany półmisek i ułóż na wierzchu ćwiartki jajek. Posyp resztą natki i podaj z cząstkami cytryny."]}
+ ]
+}

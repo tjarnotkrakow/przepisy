@@ -1,0 +1,63 @@
+{
+ "slug": "malawax",
+ "category": "Dessert",
+ "country": "Somalia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 30, "rest": 30},
+ "serves": 6,
+ "kcal_est": 415,
+ "en": {
+  "title": "Malawax",
+  "subtitle": "Thin cardamom pancakes brushed with ghee and drizzled with honey",
+  "cuisine": "Somali",
+  "tags": ["pancakes", "honey", "breakfast", "ramadan"],
+  "intro": "The x in malawax is pronounced like a deep, breathy h: ma-la-wah. These pancakes are soft, slightly sweet and fragrant with cardamom, and each one gets a brush of ghee the moment it leaves the pan. Somali families eat them for a slow breakfast or after iftar, folded into quarters and sticky with honey.",
+  "chef_tip": "Grind the cardamom yourself if you can: the seeds of about 12 pods give 1 teaspoon and smell far stronger than ready-ground powder.",
+  "make_ahead": "The batter can stand in the fridge overnight; stir in a splash of milk before frying. Cooked pancakes keep for 2 days, wrapped, and warm up in a dry pan.",
+  "pairing": "Shaah, black tea simmered with cardamom, cinnamon, cloves and milk.",
+  "inspired_by": "Somali family breakfasts"
+ },
+ "pl": {
+  "title": "Malawax",
+  "subtitle": "Cienkie naleśniki z kardamonem, smarowane ghee i polewane miodem",
+  "cuisine": "somalijska",
+  "tags": ["naleśniki", "miód", "na śniadanie", "ramadan"],
+  "intro": "Czyta się „malałah”, bo somalijskie x to głębokie, gardłowe h. Te naleśniki są cienkie jak nasze, ale miękkie i lekko słodkie, i mocno pachną kardamonem. Prosto z patelni smaruje się je ghee, składa w trójkąty i polewa miodem. Somalijczycy jedzą je na niespieszne śniadanie, a w ramadanie po iftarze.",
+  "chef_tip": "Najlepiej zmiel kardamon w domu. Z nasion z około 12 strąków wyjdzie 1 łyżeczka, która pachnie o wiele mocniej niż proszek z torebki.",
+  "make_ahead": "Ciasto może stać w lodówce przez noc; przed smażeniem rozrzedź je odrobiną mleka. Usmażone i zawinięte naleśniki wytrzymają 2 dni, odgrzewaj je na suchej patelni.",
+  "pairing": "Shaah, czyli czarna herbata gotowana z mlekiem, kardamonem, cynamonem i goździkami.",
+  "inspired_by": "śniadania w somalijskich domach"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [300, "g", "plain flour", "", "mąka pszenna", ""],
+   [3, "tbsp", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "tsp", "ground cardamom", "", "kardamon mielony", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "", "eggs", "large", "jajka", "duże"],
+   [650, "ml", "whole milk", "at room temperature", "mleko 3,2%", "w temperaturze pokojowej"]
+  ]},
+  {"en": "For frying and serving", "pl": "Smażenie i podanie", "items": [
+   [60, "g", "ghee", "melted; or clarified butter", "ghee", "roztopione; może być masło klarowane"],
+   [90, "g", "honey", "runny", "miód", "płynny"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the batter", "Whisk the flour with the sugar, cardamom and salt. Make a well, add the eggs and half of the milk and whisk to a thick, lump-free batter. Pour in the rest of the milk; it should be as thin as pouring cream."],
+   "pl": ["Przygotuj ciasto", "Wymieszaj trzepaczką mąkę, cukier, kardamon i sól. Zrób dołek, wbij jajka, wlej połowę mleka i rozetrzyj na gęste ciasto bez grudek. Dolej resztę mleka. Ciasto powinno być tak rzadkie jak śmietanka do kawy."]},
+  {"timer": 30,
+   "en": ["Let it rest", "Cover the batter and leave it for 30 minutes. The flour takes up the milk and the pancakes will not tear. If it has thickened, stir in a spoonful or two of water."],
+   "pl": ["Odstaw ciasto", "Przykryj miskę i odstaw na 30 minut. Mąka wchłonie mleko i naleśniki nie będą się rwały. Jeśli ciasto za bardzo zgęstnieje, dodaj łyżkę lub dwie wody."]},
+  {"timer": 2,
+   "en": ["Fry the first pancake", "Wipe a 24 cm non-stick pan with a little ghee and heat it over medium heat. Pour in about 80 ml of batter and tilt the pan quickly to cover the base. Cook for 1–1½ minutes, until the top is dry, then turn and give it another 30 seconds."],
+   "pl": ["Usmaż pierwszy naleśnik", "Patelnię o średnicy 24 cm przetrzyj odrobiną ghee i rozgrzej na średnim ogniu. Wlej około 80 ml ciasta i szybko przechyl patelnię, żeby pokryło całe dno. Smaż 1–1½ minuty, aż wierzch będzie suchy, odwróć i smaż jeszcze 30 sekund."]},
+  {"timer": 25,
+   "en": ["Brush with ghee and carry on", "Slide the pancake onto a plate and brush it with about 1 teaspoon of ghee. Fry the rest in the same way, stirring the batter each time, to make 12 pancakes in all. Keep the stack covered with a cloth so that it stays soft."],
+   "pl": ["Posmaruj ghee i smaż dalej", "Zsuń naleśnik na talerz i posmaruj go mniej więcej 1 łyżeczką ghee. Tak samo usmaż resztę, za każdym razem mieszając ciasto; wyjdzie 12 sztuk. Przykryj je ściereczką, żeby zostały miękkie."]},
+  {"timer": null,
+   "en": ["Fold and pour over honey", "Fold each pancake into quarters and put 2 on each plate. Drizzle with the honey and serve warm, with hot spiced tea."],
+   "pl": ["Złóż i polej miodem", "Złóż każdy naleśnik na cztery i nałóż po 2 na talerz. Polej miodem i podawaj na ciepło, z gorącą herbatą z przyprawami."]}
+ ]
+}

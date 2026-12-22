@@ -1,0 +1,82 @@
+{
+ "slug": "okonomiyaki",
+ "category": "Main",
+ "country": "Japan",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 30, "rest": 30},
+ "serves": 4,
+ "kcal_est": 770,
+ "en": {
+  "title": "Osaka Okonomiyaki",
+  "subtitle": "Thick griddled cabbage pancake with pork belly, brown sauce, mayonnaise and bonito flakes",
+  "cuisine": "Japanese",
+  "tags": ["pancakes", "pork", "street food", "eggs"],
+  "intro": "There is far more cabbage than batter here, which is why an okonomiyaki stays juicy and light at 2 cm thick. In Osaka everything is mixed in one bowl before it hits the griddle; in Hiroshima the ingredients are layered, with noodles. The name means roughly 'grilled the way you like it', so prawns, squid or cheese are welcome too.",
+  "chef_tip": "Mix each portion just before frying: the cabbage soon weeps and thins the batter. If you can find tenkasu, the crisp tempura crumbs, stir a tablespoon into each bowl for extra lightness.",
+  "make_ahead": "The batter without cabbage and egg keeps for a day in the fridge, the sauce for 2 weeks. Fried pancakes freeze well; reheat them under a lid in a dry pan.",
+  "pairing": "An ice-cold lager or a whisky highball; cold barley tea if you prefer no alcohol.",
+  "inspired_by": "Osaka's griddle restaurants"
+ },
+ "pl": {
+  "title": "Okonomiyaki z Osaki",
+  "subtitle": "Gruby placek z kapusty i boczku, z ciemnym sosem, majonezem i płatkami bonito",
+  "cuisine": "japońska",
+  "tags": ["naleśniki", "wieprzowina", "street food", "jajka"],
+  "intro": "Kapusty jest tu znacznie więcej niż ciasta, dlatego placek gruby na 2 cm wychodzi soczysty i lekki. W Osace wszystko miesza się w jednej misce, a w Hiroszimie układa warstwami i dokłada makaron. Nazwa znaczy mniej więcej „smażone tak, jak lubisz”, więc boczek można śmiało zamienić na krewetki, kalmary albo ser.",
+  "chef_tip": "Każdą porcję mieszaj tuż przed smażeniem, bo kapusta szybko puszcza wodę i rozrzedza ciasto. Jeśli trafisz w sklepie azjatyckim na tenkasu, czyli chrupiące okruszki tempury, dorzuć po łyżce do każdej miski: placek będzie jeszcze lżejszy.",
+  "make_ahead": "Ciasto bez kapusty i jajek postoi w lodówce dobę, a sos 2 tygodnie. Usmażone placki można zamrozić i odgrzać pod przykryciem na suchej patelni.",
+  "pairing": "Lodowaty lager albo whisky z wodą gazowaną. Bez alkoholu: zimna herbata jęczmienna.",
+  "inspired_by": "restauracje z okonomiyaki w Osace"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [200, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [100, "g", "nagaimo", "peeled and finely grated; or the same weight of potato", "nagaimo (pochrzyn chiński)", "obrany i drobno starty; można zastąpić ziemniakiem"],
+   [200, "ml", "dashi", "cold; instant is fine", "bulion dashi", "zimny, może być z proszku"]
+  ]},
+  {"en": "For the pancakes", "pl": "Placki", "items": [
+   [600, "g", "white cabbage", "without the thick core", "biała kapusta", "bez głąba"],
+   [4, "", "spring onions", "finely sliced", "dymki", "cienko pokrojone"],
+   [4, "", "eggs", "", "jajka", ""],
+   [240, "g", "pork belly", "without rind, sliced 2–3 mm thick", "surowy boczek", "bez skóry, w plasterkach grubości 2–3 mm"],
+   [2, "tbsp", "rapeseed oil", "for the pans", "olej rzepakowy", "do posmarowania patelni"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [4, "tbsp", "tomato ketchup", "", "ketchup", ""],
+   [3, "tbsp", "Worcestershire sauce", "", "sos Worcestershire", ""],
+   [2, "tbsp", "oyster sauce", "", "sos ostrygowy", ""],
+   [1, "tbsp", "caster sugar", "", "cukier drobny do wypieków", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [4, "tbsp", "mayonnaise", "Japanese, such as Kewpie", "majonez", "najlepiej japoński, np. Kewpie"],
+   [2, "tsp", "aonori", "green seaweed flakes; or a crumbled nori sheet", "aonori (płatki zielonych wodorostów)", "albo pokruszony arkusz nori"],
+   [8, "g", "bonito flakes", "", "płatki bonito (katsuobushi)", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Mix the batter", "Whisk the flour with the baking powder and salt. Add the grated nagaimo and the dashi and stir until there are no dry patches; a few small lumps do no harm. Cover and chill for 30 minutes so that the flour can soak up the liquid. Raw nagaimo can make your hands itch, so wear gloves to grate it."],
+   "pl": ["Rozrób ciasto", "Wymieszaj mąkę z proszkiem do pieczenia i solą. Dodaj starte nagaimo i dashi, zamieszaj tylko do połączenia – kilka drobnych grudek nie zaszkodzi. Przykryj i wstaw na 30 minut do lodówki, żeby mąka napęczniała. Surowe nagaimo potrafi podrażnić skórę, więc trzyj je w rękawiczkach."]},
+  {"timer": null,
+   "en": ["Stir the sauce together", "Mix the ketchup, Worcestershire sauce, oyster sauce and sugar until the sugar has dissolved. The sauce should be thick, dark, sweet and sharp."],
+   "pl": ["Wymieszaj sos", "Połącz ketchup, sos Worcestershire, sos ostrygowy i cukier i mieszaj, aż cukier się rozpuści. Sos ma być gęsty i ciemny, słodki i zarazem kwaskowy."]},
+  {"timer": null,
+   "en": ["Chop the cabbage", "Slice the cabbage into thin strips, then cut across them so that the pieces are no longer than 2–3 cm. Long strands make a pancake that falls apart when you turn it. Mix with the spring onions."],
+   "pl": ["Posiekaj kapustę", "Poszatkuj kapustę cienko, a potem przekrój paski w poprzek na odcinki długości najwyżej 2–3 cm. Z długimi wiórkami placek rozleci się przy obracaniu. Wymieszaj kapustę z dymką."]},
+  {"timer": null,
+   "en": ["Mix one portion at a time", "For each pancake put a quarter of the batter (about 125 g) in a bowl with a quarter of the cabbage and 1 of the eggs. Lift and fold with a spoon about ten times, just until everything is coated. Stirring hard knocks out the air."],
+   "pl": ["Połącz składniki porcjami", "Na jeden placek włóż do miski ćwierć ciasta (około 125 g), ćwierć kapusty i 1 jajko. Przemieszaj łyżką od spodu, jakieś dziesięć razy, tylko tyle, żeby ciasto oblepiło kapustę. Od energicznego mieszania placek robi się zbity."]},
+  {"timer": 5,
+   "en": ["Fry the first side", "Warm two frying pans over medium-low heat and grease each with 1½ teaspoons of the rapeseed oil. Heap one portion into each pan and shape into a round about 16 cm across and 2 cm thick. Lay a quarter of the pork slices on top of each and fry for 5 minutes, until the base is brown."],
+   "pl": ["Usmaż pierwszą stronę", "Rozgrzej dwie patelnie na niedużym ogniu i na każdą wlej po 1½ łyżeczki oleju. Wyłóż po jednej porcji i uformuj krążek o średnicy około 16 cm i grubości 2 cm. Na wierzchu każdego ułóż ćwierć plasterków boczku i smaż 5 minut, aż spód się zrumieni."]},
+  {"timer": 7,
+   "en": ["Turn and cover", "Turn the pancakes with two spatulas so that the pork is underneath. Do not press them down. Cover and cook for 5 minutes, then uncover and give them 2 minutes more, until the pork is crisp and no raw batter runs out when you prod the middle. Fry the other two in the same way."],
+   "pl": ["Obróć i przykryj", "Obróć placki dwiema łopatkami, tak żeby boczek znalazł się pod spodem. Nie dociskaj ich. Smaż 5 minut pod przykryciem, a potem jeszcze 2 minuty bez pokrywki, aż boczek będzie chrupiący, a ze środka po nakłuciu nie wypłynie surowe ciasto. Tak samo usmaż pozostałe dwa."]},
+  {"timer": null,
+   "en": ["Sauce and serve", "Slide the pancakes onto plates, pork side up. Brush generously with the sauce, zigzag the mayonnaise over it and scatter with aonori. Add the bonito flakes last; they curl and wave in the heat. Eat straight away, cut into squares."],
+   "pl": ["Polej i podaj", "Zsuń placki na talerze boczkiem do góry. Posmaruj je grubo sosem, polej zygzakiem majonezu i posyp aonori. Na końcu dodaj płatki bonito, które od ciepła zaczną się ruszać. Jedz od razu, pokrojone w kwadraty."]}
+ ]
+}

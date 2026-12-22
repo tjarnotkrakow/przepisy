@@ -1,0 +1,78 @@
+{
+ "slug": "kitsune-udon",
+ "category": "Soup",
+ "country": "Japan",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 35, "rest": 45},
+ "serves": 4,
+ "kcal_est": 420,
+ "en": {
+  "title": "Kitsune Udon",
+  "subtitle": "Thick wheat noodles in a clear kombu and shiitake broth with sweet simmered fried tofu",
+  "cuisine": "Japanese",
+  "tags": ["noodles", "clear soup", "tofu", "vegan"],
+  "intro": "Kitsune means fox, an animal that in Japanese folklore cannot resist fried tofu. The thin fried sheets, aburaage, are simmered in soy, mirin and sugar until they act like sponges: bite into one and sweet stock runs into the pale, salty broth. Osaka, where the soup is a speciality, likes its broth light in colour, so usukuchi soy sauce goes in.",
+  "chef_tip": "Asian grocers keep aburaage in the freezer. If you cannot get it, cut 200 g firm tofu into slices 5 mm thick, dry them well, fry in a little oil until golden on both sides and simmer in the same way.",
+  "make_ahead": "Simmer the tofu a day ahead and leave it in its liquid; it only gets better. The broth keeps for 3 days in the fridge. Cook the noodles at the last moment.",
+  "pairing": "Roasted hojicha tea, or warm sake on a cold evening.",
+  "inspired_by": "Osaka's udon counters"
+ },
+ "pl": {
+  "title": "Kitsune udon",
+  "subtitle": "Gruby makaron pszenny w klarownym bulionie z kombu i shiitake, ze słodkim smażonym tofu",
+  "cuisine": "japońska",
+  "tags": ["kluski i nudle", "zupa czysta", "tofu", "wegańskie"],
+  "intro": "Kitsune to po japońsku lis, który w tamtejszych opowieściach przepada za smażonym tofu. Cienkie płaty aburaage dusi się w sosie sojowym z mirinem i cukrem, aż nasiąkną jak gąbka. W misce oddają tę słodycz słonemu bulionowi. Zupa najmocniej kojarzy się z Osaką, a tam lubią jasny wywar, dlatego doprawia się go jasnym sosem sojowym usukuchi.",
+  "chef_tip": "Aburaage leży w zamrażarkach sklepów azjatyckich. Gdy go nie znajdziesz, pokrój 200 g twardego tofu w plastry grubości 5 mm, dobrze osusz, usmaż na złoto na odrobinie oleju i dalej postępuj tak samo.",
+  "make_ahead": "Tofu uduś dzień wcześniej i zostaw w sosie, tylko na tym zyska. Bulion postoi w lodówce 3 dni. Makaron gotuj w ostatniej chwili.",
+  "pairing": "Prażona herbata hojicha, a w zimny wieczór podgrzane sake.",
+  "inspired_by": "bary z udonem w Osace"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Bulion", "items": [
+   [1800, "ml", "cold water", "", "zimna woda", ""],
+   [20, "g", "kombu", "", "kombu", ""],
+   [20, "g", "dried shiitake mushrooms", "", "suszone grzyby shiitake", ""],
+   [4, "tbsp", "usukuchi soy sauce", "or ordinary light soy sauce", "sos sojowy usukuchi", "albo zwykły jasny sos sojowy"],
+   [2, "tbsp", "mirin", "", "mirin", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the tofu", "pl": "Tofu", "items": [
+   [4, "", "aburaage (fried tofu sheets)", "about 25 g each", "płaty aburaage (cienkie smażone tofu)", "po około 25 g"],
+   [500, "ml", "boiling water", "", "wrzątek", ""],
+   [3, "tbsp", "soy sauce", "", "sos sojowy", ""],
+   [2, "tbsp", "mirin", "", "mirin", ""],
+   [2, "tbsp", "caster sugar", "", "cukier drobny do wypieków", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [800, "g", "udon noodles", "pre-cooked, frozen or vacuum-packed, 4 portions of 200 g", "makaron udon", "ugotowany, mrożony lub próżniowo pakowany, 4 porcje po 200 g"],
+   [2000, "ml", "water", "for the noodles", "woda", "do makaronu"],
+   [2, "", "spring onions", "finely sliced on the diagonal", "dymki", "cienko pokrojone na ukos"],
+   [null, "", "shichimi togarashi", "to taste", "shichimi togarashi", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 45,
+   "en": ["Soak the kombu and shiitake", "Pour the 1800 ml cold water over the kombu and dried shiitake in a large pan and leave for 45 minutes. The water will already be yellow and smell of the sea."],
+   "pl": ["Namocz kombu i shiitake", "Kombu i suszone shiitake zalej w dużym garnku 1800 ml zimnej wody i zostaw na 45 minut. Woda zdąży się zabarwić na żółto i będzie pachnieć morzem."]},
+  {"timer": 15,
+   "en": ["Cook the stock", "Warm the pan slowly over medium-low heat, taking about 10 minutes, and lift out the kombu just before the water boils: boiled kombu turns the stock slimy and bitter. Simmer the mushrooms for another 5 minutes and strain. You should have about 1600 ml."],
+   "pl": ["Ugotuj wywar", "Podgrzewaj garnek powoli, na niedużym ogniu, przez około 10 minut. Wyjmij kombu tuż przed zagotowaniem, bo gotowane daje śluz i goryczkę. Grzyby zostaw na małym ogniu jeszcze na 5 minut i przecedź. Powinno być około 1600 ml wywaru."]},
+  {"timer": null,
+   "en": ["Rinse the tofu", "Lay the aburaage in a colander and pour the boiling water over both sides to wash off the frying oil. When cool enough to handle, squeeze out the water and cut each sheet diagonally into 2 triangles."],
+   "pl": ["Sparz tofu", "Rozłóż aburaage na durszlaku i polej z obu stron wrzątkiem, żeby spłukać olej po smażeniu. Gdy przestygnie, odciśnij wodę i przekrój każdy płat po przekątnej na 2 trójkąty."]},
+  {"timer": 12,
+   "en": ["Simmer the tofu", "Put 250 ml of the stock in a small pan with the soy sauce, mirin and sugar for the tofu and bring to the boil. Add the triangles in one or two layers, put a small lid or a round of baking paper directly on top and simmer gently for 12 minutes, turning once. Leave in the liquid until you serve."],
+   "pl": ["Uduś tofu", "Odlej 250 ml wywaru do małego rondla, dodaj sos sojowy, mirin i cukier przeznaczone do tofu i zagotuj. Włóż trójkąty w jednej lub dwóch warstwach, przykryj je bezpośrednio małą pokrywką albo krążkiem papieru do pieczenia i duś na małym ogniu 12 minut. W połowie obróć. Zostaw w sosie do podania."]},
+  {"timer": 2,
+   "en": ["Season the broth", "Bring the remaining stock to a simmer with the usukuchi soy sauce, mirin and salt and cook for 2 minutes. Taste: it should be slightly saltier than a soup you would drink by itself, because the udon is bland."],
+   "pl": ["Dopraw bulion", "Do reszty wywaru dodaj sos usukuchi, mirin i sól i gotuj 2 minuty na małym ogniu. Spróbuj. Powinien być odrobinę bardziej słony niż zwykła zupa, bo sam udon jest mdły."]},
+  {"timer": 2,
+   "en": ["Heat the noodles", "Bring the 2000 ml water to the boil in a separate pan, drop in the udon and cook for 1–2 minutes, or as the packet says, separating the noodles with chopsticks. Drain well, so that they do not water down the broth."],
+   "pl": ["Podgrzej makaron", "W drugim garnku zagotuj 2000 ml wody, wrzuć udon i gotuj 1–2 minuty albo tyle, ile podano na opakowaniu, rozdzielając nitki pałeczkami. Dobrze odcedź, żeby nie rozwodnić bulionu."]},
+  {"timer": null,
+   "en": ["Assemble", "Divide the noodles between four deep bowls and ladle in the hot broth. Lay 2 tofu triangles on each, scatter with spring onion and pass round the shichimi. Slurp the noodles while the soup is really hot; nobody in Japan minds the noise."],
+   "pl": ["Nalej i podaj", "Rozłóż makaron do czterech głębokich misek i zalej gorącym bulionem. Na wierzchu połóż po 2 trójkąty tofu i posyp dymką, a shichimi postaw na stole. Jedz od razu, póki zupa jest naprawdę gorąca – siorbanie jest w Japonii jak najbardziej na miejscu."]}
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "slug": "gochujang-yogurt-chicken",
+ "category": "Main",
+ "country": "South Korea",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 35, "rest": 120},
+ "serves": 4,
+ "kcal_est": 660,
+ "en": {
+  "title": "Gochujang Yogurt Chicken",
+  "subtitle": "Charred chicken thighs with spring onions, sesame rice and quick pickles",
+  "cuisine": "Korean",
+  "tags": ["chicken", "spicy", "oven", "weeknight"],
+  "intro": "This is a modern weeknight dish with Korean flavours rather than a Korean classic. Gochujang gives the marinade heat and salt, while the yogurt keeps the meat tender and helps it brown. The thighs roast hot until the edges blacken, then go on sesame rice with charred spring onions and sharp cucumber pickles.",
+  "chef_tip": "Do not marinate for longer than 12 hours, or the yogurt makes the surface of the meat mealy. Scrape off the excess before roasting: a thick layer of marinade steams instead of charring.",
+  "make_ahead": "The pickles keep in the fridge for up to a week. The chicken can go into its marinade in the morning, up to 12 hours before roasting.",
+  "pairing": "Cold lager or an off-dry Riesling, which is kind to chilli.",
+  "inspired_by": "modern Korean home cooking"
+ },
+ "pl": {
+  "title": "Kurczak w marynacie z gochujang i jogurtu",
+  "subtitle": "Pieczone filety z udek z przypieczoną dymką, ryżem z sezamem i szybkimi piklami",
+  "cuisine": "koreańska",
+  "tags": ["kurczak", "ostre", "z piekarnika", "na co dzień"],
+  "intro": "To nie koreański klasyk, tylko współczesny obiad na zwykły dzień, doprawiony po koreańsku. Od gochujang marynata jest ostra i słona, a dzięki jogurtowi mięso zostaje miękkie i ładnie się rumieni. Kurczak piecze się w wysokiej temperaturze, aż brzegi miejscami sczernieją, i ląduje na ryżu z sezamem, z przypieczoną dymką i kwaśnym ogórkiem.",
+  "chef_tip": "Nie marynuj dłużej niż 12 godzin, bo od jogurtu wierzch mięsa zrobi się papkowaty. Przed pieczeniem zgarnij nadmiar marynaty – pod grubą warstwą kurczak się dusi, zamiast przypiekać. Gochujang kupisz w większych supermarketach, na półce z kuchnią azjatycką.",
+  "make_ahead": "Pikle postoją w lodówce do tygodnia. Kurczaka możesz zamarynować rano, do 12 godzin przed pieczeniem.",
+  "pairing": "Zimny lager albo półwytrawny riesling, który dobrze znosi ostre jedzenie.",
+  "inspired_by": "współczesna koreańska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the marinade", "pl": "Marynata", "items": [
+   [3, "tbsp", "gochujang", "Korean fermented chilli paste", "gochujang", "koreańska fermentowana pasta chili"],
+   [150, "g", "Greek yogurt", "full fat", "jogurt grecki", "pełnotłusty"],
+   [1, "tbsp", "soy sauce", "", "sos sojowy", ""],
+   [1, "tbsp", "runny honey", "", "płynny miód", ""],
+   [4, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [1, "tbsp", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [1, "tbsp", "toasted sesame oil", "", "prażony olej sezamowy", ""],
+   [1, "tsp", "ground coriander", "", "kolendra mielona", ""]
+  ]},
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [8, "", "boneless skinless chicken thighs", "about 700 g in total, patted dry", "filetów z udek kurczaka", "bez skóry, łącznie około 700 g, osuszone"],
+   [1, "tbsp", "neutral oil", "for the tray", "olej o neutralnym smaku", "do blachy"],
+   [1, "tbsp", "runny honey", "to glaze", "płynny miód", "do posmarowania"]
+  ]},
+  {"en": "For the sesame rice", "pl": "Ryż z sezamem", "items": [
+   [250, "g", "short-grain rice", "rinsed until the water runs clear", "ryż krótkoziarnisty", "przepłukany, aż woda będzie przejrzysta"],
+   [400, "ml", "water", "", "woda", ""],
+   [2, "tbsp", "toasted sesame seeds", "white and black mixed", "prażony sezam", "biały i czarny"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the pickles and spring onions", "pl": "Pikle i dymka", "items": [
+   [1, "", "cucumber", "sliced into thin half-moons", "ogórek", "pokrojony w cienkie półplasterki"],
+   [1, "", "red chilli", "deseeded, thinly sliced", "czerwona papryczka chili", "bez pestek, cienko pokrojona"],
+   [60, "ml", "rice vinegar", "", "ocet ryżowy", ""],
+   [60, "ml", "water", "", "woda", ""],
+   [1, "tbsp", "caster sugar", "", "drobny cukier", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [8, "", "spring onions", "trimmed, left whole", "dymek", "oczyszczonych, w całości"],
+   [1, "tbsp", "neutral oil", "for the spring onions", "olej o neutralnym smaku", "do dymki"]
+  ]},
+  {"en": "To finish", "pl": "Do podania", "items": [
+   [1, "", "lime", "cut into wedges", "limonka", "pokrojona w cząstki"],
+   [20, "g", "coriander leaves", "roughly torn", "liście kolendry", "porwane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Marinate the chicken", "Whisk the gochujang, yogurt, soy sauce, 1 tbsp of the honey, the garlic, ginger, sesame oil and ground coriander until smooth. Coat the chicken well, cover and refrigerate for 2–12 hours."],
+   "pl": ["Zamarynuj kurczaka", "Wymieszaj na gładko gochujang, jogurt, sos sojowy, 1 łyżkę miodu, czosnek, imbir, olej sezamowy i mieloną kolendrę. Obtocz kurczaka w marynacie, przykryj i wstaw do lodówki na 2–12 godzin."]},
+  {"timer": 10,
+   "en": ["Make the quick pickles", "Put the cucumber, chilli, rice vinegar, 60 ml of water, the sugar and ½ tsp of salt into a jar. Shake until the sugar dissolves and refrigerate. The pickles are ready after 10 minutes."],
+   "pl": ["Zrób pikle", "Włóż do słoika ogórka i chili, dodaj ocet ryżowy, 60 ml wody, cukier i ½ łyżeczki soli. Potrząsaj, aż cukier się rozpuści, i wstaw do lodówki. Po 10 minutach pikle są gotowe."]},
+  {"timer": 20,
+   "en": ["Roast the chicken", "Heat the oven to 220°C fan. Scrape most of the marinade off the thighs and lay them on an oiled tray, spaced apart. Roast for 18–20 minutes, turning once, until the edges are blackened in patches and the thickest piece has reached 74°C."],
+   "pl": ["Upiecz kurczaka", "Rozgrzej piekarnik do 220°C z termoobiegiem. Zgarnij z mięsa większość marynaty i ułóż je w odstępach na blasze posmarowanej olejem. Piecz 18–20 minut, raz odwracając, aż brzegi miejscami sczernieją, a najgrubszy kawałek będzie miał w środku 74°C."]},
+  {"timer": 22,
+   "en": ["Cook the sesame rice", "While the chicken roasts, bring the rice, 400 ml of water and ½ tsp of salt to the boil. Cover and cook over the lowest heat for 12 minutes, then take off the heat and leave for 10 minutes without lifting the lid. Fold in 1 tbsp of the sesame seeds."],
+   "pl": ["Ugotuj ryż", "Kiedy kurczak się piecze, zagotuj ryż z 400 ml wody i ½ łyżeczki soli. Przykryj i gotuj na najmniejszym ogniu 12 minut, potem zdejmij z ognia i odstaw na 10 minut, nie podnosząc pokrywki. Wmieszaj 1 łyżkę sezamu."]},
+  {"timer": 8,
+   "en": ["Char the spring onions", "Rub the spring onions with 1 tbsp of oil and cook on a very hot griddle pan for 6–8 minutes, turning, until blackened in patches and tender but not limp."],
+   "pl": ["Przypiecz dymki", "Natrzyj dymki 1 łyżką oleju i połóż na bardzo gorącej patelni grillowej. Przypiekaj 6–8 minut, obracając, aż miejscami sczernieją i zmiękną, ale nie oklapną."]},
+  {"timer": 2,
+   "en": ["Glaze the chicken", "Brush the chicken with the remaining 1 tbsp of honey and return it to the oven for 2 minutes, until sticky. Let it stand for 5 minutes before serving."],
+   "pl": ["Posmaruj miodem", "Posmaruj kurczaka pozostałą 1 łyżką miodu i wstaw jeszcze na 2 minuty do piekarnika, aż wierzch zrobi się lepki. Przed podaniem odczekaj 5 minut."]},
+  {"timer": null,
+   "en": ["Serve", "Divide the sesame rice between plates and top with the chicken and spring onions. Add the drained pickles, scatter with the remaining 1 tbsp of sesame seeds and the coriander, and serve with lime wedges."],
+   "pl": ["Podaj", "Rozłóż ryż na talerze, na wierzchu ułóż kurczaka i dymki. Obok połóż odsączone pikle. Posyp pozostałą 1 łyżką sezamu i kolendrą, podaj z cząstkami limonki."]}
+ ]
+}

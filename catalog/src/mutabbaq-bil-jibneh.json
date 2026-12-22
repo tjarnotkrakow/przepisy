@@ -1,0 +1,77 @@
+{
+ "slug": "mutabbaq-bil-jibneh",
+ "category": "Dessert",
+ "country": "Palestine",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 50, "cook": 25, "rest": 180},
+ "serves": 8,
+ "kcal_est": 510,
+ "en": {
+  "title": "Mutabbaq bil Jibneh",
+  "subtitle": "Paper-thin dough folded round white cheese, baked crisp and soaked in syrup",
+  "cuisine": "Palestinian",
+  "tags": ["pastry", "cheese", "for guests"],
+  "intro": "Mutabbaq means “folded”, and that is the whole trick: a sheet of dough you could read through is wrapped round fresh white cheese like an envelope. In the Old City of Jerusalem it is baked to order and eaten straight from the tray, while the edges crackle and the cheese still pulls. Think of a flatter, plainer cousin of knafeh.",
+  "chef_tip": "If stretching dough is not for you, use filo: three sheets per parcel, each brushed with ghee. Akkawi is sold in Middle Eastern shops; well-drained mozzarella is the closest substitute and needs no soaking.",
+  "make_ahead": "The oiled dough balls keep overnight in the fridge; bring them to room temperature for 2 hours before stretching. The syrup keeps for weeks. Bake the parcels only when people are ready to eat.",
+  "pairing": "Mint tea without sugar, or small cups of Arabic coffee with cardamom.",
+  "inspired_by": "Sweet shops of the Old City of Jerusalem"
+ },
+ "pl": {
+  "title": "Mutabbaq bil jibneh",
+  "subtitle": "Cieniutkie ciasto złożone w kopertę z białym serem, upieczone na chrupko i polane syropem",
+  "cuisine": "palestyńska",
+  "tags": ["wypieki", "ser", "dla gości"],
+  "intro": "Ciasto rozciąga się tak cienko, że dałoby się przez nie czytać gazetę, a potem składa w kopertę wokół świeżego sera. Stąd nazwa: mutabbaq znaczy „złożony”. Na jerozolimskim Starym Mieście piecze się go na zamówienie i je prosto z blachy, kiedy brzegi chrupią, a ser jeszcze się ciągnie. Kto lubi knafeh, polubi i to.",
+  "chef_tip": "Nie masz cierpliwości do rozciągania? Weź ciasto filo, po trzy arkusze na kopertę, każdy posmarowany ghee. Ser akkawi kupisz w sklepach arabskich, a najlepiej zastąpi go dobrze odsączona mozzarella z zalewy, której nie trzeba moczyć.",
+  "make_ahead": "Naoliwione kulki ciasta mogą przeleżeć noc w lodówce, tylko wyjmij je 2 godziny przed rozciąganiem. Syrop postoi parę tygodni. Same koperty piecz dopiero wtedy, gdy goście już siedzą przy stole.",
+  "pairing": "Herbata z miętą, bez cukru, albo mała filiżanka arabskiej kawy z kardamonem.",
+  "inspired_by": "cukiernie jerozolimskiego Starego Miasta"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [250, "g", "strong white flour", "", "mąka pszenna chlebowa", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [150, "ml", "warm water", "", "ciepła woda", ""],
+   [60, "ml", "neutral oil", "1 tbsp for the dough, the rest for coating and stretching", "olej o neutralnym smaku", "1 łyżka do ciasta, reszta do smarowania i rozciągania"]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [300, "g", "akkawi cheese", "or drained mozzarella", "ser akkawi", "albo odsączona mozzarella z zalewy"],
+   [100, "g", "ghee", "melted", "ghee", "roztopione"]
+  ]},
+  {"en": "For the syrup", "pl": "Syrop", "items": [
+   [200, "g", "granulated sugar", "", "cukier", ""],
+   [120, "ml", "water", "", "woda", ""],
+   [1, "tsp", "lemon juice", "", "sok z cytryny", ""],
+   [1, "tbsp", "orange blossom water", "", "woda z kwiatu pomarańczy", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [1, "tbsp", "icing sugar", "", "cukier puder", ""],
+   [30, "g", "pistachios", "finely chopped", "pistacje niesolone", "drobno posiekane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 180,
+   "en": ["Soak the cheese", "Slice the akkawi 5 mm thick, cover with plenty of cold water and leave for 3 hours, changing the water every 30–40 minutes, until a piece tastes barely salty. Drain, pat very dry and crumble or grate it. Make the dough while the cheese soaks."],
+   "pl": ["Wymocz ser", "Akkawi pokrój w plastry grubości 5 mm, zalej dużą ilością zimnej wody i mocz 3 godziny. Wodę zmieniaj co 30–40 minut, aż ser prawie przestanie być słony. Odcedź go, porządnie osusz i pokrusz albo zetrzyj. Kiedy się moczy, zrób ciasto."]},
+  {"timer": 10,
+   "en": ["Knead the dough", "Mix the flour and salt, add the warm water and 1 tablespoon of the oil, and knead for 10 minutes. The dough should be soft, smooth and elastic, like an earlobe. Cover and rest for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z solą, wlej ciepłą wodę i 1 łyżkę oleju. Wyrabiaj 10 minut, aż ciasto będzie gładkie, elastyczne i miękkie jak płatek ucha. Przykryj i daj mu odpocząć 30 minut."]},
+  {"timer": 90,
+   "en": ["Rest the balls in oil", "Divide the dough into 4 balls of about 100 g. Coat them generously with oil, set them apart on an oiled plate and cover with cling film. Leave at room temperature for 90 minutes. This long rest is what lets the dough stretch without tearing."],
+   "pl": ["Zostaw kulki w oleju", "Podziel ciasto na 4 kulki po około 100 g. Obficie natrzyj je olejem, ułóż z odstępami na naoliwionym talerzu i przykryj folią spożywczą. Niech poleżą 90 minut w temperaturze pokojowej. Dzięki temu ciasto da się rozciągnąć i nie będzie się rwało."]},
+  {"timer": 5,
+   "en": ["Boil the syrup", "Bring the granulated sugar, water and lemon juice to the boil, then simmer for 5 minutes without stirring. Take off the heat, add the orange blossom water and leave to cool: cold syrup on hot pastry keeps it crisp."],
+   "pl": ["Ugotuj syrop", "Zagotuj cukier z wodą i sokiem z cytryny, po czym gotuj jeszcze 5 minut na małym ogniu, już bez mieszania. Zdejmij z ognia, wlej wodę z kwiatu pomarańczy i ostudź. Ciasto prosto z piekarnika polane zimnym syropem zostanie chrupiące."]},
+  {"timer": null,
+   "en": ["Stretch and fold", "Heat the oven to 220°C fan. On a well-oiled worktop flatten a ball, then ease it outwards with your palms and fingertips to a see-through square of about 45 cm. Dab with 1 tablespoon of ghee and put a quarter of the cheese in the middle, in a 15 cm square. Fold the four sides over it, one after another. Repeat with the rest."],
+   "pl": ["Rozciągnij i złóż", "Piekarnik rozgrzej do 220°C z termoobiegiem. Na mocno naoliwionym blacie spłaszcz kulkę i dłońmi, od środka na boki, rozciągaj ją na przezroczysty kwadrat o boku około 45 cm. Skrop 1 łyżką ghee, a na środku rozłóż ćwiartkę sera w kwadrat o boku 15 cm. Załóż na niego kolejno wszystkie cztery boki. Tak samo złóż pozostałe koperty."]},
+  {"timer": 18,
+   "en": ["Bake until crisp", "Lay the parcels seam side down on two trays brushed with ghee and brush the tops with the rest of it. Bake for 16–18 minutes, until they are deep golden and blistered and the edges are crisp."],
+   "pl": ["Upiecz na chrupko", "Ułóż koperty złożeniem do dołu na dwóch blachach posmarowanych ghee, a resztą ghee posmaruj wierzch. Piecz 16–18 minut, aż mocno się zezłocą, pokryją bąblami, a brzegi zrobią się chrupiące."]},
+  {"timer": null,
+   "en": ["Pour on the syrup", "Cut each parcel into 4 squares, spoon over the cold syrup and dust with the icing sugar. Scatter with the pistachios and serve at once, 2 squares each. Do not let it stand: the cheese turns firm as it cools."],
+   "pl": ["Polej syropem", "Każdą kopertę pokrój na 4 kwadraty, polej zimnym syropem i oprósz cukrem pudrem. Posyp pistacjami i od razu podawaj, po 2 kwadraty na osobę. Nie czekaj z jedzeniem, bo ser twardnieje, gdy stygnie."]}
+ ]
+}

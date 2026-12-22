@@ -1,0 +1,75 @@
+{
+ "slug": "limburgse-kersenvlaai",
+ "category": "Dessert",
+ "country": "Netherlands",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 40, "rest": 200},
+ "serves": 10,
+ "kcal_est": 300,
+ "en": {
+  "title": "Limburgse Kersenvlaai",
+  "subtitle": "Flat yeast-dough tart from Limburg with sour cherries and a sugared lattice",
+  "cuisine": "Dutch",
+  "tags": ["pie", "fruit", "oven", "for guests"],
+  "intro": "In Limburg, the southern tip of the Netherlands, no birthday, wedding or funeral goes by without vlaai. It looks like any other fruit tart, but the crust is a thin, soft yeast dough, more like a bun than a biscuit. Cherry is the classic filling, thick and only lightly sweetened, under a lattice that crackles with pearl sugar.",
+  "chef_tip": "The filling has to be cold and stiff before it goes in, otherwise the base stays raw and wet. Frozen pitted sour cherries are fine all year round; thaw them first and use their juice as well.",
+  "make_ahead": "Cook the filling a day ahead and keep it in the fridge. The baked tart is best on the same day but will last 2 days at cool room temperature, loosely covered.",
+  "pairing": "A pot of filter coffee, as at any Limburg birthday.",
+  "inspired_by": "village bakeries of Limburg"
+ },
+ "pl": {
+  "title": "Limburgse Kersenvlaai",
+  "subtitle": "Płaski placek drożdżowy z Limburgii z wiśniami i kratką posypaną cukrem perłowym",
+  "cuisine": "holenderska",
+  "tags": ["tarta i pieróg", "owoce", "z piekarnika", "dla gości"],
+  "intro": "W Limburgii, na samym południu Holandii, vlaai podaje się na urodzinach, na weselach i na stypach. Wygląda jak tarta, ale spód ma drożdżowy, cienki i miękki, bliższy bułce niż kruchemu ciastu. Klasyczny vlaai jest z wiśniami, gęsty od soku i niezbyt słodki, pod rumianą kratką z chrupiącym cukrem.",
+  "chef_tip": "Nadzienie musi być zimne i gęste, zanim trafi na ciasto, bo inaczej spód się nie dopiecze. Przez cały rok możesz używać mrożonych wiśni bez pestek. Rozmroź je wcześniej i wykorzystaj też sok.",
+  "make_ahead": "Wiśnie ugotuj dzień wcześniej i trzymaj w lodówce. Upieczony placek najlepszy jest tego samego dnia, ale luźno przykryty wytrzyma 2 dni w chłodnym miejscu.",
+  "pairing": "Dzbanek kawy przelewowej, jak na każdych urodzinach w Limburgii.",
+  "inspired_by": "wiejskie piekarnie Limburgii"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [300, "g", "strong white flour", "plus a little for rolling", "mąka pszenna chlebowa", "plus trochę do podsypania"],
+   [5, "g", "instant dried yeast", "about 1½ teaspoons", "drożdże instant", "ok. 1½ łyżeczki"],
+   [35, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [130, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [1, "", "egg", "medium, beaten", "jajko", "średnie, roztrzepane"],
+   [50, "g", "unsalted butter", "soft, plus a little for the tin", "masło", "miękkie, plus odrobina do formy"]
+  ]},
+  {"en": "For the cherry filling", "pl": "Nadzienie wiśniowe", "items": [
+   [750, "g", "sour cherries", "pitted weight, about 900 g with stones", "wiśnie", "waga bez pestek; z pestkami ok. 900 g"],
+   [120, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [0.5, "tsp", "ground cinnamon", "", "cynamon mielony", ""],
+   [45, "g", "cornflour", "", "skrobia kukurydziana", ""],
+   [80, "ml", "cold water", "", "zimna woda", ""],
+   [1, "tbsp", "breadcrumbs", "to protect the base", "bułka tarta", "do posypania spodu"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [1, "tbsp", "whole milk", "for brushing", "mleko 3,2%", "do posmarowania"],
+   [25, "g", "pearl sugar", "", "cukier perłowy", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Make the dough", "Mix the flour, yeast, 35 g of sugar and the salt. Add the lukewarm milk and the egg and knead for 5 minutes, then work in the butter and knead for 5 minutes more, until smooth and elastic. Cover and leave in a warm place for 1 hour, until doubled."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę, drożdże, 35 g cukru i sól. Dodaj letnie mleko oraz jajko i wyrabiaj 5 minut, potem dołóż masło i wyrabiaj kolejne 5 minut, aż ciasto będzie gładkie i elastyczne. Przykryj i odstaw w ciepłe miejsce na 1 godzinę, aż podwoi objętość."]},
+  {"timer": 8,
+   "en": ["Cook the cherries", "Heat the cherries with 120 g of sugar and the cinnamon for 5–6 minutes, until they release plenty of juice. Mix the cornflour with the cold water, stir it in and simmer for 1–2 minutes, until very thick. Spread on a plate and cool completely, about 1 hour."],
+   "pl": ["Ugotuj wiśnie", "Podgrzewaj wiśnie ze 120 g cukru i cynamonem 5–6 minut, aż puszczą dużo soku. Skrobię rozprowadź w zimnej wodzie, wlej do owoców i gotuj 1–2 minuty, mieszając, aż masa mocno zgęstnieje. Przełóż na talerz i całkowicie wystudź, zajmie to około 1 godziny."]},
+  {"timer": null,
+   "en": ["Line the tin", "Butter a shallow tart tin 28 cm across. Take two thirds of the dough, roll it into a circle of about 32 cm on a lightly floured surface and lift it into the tin. Press it into the edge, trim the rim, prick the base with a fork and scatter over the breadcrumbs."],
+   "pl": ["Wyłóż formę", "Niską formę do tarty o średnicy 28 cm posmaruj masłem. Dwie trzecie ciasta rozwałkuj na oprószonym mąką blacie na koło o średnicy około 32 cm i przełóż do formy. Dociśnij przy bokach, obetnij nadmiar, nakłuj spód widelcem i posyp bułką tartą."]},
+  {"timer": 20,
+   "en": ["Fill and add the lattice", "Spread the cold cherries over the base. Roll out the remaining dough thinly, cut it into strips 1.5 cm wide and lay them over the filling as a lattice, pressing the ends onto the rim. Cover with a cloth and leave to rise for 20 minutes while the oven heats to 190°C fan."],
+   "pl": ["Nałóż wiśnie i ułóż kratkę", "Rozprowadź zimne wiśnie na spodzie. Resztę ciasta cienko rozwałkuj, pokrój na paski szerokości 1,5 cm i ułóż z nich kratkę, dociskając końce do brzegu. Przykryj ściereczką i odstaw na 20 minut; w tym czasie nagrzej piekarnik do 190°C z termoobiegiem."]},
+  {"timer": 30,
+   "en": ["Bake the vlaai", "Brush the lattice with 1 tablespoon of milk and sprinkle with the pearl sugar. Bake on the lower shelf for 25–30 minutes, until the crust is golden brown and the cherries bubble at the edges. Lift one side to check that the base is brown too."],
+   "pl": ["Upiecz placek", "Posmaruj kratkę 1 łyżką mleka i posyp cukrem perłowym. Piecz na niższym poziomie 25–30 minut, aż ciasto się zrumieni, a wiśnie zaczną bulgotać przy brzegach. Podważ placek z jednej strony i sprawdź, czy spód też jest rumiany."]},
+  {"timer": 120,
+   "en": ["Cool before slicing", "Leave in the tin for 10 minutes, then slide onto a wire rack and cool for about 2 hours, so that the filling sets. Cut into 10 slices with a sharp knife and serve at room temperature."],
+   "pl": ["Ostudź i pokrój", "Po 10 minutach zsuń placek z formy na kratkę i studź około 2 godzin, aż nadzienie stężeje. Ostrym nożem pokrój na 10 kawałków i podawaj w temperaturze pokojowej."]}
+ ]
+}

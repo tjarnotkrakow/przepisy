@@ -1,0 +1,66 @@
+{
+ "slug": "kelewele",
+ "category": "Starter",
+ "country": "Ghana",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 25, "rest": 30},
+ "serves": 6,
+ "kcal_est": 340,
+ "en": {
+  "title": "Kelewele",
+  "subtitle": "Ripe plantain cubes rubbed with ginger and chilli, deep-fried, with roasted peanuts",
+  "cuisine": "Ghanaian",
+  "tags": ["street food", "fried", "vegan", "spicy"],
+  "intro": "After dark in Accra you can find the kelewele sellers by smell: hot oil, ginger and cloves. The plantain has to be ripe enough for its sugar to catch and blacken a little at the corners, which gives a chewy, caramelised outside and a soft middle. It is sold in a twist of paper with a handful of peanuts.",
+  "chef_tip": "The right plantain is yellow with many black spots but still firm when pressed. A fully black one falls apart in the oil, and a green one tastes like potato. To speed up ripening, keep plantains in a paper bag with an apple.",
+  "make_ahead": "The spice paste keeps for 3 days in a jar in the fridge. Cut and fry the plantain on the day; cold kelewele loses its crust.",
+  "pairing": "Cold lager, or iced hibiscus tea with ginger.",
+  "inspired_by": "Night-time street stalls in Accra"
+ },
+ "pl": {
+  "title": "Kelewele",
+  "subtitle": "Kostki dojrzałych plantanów w imbirze i chili, smażone w głębokim oleju, z prażonymi orzeszkami",
+  "cuisine": "ghańska",
+  "tags": ["street food", "smażone", "wegańskie", "ostre"],
+  "intro": "Wieczorem w Akrze do sprzedawców kelewele trafia się po zapachu: gorący olej, imbir, goździki. Plantany muszą być na tyle dojrzałe, żeby cukier zaczął się przypalać na rogach. Wtedy z wierzchu są skarmelizowane i lekko ciągnące, a w środku miękkie. Dostaje się je w zwiniętym papierze, z garścią orzeszków ziemnych.",
+  "chef_tip": "Dobry plantan jest żółty w czarne plamy, ale pod palcem jeszcze jędrny. Całkiem czarny rozpadnie się w oleju, a zielony smakuje jak ziemniak. Dojrzewanie przyspieszysz, wkładając plantany do papierowej torby razem z jabłkiem.",
+  "make_ahead": "Pastę z przyprawami możesz trzymać w słoiku w lodówce 3 dni. Plantany krój i smaż tego samego dnia, bo zimne kelewele traci chrupkość.",
+  "pairing": "Zimny lager albo napar z hibiskusa z imbirem i lodem.",
+  "inspired_by": "nocne stoiska uliczne w Akrze"
+ },
+ "ingredients": [
+  {"en": "For the plantains", "pl": "Plantany", "items": [
+   [4, "", "plantains", "ripe, spotted with black, about 1000 g in total", "plantany", "dojrzałe, w czarne plamy, razem ok. 1000 g"],
+   [750, "ml", "sunflower oil", "for deep-frying", "olej słonecznikowy", "do głębokiego smażenia"],
+   [80, "g", "peanuts", "roasted, to serve", "orzeszki ziemne niesolone", "prażone, do podania"]
+  ]},
+  {"en": "For the spice paste", "pl": "Pasta z przyprawami", "items": [
+   [1, "", "onion", "small, about 80 g, roughly chopped", "cebula", "mała, ok. 80 g, grubo pokrojona"],
+   [30, "g", "fresh ginger", "peeled, sliced", "świeży imbir", "obrany, w plasterkach"],
+   [2, "tbsp", "water", "", "woda", ""],
+   [1, "tsp", "cayenne pepper", "", "pieprz cayenne", ""],
+   [0.5, "tsp", "aniseed", "crushed", "anyż", "roztarty w moździerzu"],
+   [0.25, "tsp", "ground cloves", "", "goździki mielone", ""],
+   [0.25, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Blend the paste", "Blend the onion, ginger and water until smooth. Stir in the cayenne, aniseed, cloves, nutmeg and salt. The paste should be thick; a watery one makes the oil spit."],
+   "pl": ["Zmiksuj pastę", "Cebulę i imbir zmiksuj z wodą na gładko. Wmieszaj pieprz cayenne, anyż, goździki, gałkę i sól. Pasta ma być gęsta, bo od wodnistej olej będzie strzelał."]},
+  {"timer": null,
+   "en": ["Cut the plantains", "Cut off both ends of the plantains, slit the skin lengthways and peel it away. Halve the flesh lengthways and cut it on a slant into chunks of about 2 cm."],
+   "pl": ["Pokrój plantany", "Odetnij oba końce plantanów, natnij skórkę wzdłuż i zdejmij ją. Miąższ przekrój wzdłuż na pół, a potem na ukos w kawałki wielkości ok. 2 cm."]},
+  {"timer": 30,
+   "en": ["Marinate", "Turn the plantain in the paste with your hands until every piece is thinly coated. Leave for 30 minutes at room temperature, then tip into a colander to drain off any liquid."],
+   "pl": ["Zamarynuj", "Obtocz plantany w paście, najlepiej ręką, aż każdy kawałek będzie nią cienko pokryty. Odstaw na 30 minut w temperaturze pokojowej, a potem przełóż na durszlak, żeby spłynął płyn."]},
+  {"timer": 5,
+   "en": ["Fry in batches", "Heat the sunflower oil to 175°C in a deep pan, no more than half full. Fry a quarter of the plantain at a time for 4–5 minutes, stirring once or twice, until deep brown with darker corners. Let the oil come back to 175°C before the next batch."],
+   "pl": ["Smaż partiami", "W głębokim garnku, wypełnionym najwyżej do połowy, rozgrzej olej do 175°C. Wrzucaj po jednej czwartej plantanów i smaż 4–5 minut. Raz lub dwa razy zamieszaj i wyjmij, gdy będą mocno brązowe, z ciemniejszymi rogami. Przed każdą partią poczekaj, aż olej wróci do 175°C."]},
+  {"timer": null,
+   "en": ["Drain and serve", "Drain the kelewele on kitchen paper and serve within a few minutes, with the roasted peanuts scattered over or in a small bowl on the side."],
+   "pl": ["Odsącz i podaj", "Odsącz kelewele na papierowym ręczniku i podaj w ciągu kilku minut. Prażonymi orzeszkami posyp z wierzchu albo postaw je obok w miseczce."]}
+ ]
+}

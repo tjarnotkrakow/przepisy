@@ -1,0 +1,71 @@
+{
+ "slug": "shahi-tukray",
+ "category": "Dessert",
+ "country": "Pakistan",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 70, "rest": 0},
+ "serves": 6,
+ "kcal_est": 470,
+ "en": {
+  "title": "Shahi tukray",
+  "subtitle": "Fried bread triangles in saffron syrup under thick reduced milk with almonds and pistachios",
+  "cuisine": "Pakistani",
+  "tags": ["festive", "fried", "nuts", "ramadan"],
+  "intro": "Royal pieces, the Urdu name says, though the main ingredient is sliced white bread. Fried in ghee until hard and golden, it takes a quick bath in saffron syrup and stays slightly crisp under a layer of milk boiled down to a cream. Pakistani families make it for Eid and whenever guests are expected.",
+  "chef_tip": "Use bread that is a day or two old, or dry the slices for 5 minutes in the oven at 120°C. Fresh bread soaks up far more ghee and goes limp in the syrup.",
+  "make_ahead": "The reduced milk keeps for 2 days in the fridge and the fried bread for a day in a tin. Warm the syrup and put everything together shortly before serving.",
+  "pairing": "Cardamom tea without sugar.",
+  "inspired_by": "Eid tables in Lahore"
+ },
+ "pl": {
+  "title": "Shahi tukray",
+  "subtitle": "Smażone grzanki w syropie szafranowym pod gęstym mlekiem, z migdałami i pistacjami",
+  "cuisine": "pakistańska",
+  "tags": ["na święta", "smażone", "orzechy", "ramadan"],
+  "intro": "„Królewskie kawałki” robi się ze zwykłego chleba tostowego, najlepiej takiego, który już trochę obsechł. Trójkąty smaży się na ghee, aż będą złote i twarde, szybko zanurza w syropie z szafranem i polewa mlekiem odparowanym do gęstości śmietany. Spód zostaje lekko chrupiący, wierzch jest kremowy. W Pakistanie to deser na święto Id al-Fitr i na przyjście gości.",
+  "chef_tip": "Chleb powinien mieć dzień lub dwa. Świeży podsusz 5 minut w piekarniku w 120°C, inaczej wypije mnóstwo ghee i rozmoknie w syropie.",
+  "make_ahead": "Gęste mleko postoi w lodówce 2 dni, a usmażone grzanki dzień w puszce. Przed podaniem podgrzej syrop i złóż deser.",
+  "pairing": "Herbata z kardamonem, bez cukru.",
+  "inspired_by": "świąteczne stoły w Lahaurze"
+ },
+ "ingredients": [
+  {"en": "For the thick milk", "pl": "Gęste mleko", "items": [
+   [1000, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [40, "g", "granulated sugar", "", "cukier", ""],
+   [0.5, "tsp", "ground cardamom", "", "kardamon mielony", ""]
+  ]},
+  {"en": "For the syrup", "pl": "Syrop", "items": [
+   [150, "g", "granulated sugar", "", "cukier", ""],
+   [120, "ml", "water", "", "woda", ""],
+   [2, "pinch", "saffron", "about 30 threads", "szafran", "ok. 30 nitek"],
+   [3, "", "green cardamom pods", "cracked", "kardamon zielony (strąki)", "lekko rozgniecione"]
+  ]},
+  {"en": "For the bread", "pl": "Grzanki", "items": [
+   [180, "g", "white sandwich bread", "6 slices, a day or two old", "chleb tostowy", "6 kromek, jedno- lub dwudniowy"],
+   [80, "g", "ghee", "for frying", "ghee", "do smażenia"],
+   [20, "g", "flaked almonds", "", "płatki migdałów", ""],
+   [20, "g", "pistachios", "chopped", "pistacje niesolone", "posiekane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 45,
+   "en": ["Reduce the milk", "Bring the milk to the boil in a wide, heavy pan, then simmer over low to medium heat for 40–45 minutes. Stir every few minutes and scrape the skin from the sides back into the milk. When about 400 ml is left and it coats a spoon, stir in 40 g of sugar and the ground cardamom. It thickens more as it cools."],
+   "pl": ["Odparuj mleko", "Zagotuj mleko w szerokim garnku z grubym dnem, a potem gotuj 40–45 minut na małym lub średnim ogniu. Co kilka minut mieszaj i zgarniaj kożuch ze ścianek z powrotem do mleka. Gdy zostanie około 400 ml i zacznie oblepiać łyżkę, wsyp 40 g cukru i mielony kardamon. Stygnąc, jeszcze zgęstnieje."]},
+  {"timer": 5,
+   "en": ["Make the syrup", "Put 150 g of sugar, the water, saffron and cardamom pods in a small wide pan. Stir until the sugar dissolves, then boil for 4–5 minutes, until slightly sticky. Keep it warm over the lowest heat."],
+   "pl": ["Ugotuj syrop", "Do małego szerokiego rondla wsyp 150 g cukru, wlej wodę, dodaj szafran i strąki kardamonu. Mieszaj, aż cukier się rozpuści, i gotuj 4–5 minut, aż syrop zacznie się lekko kleić. Trzymaj go w cieple na najmniejszym ogniu."]},
+  {"timer": null,
+   "en": ["Cut the bread", "Trim the crusts off the 6 slices of bread and cut each one diagonally into 2 triangles, 12 in all. If the bread is still soft, dry the triangles for 5 minutes in the oven at 120°C."],
+   "pl": ["Pokrój chleb", "Odkrój skórki z 6 kromek i każdą przetnij po przekątnej na 2 trójkąty, razem 12. Jeśli chleb jest jeszcze miękki, podsusz trójkąty 5 minut w piekarniku w 120°C."]},
+  {"timer": 4,
+   "en": ["Fry in ghee", "Melt a third of the ghee in a frying pan over medium heat. Fry 4 triangles at a time for about 2 minutes on each side, until evenly deep golden and hard to the touch. Drain on kitchen paper and add more ghee for each batch."],
+   "pl": ["Usmaż na ghee", "Na patelni roztop na średnim ogniu jedną trzecią ghee. Smaż po 4 trójkąty, około 2 minut z każdej strony, aż będą równo ciemnozłote i twarde w dotyku. Osącz na ręczniku papierowym. Przed każdą partią dołóż ghee."]},
+  {"timer": null,
+   "en": ["Dip in the syrup", "Dip each triangle in the warm syrup for about 5 seconds a side; the edges should soak it up while the middle stays firm. Lay them side by side on a serving dish."],
+   "pl": ["Zanurz w syropie", "Każdy trójkąt zanurz w ciepłym syropie na około 5 sekund z każdej strony. Brzegi mają nasiąknąć, a środek pozostać twardy. Układaj grzanki obok siebie na półmisku."]},
+  {"timer": null,
+   "en": ["Top and serve", "Spoon the thick milk over the bread and scatter with the flaked almonds and pistachios. Serve warm, two pieces each, while the bread is still a little crisp, or chill for an hour if you like it soft."],
+   "pl": ["Polej i podaj", "Rozłóż na grzankach gęste mleko, posyp płatkami migdałów i pistacjami. Podawaj na ciepło, po dwie sztuki na osobę, póki chleb trochę chrupie. Kto woli miękkie, niech wstawi deser na godzinę do lodówki."]}
+ ]
+}

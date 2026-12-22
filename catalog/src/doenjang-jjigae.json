@@ -1,0 +1,72 @@
+{
+ "slug": "doenjang-jjigae",
+ "category": "Soup",
+ "country": "South Korea",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 50, "rest": 0},
+ "serves": 4,
+ "kcal_est": 220,
+ "en": {
+  "title": "Doenjang Jjigae",
+  "subtitle": "Soybean paste stew with tofu, courgette and potato",
+  "cuisine": "Korean",
+  "tags": ["tofu", "vegetables", "one pot", "weeknight"],
+  "intro": "This is what many Koreans eat on an ordinary weekday, with a bowl of rice and some kimchi on the side. Doenjang, a fermented soybean paste, tastes stronger and rougher than Japanese miso, and it can take proper boiling. A stock of kombu and dried shiitake replaces the usual anchovies, so the stew is fully vegetarian.",
+  "chef_tip": "Doenjang keeps for months in the fridge, so one tub from an Asian grocer goes a long way. Dark miso will do in an emergency, but it is milder: stir it in at the very end and do not boil it.",
+  "make_ahead": "The stock can be made a day ahead. The finished stew keeps for 2 days in the fridge, though the tofu and courgette will be softer.",
+  "pairing": "Makgeolli or a light lager; with a weekday lunch, barley tea.",
+  "inspired_by": "Korean home cooking"
+ },
+ "pl": {
+  "title": "Doenjang jjigae",
+  "subtitle": "Gęsta zupa na paście sojowej z tofu, cukinią i ziemniakami",
+  "cuisine": "koreańska",
+  "tags": ["tofu", "warzywa", "z jednego garnka", "na co dzień"],
+  "intro": "Tę zupę je się w wielu koreańskich domach na co dzień, z miską ryżu i kimchi. Doenjang, czyli fermentowana pasta z soi, ma mocniejszy smak niż japońskie miso, jest mniej gładka i nie szkodzi jej gotowanie. Zamiast wywaru na suszonych rybkach jest tu bulion z kombu i shiitake, więc zupa jest w pełni wegetariańska.",
+  "chef_tip": "Doenjang kupisz w sklepie azjatyckim albo w internecie, a otwarte pudełko postoi w lodówce wiele miesięcy. Awaryjnie możesz użyć ciemnego miso, ale jest łagodniejsze: dodaj je na samym końcu i już nie gotuj.",
+  "make_ahead": "Bulion możesz ugotować dzień wcześniej. Gotowa zupa wytrzyma w lodówce 2 dni, tylko tofu i cukinia będą bardziej miękkie.",
+  "pairing": "Makgeolli albo lekki lager, a do zwykłego obiadu herbata jęczmienna.",
+  "inspired_by": "koreańska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the kombu-mushroom stock", "pl": "Bulion z kombu i grzybów", "items": [
+   [10, "g", "dried kombu", "a piece about 10 cm long, wiped with a damp cloth", "suszone kombu", "kawałek długości około 10 cm, przetarty wilgotną ściereczką"],
+   [1000, "ml", "water", "cold", "woda", "zimna"],
+   [15, "g", "dried shiitake mushrooms", "whole", "suszone grzyby shiitake", "całe"]
+  ]},
+  {"en": "For the stew", "pl": "Zupa", "items": [
+   [3, "tbsp", "doenjang", "Korean soybean paste; check the label, some brands contain fish", "doenjang", "koreańska pasta sojowa; sprawdź skład, bo niektóre zawierają dodatek ryb"],
+   [1, "tbsp", "gochugaru", "Korean chilli flakes", "gochugaru", "koreańskie płatki chili"],
+   [1, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [350, "g", "potato", "peeled and cut into 2 cm cubes", "ziemniaki", "obrane i pokrojone w kostkę 2 cm"],
+   [200, "g", "courgette", "cut into half-moons 1 cm thick", "cukinia", "pokrojona w półplasterki grubości 1 cm"],
+   [300, "g", "block tofu", "medium or firm, drained and cut into 2 cm cubes", "tofu w kostce", "średnio twarde lub twarde, odsączone, pokrojone w kostkę 2 cm"],
+   [1, "", "spring onion", "thinly sliced", "dymka", "cienko pokrojona"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "cooked short-grain rice", "", "ugotowany ryż krótkoziarnisty", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Make the stock", "Put the kombu, shiitake and cold water in a pan and warm over a low heat for about 10 minutes, until the first small bubbles appear. Turn the heat right down and leave to infuse for 15 minutes without boiling. Remove the kombu and shiitake; discard the kombu and slice the mushroom caps."],
+   "pl": ["Ugotuj bulion", "Włóż kombu i shiitake do garnka, zalej zimną wodą i podgrzewaj na małym ogniu około 10 minut, aż pojawią się pierwsze bąbelki. Zmniejsz ogień do minimum i zaparzaj 15 minut, nie dopuszczając do wrzenia. Wyjmij kombu i grzyby; kombu wyrzuć, a kapelusze shiitake pokrój w paski."]},
+  {"timer": null,
+   "en": ["Loosen the paste", "In a small bowl, mix the doenjang with about 60 ml of the warm stock until there are no lumps other than bits of soybean. Stir in the gochugaru, soy sauce and garlic."],
+   "pl": ["Rozprowadź pastę", "W miseczce rozmieszaj doenjang w około 60 ml ciepłego bulionu, aż znikną grudki; kawałki soi mogą zostać. Dodaj gochugaru, sos sojowy i czosnek."]},
+  {"timer": 10,
+   "en": ["Cook the potatoes", "Bring the rest of the stock to the boil in a heavy pan or a Korean earthenware pot. Add the potatoes and cook over medium heat for 10 minutes, until almost tender."],
+   "pl": ["Ugotuj ziemniaki", "Resztę bulionu zagotuj w garnku z grubym dnem albo w koreańskim garnku kamionkowym. Wrzuć ziemniaki i gotuj na średnim ogniu 10 minut, aż będą prawie miękkie."]},
+  {"timer": 5,
+   "en": ["Stir in the doenjang", "Add the loosened paste to the pan and stir until it dissolves. Simmer for 5 minutes, so that the garlic loses its raw taste."],
+   "pl": ["Dodaj doenjang", "Wlej rozprowadzoną pastę do garnka i mieszaj, aż się rozpuści. Gotuj na małym ogniu 5 minut, żeby czosnek stracił surowy smak."]},
+  {"timer": 6,
+   "en": ["Add the courgette and tofu", "Add the courgette and sliced shiitake and cook for 4 minutes, until the courgette is just tender. Slide in the tofu and cook for another 2 minutes, stirring as little as possible."],
+   "pl": ["Dodaj cukinię i tofu", "Dodaj cukinię i pokrojone shiitake i gotuj 4 minuty, aż cukinia lekko zmięknie. Włóż tofu i gotuj jeszcze 2 minuty. Mieszaj jak najmniej, żeby kostki się nie rozpadły."]},
+  {"timer": null,
+   "en": ["Serve", "Taste, and add a little more soy sauce if it needs salt. Scatter with the spring onion and bring to the table bubbling hot, with a bowl of rice for each person."],
+   "pl": ["Podaj", "Spróbuj i jeśli zupa jest za mało słona, dolej odrobinę sosu sojowego. Posyp dymką i podaj bardzo gorącą, każdemu z miseczką ryżu."]}
+ ]
+}

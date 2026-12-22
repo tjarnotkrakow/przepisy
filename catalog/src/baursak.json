@@ -1,0 +1,71 @@
+{
+ "slug": "baursak",
+ "category": "Starter",
+ "country": "Kazakhstan",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 20, "rest": 90},
+ "serves": 8,
+ "kcal_est": 490,
+ "en": {
+  "title": "Baursak",
+  "subtitle": "Small puffy pillows of fried yeast dough with honey and soured cream",
+  "cuisine": "Kazakh",
+  "tags": ["bread", "fried", "sharing", "party"],
+  "intro": "No Kazakh table is laid for guests without a heap of baursak, poured straight onto the cloth between the tea bowls. They are hollow and light, only slightly sweet, and go with soup as readily as with jam. They are fried by the bowlful for weddings, funeral meals and Nauryz, the spring new year.",
+  "chef_tip": "Spoon hot oil over the tops as soon as the pieces rise to the surface and they will puff up into balls. If they brown in under a minute, the oil is too hot and the middle stays raw.",
+  "make_ahead": "Best on the day they are fried. On the next day, warm them for 4 minutes at 160°C. The dough can rise overnight in the fridge.",
+  "pairing": "Black tea with milk, as the Kazakhs drink it. On a savoury table they replace bread next to beshbarmak or a bowl of broth.",
+  "inspired_by": "the Kazakh tea table"
+ },
+ "pl": {
+  "title": "Baursaki",
+  "subtitle": "Puszyste poduszeczki z ciasta drożdżowego, smażone w oleju, z miodem i śmietaną",
+  "cuisine": "kazachska",
+  "tags": ["pieczywo", "smażone", "do dzielenia się", "na imprezę"],
+  "intro": "Na kazachskim stole baursaki leżą usypane w górkę prosto na obrusie, między czarkami z herbatą. Są lekkie, w środku prawie puste i tylko odrobinę słodkie, więc pasują i do miodu, i do zupy. Smaży się je całymi miskami: na wesela, na stypy i na Nauryz, czyli wiosenny nowy rok.",
+  "chef_tip": "Gdy tylko kawałki ciasta wypłyną, polewaj je z góry gorącym olejem, wtedy nadmą się jak piłeczki. Jeżeli brązowieją szybciej niż w minutę, olej jest za gorący i środek zostanie surowy.",
+  "make_ahead": "Najlepsze są w dniu smażenia. Następnego dnia podgrzej je 4 minuty w 160°C. Ciasto może też rosnąć przez noc w lodówce.",
+  "pairing": "Czarna herbata z mlekiem, taka jak w Kazachstanie. Bez miodu zastąpią chleb do beszbarmaku albo rosołu.",
+  "inspired_by": "kazachski stół herbaciany"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "typ 550, plus trochę do podsypywania"],
+   [7, "g", "instant dried yeast", "1 sachet", "drożdże instant", "1 saszetka"],
+   [1.5, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [200, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [60, "ml", "warm water", "", "ciepła woda", ""],
+   [1, "", "egg", "at room temperature", "jajko", "w temperaturze pokojowej"],
+   [40, "g", "unsalted butter", "melted and cooled", "masło", "roztopione i przestudzone"]
+  ]},
+  {"en": "For frying", "pl": "Smażenie", "items": [
+   [1000, "ml", "sunflower oil", "for deep frying", "olej słonecznikowy", "do smażenia w głębokim tłuszczu"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [80, "g", "honey", "", "miód", ""],
+   [160, "g", "sour cream", "", "kwaśna śmietana 18%", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the dough", "Mix the flour with the yeast, sugar and salt. Add the milk, warm water, egg and butter and knead for 8–10 minutes, until the dough is soft and smooth and no longer sticks to the bowl."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z drożdżami, cukrem i solą. Dodaj mleko, ciepłą wodę, jajko i masło. Wyrabiaj 8–10 minut, aż ciasto będzie miękkie i gładkie i przestanie kleić się do miski."]},
+  {"timer": 75,
+   "en": ["Let it rise", "Cover and leave in a warm place for 75 minutes, until doubled in size."],
+   "pl": ["Odstaw do wyrośnięcia", "Przykryj miskę i zostaw w ciepłym miejscu na 75 minut, aż ciasto podwoi objętość."]},
+  {"timer": 15,
+   "en": ["Roll and cut", "Turn the dough out onto a lightly floured surface and roll it gently into a rectangle of about 25 x 40 cm, 1 cm thick. Cut into 5 cm strips and then into 40 squares with 5 cm sides. Cover with a cloth and leave for 15 minutes."],
+   "pl": ["Rozwałkuj i pokrój", "Wyłóż ciasto na lekko podsypany blat i delikatnie rozwałkuj na prostokąt około 25 x 40 cm, gruby na 1 cm. Potnij na pasy szerokości 5 cm, a potem na 40 kwadratów o boku 5 cm. Przykryj ściereczką i odczekaj 15 minut."]},
+  {"timer": null,
+   "en": ["Heat the oil", "Pour the sunflower oil into a deep, heavy pot, no more than half full, and heat to 170°C. A scrap of dough should rise at once and brown slowly."],
+   "pl": ["Rozgrzej olej", "Wlej olej do głębokiego garnka z grubym dnem, najwyżej do połowy wysokości, i rozgrzej do 170°C. Skrawek ciasta powinien od razu wypłynąć i powoli się rumienić."]},
+  {"timer": 4,
+   "en": ["Fry in batches", "Fry 8 pieces at a time for 3–4 minutes, basting the tops with hot oil and turning them, until golden brown on all sides. Let the oil come back to 170°C before the next batch."],
+   "pl": ["Smaż partiami", "Smaż po 8 sztuk przez 3–4 minuty. Polewaj je z wierzchu gorącym olejem i obracaj, aż będą złotobrązowe ze wszystkich stron. Przed następną partią poczekaj, aż olej znów będzie miał 170°C."]},
+  {"timer": null,
+   "en": ["Drain and pile up", "Lift the baursak out with a slotted spoon and drain on kitchen paper. Heap them on the table while still warm, about 5 per person, with bowls of honey and soured cream for dipping."],
+   "pl": ["Odsącz i podaj", "Wyjmij baursaki łyżką cedzakową i odsącz na papierowym ręczniku. Jeszcze ciepłe usyp w górkę na stole, mniej więcej po 5 na osobę. Obok postaw miseczki z miodem i śmietaną do maczania."]}
+ ]
+}

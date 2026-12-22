@@ -1,0 +1,74 @@
+{
+ "slug": "crema-de-auyama",
+ "category": "Soup",
+ "country": "Dominican Republic",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 45, "rest": 0},
+ "serves": 6,
+ "kcal_est": 240,
+ "en": {
+  "title": "Crema de Auyama",
+  "subtitle": "Smooth pumpkin soup with celery, coriander, nutmeg and toasted bread",
+  "cuisine": "Dominican",
+  "tags": ["creamy soup", "vegetables", "autumn", "weeknight"],
+  "intro": "Auyama is the Dominican word for the big green-and-orange pumpkin sold by the wedge at every market. This soup is light supper food: pumpkin cooked with onion, garlic and celery, blended with a little milk and seasoned with nutmeg. Coriander stalks go into the pot and the leaves on top, which is what sets it apart from European pumpkin soups.",
+  "chef_tip": "Butternut squash belongs to the same species as Caribbean pumpkin and has the same dense, sweet flesh. With watery Halloween pumpkins, use 200 ml less stock. Hokkaido can be cooked with its skin and makes a thicker, nuttier soup.",
+  "make_ahead": "The soup keeps for 3 days in the fridge. To freeze it, leave out the milk and add it when you reheat the soup. Toast the bread fresh.",
+  "pairing": "Avocado slices with salt, and passion fruit juice.",
+  "inspired_by": "light family suppers in Santo Domingo"
+ },
+ "pl": {
+  "title": "Crema de auyama",
+  "subtitle": "Zupa krem z dyni z selerem naciowym, kolendrą i gałką muszkatołową, z grzankami",
+  "cuisine": "dominikańska",
+  "tags": ["zupa krem", "warzywa", "jesień", "na co dzień"],
+  "intro": "Auyama to po dominikańsku dynia, ta wielka, zielono-pomarańczowa, którą na targu sprzedaje się na ćwiartki. Zupę z niej je się tam na lekką kolację. Od naszych dyniowych kremów różni ją kolendra: łodyżki gotują się razem z warzywami, a listki lądują na wierzchu. Do tego trochę mleka, masła i gałki muszkatołowej, bez imbiru i bez śmietanki.",
+  "chef_tip": "Najbliższa karaibskiej jest dynia piżmowa: to ten sam gatunek, z równie zwartym i słodkim miąższem. Zwykła duża dynia ma więcej wody, więc daj do niej o 200 ml bulionu mniej. Hokkaido możesz gotować ze skórką, tylko zupa wyjdzie gęstsza.",
+  "make_ahead": "W lodówce wytrzyma 3 dni. Jeśli chcesz ją zamrozić, zrób to bez mleka i dolej je dopiero przy odgrzewaniu. Grzanki rób na świeżo.",
+  "pairing": "Plasterki awokado z solą, do picia sok z marakui.",
+  "inspired_by": "lekkie domowe kolacje w Santo Domingo"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "about 180 g, diced", "cebula", "ok. 180 g, pokrojona w kostkę"],
+   [2, "", "celery sticks", "about 80 g in total, sliced", "łodygi selera naciowego", "razem ok. 80 g, w plasterkach"],
+   [4, "", "garlic cloves", "chopped", "ząbki czosnku", "posiekane"],
+   [20, "g", "fresh coriander", "stalks and leaves separated", "świeża kolendra", "osobno łodyżki, osobno listki"],
+   [1000, "g", "butternut squash", "peeled and deseeded weight, in 3 cm chunks", "dynia piżmowa", "waga po obraniu i usunięciu pestek, w kawałkach po 3 cm"],
+   [900, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [250, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [0.25, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [1, "tsp", "fine sea salt", "or to taste", "drobna sól morska", "albo do smaku"],
+   [0.25, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [180, "g", "country bread", "in 6 slices", "chleb wiejski", "w 6 kromkach"],
+   [15, "g", "unsalted butter", "", "masło", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Soften the vegetables", "Melt the 40 g of butter in a large pot over medium-low heat. Add the onion and celery and cook for 8 minutes, stirring, until translucent. They should not brown, or the soup will lose its clean orange colour."],
+   "pl": ["Zeszklij warzywa", "W dużym garnku roztop 40 g masła na dość małym ogniu. Dodaj cebulę i seler naciowy i smaż 8 minut, mieszając, aż się zeszklą. Nie rumień ich, bo zupa straci czysty pomarańczowy kolor."]},
+  {"timer": 2,
+   "en": ["Add garlic and coriander stalks", "Chop the coriander stalks finely and add them to the pot with the garlic. Stir for 2 minutes, until fragrant."],
+   "pl": ["Dodaj czosnek i łodyżki kolendry", "Łodyżki kolendry drobno posiekaj i wrzuć do garnka razem z czosnkiem. Smaż 2 minuty, mieszając, aż zapachną."]},
+  {"timer": 25,
+   "en": ["Cook the squash", "Add the squash, the stock and the salt. Bring to the boil, cover and simmer for 20–25 minutes. The squash is ready when it breaks as soon as you press it with a spoon."],
+   "pl": ["Ugotuj dynię", "Włóż dynię, wlej bulion i dodaj sól. Zagotuj, przykryj i gotuj 20–25 minut na małym ogniu. Dynia jest gotowa, kiedy rozpada się pod naciskiem łyżki."]},
+  {"timer": null,
+   "en": ["Toast the bread", "Butter the slices of bread with the 15 g of butter. Toast them in a dry pan over medium heat for 2–3 minutes on each side, until crisp and golden, and cut into fingers or cubes."],
+   "pl": ["Zrób grzanki", "Posmaruj kromki chleba 15 g masła. Opiecz je na suchej patelni na średnim ogniu, po 2–3 minuty z każdej strony, aż będą złote i chrupiące. Pokrój w paski albo w kostkę."]},
+  {"timer": null,
+   "en": ["Blend the soup", "Blend the soup until there is no trace of celery fibres. If you use a jug blender, fill it only halfway and hold the lid down with a cloth, because hot soup spurts."],
+   "pl": ["Zmiksuj zupę", "Zmiksuj zupę tak dokładnie, żeby nie zostały w niej włókna selera. Jeśli używasz blendera kielichowego, napełnij go tylko do połowy i przytrzymaj pokrywkę ściereczką, bo gorąca zupa może wystrzelić."]},
+  {"timer": 3,
+   "en": ["Stir in the milk", "Return the soup to low heat and pour in the milk. Add the nutmeg and pepper and warm for 3 minutes without boiling. Taste and add salt if needed."],
+   "pl": ["Wlej mleko", "Postaw garnek z powrotem na małym ogniu i wlej mleko. Dopraw gałką i pieprzem i podgrzewaj 3 minuty, nie doprowadzając do wrzenia. Spróbuj i w razie potrzeby dosól."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle the soup into bowls, scatter with the coriander leaves and serve with the hot toast."],
+   "pl": ["Podaj", "Rozlej zupę do misek, posyp listkami kolendry i podaj z gorącymi grzankami."]}
+ ]
+}

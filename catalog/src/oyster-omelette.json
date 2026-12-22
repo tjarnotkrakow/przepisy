@@ -1,0 +1,73 @@
+{
+ "slug": "oyster-omelette",
+ "category": "Starter",
+ "country": "Taiwan",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 30, "rest": 0},
+ "serves": 4,
+ "kcal_est": 430,
+ "en": {
+  "title": "Taiwanese Oyster Omelette",
+  "subtitle": "Small oysters and egg set in chewy sweet potato starch, with a pink sweet-sour sauce",
+  "cuisine": "Taiwanese",
+  "tags": ["seafood", "eggs", "street food", "fried"],
+  "intro": "At a Taiwanese night market you hear the o-a-tsian stall before you see it, from the noise of spatulas on a wide iron griddle. Only half of it is an omelette; the other half is a sheet of sweet potato starch that turns see-through and springy, with crisp edges. Small oysters give salt and a taste of the sea, and the sauce of ketchup and miso is sweeter than you expect.",
+  "chef_tip": "Shelled oysters are sold frozen in larger Asian shops in Poland; thaw them overnight in the fridge. Mussels without shells are a cheaper stand-in. Fry one omelette at a time, or the starch will steam and turn gluey.",
+  "make_ahead": "The sauce keeps for 5 days in the fridge. The omelette has to be eaten straight from the pan.",
+  "pairing": "Cold light lager or iced oolong tea.",
+  "inspired_by": "Taiwanese night markets"
+ },
+ "pl": {
+  "title": "Tajwański omlet z ostrygami",
+  "subtitle": "Małe ostrygi i jajko w sprężystym cieście ze skrobi z batatów, z różowym słodko-kwaśnym sosem",
+  "cuisine": "tajwańska",
+  "tags": ["owoce morza", "jajka", "street food", "smażone"],
+  "intro": "Na nocnym targu w Tajpej stoisko z o-a-tsian najpierw słychać: łopatki stukają o wielką żeliwną płytę. Omletem jest to danie tylko w połowie. Reszta to placek ze skrobi z batatów, przejrzysty i ciągnący w środku, a chrupiący na brzegach. Do tego małe, słone ostrygi, garść zieleniny i sos z ketchupu i miso, wyraźnie słodki.",
+  "chef_tip": "Mrożone mięso ostryg bywa w większych sklepach azjatyckich. Rozmrażaj je przez noc w lodówce. Taniej wyjdzie z mięsem omułków. Smaż po jednym omlecie, bo na pełnej patelni skrobia, zamiast się smażyć, zmieni się w klej.",
+  "make_ahead": "Sos wytrzyma w lodówce 5 dni. Sam omlet trzeba zjeść prosto z patelni.",
+  "pairing": "Zimne jasne piwo albo mrożona herbata oolong.",
+  "inspired_by": "tajwańskie nocne targi"
+ },
+ "ingredients": [
+  {"en": "For the omelettes", "pl": "Omlety", "items": [
+   [320, "g", "shucked oysters", "small, drained weight, fresh or thawed", "mięso ostryg", "małe sztuki, waga po odsączeniu, świeże lub rozmrożone"],
+   [80, "g", "sweet potato starch", "or half potato, half tapioca starch", "skrobia z batatów", "albo pół na pół ziemniaczana i z tapioki"],
+   [240, "ml", "cold water", "plus more for rinsing the oysters", "zimna woda", "plus trochę do opłukania ostryg"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.25, "tsp", "ground white pepper", "", "biały pieprz mielony", ""],
+   [2, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone"],
+   [2, "", "pak choi", "about 120 g each, cut into strips", "kapusty pak choi", "ok. 120 g każda, pokrojone w paski"],
+   [4, "", "eggs", "", "jajka", ""],
+   [6, "tbsp", "neutral oil", "for frying, or lard", "olej o neutralnym smaku", "do smażenia, albo smalec"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [3, "tbsp", "tomato ketchup", "", "ketchup", ""],
+   [1, "tbsp", "white miso", "", "białe miso", ""],
+   [1.5, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1, "tbsp", "rice vinegar", "", "ocet ryżowy", ""],
+   [2, "tsp", "cornflour", "", "skrobia kukurydziana", ""],
+   [120, "ml", "water", "", "woda", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 2,
+   "en": ["Cook the sauce", "Whisk the ketchup, miso, sugar, rice vinegar and cornflour with the 120 ml of water in a small pan until smooth. Bring to the boil, stirring, and simmer for 2 minutes, until thick and glossy. Keep warm."],
+   "pl": ["Ugotuj sos", "W rondelku rozmieszaj na gładko ketchup, miso, cukier, ocet ryżowy i skrobię kukurydzianą ze 120 ml wody. Zagotuj, mieszając, i gotuj 2 minuty, aż sos zgęstnieje i nabierze połysku. Trzymaj w cieple."]},
+  {"timer": null,
+   "en": ["Clean the oysters", "Stir the oysters gently in a bowl of salted cold water, using a pinch of the salt, and feel for bits of shell. Drain and dry them well on kitchen paper; wet oysters spit in the pan."],
+   "pl": ["Oczyść ostrygi", "Do miski z zimną wodą wsyp szczyptę odmierzonej soli, włóż ostrygi, delikatnie je przemieszaj i wybierz okruchy muszli. Odcedź i dobrze osusz papierowym ręcznikiem, bo mokre będą pryskać."]},
+  {"timer": null,
+   "en": ["Mix the starch batter", "Stir the sweet potato starch into the 240 ml of cold water with the remaining salt, white pepper and spring onions. It will look like thin milk. The starch settles quickly, so stir it again each time you use it."],
+   "pl": ["Rozmieszaj skrobię", "Skrobię z batatów wsyp do 240 ml zimnej wody, dodaj resztę soli, biały pieprz i dymkę. Płyn będzie rzadki jak mleko. Skrobia szybko opada, więc mieszaj go przed każdym nabraniem."]},
+  {"timer": 3,
+   "en": ["Fry the oysters and starch", "Heat 1 tablespoon of oil in a 24 cm non-stick pan over medium-high heat. Fry a quarter of the oysters for 1 minute, until their edges curl. Stir the batter, pour a quarter of it (about 80 ml) around them and cook for 2 minutes, until it turns from white to see-through."],
+   "pl": ["Usmaż ostrygi ze skrobią", "Na patelni z nieprzywierającą powłoką, średnicy 24 cm, rozgrzej 1 łyżkę oleju na dość dużym ogniu. Smaż jedną czwartą ostryg 1 minutę, aż brzegi im się podwiną. Zamieszaj skrobię, wlej dookoła jedną czwartą (ok. 80 ml) i smaż 2 minuty, aż z białej zrobi się przejrzysta."]},
+  {"timer": 3,
+   "en": ["Add the egg and greens", "Break 1 egg on top, pierce the yolk and spread it roughly over the starch. Scatter with a quarter of the pak choi. When the egg is almost set, run ½ tablespoon of oil around the edge, turn the omelette and fry for 2 minutes, until the greens are tender, the oysters firm and the edges crisp."],
+   "pl": ["Dodaj jajko i pak choi", "Na wierzch wbij 1 jajko, przebij żółtko i rozprowadź je byle jak po skrobi. Posyp jedną czwartą pak choi. Gdy jajko prawie się zetnie, wlej po brzegu ½ łyżki oleju, odwróć omlet i smaż 2 minuty. Kapusta ma zmięknąć, ostrygi stężeć, a brzegi zrobić się chrupiące."]},
+  {"timer": null,
+   "en": ["Sauce and serve", "Slide the omelette onto a plate and spoon over a quarter of the warm sauce. Serve at once and fry the other 3 in the same way, with the remaining eggs and fresh oil each time."],
+   "pl": ["Polej i podaj", "Zsuń omlet na talerz, polej jedną czwartą ciepłego sosu i od razu podawaj. Tak samo usmaż pozostałe 3, za każdym razem na świeżym oleju i z kolejnym jajkiem."]}
+ ]
+}

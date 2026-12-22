@@ -1,0 +1,82 @@
+{
+ "slug": "konigsberger-klopse",
+ "category": "Main",
+ "country": "Germany",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 55, "rest": 0},
+ "serves": 4,
+ "kcal_est": 860,
+ "en": {
+  "title": "Königsberger Klopse",
+  "subtitle": "Poached veal and pork meatballs in a white caper sauce, with potatoes and beetroot",
+  "cuisine": "German",
+  "tags": ["veal", "pork", "sauce", "family dinner"],
+  "intro": "The name comes from Königsberg in East Prussia, today's Kaliningrad, but the dish is cooked all over Germany. The meatballs are poached, never fried, so they stay pale and tender. Anchovies season them from within, and the sauce is made from the poaching stock with cream, lemon and plenty of capers. Boiled potatoes and beetroot belong on the plate.",
+  "chef_tip": "Keep the stock just below a simmer, at about 85–90°C: a rolling boil breaks the meatballs up and makes them tough. The anchovies do not taste of fish here, only of salt and meat, so do not leave them out.",
+  "make_ahead": "The meatballs keep in their sauce for 2 days in the fridge; warm them slowly and do not let the sauce boil. Leftover stock makes a good base for soup.",
+  "pairing": "A dry Riesling, or a cold Pilsner.",
+  "inspired_by": "the old cooking of East Prussia"
+ },
+ "pl": {
+  "title": "Klopsy królewieckie",
+  "subtitle": "Gotowane klopsy cielęco-wieprzowe w białym sosie z kaparami, z ziemniakami i burakami",
+  "cuisine": "niemiecka",
+  "tags": ["cielęcina", "wieprzowina", "z sosem", "rodzinny obiad"],
+  "intro": "Pochodzą z dawnego Królewca, ale gotuje się je w całych Niemczech, a pamięta się o nich też na Warmii i Mazurach. Tych klopsów się nie smaży: dochodzą powoli w bulionie, dlatego są jasne i delikatne. Z tego samego bulionu powstaje sos ze śmietanką, cytryną i dużą ilością kaparów. Do tego ziemniaki i buraki.",
+  "chef_tip": "Bulion nie może wrzeć, trzymaj go w okolicach 85–90°C. We wrzącym klopsy się rozpadają i twardnieją. Nie rezygnuj z anchois: ryby w ogóle nie czuć, a mięso jest dzięki nim lepiej doprawione.",
+  "make_ahead": "Klopsy w sosie wytrzymają w lodówce 2 dni. Podgrzewaj je powoli, żeby sos się nie zagotował. Resztę bulionu zużyj na zupę.",
+  "pairing": "Wytrawny riesling albo zimny pilzner.",
+  "inspired_by": "dawna kuchnia Prus Wschodnich"
+ },
+ "ingredients": [
+  {"en": "For the meatballs", "pl": "Klopsy", "items": [
+   [1, "", "white roll", "stale, about 50 g", "kajzerka", "czerstwa, ok. 50 g"],
+   [100, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [60, "g", "unsalted butter", "20 g for the onion, 40 g for the sauce", "masło", "20 g do cebuli, 40 g do sosu"],
+   [1, "", "onion", "about 100 g, finely chopped", "cebula", "ok. 100 g, drobno posiekana"],
+   [300, "g", "veal mince", "or beef mince", "mielona cielęcina", "albo mielona wołowina"],
+   [300, "g", "pork mince", "", "mielona wieprzowina", ""],
+   [4, "", "anchovy fillets", "finely chopped", "filety anchois", "drobno posiekane"],
+   [1, "", "egg", "", "jajko", ""],
+   [1, "tsp", "lemon zest", "", "skórka otarta z cytryny", ""],
+   [1, "tsp", "fine sea salt", "plus more for the potatoes and beetroot", "drobna sól morska", "plus trochę do ziemniaków i buraków"],
+   [0.5, "tsp", "ground white pepper", "", "biały pieprz mielony", ""]
+  ]},
+  {"en": "For poaching and the sauce", "pl": "Bulion i sos", "items": [
+   [1200, "ml", "veal stock", "or light beef stock", "bulion cielęcy", "albo lekki wołowy"],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [150, "ml", "double cream", "", "śmietanka 36%", ""],
+   [40, "g", "capers", "drained", "kapary", "odsączone"],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [0.5, "tsp", "granulated sugar", "", "cukier", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [800, "g", "potatoes", "peeled", "ziemniaki", "obrane"],
+   [400, "g", "beetroot", "cooked and peeled, sliced", "buraki", "ugotowane i obrane, w plasterkach"],
+   [1, "tbsp", "apple cider vinegar", "", "ocet jabłkowy", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Soak the roll and soften the onion", "Tear the roll into pieces and leave it in the milk for 10 minutes. Meanwhile cook the onion in 20 g of butter over a low heat for about 6 minutes, until soft but pale, and let it cool. Dress the beetroot with the vinegar and a pinch of salt."],
+   "pl": ["Namocz bułkę i zeszklij cebulę", "Porwij kajzerkę na kawałki i namocz w mleku przez 10 minut. W tym czasie szklij cebulę na 20 g masła, około 6 minut na małym ogniu, tak żeby się nie zrumieniła. Ostudź ją. Buraki skrop octem i oprósz szczyptą soli."]},
+  {"timer": null,
+   "en": ["Mix and shape", "Squeeze the roll out well. Mix it with both kinds of mince, the onion, anchovies, egg, lemon zest, 1 teaspoon of salt and the white pepper, kneading for 2 minutes until the mixture holds together. With wet hands shape 12 balls of about 70 g."],
+   "pl": ["Wyrób masę i uformuj klopsy", "Dobrze odciśnij bułkę. Połącz ją z oboma rodzajami mięsa, cebulą, anchois, jajkiem, skórką z cytryny, 1 łyżeczką soli i białym pieprzem. Wyrabiaj 2 minuty, aż masa będzie spójna. Mokrymi dłońmi uformuj 12 kulek po około 70 g."]},
+  {"timer": 15,
+   "en": ["Poach the meatballs", "Bring the stock to the boil in a wide pot with the bay leaf and allspice, then turn the heat down until the surface barely trembles. Lower in the meatballs and poach for 15 minutes, until they are cooked through (74°C inside). Lift them out and cover. Strain the stock."],
+   "pl": ["Ugotuj klopsy w bulionie", "W szerokim garnku zagotuj bulion z liściem laurowym i zielem angielskim, po czym zmniejsz ogień, żeby powierzchnia ledwo drżała. Włóż klopsy i gotuj 15 minut, aż dojdą w środku (74°C). Wyjmij je i przykryj, a bulion przecedź."]},
+  {"timer": 20,
+   "en": ["Boil the potatoes", "While the meatballs poach, cover the potatoes with salted cold water, bring to the boil and cook for about 20 minutes, until tender. Drain and let them steam dry."],
+   "pl": ["Ugotuj ziemniaki", "Kiedy klopsy są w bulionie, zalej ziemniaki zimną osoloną wodą i od zagotowania gotuj około 20 minut do miękkości. Odcedź i odparuj."]},
+  {"timer": 10,
+   "en": ["Make the white sauce", "Melt 40 g of butter in a saucepan, stir in the flour and cook for 2 minutes without letting it brown. Whisk in 600 ml of the strained stock a little at a time and simmer for 8 minutes, stirring, until smooth and thick."],
+   "pl": ["Zrób biały sos", "Rozpuść w rondlu 40 g masła, wsyp mąkę i smaż 2 minuty, pilnując, żeby zasmażka nie ściemniała. Wlewaj po trochu 600 ml przecedzonego bulionu, cały czas mieszając trzepaczką. Gotuj 8 minut na małym ogniu, aż sos będzie gładki i gęsty."]},
+  {"timer": 5,
+   "en": ["Finish with capers and serve", "Stir in the cream, capers, lemon juice and sugar. The sauce should be clearly sour and salty, so taste and adjust it. Warm the meatballs in it for 5 minutes without boiling. Serve 3 per person, with the potatoes and beetroot."],
+   "pl": ["Dodaj kapary i podaj", "Wlej śmietankę, dodaj kapary, sok z cytryny i cukier. Sos powinien być wyraźnie kwaskowy i słony, więc spróbuj i w razie potrzeby dopraw. Podgrzewaj w nim klopsy 5 minut, nie dopuszczając do wrzenia. Podawaj po 3 na osobę, z ziemniakami i burakami."]}
+ ]
+}

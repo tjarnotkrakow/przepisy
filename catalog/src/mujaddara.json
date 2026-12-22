@@ -1,0 +1,76 @@
+{
+ "slug": "mujaddara",
+ "category": "Main",
+ "country": "Lebanon",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 45, "rest": 10},
+ "serves": 4,
+ "kcal_est": 580,
+ "en": {
+  "title": "Mujaddara",
+  "subtitle": "Lentils and rice with plenty of dark caramelised onions and cold yoghurt",
+  "cuisine": "Lebanese",
+  "tags": ["lentils", "rice", "budget", "comfort food"],
+  "intro": "Lentils, rice and onions are nearly the whole shopping list, and the onions do most of the work. Some are cooked with the lentils and the rest are fried until dark brown, sweet and a little crisp. In Lebanon it is an everyday, inexpensive dinner, eaten with yoghurt or a sharp salad.",
+  "chef_tip": "The onions must go really brown, not just golden, because the colour and flavour of the dish come from them. Do not use red lentils: they turn to mush. Brown or green ones keep their shape.",
+  "make_ahead": "It keeps for 3 days in the fridge. Reheat it covered with a splash of water, and store the crisp onions separately so that they do not go soft.",
+  "pairing": "Ayran, or a tomato and cucumber salad with lemon.",
+  "inspired_by": "Lebanese home cooking"
+ },
+ "pl": {
+  "title": "Mujaddara",
+  "subtitle": "Soczewica z ryżem, dużą ilością mocno zrumienionej cebuli i zimnym jogurtem",
+  "cuisine": "libańska",
+  "tags": ["soczewica", "ryż", "tanie", "comfort food"],
+  "intro": "Soczewica, ryż i cebula – to prawie cała lista zakupów, a najważniejsza jest cebula. Część gotuje się razem z soczewicą, a resztę smaży tak długo, aż będzie ciemnobrązowa, słodka i miejscami chrupiąca. W Libanie to zwykły, tani obiad, podawany z jogurtem albo kwaśną sałatką.",
+  "chef_tip": "Cebula musi być naprawdę brązowa, a nie tylko złota, bo to ona daje całemu daniu kolor i smak. Nie używaj czerwonej soczewicy, bo się rozgotuje. Brązowa i zielona zachowają kształt.",
+  "make_ahead": "W lodówce postoi 3 dni. Odgrzewaj pod przykryciem z odrobiną wody, a smażoną cebulę trzymaj osobno, żeby nie zmiękła.",
+  "pairing": "Ajran albo sałatka z pomidorów i ogórków z sokiem z cytryny.",
+  "inspired_by": "libańska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the fried onions", "pl": "Smażona cebula", "items": [
+   [500, "g", "onions", "about 4 medium, thinly sliced", "cebula", "ok. 4 średnie, pokrojone w cienkie piórka"],
+   [4, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the lentils and rice", "pl": "Soczewica z ryżem", "items": [
+   [200, "g", "onions", "about 2 small, finely chopped", "cebula", "ok. 2 małe, drobno pokrojone"],
+   [1, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [200, "g", "brown lentils", "or green, rinsed", "brązowa soczewica", "albo zielona, opłukana"],
+   [150, "g", "long-grain rice", "rinsed", "ryż długoziarnisty", "opłukany"],
+   [900, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [1.5, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [0.25, "tsp", "ground cinnamon", "", "cynamon mielony", ""],
+   [5, "", "allspice berries", "", "ziaren ziela angielskiego", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1, "tsp", "fine sea salt", "or less if the stock is salty", "drobna sól morska", "mniej, jeśli bulion jest słony"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [200, "g", "plain yoghurt", "full-fat, cold", "jogurt naturalny", "pełnotłusty, zimny"],
+   [1, "", "lemon", "cut into wedges", "cytryna", "pokrojona w cząstki"],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 40,
+   "en": ["Fry the onions", "Heat the 4 tablespoons of olive oil in a wide, heavy pan over medium heat. Add the 500 g sliced onions and half a teaspoon of salt and fry for 35–40 minutes. Stir now and then at first and more often once they colour, adding a spoonful of water if they catch. They should be dark brown with crisp edges."],
+   "pl": ["Usmaż cebulę", "Na szerokiej patelni z grubym dnem rozgrzej 4 łyżki oliwy na średnim ogniu. Wrzuć 500 g cebuli w piórkach i pół łyżeczki soli i smaż 35–40 minut. Na początku mieszaj co jakiś czas, a gdy zacznie się rumienić, częściej. Jeśli przywiera, dolej łyżkę wody. Ma być ciemnobrązowa, z chrupiącymi brzegami."]},
+  {"timer": 6,
+   "en": ["Fry the spices", "Meanwhile, heat 1 tablespoon of olive oil in a large pot and soften the chopped onions for 5 minutes. Add the cumin, cinnamon, allspice and pepper and stir for 1 minute, until fragrant."],
+   "pl": ["Podsmaż przyprawy", "W tym czasie w dużym garnku rozgrzej 1 łyżkę oliwy i szklij drobno pokrojoną cebulę przez 5 minut. Wsyp kumin, cynamon, ziele angielskie i pieprz i mieszaj 1 minutę, aż przyprawy zapachną."]},
+  {"timer": 20,
+   "en": ["Cook the lentils", "Add the lentils and stock, bring to the boil and cover. Simmer over low heat for about 20 minutes, until the lentils are almost tender but still whole."],
+   "pl": ["Ugotuj soczewicę", "Dodaj soczewicę i bulion, zagotuj i przykryj. Gotuj na małym ogniu około 20 minut, aż soczewica będzie prawie miękka, ale jeszcze cała."]},
+  {"timer": 15,
+   "en": ["Add the rice", "Stir in the rice and 1 teaspoon of salt. The liquid should stand about 1 cm above the rice; add hot water if it does not. Cover and cook over the lowest heat for 15 minutes without stirring, until the liquid has been absorbed."],
+   "pl": ["Dodaj ryż", "Wsyp ryż i 1 łyżeczkę soli i zamieszaj. Płyn powinien sięgać około 1 cm ponad ryż, w razie potrzeby dolej gorącej wody. Przykryj i gotuj na najmniejszym ogniu 15 minut, już nie mieszając, aż płyn się wchłonie."]},
+  {"timer": 10,
+   "en": ["Rest and fold", "Take the pot off the heat and leave covered for 10 minutes. Remove the allspice, then fork in a third of the fried onions. Taste and add salt if needed."],
+   "pl": ["Odstaw i wymieszaj", "Zdejmij garnek z ognia i zostaw pod przykryciem na 10 minut. Wyjmij ziele angielskie i widelcem wmieszaj jedną trzecią smażonej cebuli. Spróbuj i w razie potrzeby dosól."]},
+  {"timer": null,
+   "en": ["Serve", "Pile the lentils and rice onto a platter and cover with the rest of the onions. Scatter with parsley and serve with cold yoghurt and lemon wedges. It is just as good at room temperature."],
+   "pl": ["Podaj", "Wyłóż soczewicę z ryżem na półmisek i przykryj resztą cebuli. Posyp natką i podaj z zimnym jogurtem i cząstkami cytryny. W temperaturze pokojowej smakuje równie dobrze."]}
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "malu-cutlets",
+ "category": "Starter",
+ "country": "Sri Lanka",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 45, "rest": 20},
+ "serves": 6,
+ "kcal_est": 410,
+ "en": {
+  "title": "Malu Cutlets",
+  "subtitle": "Small crumbed balls of tinned mackerel and potato with curry leaves and pepper",
+  "cuisine": "Sri Lankan",
+  "tags": ["fish", "fried", "party", "snack"],
+  "intro": "Sri Lankans buy these by the paper bag for a journey and serve them at birthdays and with afternoon tea. Malu means fish; the word cutlet was left behind by the British; everything else is local: curry leaves, green chilli, lime and a lot of black pepper. They are no bigger than a ping-pong ball, crisp outside, soft and peppery within.",
+  "chef_tip": "The mixture must be dry. Drain the fish well, let the boiled potatoes steam off, and cook the leek until no moisture is left; otherwise the balls burst in the oil.",
+  "make_ahead": "Crumb the balls and keep them in the fridge for a day, or freeze them for 2 months and fry from frozen at 160°C for about 6 minutes.",
+  "pairing": "Hot Ceylon tea with milk, or a ginger beer at a party.",
+  "inspired_by": "Sri Lankan short eats"
+ },
+ "pl": {
+  "title": "Malu cutlets",
+  "subtitle": "Małe panierowane kotleciki z makreli z puszki i ziemniaków, z liśćmi curry i pieprzem",
+  "cuisine": "lankijska",
+  "tags": ["ryby", "smażone", "na imprezę", "przekąska"],
+  "intro": "Na Sri Lance kupuje się je w papierowej torebce na drogę, podaje na urodzinach i do popołudniowej herbaty. „Malu” to po syngalesku ryba, słowo „cutlets” zostawili Brytyjczycy, ale smak jest miejscowy: liście curry, zielone chili, limonka i dużo czarnego pieprzu. Kotleciki są nie większe od piłeczki pingpongowej, z wierzchu chrupiące, w środku miękkie i pieprzne.",
+  "chef_tip": "Masa musi być sucha. Dobrze odsącz rybę, daj ziemniakom odparować i smaż por tak długo, aż nie będzie w nim wody. Z mokrej masy kotleciki popękają w oleju.",
+  "make_ahead": "Opanierowane kotleciki mogą poleżeć dzień w lodówce albo 2 miesiące w zamrażarce. Zamrożone smaż bez rozmrażania w 160°C, około 6 minut.",
+  "pairing": "Gorąca herbata cejlońska z mlekiem, a na imprezie piwo imbirowe.",
+  "inspired_by": "lankijskie przekąski „short eats”"
+ },
+ "ingredients": [
+  {"en": "For the mixture", "pl": "Masa", "items": [
+   [400, "g", "floury potatoes", "", "ziemniaki mączyste", ""],
+   [1500, "ml", "water", "for boiling the potatoes", "woda", "do gotowania ziemniaków"],
+   [300, "g", "tinned mackerel", "in brine, drained weight; or tuna", "makrela z puszki", "w sosie własnym, po odsączeniu; albo tuńczyk"],
+   [2, "tbsp", "coconut oil", "", "olej kokosowy", ""],
+   [1, "", "onion", "about 100 g, finely chopped", "cebula", "ok. 100 g, drobno posiekana"],
+   [1, "", "leek", "white part only, about 100 g, finely sliced", "por", "tylko biała część, ok. 100 g, drobno pokrojona"],
+   [2, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [10, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [2, "", "green chillies", "finely chopped", "zielone papryczki chili", "drobno posiekane"],
+   [10, "", "curry leaves", "finely shredded", "liści curry", "drobno pokrojonych"],
+   [1.5, "tsp", "black pepper", "coarsely ground", "czarny pieprz mielony", "grubo zmielony"],
+   [1, "tsp", "fine sea salt", "plus extra for the potatoes", "drobna sól morska", "plus trochę do ziemniaków"],
+   [1, "tbsp", "lime juice", "", "sok z limonki", ""]
+  ]},
+  {"en": "For coating and frying", "pl": "Panierka i smażenie", "items": [
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [2, "", "eggs", "", "jajka", ""],
+   [120, "g", "breadcrumbs", "fine", "bułka tarta", "drobna"],
+   [750, "ml", "sunflower oil", "for deep frying", "olej słonecznikowy", "do głębokiego smażenia"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [6, "tbsp", "tomato ketchup", "", "ketchup", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Boil the potatoes", "Boil the potatoes in their skins in salted water for about 25 minutes, until tender. Drain, peel while still warm and mash without any butter or milk. Leave the mash uncovered so that the steam escapes."],
+   "pl": ["Ugotuj ziemniaki", "Ugotuj ziemniaki w mundurkach w osolonej wodzie, około 25 minut. Odcedź, obierz jeszcze ciepłe i utłucz, bez masła i mleka. Zostaw je bez przykrycia, żeby odparowały."]},
+  {"timer": 8,
+   "en": ["Fry the aromatics", "Heat the coconut oil in a frying pan and cook the onion and leek over a medium heat for 6–7 minutes, until soft and dry but not brown. Add the garlic, ginger, green chillies and curry leaves and stir for 1 minute more."],
+   "pl": ["Podsmaż warzywa", "Rozgrzej na patelni olej kokosowy i smaż cebulę z porem na średnim ogniu 6–7 minut, aż zmiękną i stracą wodę, ale się nie zrumienią. Dodaj czosnek, imbir, zielone chili i liście curry i mieszaj jeszcze 1 minutę."]},
+  {"timer": null,
+   "en": ["Mix in the fish", "Take out the larger bones of the mackerel and flake the flesh into the pan. Stir for a minute to dry it, then tip everything into the mashed potato. Add the pepper, salt and lime juice, mix with your hands and taste. It should be distinctly peppery."],
+   "pl": ["Dodaj rybę", "Wyjmij z makreli grubsze ości, rozdrobnij mięso i wrzuć na patelnię. Mieszaj minutę, żeby trochę wyschło, i przełóż wszystko do ziemniaków. Dodaj pieprz, sól i sok z limonki, wyrób masę rękami i spróbuj. Pieprz ma być wyraźnie wyczuwalny."]},
+  {"timer": 20,
+   "en": ["Roll and chill", "Shape the cooled mixture into 24 balls of about 35 g, pressing firmly so that there are no cracks. Put them on a tray in the fridge for 20 minutes to firm up."],
+   "pl": ["Uformuj i schłodź", "Z ostudzonej masy uformuj 24 kulki, po około 35 g. Mocno je ściskaj, żeby nie było pęknięć. Ułóż na tacy i wstaw na 20 minut do lodówki, żeby stężały."]},
+  {"timer": null,
+   "en": ["Coat the balls", "Beat the eggs in one bowl and put the flour and breadcrumbs in two others. Roll each ball in flour, then in egg, then in breadcrumbs, pressing the crumbs on. Make sure that no bare patches are left."],
+   "pl": ["Opanieruj kulki", "W jednej misce roztrzep jajka, do dwóch pozostałych wsyp mąkę i bułkę tartą. Każdą kulkę obtocz najpierw w mące, potem w jajku, a na końcu w bułce, dociskając panierkę. Nie zostawiaj gołych miejsc."]},
+  {"timer": 3,
+   "en": ["Fry until golden", "Heat the sunflower oil to 175°C in a deep pan. Fry 6 balls at a time for about 3 minutes, turning them, until evenly deep golden. The filling is already cooked, so it only has to heat through. Drain on kitchen paper."],
+   "pl": ["Usmaż na złoto", "W głębokim garnku rozgrzej olej słonecznikowy do 175°C. Smaż po 6 kulek, około 3 minut, obracając, aż będą równo i mocno złote. W środku wszystko jest już gotowe, ma się tylko zagrzać. Odsącz na papierowym ręczniku."]},
+  {"timer": null,
+   "en": ["Serve", "Serve hot or at room temperature, 4 per person, with ketchup for dipping. In Sri Lanka the ketchup is usually a sweet one spiked with chilli."],
+   "pl": ["Podaj", "Podawaj gorące albo w temperaturze pokojowej, po 4 na osobę, z ketchupem do maczania. Na Sri Lance podaje się zwykle ketchup słodki, z dodatkiem chili."]}
+ ]
+}

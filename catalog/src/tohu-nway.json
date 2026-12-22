@@ -1,0 +1,73 @@
+{
+ "slug": "tohu-nway",
+ "category": "Soup",
+ "country": "Myanmar",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 40, "rest": 30},
+ "serves": 4,
+ "kcal_est": 780,
+ "en": {
+  "title": "Tohu Nway",
+  "subtitle": "Warm chickpea-flour cream over rice noodles, with garlic oil, peanuts and chilli",
+  "cuisine": "Burmese",
+  "tags": ["noodles", "vegan", "comfort food", "chowder"],
+  "intro": "The name means 'warm tofu', yet the only soya in the bowl is the sauce. Shan cooks stir chickpea flour and water over the fire until it is as thick as custard, then pour it hot over rice noodles; whatever is left over sets and is sliced or fried the next day. The cream itself is mild, so most of the flavour comes from garlic oil, soy sauce, peanuts and sour pickled mustard greens.",
+  "chef_tip": "Stir without a break once the mixture gets warm, and keep cooking after it has thickened: the raw, beany taste goes only after about 15 minutes. If lumps appear, use a stick blender.",
+  "make_ahead": "The garlic oil keeps for 3 days in a jar in the fridge, the toasted peanuts for a week. Cook the chickpea cream fresh, as it sets when it cools; pour leftovers into a dish, chill, and fry the slices.",
+  "pairing": "Weak green tea, which is served free with every bowl in Shan noodle shops.",
+  "inspired_by": "noodle shops around Inle Lake in Shan State"
+ },
+ "pl": {
+  "title": "Tohu nway",
+  "subtitle": "Gorący krem z mąki z ciecierzycy na makaronie ryżowym, z olejem czosnkowym i orzeszkami",
+  "cuisine": "birmańska",
+  "tags": ["kluski i nudle", "wegańskie", "comfort food", "gęsta zupa"],
+  "intro": "Nazwa znaczy „ciepłe tofu”, ale soi jest tu tylko tyle, co w sosie. W stanie Szan mąkę z ciecierzycy gotuje się z wodą, aż zgęstnieje jak budyń, i gorącą wylewa na makaron ryżowy. To, co zostanie w garnku, zastyga i następnego dnia trafia w plastrach na patelnię. Sam krem jest łagodny – smak dają mu olej czosnkowy, sos sojowy, orzeszki i kwaśna kiszona gorczyca.",
+  "chef_tip": "Gdy masa zrobi się ciepła, nie przestawaj mieszać, a po zgęstnieniu gotuj ją dalej. Surowy, grochowy posmak znika dopiero po około 15 minutach. Na grudki najlepszy jest blender ręczny.",
+  "make_ahead": "Olej czosnkowy trzymaj w słoiku w lodówce, do 3 dni; prażone orzeszki wytrzymają tydzień. Krem ugotuj tuż przed podaniem, bo stygnąc, tężeje. Resztę wylej do miski, schłodź, pokrój w plastry i usmaż.",
+  "pairing": "Słaba zielona herbata – w szańskich barach stawia się ją na stole za darmo do każdej miski.",
+  "inspired_by": "bary z makaronem nad jeziorem Inle w stanie Szan"
+ },
+ "ingredients": [
+  {"en": "Chickpea cream", "pl": "Krem z ciecierzycy", "items": [
+   [200, "g", "gram flour", "sifted", "mąka z ciecierzycy", "przesiana"],
+   [1600, "ml", "water", "cold", "woda", "zimna"],
+   [0.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "Garlic oil", "pl": "Olej czosnkowy", "items": [
+   [8, "", "garlic cloves", "finely chopped", "ząbków czosnku", "drobno posiekanych"],
+   [6, "tbsp", "groundnut oil", "or rapeseed oil", "olej arachidowy", "albo rzepakowy"]
+  ]},
+  {"en": "Noodles and toppings", "pl": "Makaron i dodatki", "items": [
+   [320, "g", "flat rice noodles", "3–5 mm wide, dry weight", "makaron ryżowy wstążki", "szerokość 3–5 mm, waga suchego"],
+   [4, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [70, "g", "peanuts", "", "orzeszki ziemne niesolone", ""],
+   [2, "tbsp", "sesame seeds", "", "sezam", ""],
+   [120, "g", "pickled mustard greens", "rinsed and chopped; or well-drained sauerkraut", "kiszona gorczyca chińska", "opłukana i posiekana; albo dobrze odciśnięta kiszona kapusta"],
+   [4, "tsp", "chilli oil", "with the flakes", "olej chili", "razem z płatkami"],
+   [20, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the flour", "Whisk the gram flour with a little of the cold water to a smooth paste, then with the rest of the 1600 ml, the turmeric and the salt. Leave for 30 minutes and pour through a fine sieve into a heavy pot, pressing out any lumps."],
+   "pl": ["Namocz mąkę", "Rozmieszaj mąkę z ciecierzycy z odrobiną zimnej wody na gładką pastę, a potem wlej resztę z 1600 ml, wsyp kurkumę i sól. Odstaw na 30 minut i przelej przez gęste sito do garnka z grubym dnem, przecierając grudki."]},
+  {"timer": 10,
+   "en": ["Toast the peanuts and sesame", "Toast the peanuts in a dry pan for 6–8 minutes, shaking it, until they are freckled brown. Tip them out, then toast the sesame seeds for 1–2 minutes, until they start to jump. Crush the peanuts roughly in a mortar."],
+   "pl": ["Upraż orzeszki i sezam", "Praż orzeszki na suchej patelni 6–8 minut, potrząsając nią, aż dostaną brązowych plamek. Przesyp je, a na tej samej patelni upraż sezam, 1–2 minuty, aż ziarenka zaczną podskakiwać. Orzeszki grubo utłucz w moździerzu."]},
+  {"timer": 5,
+   "en": ["Make the garlic oil", "Warm the garlic in the groundnut oil over medium-low heat for about 5 minutes, stirring, until it is the colour of straw. Pour everything into a cold bowl at once, otherwise it will burn in its own heat."],
+   "pl": ["Zrób olej czosnkowy", "Czosnek podgrzewaj w oleju arachidowym około 5 minut na umiarkowanym ogniu, ciągle mieszając, aż nabierze słomkowego koloru. Od razu przelej wszystko do zimnej miseczki, bo inaczej dalej będzie się smażył i zgorzknieje."]},
+  {"timer": 20,
+   "en": ["Cook the chickpea cream", "Set the pot over medium heat and stir with a whisk or wooden spoon, scraping the bottom. After 5–8 minutes the liquid thickens suddenly; turn the heat to low and cook for another 12–15 minutes, still stirring. It should fall from the spoon like pouring custard. Thin with hot water if it is stiffer."],
+   "pl": ["Ugotuj krem", "Postaw garnek na średnim ogniu i mieszaj trzepaczką albo drewnianą łyżką, zgarniając masę z dna. Po 5–8 minutach płyn nagle zgęstnieje. Zmniejsz wtedy ogień i gotuj jeszcze 12–15 minut, wciąż mieszając. Krem ma spływać z łyżki jak rzadki budyń; jeśli jest gęstszy, dolej gorącej wody."]},
+  {"timer": null,
+   "en": ["Cook the noodles", "While you stir, have a second pot of water on the boil. Cook the rice noodles until just tender, usually 5–7 minutes (check the packet), rinse them quickly in cold water and shake dry."],
+   "pl": ["Ugotuj makaron", "W drugim garnku zagotuj w tym czasie wodę. Ugotuj makaron ryżowy do miękkości, zwykle trwa to 5–7 minut (sprawdź na opakowaniu), szybko przelej zimną wodą i dobrze odsącz."]},
+  {"timer": null,
+   "en": ["Put the bowls together", "Divide the noodles between four deep bowls and season each with 1 tablespoon of soy sauce. Ladle over the hot chickpea cream, then add the garlic with its oil, 1 teaspoon of chilli oil per bowl, the peanuts, sesame, mustard greens and coriander. Stir everything together before the first mouthful."],
+   "pl": ["Złóż porcje", "Rozłóż makaron do czterech głębokich misek i do każdej wlej 1 łyżkę sosu sojowego. Zalej gorącym kremem. Na wierzch daj czosnek z olejem, po 1 łyżeczce oleju chili na miskę, orzeszki, sezam, gorczycę i kolendrę. Wymieszaj wszystko, zanim zaczniesz jeść."]}
+ ]
+}

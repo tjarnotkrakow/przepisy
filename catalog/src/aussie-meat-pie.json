@@ -1,0 +1,81 @@
+{
+ "slug": "aussie-meat-pie",
+ "category": "Main",
+ "country": "Australia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 75, "rest": 60},
+ "serves": 6,
+ "kcal_est": 920,
+ "en": {
+  "title": "Aussie Meat Pie",
+  "subtitle": "Individual beef pies with thick dark gravy, a shortcrust base and a puff pastry lid",
+  "cuisine": "Australian",
+  "tags": ["pie", "beef", "street food", "comfort food"],
+  "intro": "Australians eat these pies at the football, at petrol stations and from the corner bakery, usually standing up and with tomato sauce squeezed over the lid. That is why the gravy has to be thick: it should stay inside when you bite, not run down your sleeve. Shortcrust underneath holds the weight, puff pastry on top gives the flakes.",
+  "chef_tip": "The filling must be completely cold before it goes into the pastry, otherwise the butter melts and the base turns soggy. Spread it on a wide tray and it cools in half the time.",
+  "make_ahead": "The filling keeps for 2 days in the fridge. Baked pies can be frozen for 2 months; reheat them from frozen for 35 minutes at 160°C fan.",
+  "pairing": "A cold Australian lager or ginger beer.",
+  "inspired_by": "Australian bakeries and football grounds"
+ },
+ "pl": {
+  "title": "Aussie meat pie",
+  "subtitle": "Mielona wołowina w gęstym sosie, zapieczona na kruchym spodzie pod ciastem francuskim",
+  "cuisine": "australijska",
+  "tags": ["tarta i pieróg", "wołowina", "street food", "comfort food"],
+  "intro": "Na meczu, na stacji benzynowej, w piekarni za rogiem: Australijczycy jedzą te paszteciki na stojąco, polane keczupem prosto z butelki. Sos musi być więc tak gęsty, żeby po ugryzieniu został w środku, a nie na rękawie. Kruchy spód utrzymuje farsz, a wierzch z ciasta francuskiego ładnie się listkuje.",
+  "chef_tip": "Farsz musi być zupełnie zimny, zanim trafi do ciasta. Ciepły rozpuści masło i spód będzie zakalcowaty. Rozłożony na dużej blasze wystygnie dwa razy szybciej niż w garnku.",
+  "make_ahead": "Farsz możesz trzymać w lodówce 2 dni. Upieczone paszteciki da się zamrozić na 2 miesiące. Odgrzewaj je bez rozmrażania, 35 minut w 160°C z termoobiegiem.",
+  "pairing": "Zimne jasne piwo albo piwo imbirowe.",
+  "inspired_by": "australijskie piekarnie i stadiony"
+ },
+ "ingredients": [
+  {"en": "Filling", "pl": "Farsz", "items": [
+   [1, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [2, "", "onions", "about 250 g in total, finely chopped", "cebule", "łącznie ok. 250 g, drobno posiekane"],
+   [600, "g", "beef mince", "", "mielona wołowina", ""],
+   [1, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [400, "ml", "beef stock", "", "bulion wołowy", ""],
+   [2, "tbsp", "Worcestershire sauce", "", "sos Worcestershire", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [0.25, "tsp", "nutmeg", "grated", "gałka muszkatołowa", "starta"],
+   [25, "g", "cornflour", "", "skrobia kukurydziana", ""],
+   [3, "tbsp", "cold water", "for the cornflour", "zimna woda", "do rozmieszania skrobi"]
+  ]},
+  {"en": "Pastry", "pl": "Ciasto", "items": [
+   [300, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "i trochę do podsypania"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [150, "g", "unsalted butter", "cold, diced", "masło", "zimne, pokrojone w kostkę"],
+   [5, "tbsp", "iced water", "", "woda z lodem", ""],
+   [375, "g", "puff pastry", "1 ready-rolled sheet, all-butter if possible", "ciasto francuskie", "1 rozwałkowany płat, najlepiej na maśle"],
+   [1, "", "egg", "beaten", "jajko", "roztrzepane"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [6, "tbsp", "tomato ketchup", "", "ketchup", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Brown the meat", "Heat the oil in a wide pan and soften the onions over a medium heat for 7 minutes. Turn the heat up, add the mince and fry for 8 minutes, breaking it up as finely as you can, until the liquid has gone and the meat is well browned."],
+   "pl": ["Obsmaż mięso", "Na szerokiej patelni rozgrzej olej i zeszklij cebulę na średnim ogniu, około 7 minut. Zwiększ ogień, dodaj mięso i smaż 8 minut, rozdrabniając je jak najdokładniej, aż płyn odparuje, a wołowina mocno się zrumieni."]},
+  {"timer": 20,
+   "en": ["Simmer the gravy", "Stir in the tomato purée and cook for 1 minute. Add the stock, Worcestershire sauce, ½ teaspoon of salt, the pepper and nutmeg, and simmer uncovered over a low heat for 20 minutes."],
+   "pl": ["Uduś farsz", "Dodaj koncentrat i smaż 1 minutę. Wlej bulion i sos Worcestershire, dopraw ½ łyżeczki soli, pieprzem i gałką. Duś bez przykrycia na małym ogniu 20 minut."]},
+  {"timer": 60,
+   "en": ["Thicken and cool", "Mix the cornflour with the cold water, stir it into the meat and boil for 2 minutes. The gravy should be so thick that a spoon leaves a clear path across the pan. Spread the filling on a tray, leave until it stops steaming, then chill until cold, about 60 minutes in all."],
+   "pl": ["Zagęść i wystudź", "Rozmieszaj skrobię w zimnej wodzie, wlej do mięsa i gotuj 2 minuty. Sos ma być taki gęsty, żeby łyżka przeciągnięta po dnie zostawiała wyraźny ślad. Rozłóż farsz na blasze, poczekaj, aż przestanie parować, i wstaw do lodówki. W sumie potrzebuje około 60 minut."]},
+  {"timer": 30,
+   "en": ["Make the shortcrust", "While the filling cools, mix the flour with ½ teaspoon of salt and rub in the butter until it looks like coarse crumbs. Add the iced water, press into a dough, flatten, wrap and chill for 30 minutes."],
+   "pl": ["Zrób ciasto kruche", "Kiedy farsz stygnie, wymieszaj mąkę z ½ łyżeczki soli i rozetrzyj z masłem na grube okruchy. Dodaj wodę z lodem, zlep ciasto, spłaszcz je, zawiń w folię i wstaw do lodówki na 30 minut."]},
+  {"timer": null,
+   "en": ["Line the tins", "Put a baking tray in the oven and heat it to 200°C fan. Divide the shortcrust into 6, roll each piece into a 16 cm circle on a floured surface and line 6 pie tins, about 11 cm across and 3 cm deep. Cut 6 lids, 12 cm across, from the puff pastry."],
+   "pl": ["Wyłóż foremki", "Wstaw blachę do piekarnika i nagrzej go do 200°C z termoobiegiem. Podziel kruche ciasto na 6 części i na oprószonym mąką blacie rozwałkuj każdą na krążek o średnicy 16 cm. Wyłóż nimi 6 foremek o średnicy około 11 cm i głębokości 3 cm. Z ciasta francuskiego wytnij 6 krążków po 12 cm, to będą wieczka."]},
+  {"timer": null,
+   "en": ["Fill and seal", "Divide the cold filling among the tins. Brush the pastry rims with beaten egg, lay on the puff lids and press the edges together with a fork. Trim, brush the tops with egg and cut a small steam hole in the middle of each one."],
+   "pl": ["Napełnij i sklej", "Rozłóż zimny farsz do foremek. Posmaruj brzegi ciasta roztrzepanym jajkiem, przykryj wieczkami i dociśnij dookoła widelcem. Odetnij nadmiar, posmaruj wierzch jajkiem i w środku każdego wieczka zrób małe nacięcie, żeby uchodziła para."]},
+  {"timer": 30,
+   "en": ["Bake", "Stand the tins on the hot tray and bake for 30 minutes, until the lids are deep golden and the bases sound firm when tapped. Rest for 5 minutes, take the pies out of the tins and serve each one with a tablespoon of ketchup."],
+   "pl": ["Upiecz", "Ustaw foremki na gorącej blasze i piecz 30 minut, aż wierzch będzie mocno złoty, a spód sztywny. Odczekaj 5 minut, wyjmij paszteciki z foremek i podaj, każdy z łyżką ketchupu."]}
+ ]
+}

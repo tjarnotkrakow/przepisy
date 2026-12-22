@@ -1,0 +1,72 @@
+{
+ "slug": "bunuelos-de-acelga",
+ "category": "Starter",
+ "country": "Uruguay",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 20, "rest": 10},
+ "serves": 4,
+ "kcal_est": 330,
+ "en": {
+  "title": "Buñuelos de acelga",
+  "subtitle": "Swiss chard fritters with hard cheese, garlic and nutmeg, served with lemon",
+  "cuisine": "Uruguayan",
+  "tags": ["fritters", "vegetables", "budget", "snack"],
+  "intro": "In Uruguay this is how children get to like their greens, and how a big bunch of chard from the street market gets used up. The fritters are green all the way through, soft in the middle and crisp at the edges, and seasoned with cheese and nutmeg. On the Atlantic coast, in Rocha, similar fritters are made with seaweed.",
+  "chef_tip": "Dry chard is what matters most: wring the leaves out in a tea towel until nothing drips. Wet greens thin the batter, and the fritters soak up oil and go flat. Spinach works too, but start with 700 g, as it shrinks more.",
+  "make_ahead": "Boil, squeeze and chop the chard a day ahead and keep it in the fridge. Cooked fritters crisp up again in 5 minutes at 190°C fan.",
+  "pairing": "A cold lager, or a glass of young, dry Albariño, which is grown in Uruguay as well.",
+  "inspired_by": "Uruguayan home cooking"
+ },
+ "pl": {
+  "title": "Buñuelos de acelga",
+  "subtitle": "Placuszki z boćwiny z twardym serem, czosnkiem i gałką muszkatołową, podane z cytryną",
+  "cuisine": "urugwajska",
+  "tags": ["kotleciki i racuchy", "warzywa", "tanie", "przekąska"],
+  "intro": "Urugwajski sposób na wielki pęk boćwiny z targu i na dzieci, które nie jedzą zieleniny. Ciasta jest tu tylko tyle, żeby skleić liście, więc placuszki są w środku zielone i miękkie, a na brzegach chrupiące. Smak dają im ser i gałka muszkatołowa. Nad oceanem, w okolicach Rochy, do podobnych placuszków zamiast boćwiny daje się wodorosty.",
+  "chef_tip": "Najważniejsze to dobrze odcisnąć boćwinę, najlepiej w ściereczce, aż przestanie kapać. Z mokrych liści ciasto się rozrzedza, a placuszki robią się płaskie i chłoną olej. Szpinak też się nadaje, ale weź go 700 g, bo mocniej się kurczy.",
+  "make_ahead": "Boćwinę możesz ugotować, odcisnąć i posiekać dzień wcześniej, a potem trzymać w lodówce. Usmażone placuszki odzyskują chrupkość po 5 minutach w piekarniku nagrzanym do 190°C z termoobiegiem.",
+  "pairing": "Zimne jasne piwo albo kieliszek młodego albariño, które uprawia się też w Urugwaju.",
+  "inspired_by": "urugwajska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [500, "g", "Swiss chard", "leaves and thin stems", "boćwina", "liście i cienkie łodygi"],
+   [3, "", "eggs", "", "jajka", ""],
+   [60, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [2, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [3, "", "spring onions", "finely chopped", "dymki", "drobno posiekane"],
+   [50, "g", "Parmesan", "finely grated; or another hard cheese", "parmezan", "drobno starty; albo inny twardy ser"],
+   [1, "tsp", "lemon zest", "", "skórka otarta z cytryny", ""],
+   [0.25, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [0.5, "tsp", "fine sea salt", "plus more for the water and to finish", "drobna sól morska", "plus sól do wody i do posypania"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"],
+   [120, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "tsp", "baking powder", "", "proszek do pieczenia", ""]
+  ]},
+  {"en": "For frying and serving", "pl": "Smażenie i podanie", "items": [
+   [300, "ml", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"],
+   [1, "", "lemon", "zest used in the batter, cut into wedges", "cytryna", "skórka idzie do ciasta; pokrojona w ósemki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 3,
+   "en": ["Blanch the chard", "Separate the chard stems and slice them thinly. Boil the stems in plenty of salted water for 1 minute, add the leaves and cook for 2 minutes more. Drain and rinse with cold water to keep the colour."],
+   "pl": ["Obgotuj boćwinę", "Oddziel łodygi boćwiny od liści i cienko je pokrój. Wrzuć łodygi do dużej ilości wrzącej, osolonej wody, po 1 minucie dodaj liście i gotuj jeszcze 2 minuty. Odcedź i przelej zimną wodą, żeby liście nie straciły koloru."]},
+  {"timer": null,
+   "en": ["Squeeze and chop", "Squeeze the chard by the handful, then wring it out in a clean tea towel. You should be left with about 250 g. Chop it finely, leaving some texture."],
+   "pl": ["Odciśnij i posiekaj", "Odciskaj boćwinę garściami, a na koniec wykręć ją mocno w czystej ściereczce. Powinno zostać około 250 g. Posiekaj ją drobno, ale nie na papkę."]},
+  {"timer": 10,
+   "en": ["Mix the batter", "Beat the eggs with the milk, garlic, spring onions, Parmesan, lemon zest, nutmeg, ½ tsp of salt and some pepper. Stir in the flour and baking powder, then the chard. The batter should hold its shape on a spoon. Let it stand for 10 minutes."],
+   "pl": ["Wymieszaj ciasto", "Roztrzep jajka z mlekiem, czosnkiem, dymką, parmezanem, skórką z cytryny, gałką, ½ łyżeczki soli i odrobiną pieprzu. Wmieszaj mąkę z proszkiem do pieczenia, na końcu boćwinę. Ciasto ma być tak gęste, żeby nie spływało z łyżki. Odstaw je na 10 minut."]},
+  {"timer": null,
+   "en": ["Heat the oil", "Pour the oil into a deep frying pan about 24 cm wide; it should be 6–7 mm deep. Heat it to 175°C. Without a thermometer, drop in a little batter: it should sizzle at once and turn golden in about a minute."],
+   "pl": ["Rozgrzej olej", "Wlej olej na głęboką patelnię o średnicy około 24 cm, powinien sięgać na 6–7 mm. Rozgrzej go do 175°C. Bez termometru wrzuć na próbę odrobinę ciasta: ma od razu zaskwierczeć i zezłocić się w jakąś minutę."]},
+  {"timer": 5,
+   "en": ["Fry the fritters", "Drop in heaped tablespoons of batter, 8 at a time, and flatten them slightly. Fry for 2–2½ minutes on each side, until deep golden and set in the middle. Fry the rest in the same way, 24 in all, letting the oil heat up again between batches."],
+   "pl": ["Usmaż placuszki", "Nakładaj na olej czubate łyżki ciasta, po 8 naraz, i lekko je spłaszczaj. Smaż po 2–2½ minuty z każdej strony, aż będą mocno złote i ścięte w środku. Tak samo usmaż resztę, razem wyjdą 24 sztuki. Przed każdą partią poczekaj, aż olej znów się rozgrzeje."]},
+  {"timer": null,
+   "en": ["Drain and serve", "Lift the fritters onto a wire rack or kitchen paper and sprinkle with a little salt while they are hot. Serve straight away, 6 per person, with lemon wedges to squeeze over."],
+   "pl": ["Odsącz i podaj", "Wyjmuj placuszki na kratkę albo ręcznik papierowy i jeszcze gorące posyp odrobiną soli. Podaj od razu, po 6 na osobę, z cząstkami cytryny do skropienia."]}
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "bergensk-fiskesuppe",
+ "category": "Soup",
+ "country": "Norway",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 30, "rest": 0},
+ "serves": 4,
+ "kcal_est": 390,
+ "en": {
+  "title": "Bergensk Fiskesuppe",
+  "subtitle": "Creamy sweet-and-sour fish soup from Bergen with cod and small fish dumplings",
+  "cuisine": "Norwegian",
+  "tags": ["fish", "chowder", "for guests", "winter"],
+  "intro": "What sets Bergen's fish soup apart from others in Norway is the balance of vinegar and sugar, just enough of each to wake up the cream. The stock is thickened with flour, sour cream and egg yolk, so it is smooth but not heavy. Pieces of cod, fine matchsticks of root vegetables and tiny poached fish dumplings make it a proper meal.",
+  "chef_tip": "Everything for the dumplings must be fridge-cold, or the mixture will not hold. If you are short of time, buy 250 g of ready-made fish balls and warm them in the soup, but do not skimp on the stock.",
+  "make_ahead": "Poach the dumplings and cut the vegetables a day ahead. Once the egg yolks are in, the soup should be eaten straight away; it can be warmed gently but must not boil.",
+  "pairing": "A dry Riesling, or a light wheat beer.",
+  "inspired_by": "the fish market and kitchens of Bergen"
+ },
+ "pl": {
+  "title": "Bergensk Fiskesuppe",
+  "subtitle": "Śmietanowa zupa rybna z Bergen, lekko słodko-kwaśna, z dorszem i pulpecikami",
+  "cuisine": "norweska",
+  "tags": ["ryby", "gęsta zupa", "dla gości", "zima"],
+  "intro": "Zupę rybną gotuje się w całej Norwegii, ale ta z Bergen ma lekko słodko-kwaśny smak, bo dodaje się do niej ocet i cukier. Jednego i drugiego jest niewiele, ot tyle, żeby śmietanowy wywar nie był mdły. Zagęszcza się go mąką, śmietaną i żółtkami, a w środku pływają kawałki dorsza, warzywa pokrojone w zapałkę i małe pulpeciki z łupacza.",
+  "chef_tip": "Wszystko na pulpeciki musi być prosto z lodówki, inaczej masa się nie zwiąże. Gdy brakuje czasu, wrzuć 250 g gotowych kulek rybnych, ale nie oszczędzaj na bulionie, bo od niego zależy smak zupy.",
+  "make_ahead": "Pulpeciki ugotuj, a warzywa pokrój dzień wcześniej. Po dodaniu żółtek zupę najlepiej zjeść od razu; można ją ostrożnie podgrzać, ale nie wolno zagotować.",
+  "pairing": "Wytrawny riesling albo lekkie piwo pszeniczne.",
+  "inspired_by": "targ rybny i domowe kuchnie Bergen"
+ },
+ "ingredients": [
+  {"en": "For the fish dumplings", "pl": "Pulpeciki", "items": [
+   [200, "g", "haddock fillet", "skinless, boneless, very cold; or cod", "filet z łupacza", "bez skóry i ości, bardzo zimny; może być dorsz"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "", "egg white", "cold", "białko jaja", "zimne"],
+   [1, "tbsp", "potato starch", "", "skrobia ziemniaczana", ""],
+   [50, "ml", "whole milk", "very cold", "mleko 3,2%", "bardzo zimne"],
+   [1, "pinch", "nutmeg", "", "gałka muszkatołowa", ""]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1000, "ml", "fish stock", "", "bulion rybny", ""],
+   [2, "", "carrots", "about 150 g in total, in matchsticks", "marchewki", "razem ok. 150 g, pokrojone w zapałkę"],
+   [120, "g", "celeriac", "in matchsticks", "seler korzeniowy", "pokrojony w zapałkę"],
+   [1, "", "leek", "about 180 g, white and pale green part, in fine strips", "por", "ok. 180 g, biała i jasnozielona część, w cienkich paskach"],
+   [30, "g", "plain flour", "", "mąka pszenna", ""],
+   [200, "ml", "whole milk", "cold", "mleko 3,2%", "zimne"],
+   [400, "g", "cod fillet", "skinless, in 3 cm pieces", "filet z dorsza", "bez skóry, w kawałkach 3 cm"],
+   [150, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [2, "", "egg yolks", "", "żółtka", ""]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [1, "tbsp", "white wine vinegar", "", "ocet z białego wina", ""],
+   [1, "tsp", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [10, "g", "chives", "finely sliced", "szczypiorek", "drobno posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the dumplings", "Blend the cold haddock with ½ teaspoon of salt in a food processor until it turns into a sticky paste. Add the egg white, potato starch and nutmeg, then pour in the 50 ml of cold milk with the motor running. Chill while you prepare the vegetables."],
+   "pl": ["Zrób masę na pulpeciki", "Zmiel zimnego łupacza w malakserze z ½ łyżeczki soli na lepką masę. Dodaj białko, skrobię i gałkę muszkatołową, a potem, nie wyłączając maszyny, wlej 50 ml zimnego mleka. Na czas krojenia warzyw wstaw masę do lodówki."]},
+  {"timer": 6,
+   "en": ["Poach the dumplings", "Bring the stock to a gentle simmer in a wide pan. With two wet teaspoons shape about 20 small dumplings, drop them in and poach for 5–6 minutes, until they float and feel firm. Lift out with a slotted spoon."],
+   "pl": ["Ugotuj pulpeciki", "W szerokim garnku podgrzej bulion tak, żeby lekko pyrkał. Dwiema mokrymi łyżeczkami formuj około 20 małych pulpecików i kładź je do bulionu. Gotuj 5–6 minut, aż wypłyną i będą sprężyste. Wyjmij łyżką cedzakową."]},
+  {"timer": 6,
+   "en": ["Cook the vegetables", "Put the carrots and celeriac into the same stock and simmer for 4 minutes. Add the leek and cook for 2 minutes more. The vegetables should stay slightly firm, so do not leave them longer."],
+   "pl": ["Ugotuj warzywa", "Do tego samego bulionu wrzuć marchewkę i seler i gotuj 4 minuty. Dodaj pora i gotuj jeszcze 2 minuty. Warzywa mają pozostać lekko jędrne, więc nie trzymaj ich dłużej na ogniu."]},
+  {"timer": 6,
+   "en": ["Thicken the stock", "Whisk the flour into the 200 ml of cold milk until there are no lumps. Pour it into the soup in a thin stream, stirring, and simmer for 5–6 minutes over a low heat."],
+   "pl": ["Zagęść wywar", "Rozmieszaj mąkę w 200 ml zimnego mleka, tak żeby nie było grudek. Wlewaj zawiesinę cienkim strumieniem do zupy, cały czas mieszając, i gotuj 5–6 minut na małym ogniu."]},
+  {"timer": 4,
+   "en": ["Cook the cod", "Lower the pieces of cod into the soup, turn the heat down to a minimum and leave for 3–4 minutes, until the fish is opaque. Do not stir hard, or it will break up."],
+   "pl": ["Dodaj dorsza", "Włóż do zupy kawałki dorsza, zmniejsz ogień do minimum i trzymaj 3–4 minuty, aż ryba zbieleje. Nie mieszaj energicznie, bo się rozpadnie."]},
+  {"timer": 2,
+   "en": ["Add cream and egg yolks", "Whisk the sour cream with the egg yolks and warm them with two ladles of hot soup, added slowly. Take the pan off the heat, stir in the cream and return the dumplings, then warm over a low heat for 2 minutes without boiling. Season with the vinegar, sugar and salt."],
+   "pl": ["Dodaj śmietanę i żółtka", "Wymieszaj śmietanę z żółtkami i zahartuj, powoli wlewając dwie chochle gorącej zupy. Zdejmij garnek z ognia, wlej śmietanę i włóż pulpeciki, a potem podgrzewaj 2 minuty na małym ogniu, nie dopuszczając do wrzenia. Dopraw octem, cukrem i solą."]},
+  {"timer": null,
+   "en": ["Taste and serve", "The soup should be creamy with a light sourness at the end; add a few drops of vinegar or a pinch of sugar if one of them is missing. Ladle into warm bowls, 5 dumplings in each, and scatter with the chives."],
+   "pl": ["Spróbuj i podaj", "Zupa ma być śmietanowa, z lekkim kwaskiem na końcu. Jeśli czegoś brakuje, dodaj kilka kropli octu albo szczyptę cukru. Nalej do podgrzanych talerzy, do każdego włóż 5 pulpecików i posyp szczypiorkiem."]}
+ ]
+}

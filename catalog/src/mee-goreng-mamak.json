@@ -1,0 +1,82 @@
+{
+ "slug": "mee-goreng-mamak",
+ "category": "Main",
+ "country": "Malaysia",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 40, "rest": 0},
+ "serves": 4,
+ "kcal_est": 810,
+ "en": {
+  "title": "Mee Goreng Mamak",
+  "subtitle": "Wok-fried yellow noodles with tofu, potato, egg and a sweet-hot ketchup and soy sauce",
+  "cuisine": "Malaysian",
+  "tags": ["noodles", "tofu", "spicy", "street food"],
+  "intro": "Mamak stalls are run by Tamil Muslim families and many never close, so this is what Malaysians eat after a late film or an early shift. The potato and the ketchup surprise people at first, but they belong here: one thickens the sauce, the other gives it colour and tang. Lime squeezed over at the end keeps it from being too sweet.",
+  "chef_tip": "Fry no more than two portions at a time over your strongest burner. A crowded wok cools down, the noodles steam, and you lose the slight smokiness that makes the dish.",
+  "make_ahead": "Boil the potatoes and noodles, fry the tofu and mix the sauce up to a day ahead. The frying itself then takes 5 minutes per batch and should be done at the last moment.",
+  "pairing": "Limau ais, iced lime juice with sugar, or a glass of teh tarik.",
+  "inspired_by": "all-night mamak stalls in Kuala Lumpur and Penang"
+ },
+ "pl": {
+  "title": "Mee goreng mamak",
+  "subtitle": "Makaron z woka z tofu, ziemniakami i jajkiem w słodko-ostrym sosie sojowym z ketchupem",
+  "cuisine": "malezyjska",
+  "tags": ["kluski i nudle", "tofu", "ostre", "street food"],
+  "intro": "Mamak to jadłodajnia prowadzona przez tamilskich muzułmanów, często otwarta całą dobę, więc smażony makaron zjesz tam i po nocnym seansie, i przed poranną zmianą. Ziemniaki i ketchup mogą dziwić, ale tak ma być: pierwsze zagęszczają sos, drugi daje mu kolor i lekki kwasek. Na koniec obowiązkowo sok z limonki.",
+  "chef_tip": "Smaż najwyżej dwie porcje naraz, na najmocniejszym palniku. W przepełnionym woku temperatura spada, makaron zaczyna się dusić i nie złapie lekko dymnego smaku, o który tu chodzi.",
+  "make_ahead": "Dzień wcześniej możesz ugotować ziemniaki i makaron, usmażyć tofu i wymieszać sos. Samo smażenie trwa potem 5 minut na partię i warto je zostawić na ostatnią chwilę.",
+  "pairing": "Limau ais, czyli słodzony sok z limonki z lodem, albo szklanka teh tarik – spienionej herbaty z mlekiem skondensowanym.",
+  "inspired_by": "całodobowe jadłodajnie mamak w Kuala Lumpur i na Penangu"
+ },
+ "ingredients": [
+  {"en": "For the noodles", "pl": "Makaron i dodatki", "items": [
+   [320, "g", "wheat noodles", "yellow, dried, medium-thick", "chiński makaron pszenny", "żółty, suchy, średniej grubości"],
+   [250, "g", "waxy potatoes", "peeled, in 1.5 cm cubes", "ziemniaki sałatkowe", "obrane, w kostce 1,5 cm"],
+   [1, "tsp", "fine sea salt", "for the potato water", "drobna sól morska", "do gotowania ziemniaków"],
+   [250, "g", "firm tofu", "patted dry, in 2 cm cubes", "tofu twarde", "osuszone, w kostce 2 cm"],
+   [7, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "", "onion", "about 120 g, sliced", "cebula", "ok. 120 g, w piórkach"],
+   [4, "", "garlic cloves", "chopped", "ząbki czosnku", "posiekane"],
+   [150, "g", "choy sum", "or pak choi; stems and leaves cut into 4 cm pieces", "choy sum", "albo pak choi, w kawałkach 4 cm, łodygi osobno"],
+   [150, "g", "tomatoes", "in wedges", "pomidory", "w cząstkach"],
+   [4, "", "eggs", "", "jajka", ""],
+   [200, "g", "bean sprouts", "", "kiełki fasoli mung", ""]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [3, "tbsp", "sambal oelek", "", "sambal oelek", ""],
+   [4, "tbsp", "tomato ketchup", "", "ketchup", ""],
+   [2, "tbsp", "dark soy sauce", "", "ciemny sos sojowy", ""],
+   [2, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [4, "tbsp", "water", "", "woda", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "", "limes", "halved", "limonki", "przekrojone na pół"],
+   [2, "tbsp", "fried shallots", "", "prażona szalotka", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Boil the potatoes", "Cover the potato cubes with cold water, add the salt, bring to the boil and simmer for 7–8 minutes, until tender but not falling apart. Drain and leave to steam dry. Crush 3 or 4 cubes with a fork; they will thicken the sauce."],
+   "pl": ["Ugotuj ziemniaki", "Zalej ziemniaki zimną wodą, dodaj sól, zagotuj i gotuj 7–8 minut na małym ogniu, aż będą miękkie, ale jeszcze w kawałkach. Odcedź i zostaw, żeby odparowały. Potem 3 lub 4 kostki rozgnieć widelcem – zagęszczą sos."]},
+  {"timer": null,
+   "en": ["Cook the noodles", "Boil the noodles for 1 minute less than the packet says. Drain, rinse under cold water and toss with 1 tablespoon of the oil, so that they do not stick together."],
+   "pl": ["Ugotuj makaron", "Gotuj makaron o 1 minutę krócej, niż podaje opakowanie. Odcedź, przelej zimną wodą i wymieszaj z 1 łyżką oleju, żeby się nie skleił."]},
+  {"timer": 8,
+   "en": ["Fry the tofu", "Heat 2 tablespoons of oil in a wok over medium-high heat and fry the tofu for 7–8 minutes, turning, until golden on most sides. Take it out. Add the potato cubes to the same wok for 2 minutes, just to colour the edges, and set them aside with the tofu."],
+   "pl": ["Obsmaż tofu", "Rozgrzej w woku 2 łyżki oleju i na średnio dużym ogniu smaż tofu 7–8 minut, obracając, aż zezłoci się prawie z każdej strony. Wyjmij. Do tego samego woka wrzuć na 2 minuty kostki ziemniaków, żeby lekko się przyrumieniły, i odłóż je do tofu."]},
+  {"timer": null,
+   "en": ["Mix the sauce", "Stir together the sambal oelek, ketchup, both soy sauces, the sugar, water and crushed potato. Divide the sauce, noodles, vegetables, tofu and potatoes into two equal lots, because you will fry in 2 batches."],
+   "pl": ["Wymieszaj sos", "Połącz sambal oelek, ketchup, oba sosy sojowe, cukier, wodę i rozgniecione ziemniaki. Sos, makaron, warzywa i tofu z ziemniakami podziel na połowy, bo smażyć będziesz w 2 partiach."]},
+  {"timer": 2,
+   "en": ["Start the first batch", "Heat 2 tablespoons of oil in the wok until it just begins to smoke. Stir-fry half the onion and garlic for 30 seconds, then add half the choy sum stems, tomatoes, tofu and potatoes and fry for 1 minute over the highest heat."],
+   "pl": ["Zacznij pierwszą partię", "Rozgrzej w woku 2 łyżki oleju, aż zacznie lekko dymić. Wrzuć połowę cebuli i czosnku, a po 30 sekundach połowę łodyg choy sum, pomidorów, tofu i ziemniaków. Smaż 1 minutę na największym ogniu, cały czas mieszając."]},
+  {"timer": 3,
+   "en": ["Add noodles, sauce and egg", "Add half the noodles and half the sauce and toss for 2 minutes, until the sauce clings and starts to catch at the edges. Push everything aside, break 2 eggs into the space, let them half set, then stir them through. Add half the leaves and bean sprouts and toss for 30 seconds."],
+   "pl": ["Dodaj makaron, sos i jajka", "Dorzuć połowę makaronu i połowę sosu. Mieszaj 2 minuty, aż sos oblepi nitki i zacznie miejscami przywierać. Odsuń wszystko na bok, w wolne miejsce wbij 2 jajka, poczekaj, aż się częściowo zetną, i wymieszaj z makaronem. Dodaj połowę liści i kiełków, zamieszaj i po 30 sekundach zdejmij z ognia."]},
+  {"timer": 5,
+   "en": ["Fry the rest and serve", "Tip onto 2 warm plates, wipe out the wok and fry the second batch in the same way with the last 2 tablespoons of oil. Scatter with fried shallots and serve each plate with half a lime to squeeze over."],
+   "pl": ["Usmaż resztę i podaj", "Przełóż makaron na 2 podgrzane talerze, wytrzyj wok i tak samo usmaż drugą partię na ostatnich 2 łyżkach oleju. Posyp prażoną szalotką. Do każdej porcji podaj połówkę limonki do wyciśnięcia."]}
+ ]
+}

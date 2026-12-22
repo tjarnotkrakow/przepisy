@@ -1,0 +1,86 @@
+{
+ "slug": "nasi-lemak",
+ "category": "Main",
+ "country": "Malaysia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 55, "rest": 20},
+ "serves": 4,
+ "kcal_est": 940,
+ "en": {
+  "title": "Nasi Lemak",
+  "subtitle": "Coconut rice with anchovy sambal, crisp anchovies, peanuts, egg and cucumber",
+  "cuisine": "Malaysian",
+  "tags": ["rice", "spicy", "coconut", "breakfast"],
+  "intro": "Malaysians eat this at seven in the morning from a banana-leaf parcel, and again at midnight at a roadside table. The name means rich rice: the grains are cooked in coconut milk with pandan and ginger. Everything around it is there for contrast: a dark, sweet-hot sambal, salty anchovies, crunchy peanuts, cool cucumber.",
+  "chef_tip": "Do not rush the sambal. It is ready when the paste has darkened and the oil has split out around the edges; before that it tastes of raw shallot. Dried anchovies are sold in Asian shops, usually as ikan bilis or in the Korean section.",
+  "make_ahead": "The sambal gets better overnight and keeps for a week in the fridge. Fry the anchovies and peanuts up to 2 days ahead and store them in an airtight jar once cold.",
+  "pairing": "Teh tarik, strong black tea with condensed milk, poured from cup to cup until it froths.",
+  "inspired_by": "Malaysian roadside breakfast stalls"
+ },
+ "pl": {
+  "title": "Nasi lemak",
+  "subtitle": "Ryż na mleczku kokosowym z sambalem, chrupiącymi anchois, orzeszkami, jajkiem i ogórkiem",
+  "cuisine": "malezyjska",
+  "tags": ["ryż", "ostre", "kokos", "na śniadanie"],
+  "intro": "Malezyjczycy jedzą nasi lemak o siódmej rano z pakiecika z liścia bananowca, a potem drugi raz o północy, przy stoliku na ulicy. Nazwa znaczy „tłusty ryż”, bo gotuje się go w mleczku kokosowym z pandanem i imbirem. Reszta na talerzu ma go ożywić: ciemny, słodko-ostry sambal, słone rybki, orzeszki i zimny ogórek.",
+  "chef_tip": "Sambalu nie poganiaj. Jest gotowy, gdy pasta ściemnieje, a po bokach wydzieli się olej; wcześniej czuć w nim surową szalotkę. Suszonych anchois szukaj w sklepach azjatyckich pod nazwą ikan bilis albo na półce z produktami koreańskimi.",
+  "make_ahead": "Następnego dnia sambal jest jeszcze lepszy, a w lodówce wytrzyma tydzień. Rybki i orzeszki możesz usmażyć 2 dni wcześniej; gdy wystygną, zamknij je w szczelnym słoiku.",
+  "pairing": "Teh tarik, czyli mocna czarna herbata ze słodzonym mlekiem skondensowanym, przelewana z kubka do kubka, aż się spieni.",
+  "inspired_by": "malezyjskie stragany śniadaniowe"
+ },
+ "ingredients": [
+  {"en": "For the coconut rice", "pl": "Ryż kokosowy", "items": [
+   [300, "g", "jasmine rice", "", "ryż jaśminowy", ""],
+   [200, "ml", "coconut milk", "full-fat", "mleczko kokosowe", "pełnotłuste"],
+   [220, "ml", "water", "", "woda", ""],
+   [2, "", "pandan leaves", "tied in a knot; frozen ones are fine", "liście pandanu", "związane w supeł, mogą być mrożone"],
+   [10, "g", "fresh ginger", "in 3 slices", "świeży imbir", "w 3 plasterkach"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the sambal", "pl": "Sambal", "items": [
+   [15, "", "dried red chillies", "long, mild ones, deseeded", "suszonych czerwonych papryczek chili", "długich i łagodniejszych, bez pestek"],
+   [6, "", "shallots", "about 20 g each", "szalotek", "po ok. 20 g"],
+   [3, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [1, "tsp", "shrimp paste", "", "pasta krewetkowa", ""],
+   [4, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "", "onion", "about 120 g, cut into rings", "cebula", "ok. 120 g, w krążkach"],
+   [30, "g", "dried anchovies", "", "suszone anchois", ""],
+   [1, "tbsp", "tamarind paste", "", "pasta z tamaryndowca", ""],
+   [30, "g", "palm sugar", "chopped", "cukier palmowy", "posiekany"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [100, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "To serve", "pl": "Dodatki", "items": [
+   [50, "g", "dried anchovies", "", "suszone anchois", ""],
+   [100, "g", "peanuts", "raw, skin on", "orzeszki ziemne niesolone", "surowe, ze skórką"],
+   [200, "ml", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"],
+   [4, "", "eggs", "", "jajka", ""],
+   [1, "", "small cucumber", "about 150 g, sliced", "ogórek gruntowy", "ok. 150 g, w plasterkach"],
+   [4, "", "banana leaves", "pieces about 25 cm across, optional", "liście bananowca", "kawałki ok. 25 cm, opcjonalnie"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Soak the chillies", "Cover the dried chillies with boiling water and leave for 20 minutes, until soft. Drain. Rinse all the anchovies (80 g) quickly under cold water and pat them completely dry, or they will spit in the oil. Rinse the rice until the water runs clear and drain it."],
+   "pl": ["Namocz chili", "Zalej suszone papryczki wrzątkiem na 20 minut, aż zmiękną, i odcedź. Wszystkie anchois (80 g) szybko opłucz zimną wodą i bardzo dokładnie osusz, bo inaczej będą pryskać w oleju. Ryż płucz, aż woda będzie czysta, i też odcedź."]},
+  {"timer": 12,
+   "en": ["Fry the sambal paste", "Blend the chillies, shallots, garlic and shrimp paste until smooth, adding a spoonful of the oil if the blades stick. Fry the paste in the rest of the 4 tablespoons of oil over medium-low heat for 10–12 minutes, stirring, until dark red and the oil separates."],
+   "pl": ["Usmaż pastę", "Zmiksuj na gładko chili, szalotki, czosnek i pastę krewetkową. Jeśli noże się ślizgają, dolej łyżkę oleju. Na reszcie z 4 łyżek oleju smaż pastę na średnio małym ogniu 10–12 minut, mieszając, aż zrobi się ciemnoczerwona i zacznie oddzielać się od niej tłuszcz."]},
+  {"timer": 15,
+   "en": ["Finish the sambal", "Add the onion rings and cook for 5 minutes. Stir in 30 g of the anchovies, the tamarind paste, palm sugar, ½ teaspoon of salt and 100 ml of water. Simmer for about 10 minutes, until thick and jammy. It should taste sweet first, then sour, then hot."],
+   "pl": ["Dokończ sambal", "Dorzuć krążki cebuli i smaż 5 minut. Dodaj 30 g anchois, pastę z tamaryndowca, cukier palmowy, ½ łyżeczki soli i 100 ml wody. Gotuj około 10 minut na małym ogniu, aż sambal będzie gęsty jak konfitura. Najpierw ma być słodki, potem kwaśny, a na końcu ostry."]},
+  {"timer": 22,
+   "en": ["Cook the rice", "While the sambal simmers, put the rice, coconut milk, 220 ml of water, pandan, ginger and 1 teaspoon of salt in a pan with a tight lid. Bring to the boil, stir once, cover and cook over the lowest heat for 12 minutes. Take off the heat and leave covered for 10 minutes, then fluff with a fork and remove the pandan and ginger."],
+   "pl": ["Ugotuj ryż", "Gdy sambal pyrka, włóż do garnka ryż, pandan i imbir, wlej mleczko kokosowe i 220 ml wody, dodaj 1 łyżeczkę soli. Zagotuj, raz zamieszaj, szczelnie przykryj i gotuj 12 minut na najmniejszym ogniu. Zdejmij z palnika i nie podnoś pokrywki jeszcze przez 10 minut. Wyjmij pandan i imbir, a ryż spulchnij widelcem."]},
+  {"timer": 9,
+   "en": ["Boil the eggs", "Lower the eggs into boiling water and cook for 9 minutes for a just-set yolk. Cool under cold water, peel and halve."],
+   "pl": ["Ugotuj jajka", "Włóż jajka do wrzątku i gotuj 9 minut, wtedy żółtko będzie ścięte, ale nie suche. Ostudź je pod zimną wodą, obierz i przekrój na pół."]},
+  {"timer": 7,
+   "en": ["Fry the peanuts and anchovies", "Heat the frying oil to 150°C. Fry the peanuts for 3–4 minutes, until light golden, and lift them out; they darken as they cool. Fry the remaining 50 g of anchovies for 2–3 minutes, until brown and crisp. Drain both on kitchen paper."],
+   "pl": ["Usmaż orzeszki i anchois", "Rozgrzej olej do smażenia do 150°C. Orzeszki smaż 3–4 minuty na jasnozłoto i wyjmij, bo stygnąc, jeszcze ściemnieją. Potem przez 2–3 minuty smaż pozostałe 50 g anchois, aż będą brązowe i chrupiące. Odsącz jedno i drugie na papierze."]},
+  {"timer": null,
+   "en": ["Put the plates together", "Line 4 plates with banana leaf, if using. Turn out a small bowlful of rice in the middle and arrange the sambal, anchovies, peanuts, cucumber and egg around it. Mix a little of everything as you eat."],
+   "pl": ["Ułóż na talerzach", "Wyłóż 4 talerze liściem bananowca, jeśli go masz. Na środku odwróć miseczkę z ryżem, żeby powstał kopczyk, a dookoła ułóż sambal, anchois, orzeszki, ogórek i jajko. Przy jedzeniu nabieraj wszystkiego po trochu."]}
+ ]
+}

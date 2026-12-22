@@ -1,0 +1,84 @@
+{
+ "slug": "lahmacun",
+ "category": "Main",
+ "country": "Turkey",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 35, "rest": 60},
+ "serves": 4,
+ "kcal_est": 780,
+ "en": {
+  "title": "Lahmacun",
+  "subtitle": "Thin, crisp flatbreads with spiced lamb, rolled around parsley and sumac onions",
+  "cuisine": "Turkish",
+  "tags": ["flatbread", "lamb", "street food", "oven"],
+  "intro": "People call it Turkish pizza, but there is no cheese, the dough is thinner and the meat goes on raw in a layer you can almost see through. Every city argues about the topping: in Gaziantep it is garlic, in Urfa onion. You squeeze lemon over the hot bread, add parsley and onions, roll it up and eat it with your hands.",
+  "chef_tip": "The topping must be a spreadable paste, so chop the vegetables as finely as you can and drain them well. Press it right up to the edge: a bare rim turns hard before the middle is done.",
+  "make_ahead": "The topping can wait a day in the fridge. Baked lahmacun freeze well, stacked in pairs with the meat sides together; reheat them for 4 minutes in a 200°C oven.",
+  "pairing": "Ice-cold ayran, or şalgam, the sour purple carrot juice of southern Turkey.",
+  "inspired_by": "stone-oven bakeries of south-eastern Turkey"
+ },
+ "pl": {
+  "title": "Lahmacun",
+  "subtitle": "Cienkie, chrupiące placki z jagnięciną, zwijane z natką i cebulą z sumakiem",
+  "cuisine": "turecka",
+  "tags": ["placki", "jagnięcina", "street food", "z piekarnika"],
+  "intro": "Mówi się na to „turecka pizza”, choć sera tu nie ma, ciasto jest dużo cieńsze, a surowe mięso rozsmarowuje się tak, że prawie widać przez nie placek. O farsz spierają się całe miasta: w Gaziantepie dają czosnek, w Urfie cebulę. Gorący placek skrapia się cytryną, dokłada natkę i cebulę, zwija i je rękami.",
+  "chef_tip": "Farsz ma się dać rozsmarować, dlatego warzywa posiekaj jak najdrobniej i dobrze odciśnij. Nakładaj go do samego brzegu, bo goły rant stwardnieje, zanim środek się upiecze.",
+  "make_ahead": "Farsz może dzień poczekać w lodówce. Upieczone placki dobrze się mrożą, złożone parami, mięsem do mięsa. Odgrzewaj je 4 minuty w 200°C.",
+  "pairing": "Lodowaty ajran albo şalgam, kwaśny sok z fioletowej marchwi, który pije się na południu Turcji.",
+  "inspired_by": "piekarnie z kamiennym piecem w południowo-wschodniej Turcji"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [400, "g", "strong white flour", "plus a little for rolling", "mąka pszenna chlebowa", "i trochę do wałkowania"],
+   [4, "g", "instant dried yeast", "", "drożdże instant", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [240, "ml", "warm water", "", "ciepła woda", ""],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""]
+  ]},
+  {"en": "For the topping", "pl": "Farsz", "items": [
+   [400, "g", "lamb mince", "about 20% fat; beef works too", "mielona jagnięcina", "ok. 20% tłuszczu, może być też wołowina"],
+   [200, "g", "tomatoes", "deseeded and very finely chopped", "pomidory", "bez pestek, bardzo drobno posiekane"],
+   [1, "", "red pepper", "about 150 g, very finely chopped", "czerwona papryka", "ok. 150 g, bardzo drobno posiekana"],
+   [1, "", "onion", "about 100 g, very finely chopped", "cebula", "ok. 100 g, bardzo drobno posiekana"],
+   [2, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [25, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [1, "tbsp", "Turkish pepper paste", "", "turecka pasta paprykowa (biber salçası)", ""],
+   [1, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [2, "tsp", "Urfa chilli", "or Aleppo pepper", "papryka Urfa (isot)", "lub Aleppo"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "", "red onions", "about 200 g in total, thinly sliced", "czerwone cebule", "ok. 200 g łącznie, w cienkich piórkach"],
+   [1, "tbsp", "sumac", "", "sumak", ""],
+   [25, "g", "flat-leaf parsley", "leaves only", "natka pietruszki", "same listki"],
+   [2, "", "lemons", "cut into wedges", "cytryny", "pokrojone w cząstki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Make the dough", "Mix the flour, yeast, sugar and 1 tsp of salt. Add the warm water and olive oil and knead for 8–10 minutes, until smooth and elastic. Cover and leave in a warm place for 60 minutes, until doubled."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z drożdżami, cukrem i 1 łyżeczką soli. Wlej ciepłą wodę i oliwę, zagniataj 8–10 minut, aż ciasto będzie gładkie i elastyczne. Przykryj i odstaw w ciepłe miejsce na 60 minut. Powinno podwoić objętość."]},
+  {"timer": null,
+   "en": ["Mix the topping", "Put the chopped tomatoes, red pepper and onion in a sieve and press out the juice. Work them into the lamb with the garlic, chopped parsley, pepper paste, tomato purée, Urfa chilli, 1 tsp of salt and the black pepper. Knead by hand until you have a soft, sticky paste. Chill until needed."],
+   "pl": ["Wymieszaj farsz", "Posiekane pomidory, paprykę i cebulę przełóż na sitko i odciśnij z soku. Dodaj do mięsa razem z czosnkiem, posiekaną natką, pastą paprykową, koncentratem, papryką Urfa, 1 łyżeczką soli i pieprzem. Wyrabiaj ręką, aż masa będzie miękka i lepka. Do czasu pieczenia trzymaj ją w lodówce."]},
+  {"timer": null,
+   "en": ["Heat the oven and season the onions", "Put a heavy baking tray in the oven and heat it to 250°C, or as hot as it will go, for at least 20 minutes. Rub the sliced red onions with the sumac and set aside."],
+   "pl": ["Rozgrzej piekarnik, przypraw cebulę", "Wstaw do piekarnika grubą blachę i nagrzewaj co najmniej 20 minut do 250°C albo do najwyższej temperatury, jaką masz. Czerwoną cebulę wymieszaj palcami z sumakiem, lekko ją ugniatając, i odstaw."]},
+  {"timer": null,
+   "en": ["Roll the dough", "Divide the dough into 8 balls of about 85 g and rest them for 5 minutes. On a floured surface roll each into an oval about 28 × 18 cm and no more than 2 mm thick. Lay two at a time side by side on a sheet of baking paper."],
+   "pl": ["Rozwałkuj placki", "Podziel ciasto na 8 kulek po około 85 g i daj im odpocząć 5 minut. Na oprószonym mąką blacie rozwałkuj każdą na owal 28 × 18 cm, grubości najwyżej 2 mm. Układaj po dwa obok siebie na arkuszu papieru do pieczenia."]},
+  {"timer": null,
+   "en": ["Spread the meat", "Put an eighth of the topping, a good 90 g, on each oval. Spread it with wet fingers into a thin, even layer that reaches the edges, pressing it into the dough so that it does not slide off."],
+   "pl": ["Rozsmaruj farsz", "Na każdy placek nałóż jedną ósmą farszu, czyli dobre 90 g. Mokrymi palcami rozprowadź go cienko i równo do samych brzegów, lekko wciskając w ciasto, żeby się nie zsuwał."]},
+  {"timer": 8,
+   "en": ["Bake in pairs", "Slide the paper with two lahmacun on to the hot tray and bake for 7–8 minutes, until the edges are browned and the meat is cooked. The middle must stay bendy. Stack them meat side to meat side under a cloth and bake the other three pairs."],
+   "pl": ["Piecz po dwa", "Zsuń papier z dwoma plackami na gorącą blachę i piecz 7–8 minut, aż brzegi się zrumienią, a mięso upiecze. Środek ma pozostać giętki. Upieczone składaj mięsem do mięsa i trzymaj pod ściereczką, a w tym czasie piecz kolejne trzy pary."]},
+  {"timer": null,
+   "en": ["Roll and eat", "Serve two per person straight away. Squeeze over some lemon, scatter with parsley leaves and sumac onions, and roll up."],
+   "pl": ["Zwiń i jedz", "Podawaj od razu, po dwa na osobę. Skrop cytryną, posyp listkami natki i cebulą z sumakiem, a potem zwiń w rulon."]}
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "slug": "hilbet",
+ "category": "Starter",
+ "country": "Eritrea",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 55, "rest": 165},
+ "serves": 6,
+ "kcal_est": 370,
+ "en": {
+  "title": "Hilbet",
+  "subtitle": "Whipped lentil and broad bean cream with fenugreek, topped with hot tomato silsi",
+  "cuisine": "Eritrean",
+  "tags": ["vegan", "beans", "dip", "sharing"],
+  "intro": "On Orthodox fasting days, when meat, milk and butter are off the table, Eritreans and Tigrayans make hilbet. Ground pulses are boiled to a thick paste, cooled and beaten with fenugreek until pale and airy. On its own it is mild, nutty and a little bitter; the silsi on top, a sauce of tomato, onion and berbere, brings the heat.",
+  "chef_tip": "Fenugreek is what makes hilbet foam, but straight from the jar it is bitter. Soak it, pour the water away and whisk only the swollen paste: it turns white and fluffy in a few minutes.",
+  "make_ahead": "The bean paste and the silsi keep separately in the fridge for 3 days. Whip in the fenugreek on the day, because the foam slowly sinks.",
+  "pairing": "Hot black tea or suwa, the home-brewed Eritrean beer; a light wheat beer is close enough.",
+  "inspired_by": "Eritrean and Tigrayan fasting food"
+ },
+ "pl": {
+  "title": "Hilbet",
+  "subtitle": "Puszysty krem z soczewicy i bobu z kozieradką, z ostrym sosem pomidorowym silsi",
+  "cuisine": "erytrejska",
+  "tags": ["wegańskie", "strączki", "pasta i dip", "do dzielenia się"],
+  "intro": "W dni postne prawosławni w Erytrei i Tigraju nie jedzą mięsa, mleka ani masła. Wtedy na stole pojawia się hilbet. Mąkę ze strączków gotuje się na gęstą papkę, studzi i ubija z kozieradką, aż masa zjaśnieje i zrobi się lekka jak mus. Sam krem jest łagodny, orzechowy, z lekką goryczką. Za ostrość odpowiada silsi, czyli sos z pomidorów, cebuli i berbere.",
+  "chef_tip": "Hilbet pieni się dzięki kozieradce, ale prosto z torebki jest gorzka. Namocz ją, zlej wodę i ubijaj samą napęczniałą papkę: po paru minutach zrobi się biała i puszysta. Łuskany bób znajdziesz w sklepach arabskich i online, a w razie czego zastąpi go żółty groch łuskany.",
+  "make_ahead": "Pastę ze strączków i silsi możesz trzymać w lodówce 3 dni, w osobnych pojemnikach. Kozieradkę ubij i połącz z pastą dopiero w dniu podania, bo piana powoli opada.",
+  "pairing": "Gorąca czarna herbata albo suwa, domowe piwo erytrejskie. Zamiast niej podaj lekkie piwo pszeniczne.",
+  "inspired_by": "postna kuchnia Erytrei i Tigraju"
+ },
+ "ingredients": [
+  {"en": "For the hilbet", "pl": "Krem", "items": [
+   [2, "tsp", "ground fenugreek", "", "kozieradka mielona", ""],
+   [100, "g", "red lentils", "", "czerwona soczewica", ""],
+   [100, "g", "dried split broad beans", "or yellow split peas", "suchy łuskany bób", "albo żółty groch łuskany"],
+   [1000, "ml", "water", "", "woda", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "", "garlic clove", "finely grated", "ząbek czosnku", "drobno starty"],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [2, "tbsp", "neutral oil", "such as sunflower", "olej o neutralnym smaku", "np. słonecznikowy"]
+  ]},
+  {"en": "For the silsi", "pl": "Silsi", "items": [
+   [3, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "", "red onion", "finely chopped, about 150 g", "czerwona cebula", "drobno posiekana, ok. 150 g"],
+   [2, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1.5, "tbsp", "berbere", "", "berbere", ""],
+   [400, "g", "tinned chopped tomatoes", "", "pomidory krojone z puszki", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [3, "", "injera", "halved; or flatbreads", "indżery", "przekrojone na pół; mogą być inne płaskie chlebki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Soak the fenugreek", "Stir the fenugreek into 100 ml of the water and leave for 2 hours. It will swell and sink to the bottom as a thick jelly. Pour off the yellow water, which carries most of the bitterness."],
+   "pl": ["Namocz kozieradkę", "Kozieradkę zalej 100 ml wody, zamieszaj i odstaw na 2 godziny. Napęcznieje i osiądzie na dnie jak gęsty kisiel. Żółtą wodę zlej, bo razem z nią pozbędziesz się większości goryczy."]},
+  {"timer": null,
+   "en": ["Grind the pulses", "Grind the dry lentils and broad beans to a fine flour in a strong blender or, in small batches, in a coffee grinder. Sift it and grind the coarse bits again. Whisk the flour with 300 ml of cold water until there are no lumps."],
+   "pl": ["Zmiel strączki", "Suchą soczewicę i bób zmiel na drobną mąkę w mocnym blenderze albo partiami w młynku do kawy. Przesiej, a grubsze kawałki zmiel jeszcze raz. Mąkę rozprowadź trzepaczką w 300 ml zimnej wody, tak żeby nie było grudek."]},
+  {"timer": 25,
+   "en": ["Boil the paste", "Bring the remaining 600 ml of water to the boil with the salt. Pour in the slurry, whisking hard, then turn the heat to low. Cook for 25 minutes, stirring often and scraping the bottom, until it is as thick as soft polenta and has lost its raw bean taste."],
+   "pl": ["Ugotuj papkę", "Pozostałe 600 ml wody zagotuj z solą. Wlej rozrobioną mąkę, energicznie mieszając trzepaczką, i zmniejsz ogień. Gotuj 25 minut, często mieszając i sięgając do dna, aż masa będzie gęsta jak miękka polenta i straci posmak surowej fasoli."]},
+  {"timer": 45,
+   "en": ["Cool the paste", "Spread the bean paste in a wide bowl, press baking paper or a damp cloth onto the surface so that no skin forms, and cool for about 45 minutes. It will set quite firmly."],
+   "pl": ["Wystudź masę", "Przełóż masę do szerokiej miski i przykryj ją bezpośrednio papierem do pieczenia albo wilgotną ściereczką, żeby nie zrobił się kożuch. Studź około 45 minut. Wyraźnie stężeje."]},
+  {"timer": 25,
+   "en": ["Cook the silsi", "While the paste cools, fry the onion in 3 tablespoons of oil for 8 minutes, until soft. Add the garlic and berbere and stir over a low heat for 2 minutes. Add the tomatoes and salt and simmer for 15 minutes, until the sauce is thick and the oil rises to the top."],
+   "pl": ["Przygotuj silsi", "Gdy masa stygnie, smaż cebulę na 3 łyżkach oleju 8 minut, do miękkości. Dodaj czosnek oraz berbere i mieszaj 2 minuty na małym ogniu. Wlej pomidory, posól i gotuj 15 minut, aż sos zgęstnieje, a na wierzch wypłynie olej."]},
+  {"timer": 8,
+   "en": ["Whip it", "Whisk the drained fenugreek with an electric mixer for 3 minutes, until white and foamy. Add the bean paste a spoonful at a time, then the garlic, lemon juice and 2 tablespoons of oil. Beat for 5 minutes, until light and fluffy; loosen it with a spoonful of water if it is too stiff."],
+   "pl": ["Ubij krem", "Odsączoną kozieradkę ubijaj mikserem 3 minuty, aż zrobi się biała i spieniona. Dodawaj po łyżce masę ze strączków, a potem czosnek, sok z cytryny i 2 łyżki oleju. Ubijaj 5 minut, aż krem będzie lekki i puszysty. Jeśli jest za sztywny, dolej łyżkę wody."]},
+  {"timer": null,
+   "en": ["Serve with the silsi", "Spread the hilbet over a wide plate, make a hollow in the middle and fill it with warm silsi. Serve with the injera, torn into pieces for scooping."],
+   "pl": ["Podaj z silsi", "Rozsmaruj hilbet na dużym talerzu, zrób w środku wgłębienie i wypełnij je ciepłym silsi. Podaj z indżerą: odrywa się kawałek i nabiera nim krem razem z sosem."]}
+ ]
+}

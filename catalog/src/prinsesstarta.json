@@ -1,0 +1,79 @@
+{
+ "slug": "prinsesstarta",
+ "category": "Dessert",
+ "country": "Sweden",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 90, "cook": 50, "rest": 210},
+ "serves": 12,
+ "kcal_est": 600,
+ "en": {
+  "title": "Prinsesstårta",
+  "subtitle": "Swedish princess cake: sponge, raspberry jam, custard and cream under green marzipan",
+  "cuisine": "Swedish",
+  "tags": ["cake", "custard", "fruit", "for guests"],
+  "intro": "The green dome in the window of almost every Swedish patisserie. It was first called simply green cake; the new name is said to come from three Swedish princesses who were very fond of it. Under the marzipan are light sponge, sharp raspberry jam, vanilla custard and a lot of whipped cream, so it is softer and fresher than it looks.",
+  "chef_tip": "Everything under the marzipan must be cold and the cream whipped firm, otherwise the dome will sag. A dusting of icing sugar hides small cracks.",
+  "make_ahead": "Bake the sponge and cook the custard a day ahead. The finished cake keeps for a day in the fridge; after that the marzipan becomes sticky.",
+  "pairing": "Coffee, black tea or a glass of dry sparkling wine.",
+  "inspired_by": "Swedish patisserie tradition"
+ },
+ "pl": {
+  "title": "Prinsesstårta",
+  "subtitle": "Szwedzki tort księżniczki: biszkopt z dżemem malinowym, krem waniliowy i śmietana pod marcepanem",
+  "cuisine": "szwedzka",
+  "tags": ["ciasto", "krem", "owoce", "dla gości"],
+  "intro": "Zielona kopuła, którą widać w witrynie niemal każdej szwedzkiej cukierni. Najpierw był to po prostu „zielony tort”, a nową nazwę zawdzięcza podobno trzem szwedzkim księżniczkom, które za nim przepadały. Pod marcepanem kryją się lekki biszkopt, kwaskowaty dżem malinowy, krem waniliowy i mnóstwo bitej śmietany, więc tort jest delikatniejszy, niż wygląda.",
+  "chef_tip": "Wszystko pod marcepanem musi być zimne, a śmietana ubita na sztywno, inaczej kopuła siądzie. Drobne pęknięcia ukryje cukier puder.",
+  "make_ahead": "Biszkopt i krem zrób dzień wcześniej. Gotowy tort postoi w lodówce jeden dzień, później marcepan zaczyna się lepić.",
+  "pairing": "Kawa, czarna herbata albo kieliszek wytrawnego wina musującego.",
+  "inspired_by": "szwedzka tradycja cukiernicza"
+ },
+ "ingredients": [
+  {"en": "For the sponge", "pl": "Biszkopt", "items": [
+   [4, "", "large eggs", "at room temperature", "duże jajka", "w temperaturze pokojowej"],
+   [120, "g", "caster sugar", "", "drobny cukier", ""],
+   [120, "g", "plain flour", "sifted", "mąka pszenna", "tortowa, przesiana"],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""]
+  ]},
+  {"en": "For the vanilla custard", "pl": "Krem waniliowy", "items": [
+   [500, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [1, "", "vanilla pod", "split, seeds scraped out", "laska wanilii", "rozcięta, z wyskrobanymi ziarenkami"],
+   [4, "", "egg yolks", "", "żółtka", ""],
+   [100, "g", "caster sugar", "", "drobny cukier", ""],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [20, "g", "cornflour", "", "skrobia kukurydziana", ""],
+   [20, "g", "butter", "cold, cubed", "masło", "zimne, pokrojone w kostkę"]
+  ]},
+  {"en": "For the assembly", "pl": "Przełożenie i dekoracja", "items": [
+   [200, "g", "raspberry jam", "not too sweet", "dżem malinowy", "niskosłodzony"],
+   [500, "ml", "double cream", "well chilled", "śmietanka 36%", "mocno schłodzona"],
+   [50, "g", "icing sugar", "30 g for the cream, the rest for dusting", "cukier puder", "30 g do śmietany, reszta do podsypania i oprószenia"],
+   [500, "g", "green marzipan", "or white marzipan kneaded with a little green gel food colouring", "zielony marcepan", "albo biały (łatwiej go kupić), zagnieciony z odrobiną zielonego barwnika w żelu"],
+   [1, "", "rose", "made of pink marzipan or sugar, to decorate", "róża", "z różowego marcepanu lub cukrowa, do dekoracji"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the sponge batter", "Heat the oven to 160°C fan and line the base of a 22 cm springform tin with baking paper. Whisk the eggs and caster sugar with an electric mixer for 8–10 minutes, until pale, thick and tripled in volume. Add the vanilla extract, then fold in the flour in three batches with a spatula."],
+   "pl": ["Przygotuj biszkopt", "Nagrzej piekarnik do 160°C z termoobiegiem, a dno tortownicy o średnicy 22 cm wyłóż papierem do pieczenia. Ubijaj jajka z cukrem mikserem przez 8–10 minut, aż masa będzie jasna, gęsta i potroi objętość. Dodaj ekstrakt waniliowy, potem w trzech porcjach delikatnie wmieszaj szpatułką mąkę."]},
+  {"timer": 30,
+   "en": ["Bake", "Pour the batter into the tin and bake for about 30 minutes, until golden and a skewer comes out dry. Leave to cool completely, run a knife around the edge, take the sponge out and cut it horizontally into 3 thin layers."],
+   "pl": ["Upiecz", "Przelej ciasto do tortownicy i piecz około 30 minut, aż się zezłoci, a patyczek po wbiciu będzie suchy. Całkowicie ostudź, obkrój nożem dookoła, wyjmij i przekrój poziomo na 3 cienkie blaty."]},
+  {"timer": 120,
+   "en": ["Cook the custard", "Heat the milk with the vanilla pod and seeds until almost boiling. Whisk the yolks with the sugar, flour and cornflour and pour in the hot milk, whisking. Return to the pan and stir over medium heat until thick; let it bubble for 2 minutes. Remove the pod, beat in the butter, cover with cling film touching the surface and chill for 2 hours."],
+   "pl": ["Ugotuj krem", "Podgrzej mleko z laską i ziarenkami wanilii prawie do wrzenia. Żółtka utrzyj z cukrem, mąką i skrobią, a potem, mieszając trzepaczką, wlej gorące mleko. Przelej do garnka i mieszaj na średnim ogniu, aż krem zgęstnieje, a potem gotuj jeszcze 2 minuty. Wyjmij wanilię, wmieszaj masło, przykryj folią tak, żeby dotykała kremu, i chłodź 2 godziny."]},
+  {"timer": null,
+   "en": ["Fill the cake", "Whisk the cold custard until smooth. Put the first sponge layer on a plate, spread with the jam and then with half the custard. Cover with the second layer and spread with the remaining custard."],
+   "pl": ["Przełóż tort", "Przemieszaj zimny krem trzepaczką, aż będzie gładki. Połóż pierwszy blat na paterze, posmaruj go dżemem, a na dżem nałóż połowę kremu. Przykryj drugim blatem i rozsmaruj na nim resztę kremu."]},
+  {"timer": 30,
+   "en": ["Build the dome", "Whip the cream with 30 g of the icing sugar until firm. Pile two thirds of it onto the cake in a dome, lay the third sponge layer on top and press its edges down gently. Spread the rest of the cream thinly over the top and sides. Chill for 30 minutes."],
+   "pl": ["Zrób kopułę", "Ubij śmietankę z 30 g cukru pudru na sztywno. Dwie trzecie nałóż na tort i uformuj w kopułę, przykryj trzecim blatem i delikatnie dociśnij jego brzegi. Resztą śmietany cienko posmaruj wierzch i boki. Schłodź 30 minut."]},
+  {"timer": 60,
+   "en": ["Cover with marzipan", "Dust the worktop with icing sugar and roll the marzipan out to a circle about 40 cm across and 3 mm thick. Lift it over the cake on the rolling pin and smooth it down from the top so there are no folds. Trim off the excess and chill for 1 hour."],
+   "pl": ["Okryj marcepanem", "Posyp stolnicę cukrem pudrem i rozwałkuj marcepan na koło o średnicy około 40 cm i grubości 3 mm. Przenieś je na wałku na tort i wygładzaj dłońmi od góry do dołu, żeby nie było fałd. Odetnij nadmiar i schłodź tort 1 godzinę."]},
+  {"timer": null,
+   "en": ["Decorate and slice", "Dust the cake lightly with icing sugar and put the rose on top. Cut with a long knife dipped in hot water and wiped dry after each slice."],
+   "pl": ["Udekoruj i pokrój", "Oprósz tort cukrem pudrem i połóż na środku różę. Krój długim nożem maczanym w gorącej wodzie i wycieranym po każdym cięciu."]}
+ ]
+}

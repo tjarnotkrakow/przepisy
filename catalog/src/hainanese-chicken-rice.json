@@ -1,0 +1,90 @@
+{
+ "slug": "hainanese-chicken-rice",
+ "category": "Main",
+ "country": "Singapore",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 90, "rest": 10},
+ "serves": 4,
+ "kcal_est": 1130,
+ "en": {
+  "title": "Hainanese Chicken Rice",
+  "subtitle": "Gently poached chicken with rice cooked in its fat and stock, chilli and ginger sauces",
+  "cuisine": "Singaporean",
+  "tags": ["chicken", "rice", "family dinner", "comfort food"],
+  "intro": "Cooks from the Chinese island of Hainan brought the idea to Singapore, and it became the lunch the whole city queues for. The chicken is poached so slowly that the meat stays juicy and the skin turns to a thin layer of jelly. But regulars judge a stall by the rice: each grain should shine with chicken fat and smell of garlic, ginger and pandan.",
+  "chef_tip": "Buy the best chicken you can, as there is no browning to hide behind. The water must only tremble; if it boils, the breast dries out and the skin splits. A thermometer in the thigh is the surest guide.",
+  "make_ahead": "The chilli sauce keeps for 3 days in the fridge and the ginger sauce for 2. Leftover stock freezes well and makes a good base for noodle soup.",
+  "pairing": "Barley water with ice and lime, or hot jasmine tea.",
+  "inspired_by": "the hawker centres of Singapore"
+ },
+ "pl": {
+  "title": "Ryż z kurczakiem po hajnańsku",
+  "subtitle": "Delikatnie gotowany kurczak, ryż na jego tłuszczu i bulionie, sos chili i sos imbirowy",
+  "cuisine": "singapurska",
+  "tags": ["kurczak", "ryż", "rodzinny obiad", "comfort food"],
+  "intro": "Danie wywodzi się z chińskiej wyspy Hajnan. Do Singapuru przywieźli je tamtejsi kucharze, a dziś w porze obiadu ustawia się po nie w kolejce całe miasto. Kurczak gotuje się tak wolno, że mięso zostaje soczyste, a skórka lekko galaretowata. Stali bywalcy oceniają jednak bar po ryżu: ziarna mają lśnić od kurzego tłuszczu i pachnieć czosnkiem, imbirem i pandanem.",
+  "chef_tip": "Kup dobrego kurczaka, najlepiej zagrodowego, bo tu nie ma rumianej skórki, która ukryłaby słabe mięso. Woda ma tylko drgać. Jeśli zawrze, pierś wyschnie, a skóra popęka. Najpewniejszy jest termometr wbity w udko.",
+  "make_ahead": "Sos chili wytrzyma w lodówce 3 dni, imbirowy 2. Resztę bulionu zamroź, przyda się do zupy z makaronem.",
+  "pairing": "Zimny napar z jęczmienia z limonką, taki jak w singapurskich barach, albo gorąca herbata jaśminowa.",
+  "inspired_by": "singapurskie hale z jedzeniem (hawker centres)"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [1, "", "whole chicken", "about 1600 g, with its fat", "kurczak (cały)", "ok. 1600 g, z tłuszczem"],
+   [5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [40, "g", "fresh ginger", "sliced", "świeży imbir", "w plastrach"],
+   [4, "", "spring onions", "", "dymki", ""],
+   [3500, "ml", "water", "", "woda", ""],
+   [500, "g", "ice cubes", "for the cold bath", "kostki lodu", "do zimnej kąpieli"],
+   [1, "tbsp", "toasted sesame oil", "", "prażony olej sezamowy", ""],
+   [2, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""]
+  ]},
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [350, "g", "jasmine rice", "", "ryż jaśminowy", ""],
+   [40, "g", "chicken fat", "from the cavity, or neutral oil", "tłuszcz kurzy", "z wnętrza kurczaka, albo olej"],
+   [4, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [20, "g", "fresh ginger", "finely chopped", "świeży imbir", "drobno posiekany"],
+   [2, "", "pandan leaves", "tied in a knot, optional", "liście pandanu", "związane w supeł, opcjonalnie"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the two sauces", "pl": "Dwa sosy", "items": [
+   [5, "", "red chillies", "roughly chopped", "czerwonych papryczek chili", "grubo pokrojonych"],
+   [3, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [55, "g", "fresh ginger", "peeled", "świeży imbir", "obrany"],
+   [2, "tbsp", "lime juice", "", "sok z limonki", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "", "spring onions", "finely chopped", "dymki", "drobno posiekane"],
+   [4, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "", "small cucumber", "about 150 g, sliced", "ogórek gruntowy", "ok. 150 g, w plasterkach"],
+   [10, "g", "fresh coriander", "", "świeża kolendra", ""],
+   [3, "tbsp", "dark soy sauce", "thick", "ciemny sos sojowy", "gęsty"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the chicken", "Pull the pads of fat out of the cavity and set them aside for the rice. Rub the bird with 3 teaspoons of the salt and wipe it with kitchen paper, which smooths the skin. Put the sliced ginger and the 4 whole spring onions inside."],
+   "pl": ["Przygotuj kurczaka", "Wyjmij z wnętrza kurczaka płaty tłuszczu i odłóż je do ryżu. Natrzyj skórę 3 łyżeczkami soli i wytrzyj papierowym ręcznikiem – zrobi się gładsza. Do środka włóż plastry imbiru i 4 całe dymki."]},
+  {"timer": 50,
+   "en": ["Poach the chicken", "Bring the water to the boil with the remaining 2 teaspoons of salt. Lower in the chicken, breast down, lift it to drain the cavity and lower it again; do this 3 times, so that it heats evenly. When the water starts to move, turn the heat to minimum, cover and keep at 82–85°C for 45–50 minutes, until the thickest part of the thigh reads 74°C."],
+   "pl": ["Ugotuj kurczaka", "Zagotuj wodę z pozostałymi 2 łyżeczkami soli. Zanurz kurczaka piersią w dół, unieś, wylej wodę ze środka i zanurz znowu. Zrób tak 3 razy, wtedy nagrzeje się równo. Gdy woda zacznie się ruszać, zmniejsz ogień do minimum, przykryj i trzymaj w 82–85°C przez 45–50 minut, aż w najgrubszym miejscu uda będzie 74°C."]},
+  {"timer": 10,
+   "en": ["Chill the skin", "Lift the chicken into a large bowl of cold water with the ice and leave for 10 minutes; the skin tightens and the juices settle. Pat dry and rub with half the sesame oil. Strain the stock and keep it hot."],
+   "pl": ["Schłodź kurczaka w lodzie", "Przełóż kurczaka do dużej miski z zimną wodą i lodem na 10 minut. Skórka stężeje, a sok zostanie w mięsie. Osusz go i natrzyj połową oleju sezamowego. Bulion przecedź i trzymaj na małym ogniu."]},
+  {"timer": 30,
+   "en": ["Cook the rice", "While the chicken cools, rinse and drain the rice. Melt the chicken fat over low heat for 5 minutes and discard the crisp bits. Fry the chopped garlic and ginger for 1 minute, add the rice and stir for 2 minutes. Pour in 450 ml of the hot stock, add ½ teaspoon of salt and the pandan, bring to the boil, cover and cook on the lowest heat for 12 minutes. Leave covered for 10 minutes."],
+   "pl": ["Ugotuj ryż", "Kiedy kurczak stygnie, opłucz i odcedź ryż. Tłuszcz wytapiaj 5 minut na małym ogniu i wyrzuć skwarki. Podsmaż na nim 1 minutę posiekany czosnek i imbir, wsyp ryż i mieszaj 2 minuty. Wlej 450 ml gorącego bulionu, dodaj ½ łyżeczki soli i pandan, zagotuj, przykryj i gotuj 12 minut na najmniejszym ogniu. Odstaw pod przykryciem na 10 minut."]},
+  {"timer": null,
+   "en": ["Blend the chilli sauce", "Blend the chillies, 3 garlic cloves and 15 g of the peeled ginger with the lime juice, sugar, ½ teaspoon of salt and 4 tablespoons of stock. It should be sharp, loose and bright red."],
+   "pl": ["Zmiksuj sos chili", "Zmiksuj papryczki, 3 ząbki czosnku i 15 g obranego imbiru z sokiem z limonki, cukrem, ½ łyżeczki soli i 4 łyżkami bulionu. Sos ma być ostry, kwaśny, rzadki i jaskrawoczerwony."]},
+  {"timer": null,
+   "en": ["Make the ginger sauce", "Grate the remaining 40 g of ginger finely and mix in a heatproof bowl with the chopped spring onions and ½ teaspoon of salt. Heat the oil until it shimmers and pour it over; it should sizzle loudly. Stir."],
+   "pl": ["Zrób sos imbirowy", "Pozostałe 40 g imbiru drobno zetrzyj i wymieszaj w żaroodpornej miseczce z posiekaną dymką i ½ łyżeczki soli. Mocno rozgrzej olej i wlej go do miseczki. Powinno głośno zasyczeć. Zamieszaj."]},
+  {"timer": null,
+   "en": ["Carve and serve", "Take the meat off the bone and slice it with the skin on. Mix the light soy sauce, the rest of the sesame oil and 4 tablespoons of stock and spoon this over the chicken. Serve with the rice, cucumber, coriander, both sauces, the dark soy sauce and a small bowl of hot stock for everyone."],
+   "pl": ["Pokrój i podaj", "Zdejmij mięso z kości i pokrój w plastry razem ze skórą. Wymieszaj jasny sos sojowy z resztą oleju sezamowego i 4 łyżkami bulionu, polej tym kurczaka. Podaj z ryżem, ogórkiem, kolendrą, oboma sosami i ciemnym sosem sojowym, a do tego każdemu miseczkę gorącego bulionu."]}
+ ]
+}

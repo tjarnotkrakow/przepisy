@@ -1,0 +1,82 @@
+{
+ "slug": "beef-wellington",
+ "category": "Main",
+ "country": "United Kingdom",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 70, "cook": 65, "rest": 65},
+ "serves": 6,
+ "kcal_est": 800,
+ "en": {
+  "title": "Beef Wellington",
+  "subtitle": "Whole beef fillet with mushrooms and prosciutto in puff pastry",
+  "cuisine": "British",
+  "tags": ["beef", "pastry", "for guests", "festive"],
+  "intro": "A whole fillet baked in pastry has two natural enemies: moisture and overcooking. That is why the mushrooms are fried until dry and wrapped with the meat in prosciutto and thin crêpes, which keep the juices away from the pastry. It takes time, but most of the work can be done the day before.",
+  "chef_tip": "Buy a piece from the middle of the fillet, equally thick along its length, and use a meat thermometer; with this price of meat guessing is not worth it. You can leave out the crêpes, but then dry the mushrooms especially well.",
+  "make_ahead": "The parcel in cling film, without pastry, can spend the night in the fridge. Wrap it in pastry on the day and chill briefly before baking.",
+  "pairing": "Roast potatoes and green beans, with a glass of Pinot Noir or Syrah.",
+  "inspired_by": "British festive dinners"
+ },
+ "pl": {
+  "title": "Polędwica Wellington",
+  "subtitle": "Cała polędwica wołowa z pieczarkami i szynką parmeńską w cieście francuskim",
+  "cuisine": "brytyjska",
+  "tags": ["wołowina", "wypieki", "dla gości", "na święta"],
+  "intro": "Polędwicy w cieście szkodzą dwie rzeczy: wilgoć i za długie pieczenie. Dlatego pieczarki smaży się do sucha, a mięso zawija w szynkę parmeńską i cienkie naleśniki, które oddzielają soki od ciasta. Trzeba na to czasu, ale większość pracy da się zrobić dzień wcześniej.",
+  "chef_tip": "Kup środkową część polędwicy, równej grubości na całej długości, i użyj termometru, bo przy tej cenie mięsa nie warto zgadywać. Naleśniki możesz pominąć, ale wtedy wyjątkowo dokładnie odparuj pieczarki.",
+  "make_ahead": "Rulon w folii, jeszcze bez ciasta, może spędzić noc w lodówce. W dniu podania zawiń go w ciasto i krótko schłodź przed pieczeniem.",
+  "pairing": "Pieczone ziemniaki i fasolka szparagowa, a do picia kieliszek pinot noir lub syrah.",
+  "inspired_by": "brytyjska kuchnia świąteczna"
+ },
+ "ingredients": [
+  {"en": "For the beef", "pl": "Wołowina", "items": [
+   [900, "g", "beef fillet", "centre cut, trimmed, in one piece", "polędwica wołowa", "środkowa część, oczyszczona, w jednym kawałku"],
+   [1, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [1, "tbsp", "Dijon mustard", "", "musztarda dijon", ""],
+   [null, "", "fine sea salt", "for the beef, mushrooms and crêpes", "drobna sól morska", "do mięsa, pieczarek i naleśników"],
+   [null, "", "black pepper", "freshly ground", "czarny pieprz", "świeżo mielony"]
+  ]},
+  {"en": "For the mushrooms", "pl": "Pieczarki", "items": [
+   [500, "g", "chestnut mushrooms", "", "pieczarki brązowe", ""],
+   [2, "", "shallots", "peeled", "szalotki", "obrane"],
+   [1, "", "garlic clove", "peeled", "ząbek czosnku", "obrany"],
+   [3, "", "thyme sprigs", "leaves only", "gałązki tymianku", "same listki"],
+   [20, "g", "unsalted butter", "", "masło", ""]
+  ]},
+  {"en": "For the crêpes", "pl": "Naleśniki", "items": [
+   [60, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "", "egg", "", "jajko", ""],
+   [130, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [10, "g", "unsalted butter", "for the pan", "masło", "do smażenia"]
+  ]},
+  {"en": "For wrapping", "pl": "Zawijanie", "items": [
+   [120, "g", "prosciutto", "about 8 thin slices", "szynka parmeńska", "około 8 cienkich plasterków"],
+   [400, "g", "puff pastry", "all-butter, chilled", "ciasto francuskie", "na maśle, schłodzone"],
+   [1, "", "egg", "beaten, for brushing", "jajko", "roztrzepane, do smarowania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 6,
+   "en": ["Sear the beef", "Pat the fillet dry and season with salt and pepper. Heat the oil in a pan until very hot and brown the meat on all sides, about 6 minutes in total. Brush with the mustard while warm and leave to cool completely."],
+   "pl": ["Obsmaż mięso", "Osusz polędwicę, oprósz solą i pieprzem. Na mocno rozgrzanym oleju obsmaż ją ze wszystkich stron, w sumie około 6 minut. Jeszcze ciepłą posmaruj musztardą i zostaw, aż zupełnie wystygnie."]},
+  {"timer": 15,
+   "en": ["Cook the mushrooms", "Chop the mushrooms, shallots, garlic and thyme finely in a food processor. Fry in the 20 g of butter over fairly high heat for about 15 minutes, stirring, until all the liquid has evaporated and the mixture is thick and dry. Season with salt and leave to cool."],
+   "pl": ["Usmaż pieczarki", "Pieczarki, szalotki, czosnek i tymianek drobno rozdrobnij w malakserze. Smaż na 20 g masła na dość dużym ogniu około 15 minut, mieszając, aż cała woda odparuje, a masa będzie gęsta i sucha. Posól i ostudź."]},
+  {"timer": 8,
+   "en": ["Fry the crêpes", "Whisk the flour, egg, milk and a pinch of salt to a smooth batter. In a 20 cm pan brushed with butter, fry 4 thin crêpes, about 1 minute on each side. Leave to cool."],
+   "pl": ["Usmaż naleśniki", "Wymieszaj trzepaczką mąkę, jajko, mleko i szczyptę soli na gładkie ciasto. Na patelni o średnicy 20 cm, posmarowanej masłem, usmaż 4 cienkie naleśniki, około 1 minuty z każdej strony. Ostudź."]},
+  {"timer": 30,
+   "en": ["Roll the beef", "On a large sheet of cling film lay out the crêpes, overlapping, in a rectangle big enough to go round the meat. Cover with the prosciutto and spread with the mushrooms. Place the beef on the edge and roll up tightly with the help of the film. Twist the ends and chill for 30 minutes."],
+   "pl": ["Zawiń mięso", "Na dużym kawałku folii spożywczej ułóż naleśniki na zakładkę, w prostokąt, który obejmie całe mięso. Przykryj je szynką i rozsmaruj pieczarki. Na brzegu połóż polędwicę i zwiń ciasno, pomagając sobie folią. Skręć końce i włóż na 30 minut do lodówki."]},
+  {"timer": 20,
+   "en": ["Wrap in pastry", "Roll the pastry out to a rectangle of about 30 × 40 cm. Unwrap the beef, place it on the pastry, wrap and trim off the excess. Seal the join with egg and set the parcel on baking paper, join underneath. Brush all over with egg, score lightly with a knife, without cutting through, and chill for 20 minutes. Heat the oven to 200°C fan with a baking tray inside."],
+   "pl": ["Zawiń w ciasto", "Rozwałkuj ciasto na prostokąt około 30 × 40 cm. Zdejmij z mięsa folię, połóż je na cieście, zawiń i odetnij nadmiar. Miejsce łączenia sklej jajkiem i ułóż polędwicę na papierze do pieczenia, łączeniem do dołu. Całość posmaruj jajkiem, płytko ponacinaj nożem, nie na wylot, i wstaw na 20 minut do lodówki. Rozgrzej piekarnik do 200°C z termoobiegiem, razem z blachą."]},
+  {"timer": 35,
+   "en": ["Bake", "Slide the Wellington on its baking paper onto the hot tray, so that the base crisps up. Bake for 30–35 minutes, until the pastry is deep golden and a thermometer in the middle of the meat shows 48–50°C."],
+   "pl": ["Upiecz", "Zsuń polędwicę razem z papierem na gorącą blachę. Dzięki temu spód będzie chrupiący. Piecz 30–35 minut, aż ciasto mocno się zrumieni, a termometr wbity w środek mięsa pokaże 48–50°C."]},
+  {"timer": 15,
+   "en": ["Rest and carve", "Rest on a rack for 15 minutes, uncovered. The temperature will rise to about 54°C and the meat will be pink and juicy. Cut with a sharp serrated knife into 6 thick slices."],
+   "pl": ["Odczekaj i pokrój", "Zostaw na kratce na 15 minut, bez przykrycia. Temperatura wzrośnie do około 54°C, a mięso będzie różowe i soczyste. Pokrój ostrym nożem z ząbkami na 6 grubych plastrów."]}
+ ]
+}

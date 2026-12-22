@@ -1,0 +1,70 @@
+{
+ "slug": "escalivada",
+ "category": "Starter",
+ "country": "Spain",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 60, "rest": 50},
+ "serves": 4,
+ "kcal_est": 390,
+ "en": {
+  "title": "Escalivada",
+  "subtitle": "Charred aubergine, peppers and onions in strips with olive oil and toast",
+  "cuisine": "Spanish",
+  "tags": ["vegan", "vegetables", "make ahead", "summer"],
+  "intro": "The name comes from the Catalan escalivar, to cook in hot ashes. Whole vegetables are roasted until the skins blacken, then peeled and torn by hand into long strips. The flesh is soft and sweet, smoky too if you used a barbecue, and the oil mixed with the juices from the tray is dressing enough. Catalans eat it warm or cool, on toast or beside grilled food.",
+  "chef_tip": "Never rinse the peeled vegetables: the water takes the flavour with it. A few specks of black skin do no harm. On a barbecue lay everything straight over the embers and turn it until it is black all round, 20–40 minutes depending on size.",
+  "make_ahead": "It improves overnight and keeps for 4 days in the fridge, covered with its oil. Take it out an hour before eating.",
+  "pairing": "A Catalan rosé, a dry cava, or sparkling water with lemon.",
+  "inspired_by": "Catalan country cooking"
+ },
+ "pl": {
+  "title": "Escalivada",
+  "subtitle": "Bakłażany, papryka i cebula pieczone na czarno, z oliwą i grzankami",
+  "cuisine": "hiszpańska",
+  "tags": ["wegańskie", "warzywa", "do zrobienia wcześniej", "lato"],
+  "intro": "Escalivar to po katalońsku piec w gorącym popiele. Warzywa trafiają na ruszt albo do piekarnika w całości i zostają tam, aż skórka sczernieje. Potem się je obiera i rwie palcami na długie paski. Są miękkie i słodkie, a z rusztu pachną też dymem. Wystarczy im oliwa i sok, który puściły na blasze. Podaje się je na ciepło albo na zimno, na grzance lub do mięsa z grilla.",
+  "chef_tip": "Obranych warzyw nie płucz, bo razem z wodą spłynie smak. Parę czarnych drobinek skórki nie zaszkodzi. Na grillu kładź wszystko prosto nad żar i obracaj, aż sczernieje z każdej strony, 20–40 minut zależnie od wielkości.",
+  "make_ahead": "Po nocy w lodówce jest lepsza, a zalana oliwą wytrzyma 4 dni. Wyjmij ją godzinę przed jedzeniem.",
+  "pairing": "Katalońskie wino różowe, wytrawna cava albo woda gazowana z cytryną.",
+  "inspired_by": "wiejska kuchnia Katalonii"
+ },
+ "ingredients": [
+  {"en": "For the vegetables", "pl": "Warzywa", "items": [
+   [2, "", "aubergines", "about 300 g each", "bakłażany", "po ok. 300 g"],
+   [3, "", "red peppers", "about 200 g each", "czerwone papryki", "po ok. 200 g"],
+   [2, "", "onions", "about 150 g each, unpeeled", "cebule", "po ok. 150 g, nieobrane"],
+   [300, "g", "tomatoes", "2–3 firm ones", "pomidory", "2–3 twarde sztuki"],
+   [5, "", "garlic cloves", "unpeeled", "ząbków czosnku", "nieobranych"]
+  ]},
+  {"en": "For the dressing", "pl": "Sos", "items": [
+   [75, "ml", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [1, "tbsp", "sherry vinegar", "or red wine vinegar", "ocet sherry", "albo ocet z czerwonego wina"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [200, "g", "country bread", "in 4 slices", "chleb wiejski", "4 kromki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the vegetables", "Heat the oven to 210°C fan. Prick the aubergines all over with a fork so that they do not burst. Rub the aubergines, peppers, unpeeled onions and tomatoes with 1 tablespoon of the olive oil. Wrap the garlic cloves in a small piece of foil."],
+   "pl": ["Przygotuj warzywa", "Rozgrzej piekarnik do 210°C z termoobiegiem. Nakłuj bakłażany widelcem z każdej strony, żeby nie pękły. Natrzyj bakłażany, papryki, nieobrane cebule i pomidory 1 łyżką oliwy. Ząbki czosnku zawiń w kawałek folii aluminiowej."]},
+  {"timer": 60,
+   "en": ["Roast until black", "Spread everything except the tomatoes on a large tray and roast for 60 minutes, turning once halfway through. Add the tomatoes for the last 20 minutes and take the garlic out then. The peppers should be blistered and black in places, the aubergines collapsed and the onions soft when squeezed."],
+   "pl": ["Upiecz na czarno", "Rozłóż na dużej blasze wszystko oprócz pomidorów i piecz 60 minut, w połowie czasu odwróć. Na ostatnie 20 minut dołóż pomidory, a czosnek wyjmij. Na papryce mają być pęcherze i czarne plamy, bakłażany powinny się zapaść, a cebula uginać pod palcami."]},
+  {"timer": 20,
+   "en": ["Let them steam", "Put the vegetables in a bowl, cover with a plate and leave for 20 minutes; the steam loosens the skins. Pour the juices from the tray into a cup and keep them."],
+   "pl": ["Zostaw pod przykryciem", "Przełóż warzywa do miski, przykryj talerzem i odstaw na 20 minut. Para sprawi, że skórka łatwo zejdzie. Sok z blachy zlej do kubka i zachowaj."]},
+  {"timer": null,
+   "en": ["Peel and tear", "Peel the aubergines, peppers, tomatoes and onions, and remove the pepper seeds. Tear the aubergines and peppers into long strips with your fingers, separate the onions into petals and cut the tomatoes into quarters. Arrange in stripes on a flat dish."],
+   "pl": ["Obierz i porwij na paski", "Obierz bakłażany, papryki, pomidory i cebule, z papryki usuń pestki. Bakłażany i papryki porwij palcami na długie paski, cebule rozdziel na płatki, pomidory pokrój w ćwiartki. Ułóż wszystko rzędami na płaskim półmisku."]},
+  {"timer": 30,
+   "en": ["Dress", "Squeeze 4 of the garlic cloves out of their skins and mash them with the salt. Mix in the vinegar, the juices from the tray, pepper and the rest of the olive oil. Pour over the vegetables and leave for 30 minutes at room temperature."],
+   "pl": ["Polej i odstaw", "Wyciśnij ze skórek 4 ząbki czosnku i rozgnieć je z solą. Dodaj ocet, sok z blachy, pieprz i resztę oliwy. Polej warzywa i zostaw na 30 minut w temperaturze pokojowej."]},
+  {"timer": null,
+   "en": ["Toast the bread and serve", "Toast the bread until crisp and spread it with the last soft garlic clove. Pile the vegetables on the toast, or serve the bread beside the dish and let everybody help themselves."],
+   "pl": ["Opiecz chleb i podaj", "Opiecz kromki na chrupko i posmaruj je ostatnim miękkim ząbkiem czosnku. Nałóż warzywa na grzanki albo postaw półmisek i chleb osobno, niech każdy składa sam."]}
+ ]
+}

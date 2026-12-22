@@ -1,0 +1,75 @@
+{
+ "slug": "chilaquiles-verdes",
+ "category": "Main",
+ "country": "Mexico",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 610,
+ "en": {
+  "title": "Chilaquiles verdes",
+  "subtitle": "Crisp tortilla triangles in hot tomatillo salsa with fried eggs, crema and avocado",
+  "cuisine": "Mexican",
+  "tags": ["breakfast", "brunch", "eggs", "spicy"],
+  "intro": "Yesterday's tortillas become today's breakfast. They are fried until crisp and turned through boiling green salsa at the last moment, so that some edges go soft and others still crunch. Mexicans swear by chilaquiles after a long night, and argue about how soaked they ought to be. The salsa is sour and hot; crema, white cheese and a runny yolk calm it down.",
+  "chef_tip": "Stale tortillas soak up less oil; if yours are fresh, cut them and leave them to dry on the table for an hour. In a hurry, use 200 g of plain salted tortilla chips and leave the salt out of the salsa.",
+  "make_ahead": "The salsa keeps for 4 days in the fridge and the fried tortillas for 2 days in a tin. Put them together only when everyone is at the table.",
+  "pairing": "Black coffee with cinnamon, or fresh orange juice.",
+  "inspired_by": "Mexican market breakfasts"
+ },
+ "pl": {
+  "title": "Chilaquiles verdes",
+  "subtitle": "Smażone trójkąty tortilli w gorącej salsie z tomatillo, z jajkiem sadzonym i awokado",
+  "cuisine": "meksykańska",
+  "tags": ["na śniadanie", "na brunch", "jajka", "ostre"],
+  "intro": "Co zrobić z wczorajszych tortilli? W Meksyku smaży się je na chrupko i w ostatniej chwili wrzuca do wrzącej zielonej salsy, tak żeby część zmiękła, a część jeszcze chrupała. To śniadanie na dzień po imprezie i powód do sprzeczek o to, jak bardzo tortilla ma nasiąknąć. Salsa jest kwaśna i ostra, a łagodzą ją śmietana, biały ser i płynne żółtko.",
+  "chef_tip": "Czerstwe tortille piją mniej tłuszczu. Świeże pokrój i zostaw na godzinę na blacie, żeby obeschły. Kiedy się śpieszysz, weź 200 g zwykłych solonych chipsów kukurydzianych, tylko nie dodawaj już soli do salsy.",
+  "make_ahead": "Salsa wytrzyma w lodówce 4 dni, a usmażone tortille 2 dni w puszce. Połącz je dopiero wtedy, gdy wszyscy siedzą już przy stole.",
+  "pairing": "Czarna kawa z cynamonem albo świeży sok pomarańczowy.",
+  "inspired_by": "śniadania na meksykańskich targach"
+ },
+ "ingredients": [
+  {"en": "For the salsa", "pl": "Salsa", "items": [
+   [700, "g", "tomatillos", "husked, or jarred or tinned (drained weight)", "tomatillo", "świeże, bez łusek, albo ze słoika lub puszki (waga po odsączeniu)"],
+   [2, "", "jalapeños", "stalks removed", "papryczki jalapeño", "bez ogonków"],
+   [1, "", "white onion", "about 100 g, halved", "biała cebula", "około 100 g, przekrojona na pół"],
+   [2, "", "garlic cloves", "peeled", "ząbki czosnku", "obrane"],
+   [30, "g", "fresh coriander", "", "świeża kolendra", ""],
+   [800, "ml", "water", "for cooking the vegetables", "woda", "do ugotowania warzyw"],
+   [200, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the tortillas and eggs", "pl": "Tortille i jajka", "items": [
+   [12, "", "corn tortillas", "a day old, 12–15 cm across", "tortilli kukurydzianych", "z poprzedniego dnia, o średnicy 12–15 cm"],
+   [250, "ml", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"],
+   [4, "", "eggs", "", "jajka", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [100, "g", "Mexican crema", "or soured cream thinned with a little milk", "crema mexicana", "albo śmietana 18% rozrzedzona odrobiną mleka"],
+   [100, "g", "queso fresco", "or feta, crumbled", "queso fresco", "lub feta, pokruszony"],
+   [1, "", "red onion", "small, about 70 g, in thin rings", "czerwona cebula", "mała, około 70 g, w cienkich krążkach"],
+   [1, "", "avocado", "sliced", "awokado", "w plasterkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Cook the salsa base", "Put the tomatillos, jalapeños, white onion and garlic in a pan, cover with the water and simmer for 10 minutes, until the tomatillos are soft and olive green. If they come from a jar, add them only for the last 3 minutes. Drain."],
+   "pl": ["Ugotuj warzywa", "Włóż do garnka tomatillo, jalapeño, białą cebulę i czosnek, zalej wodą i gotuj 10 minut na małym ogniu, aż tomatillo zmięknie i zrobi się oliwkowe. Tomatillo ze słoika dorzuć dopiero na ostatnie 3 minuty. Odcedź."]},
+  {"timer": null,
+   "en": ["Blend the salsa", "Blend the cooked vegetables with two thirds of the coriander, the stock and the salt. Leave a little texture. The salsa should taste too sharp and too salty on its own, because the tortillas have neither salt nor acid."],
+   "pl": ["Zmiksuj salsę", "Zmiksuj ugotowane warzywa z dwiema trzecimi kolendry, bulionem i solą, ale nie na zupełnie gładko. Sama salsa może się wydawać za kwaśna i za słona. Tak ma być, bo tortille są całkiem niedoprawione."]},
+  {"timer": 12,
+   "en": ["Fry the tortillas", "Cut each tortilla into 6 triangles. Heat the oil to 175°C in a deep frying pan and fry them in 4 batches, 2–3 minutes each, turning, until golden and hard. Drain on kitchen paper."],
+   "pl": ["Usmaż tortille", "Pokrój każdą tortillę na 6 trójkątów. W głębokiej patelni rozgrzej olej do 175°C i smaż je w 4 partiach, po 2–3 minuty, odwracając, aż będą złote i twarde. Odsącz na papierowym ręczniku."]},
+  {"timer": 5,
+   "en": ["Reduce the salsa", "Pour off the oil, leaving about 1 tablespoon in the pan. Pour in the salsa, which will hiss and spit, and boil for 5 minutes, until it coats a spoon."],
+   "pl": ["Odparuj salsę", "Zlej olej, zostawiając na patelni około 1 łyżki. Wlej salsę – zasyczy i będzie pryskać – i gotuj 5 minut na dużym ogniu, aż zacznie oblepiać łyżkę."]},
+  {"timer": 3,
+   "en": ["Fry the eggs", "In a second pan heat 2 tablespoons of the poured-off oil and fry the eggs for about 3 minutes, until the whites are set and the edges lacy but the yolks still run."],
+   "pl": ["Usmaż jajka", "Na drugiej patelni rozgrzej 2 łyżki zlanego oleju i smaż jajka około 3 minut. Białka mają się ściąć i zrumienić na brzegach, a żółtka zostać płynne."]},
+  {"timer": null,
+   "en": ["Toss and serve at once", "Tip the tortillas into the boiling salsa and turn them for about 30 seconds, no longer. Divide between 4 plates, top each with an egg, drizzle with crema and add the queso fresco, red onion rings, avocado and the remaining coriander, chopped."],
+   "pl": ["Wymieszaj i od razu podaj", "Wrzuć tortille do wrzącej salsy i mieszaj około 30 sekund, nie dłużej. Rozłóż na 4 talerze, na każdym połóż jajko, polej śmietaną, dodaj ser, krążki czerwonej cebuli, awokado i resztę kolendry, posiekaną."]}
+ ]
+}

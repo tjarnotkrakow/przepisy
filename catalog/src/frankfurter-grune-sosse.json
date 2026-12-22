@@ -1,0 +1,75 @@
+{
+ "slug": "frankfurter-grune-sosse",
+ "category": "Starter",
+ "country": "Germany",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 35, "cook": 30, "rest": 30},
+ "serves": 4,
+ "kcal_est": 360,
+ "en": {
+  "title": "Frankfurter Grüne Soße",
+  "subtitle": "Cold sauce of seven herbs with sour cream, new potatoes and hard-boiled eggs",
+  "cuisine": "German",
+  "tags": ["sauce", "spring", "eggs", "potatoes"],
+  "intro": "Frankfurt greengrocers sell the seven herbs ready-weighed in a white paper roll: parsley, chives, chervil, sorrel, cress, borage and salad burnet. Chopped into sour cream and yoghurt, they make a sharp, bright green sauce, traditionally eaten on Maundy Thursday and then all spring. The potatoes should be hot and the sauce cold.",
+  "chef_tip": "Borage and salad burnet are easiest to grow or to find at a market. Without them, use young spinach and a few sprigs of dill, but no more than that, as dill takes over. Keep the total at 250 g and don't leave out the sorrel, which makes the sauce sharp.",
+  "make_ahead": "The sauce is best on the day and still good the next, though it loses some colour. Do not freeze it.",
+  "pairing": "Frankfurt drinks Apfelwein with it, a sharp, still apple wine; a dry cider comes close.",
+  "inspired_by": "Frankfurt market stalls and cider taverns"
+ },
+ "pl": {
+  "title": "Frankfurter Grüne Soße",
+  "subtitle": "Zimny sos z siedmiu ziół na śmietanie, z młodymi ziemniakami i jajkami na twardo",
+  "cuisine": "niemiecka",
+  "tags": ["z sosem", "wiosna", "jajka", "ziemniaki"],
+  "intro": "We Frankfurcie zioła na ten sos kupuje się na targu już odważone i zawinięte w biały papier. Musi ich być siedem: natka, szczypiorek, trybula, szczaw, rzeżucha, ogórecznik i krwiściąg. Posiekane i wymieszane ze śmietaną i jogurtem dają kwaskowaty, mocno zielony sos. Tradycyjnie podaje się go w Wielki Czwartek, a potem przez całą wiosnę, zawsze zimny do gorących ziemniaków.",
+  "chef_tip": "O ogórecznik i krwiściąg najłatwiej na targu albo we własnym ogródku. Jeśli ich nie znajdziesz, weź młody szpinak i kilka gałązek koperku, ale nie więcej, bo koperek zagłuszy resztę. Ziół ma być w sumie 250 g, a szczawiu nie pomijaj, bo to on daje kwaskowatość.",
+  "make_ahead": "Sos jest najlepszy w dniu przygotowania. Nazajutrz wciąż smakuje dobrze, choć trochę blednie. Nie nadaje się do mrożenia.",
+  "pairing": "We Frankfurcie pije się do niego Apfelwein, cierpkie wino jabłkowe bez bąbelków. Z tego, co łatwo u nas kupić, najbliższy będzie wytrawny cydr.",
+  "inspired_by": "targi i gospody Frankfurtu"
+ },
+ "ingredients": [
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [50, "g", "flat-leaf parsley", "leaves and thin stalks", "natka pietruszki", "listki i cienkie łodyżki"],
+   [40, "g", "chives", "", "szczypiorek", ""],
+   [40, "g", "fresh chervil", "or extra parsley with a little tarragon", "świeża trybula", "albo więcej natki z odrobiną estragonu"],
+   [40, "g", "sorrel", "", "szczaw", ""],
+   [30, "g", "garden cress", "", "rzeżucha", ""],
+   [30, "g", "borage leaves", "young, or spinach", "liście ogórecznika", "młode, albo szpinak"],
+   [20, "g", "salad burnet", "or young spinach", "krwiściąg mniejszy", "albo młody szpinak"],
+   [200, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [200, "g", "plain yoghurt", "", "jogurt naturalny", ""],
+   [1, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [1, "tsp", "Dijon mustard", "", "musztarda dijon", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "pinch", "granulated sugar", "", "cukier", ""],
+   [null, "", "black pepper", "freshly ground, to taste", "czarny pieprz mielony", "świeżo zmielony, do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [6, "", "eggs", "", "jajek", ""],
+   [600, "g", "new potatoes", "scrubbed", "młode ziemniaki", "wyszorowane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 9,
+   "en": ["Boil the eggs", "Lower the eggs into boiling water and cook for 9 minutes. Cool them under cold water and peel. Halve 2 of them, take out the yolks for the sauce and finely chop the whites. Keep the other 4 eggs for serving."],
+   "pl": ["Ugotuj jajka", "Włóż jajka do wrzątku i gotuj 9 minut. Ostudź je pod zimną wodą i obierz. Z 2 jajek wyjmij żółtka do sosu, a białka drobno posiekaj. Pozostałe 4 jajka zostaw do podania."]},
+  {"timer": null,
+   "en": ["Chop the herbs", "Wash the parsley, chives, chervil, sorrel, cress, borage and burnet and dry them very well in a salad spinner or a cloth, because water thins the sauce. Pull off any coarse stalks. Chop half of the herbs finely with a sharp knife and leave the rest roughly torn."],
+   "pl": ["Posiekaj zioła", "Umyj wszystkie zioła i dokładnie osusz w wirówce do sałaty albo w ściereczce, bo woda rozrzedzi sos. Usuń grube łodygi. Połowę ziół drobno posiekaj ostrym nożem, a resztę tylko porwij."]},
+  {"timer": null,
+   "en": ["Blend the green base", "Put the torn herbs, yoghurt, rapeseed oil and the 2 egg yolks in a blender and blend briefly until smooth and bright green. Stop as soon as it is even; long blending warms the herbs and makes them bitter."],
+   "pl": ["Zblenduj zieloną bazę", "Porwane zioła, jogurt, olej i 2 żółtka krótko zblenduj, aż sos będzie gładki i intensywnie zielony. Nie miksuj dłużej, niż trzeba: zioła się wtedy nagrzewają i gorzknieją."]},
+  {"timer": 30,
+   "en": ["Mix and chill", "Stir in the sour cream, mustard, lemon juice, salt, sugar, chopped herbs and chopped egg whites. Season with pepper. Chill for 30 minutes so that the flavours settle, then taste again: the sauce should be pleasantly sour."],
+   "pl": ["Wymieszaj i schłodź", "Dodaj śmietanę, musztardę, sok z cytryny, sól, cukier, posiekane zioła i posiekane białka. Dopraw pieprzem. Wstaw na 30 minut do lodówki, żeby smaki się połączyły, i spróbuj jeszcze raz. Sos ma być przyjemnie kwaskowaty."]},
+  {"timer": 20,
+   "en": ["Boil the potatoes", "While the sauce chills, put the potatoes in cold salted water, bring to the boil and cook for 15–20 minutes, until a knife goes in easily. Drain and let them steam for a moment. Peel them or leave the thin skins on."],
+   "pl": ["Ugotuj ziemniaki", "Kiedy sos się chłodzi, zalej ziemniaki zimną osoloną wodą i gotuj 15–20 minut od zawrzenia, aż nóż wejdzie w nie bez oporu. Odcedź i chwilę odparuj. Możesz je obrać albo zostawić w cienkiej skórce."]},
+  {"timer": null,
+   "en": ["Serve", "Spoon plenty of sauce onto each plate. Halve the 4 remaining eggs, set them in the sauce and serve with the hot potatoes."],
+   "pl": ["Podaj", "Na każdy talerz nałóż sporo sosu. Pozostałe 4 jajka przekrój na pół i ułóż na sosie, a obok połóż gorące ziemniaki."]}
+ ]
+}

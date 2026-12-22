@@ -1,0 +1,74 @@
+{
+ "slug": "linsensuppe",
+ "category": "Soup",
+ "country": "Germany",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 50, "rest": 0},
+ "serves": 4,
+ "kcal_est": 400,
+ "en": {
+  "title": "Linsensuppe",
+  "subtitle": "German brown lentil soup with root vegetables, marjoram and a dash of vinegar",
+  "cuisine": "German",
+  "tags": ["lentils", "vegan", "one pot", "winter"],
+  "intro": "German cooks finish lentil soup with vinegar, and that is what sets it apart: the sourness wakes up the lentils, carrots and celeriac. The lentils simmer until some of them fall apart and thicken the soup by themselves. It is cheap, filling, and better still the next day.",
+  "chef_tip": "Add the vinegar only when the lentils are soft, because acid stops them from softening. Stir in a little at a time and taste: the soup should be lively, not sour.",
+  "make_ahead": "The soup keeps in the fridge for up to 3 days. It thickens, so reheat it with a splash of water and add a few fresh drops of vinegar.",
+  "pairing": "A dark lager or a wheat beer; without alcohol, dry apple juice with sparkling water.",
+  "inspired_by": "German home cooking"
+ },
+ "pl": {
+  "title": "Linsensuppe",
+  "subtitle": "Niemiecka zupa z brązowej soczewicy z warzywami, majerankiem i odrobiną octu",
+  "cuisine": "niemiecka",
+  "tags": ["soczewica", "wegańskie", "z jednego garnka", "zima"],
+  "intro": "W Niemczech zupę z soczewicy doprawia się na koniec octem i właśnie to robi różnicę: soczewica, marchewka i seler od razu smakują wyraźniej. Część ziaren rozgotowuje się i sama zagęszcza zupę, więc nie trzeba ani mąki, ani śmietany. Tania, sycąca, następnego dnia jeszcze lepsza.",
+  "chef_tip": "Ocet dodaj dopiero wtedy, gdy soczewica jest miękka, bo w kwaśnym wywarze nie chce zmięknąć. Wlewaj po trochu i próbuj: zupa ma być wyrazista, a nie kwaśna.",
+  "make_ahead": "W lodówce postoi do 3 dni. Zgęstnieje, więc przy odgrzewaniu dolej trochę wody i dopraw ją jeszcze kilkoma kroplami octu.",
+  "pairing": "Ciemny lager albo piwo pszeniczne, a bez alkoholu – niesłodzony sok jabłkowy z wodą gazowaną.",
+  "inspired_by": "niemiecka kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [200, "g", "brown lentils", "picked over and rinsed", "brązowa soczewica", "przebrana i opłukana"],
+   [2, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [1, "", "medium onion", "finely diced", "średnia cebula", "pokrojona w drobną kostkę"],
+   [3, "", "carrots", "peeled and cut into 1 cm dice", "marchewki", "obrane, w kostkę 1 cm"],
+   [150, "g", "celeriac", "peeled and cut into 1 cm dice", "seler korzeniowy", "obrany, w kostkę 1 cm"],
+   [200, "g", "potatoes", "waxy, peeled and cut into 1 cm dice", "ziemniaki", "sałatkowe (typ A), obrane, w kostkę 1 cm"],
+   [1200, "ml", "vegetable stock", "low salt", "bulion warzywny", "niezbyt słony"],
+   [1, "tsp", "dried marjoram", "", "suszony majeranek", ""],
+   [0.5, "tsp", "ground allspice", "", "mielone ziele angielskie", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [1, "tbsp", "white wine vinegar", "or more to taste", "biały ocet winny", "albo więcej, do smaku"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "tbsp", "rapeseed oil", "cold-pressed if possible, for drizzling", "olej rzepakowy", "najlepiej tłoczony na zimno, do polania"],
+   [1, "tbsp", "parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [null, "", "dark rye bread", "", "ciemny chleb żytni", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 7,
+   "en": ["Soften the vegetables", "Heat 2 tbsp of rapeseed oil in a large heavy-based pot over a medium heat. Add the onion, carrots and celeriac with a pinch of salt and cook for about 7 minutes, stirring often, until they start to soften."],
+   "pl": ["Podsmaż warzywa", "Rozgrzej 2 łyżki oleju w dużym garnku z grubym dnem. Wrzuć cebulę, marchewkę i seler, dodaj szczyptę soli i smaż na średnim ogniu około 7 minut, często mieszając, aż warzywa zaczną mięknąć."]},
+  {"timer": 1,
+   "en": ["Add the spices", "Add the marjoram, allspice and bay leaves and stir for about 1 minute. Warming them in the oil brings out more flavour than dropping them into the liquid."],
+   "pl": ["Dodaj przyprawy", "Wsyp majeranek i ziele angielskie, dorzuć liście laurowe i mieszaj około 1 minuty. Przyprawy podgrzane w tłuszczu pachną dużo mocniej niż wrzucone prosto do zupy."]},
+  {"timer": null,
+   "en": ["Add the lentils, potatoes and stock", "Stir in the lentils and potatoes, pour in the stock and bring to the boil over a high heat. Skim off any foam that rises."],
+   "pl": ["Wsyp soczewicę i wlej bulion", "Dodaj soczewicę i ziemniaki, wlej bulion i zagotuj na dużym ogniu. Jeśli na wierzchu zbierze się piana, zdejmij ją łyżką."]},
+  {"timer": 35,
+   "en": ["Simmer", "Lower the heat, set the lid ajar and simmer for 30–35 minutes, stirring now and then, until the lentils are soft and some are falling apart. Remove the bay leaves."],
+   "pl": ["Gotuj na małym ogniu", "Zmniejsz ogień i gotuj pod uchyloną pokrywką 30–35 minut, od czasu do czasu mieszając. Soczewica ma być miękka i częściowo się rozpadać. Wyjmij liście laurowe."]},
+  {"timer": null,
+   "en": ["Thicken the soup", "Give the soup two or three short bursts with a stick blender, or crush some of it with a potato masher. It should turn thick, with most of the lentils and vegetables still whole."],
+   "pl": ["Zagęść zupę", "Zmiksuj zupę dwoma, trzema krótkimi impulsami blendera albo rozgnieć jej część tłuczkiem do ziemniaków. Ma zgęstnieć, ale większość soczewicy i warzyw powinna zostać w całości."]},
+  {"timer": null,
+   "en": ["Season and serve", "Stir in the vinegar a little at a time, tasting as you go, and season with salt and pepper. Ladle into bowls, drizzle with the remaining rapeseed oil and scatter with parsley. Serve with dark rye bread."],
+   "pl": ["Dopraw octem i podaj", "Wlewaj ocet po trochu, próbując za każdym razem, a potem dopraw zupę solą i pieprzem. Rozlej do misek, polej resztą oleju i posyp natką. Podawaj z ciemnym chlebem żytnim."]}
+ ]
+}

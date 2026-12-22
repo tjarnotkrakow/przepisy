@@ -1,0 +1,70 @@
+{
+ "slug": "laugenbrezeln",
+ "category": "Starter",
+ "country": "Germany",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 25, "rest": 135},
+ "serves": 8,
+ "kcal_est": 265,
+ "en": {
+  "title": "Laugenbrezeln",
+  "subtitle": "Dark brown German pretzels with thin crisp arms, a soft split belly and coarse salt",
+  "cuisine": "German",
+  "tags": ["bread", "snack", "oven", "breakfast"],
+  "intro": "The chestnut-brown skin and the taste nobody can mistake for ordinary bread come from an alkaline bath just before baking. Bakers use lye; at home baking soda does the job. These follow the Swabian pattern: arms thin enough to snap, a thick soft belly and a straight cut across it that opens white in the oven.",
+  "chef_tip": "For a darker crust, spread the soda on a tray and bake it for 1 hour at 120°C first. It turns into stronger sodium carbonate, so wear gloves and mind your eyes. Never use an aluminium pan or tray, as the bath attacks it.",
+  "make_ahead": "Pretzels are at their best within a few hours. Freeze shaped, unbaked ones after chilling, for up to 1 month, then dip them frozen and bake for 2–3 minutes longer.",
+  "pairing": "Cold butter, or Obatzda, the Bavarian Camembert spread, and a wheat beer or apple spritzer.",
+  "inspired_by": "Swabian bakeries"
+ },
+ "pl": {
+  "title": "Laugenbrezeln",
+  "subtitle": "Niemieckie precle ługowe: cienkie chrupiące ramiona, miękki pęknięty brzuszek i gruba sól",
+  "cuisine": "niemiecka",
+  "tags": ["pieczywo", "przekąska", "z piekarnika", "na śniadanie"],
+  "intro": "Kasztanową skórkę i smak, którego nie ma żadna bułka, precle zawdzięczają zasadowej kąpieli tuż przed pieczeniem. Piekarze używają ługu, w domu wystarczy soda oczyszczona. Te są w stylu szwabskim: ramiona tak cienkie, że chrupią, a brzuszek gruby, miękki i nacięty, żeby w piekarniku pękł i pokazał biały miąższ.",
+  "chef_tip": "Skórka będzie ciemniejsza, jeśli sodę rozsypiesz na blasze i wyprażysz przez 1 godzinę w 120°C. Zmienia się wtedy w węglan sodu, dużo silniejszy od sody, więc pracuj w rękawiczkach i uważaj na oczy. Nie używaj garnka ani blachy z aluminium, bo kąpiel je niszczy.",
+  "make_ahead": "Precle są najlepsze przez kilka godzin po upieczeniu. Uformowane i schłodzone możesz zamrozić na surowo, najwyżej na 1 miesiąc. Potem zanurz je w kąpieli prosto z zamrażarki i piecz o 2–3 minuty dłużej.",
+  "pairing": "Zimne masło albo obatzda, czyli bawarska pasta z camemberta, a do picia piwo pszeniczne lub sok jabłkowy z wodą gazowaną.",
+  "inspired_by": "piekarnie Szwabii"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "strong white flour", "plus extra if needed", "mąka pszenna chlebowa", "albo typ 550"],
+   [280, "ml", "water", "lukewarm", "woda", "letnia"],
+   [10, "g", "fresh yeast", "or 3 g instant", "świeże drożdże", "albo 3 g instant"],
+   [1, "tbsp", "barley malt extract", "or honey", "ekstrakt słodowy jęczmienny", "albo miód"],
+   [30, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the soda bath", "pl": "Kąpiel sodowa", "items": [
+   [1500, "ml", "water", "", "woda", ""],
+   [3, "tbsp", "bicarbonate of soda", "about 45 g", "soda oczyszczona", "ok. 45 g"],
+   [2, "tsp", "coarse sea salt", "for sprinkling", "gruba sól morska", "do posypania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Knead the dough", "Stir the yeast and malt extract into the 280 ml of water. Add the flour, butter and fine salt and knead for 10 minutes, until you have a firm, smooth dough that does not stick to the table. Cover and leave to rise for 60 minutes."],
+   "pl": ["Wyrób ciasto", "Rozpuść drożdże i ekstrakt słodowy w 280 ml wody. Dodaj mąkę, masło i drobną sól, wyrabiaj 10 minut. Ciasto ma być zwarte, gładkie i nie kleić się do blatu. Przykryj i zostaw na 60 minut do wyrośnięcia."]},
+  {"timer": 10,
+   "en": ["Divide and rest", "Cut the dough into 8 pieces of about 105 g. Roll each into a short sausage, cover and rest for 10 minutes. Relaxed dough stretches without springing back."],
+   "pl": ["Podziel ciasto", "Pokrój ciasto na 8 części, po około 105 g. Z każdej utocz krótki wałek, przykryj i odczekaj 10 minut. Ciasto, które odpoczęło, da się rozciągnąć i nie będzie się kurczyć."]},
+  {"timer": null,
+   "en": ["Twist the pretzels", "Roll each piece into a rope of about 60 cm, thick in the middle and as thin as a pencil at the ends. Do not flour the table. Bend it into a U, cross the ends twice, fold them down and press them onto the shoulders on either side of the thick belly. Set on trays lined with baking paper."],
+   "pl": ["Uformuj precle", "Każdy kawałek rozturlaj na wałek długi na około 60 cm, gruby w środku, a na końcach cienki jak ołówek. Nie podsypuj blatu mąką. Ułóż go w literę U, dwa razy skrzyżuj końce, zawiń je w dół i dociśnij po obu stronach grubego brzuszka. Przełóż precle na blachy z papierem do pieczenia."]},
+  {"timer": 65,
+   "en": ["Prove and chill", "Cover and prove for 20 minutes at room temperature, then chill uncovered for 45 minutes. The surface dries to a thin skin and the pretzels become firm enough to handle in the bath."],
+   "pl": ["Odstaw i schłodź", "Przykryte precle zostaw na 20 minut w temperaturze pokojowej, a potem wstaw bez przykrycia na 45 minut do lodówki. Powierzchnia lekko obeschnie, a ciasto stwardnieje i nie rozciągnie się w kąpieli."]},
+  {"timer": null,
+   "en": ["Dip in the soda bath", "Heat the oven to 210°C fan. Bring the 1500 ml of water to the boil in a wide stainless steel pan, take it off the heat and add the bicarbonate of soda a spoonful at a time, as it foams up. Return to a gentle simmer. Dip the pretzels one by one for 30 seconds, drain on a slotted spoon and return to the paper."],
+   "pl": ["Zanurz w kąpieli sodowej", "Rozgrzej piekarnik do 210°C z termoobiegiem. W szerokim garnku ze stali nierdzewnej zagotuj 1500 ml wody, zdejmij z ognia i wsypuj sodę po łyżce, bo mocno się pieni. Postaw garnek z powrotem na małym ogniu. Zanurzaj precle pojedynczo na 30 sekund, wyjmuj łyżką cedzakową i odkładaj na papier."]},
+  {"timer": 16,
+   "en": ["Slash, salt and bake", "With a razor or very sharp knife cut one straight line, about 1 cm deep, along the thick belly. Sprinkle with the coarse salt. Bake for 14–16 minutes, until deep chestnut brown rather than golden."],
+   "pl": ["Natnij, posól i upiecz", "Żyletką albo bardzo ostrym nożem natnij gruby brzuszek wzdłuż, na głębokość około 1 cm. Posyp precle grubą solą. Piecz 14–16 minut, aż będą kasztanowe, a nie tylko złote."]},
+  {"timer": null,
+   "en": ["Cool briefly", "Move the pretzels to a rack for 10 minutes. Eat them while they are still slightly warm, before the salt draws moisture and softens the crust."],
+   "pl": ["Krótko ostudź", "Przełóż precle na kratkę na 10 minut. Jedz je jeszcze lekko ciepłe, zanim sól wyciągnie wilgoć i skórka zmięknie."]}
+ ]
+}

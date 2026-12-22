@@ -1,0 +1,95 @@
+{
+ "slug": "lasagne-bolognese",
+ "category": "Main",
+ "country": "Italy",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 50, "cook": 210, "rest": 15},
+ "serves": 6,
+ "kcal_est": 740,
+ "en": {
+  "title": "Lasagne alla Bolognese",
+  "subtitle": "Slow-cooked meat ragù, béchamel and thin sheets of fresh egg pasta",
+  "cuisine": "Italian",
+  "tags": ["pasta", "beef", "oven", "for guests"],
+  "intro": "In Bologna lasagne is mostly pasta: thin sheets of egg dough with modest layers of ragù, béchamel and Parmigiano between them, and no mozzarella. This version uses plain egg pasta instead of the green spinach dough you often see there. It takes an afternoon, but most of that time the ragù simply simmers on its own.",
+  "chef_tip": "Ask the butcher for chuck or brisket and have it minced coarsely, together with pork shoulder or neck. Meat with some fat and connective tissue stays juicy after two hours of simmering and thickens the ragù without flour. Short of time? Good shop-bought fresh lasagne sheets will do, about 250 g.",
+  "make_ahead": "The ragù keeps for 3 days in the fridge and freezes well. You can assemble the lasagne in the evening and bake it the next day; from the fridge it needs about 10 minutes longer.",
+  "pairing": "A young Sangiovese di Romagna, or a dry Lambrusco from the same region.",
+  "inspired_by": "Home cooking of Bologna"
+ },
+ "pl": {
+  "title": "Lasagne alla bolognese",
+  "subtitle": "Długo gotowane ragù mięsne, beszamel i cienkie płaty świeżego makaronu jajecznego",
+  "cuisine": "włoska",
+  "tags": ["makaron", "wołowina", "z piekarnika", "dla gości"],
+  "intro": "W bolońskiej lasagne najważniejszy jest makaron: cienkie płaty ciasta jajecznego, a między nimi niezbyt grube warstwy ragù, beszamelu i parmezanu. Mozzarelli się nie dodaje. Na miejscu ciasto często jest zielone, ze szpinakiem, tutaj zwykłe, jajeczne. Zarezerwuj sobie całe popołudnie, choć przez większość czasu ragù gotuje się samo.",
+  "chef_tip": "Poproś w sklepie mięsnym o grubo zmielony mostek lub karkówkę wołową oraz łopatkę albo karkówkę wieprzową. Mięso z odrobiną tłuszczu i ścięgien po dwóch godzinach nadal jest soczyste i samo zagęszcza sos. Jeśli nie masz czasu na makaron, kup około 250 g świeżych płatów lasagne z lodówki.",
+  "make_ahead": "Ragù wytrzyma w lodówce 3 dni, można je też zamrozić. Lasagne możesz złożyć wieczorem, a upiec następnego dnia. Prosto z lodówki potrzebuje około 10 minut dłużej.",
+  "pairing": "Młode sangiovese di Romagna albo wytrawne lambrusco z tego samego regionu.",
+  "inspired_by": "kuchnia domowa Bolonii"
+ },
+ "ingredients": [
+  {"en": "For the fresh egg pasta", "pl": "Makaron jajeczny", "items": [
+   [200, "g", "tipo 00 flour", "or fine plain flour", "mąka pszenna typ 00", "albo typ 450"],
+   [2, "", "eggs", "large, at room temperature", "jajka", "duże, w temperaturze pokojowej"],
+   [null, "", "semolina", "for dusting", "kasza manna", "do podsypywania"]
+  ]},
+  {"en": "For the ragù", "pl": "Ragù", "items": [
+   [30, "ml", "olive oil", "", "oliwa z oliwek", ""],
+   [100, "g", "pancetta", "finely diced", "pancetta", "drobno pokrojona"],
+   [1, "", "onion", "medium, finely diced", "cebula", "średnia, drobno pokrojona"],
+   [1, "", "carrot", "medium, finely diced", "marchewka", "średnia, drobno pokrojona"],
+   [2, "", "celery sticks", "finely diced", "łodygi selera naciowego", "drobno pokrojone"],
+   [300, "g", "coarsely minced beef", "chuck or brisket", "grubo mielona wołowina", "z karkówki lub mostka"],
+   [150, "g", "coarsely minced pork", "shoulder or neck", "grubo mielona wieprzowina", "z łopatki lub karkówki"],
+   [150, "ml", "dry red wine", "", "czerwone wino wytrawne", ""],
+   [400, "g", "tinned plum tomatoes", "crushed by hand", "pomidory całe z puszki", "rozgniecione ręką"],
+   [150, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [30, "ml", "double cream", "", "śmietanka 36%", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "freshly ground, to taste", "czarny pieprz", "świeżo mielony, do smaku"]
+  ]},
+  {"en": "For the béchamel", "pl": "Beszamel", "items": [
+   [50, "g", "unsalted butter", "plus a little for the dish", "masło", "plus trochę do naczynia"],
+   [50, "g", "plain flour", "", "mąka pszenna", ""],
+   [600, "ml", "whole milk", "warm", "mleko 3,2%", "ciepłe"],
+   [null, "", "nutmeg", "freshly grated, to taste", "gałka muszkatołowa", "świeżo starta, do smaku"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "ground white pepper", "to taste", "biały pieprz mielony", "do smaku"]
+  ]},
+  {"en": "To assemble", "pl": "Do przełożenia", "items": [
+   [150, "g", "Parmigiano-Reggiano", "finely grated", "parmigiano reggiano", "drobno starty"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Make the pasta dough", "Heap the tipo 00 flour on the worktop and make a well in the centre. Crack in the eggs, draw in the flour with a fork, then knead for 8–10 minutes until the dough is smooth, firm and elastic. Wrap it in cling film and leave at room temperature for at least 20 minutes; it can wait while the ragù cooks."],
+   "pl": ["Zagnieć ciasto", "Z mąki typu 00 usyp na blacie kopczyk i zrób w środku dołek. Wbij jajka, widelcem stopniowo zagarniaj mąkę, a potem zagniataj 8–10 minut, aż ciasto będzie gładkie, twarde i sprężyste. Zawiń w folię spożywczą i odstaw w temperaturze pokojowej na co najmniej 20 minut. Może spokojnie poczekać, aż ragù się ugotuje."]},
+  {"timer": 13,
+   "en": ["Start the ragù", "Heat the olive oil in a heavy casserole over medium heat. Fry the pancetta for about 3 minutes until its fat runs. Add the onion, carrot and celery and cook gently for 10 minutes, stirring now and then, until soft and lightly golden."],
+   "pl": ["Podsmaż warzywa", "W garnku z grubym dnem rozgrzej oliwę na średnim ogniu. Smaż pancettę około 3 minut, aż wytopi się z niej tłuszcz. Dodaj cebulę, marchewkę i seler naciowy i duś na niewielkim ogniu 10 minut, od czasu do czasu mieszając, aż zmiękną i lekko się zezłocą."]},
+  {"timer": 8,
+   "en": ["Brown the meat", "Turn the heat up. Add the beef and pork, break them up with a wooden spoon and leave undisturbed for 3 minutes to take on some colour. Stir and fry for another 5 minutes until the juices have evaporated and the meat is well browned."],
+   "pl": ["Zrumień mięso", "Zwiększ ogień. Dodaj wołowinę i wieprzowinę, rozdrobnij drewnianą łyżką i przez 3 minuty nie ruszaj, żeby mięso złapało kolor. Potem smaż, mieszając, jeszcze 5 minut, aż sok odparuje, a mięso dobrze się zrumieni."]},
+  {"timer": 120,
+   "en": ["Simmer the ragù", "Pour in the red wine, scrape the bottom of the pan and let it bubble for 3 minutes. Add the tomatoes, 150 ml milk, bay leaf, salt and black pepper. Half cover and cook over the lowest heat for 2 hours, stirring every 20 minutes and adding a splash of water if it dries out. Take out the bay leaf and stir in the cream."],
+   "pl": ["Ugotuj ragù", "Wlej wino, zeskrob to, co przywarło do dna, i gotuj 3 minuty, żeby alkohol odparował. Dodaj pomidory, 150 ml mleka, liść laurowy, sól i czarny pieprz. Przykryj, zostawiając szparę, i gotuj na najmniejszym ogniu 2 godziny. Mieszaj co 20 minut, a gdyby sos był za suchy, podlej go wodą. Na koniec wyjmij liść laurowy i wmieszaj śmietankę."]},
+  {"timer": 8,
+   "en": ["Make the béchamel", "Melt the butter in a saucepan over medium-low heat, stir in the plain flour and cook for 2 minutes without letting it colour. Whisk in the 600 ml warm milk a little at a time, keeping the sauce smooth. Simmer for 6–8 minutes until it coats the back of a spoon. Season with salt, nutmeg and white pepper."],
+   "pl": ["Zrób beszamel", "W rondlu na niewielkim ogniu rozpuść masło, wsyp mąkę i smaż 2 minuty, nie rumieniąc. Wlewaj po trochu 600 ml ciepłego mleka, cały czas mieszając trzepaczką, żeby nie było grudek. Gotuj 6–8 minut, aż sos zacznie oblepiać łyżkę. Dopraw solą, gałką muszkatołową i białym pieprzem."]},
+  {"timer": null,
+   "en": ["Roll out the pasta", "Divide the dough into 4 pieces. Roll each one out as thinly as you can, by hand or with a pasta machine, until you can almost see your hand through it. Cut into 12 rectangles of about 20 × 8 cm and lay them on a tea towel dusted with semolina."],
+   "pl": ["Rozwałkuj ciasto", "Podziel ciasto na 4 części. Każdą rozwałkuj jak najcieniej, wałkiem albo maszynką do makaronu, tak żeby niemal prześwitywała przez nią dłoń. Wytnij 12 prostokątów o wymiarach około 20 × 8 cm i ułóż na ściereczce oprószonej kaszą manną."]},
+  {"timer": null,
+   "en": ["Blanch the sheets", "Bring a large pan of salted water to the boil. Cook the pasta sheets in small batches for 30–40 seconds, then lift them into a bowl of cold water. Drain and spread out in a single layer on clean tea towels."],
+   "pl": ["Obgotuj płaty", "W dużym garnku zagotuj osoloną wodę. Wkładaj po kilka płatów makaronu na 30–40 sekund, a potem przekładaj łyżką cedzakową do miski z zimną wodą. Odsącz i rozłóż pojedynczo na czystych ściereczkach."]},
+  {"timer": null,
+   "en": ["Assemble the lasagne", "Heat the oven to 180°C fan. Butter a 24 × 20 cm baking dish and spread a thin layer of béchamel over the base. Lay in 3 sheets of pasta, then a quarter each of the ragù, the remaining béchamel and the Parmigiano. Repeat to make 4 layers in all, finishing with béchamel and cheese."],
+   "pl": ["Złóż lasagne", "Nagrzej piekarnik do 180°C z termoobiegiem. Naczynie o wymiarach 24 × 20 cm wysmaruj masłem i rozprowadź na dnie cienką warstwę beszamelu. Ułóż 3 płaty makaronu, a na nich po jednej czwartej ragù, pozostałego beszamelu i parmezanu. Powtarzaj, aż powstaną 4 warstwy. Na samej górze ma być beszamel z serem."]},
+  {"timer": 40,
+   "en": ["Bake and rest", "Bake for 35–40 minutes until the top is well browned and the edges are bubbling. Leave to stand for 15 minutes before cutting, so that the layers hold together."],
+   "pl": ["Upiecz i odstaw", "Piecz 35–40 minut, aż wierzch mocno się zrumieni, a sos będzie bulgotał przy brzegach. Przed krojeniem odstaw lasagne na 15 minut, wtedy warstwy się nie rozjadą."]}
+ ]
+}

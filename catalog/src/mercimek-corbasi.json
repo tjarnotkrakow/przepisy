@@ -1,0 +1,70 @@
+{
+ "slug": "mercimek-corbasi",
+ "category": "Soup",
+ "country": "Turkey",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 345,
+ "en": {
+  "title": "Mercimek Çorbası",
+  "subtitle": "Smooth red lentil soup with cumin, lemon and Aleppo pepper butter",
+  "cuisine": "Turkish",
+  "tags": ["lentils", "creamy soup", "budget", "weeknight"],
+  "intro": "In Turkey you can order this soup at almost any hour, in roadside canteens as well as in good restaurants, and it always comes with a wedge of lemon. Red lentils need no soaking and cook to a purée in twenty minutes. Cumin, lemon and butter with red pepper turn a handful of cupboard staples into a proper meal.",
+  "chef_tip": "Aleppo pepper (pul biber) is fruity and only moderately hot. If you cannot get it, mix 2 parts sweet paprika with 1 part chilli flakes, and take the butter off the heat before you add them.",
+  "make_ahead": "The blended soup keeps for 3 days in the fridge and freezes well. It sets thick when cold, so loosen it with water as you reheat it. Make the pepper butter fresh.",
+  "pairing": "Ayran or black tea.",
+  "inspired_by": "Turkish home cooking and everyday lokanta canteens"
+ },
+ "pl": {
+  "title": "Mercimek çorbası",
+  "subtitle": "Krem z czerwonej soczewicy z kuminem, cytryną i masłem z papryką Aleppo",
+  "cuisine": "turecka",
+  "tags": ["soczewica", "zupa krem", "tanie", "na co dzień"],
+  "intro": "W Turcji zjesz tę zupę o każdej porze, w przydrożnym barze i w dobrej restauracji, a obok zawsze dostaniesz ćwiartkę cytryny. Czerwonej soczewicy nie trzeba moczyć, a w dwadzieścia minut rozgotowuje się na purée. Kumin, cytryna i masło z papryką wystarczą, żeby z kilku produktów z szafki zrobić porządny obiad.",
+  "chef_tip": "Papryka Aleppo (pul biber) ma owocowy smak i jest tylko średnio ostra. Jeśli jej nie masz, wymieszaj 2 części słodkiej papryki z 1 częścią płatków chili. Wsyp je do masła dopiero po zdjęciu z ognia, bo mielona papryka szybko się przypala.",
+  "make_ahead": "Zmiksowana zupa postoi w lodówce 3 dni i dobrze znosi mrożenie. Na zimno mocno gęstnieje, więc przy podgrzewaniu rozrzedź ją wodą. Masło z papryką zrób świeże.",
+  "pairing": "Ajran albo czarna herbata.",
+  "inspired_by": "turecka kuchnia domowa i zwykłe bary, czyli lokanty"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "onion", "chopped", "cebula", "posiekana"],
+   [1, "", "carrot", "diced", "marchewka", "pokrojona w kostkę"],
+   [1, "tbsp", "tomato paste", "", "koncentrat pomidorowy", ""],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [200, "g", "red lentils", "rinsed", "czerwona soczewica", "przepłukana"],
+   [1200, "ml", "vegetable stock", "hot", "bulion warzywny", "gorący"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [50, "g", "butter", "", "masło", ""],
+   [1, "tsp", "Aleppo pepper", "", "papryka Aleppo (pul biber)", ""],
+   [1, "", "lemon", "cut into wedges", "cytryna", "pokrojona w ćwiartki"],
+   [null, "", "fresh parsley", "finely chopped", "natka pietruszki", "drobno posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Soften the vegetables", "Heat the olive oil in a saucepan over medium heat. Add the onion, carrot and a pinch of salt and cook for 8 minutes, stirring now and then, until the onion is soft and just starting to turn golden."],
+   "pl": ["Podsmaż warzywa", "Rozgrzej oliwę w garnku na średnim ogniu. Dodaj cebulę, marchewkę i szczyptę soli, smaż 8 minut, od czasu do czasu mieszając, aż cebula zmięknie i zacznie się złocić."]},
+  {"timer": 2,
+   "en": ["Fry the tomato paste", "Stir in the tomato paste and cumin and fry for 1–2 minutes, until the paste darkens and you can smell the cumin."],
+   "pl": ["Podsmaż koncentrat", "Dodaj koncentrat pomidorowy i kumin. Smaż 1–2 minuty, mieszając, aż koncentrat ściemnieje, a kumin zapachnie."]},
+  {"timer": 20,
+   "en": ["Cook the lentils", "Add the lentils and hot stock and bring to the boil. Skim off the foam, lower the heat and simmer for 20 minutes, stirring now and then, until the lentils have fallen apart and the carrot is soft."],
+   "pl": ["Ugotuj soczewicę", "Wsyp soczewicę, wlej gorący bulion i zagotuj. Zbierz pianę, zmniejsz ogień i gotuj 20 minut, od czasu do czasu mieszając, aż soczewica się rozpadnie, a marchewka będzie miękka."]},
+  {"timer": null,
+   "en": ["Blend", "Blend the soup with a stick blender until completely smooth. It should be as thick as single cream; add hot water if it is thicker. Season with salt."],
+   "pl": ["Zmiksuj", "Zmiksuj zupę blenderem na zupełnie gładki krem. Ma być tak gęsta jak płynna śmietanka, a jeśli wyszła gęstsza, dolej gorącej wody. Dopraw solą."]},
+  {"timer": null,
+   "en": ["Make the pepper butter", "Melt the butter in a small pan until it foams and just begins to turn golden. Take it off the heat, stir in the Aleppo pepper and leave for 20 seconds, until the butter is red."],
+   "pl": ["Zrób masło z papryką", "Rozpuść masło w rondelku i poczekaj, aż się spieni i zacznie złocić. Zdejmij z ognia, wsyp paprykę Aleppo i odczekaj 20 sekund, aż masło zrobi się czerwone."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle the soup into warm bowls, drizzle with the red butter and scatter with parsley. Serve with lemon wedges to squeeze over at the table."],
+   "pl": ["Podaj", "Rozlej zupę do podgrzanych misek, polej czerwonym masłem i posyp natką. Podaj z ćwiartkami cytryny, żeby każdy skropił swoją porcję."]}
+ ]
+}

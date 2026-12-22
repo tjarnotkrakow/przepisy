@@ -1,0 +1,73 @@
+{
+ "slug": "papanasi",
+ "category": "Dessert",
+ "country": "Romania",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 25, "rest": 30},
+ "serves": 6,
+ "kcal_est": 650,
+ "en": {
+  "title": "Papanași",
+  "subtitle": "Fried curd cheese rings with sour cream, bilberry jam and a small ball on top",
+  "cuisine": "Romanian",
+  "tags": ["fried", "cheese", "fruit", "comfort food"],
+  "intro": "Order papanași in a Romanian restaurant and you will wait a little, because they are fried to order and eaten hot. The dough is mostly curd cheese, so the inside stays moist and slightly tangy under a brown crust. Cold sour cream and dark berry jam run down the sides, and the little ball fried from the leftover dough sits in the hole.",
+  "chef_tip": "The dough should stay slightly sticky. Use wet cheese and you will be tempted to add flour, which makes heavy papanași, so press very moist cheese in a cloth for an hour first.",
+  "make_ahead": "Shaped papanași can wait on a floured board in the fridge for up to 3 hours. Once fried, they are best within a few minutes.",
+  "pairing": "Black coffee or strong unsweetened tea; the jam and cream are sweet enough.",
+  "inspired_by": "Romanian restaurants and mountain guesthouses"
+ },
+ "pl": {
+  "title": "Papanași",
+  "subtitle": "Smażone serowe oponki ze śmietaną, dżemem jagodowym i małą kulką na wierzchu",
+  "cuisine": "rumuńska",
+  "tags": ["smażone", "ser", "owoce", "comfort food"],
+  "intro": "Na papanași w rumuńskiej restauracji trzeba chwilę poczekać, bo smaży się je dopiero po zamówieniu i podaje gorące. Ciasto to głównie twaróg, dlatego pod brązową skórką środek zostaje wilgotny i lekko kwaskowy. Na wierzch idzie zimna śmietana i ciemny dżem z jagód, a w dziurce ląduje kulka usmażona z reszty ciasta. Polakom przypomną serowe oponki, tylko większe i bardziej miękkie.",
+  "chef_tip": "Ciasto ma się lekko kleić. Jeśli twaróg jest mokry, odciśnij go przez godzinę w ściereczce, zamiast ratować się dodatkową mąką, bo od niej papanași robią się ciężkie.",
+  "make_ahead": "Uformowane oponki mogą poczekać w lodówce do 3 godzin na desce oprószonej mąką. Po usmażeniu podaj je od razu.",
+  "pairing": "Czarna kawa albo mocna herbata bez cukru, bo dżem jest wystarczająco słodki.",
+  "inspired_by": "rumuńskie restauracje i górskie pensjonaty"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [400, "g", "twaróg", "well drained, pressed through a sieve or minced once", "twaróg półtłusty", "dobrze odsączony, przetarty przez sito albo raz zmielony"],
+   [2, "", "eggs", "", "jajka", ""],
+   [50, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "tsp", "lemon zest", "", "skórka otarta z cytryny", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [40, "g", "semolina", "", "kasza manna", ""],
+   [180, "g", "plain flour", "20 g of it for dusting", "mąka pszenna", "w tym 20 g do podsypania"],
+   [1, "tsp", "bicarbonate of soda", "level", "soda oczyszczona", "płaska"]
+  ]},
+  {"en": "For frying", "pl": "Smażenie", "items": [
+   [1000, "ml", "sunflower oil", "for deep-frying", "olej słonecznikowy", "do głębokiego smażenia"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "sour cream", "thick, cold", "kwaśna śmietana 18%", "gęsta, zimna"],
+   [240, "g", "bilberry jam", "or sour cherry jam", "dżem jagodowy", "albo konfitura wiśniowa"],
+   [1, "tbsp", "icing sugar", "", "cukier puder", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the dough", "Beat the twaróg with the eggs, sugar, lemon zest, vanilla and salt. Stir in the semolina, 160 g of the flour and the bicarbonate of soda, just until everything comes together into a soft, slightly sticky dough. Do not knead it."],
+   "pl": ["Wymieszaj ciasto", "Utrzyj twaróg z jajkami, cukrem, skórką z cytryny, wanilią i solą. Dodaj kaszę mannę, 160 g mąki i sodę, po czym mieszaj tylko do połączenia. Ciasto będzie miękkie i trochę lepkie, nie zagniataj go."]},
+  {"timer": 30,
+   "en": ["Rest it", "Cover the bowl and put it in the fridge for 30 minutes. The semolina swells and the dough becomes easier to shape."],
+   "pl": ["Odstaw do lodówki", "Przykryj miskę i wstaw ją do lodówki na 30 minut. Kasza manna napęcznieje i ciasto da się łatwiej formować."]},
+  {"timer": null,
+   "en": ["Shape rings and balls", "Dust the board and your hands with the remaining 20 g of flour. Roll 6 balls of about 100 g and 6 small ones of about 25 g. Flatten the big ones to a thickness of 2 cm and push a floured finger through the middle, widening the hole to about 3 cm, because it closes up in the oil."],
+   "pl": ["Uformuj oponki i kulki", "Oprósz stolnicę i dłonie pozostałymi 20 g mąki. Utocz 6 kulek po około 100 g i 6 małych po około 25 g. Duże spłaszcz na grubość 2 cm, przebij środek palcem umoczonym w mące i poszerz dziurkę do mniej więcej 3 cm, bo w oleju się zmniejszy."]},
+  {"timer": null,
+   "en": ["Heat the oil", "Pour the sunflower oil into a wide, deep pan and heat it to 165–170°C. Without a thermometer, drop in a crumb of dough: it should sink, rise after a second or two and bubble steadily. Oil that is too hot browns the crust and leaves the middle raw."],
+   "pl": ["Rozgrzej olej", "Wlej olej do szerokiego, głębokiego garnka i rozgrzej do 165–170°C. Jeśli nie masz termometru, wrzuć okruch ciasta: powinien opaść, po chwili wypłynąć i spokojnie skwierczeć. W zbyt gorącym oleju skórka zbrązowieje, a środek zostanie surowy."]},
+  {"timer": 4,
+   "en": ["Fry until brown", "Fry the rings two or three at a time for 3–4 minutes on each side, until deep golden brown. Give the small balls about 3 minutes in all, rolling them around in the oil. Drain on kitchen paper."],
+   "pl": ["Usmaż na brązowo", "Smaż oponki po dwie lub trzy, po 3–4 minuty z każdej strony, aż będą mocno złotobrązowe. Małym kulkom wystarczą łącznie około 3 minuty; obracaj je w oleju. Osącz na papierowym ręczniku."]},
+  {"timer": null,
+   "en": ["Top and serve hot", "Put one ring on each plate, spoon over the cold sour cream and then the jam. Set a small ball in the hole, dust with the icing sugar and serve straight away."],
+   "pl": ["Podaj na gorąco", "Połóż na każdym talerzyku jedną oponkę, nałóż na nią zimną śmietanę, a potem dżem. W dziurce posadź małą kulkę, oprósz cukrem pudrem i od razu podawaj."]}
+ ]
+}

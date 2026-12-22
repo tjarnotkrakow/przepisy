@@ -1,0 +1,74 @@
+{
+ "slug": "goi-cuon",
+ "category": "Starter",
+ "country": "Vietnam",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 510,
+ "en": {
+  "title": "Gỏi Cuốn",
+  "subtitle": "Fresh rice paper rolls with prawns, pork, noodles and herbs, with peanut dip",
+  "cuisine": "Vietnamese",
+  "tags": ["rolls", "summer", "seafood", "light"],
+  "intro": "The cold, unfried relatives of the spring roll. Pink prawns show through the soft rice paper, and inside there is pork, thin noodles, lettuce and a lot of mint. On their own they are mild, so the thick dip of hoisin and peanut butter does the seasoning.",
+  "chef_tip": "Take the paper out of the water while it still feels a little stiff; it goes on softening on the board. If it tears, wrap a second sheet around the roll and nobody will notice.",
+  "make_ahead": "The dip keeps for 3 days in the fridge, and pork, prawns and herbs can be prepared in the morning. Roll them no more than an hour or two before serving and cover with a damp cloth, because rice paper turns hard in the fridge.",
+  "pairing": "Iced jasmine tea or a light pilsner.",
+  "inspired_by": "Home cooking of southern Vietnam"
+ },
+ "pl": {
+  "title": "Gỏi cuốn",
+  "subtitle": "Świeże rolki z papieru ryżowego z krewetkami, wieprzowiną i ziołami, z sosem orzechowym",
+  "cuisine": "wietnamska",
+  "tags": ["zawijane", "lato", "owoce morza", "lekkie"],
+  "intro": "To niesmażona, podawana na zimno odmiana sajgonek. Przez miękki papier ryżowy prześwitują różowe krewetki, a w środku są wieprzowina, cienki makaron, sałata i dużo mięty. Same rolki są łagodne, dlatego macza się je w gęstym sosie hoisin z masłem orzechowym.",
+  "chef_tip": "Wyjmij papier z wody, kiedy jest jeszcze trochę sztywny, bo na desce dalej mięknie. Jeśli się rozerwie, owiń rolkę drugim arkuszem i nikt niczego nie zauważy.",
+  "make_ahead": "Sos wytrzyma w lodówce 3 dni, a mięso, krewetki i zioła przygotujesz rano. Rolki zwijaj najwyżej godzinę lub dwie przed podaniem i przykryj wilgotną ściereczką, bo w lodówce papier ryżowy twardnieje.",
+  "pairing": "Mrożona herbata jaśminowa albo lekki pils.",
+  "inspired_by": "kuchnia domowa południowego Wietnamu"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [200, "g", "pork belly", "skinless, in one piece, or pork shoulder", "surowy boczek", "bez skóry, w jednym kawałku, może być też łopatka"],
+   [12, "", "raw tiger prawns", "in their shells, about 300 g in total", "surowych krewetek tygrysich", "w pancerzach, razem ok. 300 g"],
+   [1, "tsp", "fine sea salt", "for the cooking water", "drobna sól morska", "do gotowania"],
+   [80, "g", "rice vermicelli", "dried", "cienki makaron ryżowy (vermicelli)", "suchy"]
+  ]},
+  {"en": "For rolling", "pl": "Zwijanie", "items": [
+   [12, "", "rice paper rounds", "22 cm across", "arkuszy papieru ryżowego", "o średnicy 22 cm"],
+   [100, "g", "lettuce", "soft leaves, separated", "sałata masłowa", "podzielona na liście"],
+   [60, "g", "bean sprouts", "", "kiełki fasoli mung", ""],
+   [20, "g", "fresh mint leaves", "", "listki mięty", ""],
+   [20, "g", "fresh coriander", "or Vietnamese coriander (rau răm)", "świeża kolendra", "może być też wietnamska (rau răm)"]
+  ]},
+  {"en": "For the hoisin-peanut dip", "pl": "Sos orzechowy", "items": [
+   [3, "tbsp", "hoisin sauce", "", "sos hoisin", ""],
+   [3, "tbsp", "smooth peanut butter", "", "gładkie masło orzechowe", ""],
+   [4, "tbsp", "warm water", "", "ciepła woda", ""],
+   [1, "tsp", "rice vinegar", "", "ocet ryżowy", ""],
+   [1, "tsp", "sesame oil", "", "olej sezamowy", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Cook the pork", "Put the pork in a small pan, cover with cold water, add the salt and bring to the boil. Skim, then simmer for about 25 minutes, until tender and at least 70°C in the middle. Lift out, cool and cut into 24 thin slices. Keep the water for the prawns."],
+   "pl": ["Ugotuj mięso", "Włóż mięso do małego garnka, zalej zimną wodą, dodaj sól i zagotuj. Zbierz szumowiny i gotuj na małym ogniu ok. 25 minut, aż będzie miękkie, a w środku osiągnie co najmniej 70°C. Wyjmij, ostudź i pokrój na 24 cienkie plasterki. Nie wylewaj wody, przyda się do krewetek."]},
+  {"timer": 3,
+   "en": ["Cook the prawns", "Bring the same water back to the boil and cook the prawns for 2–3 minutes, until pink and curled. Cool them in iced water, peel, remove the dark vein and cut in half lengthways."],
+   "pl": ["Ugotuj krewetki", "Zagotuj ponownie tę samą wodę i gotuj w niej krewetki 2–3 minuty, aż będą różowe i się zwiną. Ostudź je w wodzie z lodem, obierz, usuń ciemną nitkę jelita i przekrój wzdłuż na pół."]},
+  {"timer": 3,
+   "en": ["Cook the noodles", "Cook the vermicelli in fresh boiling water for 2–3 minutes, or as the packet says. Rinse under cold water and drain thoroughly, because wet noodles tear the rice paper."],
+   "pl": ["Ugotuj makaron", "Gotuj makaron w świeżym wrzątku 2–3 minuty albo tak długo, jak podano na opakowaniu. Przelej zimną wodą i bardzo dobrze odcedź, bo od mokrego makaronu papier się rwie."]},
+  {"timer": null,
+   "en": ["Make the dip", "Whisk the hoisin, peanut butter, vinegar and sesame oil with 4 tablespoons of warm water, added a little at a time, until smooth and thick enough to cling to a roll."],
+   "pl": ["Zrób sos", "Wymieszaj trzepaczką sos hoisin, masło orzechowe, ocet i olej sezamowy. Wlewaj po trochu 4 łyżki ciepłej wody, aż sos będzie gładki, ale na tyle gęsty, żeby trzymał się rolki."]},
+  {"timer": null,
+   "en": ["Fill the rice paper", "Dip a sheet of rice paper in lukewarm water for 3–4 seconds and lay it on a board. On the third nearest to you put a small lettuce leaf, some noodles, bean sprouts, mint, coriander and 2 slices of pork. Lay 2 prawn halves, cut side up, on the paper just beyond the filling."],
+   "pl": ["Ułóż nadzienie", "Zanurz arkusz papieru ryżowego na 3–4 sekundy w letniej wodzie i połóż na desce. Bliżej siebie ułóż mały liść sałaty, trochę makaronu, kiełki, miętę, kolendrę i 2 plasterki mięsa. Tuż za nadzieniem połóż na papierze 2 połówki krewetek, przekrojoną stroną do góry."]},
+  {"timer": null,
+   "en": ["Roll up and serve", "Fold the near edge over the filling, tuck in the sides and roll away from you, so that the prawns end up under the last layer of paper. Repeat to make 12 rolls, keeping the finished ones under a damp cloth. Serve with the dip."],
+   "pl": ["Zwiń i podaj", "Zawiń bliższy brzeg na nadzienie, złóż boki do środka i zwijaj od siebie, tak żeby krewetki znalazły się pod ostatnią warstwą papieru. Zrób w ten sposób 12 rolek, a gotowe trzymaj pod wilgotną ściereczką. Podaj z sosem."]}
+ ]
+}

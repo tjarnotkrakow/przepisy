@@ -1,0 +1,69 @@
+{
+ "slug": "bolo-de-cenoura",
+ "category": "Dessert",
+ "country": "Brazil",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 45, "rest": 40},
+ "serves": 15,
+ "kcal_est": 330,
+ "en": {
+  "title": "Bolo de Cenoura",
+  "subtitle": "Bright orange blender carrot cake with a crackly chocolate glaze",
+  "cuisine": "Brazilian",
+  "tags": ["cake", "chocolate", "budget", "snack"],
+  "intro": "Take everything you know about carrot cake and remove the cinnamon, the nuts and the cream cheese. The Brazilian one is made in a blender: raw carrots, eggs and oil are whizzed to an orange cream, so the crumb is smooth, soft and the colour of a mango. A boiled cocoa glaze is poured on hot and sets into a thin shell that cracks under the knife.",
+  "chef_tip": "Weigh the carrots after peeling. With more than 300 g the cake comes out heavy and damp, with a rubbery line at the bottom. Fold in the flour by hand, because the blender would develop the gluten and make the cake tough.",
+  "make_ahead": "It keeps for 3 days at room temperature under a cover. The glaze is crackly on the first day and turns softer, like fudge, afterwards. Unglazed, the cake can be frozen for 2 months.",
+  "pairing": "Milky coffee, as for a Brazilian afternoon snack.",
+  "inspired_by": "Brazilian home baking"
+ },
+ "pl": {
+  "title": "Bolo de cenoura",
+  "subtitle": "Pomarańczowe ciasto marchewkowe z blendera z chrupiącą polewą kakaową",
+  "cuisine": "brazylijska",
+  "tags": ["ciasto", "czekolada", "tanie", "przekąska"],
+  "intro": "Marchewkowe, ale bez cynamonu, orzechów i kremu z serka. Brazylijczycy miksują surową marchew z jajkami i olejem na pomarańczowy krem, dlatego ciasto jest gładkie i puszyste, bez żadnych wiórków, a kolor ma jak mango. Na wierzch idzie gorąca polewa z kakao, która zastyga w cienką skorupkę i pęka pod nożem.",
+  "chef_tip": "Marchewkę zważ po obraniu. Jeśli dasz więcej niż 300 g, ciasto będzie ciężkie i z zakalcem. Mąkę wmieszaj ręcznie, bo zmiksowana w blenderze robi z ciasta gumę.",
+  "make_ahead": "Pod przykryciem postoi 3 dni w temperaturze pokojowej. Polewa jest chrupiąca pierwszego dnia, potem mięknie i przypomina krówkę. Samo ciasto, bez polewy, można zamrozić na 2 miesiące.",
+  "pairing": "Kawa z dużą ilością mleka, jak na brazylijski podwieczorek.",
+  "inspired_by": "brazylijskie wypieki domowe"
+ },
+ "ingredients": [
+  {"en": "For the cake", "pl": "Ciasto", "items": [
+   [3, "", "carrots", "about 300 g in total, peeled weight, sliced", "marchewki", "razem ok. 300 g po obraniu, w plasterkach"],
+   [3, "", "eggs", "size L, at room temperature", "jajka", "rozmiar L, w temperaturze pokojowej"],
+   [200, "ml", "neutral oil", "such as rapeseed", "olej o neutralnym smaku", "np. rzepakowy"],
+   [300, "g", "granulated sugar", "", "cukier", ""],
+   [280, "g", "plain flour", "not strong bread flour", "mąka pszenna", "typ 450 lub 500"],
+   [1, "tbsp", "baking powder", "", "proszek do pieczenia", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the glaze", "pl": "Polewa", "items": [
+   [150, "g", "granulated sugar", "", "cukier", ""],
+   [30, "g", "unsweetened cocoa powder", "sifted", "kakao", "przesiane"],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [60, "ml", "whole milk", "", "mleko 3,2%", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the tin", "Heat the oven to 165°C fan. Line a 20 × 30 cm tin with baking paper. Whisk the flour, baking powder and salt together in a large bowl."],
+   "pl": ["Przygotuj formę", "Rozgrzej piekarnik do 165°C z termoobiegiem. Formę o wymiarach 20 × 30 cm wyłóż papierem do pieczenia. W dużej misce wymieszaj mąkę z proszkiem do pieczenia i solą."]},
+  {"timer": 3,
+   "en": ["Blend the carrots", "Put the eggs and oil in a blender, add the carrots and blend for 2–3 minutes, until not a single orange speck is left. Add the 300 g of sugar and blend for another 30 seconds."],
+   "pl": ["Zmiksuj marchewki", "Do blendera wbij jajka, wlej olej i dodaj marchewki. Miksuj 2–3 minuty, aż nie będzie widać ani jednego kawałka. Wsyp 300 g cukru i miksuj jeszcze 30 sekund."]},
+  {"timer": null,
+   "en": ["Mix the batter", "Pour the carrot mixture over the flour and stir with a hand whisk just until the dry streaks disappear. The batter is quite runny. Pour it into the tin and tap it once on the worktop."],
+   "pl": ["Połącz składniki", "Wlej masę marchewkową do mąki i mieszaj trzepaczką tylko do momentu, gdy znikną suche smugi. Ciasto będzie dość rzadkie i tak ma być. Przelej je do formy i raz stuknij nią o blat."]},
+  {"timer": 38,
+   "en": ["Bake", "Bake for 35–40 minutes, until the top springs back and a skewer comes out dry. Do not open the oven in the first 25 minutes, or the middle may sink. Leave the cake in the tin for 10 minutes."],
+   "pl": ["Upiecz", "Piecz 35–40 minut, aż wierzch będzie sprężysty, a patyczek wyjdzie suchy. Przez pierwsze 25 minut nie otwieraj piekarnika, żeby środek nie opadł. Potem zostaw ciasto w formie na 10 minut."]},
+  {"timer": 5,
+   "en": ["Boil the glaze", "Put the 150 g of sugar, cocoa, butter and milk in a small pan and melt over medium heat, stirring. Once it bubbles all over, cook for 4–5 minutes, stirring all the time, until it falls from the spoon in a thick ribbon. This boiling is what makes it crackle later."],
+   "pl": ["Ugotuj polewę", "W rondelku rozpuść na średnim ogniu 150 g cukru, kakao, masło i mleko, ciągle mieszając. Gdy cała powierzchnia zacznie bulgotać, gotuj 4–5 minut, aż polewa będzie spływać z łyżki gęstą wstążką. Nie skracaj tego czasu, bo polewa nie stwardnieje."]},
+  {"timer": 30,
+   "en": ["Glaze and cut", "Pour the hot glaze straight over the warm cake and spread it quickly with a spatula, as it starts to set within a minute. Leave for 30 minutes, until the surface is matt and hard. Cut into 15 pieces."],
+   "pl": ["Polej i pokrój", "Gorącą polewę od razu wylej na ciepłe ciasto i szybko rozprowadź szpatułką, bo zastyga w ciągu minuty. Odczekaj 30 minut, aż wierzch będzie matowy i twardy. Pokrój na 15 kawałków."]}
+ ]
+}

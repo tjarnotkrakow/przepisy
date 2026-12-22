@@ -1,0 +1,72 @@
+{
+ "slug": "yomari",
+ "category": "Dessert",
+ "country": "Nepal",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 35, "rest": 15},
+ "serves": 6,
+ "kcal_est": 440,
+ "en": {
+  "title": "Yomari",
+  "subtitle": "Steamed fish-shaped rice dumplings filled with black sesame, coconut and palm sugar",
+  "cuisine": "Nepali",
+  "tags": ["dumplings", "steamed", "festive", "winter"],
+  "intro": "At the December full moon, when the rice is in, the Newars of the Kathmandu Valley celebrate Yomari Punhi and steam these white, pointed dumplings by the basket. The dough is chewy and barely salted, so all the flavour sits inside: dark sugar and roasted black sesame that run out, warm, at the first bite.",
+  "chef_tip": "Cracks mean dry dough. Keep your fingers lightly oiled, cover the dough between dumplings, and knead in a teaspoon of hot water if the edges split. Real yomari uses chaku, a firm molasses toffee; dark palm sugar or jaggery melts the same way.",
+  "make_ahead": "The filling keeps for a week in the fridge. Steam shaped yomari within an hour. Leftovers harden in the cold, so steam them again for 5 minutes.",
+  "pairing": "Hot milk with cardamom, or black tea.",
+  "inspired_by": "the Newar festival of Yomari Punhi"
+ },
+ "pl": {
+  "title": "Yomari",
+  "subtitle": "Ryżowe pierożki na parze w kształcie rybek, z czarnym sezamem, kokosem i cukrem palmowym",
+  "cuisine": "nepalska",
+  "tags": ["pierożki", "na parze", "na święta", "zima"],
+  "intro": "W grudniową pełnię, gdy ryż jest już zebrany, Newarowie z Doliny Katmandu obchodzą Yomari Punhi i całymi koszami gotują na parze te białe, spiczaste pierożki. Ciasto jest sprężyste i prawie bez smaku, bo wszystko, co najlepsze, siedzi w środku. To ciemny cukier z prażonym czarnym sezamem: póki pierożek jest ciepły, nadzienie wypływa z niego od razu po ugryzieniu.",
+  "chef_tip": "Jeśli ciasto pęka, jest za suche. Natłuszczaj palce, trzymaj ciasto pod przykryciem, a gdy brzegi się rwą, wgnieć łyżeczkę gorącej wody. W Nepalu do środka daje się chaku, twardą krówkę z melasy. Ciemny cukier palmowy topi się tak samo.",
+  "make_ahead": "Farsz wytrzyma w lodówce tydzień. Ulepione yomari ugotuj w ciągu godziny. Na zimno twardnieją, więc te, które zostaną, podgrzej 5 minut na parze.",
+  "pairing": "Gorące mleko z kardamonem albo czarna herbata.",
+  "inspired_by": "newarskie święto Yomari Punhi"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [300, "g", "rice flour", "fine, not glutinous", "mąka ryżowa", "drobna, zwykła, nie z ryżu kleistego"],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [300, "ml", "boiling water", "", "wrzątek", ""],
+   [1, "tbsp", "rapeseed oil", "plus a little for your hands", "olej rzepakowy", "plus trochę do natłuszczania rąk"]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [75, "g", "black sesame seeds", "", "czarny sezam", ""],
+   [150, "g", "palm sugar", "dark, chopped; or chaku or jaggery", "cukier palmowy", "ciemny, posiekany; albo chaku lub jaggery"],
+   [1, "tbsp", "ghee", "", "ghee", ""],
+   [2, "tbsp", "water", "", "woda", ""],
+   [40, "g", "desiccated coconut", "", "wiórki kokosowe", ""],
+   [30, "g", "milk powder", "in place of khuwa", "mleko w proszku", "zamiast nepalskiego khuwa"],
+   [0.5, "tsp", "ground cardamom", "", "kardamon mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 3,
+   "en": ["Roast the sesame", "Stir the sesame in a dry pan over a medium heat for about 3 minutes, until it smells nutty and a few seeds jump. It will not change colour, so trust your nose. Cool and grind to a coarse, slightly oily powder."],
+   "pl": ["Upraż sezam", "Praż sezam na suchej patelni, na średnim ogniu, około 3 minut, aż zapachnie orzechami i pojedyncze ziarna zaczną podskakiwać. Koloru nie zmieni, więc kieruj się zapachem. Ostudź i zmiel na gruby, lekko tłusty proszek."]},
+  {"timer": 5,
+   "en": ["Cook the filling", "Melt the palm sugar with the ghee and the 2 tablespoons of water over a low heat, about 4–5 minutes. When it bubbles, take it off the heat and stir in the ground sesame, coconut, milk powder and cardamom. Leave until thick enough to roll, then shape into 12 small cylinders of about 27 g."],
+   "pl": ["Przygotuj farsz", "Cukier palmowy, ghee i 2 łyżki wody podgrzewaj na małym ogniu 4–5 minut, aż cukier się rozpuści. Kiedy masa zacznie bulgotać, zdejmij ją z ognia i wmieszaj zmielony sezam, wiórki, mleko w proszku i kardamon. Poczekaj, aż zgęstnieje, i uformuj 12 wałeczków, po około 27 g."]},
+  {"timer": 15,
+   "en": ["Scald the dough", "Mix the rice flour with the salt. Pour in most of the boiling water, stirring with a wooden spoon, and add the rest only if dry flour is left. When you can touch it, add the rapeseed oil and knead for 5 minutes, until smooth like modelling clay. Wrap and rest for 15 minutes."],
+   "pl": ["Zaparz ciasto", "Wymieszaj mąkę ryżową z solą. Wlej większość wrzątku, mieszając drewnianą łyżką, a resztę dodaj tylko wtedy, gdy zostanie sucha mąka. Gdy ciasto przestanie parzyć w ręce, wlej olej i zagniataj 5 minut, aż zrobi się gładkie jak plastelina. Zawiń w folię i odstaw na 15 minut."]},
+  {"timer": null,
+   "en": ["Shape the shells", "Divide the dough into 12 pieces of about 50 g. With oiled hands, roll one into a smooth ball, then into a fat carrot. Push an oiled finger into the thick end and turn the dough around it, pressing it thinner, until you have a deep, pointed cone with walls about 4 mm thick."],
+   "pl": ["Uformuj rożki", "Podziel ciasto na 12 kawałków, po około 50 g. Natłuszczonymi rękami utocz z jednego gładką kulkę, a z niej krótką, grubą marchewkę. Wciśnij natłuszczony palec w grubszy koniec i obracaj ciasto wokół niego, dociskając, aż powstanie głęboki, spiczasty rożek o ściankach grubości około 4 mm."]},
+  {"timer": null,
+   "en": ["Fill and close", "Slide a cylinder of filling into the cone, leaving 1 cm free at the top. Pinch the opening shut and pull it into two little points, like a fish tail. Smooth over any cracks with a wet finger, set on a square of baking paper and cover while you shape the rest."],
+   "pl": ["Napełnij i zlep", "Wsuń do rożka wałeczek farszu, tak żeby u góry został 1 cm wolnego ciasta. Zlep otwór i wyciągnij go w dwa małe rogi, jak rybi ogon. Pęknięcia zagładź mokrym palcem. Połóż pierożek na kwadraciku papieru do pieczenia i przykryj, zanim ulepisz resztę."]},
+  {"timer": 13,
+   "en": ["Steam the yomari", "Stand 6 yomari in a steamer over boiling water, well apart. Cover and steam for 12–13 minutes, until the dough is glossy and slightly translucent. Repeat with the other 6."],
+   "pl": ["Ugotuj na parze", "Ułóż 6 yomari w parowarze nad wrzątkiem, z odstępami. Gotuj pod przykryciem 12–13 minut, aż ciasto będzie błyszczące i lekko szkliste. Tak samo ugotuj pozostałe 6."]},
+  {"timer": 5,
+   "en": ["Cool briefly and serve", "Leave for 5 minutes before lifting them off the paper, as hot dough is sticky and the filling scalds. Serve 2 per person while they are still warm and soft."],
+   "pl": ["Lekko przestudź i podaj", "Odczekaj 5 minut, zanim zdejmiesz pierożki z papieru. Gorące ciasto się klei, a farszem łatwo się poparzyć. Podawaj po 2 na osobę, póki są ciepłe i miękkie."]}
+ ]
+}

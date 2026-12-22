@@ -1,0 +1,67 @@
+{
+ "slug": "cesnecka",
+ "category": "Soup",
+ "country": "Czechia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 30, "rest": 0},
+ "serves": 4,
+ "kcal_est": 450,
+ "en": {
+  "title": "Česnečka",
+  "subtitle": "Czech garlic soup with potatoes, marjoram, melting cheese and fried rye croutons",
+  "cuisine": "Czech",
+  "tags": ["clear soup", "quick", "budget", "winter"],
+  "intro": "Czechs order česnečka at the start of a pub lunch, after a day on the slopes, or the morning after a long night. The broth is thin and clear and smells of garlic, caraway and marjoram. The cheese goes into the bowl first, so it melts at the bottom and comes up on the spoon in long strings.",
+  "chef_tip": "Add the garlic at the very end. Boiled for a quarter of an hour it turns mild and sweet; stirred in for the last two minutes it keeps its bite, which is the point of this soup.",
+  "make_ahead": "Cook the potatoes in the stock up to 2 days ahead and keep them in the fridge. Add the garlic and marjoram only after reheating. The croutons stay crisp for a day in an open bowl.",
+  "pairing": "A Czech pilsner, or a mug of hot tea with lemon if you are nursing a cold.",
+  "inspired_by": "Czech pubs and mountain huts"
+ },
+ "pl": {
+  "title": "Česnečka",
+  "subtitle": "Czeska zupa czosnkowa z ziemniakami, majerankiem, ciągnącym się serem i grzankami z żytniego chleba",
+  "cuisine": "czeska",
+  "tags": ["zupa czysta", "szybkie", "tanie", "zima"],
+  "intro": "W czeskiej gospodzie zaczyna się od niej obiad, w schronisku ratuje zmarzniętych narciarzy, a w domu tych, którzy poprzedniego wieczoru wypili o jedno piwo za dużo. To rzadki, klarowny wywar, w którym czuć przede wszystkim czosnek, kminek i majeranek. Ser wsypuje się na dno talerza, żeby stopił się pod gorącą zupą i ciągnął za łyżką.",
+  "chef_tip": "Czosnek dodaj na samym końcu. Po kwadransie gotowania robi się łagodny i słodkawy, a tutaj ma być ostry. Wystarczą mu dwie minuty.",
+  "make_ahead": "Ziemniaki ugotowane w bulionie mogą stać w lodówce 2 dni. Czosnek i majeranek dodaj dopiero po odgrzaniu. Grzanki trzymaj w odkrytej misce, przez dobę będą chrupiące.",
+  "pairing": "Czeski pilzner, a przy przeziębieniu gorąca herbata z cytryną.",
+  "inspired_by": "czeskie gospody i górskie schroniska"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1300, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [500, "g", "potatoes", "peeled, in 1.5 cm cubes", "ziemniaki", "obrane, w kostce 1,5 cm"],
+   [1, "tbsp", "unsalted butter", "", "masło", ""],
+   [1, "tsp", "caraway seeds", "lightly crushed", "kminek", "lekko roztarty"],
+   [10, "", "garlic cloves", "about 40 g in total", "ząbków czosnku", "łącznie ok. 40 g"],
+   [2, "tsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1, "tsp", "fine sea salt", "more if the stock is mild", "drobna sól morska", "więcej, jeśli bulion jest słabo osolony"],
+   [0.5, "tsp", "black pepper", "freshly ground", "czarny pieprz mielony", "najlepiej świeżo"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [200, "g", "rye bread", "one or two days old, in 1.5 cm cubes", "chleb żytni", "jedno- lub dwudniowy, w kostce 1,5 cm"],
+   [3, "tbsp", "rapeseed oil", "for frying the croutons", "olej rzepakowy", "do smażenia grzanek"],
+   [120, "g", "mild melting cheese", "Edam is the usual choice, coarsely grated", "łagodny żółty ser", "najlepiej edamski, starty na grubych oczkach"],
+   [10, "g", "chives", "finely snipped", "szczypiorek", "drobno posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 6,
+   "en": ["Fry the croutons", "Heat the rapeseed oil in a wide frying pan over medium heat. Add the bread cubes and fry for 5–6 minutes, turning them often, until browned and crisp on all sides. Tip them onto kitchen paper."],
+   "pl": ["Usmaż grzanki", "Na szerokiej patelni rozgrzej olej na średnim ogniu. Wrzuć kostki chleba i smaż 5–6 minut, często mieszając, aż zrumienią się i będą chrupiące z każdej strony. Przełóż je na ręcznik papierowy."]},
+  {"timer": 15,
+   "en": ["Cook the potatoes", "Melt the butter in a pot, add the caraway and stir for half a minute, until it smells strong. Add the potatoes, pour in the stock and bring to the boil. Lower the heat and simmer for about 15 minutes, until the potatoes are soft but still hold their shape."],
+   "pl": ["Ugotuj ziemniaki", "Rozpuść w garnku masło, wsyp kminek i mieszaj pół minuty, aż zacznie mocno pachnieć. Dodaj ziemniaki, wlej bulion i zagotuj. Zmniejsz ogień i gotuj około 15 minut, aż ziemniaki będą miękkie, ale się nie rozpadną."]},
+  {"timer": null,
+   "en": ["Crush the garlic", "While the potatoes cook, chop the garlic, sprinkle it with the salt and crush it to a paste with the flat of a knife or in a mortar. The salt draws out the juice, so the garlic spreads through the broth instead of floating in pieces."],
+   "pl": ["Rozetrzyj czosnek", "Gdy gotują się ziemniaki, posiekaj czosnek, posyp solą i rozetrzyj na pastę płaską stroną noża albo w moździerzu. Sól wyciągnie z niego sok, dzięki czemu czosnek rozejdzie się po całym wywarze i nie będzie pływał w kawałkach."]},
+  {"timer": 2,
+   "en": ["Season the soup", "Stir the garlic paste into the simmering soup. Rub the marjoram between your palms over the pot, add the pepper and simmer for 2 minutes more. Taste: it should be strongly garlicky and well salted."],
+   "pl": ["Dopraw zupę", "Do gotującej się zupy dodaj pastę czosnkową. Majeranek rozetrzyj w dłoniach prosto nad garnkiem, wsyp pieprz i gotuj jeszcze 2 minuty. Spróbuj: zupa ma być mocno czosnkowa i porządnie słona."]},
+  {"timer": null,
+   "en": ["Serve over the cheese", "Divide the cheese between 4 deep bowls and ladle the hot soup over it. Scatter with croutons and chives and serve at once, with the rest of the croutons on the table for topping up."],
+   "pl": ["Zalej ser zupą", "Podziel ser na 4 głębokie talerze i zalej go gorącą zupą. Na wierzch wrzuć grzanki i posyp szczypiorkiem. Podawaj od razu, a resztę grzanek postaw na stole do dokładania."]}
+ ]
+}

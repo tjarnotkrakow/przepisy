@@ -1,0 +1,74 @@
+{
+ "slug": "kaya-toast",
+ "category": "Dessert",
+ "country": "Singapore",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 15, "cook": 40, "rest": 30},
+ "serves": 4,
+ "kcal_est": 590,
+ "en": {
+  "title": "Kaya Toast",
+  "subtitle": "Crisp toast with coconut and pandan jam, cold butter and soft-boiled eggs",
+  "cuisine": "Singaporean",
+  "tags": ["breakfast", "sandwich", "coconut", "eggs"],
+  "intro": "Singapore's coffee shops serve this as a set: thin, crisp toast, a cup of strong coffee and two barely set eggs. Kaya is a thick jam of coconut milk, egg yolks and palm sugar, scented with pandan. The butter goes in cold and in slices, so that it is still firm when you bite through the hot bread, and the sandwich is dipped in egg and soy sauce.",
+  "chef_tip": "Keep the kaya below 82°C; above that the yolks scramble. If it does turn grainy, blend it while warm and it will be smooth again. Without pandan, use half a teaspoon of vanilla extract: the flavour is different, but it works.",
+  "make_ahead": "Kaya keeps for up to a week in a clean, closed jar in the fridge. Toast the bread and cook the eggs just before eating.",
+  "pairing": "Strong coffee with sweetened condensed milk, or black tea with milk.",
+  "inspired_by": "Singapore's old coffee shops, the kopitiams"
+ },
+ "pl": {
+  "title": "Kaya toast",
+  "subtitle": "Chrupiące tosty z kokosowym kremem jajecznym, zimnym masłem i jajkami na miękko",
+  "cuisine": "singapurska",
+  "tags": ["na śniadanie", "kanapka", "kokos", "jajka"],
+  "intro": "Śniadanie w singapurskiej kawiarni to cienki tost, mocna kawa i dwa ledwo ścięte jajka z sosem sojowym. Tost smaruje się kayą, czyli gęstym, pachnącym pandanem kremem z mleczka kokosowego, żółtek i cukru palmowego. Masło kładzie się zimne, w plasterkach, żeby nie zdążyło się rozpuścić. Kanapkę macza się w jajku: słodkie ze słonym, i o to właśnie chodzi.",
+  "chef_tip": "Kaya nie może przekroczyć 82°C, bo żółtka się zetną. Jeśli mimo wszystko pojawią się grudki, zmiksuj ją, póki jest ciepła, a znów będzie gładka. Mrożony pandan kupisz w sklepach azjatyckich; bez niego dodaj pół łyżeczki ekstraktu waniliowego. Smak będzie inny, ale też dobry.",
+  "make_ahead": "W czystym, zamkniętym słoiku kaya postoi w lodówce do tygodnia. Tosty i jajka rób tuż przed śniadaniem.",
+  "pairing": "Mocna kawa ze słodzonym mlekiem skondensowanym albo herbata z mlekiem.",
+  "inspired_by": "dawne singapurskie kawiarnie, czyli kopitiamy"
+ },
+ "ingredients": [
+  {"en": "For the kaya", "pl": "Kaya", "items": [
+   [150, "ml", "coconut milk", "full fat", "mleczko kokosowe", "pełnotłuste"],
+   [3, "", "pandan leaves", "each tied in a knot", "liście pandanu", "każdy zawiązany w supeł"],
+   [60, "g", "palm sugar", "chopped, or light brown sugar", "cukier palmowy", "posiekany, albo jasny brązowy cukier"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "", "egg yolks", "", "żółtka", ""]
+  ]},
+  {"en": "For the toast", "pl": "Tosty", "items": [
+   [240, "g", "white sandwich bread", "8 thin slices, about 30 g each", "chleb tostowy", "8 cienkich kromek, po ok. 30 g"],
+   [60, "g", "salted butter", "cold, in 8 thin slices", "masło solone", "zimne, pokrojone na 8 cienkich plasterków"]
+  ]},
+  {"en": "For the eggs", "pl": "Jajka", "items": [
+   [2000, "ml", "water", "", "woda", ""],
+   [8, "", "eggs", "medium, at room temperature", "jajek", "średnich, w temperaturze pokojowej"],
+   [4, "tsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [0.25, "tsp", "ground white pepper", "", "biały pieprz mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Infuse the coconut milk", "Put the coconut milk, pandan leaves, palm sugar and salt in a small pan. Warm over low heat for 10 minutes, stirring until the sugar dissolves. It should steam but not boil. Take out the leaves and squeeze them over the pan."],
+   "pl": ["Zaparz pandan w mleczku", "Do małego rondla wlej mleczko kokosowe, dodaj liście pandanu, cukier palmowy i sól. Podgrzewaj 10 minut na małym ogniu, mieszając, aż cukier się rozpuści. Mleczko ma parować, ale nie wrzeć. Wyjmij liście i odciśnij je nad rondlem."]},
+  {"timer": null,
+   "en": ["Temper the yolks", "Whisk the egg yolks in a heatproof bowl. Pour in the hot coconut milk in a thin stream, whisking all the time, so that the yolks warm up slowly."],
+   "pl": ["Zahartuj żółtka", "Roztrzep żółtka w misce odpornej na wysoką temperaturę. Wlewaj gorące mleczko cienkim strumieniem i cały czas mieszaj trzepaczką, żeby żółtka ogrzewały się powoli."]},
+  {"timer": 20,
+   "en": ["Cook the kaya", "Set the bowl over a pan of barely simmering water, without letting it touch the water. Stir with a spatula for about 20 minutes, scraping the sides, until the kaya reaches 80°C and is as thick as custard. A line drawn on the spatula should stay clear."],
+   "pl": ["Ugotuj kayę", "Ustaw miskę nad garnkiem z ledwo pyrkającą wodą, tak żeby jej dno nie dotykało wody. Mieszaj szpatułką około 20 minut, zbierając krem ze ścianek, aż osiągnie 80°C i zgęstnieje jak budyń. Ślad po palcu na szpatułce nie powinien się zalewać."]},
+  {"timer": 30,
+   "en": ["Let it cool", "Pass the kaya through a sieve if you see any lumps. Scrape into a jar and leave to cool for 30 minutes; it thickens a good deal as it cools and becomes spreadable."],
+   "pl": ["Ostudź krem", "Jeśli widzisz grudki, przetrzyj kayę przez sitko. Przełóż do słoika i studź 30 minut. Stygnąc, wyraźnie gęstnieje i dopiero wtedy dobrze się smaruje."]},
+  {"timer": 8,
+   "en": ["Cook the eggs", "Bring the water to the boil in a pan and turn off the heat. Lower in the eggs with a spoon, cover and leave for 8 minutes. The whites should be just set and still trembling, the yolks runny."],
+   "pl": ["Ugotuj jajka", "Zagotuj wodę w garnku i wyłącz ogień. Włóż jajka łyżką, przykryj i zostaw na 8 minut. Białka mają być ledwo ścięte i jeszcze drżące, a żółtka płynne."]},
+  {"timer": 3,
+   "en": ["Toast the bread", "Meanwhile toast the bread for about 3 minutes, until dry, crisp and evenly brown. Cut off the crusts. Stand the slices upright for a moment so that they do not go soft with steam."],
+   "pl": ["Zrób tosty", "W tym czasie opiecz chleb przez około 3 minuty, aż będzie suchy, chrupiący i równo zrumieniony. Odetnij skórki. Postaw kromki na chwilę pionowo, bo na płasko zmiękną od pary."]},
+  {"timer": null,
+   "en": ["Assemble and serve", "Spread 4 slices thickly with all the kaya, lay 2 slices of cold butter on each and cover with the remaining toast. Cut each sandwich in half. Crack 2 eggs per person into small bowls, add the soy sauce and white pepper, and dip the toast in the egg."],
+   "pl": ["Złóż i podaj", "Całą kayą posmaruj grubo 4 kromki, na każdej ułóż po 2 plasterki zimnego masła i przykryj pozostałymi tostami. Przekrój kanapki na pół. Wbij do miseczek po 2 jajka na osobę, dopraw sosem sojowym i białym pieprzem i maczaj w nich tosty."]}
+ ]
+}

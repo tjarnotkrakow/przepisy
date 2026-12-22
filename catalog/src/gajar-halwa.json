@@ -1,0 +1,68 @@
+{
+ "slug": "gajar-halwa",
+ "category": "Dessert",
+ "country": "India",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 80, "rest": 0},
+ "serves": 8,
+ "kcal_est": 360,
+ "en": {
+  "title": "Gajar Halwa",
+  "subtitle": "North Indian dessert of grated carrots cooked slowly in milk and ghee with cardamom",
+  "cuisine": "Indian",
+  "tags": ["nuts", "winter", "festive"],
+  "intro": "In northern India gajar halwa is a winter dessert, made when sweet red carrots come into season. A kilo of them is simmered in a litre of milk until the milk has all but disappeared, then fried in ghee with sugar. The result is thick, buttery and scented with cardamom, best eaten warm from a small bowl.",
+  "chef_tip": "Use your widest heavy pan: the larger the surface, the faster the milk evaporates. Grate the carrots on the coarse side of the grater, as finely grated ones turn to mush.",
+  "make_ahead": "The halwa keeps for 5 days in the fridge. Warm it gently with a splash of milk and add the fried nuts just before serving.",
+  "pairing": "A cup of strong masala chai, or a scoop of vanilla ice cream on the warm halwa.",
+  "inspired_by": "home cooking of northern India"
+ },
+ "pl": {
+  "title": "Gajar halwa",
+  "subtitle": "Indyjski deser z tartej marchwi, długo gotowanej w mleku, z ghee i kardamonem",
+  "cuisine": "indyjska",
+  "tags": ["orzechy", "zima", "na święta"],
+  "intro": "W północnych Indiach to deser zimowy, robiony wtedy, gdy na targach pojawia się słodka czerwona marchew. Kilogram marchwi gotuje się w litrze mleka tak długo, aż płyn prawie całkiem odparuje, a potem smaży z ghee i cukrem. Halwa wychodzi gęsta, maślana i pachnąca kardamonem, najlepsza na ciepło, z małej miseczki.",
+  "chef_tip": "Weź najszerszy garnek z grubym dnem, jaki masz: im większa powierzchnia, tym szybciej mleko odparuje. Marchew zetrzyj na grubych oczkach, bo z drobno startej zrobi się papka.",
+  "make_ahead": "Halwa postoi w lodówce 5 dni. Podgrzej ją na małym ogniu z odrobiną mleka, a podsmażone orzechy dodaj dopiero przed podaniem.",
+  "pairing": "Mocna masala chai albo gałka lodów waniliowych położona na ciepłej halwie.",
+  "inspired_by": "kuchnia domowa północnych Indii"
+ },
+ "ingredients": [
+  {"en": "For the halwa", "pl": "Halwa", "items": [
+   [1000, "g", "carrots", "peeled and coarsely grated", "marchew", "obrana i starta na grubych oczkach"],
+   [1000, "ml", "whole milk", "", "mleko pełne", ""],
+   [6, "", "green cardamom pods", "seeds only, finely crushed", "strąków zielonego kardamonu", "same ziarenka, drobno utłuczone"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [60, "g", "ghee", "", "ghee", ""],
+   [120, "g", "granulated sugar", "", "cukier", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [15, "g", "ghee", "for the nuts", "ghee", "do orzechów"],
+   [40, "g", "blanched almonds", "cut into slivers", "migdały blanszowane", "pokrojone w słupki"],
+   [40, "g", "pistachios", "shelled, unsalted, roughly chopped", "pistacje", "łuskane, niesolone, grubo posiekane"],
+   [30, "g", "golden raisins", "", "jasne rodzynki", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Reduce the milk", "Pour the milk into a wide, heavy pan and bring to the boil. Simmer over a medium heat for 15 minutes, stirring often and scraping the bottom, until about 800 ml is left."],
+   "pl": ["Odparuj mleko", "Wlej mleko do szerokiego garnka z grubym dnem i zagotuj. Gotuj na średnim ogniu 15 minut, często mieszając i zeskrobując je z dna, aż zostanie około 800 ml."]},
+  {"timer": 45,
+   "en": ["Cook the carrots in the milk", "Add the grated carrots, the crushed cardamom seeds and a pinch of salt. Cook over a medium heat for 40–45 minutes, stirring every few minutes and more often towards the end, until the carrots are soft and almost no liquid is left."],
+   "pl": ["Ugotuj marchew w mleku", "Dodaj startą marchew, utłuczony kardamon i szczyptę soli. Gotuj na średnim ogniu 40–45 minut, mieszając co kilka minut, a pod koniec częściej, aż marchew będzie miękka, a płyn prawie całkiem odparuje."]},
+  {"timer": 10,
+   "en": ["Fry in ghee", "Add 60 g of ghee and cook for 10 minutes, stirring all the time, until the carrots are glossy and a deeper orange and come away from the sides of the pan."],
+   "pl": ["Podsmaż na ghee", "Dodaj 60 g ghee i smaż 10 minut, cały czas mieszając, aż marchew zacznie błyszczeć, ściemnieje i będzie odchodzić od ścianek garnka."]},
+  {"timer": 7,
+   "en": ["Add the sugar", "Stir in the sugar. The mixture will turn runny at first; cook for another 5–7 minutes, until it thickens again. Taste and add a little more sugar if your carrots were not very sweet."],
+   "pl": ["Wsyp cukier", "Dodaj cukier i wymieszaj. Masa najpierw zrobi się rzadsza; smaż ją jeszcze 5–7 minut, aż znowu zgęstnieje. Spróbuj i dosłodź, jeśli marchew nie była zbyt słodka."]},
+  {"timer": 3,
+   "en": ["Fry the nuts", "Melt 15 g of ghee in a small frying pan over a medium heat. Fry the almonds and pistachios for 1–2 minutes until lightly golden, add the raisins and stir for 30 seconds more, until they swell."],
+   "pl": ["Podsmaż orzechy", "Na małej patelni rozpuść 15 g ghee na średnim ogniu. Smaż migdały i pistacje 1–2 minuty, aż lekko się zezłocą, dodaj rodzynki i mieszaj jeszcze 30 sekund, aż napęcznieją."]},
+  {"timer": null,
+   "en": ["Serve warm", "Spoon the halwa into small bowls and scatter the nuts and raisins on top. It is best warm, but also good at room temperature."],
+   "pl": ["Podaj na ciepło", "Nałóż halwę do małych miseczek i posyp orzechami z rodzynkami. Najlepsza jest ciepła, ale smakuje też w temperaturze pokojowej."]}
+ ]
+}

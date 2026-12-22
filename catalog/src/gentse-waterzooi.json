@@ -1,0 +1,76 @@
+{
+ "slug": "gentse-waterzooi",
+ "category": "Soup",
+ "country": "Belgium",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 75, "rest": 0},
+ "serves": 6,
+ "kcal_est": 530,
+ "en": {
+  "title": "Gentse Waterzooi",
+  "subtitle": "Chicken, leek and potatoes in a pale broth bound with cream and egg yolk",
+  "cuisine": "Belgian",
+  "tags": ["chicken", "one pot", "vegetables", "family dinner"],
+  "intro": "Ghent cannot decide whether this is a soup or a stew, so it is served in deep plates with a knife, a fork and a spoon. Chicken poaches in stock with fine strips of leek, carrot and celery, and at the end cream and egg yolks turn the broth pale gold. The city also has a fish version, which is considered the older of the two.",
+  "chef_tip": "The binding works at 75–80°C and fails when the soup boils, so finish it off the heat. If the yolks do curdle, strain the broth and blend it with a spoonful of cold cream.",
+  "make_ahead": "Cook the chicken, vegetables and potatoes a day ahead and keep them in the broth in the fridge. Warm it through slowly and add the cream and yolks just before serving.",
+  "pairing": "A blond ale from Ghent or a Belgian tripel, and crusty bread for the last of the broth.",
+  "inspired_by": "the taverns of Ghent"
+ },
+ "pl": {
+  "title": "Gentse waterzooi",
+  "subtitle": "Kurczak z porem i ziemniakami w jasnym bulionie zaciągniętym śmietanką i żółtkami",
+  "cuisine": "belgijska",
+  "tags": ["kurczak", "z jednego garnka", "warzywa", "rodzinny obiad"],
+  "intro": "Gandawa sama nie wie, czy to zupa, czy gulasz, więc podaje waterzooi w głębokim talerzu, z nożem, widelcem i łyżką. Kurczak gotuje się powoli w bulionie z cienkimi paseczkami pora, marchewki i selera naciowego, a na końcu śmietanka z żółtkami barwi wywar na jasnozłoto. W mieście jada się też wersję z rybą, uchodzącą za starszą.",
+  "chef_tip": "Żółtka zagęszczają zupę w 75–80°C, a przy wrzeniu się ścinają, dlatego dodawaj je po zdjęciu garnka z ognia. Jeśli mimo to się zetną, przecedź wywar i zmiksuj go z łyżką zimnej śmietanki.",
+  "make_ahead": "Kurczaka, warzywa i ziemniaki ugotuj dzień wcześniej i trzymaj w lodówce razem z wywarem. Podgrzej powoli, a śmietankę z żółtkami dodaj dopiero przed podaniem.",
+  "pairing": "Jasne piwo z Gandawy albo belgijski tripel, a do wytarcia talerza chleb z chrupiącą skórką.",
+  "inspired_by": "karczmy w Gandawie"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1500, "g", "chicken legs", "6 pieces, about 250 g each", "ćwiartki z kurczaka", "6 sztuk po ok. 250 g"],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [2, "", "leeks", "white and pale green parts, about 150 g each", "pory", "białe i jasnozielone części, po ok. 150 g"],
+   [3, "", "carrots", "about 100 g each", "marchewki", "po ok. 100 g"],
+   [3, "", "celery sticks", "", "łodygi selera naciowego", ""],
+   [1500, "ml", "chicken stock", "hot", "bulion drobiowy", "gorący"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [3, "", "thyme sprigs", "", "gałązki tymianku", ""],
+   [1, "tsp", "fine sea salt", "less if the stock is salty", "drobna sól morska", "mniej, jeśli bulion jest słony"],
+   [700, "g", "waxy potatoes", "peeled, cut into 3 cm chunks", "ziemniaki sałatkowe", "obrane, w kostce 3 cm"]
+  ]},
+  {"en": "To finish", "pl": "Do zaciągnięcia", "items": [
+   [200, "ml", "double cream", "", "śmietanka 36%", ""],
+   [3, "", "egg yolks", "", "żółtka", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [0.25, "tsp", "ground white pepper", "", "biały pieprz mielony", ""],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Cut the vegetables", "Cut the leeks, carrots and celery into fine strips about 5 cm long, no thicker than a matchstick. Rinse the leeks well, as sand hides between the layers. Even strips cook at the same speed."],
+   "pl": ["Pokrój warzywa", "Pory, marchewki i seler naciowy pokrój w cienkie paski długości około 5 cm, nie grubsze od zapałki. Pory dokładnie wypłucz, bo między warstwami zostaje piasek. Równe paski ugotują się w tym samym czasie."]},
+  {"timer": 6,
+   "en": ["Sweat them in butter", "Melt the butter in a large, heavy pot and cook the vegetables over a low heat for 6 minutes, until they soften but keep their colour. Take half of them out and set aside, to be added at the end."],
+   "pl": ["Zeszklij na maśle", "W dużym garnku z grubym dnem roztop masło i duś warzywa 6 minut na małym ogniu, żeby zmiękły, ale się nie zrumieniły. Połowę wyjmij i odłóż, dodasz ją na końcu."]},
+  {"timer": 40,
+   "en": ["Poach the chicken", "Lay the chicken legs on the vegetables and pour in the hot stock. Add the bay leaves, thyme and salt, bring to a simmer and skim. Cover and cook over a low heat for 35–40 minutes, until the thickest part reaches 74°C and the meat pulls away from the bone."],
+   "pl": ["Ugotuj kurczaka", "Na warzywach ułóż ćwiartki kurczaka i wlej gorący bulion. Dodaj liście laurowe, tymianek i sól, doprowadź do lekkiego wrzenia i zbierz szumowiny. Gotuj pod przykryciem na małym ogniu 35–40 minut, aż mięso w najgrubszym miejscu osiągnie 74°C i będzie odchodzić od kości."]},
+  {"timer": 18,
+   "en": ["Cook the potatoes", "Lift out the chicken and cover it. Put the potatoes in the broth and simmer for 15–18 minutes, until tender. Meanwhile pull the skin off the chicken and divide each leg at the joint; you can also take the meat off the bone in large pieces."],
+   "pl": ["Ugotuj ziemniaki", "Wyjmij kurczaka i przykryj. Do wywaru włóż ziemniaki i gotuj 15–18 minut do miękkości. W tym czasie zdejmij z kurczaka skórę i przetnij każdą ćwiartkę w stawie. Możesz też oddzielić mięso od kości w dużych kawałkach."]},
+  {"timer": 4,
+   "en": ["Bring it together", "Take out the bay leaves and thyme. Return the chicken and the vegetables you set aside and heat for 3–4 minutes. Then take the pot off the heat."],
+   "pl": ["Połącz wszystko", "Wyjmij liście laurowe i tymianek. Włóż kurczaka i odłożone warzywa, podgrzewaj 3–4 minuty. Potem zdejmij garnek z ognia."]},
+  {"timer": null,
+   "en": ["Bind with cream and yolks", "Whisk the cream with the egg yolks and slowly stir in 2 ladles of hot broth. Pour this back into the pot, moving it gently so the potatoes stay whole, until the broth thickens slightly. Do not let it boil. Season with the lemon juice and white pepper."],
+   "pl": ["Zaciągnij zupę", "Roztrzep śmietankę z żółtkami i powoli wlej do niej 2 chochle gorącego wywaru, cały czas mieszając. Przelej do garnka i mieszaj ostrożnie, żeby nie rozgnieść ziemniaków, aż wywar lekko zgęstnieje. Nie zagotowuj. Dopraw sokiem z cytryny i białym pieprzem."]},
+  {"timer": null,
+   "en": ["Serve in deep plates", "Put a piece of chicken and some potatoes in each warm deep plate, ladle the broth and vegetables over them and sprinkle with the parsley."],
+   "pl": ["Podaj w głębokich talerzach", "Do każdego podgrzanego talerza włóż porcję kurczaka i ziemniaki, zalej wywarem z warzywami i posyp natką."]}
+ ]
+}

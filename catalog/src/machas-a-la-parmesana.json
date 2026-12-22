@@ -1,0 +1,66 @@
+{
+ "slug": "machas-a-la-parmesana",
+ "category": "Starter",
+ "country": "Chile",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 12, "rest": 60},
+ "serves": 4,
+ "kcal_est": 320,
+ "en": {
+  "title": "Machas a la Parmesana",
+  "subtitle": "Clams on the half shell grilled with white wine, cream and parmesan",
+  "cuisine": "Chilean",
+  "tags": ["seafood", "cheese", "oven", "for guests"],
+  "intro": "Shellfish and cheese are supposed not to mix, but on the Chilean coast nobody worries about that. Machas are pink-tongued surf clams from the Pacific; they are put back in their shells with a splash of wine, a little butter and cream and a lot of parmesan, and spend three or four minutes under a fierce grill. You eat them with your fingers and drink the juice from the shell.",
+  "chef_tip": "Fresh machas are hard to find outside Chile. Take the largest live clams you can get, or frozen scallops on the half shell: thaw them, skip the steaming and make the sauce from the wine and cream alone. Watch the time, as a minute too long turns the meat to rubber.",
+  "make_ahead": "The filled shells can wait on their tray in the fridge for up to 2 hours. Grill them only when everyone is at the table.",
+  "pairing": "Chilean sauvignon blanc, well chilled.",
+  "inspired_by": "seafood restaurants on the Chilean coast"
+ },
+ "pl": {
+  "title": "Machas a la parmesana",
+  "subtitle": "Małże w muszlach zapiekane z białym winem, śmietanką i parmezanem",
+  "cuisine": "chilijska",
+  "tags": ["owoce morza", "ser", "z piekarnika", "dla gości"],
+  "intro": "Podobno owoców morza nie łączy się z serem, ale na chilijskim wybrzeżu nikt się tym nie przejmuje. Machas to małże z Pacyfiku o różowym mięsie. Wkłada się je z powrotem do muszli z odrobiną wina, masła i śmietanki, zasypuje parmezanem i na trzy, cztery minuty wsuwa pod mocno rozgrzany grill. Je się je palcami, a sos wypija prosto z muszli.",
+  "chef_tip": "Świeżych machas w Polsce nie kupisz. Weź największe żywe małże, jakie znajdziesz, albo mrożone przegrzebki w połówkach muszli: rozmroź je, pomiń gotowanie, a sos zrób z samego wina i śmietanki. Pilnuj czasu, bo wystarczy minuta za dużo i mięso zrobi się gumowe.",
+  "make_ahead": "Napełnione muszle mogą poczekać na blasze w lodówce do 2 godzin. Zapiecz je dopiero wtedy, gdy wszyscy siedzą przy stole.",
+  "pairing": "Dobrze schłodzone chilijskie sauvignon blanc.",
+  "inspired_by": "restauracje rybne na chilijskim wybrzeżu"
+ },
+ "ingredients": [
+  {"en": "For the clams", "pl": "Małże", "items": [
+   [1200, "g", "clams", "24 large live ones, in their shells", "małże (vongole)", "24 duże, żywe, w muszlach"],
+   [2, "tbsp", "fine sea salt", "for soaking the clams", "drobna sól morska", "do moczenia małży"],
+   [100, "ml", "dry white wine", "", "białe wino wytrawne", ""]
+  ]},
+  {"en": "For the topping", "pl": "Sos i ser", "items": [
+   [100, "ml", "double cream", "", "śmietanka 36%", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [0.25, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [40, "g", "unsalted butter", "cold, cut into 24 small pieces", "masło", "zimne, pokrojone na 24 kawałeczki"],
+   [80, "g", "Parmesan", "finely grated", "parmezan", "drobno starty"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "", "lemon", "cut into wedges", "cytryna", "pokrojona w cząstki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Soak the clams", "Dissolve the salt in 1 litre of cold water, add the clams and leave in the fridge for 1 hour so that they spit out their sand. Scrub the shells under the tap. Throw away any with broken shells and any that stay open when you tap them."],
+   "pl": ["Namocz małże", "Rozpuść sól w 1 litrze zimnej wody, włóż małże i wstaw na 1 godzinę do lodówki, żeby oczyściły się z piasku. Wyszoruj muszle pod kranem. Wyrzuć pęknięte i te, które po stuknięciu się nie zamykają."]},
+  {"timer": 3,
+   "en": ["Open the clams", "Bring the wine to the boil in a wide pan, add the clams, cover and cook over high heat for 2–3 minutes. Take each one out as soon as it opens, because the meat should be barely cooked. Discard any that stay shut."],
+   "pl": ["Otwórz małże", "W szerokim garnku zagotuj wino, wrzuć małże, przykryj i trzymaj na dużym ogniu 2–3 minuty. Wyjmuj je po kolei, gdy tylko się otworzą, bo mięso ma być ledwie ścięte. Zamknięte wyrzuć."]},
+  {"timer": 4,
+   "en": ["Reduce the sauce", "Strain the liquid through a very fine sieve, leaving any sand behind, and pour 100 ml back into the pan. Add the cream and boil for 3–4 minutes, until it coats a spoon. Stir in the lemon juice and pepper. It will need no salt."],
+   "pl": ["Odparuj sos", "Płyn przecedź przez bardzo gęste sitko, uważając na piasek z dna, i 100 ml wlej z powrotem do garnka. Dodaj śmietankę i gotuj 3–4 minuty, aż sos oblepi łyżkę. Wlej sok z cytryny, dodaj pieprz. Soli już nie trzeba."]},
+  {"timer": null,
+   "en": ["Fill the shells", "Heat the oven grill to its highest setting. Twist off the empty half of each shell and loosen the meat in the other half. Set the 24 shells on a tray, on crumpled foil so that they do not tip over. Spoon some sauce into each, add a piece of butter and cover with the parmesan."],
+   "pl": ["Napełnij muszle", "Włącz grill w piekarniku na najwyższą moc. Oderwij puste połówki muszli, a w pełnych podważ mięso nożem. Ustaw 24 połówki na blasze, na zgniecionej folii aluminiowej, żeby się nie przechylały. Do każdej nalej trochę sosu, połóż kawałek masła i zasyp parmezanem."]},
+  {"timer": 4,
+   "en": ["Grill and serve", "Put the tray about 10 cm below the grill for 3–4 minutes, until the cheese is bubbling and has brown spots. Serve at once, 6 shells per person, with lemon wedges. The shells are very hot, so give them a minute."],
+   "pl": ["Zapiecz i podaj", "Wsuń blachę około 10 cm pod grill na 3–4 minuty, aż ser zacznie bulgotać i miejscami zbrązowieje. Podawaj od razu z cząstkami cytryny, po 6 muszli na osobę. Muszle są bardzo gorące, więc odczekaj minutę."]}
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "afelia",
+ "category": "Main",
+ "country": "Cyprus",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 100, "rest": 720},
+ "serves": 4,
+ "kcal_est": 1000,
+ "en": {
+  "title": "Afelia",
+  "subtitle": "Pork braised in red wine with crushed coriander seeds, with bulgur pilaf",
+  "cuisine": "Cypriot",
+  "tags": ["pork", "stew", "slow-cooked", "make ahead"],
+  "intro": "Coriander seed is the whole point here: cracked, not ground, and used by the spoonful, so that every piece of pork carries its warm, orangey taste. The meat takes on the colour of the wine overnight, then braises until the liquid shrinks to a dark glaze. Cypriots eat it with pourgouri, bulgur cooked with fried vermicelli, and cold yoghurt.",
+  "chef_tip": "Crack the seeds in a mortar or under a heavy pan just until they split into two or three pieces. Ready-ground coriander turns the sauce muddy and loses most of the scent.",
+  "make_ahead": "The pork keeps for 3 days in the fridge and reheats well with 2–3 tablespoons of water. The marinade can go on 24 hours ahead.",
+  "pairing": "A dry red with some body, ideally a Cypriot maratheftiko, or the wine you cooked with.",
+  "inspired_by": "taverna cooking in the Cypriot hill villages"
+ },
+ "pl": {
+  "title": "Afelia",
+  "subtitle": "Wieprzowina duszona w czerwonym winie z tłuczoną kolendrą, z bulgurem i jogurtem",
+  "cuisine": "cypryjska",
+  "tags": ["wieprzowina", "gulasz", "długo gotowane", "do zrobienia wcześniej"],
+  "intro": "Kolendry nie żałuj: wsypuje się ją całymi łyżkami, w ziarnach, tylko lekko potłuczonych. Pachnie ciepło, trochę jak skórka pomarańczowa. Wieprzowina przez noc nabiera koloru od wina, a potem dusi się, aż sos zrobi się ciemny, gęsty i lśniący. Na Cyprze podaje się do niej pourgouri, czyli bulgur z podsmażonym makaronem, i zimny jogurt.",
+  "chef_tip": "Ziarna potłucz w moździerzu albo rozgnieć dnem ciężkiego garnka, tylko tyle, żeby pękły na dwie, trzy części. Od gotowej mielonej kolendry sos robi się mętny, a pachnie dużo słabiej.",
+  "make_ahead": "Mięso może się marynować nawet dobę. Uduszone przechowasz 3 dni w lodówce; do odgrzania dolej 2–3 łyżki wody.",
+  "pairing": "Treściwe czerwone wino wytrawne, najlepiej cypryjskie maratheftiko, albo po prostu to samo, w którym dusiło się mięso.",
+  "inspired_by": "tawerny w górskich wioskach Cypru"
+ },
+ "ingredients": [
+  {"en": "For the pork", "pl": "Mięso", "items": [
+   [800, "g", "pork neck", "or shoulder, in 3 cm cubes", "karkówka wieprzowa", "albo łopatka, w kostkach po 3 cm"],
+   [400, "ml", "dry red wine", "", "czerwone wino wytrawne", ""],
+   [2, "tbsp", "coriander seeds", "coarsely crushed", "kolendra w ziarnach", "grubo potłuczona"],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [3, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [100, "ml", "water", "", "woda", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the bulgur pilaf", "pl": "Pilaw z bulguru", "items": [
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [50, "g", "vermicelli", "broken into short pieces", "makaron nitki", "połamany na krótkie kawałki"],
+   [1, "", "onion", "about 120 g, finely chopped", "cebula", "ok. 120 g, drobno posiekana"],
+   [250, "g", "coarse bulgur", "", "bulgur gruby", ""],
+   [550, "ml", "chicken stock", "hot", "bulion drobiowy", "gorący"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [200, "g", "Greek yoghurt", "cold", "jogurt grecki", "zimny"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Marinate the pork", "Put the pork in a bowl with the wine, the cinnamon stick and 1 tbsp of the crushed coriander seeds. The meat should be just covered. Cover and chill overnight, about 12 hours."],
+   "pl": ["Zamarynuj mięso", "Włóż mięso do miski, dodaj laskę cynamonu i 1 łyżkę potłuczonej kolendry, a potem zalej winem, tak żeby ledwie przykryło kawałki. Wstaw pod przykryciem do lodówki na noc, na około 12 godzin."]},
+  {"timer": 12,
+   "en": ["Brown in batches", "Drain the pork, saving the marinade and cinnamon, and pat it very dry. Heat 3 tbsp of olive oil in a wide heavy pan over high heat and brown the meat in two batches, about 12 minutes in all. It is dark from the wine, so look for a crust rather than a colour."],
+   "pl": ["Obsmaż mięso partiami", "Odcedź mięso (marynatę i cynamon zachowaj) i bardzo dokładnie je osusz. Rozgrzej mocno 3 łyżki oliwy na szerokiej, głębokiej patelni i obsmaż wieprzowinę w dwóch partiach, razem około 12 minut. Od wina jest ciemna, więc nie patrz na kolor, tylko na to, czy ma chrupiącą skórkę."]},
+  {"timer": 60,
+   "en": ["Braise gently", "Return all the pork to the pan with the marinade, cinnamon, water, salt and pepper. Bring to the boil, cover and simmer over low heat for 60 minutes, until a fork goes in easily."],
+   "pl": ["Duś pod przykryciem", "Włóż całe mięso z powrotem na patelnię, wlej marynatę z cynamonem i wodę, dodaj sól i pieprz. Zagotuj, przykryj i duś 60 minut na małym ogniu, aż widelec będzie wchodził bez oporu."]},
+  {"timer": 20,
+   "en": ["Reduce to a glaze", "Take off the lid, add the remaining 1 tbsp of coriander seeds and turn the heat up to medium. Cook for about 20 minutes, stirring more often towards the end, until the wine has become a thick, shiny glaze that clings to the meat."],
+   "pl": ["Odparuj sos", "Zdejmij pokrywkę, wsyp jeszcze 1 łyżkę kolendry i zwiększ ogień do średniego. Gotuj około 20 minut, pod koniec częściej mieszając, aż z wina zostanie gęsty, lśniący sos, który oblepi mięso."]},
+  {"timer": 10,
+   "en": ["Cook the pilaf", "While the sauce reduces, heat 2 tbsp of oil in a saucepan and fry the vermicelli for 2–3 minutes until nut brown. Add the onion and soften for 5 minutes. Stir in the bulgur, pour in the hot stock, cover and cook over the lowest heat for 10 minutes."],
+   "pl": ["Ugotuj bulgur", "Gdy sos odparowuje, rozgrzej w rondlu 2 łyżki oliwy i smaż makaron 2–3 minuty, aż będzie orzechowobrązowy. Dodaj cebulę i duś 5 minut, aż zmięknie. Wsyp bulgur, zalej gorącym bulionem, przykryj i gotuj 10 minut na najmniejszym ogniu."]},
+  {"timer": 10,
+   "en": ["Rest and serve", "Take the bulgur off the heat, put a tea towel under the lid and leave for 10 minutes, then fluff with a fork. Remove the cinnamon stick from the pork. Serve the pilaf with the glazed meat and a good spoonful of cold yoghurt, about 50 g each."],
+   "pl": ["Odstaw i podaj", "Zdejmij bulgur z ognia, włóż pod pokrywkę ściereczkę i zostaw na 10 minut, a potem spulchnij widelcem. Z mięsa wyjmij cynamon. Podawaj bulgur z wieprzowiną i dużą łyżką zimnego jogurtu, po około 50 g na osobę."]}
+ ]
+}

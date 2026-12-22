@@ -1,0 +1,74 @@
+{
+ "slug": "imotska-torta",
+ "category": "Dessert",
+ "country": "Croatia",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 55, "rest": 180},
+ "serves": 12,
+ "kcal_est": 510,
+ "en": {
+  "title": "Imotska torta",
+  "subtitle": "Almond tart with maraschino and citrus zest under a pastry lattice",
+  "cuisine": "Croatian",
+  "tags": ["cake", "nuts", "festive", "make ahead"],
+  "intro": "Imotski is a small town in the hills between Split and Mostar, and this is the cake its people bake for weddings, Christmas and guests they want to impress. The filling is nearly all almonds, lightened with egg white and scented with maraschino, lemon, orange and nutmeg. It is dense and moist, closer to marzipan than to sponge, so a thin slice is enough.",
+  "chef_tip": "Grind whole blanched almonds yourself if you can. Shop-bought ground almonds are often dry, and freshly ground ones make the filling noticeably juicier. Without maraschino use kirsch or amaretto.",
+  "make_ahead": "Bake it 1–2 days before you need it: the filling settles, the pastry softens and the cake cuts neatly. It keeps for 6 days in a tin in a cool place.",
+  "pairing": "A small glass of chilled maraschino or prošek, and strong black coffee.",
+  "inspired_by": "wedding baking in Imotski"
+ },
+ "pl": {
+  "title": "Imotska torta",
+  "subtitle": "Tarta migdałowa z maraschino i skórką cytrusów, pod kratką z kruchego ciasta",
+  "cuisine": "chorwacka",
+  "tags": ["ciasto", "orzechy", "na święta", "do zrobienia wcześniej"],
+  "intro": "Miasteczko Imotski, wśród wzgórz między Splitem a Mostarem, słynie z tego właśnie ciasta. Piecze się je na wesela, na Boże Narodzenie i dla ważnych gości. Pod kratką z kruchego ciasta są prawie same migdały, spulchnione białkiem i pachnące likierem maraschino, cytryną, pomarańczą i gałką. Bliżej mu do marcepanu niż do biszkoptu, dlatego kroi się je cienko.",
+  "chef_tip": "Jeśli możesz, zmiel migdały blanszowane w domu. Kupne mielone bywają przesuszone, a na świeżych masa wychodzi wyraźnie wilgotniejsza. Zamiast maraschino weź kirsch albo amaretto.",
+  "make_ahead": "Upiecz ją 1–2 dni wcześniej: masa się ustoi, kruche ciasto zmięknie i całość da się równo pokroić. W puszce, w chłodnym miejscu, wytrzyma 6 dni.",
+  "pairing": "Kieliszek schłodzonego maraschino albo prošeka i mocna czarna kawa.",
+  "inspired_by": "weselne wypieki z Imotskiego"
+ },
+ "ingredients": [
+  {"en": "For the pastry", "pl": "Kruche ciasto", "items": [
+   [300, "g", "plain flour", "", "mąka pszenna", ""],
+   [160, "g", "unsalted butter", "cold; 150 g for the pastry, 10 g for the tin", "masło", "zimne; 150 g do ciasta, 10 g do formy"],
+   [70, "g", "icing sugar", "", "cukier puder", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tbsp", "cold water", "", "zimna woda", ""]
+  ]},
+  {"en": "For the filling", "pl": "Masa migdałowa", "items": [
+   [6, "", "eggs", "2 of the yolks go into the pastry", "jajek", "2 żółtka idą do kruchego ciasta"],
+   [220, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [350, "g", "ground almonds", "", "migdały mielone", ""],
+   [60, "ml", "maraschino", "cherry liqueur", "maraschino", "likier wiśniowy"],
+   [2, "tsp", "lemon zest", "finely grated", "skórka otarta z cytryny", "drobno starta"],
+   [2, "tsp", "orange zest", "finely grated", "skórka otarta z pomarańczy", "drobno starta"],
+   [0.5, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [30, "g", "blanched almonds", "whole", "migdały blanszowane", "całe"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Make the pastry", "Separate the eggs; keep the whites and 4 of the yolks covered in the fridge. Rub 150 g of the butter into the flour, icing sugar and salt until the mixture looks like breadcrumbs. Add the other 2 egg yolks and the cold water and press together quickly. Divide into two pieces, one of three quarters and one of a quarter, flatten, wrap and chill for 60 minutes."],
+   "pl": ["Zagnieć kruche ciasto", "Oddziel żółtka od białek; białka i 4 żółtka wstaw pod przykryciem do lodówki. Rozetrzyj palcami 150 g masła z mąką, cukrem pudrem i solą, aż powstaną okruchy. Dodaj pozostałe 2 żółtka i zimną wodę, szybko zagnieć. Podziel ciasto na dwie części, większą z trzech czwartych i mniejszą z jednej czwartej. Spłaszcz, owiń folią i włóż do lodówki na 60 minut."]},
+  {"timer": null,
+   "en": ["Line the tin", "Grease a 26 cm springform tin with the remaining 10 g of butter. Roll the larger piece of pastry 4 mm thick and line the base and 4 cm up the sides, patching any tears with your fingers. Prick with a fork and put the tin in the fridge."],
+   "pl": ["Wyłóż formę", "Tortownicę o średnicy 26 cm posmaruj pozostałymi 10 g masła. Większy kawałek ciasta rozwałkuj na grubość 4 mm i wyłóż nim dno oraz boki do wysokości 4 cm. Pęknięcia zalep palcami. Nakłuj spód widelcem i wstaw formę do lodówki."]},
+  {"timer": null,
+   "en": ["Mix the almond filling", "Take the egg whites out of the fridge for the next step. Beat the 4 egg yolks with 150 g of the caster sugar for 4 minutes, until pale and thick. Stir in the maraschino, lemon and orange zest and nutmeg, then the ground almonds. The paste will be stiff; the egg whites will loosen it."],
+   "pl": ["Przygotuj masę migdałową", "Wyjmij białka z lodówki, przydadzą się w następnym kroku. 4 żółtka ubijaj ze 150 g drobnego cukru przez 4 minuty, aż będą jasne i gęste. Dodaj maraschino, skórkę z cytryny i pomarańczy, gałkę, a na koniec mielone migdały. Masa wyjdzie bardzo gęsta, ale białka ją rozluźnią."]},
+  {"timer": null,
+   "en": ["Fold in the egg whites", "Whisk the 6 egg whites to soft peaks, add the remaining 70 g of sugar and whisk for another minute, until glossy. Beat a third into the almond paste to loosen it, then fold in the rest with a large spoon."],
+   "pl": ["Wmieszaj białka", "Ubij 6 białek na miękką pianę, wsyp pozostałe 70 g cukru i ubijaj jeszcze minutę, aż zacznie błyszczeć. Jedną trzecią energicznie wmieszaj w migdały, a resztę połącz z masą delikatnie, dużą łyżką."]},
+  {"timer": null,
+   "en": ["Add the lattice", "Heat the oven to 160°C fan. Spoon the filling into the pastry case and level it. Roll out the smaller piece of pastry, cut it into strips 1 cm wide and lay them in a diagonal lattice on top, pressing the ends to the sides. Put a whole almond in each gap."],
+   "pl": ["Ułóż kratkę", "Rozgrzej piekarnik do 160°C z termoobiegiem. Przełóż masę na ciasto i wyrównaj. Mniejszy kawałek ciasta rozwałkuj, potnij na paski szerokości 1 cm i ułóż na wierzchu ukośną kratkę, dociskając końce do boków. W każde okienko włóż cały migdał."]},
+  {"timer": 55,
+   "en": ["Bake until golden", "Bake on a low shelf for about 55 minutes, until the lattice is golden and the filling is firm in the middle. If the top browns too fast, cover it loosely with foil after 35 minutes."],
+   "pl": ["Upiecz", "Piecz na niższej półce około 55 minut, aż kratka się zezłoci, a masa na środku będzie sprężysta. Jeśli wierzch za szybko ciemnieje, po 35 minutach luźno przykryj go folią."]},
+  {"timer": 120,
+   "en": ["Cool completely", "Leave the cake in the tin for 120 minutes, until quite cold; the pastry breaks if you unmould it warm. Release the ring and cut into 12 slices with a sharp knife."],
+   "pl": ["Ostudź", "Zostaw ciasto w formie na 120 minut, aż całkiem wystygnie. Ciepły spód łatwo się łamie. Zdejmij obręcz i ostrym nożem pokrój na 12 porcji."]}
+ ]
+}

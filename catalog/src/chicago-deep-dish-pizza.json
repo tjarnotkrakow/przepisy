@@ -1,0 +1,81 @@
+{
+ "slug": "chicago-deep-dish-pizza",
+ "category": "Main",
+ "country": "United States",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 50, "cook": 70, "rest": 130},
+ "serves": 6,
+ "kcal_est": 720,
+ "en": {
+  "title": "Chicago Deep-Dish Pizza",
+  "subtitle": "Tall buttery cornmeal crust with mozzarella, spinach and tomato sauce on top",
+  "cuisine": "American",
+  "tags": ["cheese", "pie", "oven", "sharing"],
+  "intro": "Chicago builds its pizza upside down: cheese straight on the dough, filling in the middle, tomato sauce last. There is a reason for the order, since the pie bakes for well over half an hour and exposed cheese would burn. The crust is closer to a rich, crumbly pastry than to Neapolitan bread, and one slice eaten with a knife and fork is usually enough.",
+  "chef_tip": "Water is the enemy here. Buy mozzarella in a block, not in brine, squeeze the spinach until your hands ache and cook the sauce until a spoon leaves a clear trail in it.",
+  "make_ahead": "After folding in the butter, the dough can stay in the fridge overnight; give it 30 minutes at room temperature before rolling. The sauce keeps for 4 days. Reheat slices in the oven, not in the microwave.",
+  "pairing": "A cold pale lager or a glass of Zinfandel.",
+  "inspired_by": "Chicago pizzerias"
+ },
+ "pl": {
+  "title": "Pizza chicagowska (deep-dish)",
+  "subtitle": "Wysoka pizza na maślanym cieście z mąką kukurydzianą, z mozzarellą, szpinakiem i sosem na wierzchu",
+  "cuisine": "amerykańska",
+  "tags": ["ser", "tarta i pieróg", "z piekarnika", "do dzielenia się"],
+  "intro": "Pizzę chicagowską układa się odwrotnie: ser leży prosto na cieście, na nim nadzienie, a na samej górze sos pomidorowy. Ma to sens, bo siedzi ona w piekarniku ponad pół godziny i odkryty ser by się spalił. Spód jest maślany i kruchy, bliżej mu do tarty niż do pizzy z Neapolu. Je się ją nożem i widelcem, a jeden kawałek zwykle wystarcza.",
+  "chef_tip": "Największym wrogiem tej pizzy jest woda. Kup mozzarellę w bloku, nie w zalewie, szpinak odciśnij z całej siły, a sos gotuj, aż łyżka przeciągnięta po dnie zostawi wyraźny ślad.",
+  "make_ahead": "Ciasto przełożone masłem może przeleżeć noc w lodówce. Przed wałkowaniem trzymaj je 30 minut w temperaturze pokojowej. Sos wytrzyma 4 dni. Kawałki odgrzewaj w piekarniku, nie w mikrofalówce.",
+  "pairing": "Zimne jasne piwo albo kieliszek zinfandela.",
+  "inspired_by": "pizzerie w Chicago"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [360, "g", "plain flour", "all-purpose", "mąka pszenna", "typ 500–550"],
+   [60, "g", "cornmeal", "", "mąka kukurydziana", ""],
+   [7, "g", "instant dried yeast", "1 sachet", "drożdże instant", "1 torebka"],
+   [2, "tsp", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [210, "ml", "warm water", "about 35°C", "ciepła woda", "około 35°C"],
+   [90, "g", "unsalted butter", "50 g melted and cooled, 40 g very soft", "masło", "50 g roztopionego i przestudzonego, 40 g bardzo miękkiego"]
+  ]},
+  {"en": "For the tomato sauce", "pl": "Sos pomidorowy", "items": [
+   [800, "g", "tinned plum tomatoes", "2 tins", "pomidory całe z puszki", "2 puszki"],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [2, "tsp", "dried oregano", "", "suszone oregano", ""],
+   [0.25, "tsp", "chilli flakes", "", "płatki chili", ""],
+   [1, "tsp", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [400, "g", "spinach", "washed", "szpinak", "umyty"],
+   [400, "g", "low-moisture mozzarella", "sliced 4 mm thick", "mozzarella w bloku", "w plastrach grubości 4 mm"],
+   [50, "g", "Parmesan", "finely grated; for strict vegetarians use a hard cheese made with microbial rennet", "parmezan", "drobno starty; dla ścisłych wegetarian twardy ser na podpuszczce mikrobiologicznej"],
+   [1, "tbsp", "olive oil", "for the tin", "oliwa z oliwek", "do formy"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 90,
+   "en": ["Make the dough", "Mix the flour, cornmeal, yeast, 2 teaspoons of sugar and 1½ teaspoons of salt. Add the warm water and the 50 g of melted butter and knead for 5 minutes, just until smooth; overworking makes the crust tough. Cover and leave in a warm place for 90 minutes, until doubled."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę pszenną z kukurydzianą, drożdżami, 2 łyżeczkami cukru i 1½ łyżeczki soli. Wlej ciepłą wodę i 50 g roztopionego masła. Zagniataj tylko 5 minut, do gładkości, bo od długiego wyrabiania spód robi się twardy. Przykryj i odstaw w ciepłe miejsce na 90 minut, aż ciasto podwoi objętość."]},
+  {"timer": 25,
+   "en": ["Cook the sauce", "Meanwhile, warm 2 tablespoons of olive oil in a wide pan over a medium heat and cook the garlic, oregano and chilli flakes for 1 minute. Crush the tomatoes in by hand with their juice, add the remaining sugar and salt and simmer for 25 minutes, until thick and chunky. Leave to cool."],
+   "pl": ["Ugotuj sos", "W tym czasie rozgrzej w szerokim rondlu 2 łyżki oliwy i na średnim ogniu przez 1 minutę podsmaż czosnek z oregano i płatkami chili. Rozgnieć w dłoni pomidory i dodaj je razem z sokiem, wsyp resztę cukru i resztę soli. Gotuj 25 minut, aż sos będzie gęsty, z kawałkami pomidorów. Wystudź."]},
+  {"timer": 3,
+   "en": ["Wilt the spinach", "Put the spinach, still wet from washing, in a large pan over a high heat and turn for 2–3 minutes until collapsed. Cool under cold water, squeeze completely dry in a cloth and chop roughly."],
+   "pl": ["Przygotuj szpinak", "Wrzuć mokry po myciu szpinak do dużego garnka i mieszaj 2–3 minuty na dużym ogniu, aż zwiędnie. Przelej zimną wodą, odciśnij do sucha w ściereczce i grubo posiekaj."]},
+  {"timer": 30,
+   "en": ["Fold in the butter", "Roll the risen dough into a rectangle of about 40 × 25 cm and spread it with the 40 g of soft butter. Roll up from the short side, fold the ends under to make a ball, flatten it and chill for 30 minutes. The thin layers of butter are what make the crust flaky."],
+   "pl": ["Przełóż ciasto masłem", "Wyrośnięte ciasto rozwałkuj na prostokąt o wymiarach około 40 × 25 cm i posmaruj 40 g miękkiego masła. Zwiń od krótszego boku, podwiń końce pod spód, uformuj kulę, spłaszcz ją i wstaw na 30 minut do lodówki. Dzięki cienkim warstwom masła spód będzie się listkował."]},
+  {"timer": null,
+   "en": ["Line the tin", "Heat the oven to 200°C fan. Brush a 26 cm springform or deep cake tin with the last tablespoon of oil. Roll the dough into a 36 cm circle, lay it in the tin and press it firmly into the angle at the base and 4 cm up the side."],
+   "pl": ["Wyłóż formę", "Nagrzej piekarnik do 200°C z termoobiegiem. Tortownicę o średnicy 26 cm wysmaruj ostatnią łyżką oliwy. Rozwałkuj ciasto na koło o średnicy 36 cm, włóż do formy, mocno dociśnij wzdłuż krawędzi dna i wyciągnij po ściankach na wysokość 4 cm."]},
+  {"timer": null,
+   "en": ["Fill the pie", "Cover the base with overlapping slices of mozzarella, going right to the edge. Scatter the spinach over the cheese, then spread the thick tomato sauce on top and finish with the Parmesan."],
+   "pl": ["Ułóż warstwy", "Dno wyłóż plastrami mozzarelli na zakładkę, aż po same brzegi. Na serze rozłóż szpinak, na nim rozsmaruj gęsty sos pomidorowy, a całość posyp parmezanem."]},
+  {"timer": 40,
+   "en": ["Bake and rest", "Put the tin on a tray and bake on the lowest shelf for 35–40 minutes, until the rim is deep golden and the sauce bubbles in the middle. Leave for 10 minutes before opening the tin, so that the cheese does not run out, and cut into 6 wedges."],
+   "pl": ["Upiecz i odstaw", "Postaw formę na blasze i piecz na najniższej półce 35–40 minut, aż brzeg mocno się zezłoci, a sos zacznie bulgotać na środku. Zanim zdejmiesz obręcz, odczekaj 10 minut, żeby ser nie wypłynął. Pokrój na 6 trójkątów."]}
+ ]
+}

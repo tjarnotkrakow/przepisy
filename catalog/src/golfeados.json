@@ -1,0 +1,76 @@
+{
+ "slug": "golfeados",
+ "category": "Dessert",
+ "country": "Venezuela",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 35, "rest": 135},
+ "serves": 12,
+ "kcal_est": 460,
+ "en": {
+  "title": "Golfeados",
+  "subtitle": "Sticky spiral buns with panela, anise and salty cheese, served with fresh white cheese",
+  "cuisine": "Venezuelan",
+  "tags": ["pastry", "cheese", "caramel", "snack"],
+  "intro": "Look at them quickly and you see a cinnamon bun; take a bite and you taste anise, dark cane sugar and salty cheese. Caracas bakeries sell golfeados in the afternoon, still warm, brushed with syrup until they stick to the paper. A slice of soft white cheese goes on top, and without it the bun would simply be too sweet.",
+  "chef_tip": "Venezuelans grate a hard, salty white cheese into the filling; well-drained feta, finely crumbled, does the same job. Use panela rather than ordinary brown sugar if you can: it is sold online and in Latin American shops, sometimes under the Mexican name piloncillo.",
+  "make_ahead": "Shape the buns in the evening, let them rise slowly in the fridge overnight and bake in the morning after 30 minutes at room temperature. Baked ones freeze for 2 months; warm them for 10 minutes at 150°C and brush with fresh syrup.",
+  "pairing": "Strong coffee with a little milk, which Venezuelans order as a marrón, or a glass of cold milk.",
+  "inspired_by": "Caracas bakeries"
+ },
+ "pl": {
+  "title": "Golfeados",
+  "subtitle": "Lepkie drożdżowe ślimaki z panelą, anyżem i słonym serem, z plastrem białego sera",
+  "cuisine": "wenezuelska",
+  "tags": ["wypieki", "ser", "karmel", "przekąska"],
+  "intro": "Z daleka wyglądają jak cynamonki, ale pachną przede wszystkim anyżem i ciemnym cukrem trzcinowym, a w środku mają słony ser. Piekarnie w Caracas wystawiają golfeados po południu, jeszcze ciepłe i tak obficie posmarowane syropem, że przywierają do papieru. Na wierzch kładzie się plaster chłodnego białego sera. To połączenie może dziwić, ale bez sera ślimak byłby po prostu za słodki.",
+  "chef_tip": "W Wenezueli do nadzienia ściera się twardy, słony biały ser. Dobrze zastąpi go feta, porządnie odsączona i drobno pokruszona. Panelę kupisz w internecie, czasem pod meksykańską nazwą piloncillo. Zwykły brązowy cukier też się sprawdzi, tylko smak będzie prostszy.",
+  "make_ahead": "Ślimaki uformuj wieczorem, zostaw na noc w lodówce, a rano wyjmij na 30 minut i upiecz. Upieczone można mrozić 2 miesiące. Podgrzej je 10 minut w 150°C i posmaruj świeżym syropem.",
+  "pairing": "Mocna kawa z odrobiną mleka, w Wenezueli zwana marrón, albo szklanka zimnego mleka.",
+  "inspired_by": "piekarnie w Caracas"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "typ 550, plus trochę do podsypania"],
+   [7, "g", "instant dried yeast", "", "drożdże instant", ""],
+   [50, "g", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [240, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [1, "", "egg", "", "jajko", ""],
+   [60, "g", "unsalted butter", "soft, plus a little for the tin", "masło", "miękkie, plus trochę do formy"]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [40, "g", "unsalted butter", "melted", "masło", "roztopione"],
+   [200, "g", "piloncillo", "panela, grated; or dark brown sugar", "piloncillo (panela)", "starta; albo ciemny brązowy cukier"],
+   [150, "g", "feta", "well drained, finely crumbled; in place of queso blanco duro", "ser feta", "dobrze odsączony, drobno pokruszony; zastępuje queso blanco duro"],
+   [2, "tsp", "aniseed", "lightly crushed", "anyż", "lekko utłuczony"],
+   [1, "tsp", "ground cinnamon", "", "cynamon mielony", ""]
+  ]},
+  {"en": "For the syrup and topping", "pl": "Syrop i wierzch", "items": [
+   [150, "g", "piloncillo", "panela, chopped", "piloncillo (panela)", "posiekana"],
+   [120, "ml", "water", "", "woda", ""],
+   [1, "tsp", "aniseed", "", "anyż", ""],
+   [250, "g", "mozzarella", "drained, in 12 slices; in place of queso de mano", "mozzarella w zalewie", "odsączona, w 12 plastrach; zastępuje queso de mano"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 90,
+   "en": ["Make the dough", "Mix the flour, yeast, sugar and salt. Add the milk and egg and knead for 5 minutes, then work in the soft butter and knead for 5 minutes more, until smooth and elastic. Cover and leave in a warm place for about 90 minutes, until doubled."],
+   "pl": ["Wyrób ciasto", "Wymieszaj mąkę, drożdże, cukier i sól. Wlej mleko, wbij jajko i wyrabiaj 5 minut. Dodaj miękkie masło i wyrabiaj kolejne 5 minut, aż ciasto będzie gładkie i sprężyste. Przykryj i odstaw w ciepłe miejsce na około 90 minut, aż podwoi objętość."]},
+  {"timer": 8,
+   "en": ["Boil the syrup", "Simmer the chopped panela with the water and 1 tsp of aniseed for about 8 minutes, until dissolved and lightly syrupy, like runny honey. Set aside; it thickens as it cools."],
+   "pl": ["Ugotuj syrop", "Posiekaną panelę zalej wodą, dodaj 1 łyżeczkę anyżu i gotuj na małym ogniu około 8 minut, aż się rozpuści i lekko zgęstnieje, do konsystencji płynnego miodu. Odstaw. Po wystygnięciu będzie gęstszy."]},
+  {"timer": null,
+   "en": ["Fill and roll", "Roll the dough out on a floured board to 40 × 50 cm. Brush with the melted butter and scatter evenly with the grated panela, feta, 2 tsp of aniseed and the cinnamon. Press lightly and roll up tightly from a long side."],
+   "pl": ["Nałóż nadzienie i zwiń", "Rozwałkuj ciasto na oprószonym blacie na prostokąt 40 × 50 cm. Posmaruj roztopionym masłem, posyp równo startą panelą, fetą, 2 łyżeczkami anyżu i cynamonem. Lekko dociśnij i zwiń ciasno w rulon, zaczynając od dłuższego boku."]},
+  {"timer": 45,
+   "en": ["Cut and prove", "Cut the roll into 12 pieces and set them cut side up, 2 cm apart, in a buttered tin of about 25 × 35 cm. Cover and leave for 45 minutes, until puffy and touching. Heat the oven to 180°C fan."],
+   "pl": ["Pokrój i odstaw do wyrośnięcia", "Pokrój rulon na 12 kawałków i ułóż je przecięciem do góry w wysmarowanej masłem formie około 25 × 35 cm, w odstępach 2 cm. Przykryj na 45 minut, aż się napuszą i zaczną stykać. Rozgrzej piekarnik do 180°C z termoobiegiem."]},
+  {"timer": 25,
+   "en": ["Bake and glaze", "Bake for 15 minutes, then brush generously with a third of the syrup. Bake for another 10 minutes, until deep brown and bubbling at the edges. If the tops darken too fast, cover them with foil."],
+   "pl": ["Upiecz i posmaruj syropem", "Piecz 15 minut, wyjmij i hojnie posmaruj jedną trzecią syropu. Piecz kolejne 10 minut, aż bułki mocno się zrumienią, a przy brzegach zacznie bulgotać karmel. Gdyby wierzch za szybko ciemniał, przykryj go folią aluminiową."]},
+  {"timer": null,
+   "en": ["Finish with cheese", "Pour the rest of the syrup over the hot buns and turn them out of the tin before the caramel sets. Serve warm, with a slice of mozzarella on each."],
+   "pl": ["Podaj z serem", "Gorące ślimaki polej resztą syropu i wyjmij z formy, zanim karmel stwardnieje i je przyklei. Podawaj ciepłe, z plastrem mozzarelli na każdym."]}
+ ]
+}

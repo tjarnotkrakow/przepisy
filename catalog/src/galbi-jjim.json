@@ -1,0 +1,85 @@
+{
+ "slug": "galbi-jjim",
+ "category": "Main",
+ "country": "South Korea",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 160, "rest": 60},
+ "serves": 4,
+ "kcal_est": 900,
+ "en": {
+  "title": "Galbi-jjim",
+  "subtitle": "Beef short ribs braised in soy and pear with daikon, carrots, chestnuts and jujubes",
+  "cuisine": "Korean",
+  "tags": ["beef", "slow-cooked", "festive", "make ahead"],
+  "intro": "At Chuseok and Lunar New Year, when Korean families gather, this is the pot in the middle of the table. Grated pear sweetens the sauce and helps to soften the ribs, soy sauce makes it dark, and chestnuts and jujubes mark it as holiday food. By the end the bones slide out and the liquid has cooked down to a glossy glaze that wants plain rice.",
+  "chef_tip": "Ask the butcher to saw the ribs across the bone into 5–6 cm pieces. Trim the thick outer fat but leave the silverskin along the bone, which turns soft and holds the meat together.",
+  "make_ahead": "Braise the ribs a day ahead and chill. The fat sets on top and lifts off in one piece; add the vegetables when you reheat the pot.",
+  "pairing": "Plain rice and kimchi on the table, and a glass of cheongju, soju or a soft red such as Merlot.",
+  "inspired_by": "Korean holiday cooking"
+ },
+ "pl": {
+  "title": "Galbi-jjim",
+  "subtitle": "Żeberka wołowe duszone w sosie sojowym z gruszką, z daikonem, marchewką, kasztanami i jujubą",
+  "cuisine": "koreańska",
+  "tags": ["wołowina", "długo gotowane", "na święta", "do zrobienia wcześniej"],
+  "intro": "Koreańskie danie świąteczne, gotowane na Chuseok i na Nowy Rok według kalendarza księżycowego, kiedy zjeżdża się cała rodzina. Starta gruszka słodzi sos i pomaga zmiękczyć mięso, a kasztany i jujuby pokazują, że to nie jest zwykły obiad. Po ponad dwóch godzinach kości same wychodzą z żeberek, a sos gęstnieje na ciemną, lśniącą, słodko-słoną glazurę. Koniecznie z białym ryżem.",
+  "chef_tip": "Poproś rzeźnika, żeby przeciął żeberka w poprzek kości na kawałki 5–6 cm. Grubą warstwę tłuszczu z wierzchu odkrój, ale zostaw błonę przy kości: zmięknie i utrzyma mięso w całości.",
+  "make_ahead": "Uduś żeberka dzień wcześniej i wstaw do lodówki. Tłuszcz zastygnie na wierzchu i zdejmiesz go jednym ruchem, a warzywa dodasz przy odgrzewaniu.",
+  "pairing": "Na stole ryż i kimchi, w kieliszku cheongju, soju albo łagodne czerwone wino, na przykład merlot.",
+  "inspired_by": "koreańska kuchnia świąteczna"
+ },
+ "ingredients": [
+  {"en": "For the beef", "pl": "Mięso", "items": [
+   [1500, "g", "beef short ribs", "on the bone, in 5–6 cm pieces", "żeberka wołowe", "z kością, w kawałkach 5–6 cm"],
+   [2500, "ml", "water", "for blanching", "woda", "do obgotowania"],
+   [1, "tbsp", "toasted sesame oil", "", "prażony olej sezamowy", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [1, "", "Asian pear", "about 300 g; or 2 ripe Conference pears", "gruszka azjatycka (nashi)", "około 300 g; albo 2 dojrzałe konferencje"],
+   [1, "", "onion", "", "cebula", ""],
+   [8, "", "garlic cloves", "", "ząbków czosnku", ""],
+   [15, "g", "fresh ginger", "peeled", "świeży imbir", "obrany"],
+   [120, "ml", "soy sauce", "", "sos sojowy", ""],
+   [80, "ml", "sake", "in place of Korean clear rice wine", "sake", "zamiast koreańskiego klarownego wina ryżowego"],
+   [40, "g", "dark brown sugar", "", "ciemny brązowy cukier", ""],
+   [400, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "For the vegetables", "pl": "Warzywa i dodatki", "items": [
+   [25, "g", "dried shiitake mushrooms", "about 8", "suszone grzyby shiitake", "około 8 sztuk"],
+   [300, "g", "daikon", "peeled, cut into 4 cm chunks", "rzodkiew daikon", "obrana, w kawałkach 4 cm"],
+   [2, "", "carrots", "about 200 g in total, cut into 4 cm chunks", "marchewki", "razem około 200 g, w kawałkach 4 cm"],
+   [120, "g", "cooked chestnuts", "vacuum-packed, about 12", "kasztany gotowane (próżniowo)", "około 12 sztuk"],
+   [8, "", "dried jujubes", "or 4 soft dried dates", "suszonych daktyli chińskich (jujub)", "albo 4 miękkie suszone daktyle"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "tbsp", "pine nuts", "", "orzeszki piniowe", ""],
+   [1, "", "spring onion", "finely sliced", "dymka", "cienko pokrojona"],
+   [null, "", "cooked rice", "", "ugotowany ryż", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Soak the ribs and mushrooms", "Cover the ribs with cold water and leave in the fridge for 60 minutes, changing the water once; this draws out the blood and keeps the sauce clean. Soak the shiitake separately in warm water. When soft, cut off the stems and halve the caps."],
+   "pl": ["Namocz żeberka i grzyby", "Zalej żeberka zimną wodą i wstaw do lodówki na 60 minut, raz zmieniając wodę. Wypłynie krew i sos będzie czysty. Shiitake namocz osobno w ciepłej wodzie, a gdy zmiękną, odetnij nóżki i przekrój kapelusze na pół."]},
+  {"timer": 8,
+   "en": ["Blanch the meat", "Bring the 2500 ml water to the boil in a large, wide pan. Drain the ribs, add them and boil for 8 minutes. Rinse off the grey scum under the tap, pat dry and cut two or three slashes in the thick side of each piece, so that the sauce can get in. Wash the pan."],
+   "pl": ["Obgotuj mięso", "W dużym, szerokim garnku zagotuj 2500 ml wody. Odcedź żeberka, wrzuć do wrzątku i gotuj 8 minut. Opłucz pod kranem z szarych szumowin i osusz. Grubszą stronę każdego kawałka natnij w dwóch, trzech miejscach, żeby sos wszedł do środka. Umyj garnek."]},
+  {"timer": null,
+   "en": ["Blend the sauce", "Peel the pear and onion, core the pear and cut both into chunks. Blend with the garlic, ginger, soy sauce, sake and sugar until smooth."],
+   "pl": ["Zmiksuj sos", "Gruszkę i cebulę obierz, z gruszki wytnij gniazdo nasienne, pokrój jedno i drugie na kawałki. Zmiksuj na gładko z czosnkiem, imbirem, sosem sojowym, sake i cukrem."]},
+  {"timer": 90,
+   "en": ["Braise", "Return the ribs to the pan, pour over the sauce and the 400 ml water and bring to the boil. Skim, cover and simmer over low heat for 90 minutes. The liquid need not cover the meat, but turn the ribs now and then. The meat should be starting to soften but still hold to the bone."],
+   "pl": ["Uduś żeberka", "Włóż żeberka z powrotem do garnka, zalej sosem i 400 ml wody, zagotuj. Zbierz pianę, przykryj i duś na małym ogniu 90 minut. Płyn nie musi zakrywać mięsa, ale co jakiś czas obróć żeberka. Mięso ma już mięknąć, ale jeszcze trzymać się kości."]},
+  {"timer": 35,
+   "en": ["Add the vegetables", "Spoon the fat off the surface. Add the daikon, carrots and shiitake, cover and simmer for 20 minutes. Add the chestnuts and jujubes and cook uncovered for 15 minutes more, until a knife goes into the meat without resistance."],
+   "pl": ["Dodaj warzywa", "Zbierz łyżką tłuszcz z wierzchu. Włóż daikon, marchewki i shiitake i duś pod przykryciem 20 minut. Dorzuć kasztany i jujuby i gotuj jeszcze 15 minut bez przykrycia, aż nóż będzie wchodził w mięso bez oporu."]},
+  {"timer": 12,
+   "en": ["Reduce the glaze", "Turn up the heat and boil for 10–12 minutes, basting the ribs and shaking the pan rather than stirring, so that the vegetables stay whole. Stop when a few millimetres of syrupy sauce are left. Add the sesame oil and black pepper."],
+   "pl": ["Odparuj sos", "Zwiększ ogień i gotuj 10–12 minut, polewając żeberka sosem. Zamiast mieszać, potrząsaj garnkiem, wtedy warzywa się nie rozpadną. Skończ, gdy na dnie zostanie kilka milimetrów sosu gęstego jak syrop. Dodaj olej sezamowy i pieprz."]},
+  {"timer": null,
+   "en": ["Serve", "Arrange the ribs and vegetables in a deep dish, pour over the glaze and scatter with the pine nuts and spring onion. Put it in the middle of the table with a bowl of rice for everyone."],
+   "pl": ["Podaj", "Ułóż żeberka z warzywami w głębokim półmisku, polej sosem, posyp orzeszkami piniowymi i dymką. Postaw na środku stołu, a każdemu podaj miseczkę ryżu."]}
+ ]
+}

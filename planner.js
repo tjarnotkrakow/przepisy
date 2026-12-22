@@ -110,9 +110,9 @@ export function findMenus(recipes, opts, { count = 6, tries = 40000, rng = Math.
  * Render the planner page into the app container.
  * @param {HTMLElement} app – the container element
  * @param {Array} recipes – all recipe objects
- * @param {Object} helpers – { t, esc }
+ * @param {Object} helpers – { t, esc, bySlug }
  */
-export function renderPlanner(app, recipes, { t, esc }) {
+export function renderPlanner(app, recipes, { t, esc, bySlug }) {
   // Try to restore state from sessionStorage
   let restored = null;
   try {
@@ -139,7 +139,7 @@ export function renderPlanner(app, recipes, { t, esc }) {
 
   app.innerHTML = `<section class="page planner">
   <h1>${esc(t("plan.title"))}</h1>
-  <p class="planner-lede">${esc(t("plan.lede"))}</p>
+  <p class="planner-lede">${esc(t("plan.lede", { n: recipes.length }))}</p>
   <form id="planForm" class="planner-form" novalidate>
     <fieldset class="planner-courses">
       <legend>${esc(t("plan.courses"))}</legend>
@@ -190,9 +190,27 @@ export function renderPlanner(app, recipes, { t, esc }) {
     }
   }
 
+  // The menus on screen are remembered, so that coming back from a recipe or a shopping list shows the same ones
+  function saveMenus(menus) {
+    try {
+      sessionStorage.setItem("mm.plan.menus", JSON.stringify(menus.map((m) => ({ slugs: m.dishes.map((d) => d.slug), totals: m.totals }))));
+    } catch (e) {
+      // ignore storage errors
+    }
+  }
+  function readMenus() {
+    try {
+      const saved = JSON.parse(sessionStorage.getItem("mm.plan.menus") || "[]");
+      return saved.map((m) => ({ dishes: m.slugs.map((s) => bySlug.get(s)), totals: m.totals })).filter((m) => m.dishes.every(Boolean));
+    } catch (e) {
+      return [];
+    }
+  }
+
   // Helper to render results
   function renderResults(menus) {
     const resultsEl = app.querySelector("#planResults");
+    saveMenus(menus);
 
     if (menus.length === 0) {
       // Check if no course was selected
@@ -238,6 +256,7 @@ export function renderPlanner(app, recipes, { t, esc }) {
       }
 
       html += `</ul>`;
+      html += `<a class="btn btn-primary menu-shop" href="#/shop?d=${menu.dishes.map((d) => encodeURIComponent(d.slug)).join(",")}">${esc(t("plan.shop"))}</a>`;
       html += `</li>`;
     }
 
@@ -278,8 +297,8 @@ export function renderPlanner(app, recipes, { t, esc }) {
   // If state was restored, run search immediately
   if (restored) {
     if (restored.courses && restored.courses.length > 0) {
-      const menus = findMenus(recipes, restored);
-      renderResults(menus);
+      const previous = readMenus();
+      renderResults(previous.length ? previous : findMenus(recipes, restored));
     }
   }
 }

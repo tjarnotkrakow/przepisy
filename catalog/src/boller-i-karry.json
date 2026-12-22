@@ -1,0 +1,90 @@
+{
+ "slug": "boller-i-karry",
+ "category": "Main",
+ "country": "Denmark",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 50, "rest": 15},
+ "serves": 4,
+ "kcal_est": 1000,
+ "en": {
+  "title": "Boller i Karry",
+  "subtitle": "Poached pork meatballs in a mild curry sauce with apple, leek and rice",
+  "cuisine": "Danish",
+  "tags": ["pork", "curry", "rice", "family dinner"],
+  "intro": "Ask a Dane what they ate at their grandmother's table and this will come up sooner or later. The meatballs are poached, not fried, so they stay pale and tender, and their stock becomes the sauce. The curry is a yellow, gentle one, sweetened with apple; children eat it without complaint.",
+  "chef_tip": "Fry the curry powder in the butter for a full minute, otherwise it tastes raw and dusty. Use a mild, yellow blend.",
+  "make_ahead": "Meatballs in sauce keep for 3 days in the fridge and reheat well over low heat. Cook the rice fresh.",
+  "pairing": "A light lager, or cold elderflower cordial with water.",
+  "inspired_by": "Danish home cooking"
+ },
+ "pl": {
+  "title": "Boller i Karry",
+  "subtitle": "Pulpety wieprzowe w łagodnym sosie curry z jabłkiem i porem, z ryżem",
+  "cuisine": "duńska",
+  "tags": ["wieprzowina", "curry", "ryż", "rodzinny obiad"],
+  "intro": "Dla Duńczyków to smak obiadu u babci, mniej więcej jak dla nas pulpety w sosie koperkowym. Mięso się gotuje, nie smaży, więc jest jasne i miękkie, a na wywarze z pulpetów powstaje sos. Curry jest żółte i zupełnie łagodne, z jabłkiem i śmietanką. Dzieci zwykle proszą o dokładkę.",
+  "chef_tip": "Smaż curry na maśle przez całą minutę, bo surowe smakuje jak kurz. Wybierz łagodną, żółtą mieszankę.",
+  "make_ahead": "Pulpety w sosie wytrzymają w lodówce 3 dni; podgrzewaj je na małym ogniu. Ryż ugotuj świeży.",
+  "pairing": "Lekkie jasne piwo albo syrop z kwiatów czarnego bzu z zimną wodą.",
+  "inspired_by": "duńska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the meatballs", "pl": "Pulpety", "items": [
+   [500, "g", "pork mince", "", "mielona wieprzowina", ""],
+   [1, "", "onion", "about 100 g, finely grated", "cebula", "około 100 g, drobno starta"],
+   [1, "", "egg", "", "jajko", ""],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [100, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.25, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1200, "ml", "chicken stock", "", "bulion drobiowy", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""]
+  ]},
+  {"en": "For the curry sauce", "pl": "Sos curry", "items": [
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [1.5, "tbsp", "curry powder", "mild", "curry w proszku", "łagodne"],
+   [1, "", "onion", "about 120 g, finely chopped", "cebula", "około 120 g, drobno posiekana"],
+   [1, "", "leek", "about 150 g, white and pale green part, thinly sliced", "por", "około 150 g, biała i jasnozielona część, w cienkich plasterkach"],
+   [1, "", "tart apple", "about 180 g, peeled and diced", "kwaśne jabłko", "około 180 g, obrane i pokrojone w kostkę"],
+   [35, "g", "plain flour", "", "mąka pszenna", ""],
+   [100, "ml", "whipping cream", "", "śmietanka 30%", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the cucumber salad", "pl": "Sałatka z ogórka", "items": [
+   [1, "", "cucumber", "about 350 g", "ogórek szklarniowy", "około 350 g"],
+   [50, "g", "granulated sugar", "", "cukier", ""],
+   [80, "ml", "white vinegar", "10%", "ocet spirytusowy", "10%"],
+   [80, "ml", "water", "", "woda", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [300, "g", "long-grain rice", "", "ryż długoziarnisty", ""],
+   [600, "ml", "water", "", "woda", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Mix the meat", "Beat the mince with 1 teaspoon of salt until it turns sticky, then work in the grated onion, egg, 40 g of flour, pepper and finally the milk. The mixture should be soft and loose. Chill for 15 minutes, so the flour can swell."],
+   "pl": ["Wyrób mięso", "Wyrabiaj mięso z 1 łyżeczką soli, aż zacznie się kleić. Dodaj startą cebulę, jajko, 40 g mąki i pieprz, a na końcu wlej mleko. Masa ma być miękka i luźna. Wstaw ją na 15 minut do lodówki, żeby mąka napęczniała."]},
+  {"timer": null,
+   "en": ["Dress the cucumber", "Stir the sugar and ½ teaspoon of salt into the vinegar and 80 ml of water until dissolved. Slice the cucumber as thinly as you can, pour the dressing over and leave in the fridge until dinner is ready."],
+   "pl": ["Zalej ogórek", "Rozpuść cukier i ½ łyżeczki soli w occie zmieszanym z 80 ml wody. Ogórek pokrój w jak najcieńsze plasterki, zalej i trzymaj w lodówce do samego obiadu."]},
+  {"timer": 10,
+   "en": ["Poach the meatballs", "Bring the stock to a simmer with the bay leaves. With a wet spoon shape 24 meatballs of about 30 g and drop them in, in two batches. Poach each batch for about 10 minutes below the boil, until they float and are cooked through (74°C). Lift them out and keep 600 ml of the stock."],
+   "pl": ["Ugotuj pulpety", "Zagotuj bulion z liśćmi laurowymi i zmniejsz ogień. Mokrą łyżką formuj 24 pulpety po około 30 g i wkładaj do bulionu w dwóch partiach. Każdą gotuj około 10 minut, tak żeby tylko pyrkało, aż wypłyną i dojdą w środku (74°C). Wyjmij je, a 600 ml bulionu zachowaj."]},
+  {"timer": 15,
+   "en": ["Cook the rice", "Put the rice, 600 ml of water and ½ teaspoon of salt in a pan. Bring to the boil, cover and cook on the lowest heat for 15 minutes. Take off the heat and leave covered until the sauce is done."],
+   "pl": ["Ugotuj ryż", "Wsyp ryż do garnka, wlej 600 ml wody i dodaj ½ łyżeczki soli. Zagotuj, przykryj i gotuj 15 minut na najmniejszym ogniu. Zdejmij z ognia i nie podnoś pokrywki, dopóki sos nie będzie gotowy."]},
+  {"timer": 8,
+   "en": ["Soften the vegetables", "Melt the butter in a wide pan over medium heat and fry the curry powder for 1 minute. Add the chopped onion, leek and apple and cook gently for 8 minutes, until soft but not brown."],
+   "pl": ["Zeszklij warzywa", "W szerokim rondlu rozpuść masło na średnim ogniu i smaż curry przez 1 minutę. Dorzuć posiekaną cebulę, por i jabłko. Duś 8 minut, aż zmiękną, ale się nie zrumienią."]},
+  {"timer": 8,
+   "en": ["Make the sauce", "Sprinkle in the 35 g of flour and stir for 1 minute. Pour in the reserved 600 ml of stock a little at a time, stirring until smooth. Add the cream and simmer for 8 minutes, then season with ½ teaspoon of salt, or less if the stock was salty."],
+   "pl": ["Zrób sos", "Oprósz warzywa 35 g mąki i mieszaj 1 minutę. Po trochu wlewaj zachowane 600 ml bulionu, za każdym razem rozprowadzając go do gładkości. Dodaj śmietankę i gotuj 8 minut na małym ogniu. Dopraw ½ łyżeczki soli, a jeśli bulion był słony, daj jej mniej."]},
+  {"timer": 5,
+   "en": ["Warm through and serve", "Return the meatballs to the sauce and heat gently for 5 minutes. Serve 6 per person with the rice and the drained cucumber salad."],
+   "pl": ["Podgrzej i podaj", "Włóż pulpety do sosu i podgrzewaj 5 minut na małym ogniu. Na porcję wypada 6 sztuk. Podaj z ryżem i ogórkiem odsączonym z zalewy."]}
+ ]
+}

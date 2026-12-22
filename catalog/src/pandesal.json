@@ -1,0 +1,71 @@
+{
+ "slug": "pandesal",
+ "category": "Starter",
+ "country": "Philippines",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 16, "rest": 120},
+ "serves": 8,
+ "kcal_est": 450,
+ "en": {
+  "title": "Pandesal",
+  "subtitle": "Soft, slightly sweet breakfast rolls cut from a log and coated in fine crumbs",
+  "cuisine": "Filipino",
+  "tags": ["bread", "breakfast", "oven", "budget"],
+  "intro": "The name comes from the Spanish for salt bread, yet these rolls are more sweet than salty. Filipino bakeries have them ready at dawn, and children are sent out for a paper bag of them while they are still hot. The dough is rolled into a log, coated in crumbs and cut with a scraper, which gives the rolls their oval shape and sandy top.",
+  "chef_tip": "Do not add flour while kneading, even if the dough seems sticky at first; it becomes smooth after about 10 minutes. For the fine crumbs you want, rub ordinary dried breadcrumbs through a sieve.",
+  "make_ahead": "Shape the rolls in the evening, cover and leave in the fridge overnight; bake after 45 minutes at room temperature. Baked rolls freeze well for 2 months and need 5 minutes at 150°C to warm through.",
+  "pairing": "Black coffee or hot chocolate, for dipping.",
+  "inspired_by": "Filipino neighbourhood bakeries"
+ },
+ "pl": {
+  "title": "Pandesal",
+  "subtitle": "Miękkie, lekko słodkie bułeczki śniadaniowe w drobnej bułce tartej",
+  "cuisine": "filipińska",
+  "tags": ["pieczywo", "na śniadanie", "z piekarnika", "tanie"],
+  "intro": "Nazwa znaczy po hiszpańsku „chleb z solą”, a bułeczki są raczej słodkawe. Filipińscy piekarze wyciągają je z pieca o świcie, a dzieci biegną po całą torbę, póki są gorące. W środku są puszyste jak chałka, z wierzchu lekko piaskowe od bułki tartej. Nie formuje się ich w kulki, tylko tnie skrobką z długiego wałka, stąd owalny kształt.",
+  "chef_tip": "Nie podsypuj ciasta mąką, nawet jeśli na początku się klei. Po około 10 minutach wyrabiania będzie gładkie. Bułka tarta powinna być naprawdę drobna, więc grubszą przesiej przez sitko.",
+  "make_ahead": "Bułeczki możesz uformować wieczorem i wstawić pod przykryciem do lodówki na noc. Rano daj im 45 minut w temperaturze pokojowej i upiecz. Upieczone zamrozisz na 2 miesiące, a do odgrzania wystarczy im 5 minut w 150°C.",
+  "pairing": "Czarna kawa albo gorąca czekolada, w której można je maczać.",
+  "inspired_by": "osiedlowe piekarnie na Filipinach"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "strong white flour", "", "mąka pszenna chlebowa", ""],
+   [80, "g", "granulated sugar", "", "cukier", ""],
+   [7, "g", "instant dried yeast", "", "drożdże instant", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [270, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [1, "", "egg", "medium", "jajko", "średnie"],
+   [60, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [1, "tsp", "neutral oil", "for the bowl", "olej o neutralnym smaku", "do miski"]
+  ]},
+  {"en": "For coating and serving", "pl": "Obtoczenie i podanie", "items": [
+   [50, "g", "breadcrumbs", "very fine", "bułka tarta", "bardzo drobna"],
+   [80, "g", "salted butter", "to serve", "masło solone", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Knead the dough", "Mix the flour, sugar, yeast and salt in a large bowl. Add the milk and egg and bring together, then knead in the soft butter a piece at a time. Knead for about 10 minutes, until the dough is smooth and elastic and no longer sticks to your hands."],
+   "pl": ["Zagnieć ciasto", "W dużej misce wymieszaj mąkę, cukier, drożdże i sól. Wlej mleko, dodaj jajko i połącz, a potem po kawałku wgnieć miękkie masło. Wyrabiaj około 10 minut, aż ciasto będzie gładkie, elastyczne i przestanie kleić się do rąk."]},
+  {"timer": 75,
+   "en": ["First rise", "Shape the dough into a ball, put it in a bowl greased with the oil and cover. Leave in a warm place for about 75 minutes, until doubled in size."],
+   "pl": ["Odstaw do wyrośnięcia", "Uformuj kulę, włóż ją do miski posmarowanej olejem i przykryj. Zostaw w ciepłym miejscu na około 75 minut, aż ciasto podwoi objętość."]},
+  {"timer": null,
+   "en": ["Roll the logs", "Knock back the dough and divide it in half. Pat each half into a rectangle, roll it up tightly from the long side and pinch the seam. Roll under your palms into a log about 40 cm long."],
+   "pl": ["Zwiń wałki", "Odgazuj ciasto i podziel na pół. Każdą część rozklep na prostokąt, zwiń ciasno od dłuższego boku i zlep brzeg. Poturlaj pod dłońmi, żeby powstał wałek długości około 40 cm."]},
+  {"timer": null,
+   "en": ["Coat and cut", "Spread the breadcrumbs on the worktop and roll both logs in them. Cut each one with a dough scraper into 8 pieces of about 60 g, slightly on the diagonal. Dip the cut sides in the crumbs too."],
+   "pl": ["Obtocz i potnij", "Rozsyp bułkę tartą na blacie i obtocz w niej oba wałki. Każdy potnij skrobką do ciasta, lekko na ukos, na 8 kawałków po około 60 g. Miejsca cięcia też zanurz w bułce tartej."]},
+  {"timer": 45,
+   "en": ["Second rise", "Place the 16 rolls cut side up on a large baking tray lined with baking paper, 3 cm apart. Cover with a cloth and leave for 45 minutes, until puffy: a light press should leave a dent that fills slowly."],
+   "pl": ["Zostaw do napuszenia", "Ułóż 16 bułeczek przekrojoną stroną do góry na dużej blasze z papierem do pieczenia, co 3 cm. Przykryj ściereczką i odstaw na 45 minut. Są gotowe, gdy ślad po lekkim dotknięciu palcem powoli się wyrównuje."]},
+  {"timer": 16,
+   "en": ["Bake", "Heat the oven to 170°C fan towards the end of the rise. Bake for 14–16 minutes, until light golden on top and underneath. They should not brown deeply, or the crust will turn hard."],
+   "pl": ["Upiecz", "Pod koniec wyrastania nagrzej piekarnik do 170°C z termoobiegiem. Piecz 14–16 minut, aż bułeczki będą jasnozłote z wierzchu i od spodu. Nie rumień ich mocniej, bo skórka stwardnieje."]},
+  {"timer": 5,
+   "en": ["Serve warm", "Leave the rolls on the tray for 5 minutes, then break them open and eat them warm with the salted butter, 2 per person."],
+   "pl": ["Podaj ciepłe", "Zostaw bułeczki na blasze na 5 minut. Potem rozłam je i jedz ciepłe, z solonym masłem, po 2 na osobę."]}
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "soto-ayam",
+ "category": "Soup",
+ "country": "Indonesia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 40, "rest": 0},
+ "serves": 4,
+ "kcal_est": 550,
+ "en": {
+  "title": "Soto Ayam",
+  "subtitle": "Yellow turmeric chicken soup with glass noodles, egg and fried shallots",
+  "cuisine": "Indonesian",
+  "tags": ["clear soup", "chicken", "noodles", "comfort food"],
+  "intro": "Every region of Indonesia has its own soto, and the chicken version is the best known: a clear broth coloured with turmeric and scented with lemongrass and lime leaves. It is put together in the bowl, with noodles, bean sprouts and shredded chicken first and the hot broth last. Lime and sambal go on the table, so everyone can season their own.",
+  "chef_tip": "Candlenuts give the broth a little body; macadamias or blanched almonds do the same job. Do not taste candlenuts raw, as they have to be cooked. For more flavour use homemade stock.",
+  "make_ahead": "The broth with the chicken keeps for 2 days in the fridge. Soak the noodles and cut the garnishes just before serving.",
+  "pairing": "Steamed rice on the side, as in Java, and iced tea with lime.",
+  "inspired_by": "Javanese home cooking"
+ },
+ "pl": {
+  "title": "Soto ayam",
+  "subtitle": "Żółta od kurkumy zupa z kurczakiem, makaronem szklanym, jajkiem i prażoną szalotką",
+  "cuisine": "indonezyjska",
+  "tags": ["zupa czysta", "kurczak", "kluski i nudle", "comfort food"],
+  "intro": "Każdy region Indonezji ma swoje soto, a najbardziej znane jest to z kurczakiem: czysty bulion żółty od kurkumy, pachnący trawą cytrynową i liśćmi limonki. Składa się je dopiero w misce. Najpierw makaron, kiełki i porwane mięso, na koniec gorący bulion. Limonka i sambal stoją na stole, każdy doprawia sobie sam.",
+  "chef_tip": "Orzechy kemiri lekko zagęszczają bulion, ale równie dobrze zrobią to makadamia albo blanszowane migdały. Nie próbuj kemiri na surowo, można je jeść dopiero po ugotowaniu. Najlepsza zupa wyjdzie na domowym rosole.",
+  "make_ahead": "Bulion z mięsem postoi w lodówce 2 dni. Makaron namocz, a dodatki pokrój tuż przed podaniem.",
+  "pairing": "Jak na Jawie: miseczka ryżu obok, a do picia mrożona herbata z limonką.",
+  "inspired_by": "domowa kuchnia jawajska"
+ },
+ "ingredients": [
+  {"en": "For the spice paste", "pl": "Pasta z przypraw", "items": [
+   [4, "", "shallots", "about 100 g in total, roughly chopped", "szalotki", "łącznie ok. 100 g, grubo posiekane"],
+   [3, "", "garlic cloves", "peeled", "ząbki czosnku", "obrane"],
+   [1, "tbsp", "fresh turmeric", "sliced, or 1 tsp ground", "świeża kurkuma", "pokrojona w plasterki, albo 1 łyżeczka mielonej"],
+   [1, "tbsp", "fresh ginger", "sliced", "świeży imbir", "pokrojony w plasterki"],
+   [3, "", "candlenuts", "or macadamia nuts", "orzechy kemiri", "albo makadamia"],
+   [1, "tsp", "coriander seeds", "", "kolendra w ziarnach", ""],
+   [1, "tsp", "white peppercorns", "", "ziarna białego pieprzu", ""],
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1500, "ml", "chicken stock", "preferably homemade", "bulion drobiowy", "najlepiej domowy"],
+   [400, "g", "boneless chicken thighs", "skinless", "filety z udek kurczaka", "bez skóry"],
+   [2, "", "lemongrass stalks", "bruised", "łodygi trawy cytrynowej", "zgniecione"],
+   [4, "", "makrut lime leaves", "torn", "liście limonki kaffir", "porwane"],
+   [1, "tsp", "palm sugar", "or brown sugar", "cukier palmowy", "albo brązowy"],
+   [1, "tsp", "fine sea salt", "or to taste", "drobna sól morska", "lub do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [120, "g", "glass noodles", "", "makaron sojowy (szklany)", ""],
+   [100, "g", "bean sprouts", "", "kiełki fasoli mung", ""],
+   [2, "", "eggs", "", "jajka", ""],
+   [2, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone"],
+   [2, "tbsp", "fresh coriander", "or celery leaves, chopped", "świeża kolendra", "posiekana, albo listki selera naciowego"],
+   [4, "tbsp", "fried shallots", "ready-made or your own", "prażona szalotka", "gotowa lub domowa"],
+   [1, "", "lime", "cut into wedges", "limonka", "pokrojona w ćwiartki"],
+   [null, "", "sambal oelek", "to serve", "sambal oelek", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the spice paste", "Toast the coriander seeds and white peppercorns in a dry pan for a minute until fragrant, then crush them in a mortar. Add the shallots, garlic, turmeric, ginger and candlenuts and pound to a paste, or blend with a spoonful of water."],
+   "pl": ["Zrób pastę z przypraw", "Praż kolendrę i biały pieprz na suchej patelni przez minutę, aż zapachną, i utłucz w moździerzu. Dodaj szalotki, czosnek, kurkumę, imbir i orzechy kemiri i utrzyj na pastę. Możesz też wszystko zmiksować z łyżką wody."]},
+  {"timer": 6,
+   "en": ["Fry the paste", "Heat the oil in a large pot over medium heat and fry the paste for 5–6 minutes, stirring, until it darkens slightly and the oil begins to separate."],
+   "pl": ["Usmaż pastę", "Rozgrzej olej w dużym garnku na średnim ogniu. Smaż pastę 5–6 minut, mieszając, aż lekko ściemnieje i zacznie oddzielać się od niej olej."]},
+  {"timer": 20,
+   "en": ["Cook the chicken", "Pour in the stock and add the lemongrass, lime leaves, palm sugar and salt. Bring to the boil, put in the whole chicken thighs, lower the heat and simmer very gently for about 20 minutes, until the meat reaches 74°C and pulls apart easily."],
+   "pl": ["Ugotuj kurczaka", "Wlej bulion, dodaj trawę cytrynową, liście limonki, cukier palmowy i sól. Zagotuj, włóż filety w całości, zmniejsz ogień i gotuj około 20 minut, tak żeby zupa tylko pyrkała. Mięso jest gotowe, gdy ma w środku 74°C i łatwo daje się rozerwać."]},
+  {"timer": 9,
+   "en": ["Boil the eggs", "While the chicken cooks, put the eggs in boiling water and cook for 9 minutes. Cool under cold water, peel and halve."],
+   "pl": ["Ugotuj jajka", "Gdy kurczak się gotuje, włóż jajka do wrzątku i gotuj 9 minut. Przelej zimną wodą, obierz i przekrój na pół."]},
+  {"timer": null,
+   "en": ["Shred the chicken", "Lift out the chicken and shred it with two forks. Strain the broth through a fine sieve if you want it clear, or just take out the lemongrass and lime leaves. Taste, add salt if needed and keep hot."],
+   "pl": ["Porwij mięso", "Wyjmij kurczaka i porwij go dwoma widelcami na kawałki. Jeśli zupa ma być klarowna, przecedź ją przez gęste sitko, a jeśli nie, wyjmij tylko trawę cytrynową i liście limonki. Spróbuj, w razie potrzeby dosól i trzymaj na małym ogniu."]},
+  {"timer": 5,
+   "en": ["Soak the noodles", "Pour boiling water over the glass noodles and leave for about 5 minutes, or as long as the packet says, until soft. Add the bean sprouts for the last minute, then drain."],
+   "pl": ["Zalej makaron", "Zalej makaron szklany wrzątkiem i odstaw na około 5 minut albo na tyle, ile podano na opakowaniu. Na ostatnią minutę dorzuć kiełki, a potem odcedź."]},
+  {"timer": null,
+   "en": ["Assemble the bowls", "Divide the noodles and sprouts between four bowls. Add the chicken and half an egg to each and ladle over the hot broth. Top with spring onions, coriander and fried shallots and serve with lime wedges and sambal oelek."],
+   "pl": ["Nałóż zupę do misek", "Rozłóż makaron z kiełkami do czterech misek. Do każdej włóż mięso i pół jajka i zalej gorącym bulionem. Posyp dymką, kolendrą i prażoną szalotką. Podawaj z ćwiartkami limonki i sambalem oelek."]}
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "slug": "colcannon",
+ "category": "Starter",
+ "country": "Ireland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 385,
+ "en": {
+  "title": "Colcannon",
+  "subtitle": "Buttery mashed potato with kale and spring onions",
+  "cuisine": "Irish",
+  "tags": ["potatoes", "vegetables", "budget", "autumn"],
+  "intro": "In Ireland colcannon belongs to Halloween, when a ring or a coin was hidden in the bowl for someone to find. The rest of the year it sits next to boiled bacon or sausages, or is eaten on its own from a deep bowl. The kale is what sets it apart from champ, the northern Irish mash made with spring onions alone.",
+  "chef_tip": "Dry potatoes make fluffy mash. Give them a couple of minutes over a low heat after draining, and use a masher or ricer rather than a blender, which turns them to glue.",
+  "make_ahead": "The kale can be cooked, squeezed and chopped a day ahead. Fry leftover colcannon in butter the next day, in flat cakes, until it has a brown crust.",
+  "pairing": "A glass of cold buttermilk, as in the old days, or a dry stout.",
+  "inspired_by": "Irish farmhouse cooking"
+ },
+ "pl": {
+  "title": "Colcannon",
+  "subtitle": "Irlandzkie purée ziemniaczane z jarmużem, dymką i masłem",
+  "cuisine": "irlandzka",
+  "tags": ["ziemniaki", "warzywa", "tanie", "jesień"],
+  "intro": "W Halloween chowano w nim dawniej pierścionek albo monetę i czekano, komu się trafią. Na co dzień colcannon podaje się do gotowanej peklowanej wieprzowiny albo kiełbasek, można go też zjeść solo, prosto z miski. Od champu, czyli purée z samą dymką, popularnego na północy wyspy, różni się właśnie jarmużem.",
+  "chef_tip": "Puszyste purée robi się z suchych ziemniaków, dlatego po odcedzeniu potrzymaj je chwilę na małym ogniu. Ugnieć je tłuczkiem albo przeciśnij przez praskę. Blender zrobi z nich klej.",
+  "make_ahead": "Jarmuż możesz ugotować, odcisnąć i posiekać dzień wcześniej. Z resztek uformuj płaskie placki i następnego dnia usmaż je na maśle na rumiano.",
+  "pairing": "Szklanka zimnej maślanki, jak dawniej na irlandzkiej wsi, albo stout.",
+  "inspired_by": "kuchnia irlandzkiej wsi"
+ },
+ "ingredients": [
+  {"en": "For the mash", "pl": "Purée", "items": [
+   [800, "g", "floury potatoes", "peeled and cut into even chunks", "ziemniaki mączyste", "typ C, obrane i pokrojone na równe kawałki"],
+   [200, "g", "kale", "or savoy cabbage, weighed without the thick stalks", "jarmuż", "albo kapusta włoska; waga bez grubych łodyg"],
+   [4, "", "spring onions", "thinly sliced, white and green parts apart", "dymki", "cienko pokrojone, biała część osobno"],
+   [150, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [60, "g", "unsalted butter", "", "masło", ""],
+   [null, "", "water", "for boiling the potatoes and kale", "woda", "do gotowania ziemniaków i jarmużu"],
+   [2, "tsp", "fine sea salt", "for the potato water", "drobna sól morska", "do gotowania ziemniaków"],
+   [0.5, "tsp", "black pepper", "coarsely ground", "czarny pieprz mielony", "grubo zmielony"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [40, "g", "unsalted butter", "cut into 4 pieces", "masło", "pokrojone na 4 kawałki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 18,
+   "en": ["Boil the potatoes", "Put the potatoes in a large pan, cover with cold water by about 2 cm and add the salt. Bring to the boil and cook over a medium heat for 15–18 minutes, until a knife slides in without resistance."],
+   "pl": ["Ugotuj ziemniaki", "Włóż ziemniaki do dużego garnka, zalej zimną wodą, tak żeby sięgała 2 cm ponad nie, i dodaj sól. Od zagotowania gotuj 15–18 minut na średnim ogniu, aż nóż będzie wchodził bez oporu."]},
+  {"timer": 5,
+   "en": ["Cook the kale", "While the potatoes boil, drop the kale into a second pan of boiling water and cook for 4–5 minutes, until tender but still bright green. Drain, cool under the tap, squeeze out as much water as you can and chop finely."],
+   "pl": ["Obgotuj jarmuż", "Gdy ziemniaki się gotują, wrzuć jarmuż do drugiego garnka z wrzątkiem. Po 4–5 minutach powinien być miękki, ale dalej intensywnie zielony. Odcedź go, przelej zimną wodą, mocno odciśnij i drobno posiekaj."]},
+  {"timer": 3,
+   "en": ["Warm the milk", "Heat the milk in a small pan with the 60 g of butter and the white parts of the spring onions. Once the butter has melted, keep it just below a simmer for 3 minutes to soften the onion."],
+   "pl": ["Podgrzej mleko", "W rondelku podgrzej mleko z 60 g masła i białą częścią dymki. Kiedy masło się rozpuści, trzymaj całość 3 minuty na małym ogniu, nie dopuszczając do wrzenia. Dymka ma tylko zmięknąć."]},
+  {"timer": 2,
+   "en": ["Dry the potatoes and mash", "Drain the potatoes, return them to the empty pan and shake over a low heat for 2 minutes, until they stop steaming and look floury at the edges. Take off the heat and mash until no lumps are left."],
+   "pl": ["Odparuj i ugnieć", "Odcedź ziemniaki i wsyp je z powrotem do garnka. Potrząsaj nim 2 minuty na małym ogniu, aż woda odparuje, a brzegi zrobią się mączyste. Zdejmij z ognia i ugnieć tak, żeby nie było grudek."]},
+  {"timer": null,
+   "en": ["Beat in the milk and greens", "Pour in the hot milk in three additions, beating with a wooden spoon until the mash is light. Fold in the kale and most of the green spring onion, then season with the pepper. Taste for salt."],
+   "pl": ["Dodaj mleko i jarmuż", "Wlewaj gorące mleko w trzech porcjach i za każdym razem ubijaj purée drewnianą łyżką, żeby zrobiło się lekkie. Wmieszaj jarmuż i większość zielonej części dymki. Dopraw pieprzem i sprawdź, czy nie brakuje soli."]},
+  {"timer": null,
+   "en": ["Make the butter well", "Spoon the colcannon into four warm bowls and press a hollow in the middle of each with the back of the spoon. Drop in the remaining butter, 10 g per bowl, scatter over the rest of the spring onion and eat from the edge inwards, dipping each forkful in the butter."],
+   "pl": ["Podaj z masłem", "Nałóż purée do czterech podgrzanych misek i w każdej porcji zrób łyżką wgłębienie. Do każdego włóż 10 g masła, posyp resztą dymki i od razu podaj. Je się od brzegu, maczając każdą porcję na widelcu w roztopionym maśle."]}
+ ]
+}

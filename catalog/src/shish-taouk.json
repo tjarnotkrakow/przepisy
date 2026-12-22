@@ -1,0 +1,91 @@
+{
+ "slug": "shish-taouk",
+ "category": "Main",
+ "country": "Lebanon",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 20, "rest": 240},
+ "serves": 4,
+ "kcal_est": 770,
+ "en": {
+  "title": "Shish Taouk",
+  "subtitle": "Chicken skewers in yoghurt, garlic and lemon, with toum, quick pickles and pitta",
+  "cuisine": "Lebanese",
+  "tags": ["chicken", "grill", "skewers", "summer"],
+  "intro": "In Lebanon you order shish taouk at a grill counter, wrapped in thin bread with garlic sauce and pickles. The yoghurt and lemon keep the chicken juicy, and a little tomato purée helps it brown. Toum, the white garlic sauce, contains no egg: garlic and oil are whipped until they thicken like mayonnaise.",
+  "chef_tip": "Toum is easiest with a stick blender in a tall, narrow jar. Have the oil and lemon juice cold, start with drops of oil and never rush the first half. If it splits, blend 1 clove of garlic with a spoonful of ice water and add the split sauce to it little by little.",
+  "make_ahead": "The chicken can marinate for up to 24 hours. Toum keeps for 4 days in the fridge and mellows by the second day; the pickles keep for a week.",
+  "pairing": "Ayran, mint lemonade or a cold light lager.",
+  "inspired_by": "Lebanese grill counters"
+ },
+ "pl": {
+  "title": "Shish taouk",
+  "subtitle": "Szaszłyki z kurczaka marynowanego w jogurcie z czosnkiem i cytryną, z sosem toum, piklami i pitą",
+  "cuisine": "libańska",
+  "tags": ["kurczak", "z grilla", "szaszłyki", "lato"],
+  "intro": "W Libanie shish taouk zamawia się w barze z grillem: szaszłyk zawinięty w cienki chlebek, z sosem czosnkowym i piklami. Dzięki jogurtowi i cytrynie kurczak zostaje soczysty, a odrobina koncentratu pomidorowego pomaga mu się zrumienić. Biały sos toum obywa się bez jajka. To czosnek ubity z olejem, aż zgęstnieje jak majonez.",
+  "chef_tip": "Toum najłatwiej zrobić blenderem ręcznym w wysokim, wąskim naczyniu. Olej i sok z cytryny powinny być zimne. Zacznij od kropli oleju i nie spiesz się przy pierwszej połowie. Jeśli sos się zwarzy, zmiksuj 1 ząbek czosnku z łyżką lodowatej wody i po trochu dodawaj do niego zwarzony sos.",
+  "make_ahead": "Kurczak może się marynować do 24 godzin. Toum postoi w lodówce 4 dni, a już drugiego dnia jest łagodniejszy. Pikle wytrzymają tydzień.",
+  "pairing": "Ajran, lemoniada z miętą albo zimne lekkie piwo.",
+  "inspired_by": "libańskie bary z grillem"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [700, "g", "boneless chicken thighs", "skinless, cut into 3 cm pieces", "filety z udek kurczaka", "bez skóry, pokrojone na kawałki 3 cm"],
+   [150, "g", "plain yoghurt", "full-fat", "jogurt naturalny", "pełnotłusty"],
+   [5, "", "garlic cloves", "finely grated", "ząbków czosnku", "drobno startych"],
+   [3, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [0.5, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [0.25, "tsp", "ground cardamom", "", "kardamon mielony", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the toum", "pl": "Toum", "items": [
+   [6, "", "garlic cloves", "peeled, any green shoots removed", "ząbków czosnku", "obranych, bez zielonych kiełków"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [120, "ml", "neutral oil", "rapeseed or sunflower, cold", "olej o neutralnym smaku", "rzepakowy albo słonecznikowy, zimny"],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [1, "tbsp", "iced water", "", "lodowata woda", ""]
+  ]},
+  {"en": "For the quick pickles", "pl": "Szybkie pikle", "items": [
+   [1, "", "red onion", "thinly sliced", "czerwona cebula", "cienko pokrojona"],
+   [1, "", "small cucumber", "sliced", "ogórek gruntowy", "pokrojony w plasterki"],
+   [3, "tbsp", "red wine vinegar", "", "ocet z czerwonego wina", ""],
+   [3, "tbsp", "water", "", "woda", ""],
+   [1, "tsp", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "", "pitta breads", "thin enough to roll, or flour tortillas", "chlebki pita", "cienkie, żeby dały się zwinąć, albo tortille pszenne"],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [1, "", "lemon", "cut into wedges", "cytryna", "pokrojona w cząstki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 240,
+   "en": ["Marinate the chicken", "In a large bowl mix the yoghurt, grated garlic, 3 tablespoons of lemon juice, olive oil, tomato purée, paprika, cumin, coriander, cardamom, salt and pepper. Add the chicken and turn to coat it well. Cover and refrigerate for at least 4 hours, or overnight."],
+   "pl": ["Zamarynuj kurczaka", "W dużej misce wymieszaj jogurt, starty czosnek, 3 łyżki soku z cytryny, oliwę, koncentrat, paprykę, kumin, kolendrę, kardamon, sól i pieprz. Dodaj kurczaka i dokładnie obtocz go w marynacie. Przykryj i wstaw do lodówki na co najmniej 4 godziny albo na całą noc."]},
+  {"timer": null,
+   "en": ["Make the pickles", "Put the onion and cucumber in a bowl. Heat the vinegar, water, sugar and salt until the sugar dissolves and pour over the vegetables. Leave to cool, stirring now and then; they are ready after 30 minutes."],
+   "pl": ["Zrób pikle", "Cebulę i ogórek włóż do miseczki. Ocet, wodę, cukier i sól podgrzej, aż cukier się rozpuści, i zalej warzywa. Zostaw do ostygnięcia i co jakiś czas zamieszaj. Będą gotowe po 30 minutach."]},
+  {"timer": null,
+   "en": ["Make the toum", "Blend the peeled garlic with the salt and lemon juice in a tall jar to a smooth paste. Keep the blender running and add the cold oil, first in drops, then in a very thin stream. When the sauce thickens, blend in the iced water. The toum should be white and fluffy. Refrigerate."],
+   "pl": ["Zrób toum", "W wysokim naczyniu zmiksuj obrany czosnek z solą i sokiem z cytryny na gładką pastę. Nie wyłączając blendera, wlewaj zimny olej: najpierw po kropli, potem bardzo cienką strużką. Gdy sos zgęstnieje, wmiksuj lodowatą wodę. Toum powinien być biały i puszysty. Wstaw go do lodówki."]},
+  {"timer": null,
+   "en": ["Thread the skewers", "Soak 8 wooden skewers in water for 20 minutes or use metal ones. Shake the excess marinade off the chicken and thread it on, not too tightly, so that it cooks evenly. Heat a charcoal grill or a grill pan until very hot."],
+   "pl": ["Nadziej szaszłyki", "Namocz 8 drewnianych patyczków w wodzie przez 20 minut albo użyj metalowych szpikulców. Strząśnij z kurczaka nadmiar marynaty i nadziewaj kawałki, ale nie za ciasno, żeby równo się upiekły. Mocno rozgrzej grill albo patelnię grillową."]},
+  {"timer": 12,
+   "en": ["Grill the chicken", "Grill the skewers for 10–12 minutes, turning every few minutes, until charred at the edges and cooked through: 74°C inside, with clear juices."],
+   "pl": ["Upiecz szaszłyki", "Grilluj szaszłyki 10–12 minut, obracając co kilka minut, aż brzegi mocno się przypieką, a mięso w środku nie będzie różowe (74°C)."]},
+  {"timer": 3,
+   "en": ["Warm the bread", "Warm the pitta breads on the grill for 20–30 seconds on each side, until soft and lightly marked. Wrap them in a clean cloth so that they stay soft."],
+   "pl": ["Podgrzej chlebki", "Połóż pity na grillu na 20–30 sekund z każdej strony, aż będą miękkie i lekko przypieczone. Zawiń je w czystą ściereczkę, żeby nie wyschły."]},
+  {"timer": null,
+   "en": ["Serve", "Spread each pitta with toum, add the chicken from two skewers, some drained pickles and parsley and roll up. Serve with lemon wedges and the rest of the toum."],
+   "pl": ["Podaj", "Każdą pitę posmaruj sosem toum, ułóż na niej kurczaka z dwóch szaszłyków, odsączone pikle i natkę i zwiń. Podaj z cząstkami cytryny i resztą sosu."]}
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "slug": "mango-sticky-rice",
+ "category": "Dessert",
+ "country": "Thailand",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 35, "rest": 260},
+ "serves": 4,
+ "kcal_est": 540,
+ "en": {
+  "title": "Mango Sticky Rice",
+  "subtitle": "Warm glutinous rice in sweet coconut milk with ripe mango and salted coconut cream",
+  "cuisine": "Thai",
+  "tags": ["rice", "fruit", "coconut", "vegan"],
+  "intro": "In Thailand khao niao mamuang is sold from street stalls when the mangoes are ripe, usually in April and May. Warm sticky rice soaks up sweetened coconut milk, the mango is cold and juicy, and the cream on top is distinctly salty. That salt is what stops the dessert from being too sweet.",
+  "chef_tip": "Only a soft, fragrant mango will do. A hard one ripens in 2–4 days in a paper bag with a banana. In early summer look in Asian or Indian shops for small yellow honey mangoes.",
+  "make_ahead": "Soak the rice and mung beans overnight. Serve the rice on the day it is steamed: in the fridge it goes hard.",
+  "pairing": "Jasmine tea, hot or iced.",
+  "inspired_by": "Bangkok street stalls"
+ },
+ "pl": {
+  "title": "Mango sticky rice",
+  "subtitle": "Ciepły ryż kleisty w słodkim mleczku kokosowym z dojrzałym mango i słoną śmietanką kokosową",
+  "cuisine": "tajska",
+  "tags": ["ryż", "owoce", "kokos", "wegańskie"],
+  "intro": "W Tajlandii khao niao mamuang kupuje się na ulicznych straganach w sezonie na mango, głównie w kwietniu i maju. Ciepły, kleisty ryż chłonie słodkie mleczko kokosowe, mango jest zimne i soczyste, a śmietanka na wierzchu wyraźnie słona. To dzięki tej soli deser nie jest mdły.",
+  "chef_tip": "Potrzebne jest miękkie, pachnące mango. Twarde dojrzeje w 2–4 dni w papierowej torbie z bananem. Na początku lata szukaj w sklepach azjatyckich i indyjskich małych, żółtych mango miodowych.",
+  "make_ahead": "Ryż i fasolę namocz na noc. Ugotowany ryż podaj tego samego dnia, bo w lodówce twardnieje.",
+  "pairing": "Herbata jaśminowa, gorąca albo mrożona.",
+  "inspired_by": "uliczne stragany Bangkoku"
+ },
+ "ingredients": [
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [200, "g", "glutinous rice", "Thai sticky rice; ordinary rice will not work", "ryż kleisty", "tajski, „glutinous rice”; zwykły się nie sprawdzi"],
+   [160, "ml", "coconut milk", "", "mleczko kokosowe", ""],
+   [50, "g", "caster sugar", "", "drobny cukier", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "", "pandan leaf", "tied in a knot, optional", "liść pandanu", "związany w supeł, można pominąć"]
+  ]},
+  {"en": "For the salted coconut cream", "pl": "Słona śmietanka kokosowa", "items": [
+   [120, "ml", "coconut cream", "", "śmietanka kokosowa", ""],
+   [1, "tsp", "caster sugar", "", "drobny cukier", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "", "ripe mangoes", "chilled", "dojrzałe mango", "schłodzone"],
+   [30, "g", "split mung beans", "hulled, yellow (moong dal)", "fasola mung", "żółta, łuskana, połówki (moong dal)"],
+   [1, "tbsp", "toasted sesame seeds", "", "prażony sezam", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 240,
+   "en": ["Soak the rice and beans", "Rinse the rice in several changes of water until the water is almost clear. Cover with plenty of cold water and soak for at least 4 hours, or overnight. Soak the mung beans in a separate bowl."],
+   "pl": ["Namocz ryż i fasolę", "Przepłucz ryż kilka razy, aż woda będzie prawie przejrzysta. Zalej dużą ilością zimnej wody i mocz co najmniej 4 godziny, a najlepiej całą noc. Fasolę mung namocz w osobnej misce."]},
+  {"timer": 25,
+   "en": ["Steam the rice", "Drain the rice and spread it in a steamer lined with muslin. Cover and steam over boiling water for 20–25 minutes, turning the rice over once halfway through. The grains should be translucent, tender and springy."],
+   "pl": ["Ugotuj ryż na parze", "Odcedź ryż i rozłóż na gazie w koszyku do gotowania na parze. Przykryj i gotuj nad wrzącą wodą 20–25 minut, a w połowie czasu przewróć ryż na drugą stronę. Ziarna powinny być szkliste, miękkie i sprężyste."]},
+  {"timer": 12,
+   "en": ["Toast the mung beans", "Drain the beans and pat them very dry. Toast in a dry frying pan over medium-low heat for 10–12 minutes, shaking the pan often, until golden and crunchy. Leave to cool."],
+   "pl": ["Upraż fasolę", "Odcedź fasolę i bardzo dokładnie osusz. Praż na suchej patelni na dość małym ogniu 10–12 minut, często nią potrząsając, aż będzie złota i chrupka. Ostudź."]},
+  {"timer": 20,
+   "en": ["Soak in the coconut milk", "Warm the coconut milk with the 50 g of sugar, 0.5 tsp of salt and the pandan leaf until the sugar dissolves; do not boil. Remove the leaf, pour over the hot rice in a bowl and stir. Cover and leave for 20 minutes, until all the milk is absorbed."],
+   "pl": ["Zalej ryż mleczkiem", "Podgrzej mleczko kokosowe z 50 g cukru, 0,5 łyżeczki soli i liściem pandanu, aż cukier się rozpuści, ale nie zagotowuj. Wyjmij liść. Przełóż gorący ryż do miski, zalej mleczkiem i wymieszaj. Przykryj i odstaw na 20 minut, aż ryż wszystko wchłonie."]},
+  {"timer": null,
+   "en": ["Make the salted cream", "Warm the coconut cream with the remaining sugar and salt over low heat, stirring, until smooth. Take it off before it boils. It should taste more salty than sweet."],
+   "pl": ["Przygotuj śmietankę", "Podgrzej śmietankę kokosową z resztą cukru i soli na małym ogniu, mieszając, aż będzie gładka. Zdejmij, zanim się zagotuje. Powinna być bardziej słona niż słodka."]},
+  {"timer": null,
+   "en": ["Slice and serve", "Peel the mangoes, cut the flesh off the stone and slice it. Put a mound of warm rice on each plate with half a mango next to it, spoon over the salted cream and sprinkle with the mung beans and sesame seeds."],
+   "pl": ["Pokrój mango i podaj", "Obierz mango, odetnij miąższ od pestki i pokrój w plastry. Na każdym talerzu ułóż kopczyk ciepłego ryżu i pół mango, polej słoną śmietanką i posyp fasolą mung oraz sezamem."]}
+ ]
+}

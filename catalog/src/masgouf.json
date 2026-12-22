@@ -1,0 +1,78 @@
+{
+ "slug": "masgouf",
+ "category": "Main",
+ "country": "Iraq",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 40, "rest": 20},
+ "serves": 4,
+ "kcal_est": 800,
+ "en": {
+  "title": "Masgouf",
+  "subtitle": "Butterflied carp with tamarind and turmeric, slowly roasted, with tomato and onion relish",
+  "cuisine": "Iraqi",
+  "tags": ["fish", "grill", "sharing", "for guests"],
+  "intro": "Along the Tigris in Baghdad, carp are split down the back, opened out like a book and propped on stakes beside a wood fire, where they roast for the better part of an hour. The heat comes from the side, so the fat drips away and the flesh turns smoky and firm. A home oven and a few minutes under the grill give the same brown, tangy crust, and a barbecue adds the smoke.",
+  "chef_tip": "Ask the fishmonger to scale and gut the carp and split it along the back, leaving the belly side joined. Two whole sea bream, opened the same way, also work and need about 10 minutes less in the oven.",
+  "make_ahead": "The tamarind marinade and the relish keep for 3 days in the fridge. Butterfly and salt the fish on the day and roast it just before you eat.",
+  "pairing": "Pickled turnips or cucumbers, a plate of raw herbs, and sweet black tea after the fish.",
+  "inspired_by": "Riverside fish restaurants of Baghdad"
+ },
+ "pl": {
+  "title": "Masgouf",
+  "subtitle": "Karp rozłożony na płasko, pieczony z tamaryndowcem i kurkumą, z sosem z pomidorów i cebuli",
+  "cuisine": "iracka",
+  "tags": ["ryby", "z grilla", "do dzielenia się", "dla gości"],
+  "intro": "Kto zna karpia tylko z wigilijnej patelni, może się zdziwić. W Bagdadzie, nad Tygrysem, rozcina się go od grzbietu, rozkłada jak książkę i stawia na palikach obok ogniska, gdzie piecze się blisko godzinę. Tłuszcz ścieka, a mięso robi się zwarte i pachnie dymem. W domu wystarczy piekarnik i parę minut pod grillem, a latem zwykły grill węglowy.",
+  "chef_tip": "W sklepie rybnym poproś o oskrobanie, wypatroszenie i rozcięcie karpia od grzbietu, tak żeby połówki trzymały się na brzuchu. Zamiast niego możesz wziąć dwie dorady; piecz je w piekarniku o jakieś 10 minut krócej.",
+  "make_ahead": "Marynata z tamaryndowca i sos wytrzymają w lodówce 3 dni. Rybę rozetnij i posól tego samego dnia, a piecz tuż przed podaniem.",
+  "pairing": "Marynowana rzepa albo ogórki kiszone, talerz świeżych ziół, a po rybie słodka czarna herbata.",
+  "inspired_by": "restauracje rybne nad Tygrysem w Bagdadzie"
+ },
+ "ingredients": [
+  {"en": "For the fish", "pl": "Ryba", "items": [
+   [1800, "g", "carp", "1 whole fish, scaled, gutted and split along the back", "karp", "1 cały, oskrobany, wypatroszony i rozcięty od grzbietu"],
+   [1, "tbsp", "coarse sea salt", "", "gruba sól morska", ""],
+   [60, "g", "tamarind block", "", "tamaryndowiec w bloku", ""],
+   [150, "ml", "boiling water", "", "wrzątek", ""],
+   [4, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [1.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the relish", "pl": "Sos", "items": [
+   [1, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "onion", "about 150 g, chopped", "cebula", "ok. 150 g, posiekana"],
+   [400, "g", "tomatoes", "chopped", "pomidory", "pokrojone w kostkę"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [20, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "", "flatbreads", "about 80 g each", "podpłomyki (płaskie chlebki)", "po ok. 80 g"],
+   [1, "", "lemon", "in wedges", "cytryna", "w ćwiartkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Open and salt the fish", "Open the carp like a book, press it flat, rinse off any blood and pat it very dry. Score the thickest parts of the flesh a few times, 1 cm deep. Rub the coarse salt all over and leave for 20 minutes."],
+   "pl": ["Rozłóż i posól rybę", "Rozłóż karpia jak książkę i dociśnij, żeby leżał płasko. Opłucz go z krwi i bardzo dokładnie osusz. Mięso w najgrubszych miejscach natnij parę razy na głębokość 1 cm. Natrzyj całość grubą solą i odstaw na 20 minut."]},
+  {"timer": 10,
+   "en": ["Make the marinade", "Break up the tamarind, pour over the boiling water and leave for 10 minutes. Mash it and press it through a sieve to get about 100 ml of thick purée. Put 2 tablespoons aside for the relish. Mix the rest with 4 tablespoons of olive oil, the lemon juice, turmeric and pepper."],
+   "pl": ["Przygotuj marynatę", "Tamaryndowiec rozerwij na kawałki, zalej wrzątkiem i zostaw na 10 minut. Rozgnieć i przetrzyj przez sitko, powinno wyjść około 100 ml gęstego przecieru. 2 łyżki odłóż do sosu, a resztę wymieszaj z 4 łyżkami oliwy, sokiem z cytryny, kurkumą i pieprzem."]},
+  {"timer": 30,
+   "en": ["Roast it slowly", "Heat the oven to 180°C fan. Pat the fish dry again and lay it skin side down on a large tray lined with baking paper. Brush the flesh with half the marinade and roast for 30 minutes, brushing with more marinade halfway through."],
+   "pl": ["Piecz powoli", "Rozgrzej piekarnik do 180°C z termoobiegiem. Jeszcze raz osusz rybę i połóż skórą do dołu na dużej blasze wyłożonej papierem. Posmaruj mięso połową marynaty i piecz 30 minut, a w połowie tego czasu posmaruj je ponownie."]},
+  {"timer": 15,
+   "en": ["Cook the relish", "While the fish roasts, soften the onion in 1 tablespoon of olive oil for 6 minutes. Add the tomatoes, reserved tamarind and ½ teaspoon of fine salt and cook for 8–9 minutes, until thick and glossy. Stir in the parsley off the heat."],
+   "pl": ["Ugotuj sos", "Kiedy ryba się piecze, podsmaż cebulę na 1 łyżce oliwy, około 6 minut. Dodaj pomidory, odłożony tamaryndowiec i ½ łyżeczki drobnej soli. Gotuj 8–9 minut, aż sos będzie gęsty i lśniący. Zdejmij z ognia i wmieszaj natkę."]},
+  {"timer": 10,
+   "en": ["Brown under the grill", "Slide the baking paper out from under the fish, as it would burn. Brush the fish with the last of the marinade and set the tray 15 cm below a hot grill for 6–10 minutes, until browned with charred edges. The flesh should flake easily and be at least 63°C at the thickest point."],
+   "pl": ["Przypiecz pod grillem", "Wysuń spod ryby papier, bo pod grillem by się zapalił. Posmaruj rybę resztą marynaty i wstaw blachę 15 cm pod rozgrzany grill na 6–10 minut, aż mocno się zrumieni, a brzegi miejscami sczernieją. Mięso powinno łatwo dzielić się na płatki i mieć w najgrubszym miejscu co najmniej 63°C."]},
+  {"timer": null,
+   "en": ["Or use the barbecue", "On a barbecue, clamp the fish in an oiled hinged grill basket and push the embers to one side. Cook next to them, not above them, with the lid on: flesh side towards the heat for 25 minutes, then skin side for about 15 minutes, brushing with marinade as you go."],
+   "pl": ["Albo upiecz na grillu", "Na grillu zamknij rybę w naoliwionej kratce i zgarnij żar na jedną stronę. Piecz obok żaru, a nie nad nim, pod pokrywą: 25 minut mięsem w stronę ognia, potem około 15 minut skórą. Po drodze smaruj marynatą."]},
+  {"timer": null,
+   "en": ["Serve on one platter", "Warm the flatbreads for a minute under the fish or on the grill. Slide the carp onto a large platter, spoon over some of the relish and serve the rest with the lemon wedges. Eat with your fingers and look out for the fine forked bones."],
+   "pl": ["Podaj na półmisku", "Chlebki podgrzej przez chwilę pod rybą albo na ruszcie. Przełóż karpia na duży półmisek, polej częścią sosu, a resztę podaj obok razem z cytryną. Najwygodniej jeść palcami, bo wtedy łatwo wyczuć drobne, rozwidlone ości."]}
+ ]
+}

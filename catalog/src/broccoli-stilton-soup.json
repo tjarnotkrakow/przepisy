@@ -1,0 +1,72 @@
+{
+ "slug": "broccoli-stilton-soup",
+ "category": "Soup",
+ "country": "United Kingdom",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 405,
+ "en": {
+  "title": "Broccoli and Stilton Soup",
+  "subtitle": "Smooth soup of roasted broccoli and blue cheese with toasted walnuts",
+  "cuisine": "British",
+  "tags": ["creamy soup", "cheese", "vegetables", "winter"],
+  "intro": "Broccoli and Stilton is one of Britain's favourite winter soups, and a good home for the last piece of the Christmas cheese. Here the broccoli is roasted first, which gives it a sweet, nutty edge that boiling never does. The Stilton melts into the hot soup and seasons it at the same time, so taste before you add salt.",
+  "chef_tip": "Any firm, strong blue cheese works in place of Stilton. If you are cooking for vegetarians, check the label: the cheese should be made with vegetarian rennet.",
+  "make_ahead": "The soup keeps in the fridge for 2 days. Reheat it gently without boiling and add the florets, walnuts and last of the cream just before serving.",
+  "pairing": "A dry cider, a pale ale or an off-dry Riesling.",
+  "inspired_by": "British home cooking"
+ },
+ "pl": {
+  "title": "Zupa krem z brokułów ze stiltonem",
+  "subtitle": "Gładka zupa z pieczonych brokułów i sera pleśniowego, z prażonymi orzechami włoskimi",
+  "cuisine": "brytyjska",
+  "tags": ["zupa krem", "ser", "warzywa", "zima"],
+  "intro": "W Wielkiej Brytanii to klasyk na zimę i dobry sposób na resztkę stiltona po świętach. Brokuł najpierw pieczemy, bo nabiera wtedy słodkiego, lekko orzechowego smaku, którego nie da samo gotowanie. Ser rozpuszcza się w gorącej zupie i od razu ją soli, więc spróbuj, zanim sięgniesz po solniczkę.",
+  "chef_tip": "Zamiast stiltona weź inny wyrazisty ser z niebieską pleśnią, na przykład lazur albo gorgonzolę piccante. Jeśli gotujesz dla wegetarian, sprawdź na etykiecie, czy ser jest na podpuszczce mikrobiologicznej.",
+  "make_ahead": "Zupa wytrzyma w lodówce 2 dni. Podgrzewaj ją powoli i nie gotuj, a różyczki, orzechy i resztę śmietanki dodaj dopiero w miskach.",
+  "pairing": "Wytrawny cydr, jasne ale albo półwytrawny riesling.",
+  "inspired_by": "brytyjska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [500, "g", "broccoli", "florets and peeled stalk, cut into pieces", "brokuł", "różyczki i obrany głąb, pokrojone na kawałki"],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "onion", "finely diced", "cebula", "drobno pokrojona"],
+   [2, "", "garlic cloves", "thinly sliced", "ząbki czosnku", "cienko pokrojone"],
+   [300, "g", "floury potatoes", "peeled and diced", "ziemniaki mączyste", "obrane, pokrojone w kostkę"],
+   [1000, "ml", "vegetable stock", "hot", "bulion warzywny", "gorący"],
+   [100, "g", "Stilton", "crumbled", "stilton", "pokruszony"],
+   [120, "ml", "single cream", "", "śmietanka 18%", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "freshly ground, to taste", "czarny pieprz", "świeżo mielony, do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [40, "g", "walnuts", "roughly chopped", "orzechy włoskie", "grubo posiekane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Roast the broccoli", "Heat the oven to 200°C fan. On a baking tray, toss the broccoli with 1 tbsp of the oil and a pinch of salt and spread it out in one layer. Roast for 18–20 minutes, until tender and browned at the edges. Set aside 4 small florets for serving."],
+   "pl": ["Upiecz brokuł", "Nagrzej piekarnik do 200°C z termoobiegiem. Brokuł wymieszaj na blasze z 1 łyżką oliwy i szczyptą soli i rozłóż w jednej warstwie. Piecz 18–20 minut, aż zmięknie, a brzegi się zrumienią. Odłóż 4 małe różyczki do dekoracji."]},
+  {"timer": 6,
+   "en": ["Soften the onion", "Meanwhile, heat the remaining 1 tbsp of oil in a large pan over medium heat and cook the onion for 5 minutes, until soft and translucent. Add the garlic and cook for 1 minute more."],
+   "pl": ["Zeszklij cebulę", "W tym czasie w dużym garnku rozgrzej na średnim ogniu pozostałą 1 łyżkę oliwy i smaż cebulę 5 minut, aż się zeszkli. Dodaj czosnek i smaż jeszcze 1 minutę."]},
+  {"timer": 15,
+   "en": ["Cook the potatoes", "Add the potatoes and hot stock, bring to the boil, then cover and simmer for 12–15 minutes, until the potatoes start to fall apart."],
+   "pl": ["Ugotuj ziemniaki", "Dorzuć ziemniaki, wlej gorący bulion i zagotuj. Gotuj pod przykryciem na małym ogniu 12–15 minut, aż ziemniaki zaczną się rozpadać."]},
+  {"timer": 4,
+   "en": ["Toast the walnuts", "Toast the walnuts in a dry frying pan over medium heat for 3–4 minutes, shaking the pan, until they smell nutty. Tip them onto a plate straight away, as they burn quickly."],
+   "pl": ["Upraż orzechy", "Orzechy praż na suchej patelni na średnim ogniu 3–4 minuty, potrząsając patelnią, aż zaczną pachnieć. Od razu zsyp je na talerz, bo szybko się przypalają."]},
+  {"timer": null,
+   "en": ["Blend until smooth", "Add the roasted broccoli to the pan and blend with a stick blender until completely smooth. If the soup is too thick, thin it with a little hot water."],
+   "pl": ["Zmiksuj zupę", "Przełóż upieczony brokuł do garnka i zmiksuj wszystko blenderem ręcznym na gładki krem. Jeśli zupa wyjdzie za gęsta, rozrzedź ją odrobiną gorącej wody."]},
+  {"timer": null,
+   "en": ["Melt in the Stilton", "Put the pan over low heat and stir in 100 ml of the cream and most of the Stilton, keeping back a little to serve. Stir until the cheese has melted, but do not let the soup boil or it may split. Season with pepper and, only if it needs it, salt."],
+   "pl": ["Rozpuść ser", "Postaw garnek na małym ogniu, wlej 100 ml śmietanki i dodaj stilton, zostawiając trochę do posypania. Mieszaj, aż ser się rozpuści, ale nie zagotuj zupy, bo może się zważyć. Dopraw pieprzem, a solą tylko w razie potrzeby."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle into warm bowls and finish with the reserved florets, the rest of the Stilton and cream, and the toasted walnuts."],
+   "pl": ["Podaj", "Rozlej zupę do podgrzanych misek. Na wierzchu ułóż odłożone różyczki, dodaj resztę sera i śmietanki, posyp orzechami."]}
+ ]
+}

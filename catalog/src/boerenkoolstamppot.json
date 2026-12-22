@@ -1,0 +1,76 @@
+{
+ "slug": "boerenkoolstamppot",
+ "category": "Main",
+ "country": "Netherlands",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 790,
+ "en": {
+  "title": "Boerenkoolstamppot met Rookworst",
+  "subtitle": "Dutch kale and potato mash with smoked sausage, onion gravy and gherkins",
+  "cuisine": "Dutch",
+  "tags": ["potatoes", "pork", "winter", "comfort food"],
+  "intro": "The Dutch say kale is at its best after the first frost, and that is when stamppot season starts. Potatoes, kale and a ring of smoked sausage cook in one pot, one above the other, and then everything but the sausage is mashed. Each plate gets a small well in the middle for the gravy, and eating towards it without breaking the wall is a childhood sport.",
+  "chef_tip": "Rookworst is a finely ground, lightly smoked sausage. In Poland the closest thing is a good scalded sausage such as śląska or podwawelska; keep it whole and do not let the water boil hard, or the skin will split.",
+  "make_ahead": "The mash keeps for 2 days in the fridge. Fry it in butter the next day in a wide pan until it has a brown crust; many people like that version better.",
+  "pairing": "A brown Dutch bock beer, or simply apple juice for the children.",
+  "inspired_by": "Dutch winter home cooking"
+ },
+ "pl": {
+  "title": "Boerenkoolstamppot met Rookworst",
+  "subtitle": "Holenderskie tłuczone ziemniaki z jarmużem, wędzoną kiełbasą i sosem cebulowym",
+  "cuisine": "holenderska",
+  "tags": ["ziemniaki", "wieprzowina", "zima", "comfort food"],
+  "intro": "Holendrzy powtarzają, że jarmuż jest najlepszy po pierwszym przymrozku, i właśnie wtedy zaczynają sezon na stamppot. W jednym garnku gotują się ziemniaki, na nich jarmuż, a na samej górze pętko wędzonej kiełbasy. Potem wszystko poza kiełbasą się tłucze. Na talerzu robi się w środku dołek na sos i je tak, żeby jak najdłużej nie przerwać tamy.",
+  "chef_tip": "Rookworst to drobno mielona, lekko podwędzana kiełbasa. U nas najbliżej jej do dobrej śląskiej albo podwawelskiej. Nie krój jej i nie gotuj na dużym ogniu, bo skórka pęknie, a sok ucieknie do wody.",
+  "make_ahead": "Ziemniaki z jarmużem postoją w lodówce 2 dni. Następnego dnia usmaż je na maśle na szerokiej patelni, aż od spodu zrobi się brązowa skórka. Wielu Holendrów woli właśnie tę wersję.",
+  "pairing": "Ciemny koźlak, a dla dzieci sok jabłkowy.",
+  "inspired_by": "holenderska zimowa kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the stamppot", "pl": "Stamppot", "items": [
+   [1200, "g", "floury potatoes", "peeled, in even pieces", "ziemniaki mączyste", "obrane, w równych kawałkach"],
+   [1, "", "onion", "about 120 g, chopped", "cebula", "ok. 120 g, posiekana"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1000, "ml", "cold water", "or enough to just cover the potatoes", "zimna woda", "tyle, żeby ledwo przykryła ziemniaki"],
+   [400, "g", "kale", "weighed without stalks, finely chopped", "jarmuż", "waga bez łodyg, drobno posiekany"],
+   [400, "g", "smoked sausage", "rookworst or another scalded smoked sausage", "kiełbasa wędzona", "rookworst albo parzona, np. śląska"],
+   [150, "ml", "whole milk", "hot", "mleko 3,2%", "gorące"],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [1, "tbsp", "wholegrain mustard", "", "musztarda z całymi ziarnami", ""],
+   [0.25, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"]
+  ]},
+  {"en": "For the gravy", "pl": "Sos", "items": [
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "about 120 g, thinly sliced", "cebula", "ok. 120 g, w cienkich piórkach"],
+   [1, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [300, "ml", "beef stock", "", "bulion wołowy", ""],
+   [1, "tsp", "white wine vinegar", "", "ocet z białego wina", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [8, "", "gherkins", "small, about 20 g each", "ogórków konserwowych", "małych, po ok. 20 g"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Start the potatoes", "Put the potatoes and the chopped onion in a pot of at least 5 litres. Pour in just enough cold water to cover them, add the salt, bring to the boil and cook for 10 minutes."],
+   "pl": ["Zacznij od ziemniaków", "Włóż ziemniaki i posiekaną cebulę do garnka o pojemności co najmniej 5 litrów. Wlej tyle zimnej wody, żeby je ledwo przykryła, posól, zagotuj i gotuj 10 minut."]},
+  {"timer": 15,
+   "en": ["Add the kale and sausage", "Pile the kale on top of the potatoes and lay the whole sausage on the kale. Cover with a lid and cook over a low heat for 15 minutes. The kale steams down, and the sausage heats through and flavours everything below it."],
+   "pl": ["Dołóż jarmuż i kiełbasę", "Na ziemniaki nałóż jarmuż, a na nim połóż całą kiełbasę. Przykryj i gotuj 15 minut na małym ogniu. Jarmuż zmięknie na parze, a kiełbasa się zagrzeje i odda smak temu, co pod nią."]},
+  {"timer": 17,
+   "en": ["Make the gravy", "Meanwhile brown the sliced onion in 30 g of butter over medium heat for about 10 minutes. Stir in the flour for 1 minute, pour in the stock and vinegar and simmer for 6 minutes, until lightly thickened."],
+   "pl": ["Zrób sos", "Tymczasem zrumień cebulę w piórkach na 30 g masła na średnim ogniu, około 10 minut. Wsyp mąkę i mieszaj 1 minutę. Wlej bulion i ocet i gotuj 6 minut, aż sos lekko zgęstnieje."]},
+  {"timer": null,
+   "en": ["Drain and mash", "Take out the sausage and keep it warm. Drain the vegetables, saving a cup of the water, and let them steam dry for a minute. Mash with the hot milk and 40 g of butter, leaving a few lumps; loosen with a little of the water if the mash is stiff."],
+   "pl": ["Odcedź i utłucz", "Wyjmij kiełbasę i trzymaj w cieple. Odcedź warzywa, zostawiając szklankę wody z gotowania, i daj im chwilę odparować. Utłucz z gorącym mlekiem i 40 g masła, nie do końca na gładko. Jeśli masa jest za sztywna, dolej trochę wody z gotowania."]},
+  {"timer": null,
+   "en": ["Season the mash", "Stir in the mustard and nutmeg and taste for salt. The kale should be spread evenly through the potatoes, with green in every spoonful."],
+   "pl": ["Dopraw", "Wmieszaj musztardę i gałkę muszkatołową, spróbuj i w razie potrzeby dosól. Jarmuż powinien być rozłożony równo, tak żeby każda łyżka była zielona."]},
+  {"timer": null,
+   "en": ["Serve with gravy", "Heap the mash on warm plates, press a hollow into the middle with a ladle and fill it with the gravy. Slice the sausage thickly, lay it alongside and add 2 gherkins to each plate."],
+   "pl": ["Podaj z sosem", "Nałóż porcje na podgrzane talerze, chochlą zrób pośrodku dołek i wlej do niego sos. Kiełbasę pokrój w grube plastry i ułóż obok. Do każdej porcji dodaj po 2 ogórki."]}
+ ]
+}

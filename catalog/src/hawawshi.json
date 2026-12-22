@@ -1,0 +1,75 @@
+{
+ "slug": "hawawshi",
+ "category": "Main",
+ "country": "Egypt",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 25, "rest": 0},
+ "serves": 4,
+ "kcal_est": 680,
+ "en": {
+  "title": "Hawawshi",
+  "subtitle": "Flatbreads stuffed with spiced minced beef and onion, baked until crisp",
+  "cuisine": "Egyptian",
+  "tags": ["street food", "beef", "oven", "flatbread"],
+  "intro": "The meat goes into the bread raw, and that is why hawawshi tastes so good: as it bakes, the fat and juices soak into the crumb while the outside turns as crisp as a cracker. Egyptian butchers and bakers sell it wrapped in paper to eat on the way home. Allspice and a little cinnamon make it smell quite unlike a burger.",
+  "chef_tip": "Buy mince with about 20% fat, as lean meat leaves the bread dry. Squeeze the grated onion really hard, though: onion juice, unlike fat, makes the bread soggy.",
+  "make_ahead": "Mix the filling up to a day ahead, but stuff the breads just before baking. Leftovers crisp up again in 8 minutes at 180°C fan.",
+  "pairing": "Cold ayran or a glass of cola with ice, the usual choice in Cairo.",
+  "inspired_by": "Cairo street food"
+ },
+ "pl": {
+  "title": "Hawawshi",
+  "subtitle": "Chlebki pita z mieloną wołowiną, cebulą i ostrą papryczką, zapieczone na chrupko",
+  "cuisine": "egipska",
+  "tags": ["street food", "wołowina", "z piekarnika", "placki"],
+  "intro": "Mięso wkłada się do chleba surowe i na tym polega cały pomysł. W piecu tłuszcz i sok wsiąkają w miękisz, a skórka robi się krucha jak krakers. W Egipcie hawawshi sprzedają rzeźnicy i piekarze, zawinięte w papier, do zjedzenia po drodze do domu. Ziele angielskie i odrobina cynamonu sprawiają, że wcale nie przypomina hamburgera.",
+  "chef_tip": "Kup mięso, które ma około 20% tłuszczu, bo z chudego wyjdzie suchy chleb. Startą cebulę odciśnij za to z całej siły: od jej soku pita rozmięka.",
+  "make_ahead": "Farsz możesz wymieszać dzień wcześniej, ale chlebki napełnij tuż przed pieczeniem. To, co zostanie, odzyska chrupkość po 8 minutach w 180°C z termoobiegiem.",
+  "pairing": "Zimny ajran albo, jak w Kairze, cola z lodem.",
+  "inspired_by": "uliczna kuchnia Kairu"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [1, "", "onion", "large, about 180 g", "cebula", "duża, ok. 180 g"],
+   [500, "g", "beef mince", "about 20% fat", "mielona wołowina", "ok. 20% tłuszczu"],
+   [1, "", "green pepper", "small, about 120 g, very finely chopped", "zielona papryka", "mała, ok. 120 g, bardzo drobno posiekana"],
+   [1, "", "red chilli", "finely chopped", "czerwona papryczka chili", "drobno posiekana"],
+   [2, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [25, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [1, "tsp", "ground allspice", "", "ziele angielskie mielone", ""],
+   [1, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [0.5, "tsp", "ground cinnamon", "", "cynamon mielony", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the bread", "pl": "Pieczywo", "items": [
+   [4, "", "pitta breads", "large, about 18 cm across and 90 g each; ideally Egyptian baladi", "chlebki pita", "duże, ok. 18 cm średnicy i 90 g każdy; najlepiej egipskie baladi"],
+   [3, "tbsp", "ghee", "melted, or clarified butter", "ghee", "roztopione, albo masło klarowane"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "", "fermented cucumbers", "about 60 g each, or Egyptian pickled vegetables (torshi)", "ogórki kiszone", "po ok. 60 g, albo egipskie marynowane warzywa (torszi)"],
+   [1, "", "lemon", "cut into wedges", "cytryna", "w cząstkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Squeeze the onion", "Heat the oven to 200°C fan and put a baking tray inside. Grate the onion coarsely, put it in a cloth and squeeze out as much juice as you can. You need only the dry pulp."],
+   "pl": ["Odciśnij cebulę", "Rozgrzej piekarnik do 200°C z termoobiegiem, razem z blachą w środku. Zetrzyj cebulę na grubych oczkach, zawiń w ściereczkę i mocno wyciśnij sok. Do farszu idzie tylko suchy miąższ."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Put the onion, beef, green pepper, chilli, garlic, parsley, allspice, coriander, cinnamon, black pepper and salt in a bowl. Mix with your hand for a minute, just until even. Divide into 4 portions of about 190 g."],
+   "pl": ["Wymieszaj farsz", "Do miski włóż cebulę, mięso, zieloną paprykę, chili, czosnek i natkę. Dodaj ziele angielskie, kolendrę, cynamon, pieprz i sól. Mieszaj ręką przez minutę, tylko do połączenia. Podziel na 4 porcje po około 190 g."]},
+  {"timer": null,
+   "en": ["Stuff the breads", "Cut each pitta open along a third of its edge and loosen the pocket with your fingers. Push in a portion of meat and press from the outside until it lies in an even layer just under 1 cm thick, right to the edges."],
+   "pl": ["Napełnij chlebki", "Natnij każdą pitę wzdłuż jednej trzeciej brzegu i palcami rozdziel kieszonkę. Włóż porcję mięsa i dociskaj chlebek z wierzchu, aż farsz rozejdzie się równą warstwą grubości niecałego 1 cm, po same brzegi."]},
+  {"timer": 12,
+   "en": ["Bake the first side", "Brush the breads on both sides with the ghee and lay them on the hot tray. Cover with baking paper and a second tray, which keeps them flat, and bake for 12 minutes."],
+   "pl": ["Upiecz pierwszą stronę", "Posmaruj chlebki z obu stron ghee i ułóż na gorącej blasze. Przykryj papierem do pieczenia i drugą blachą, żeby się nie wybrzuszyły, i piecz 12 minut."]},
+  {"timer": 12,
+   "en": ["Turn and crisp", "Take off the top tray and the paper, turn the breads over and bake for another 10–12 minutes, until dark gold and crisp. The meat should be cooked through (74°C) and the juice that runs out clear."],
+   "pl": ["Odwróć i dopiecz", "Zdejmij górną blachę i papier, odwróć chlebki i piecz jeszcze 10–12 minut, aż będą ciemnozłote i chrupiące. Mięso ma być dopieczone (74°C w środku), a wypływający sok przejrzysty."]},
+  {"timer": null,
+   "en": ["Cut and serve", "Leave for 2–3 minutes, then cut each hawawshi into quarters with a serrated knife. Eat it hot, with the cucumbers in slices and lemon to squeeze over the meat."],
+   "pl": ["Pokrój i podaj", "Odczekaj 2–3 minuty i nożem z ząbkami pokrój każdy chlebek na ćwiartki. Jedz na gorąco, z ogórkami w plasterkach i cytryną do skropienia mięsa."]}
+ ]
+}

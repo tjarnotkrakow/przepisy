@@ -1,0 +1,71 @@
+{
+ "slug": "poached-salmon-dill",
+ "category": "Main",
+ "country": "Sweden",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 15, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 670,
+ "en": {
+  "title": "Poached Salmon with Dill Potatoes",
+  "subtitle": "Salmon cooked gently in a wine and dill broth, with potatoes in dill cream",
+  "cuisine": "Swedish",
+  "tags": ["fish", "summer", "potatoes", "for guests"],
+  "intro": "A Swedish early summer dinner, made when the first new potatoes and big bunches of dill appear. The salmon cooks in a sharp broth that barely trembles, so it stays juicy. The potatoes are coated in cream with dill, lemon zest and a spoonful of horseradish.",
+  "chef_tip": "Once the fish is in, the broth must not boil: it should only steam and shiver slightly. Rapid boiling dries salmon out and breaks it up.",
+  "make_ahead": "The broth can be made a day ahead. The salmon is also good cold: let it cool in the broth, refrigerate and serve the next day with mayonnaise and cucumber.",
+  "pairing": "A dry riesling, or a pale lager.",
+  "inspired_by": "Swedish summer cooking"
+ },
+ "pl": {
+  "title": "Łosoś z wody z koperkowymi ziemniakami",
+  "subtitle": "Filety gotowane w wywarze z winem i koperkiem, do tego ziemniaki w śmietanie",
+  "cuisine": "szwedzka",
+  "tags": ["ryby", "lato", "ziemniaki", "dla gości"],
+  "intro": "Szwedzki obiad z początku lata, kiedy pojawiają się młode ziemniaki i wielkie pęczki koperku. Łosoś dochodzi powoli w kwaskowatym wywarze, który tylko lekko drży, dlatego zostaje soczysty. Ziemniaki miesza się ze śmietanką, koperkiem, skórką z cytryny i łyżką chrzanu.",
+  "chef_tip": "Gdy ryba jest już w garnku, wywar nie może się gotować – ma tylko parować i lekko drżeć. We wrzątku łosoś wyschnie i się rozpadnie.",
+  "make_ahead": "Wywar możesz ugotować dzień wcześniej. Łosoś jest dobry także na zimno: ostudź go w wywarze, wstaw do lodówki i następnego dnia podaj z majonezem i ogórkiem.",
+  "pairing": "Wytrawny riesling albo jasny lager.",
+  "inspired_by": "szwedzka kuchnia letnia"
+ },
+ "ingredients": [
+  {"en": "For the salmon", "pl": "Łosoś", "items": [
+   [4, "", "salmon fillets", "skinless and boneless, about 150 g each", "filety z łososia", "bez skóry i ości, po ok. 150 g"],
+   [800, "ml", "water", "", "woda", ""],
+   [200, "ml", "dry white wine", "", "wytrawne białe wino", ""],
+   [2, "tbsp", "white wine vinegar", "", "ocet z białego wina", ""],
+   [1, "", "onion", "sliced", "cebula", "pokrojona w plastry"],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [8, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""],
+   [1, "tbsp", "coarse salt", "", "gruba sól", ""]
+  ]},
+  {"en": "For the dill potatoes", "pl": "Ziemniaki z koperkiem", "items": [
+   [700, "g", "waxy potatoes", "ideally new, larger ones halved", "ziemniaki sałatkowe", "najlepiej młode, większe przekrojone na pół"],
+   [40, "g", "butter", "", "masło", ""],
+   [100, "ml", "double cream", "", "śmietanka 36%", ""],
+   [40, "g", "fresh dill", "fronds chopped, stalks kept", "koperek", "listki posiekane, łodygi odłożone"],
+   [1, "tbsp", "grated horseradish", "from a jar", "tarty chrzan", "ze słoika"],
+   [1, "", "lemon", "zest finely grated, the rest cut into wedges", "cytryna", "skórka drobno starta, reszta pokrojona w cząstki"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground white pepper", "to taste", "świeżo mielony biały pieprz", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Make the broth", "Put the water, wine, vinegar, onion, bay leaves, peppercorns, coarse salt and dill stalks in a wide, shallow pan. Bring to the boil and simmer over low heat for 10 minutes."],
+   "pl": ["Ugotuj wywar", "Do szerokiego, płaskiego garnka wlej wodę, wino i ocet, dodaj cebulę, liście laurowe, ziarna pieprzu, grubą sól i łodygi koperku. Zagotuj, a potem gotuj 10 minut na małym ogniu."]},
+  {"timer": 20,
+   "en": ["Boil the potatoes", "Meanwhile put the potatoes in a pan of cold salted water, bring to the boil and cook for 18–20 minutes, until just tender. Drain and let them steam dry in the pan for 1 minute."],
+   "pl": ["Ugotuj ziemniaki", "W tym czasie włóż ziemniaki do drugiego garnka, zalej zimną, osoloną wodą, zagotuj i gotuj 18–20 minut, aż będą miękkie, ale się nie rozpadną. Odcedź i przez 1 minutę odparuj w garnku."]},
+  {"timer": 10,
+   "en": ["Poach the salmon", "About 10 minutes before the potatoes are done, turn the heat under the broth right down. Slide in the salmon; it should be just covered. Cook for 8–10 minutes without boiling, until the flesh is opaque and flakes when pressed with a fork."],
+   "pl": ["Ugotuj łososia", "Mniej więcej 10 minut przed końcem gotowania ziemniaków zmniejsz ogień pod wywarem do minimum. Włóż łososia; płyn powinien go ledwie przykrywać. Trzymaj 8–10 minut, nie dopuszczając do wrzenia, aż mięso zmatowieje i da się rozdzielić widelcem na płatki."]},
+  {"timer": null,
+   "en": ["Dress the potatoes", "Add the butter and cream to the potatoes and warm over low heat for 1–2 minutes, until the sauce coats them. Stir in the chopped dill, horseradish and lemon zest and season with fine salt and white pepper."],
+   "pl": ["Wymieszaj ziemniaki", "Dodaj do ziemniaków masło i śmietankę i podgrzewaj 1–2 minuty na małym ogniu, aż sos je oblepi. Wmieszaj posiekany koperek, chrzan i skórkę z cytryny, dopraw drobną solą i białym pieprzem."]},
+  {"timer": null,
+   "en": ["Serve", "Lift the salmon out with a slotted spatula and let it drain. Divide the potatoes between warmed plates, place the fish next to them and serve with lemon wedges."],
+   "pl": ["Podaj", "Wyjmij łososia szeroką łopatką i odczekaj, aż ocieknie. Nałóż ziemniaki na podgrzane talerze, obok połóż rybę i podaj z cząstkami cytryny."]}
+ ]
+}

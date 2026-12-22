@@ -1,0 +1,83 @@
+{
+ "slug": "matzo-ball-soup",
+ "category": "Soup",
+ "country": "Israel",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 140, "rest": 30},
+ "serves": 6,
+ "kcal_est": 590,
+ "en": {
+  "title": "Matzo Ball Soup",
+  "subtitle": "Clear chicken broth with light matzo dumplings, carrot and dill",
+  "cuisine": "Israeli",
+  "tags": ["clear soup", "chicken", "comfort food"],
+  "intro": "Ashkenazi families eat this soup on Friday evenings and at Passover, when bread and ordinary dumplings are off the table. The balls, called kneidlach in Yiddish, are made of ground matzo, eggs and chicken fat, and good ones are light enough to float. Everything else depends on the broth, so give it time.",
+  "chef_tip": "If you cannot find matzo meal, grind plain matzo crackers in a food processor until they look like fine breadcrumbs. You need about 130 g.",
+  "make_ahead": "The broth can be made 2 days ahead; lift off the set fat, melt it and use it for the dumplings. Cook the matzo balls on the day.",
+  "pairing": "Black tea with lemon, or a dry Riesling.",
+  "inspired_by": "Ashkenazi Jewish home cooking"
+ },
+ "pl": {
+  "title": "Rosół z kulkami z macy",
+  "subtitle": "Żydowski rosół z kurczaka z lekkimi knedelkami z macy, marchewką i koperkiem",
+  "cuisine": "izraelska",
+  "tags": ["zupa czysta", "kurczak", "comfort food"],
+  "intro": "W domach Żydów aszkenazyjskich ten rosół podaje się w piątkowy wieczór i na Pesach, kiedy nie je się chleba ani zwykłych klusek. Kulki, w jidysz knejdlach, robi się z mielonej macy, jajek i tłuszczu z kurczaka. Udane są tak lekkie, że pływają. Cała reszta zależy od rosołu, dlatego gotuj go bez pośpiechu.",
+  "chef_tip": "Mąki macowej nie trzeba szukać w specjalnych sklepach: zmiel zwykłą macę w malakserze, aż będzie przypominała drobną bułkę tartą. Potrzebujesz jej około 130 g.",
+  "make_ahead": "Rosół możesz ugotować 2 dni wcześniej. Zbierz z niego zastygły tłuszcz, rozpuść i dodaj do masy na kulki. Same kulki ugotuj w dniu podania.",
+  "pairing": "Czarna herbata z cytryną albo wytrawny riesling.",
+  "inspired_by": "kuchnia domowa Żydów aszkenazyjskich"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Rosół", "items": [
+   [1, "", "whole chicken", "about 1500 g", "kurczak", "cały, około 1500 g"],
+   [3000, "ml", "cold water", "", "zimna woda", ""],
+   [2, "", "carrots", "peeled, in large chunks", "marchewki", "obrane, w dużych kawałkach"],
+   [2, "", "parsnips", "or parsley roots, peeled, in large chunks", "pasternaki", "albo korzenie pietruszki, obrane, w dużych kawałkach"],
+   [1, "", "onion", "unpeeled, halved", "cebula", "w łupinie, przekrojona na pół"],
+   [4, "", "black peppercorns", "", "ziarna czarnego pieprzu", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "For the matzo balls", "pl": "Kulki z macy", "items": [
+   [130, "g", "matzo meal", "fine", "mąka macowa", "drobno mielona"],
+   [4, "", "eggs", "", "jajka", ""],
+   [60, "ml", "rendered chicken fat", "or a neutral oil", "wytopiony tłuszcz z kurczaka", "albo smalec gęsi lub olej"],
+   [1, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tbsp", "fresh dill", "finely chopped", "świeży koperek", "drobno posiekany"]
+  ]},
+  {"en": "To finish", "pl": "Do podania", "items": [
+   [3, "", "carrots", "peeled, sliced", "marchewki", "obrane, pokrojone w plasterki"],
+   [4, "tbsp", "fresh dill", "chopped", "świeży koperek", "posiekany"],
+   [null, "", "ground white pepper", "to taste", "mielony biały pieprz", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Start the broth", "Put the chicken in a large pot and pour over 3000 ml of cold water. Bring slowly to a simmer, about 15 minutes, skimming off the foam as it rises."],
+   "pl": ["Nastaw rosół", "Włóż kurczaka do dużego garnka i zalej 3000 ml zimnej wody. Powoli doprowadź do wrzenia, co zajmie około 15 minut, i na bieżąco zbieraj szumowiny."]},
+  {"timer": 75,
+   "en": ["Simmer with the vegetables", "Add the 2 carrots in chunks, the parsnips, onion, peppercorns, bay leaves and 2 tsp of salt. Turn the heat right down and cook uncovered for 75 minutes, so that the surface barely moves."],
+   "pl": ["Gotuj z warzywami", "Dodaj 2 marchewki w kawałkach, pasternaki, cebulę, pieprz, liście laurowe i 2 łyżeczki soli. Zmniejsz ogień i gotuj bez przykrycia 75 minut, tak żeby rosół tylko pyrkał."]},
+  {"timer": null,
+   "en": ["Strain the broth", "Lift out the chicken and leave it to cool. Strain the broth through a fine sieve without pressing the vegetables, so it stays clear. You should have about 2200 ml. Set aside 4 tbsp to cool for the dumplings."],
+   "pl": ["Przecedź rosół", "Wyjmij kurczaka i odłóż do przestygnięcia. Rosół przecedź przez gęste sito, ale nie wyciskaj warzyw, bo wywar zmętnieje. Powinno wyjść około 2200 ml. Odlej 4 łyżki i ostudź, przydadzą się do kulek."]},
+  {"timer": 30,
+   "en": ["Mix the matzo dough", "Whisk the eggs with the chicken fat and the 4 tbsp of cooled broth. Stir in the matzo meal, baking powder, salt and 2 tbsp of dill. The mixture will be loose. Cover and chill for 30 minutes, until the matzo has soaked up the liquid."],
+   "pl": ["Wymieszaj masę", "Roztrzep jajka z tłuszczem i 4 łyżkami przestudzonego rosołu. Wsyp mąkę macową, proszek do pieczenia, sól i 2 łyżki koperku, wymieszaj. Masa będzie rzadka. Przykryj ją i wstaw do lodówki na 30 minut, żeby maca wchłonęła płyn."]},
+  {"timer": 35,
+   "en": ["Shape and cook the balls", "Bring the broth to a gentle simmer. With wet hands roll the mixture into 12 balls the size of a walnut, without squeezing them, and lower them into the pot. Cover and simmer for 35 minutes. Do not lift the lid too often: the balls puff up in the steam and roughly double in size."],
+   "pl": ["Uformuj i ugotuj kulki", "Zagotuj rosół i zmniejsz ogień. Mokrymi dłońmi, bez ugniatania, uformuj 12 kulek wielkości orzecha włoskiego i włóż je do garnka. Przykryj i gotuj na małym ogniu 35 minut. Nie zaglądaj zbyt często pod pokrywkę, bo kulki rosną w parze i mniej więcej podwajają objętość."]},
+  {"timer": 10,
+   "en": ["Cook the carrots", "Add the sliced carrots and cook for 10 minutes, until tender. Meanwhile pull the chicken meat off the bones in large shreds and discard the skin."],
+   "pl": ["Dodaj marchewkę", "Wrzuć marchewki w plasterkach i gotuj 10 minut, aż zmiękną. W tym czasie oddziel mięso kurczaka od kości i podziel na większe kawałki, a skórę wyrzuć."]},
+  {"timer": 2,
+   "en": ["Season", "Return the chicken to the pot and heat for 2 minutes. Season with salt and white pepper; the matzo balls soak up a lot of salt, so taste the broth again before serving."],
+   "pl": ["Dopraw", "Włóż mięso do rosołu i podgrzewaj 2 minuty. Dopraw solą i białym pieprzem. Kulki wchłaniają sporo soli, więc spróbuj rosołu jeszcze raz przed podaniem."]},
+  {"timer": null,
+   "en": ["Serve", "Put 2 matzo balls, some chicken and some carrot in each bowl, pour over the hot broth and scatter generously with the remaining dill."],
+   "pl": ["Podaj", "Do każdego talerza włóż po 2 kulki, trochę mięsa i marchewki. Zalej gorącym rosołem i obficie posyp resztą koperku."]}
+ ]
+}

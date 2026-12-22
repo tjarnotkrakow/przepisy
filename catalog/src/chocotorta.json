@@ -1,0 +1,68 @@
+{
+ "slug": "chocotorta",
+ "category": "Dessert",
+ "country": "Argentina",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 35, "cook": 0, "rest": 480},
+ "serves": 16,
+ "kcal_est": 390,
+ "en": {
+  "title": "Chocotorta",
+  "subtitle": "No-bake cake of coffee-dipped chocolate biscuits, dulce de leche and cream cheese",
+  "cuisine": "Argentine",
+  "tags": ["no-bake", "cake", "chocolate", "party"],
+  "intro": "Few Argentine birthdays go by without one. Chocolate biscuits are dipped in coffee and stacked with a cream made of dulce de leche and cream cheese, then the fridge does the rest: overnight the biscuits soften into something close to sponge. The cheese adds a little salt and acidity, so the cake is less sweet than its ingredients suggest.",
+  "chef_tip": "Dip each biscuit for one second a side and no longer, or the layers will collapse when you cut them. In Argentina the biscuits are always Chocolinas, thin and not very sweet; plain cocoa petit beurre are the closest match, but avoid anything with a cream filling.",
+  "make_ahead": "It is better on the second day and keeps for 4 days in the fridge, covered. Dust with cocoa just before serving, as the powder turns damp overnight.",
+  "pairing": "Black coffee or mate without sugar.",
+  "inspired_by": "Argentine birthday tables"
+ },
+ "pl": {
+  "title": "Chocotorta",
+  "subtitle": "Ciasto bez pieczenia z kakaowych herbatników, masy krówkowej i serka śmietankowego",
+  "cuisine": "argentyńska",
+  "tags": ["bez pieczenia", "ciasto", "czekolada", "na imprezę"],
+  "intro": "Bez chocotorty nie ma w Argentynie urodzin. Kakaowe herbatniki macza się w kawie i przekłada kremem z dulce de leche i serka śmietankowego, a resztę robi lodówka: przez noc miękną prawie jak biszkopt. Dzięki lekko słonemu serkowi ciasto jest mniej słodkie, niż można by się spodziewać po masie krówkowej.",
+  "chef_tip": "Każdy herbatnik zanurz tylko na sekundę z każdej strony, bo rozmoczone warstwy rozjadą się przy krojeniu. W Argentynie używa się cienkich, mało słodkich ciastek Chocolinas; u nas najbliżej im do zwykłych herbatników kakaowych, bez kremu w środku.",
+  "make_ahead": "Drugiego dnia jest lepsze niż pierwszego, a pod przykryciem postoi w lodówce 4 dni. Kakao przesiej dopiero przed podaniem, bo przez noc zwilgotnieje.",
+  "pairing": "Czarna kawa albo yerba mate bez cukru.",
+  "inspired_by": "argentyńskie przyjęcia urodzinowe"
+ },
+ "ingredients": [
+  {"en": "For the layers", "pl": "Warstwy", "items": [
+   [400, "g", "plain chocolate biscuits", "thin and rectangular, without filling; about 56 pieces", "herbatniki kakaowe", "cienkie, prostokątne, bez kremu; ok. 56 sztuk"],
+   [2, "tbsp", "instant coffee", "", "kawa rozpuszczalna", ""],
+   [250, "ml", "boiling water", "", "wrzątek", ""]
+  ]},
+  {"en": "For the cream", "pl": "Krem", "items": [
+   [300, "ml", "whipping cream", "well chilled", "śmietanka 30%", "dobrze schłodzona"],
+   [500, "g", "cream cheese", "full-fat, at room temperature", "serek śmietankowy", "pełnotłusty, w temperaturze pokojowej"],
+   [500, "g", "dulce de leche", "thick, at room temperature", "masa krówkowa (dulce de leche)", "gęsta, w temperaturze pokojowej"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the top", "pl": "Na wierzch", "items": [
+   [1, "tbsp", "unsweetened cocoa powder", "", "kakao", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Make the coffee", "Stir the instant coffee into the boiling water in a shallow bowl and leave for about 20 minutes, until lukewarm. Line a 20 cm square tin, at least 6 cm deep, with baking paper, letting it hang over the sides so that you can lift the cake out later."],
+   "pl": ["Zaparz kawę", "W płaskiej misce zalej kawę wrzątkiem, zamieszaj i odstaw na około 20 minut, żeby przestygła. Kwadratową formę o boku 20 cm i wysokości co najmniej 6 cm wyłóż papierem do pieczenia. Niech wystaje poza brzegi, wtedy łatwo wyjmiesz całe ciasto."]},
+  {"timer": null,
+   "en": ["Whip the cream", "Whip the cold cream to soft peaks and put it in the fridge. Stop as soon as the whisk leaves a clear trail, because the cream will be worked again when you fold it in."],
+   "pl": ["Ubij śmietankę", "Zimną śmietankę ubij, ale nie całkiem na sztywno: wystarczy, że mieszadła zostawiają wyraźny ślad. Będziesz ją jeszcze mieszać z resztą kremu. Na razie wstaw ją do lodówki."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Beat the cream cheese with the salt for a few seconds, just until smooth, then add the dulce de leche in three or four spoonfuls and mix on low speed. Fold in the whipped cream with a spatula. The cream should be pale brown and hold its shape on a spoon."],
+   "pl": ["Wymieszaj krem", "Serek zmiksuj krótko z solą, tylko do gładkości. Na małych obrotach dodaj masę krówkową w trzech, czterech porcjach. Szpatułką wmieszaj śmietankę. Krem ma być jasnobrązowy i na tyle gęsty, żeby nie spływał z łyżki."]},
+  {"timer": null,
+   "en": ["Build the layers", "Dip the biscuits in the coffee one at a time, 1 second per side, and lay them edge to edge in the tin, breaking some to fill the gaps. Spread a quarter of the cream over them. Repeat until you have 4 layers of biscuits and 4 of cream, and smooth the top."],
+   "pl": ["Ułóż warstwy", "Maczaj herbatniki w kawie pojedynczo, po 1 sekundzie z każdej strony, i układaj w formie jeden przy drugim. Luki wypełnij połamanymi. Rozsmaruj na nich ćwierć kremu. Powtarzaj, aż wyjdą 4 warstwy herbatników i 4 warstwy kremu, a wierzch wygładź."]},
+  {"timer": 480,
+   "en": ["Chill", "Cover the tin without letting anything touch the cream and refrigerate for at least 8 hours, ideally overnight. A knife should go through the biscuits without any resistance."],
+   "pl": ["Schłodź ciasto", "Przykryj formę tak, żeby nic nie dotykało kremu, i wstaw do lodówki na co najmniej 8 godzin, a najlepiej na całą noc. Ciasto jest gotowe, kiedy nóż wchodzi w herbatniki bez oporu."]},
+  {"timer": null,
+   "en": ["Cut into squares", "Lift the cake out by the paper and sift the cocoa over it. Cut into 16 squares with a long knife, wiping the blade with a hot, damp cloth after every cut. Serve cold."],
+   "pl": ["Pokrój na kwadraty", "Wyjmij ciasto, trzymając za papier, i oprósz je kakao przez sitko. Długim nożem pokrój na 16 kwadratów, po każdym cięciu wycierając ostrze ściereczką zmoczoną w gorącej wodzie. Podawaj zimne."]}
+ ]
+}

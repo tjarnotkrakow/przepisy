@@ -1,0 +1,75 @@
+{
+ "slug": "oven-hangi",
+ "category": "Main",
+ "country": "New Zealand",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 165, "rest": 15},
+ "serves": 6,
+ "kcal_est": 850,
+ "en": {
+  "title": "Oven Hāngī",
+  "subtitle": "Chicken, pork, kūmara, potatoes and pumpkin steamed under cabbage leaves with bread stuffing",
+  "cuisine": "New Zealand",
+  "tags": ["family dinner", "steamed", "slow-cooked", "high protein"],
+  "intro": "A Māori hāngī is cooked in the ground: baskets of meat and root vegetables go over hot stones, are covered with wet cloths and earth, and steam for hours. It feeds a whole gathering. This version uses a tightly sealed pot in the oven, which gives the same soft meat and sweet vegetables and the juices to pour over them, though not the earthy smoke of the real thing.",
+  "chef_tip": "The seal matters most. If steam escapes, the bottom burns before the pork is tender, so press the foil hard around the rim. Half a teaspoon of smoked salt in place of some of the sea salt gives a hint of the fire pit.",
+  "make_ahead": "Salt the meat and make the stuffing the day before and keep both in the fridge. Leftovers keep for 2 days and are good fried in a pan.",
+  "pairing": "Bread and butter, and cold lager or sparkling apple juice.",
+  "inspired_by": "the Māori earth oven"
+ },
+ "pl": {
+  "title": "Hāngī z piekarnika",
+  "subtitle": "Kurczak, wieprzowina, bataty, ziemniaki i dynia na parze, pod liśćmi kapusty, z farszem chlebowym",
+  "cuisine": "nowozelandzka",
+  "tags": ["rodzinny obiad", "na parze", "długo gotowane", "dużo białka"],
+  "intro": "Maorysi gotują hāngī w ziemi. Kosze z mięsem i warzywami stawia się na rozgrzanych kamieniach, przykrywa mokrym płótnem i zasypuje, a po kilku godzinach jest obiad dla całej rodziny i gości. W domu dół w ziemi zastąpi szczelnie zamknięty garnek w piekarniku. Dymu nie będzie, ale mięso wyjdzie tak samo miękkie, a warzywa słodkie i soczyste.",
+  "chef_tip": "Najważniejsza jest szczelność. Jeśli para ucieknie, dno się przypali, zanim wieprzowina zmięknie, dlatego dobrze dociśnij folię do brzegów. Zapach ogniska możesz przywołać wędzoną solą: zastąp nią pół łyżeczki zwykłej.",
+  "make_ahead": "Dzień wcześniej natrzyj mięso solą i przygotuj farsz chlebowy, jedno i drugie trzymaj w lodówce. Resztki wytrzymają 2 dni i są świetne odsmażone na patelni.",
+  "pairing": "Chleb z masłem, zimne jasne piwo albo gazowany sok jabłkowy.",
+  "inspired_by": "maoryski piec ziemny"
+ },
+ "ingredients": [
+  {"en": "Meat and vegetables", "pl": "Mięso i warzywa", "items": [
+   [600, "g", "pork shoulder", "cut into 6 pieces", "łopatka wieprzowa", "pokrojona na 6 kawałków"],
+   [900, "g", "bone-in chicken thighs", "6 pieces", "udka kurczaka z kością i skórą", "6 sztuk, bez podudzi"],
+   [1, "tbsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [500, "g", "white cabbage", "large outer leaves, thick ribs shaved down", "biała kapusta", "duże zewnętrzne liście ze ściętym nerwem"],
+   [600, "g", "sweet potatoes", "kūmara; peeled, in 6 large pieces", "bataty", "czyli kūmara; obrane, w 6 dużych kawałkach"],
+   [600, "g", "potatoes", "peeled, 6 medium ones, left whole", "ziemniaki", "6 średnich, obranych, w całości"],
+   [500, "g", "pumpkin", "in 6 thick wedges, skin on", "dynia", "w 6 grubych kawałkach, ze skórą"],
+   [300, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "Stuffing", "pl": "Farsz chlebowy", "items": [
+   [60, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [10, "", "sage leaves", "finely chopped, or 1 tsp dried", "liści szałwii", "drobno posiekanych, albo 1 łyżeczka suszonej"],
+   [250, "g", "white bread", "a day old, torn into small pieces", "chleb pszenny", "wczorajszy, porwany na małe kawałki"],
+   [1, "", "egg", "beaten", "jajko", "roztrzepane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Season the meat", "Rub the pork and chicken with 2 teaspoons of the salt and half of the pepper. Leave at room temperature while you prepare the rest. Take a heavy casserole or a deep roasting tin that holds about 7 litres."],
+   "pl": ["Dopraw mięso", "Natrzyj wieprzowinę i kurczaka 2 łyżeczkami soli i połową pieprzu. Zostaw na blacie, a tymczasem przygotuj resztę. Wyjmij ciężki garnek żaroodporny albo głęboką brytfannę o pojemności około 7 litrów."]},
+  {"timer": 8,
+   "en": ["Make the stuffing", "Melt the butter in a pan and soften the onion over a medium heat for 8 minutes, without browning. Stir in the sage, then mix with the bread, egg, ½ teaspoon of salt and the rest of the pepper. The stuffing should hold together when squeezed; if it is dry, add a spoonful of water."],
+   "pl": ["Przygotuj farsz", "Na maśle zeszklij cebulę na średnim ogniu, przez 8 minut, ale jej nie rumień. Dodaj szałwię, a potem wymieszaj z chlebem, jajkiem, ½ łyżeczki soli i resztą pieprzu. Ściśnięty w dłoni farsz powinien trzymać kształt. Jeśli jest suchy, dolej łyżkę wody."]},
+  {"timer": 2,
+   "en": ["Wrap the stuffing", "Heat the oven to 160°C fan. Dip the cabbage leaves in boiling water for 2 minutes, until they bend. Shape the stuffing into a thick roll, wrap it in 2 or 3 leaves and then in baking paper, and twist the ends shut."],
+   "pl": ["Zawiń farsz w kapustę", "Nagrzej piekarnik do 160°C z termoobiegiem. Zanurz liście kapusty na 2 minuty we wrzątku, żeby zrobiły się giętkie. Z farszu uformuj gruby wałek, owiń go 2 lub 3 liśćmi, a potem papierem do pieczenia i skręć końce jak w cukierku."]},
+  {"timer": null,
+   "en": ["Layer the pot", "Cover the bottom of the pot with a third of the remaining cabbage and pour in the water. Lay in the pork, then the chicken, skin side up. Arrange the potatoes, sweet potatoes and pumpkin on top, sprinkle with the last ½ teaspoon of salt and tuck the stuffing parcel in the middle."],
+   "pl": ["Ułóż warstwy", "Wyłóż dno garnka jedną trzecią pozostałej kapusty i wlej wodę. Na liściach połóż wieprzowinę, na niej kurczaka skórą do góry. Na wierzch daj ziemniaki, bataty i dynię, posyp ostatnią ½ łyżeczki soli i wsuń między nie zawinięty farsz."]},
+  {"timer": null,
+   "en": ["Seal the pot", "Cover everything with the rest of the cabbage leaves, then a sheet of wet baking paper. Stretch two layers of foil tightly over the rim and put on the lid, if there is one."],
+   "pl": ["Zamknij garnek", "Przykryj wszystko resztą liści, a na nich połóż zmoczony arkusz papieru do pieczenia. Naciągnij na brzegi dwie warstwy folii aluminiowej, dociśnij i nałóż pokrywkę, jeśli ją masz."]},
+  {"timer": 150,
+   "en": ["Steam in the oven", "Cook for 2½ hours without opening the pot. Then check: the pork should pull apart with a fork, the chicken should be at least 74°C at the bone, and a knife should slide into the potatoes. If not, seal again and give it another 20 minutes."],
+   "pl": ["Wstaw do piekarnika", "Piecz 2½ godziny i nie zaglądaj do środka. Potem sprawdź: wieprzowina ma się rozpadać pod widelcem, kurczak mieć przy kości co najmniej 74°C, a nóż gładko wchodzić w ziemniaki. Jeśli czegoś brakuje, zamknij garnek i piecz jeszcze 20 minut."]},
+  {"timer": 15,
+   "en": ["Rest and serve", "Leave the sealed pot to stand for 15 minutes; open it away from your face, because the steam is very hot. Slice the stuffing. Give everyone a piece of pork, chicken, potato, sweet potato and pumpkin with some of the soft cabbage, and spoon over the juices from the pot."],
+   "pl": ["Podaj", "Odstaw zamknięty garnek na 15 minut. Otwieraj ostrożnie, bo buchnie gorąca para. Farsz pokrój w plastry. Na każdy talerz połóż po kawałku wieprzowiny, kurczaka, ziemniaka, batata i dyni, dodaj trochę miękkiej kapusty i polej sosem z dna."]}
+ ]
+}

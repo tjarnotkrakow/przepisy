@@ -1,0 +1,79 @@
+{
+ "slug": "kimchi-jjigae",
+ "category": "Soup",
+ "country": "South Korea",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 15, "cook": 55, "rest": 0},
+ "serves": 4,
+ "kcal_est": 470,
+ "en": {
+  "title": "Kimchi Jjigae",
+  "subtitle": "Pork belly and sour kimchi stew with tofu",
+  "cuisine": "Korean",
+  "tags": ["pork", "spicy", "fermented", "one pot"],
+  "intro": "Kimchi jjigae is where Korean kimchi goes when it is too sour to eat on its own. Frying it in pork fat rounds off the acidity, and half an hour of simmering turns it into a hot, salty, sharp stew. It goes on the table still bubbling, always with plain rice.",
+  "chef_tip": "The kimchi has to be really sour. If yours is fresh and still crisp, leave the closed jar in the fridge for another 2–3 weeks, or stir a teaspoon of rice vinegar into the finished stew.",
+  "make_ahead": "The stew is even better the next day. It keeps in the fridge for up to 3 days; add the tofu when reheating.",
+  "pairing": "Makgeolli or a cold lager. Barley tea also works well with the chilli.",
+  "inspired_by": "Korean home cooking"
+ },
+ "pl": {
+  "title": "Kimchi jjigae",
+  "subtitle": "Ostra, kwaśna zupa z kimchi, boczkiem i tofu",
+  "cuisine": "koreańska",
+  "tags": ["wieprzowina", "ostre", "z kiszonką", "z jednego garnka"],
+  "intro": "Tak kończy w Korei kimchi, które zrobiło się za kwaśne, żeby jeść je samo. Podsmażone na tłuszczu z boczku łagodnieje, a po niecałej półgodzinie gotowania powstaje gęsta zupa: ostra, słona i kwaśna naraz. Na stół trafia prosto z ognia, jeszcze bulgocząc, zawsze z miską ryżu.",
+  "chef_tip": "Kimchi musi być naprawdę kwaśne. Jeśli twoje jest świeże i chrupiące, trzymaj zamknięty słoik w lodówce jeszcze 2–3 tygodnie albo dodaj do gotowej zupy łyżeczkę octu ryżowego. Kupuj niepasteryzowane, z lodówki, bo tylko takie dalej kiśnie.",
+  "make_ahead": "Następnego dnia jest jeszcze lepsza. W lodówce wytrzyma do 3 dni; tofu dodaj dopiero przy odgrzewaniu.",
+  "pairing": "Makgeolli albo zimny lager. Do ostrego dobrze pasuje też herbata jęczmienna.",
+  "inspired_by": "koreańska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the stock", "pl": "Bulion", "items": [
+   [700, "ml", "water", "cold", "woda", "zimna"],
+   [10, "g", "dried kombu", "a piece about 10 cm long", "suszone kombu", "kawałek długości około 10 cm"],
+   [15, "g", "dried anchovies", "for stock, from an Asian grocer, heads and guts removed", "suszone anchois", "do bulionu, ze sklepu azjatyckiego, bez głów i wnętrzności"]
+  ]},
+  {"en": "For the stew", "pl": "Zupa", "items": [
+   [400, "g", "aged kimchi", "well fermented and sour, plus 150 ml of its juice", "dojrzałe kimchi", "dobrze ukiszone, kwaśne, plus 150 ml soku ze słoika"],
+   [250, "g", "pork belly", "cut into slices 5 mm thick", "surowy boczek", "pokrojony w plasterki grubości 5 mm"],
+   [1, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "", "onion", "sliced", "cebula", "pokrojona w piórka"],
+   [4, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [2, "tbsp", "gochugaru", "Korean chilli flakes", "gochugaru", "koreańskie płatki chili"],
+   [1, "tbsp", "gochujang", "Korean chilli paste", "gochujang", "koreańska pasta chili"],
+   [1, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [1, "tsp", "caster sugar", "", "drobny cukier", ""],
+   [300, "g", "block tofu", "medium-firm, cut into thick slices", "tofu w kostce", "średnio twarde, pokrojone w grube plastry"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "", "spring onions", "sliced on the diagonal", "dymki", "pokrojone ukośnie"],
+   [null, "", "cooked short-grain rice", "", "ugotowany ryż krótkoziarnisty", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Make the stock", "Put the water, kombu and dried anchovies in a small pan and heat slowly. Take out the kombu just before it boils, then simmer the anchovies gently until 10 minutes have passed in all. Strain; you should have about 600 ml of stock."],
+   "pl": ["Ugotuj bulion", "Włóż do garnka kombu i suszone anchois, zalej wodą i powoli podgrzewaj. Tuż przed zagotowaniem wyjmij kombu, a rybki gotuj dalej na małym ogniu – w sumie 10 minut. Przecedź; powinno zostać około 600 ml bulionu."]},
+  {"timer": null,
+   "en": ["Cut the kimchi", "Squeeze the kimchi lightly over a bowl and top up the juice from the jar to make 150 ml. Cut the kimchi into 3 cm pieces; scissors make this easy and keep the board clean."],
+   "pl": ["Pokrój kimchi", "Lekko odciśnij kimchi nad miską i dolej do niej soku ze słoika, tak żeby w sumie było go 150 ml. Kimchi potnij na kawałki około 3 cm – najwygodniej nożyczkami, wtedy nie zabarwi deski."]},
+  {"timer": 8,
+   "en": ["Brown the pork", "Heat the oil in a heavy pan over medium-high heat. Lay in the pork belly in a single layer and fry for 3–4 minutes on each side, until the fat runs and the edges turn golden."],
+   "pl": ["Obsmaż boczek", "Rozgrzej olej w garnku z grubym dnem na dość dużym ogniu. Ułóż plasterki boczku w jednej warstwie i smaż 3–4 minuty z każdej strony, aż wytopi się tłuszcz, a brzegi się zezłocą."]},
+  {"timer": 5,
+   "en": ["Fry the kimchi", "Add the onion and garlic and fry for 2 minutes, until the onion softens. Add the kimchi, gochugaru, gochujang, soy sauce and sugar and fry for another 3 minutes, stirring so that the chilli does not burn."],
+   "pl": ["Podsmaż kimchi", "Dodaj cebulę i czosnek i smaż 2 minuty, aż cebula zmięknie. Dorzuć kimchi, gochugaru, gochujang, sos sojowy i cukier. Smaż jeszcze 3 minuty, cały czas mieszając, żeby chili się nie przypaliło."]},
+  {"timer": 25,
+   "en": ["Simmer", "Pour in the stock and the kimchi juice and bring to the boil. Half-cover and cook over medium heat for 25 minutes, until the pork and kimchi are tender."],
+   "pl": ["Gotuj do miękkości", "Wlej bulion i sok z kimchi i zagotuj. Przykryj, zostawiając szparę, i gotuj na średnim ogniu 25 minut, aż boczek i kimchi będą miękkie."]},
+  {"timer": 4,
+   "en": ["Add the tofu", "Slide in the tofu, spoon some of the broth over it and cook for 4 minutes without stirring. Taste, and only now add salt if it needs any."],
+   "pl": ["Dodaj tofu", "Włóż tofu, polej je wywarem z garnka i gotuj 4 minuty bez mieszania. Spróbuj i dopiero teraz dosól, jeśli trzeba."]},
+  {"timer": null,
+   "en": ["Serve", "Scatter with the spring onions and bring the pan to the table while it is still bubbling, with a bowl of rice for each person."],
+   "pl": ["Podaj", "Posyp dymką i postaw garnek na stole, dopóki zupa bulgocze. Każdemu podaj miseczkę ryżu."]}
+ ]
+}

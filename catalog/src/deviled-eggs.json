@@ -1,0 +1,69 @@
+{
+ "slug": "deviled-eggs",
+ "category": "Starter",
+ "country": "United States",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 15, "rest": 40},
+ "serves": 6,
+ "kcal_est": 120,
+ "en": {
+  "title": "Deviled Eggs",
+  "subtitle": "Hard-boiled eggs filled with yolk, mayonnaise and mustard, dusted with paprika",
+  "cuisine": "American",
+  "tags": ["party", "picnic", "make ahead", "eggs"],
+  "intro": "\"Deviled\" once simply meant hot with mustard or pepper, and mustard is still what makes this filling. No American picnic, potluck or Easter table goes without a plate of them. Sieved yolks give a smooth cream, and a pinch of paprika on top is the classic finish.",
+  "chef_tip": "Mayonnaises differ in sharpness. If yours already tastes of vinegar and mustard, leave out the vinegar, taste the filling and only then decide whether to add any.",
+  "make_ahead": "Boiled eggs keep unpeeled in the fridge for 3 days. Filled ones are best on the same day; keep them covered and add the paprika and chives at the last minute.",
+  "pairing": "Dry sparkling wine or homemade lemonade.",
+  "inspired_by": "American picnics and potluck suppers"
+ },
+ "pl": {
+  "title": "Jajka faszerowane po amerykańsku",
+  "subtitle": "Z kremem z żółtek, majonezu i musztardy, posypane wędzoną papryką",
+  "cuisine": "amerykańska",
+  "tags": ["na imprezę", "na piknik", "do zrobienia wcześniej", "jajka"],
+  "intro": "Po angielsku „deviled”, czyli diabelskie, bo tak nazywano kiedyś dania ostre od musztardy i pieprzu. Bez półmiska takich jajek nie obejdzie się w Ameryce piknik ani wielkanocny stół. Od naszych jajek w majonezie różnią się tym, że cały smak siedzi w gładkim kremie z żółtek.",
+  "chef_tip": "Majonez majonezowi nierówny. Jeśli używasz ostrego, na przykład kieleckiego, nie dodawaj od razu octu: najpierw spróbuj kremu i dopiero wtedy zdecyduj.",
+  "make_ahead": "Ugotowane jajka w skorupkach postoją w lodówce 3 dni. Nafaszerowane najlepiej zjeść tego samego dnia. Trzymaj je pod przykryciem, a paprykę i szczypiorek dodaj w ostatniej chwili.",
+  "pairing": "Wytrawne wino musujące albo domowa lemoniada.",
+  "inspired_by": "amerykańskie pikniki i przyjęcia składkowe"
+ },
+ "ingredients": [
+  {"en": "For the eggs", "pl": "Jajka", "items": [
+   [6, "", "large eggs", "", "dużych jajek", ""]
+  ]},
+  {"en": "For the filling", "pl": "Krem", "items": [
+   [3, "tbsp", "full-fat mayonnaise", "", "majonez", ""],
+   [1, "tsp", "Dijon mustard", "", "musztarda dijon", ""],
+   [1, "tsp", "white wine vinegar", "", "ocet z białego wina", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "pinch", "caster sugar", "", "drobny cukier", ""],
+   [null, "", "ground black pepper", "to taste", "mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [null, "", "smoked sweet paprika", "for dusting", "słodka papryka wędzona", "do posypania"],
+   [null, "", "chives", "finely chopped", "szczypiorek", "drobno posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Boil the eggs", "Lay the eggs in a single layer in a saucepan and cover with cold water by 2 cm. Bring to the boil, then lower the heat and simmer for 10 minutes. The yolks should be set but still bright yellow, without a grey ring."],
+   "pl": ["Ugotuj jajka", "Ułóż jajka w garnku w jednej warstwie i zalej zimną wodą, tak żeby sięgała 2 cm ponad nie. Zagotuj, zmniejsz ogień i gotuj 10 minut. Żółtka mają być ścięte, ale wciąż mocno żółte, bez szarej obwódki."]},
+  {"timer": 10,
+   "en": ["Chill and peel", "Move the eggs straight into a bowl of iced water and leave them for 10 minutes. Tap them all over, peel from the broad end under a thin stream of water and pat dry."],
+   "pl": ["Ostudź i obierz", "Od razu przełóż jajka do miski z wodą i lodem na 10 minut. Obtłucz skorupki i obieraj od szerszego końca pod cienkim strumieniem wody. Osusz."]},
+  {"timer": null,
+   "en": ["Halve the eggs", "Cut the eggs in half lengthways with a sharp knife, wiping the blade after each cut. Take out the yolks and lay the 12 whites on a plate."],
+   "pl": ["Przekrój jajka", "Przekrój jajka wzdłuż ostrym nożem, po każdym cięciu wycierając ostrze. Wyjmij żółtka, a 12 połówek białek ułóż na półmisku."]},
+  {"timer": null,
+   "en": ["Make the filling", "Press the yolks through a fine sieve into a bowl. Add the mayonnaise, mustard, vinegar, salt, sugar and some black pepper and stir until smooth. Make it slightly saltier than you would like on its own, because the whites are bland."],
+   "pl": ["Zrób krem", "Przetrzyj żółtka przez gęste sitko do miski. Dodaj majonez, musztardę, ocet, sól, cukier i trochę pieprzu, wymieszaj na gładki krem. Dopraw go odrobinę mocniej, niż wydaje się potrzebne, bo białka są mdłe."]},
+  {"timer": 30,
+   "en": ["Fill and chill", "Spoon the filling into the whites, or pipe it in with a piping bag or a freezer bag with a corner snipped off. Cover loosely and chill for 30 minutes, so that the filling firms up."],
+   "pl": ["Nafaszeruj i schłodź", "Nałóż krem do białek łyżeczką albo wyciśnij go z rękawa cukierniczego lub woreczka z odciętym rogiem. Przykryj luźno i wstaw na 30 minut do lodówki, żeby krem stężał."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Just before serving, dust the eggs with smoked paprika and scatter over the chives. Serve cold."],
+   "pl": ["Posyp i podaj", "Tuż przed podaniem oprósz jajka wędzoną papryką i posyp szczypiorkiem. Podawaj zimne."]}
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "slug": "bofrot",
+ "category": "Dessert",
+ "country": "Ghana",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 35, "rest": 90},
+ "serves": 8,
+ "kcal_est": 485,
+ "en": {
+  "title": "Bofrot",
+  "subtitle": "Round yeast doughnuts with nutmeg, dropped by hand into hot oil",
+  "cuisine": "Ghanaian",
+  "tags": ["fried", "street food", "breakfast", "party"],
+  "intro": "Bofrot is fried until much darker than a European doughnut, so the crust is thin and slightly crisp while the crumb stays stretchy. There is no jam and no icing, only plenty of nutmeg. In Ghana it is breakfast with a cup of hot millet porridge, a snack on the way home, and a fixture at parties, piled up in a big bowl.",
+  "chef_tip": "The dough is meant to be too sticky to roll. Scoop it with a wet hand, make a fist and squeeze a ball out between thumb and forefinger; if that does not work, use two wet spoons. Smaller balls are safer, as large ones brown before the middle is done.",
+  "make_ahead": "Let the dough rise overnight in the fridge and take it out an hour before frying. Fried bofrot are best the same day; the next morning, warm them for 5 minutes at 160°C.",
+  "pairing": "Hot millet porridge, milky tea or cocoa.",
+  "inspired_by": "Roadside frying stands in Ghana"
+ },
+ "pl": {
+  "title": "Bofrot",
+  "subtitle": "Okrągłe pączki drożdżowe z gałką muszkatołową, wrzucane ręką na gorący olej",
+  "cuisine": "ghańska",
+  "tags": ["smażone", "street food", "na śniadanie", "na imprezę"],
+  "intro": "Ghańskie pączki smaży się dużo ciemniej niż nasze. Mają cienką, lekko chrupiącą skórkę i sprężysty środek. Nie ma w nich konfitury ani lukru, jest za to sporo gałki muszkatołowej. Rano jada się je z kubkiem gorącej, rzadkiej kaszki z prosa, po południu kupuje przy drodze, a na przyjęciach podaje w wielkiej misce.",
+  "chef_tip": "Ciasto ma być za rzadkie do wałkowania. Nabierz je mokrą dłonią, zaciśnij pięść i wyciśnij kulkę między kciukiem a palcem wskazującym. Jeśli nie wychodzi, pomóż sobie dwiema mokrymi łyżkami. Kulki rób małe, bo duże ściemnieją, zanim usmażą się w środku.",
+  "make_ahead": "Ciasto może wyrastać przez noc w lodówce; wyjmij je godzinę przed smażeniem. Usmażone pączki najlepsze są tego samego dnia, a następnego ranka podgrzej je 5 minut w 160°C.",
+  "pairing": "Gorąca kaszka z prosa, herbata z mlekiem albo kakao.",
+  "inspired_by": "przydrożne smażalnie w Ghanie"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "plain flour", "not cake flour", "mąka pszenna", "typ 550"],
+   [100, "g", "granulated sugar", "", "cukier", ""],
+   [7, "g", "instant dried yeast", "", "drożdże instant", ""],
+   [1.5, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [320, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [1, "", "egg", "at room temperature", "jajko", "w temperaturze pokojowej"],
+   [50, "g", "unsalted butter", "melted, cooled", "masło", "roztopione, przestudzone"]
+  ]},
+  {"en": "For frying", "pl": "Smażenie", "items": [
+   [1000, "ml", "sunflower oil", "for deep-frying", "olej słonecznikowy", "do głębokiego smażenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the dough", "Stir the flour, sugar, yeast, nutmeg and salt together in a large bowl. Beat the egg into the milk, pour it in with the melted butter and mix with a wooden spoon until no dry flour is left."],
+   "pl": ["Połącz składniki", "W dużej misce wymieszaj mąkę, cukier, drożdże, gałkę i sól. Jajko roztrzep w mleku, wlej do mąki razem z roztopionym masłem i mieszaj drewnianą łyżką, aż nie będzie widać suchej mąki."]},
+  {"timer": 6,
+   "en": ["Beat until elastic", "Beat the dough hard with the spoon or your hand for 5–6 minutes, slapping it against the side of the bowl. It should be smooth, stretchy and much softer than bread dough, so do not add more flour."],
+   "pl": ["Wybij ciasto", "Wyrabiaj ciasto energicznie 5–6 minut, łyżką albo ręką, uderzając nim o ściankę miski. Zrobi się gładkie i ciągnące, ale zostanie dużo luźniejsze niż na chleb. Nie dosypuj mąki."]},
+  {"timer": 90,
+   "en": ["Let it rise", "Cover the bowl and leave in a warm place for about 90 minutes, until doubled in size and full of bubbles. Do not knock the air out: it makes the doughnuts light."],
+   "pl": ["Odstaw do wyrośnięcia", "Przykryj miskę i postaw w cieple na ok. 90 minut, aż ciasto podwoi objętość i będzie pełne bąbli. Nie odgazowuj go, bo dzięki powietrzu pączki będą lekkie."]},
+  {"timer": null,
+   "en": ["Heat the oil", "Pour the sunflower oil into a deep pan, filling it no more than halfway, and heat it to 165–170°C. Without a thermometer, drop in a little dough: it should sink, rise within a few seconds and brown slowly."],
+   "pl": ["Rozgrzej olej", "Wlej olej do głębokiego garnka, najwyżej do połowy wysokości, i rozgrzej do 165–170°C. Jeśli nie masz termometru, wrzuć odrobinę ciasta: powinna opaść, po kilku sekundach wypłynąć i rumienić się powoli."]},
+  {"timer": 7,
+   "en": ["Drop and fry", "With a wet hand squeeze out balls of about 40 g and drop them carefully into the oil, 6 at a time. Fry for 6–7 minutes, turning them often, until evenly deep brown. Break one open to check that the middle is not sticky. The dough makes about 24."],
+   "pl": ["Smaż kulki", "Mokrą dłonią wyciskaj kulki po ok. 40 g i ostrożnie wrzucaj na olej, po 6 naraz. Smaż 6–7 minut, często obracając, aż będą równo ciemnobrązowe. Pierwszą rozerwij i sprawdź, czy środek się nie klei. Z całości wyjdą ok. 24 pączki."]},
+  {"timer": null,
+   "en": ["Drain and serve", "Lift the bofrot out with a slotted spoon and drain on kitchen paper. Serve warm, three per person, just as they are."],
+   "pl": ["Odsącz i podaj", "Wyjmuj bofrot łyżką cedzakową na papierowy ręcznik. Podawaj ciepłe, po trzy na osobę, bez żadnych dodatków."]}
+ ]
+}

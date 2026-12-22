@@ -1,0 +1,68 @@
+{
+ "slug": "tarte-tatin",
+ "category": "Dessert",
+ "country": "France",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 55, "rest": 5},
+ "serves": 6,
+ "kcal_est": 540,
+ "en": {
+  "title": "Tarte Tatin",
+  "subtitle": "Upside-down apple tart with caramel and puff pastry",
+  "cuisine": "French",
+  "tags": ["pie", "fruit", "caramel", "autumn"],
+  "intro": "The apples go into the pan first, in butter and caramel, with the pastry on top; after baking the whole tart is turned over. It is named after the Tatin sisters, who ran a hotel in Lamotte-Beuvron, south of Orléans. Cooking the fruit in caramel before it goes into the oven is what gives it that deep colour.",
+  "chef_tip": "Use apples that keep their shape, such as Golden Delicious, Braeburn or Granny Smith. Cooking apples such as Bramley turn to purée under the pastry.",
+  "make_ahead": "You can cook the apples in the caramel a few hours ahead and leave them in the pan. Add the pastry and bake shortly before serving, as the tart is at its best warm.",
+  "pairing": "Dry Breton or Normandy cider, or a small glass of calvados.",
+  "inspired_by": "Hôtel Tatin, Lamotte-Beuvron"
+ },
+ "pl": {
+  "title": "Tarta Tatin",
+  "subtitle": "Odwrócona tarta z jabłkami w karmelu i ciastem francuskim",
+  "cuisine": "francuska",
+  "tags": ["tarta i pieróg", "owoce", "karmel", "jesień"],
+  "intro": "Najpierw na patelnię trafiają jabłka w maślanym karmelu, na nie ciasto, a po upieczeniu wszystko odwraca się do góry dnem. Nazwa pochodzi od sióstr Tatin, które prowadziły hotel w Lamotte-Beuvron, na południe od Orleanu. Owoce smażą się w karmelu jeszcze przed włożeniem do piekarnika, dlatego są tak ciemne i błyszczące.",
+  "chef_tip": "Wybierz jabłka, które się nie rozpadają, na przykład ligole, golden delicious albo granny smith. Antonówka i szara reneta są świetne do szarlotki, ale tutaj zamienią się w mus.",
+  "make_ahead": "Jabłka możesz usmażyć w karmelu kilka godzin wcześniej i zostawić na patelni. Ciasto połóż i upiecz niedługo przed podaniem, bo tarta jest najlepsza na ciepło.",
+  "pairing": "Wytrawny cydr z Bretanii lub Normandii albo kieliszek calvadosu.",
+  "inspired_by": "Hôtel Tatin w Lamotte-Beuvron"
+ },
+ "ingredients": [
+  {"en": "For the apples", "pl": "Jabłka", "items": [
+   [6, "", "firm tart apples", "such as Granny Smith or Golden Delicious, about 1100 g in total", "twarde jabłka", "np. ligol lub granny smith, łącznie ok. 1100 g"],
+   [100, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [50, "g", "unsalted butter", "cubed", "masło", "pokrojone w kostkę"],
+   [1, "tbsp", "calvados", "optional", "calvados", "można pominąć"],
+   [0.5, "tsp", "ground cinnamon", "optional", "cynamon mielony", "można pominąć"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the pastry", "pl": "Ciasto", "items": [
+   [300, "g", "all-butter puff pastry", "1 sheet, chilled", "ciasto francuskie na maśle", "1 płat, schłodzony"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [120, "g", "crème fraîche", "or thick soured cream", "crème fraîche", "albo gęsta śmietana 18%"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the apples", "Peel the apples, halve them from top to bottom and cut out the cores. Leave the halves whole unless the apples are very large; they shrink as they cook."],
+   "pl": ["Przygotuj jabłka", "Obierz jabłka, przekrój je wzdłuż na pół i wytnij gniazda nasienne. Połówek już nie dziel, chyba że jabłka są bardzo duże, bo w trakcie smażenia sporo się skurczą."]},
+  {"timer": 10,
+   "en": ["Make the caramel", "Scatter the sugar over the base of a heavy 23–24 cm ovenproof frying pan, ideally cast iron, and melt it over medium heat. Do not stir; swirl the pan now and then. After 8–10 minutes, when the caramel is deep amber, take it off the heat and add the butter, then the calvados. Take care, because it will bubble up."],
+   "pl": ["Zrób karmel", "Potrzebna będzie ciężka patelnia o średnicy 23–24 cm, najlepiej żeliwna, którą można wstawić do piekarnika. Wsyp na nią cukier równą warstwą i rozpuść go na średnim ogniu. Nie mieszaj, tylko co jakiś czas porusz patelnią. Po 8–10 minutach, gdy karmel będzie ciemnobursztynowy, zdejmij patelnię z ognia i dodaj masło, a potem calvados. Uważaj, bo mocno się spieni."]},
+  {"timer": 15,
+   "en": ["Cook the apples", "Pack the apple halves tightly into the caramel, standing them on their sides. Sprinkle with the cinnamon and salt. Cook over medium heat for about 15 minutes, turning once and spooning the caramel over, until they start to soften. Finish with the rounded sides facing down."],
+   "pl": ["Podsmaż jabłka", "Ułóż połówki jabłek w karmelu bardzo ciasno, na sztorc. Posyp cynamonem i solą. Smaż na średnim ogniu około 15 minut, raz je obróć i polewaj karmelem, aż zaczną mięknąć. Na koniec ułóż je wypukłą stroną do dołu."]},
+  {"timer": null,
+   "en": ["Cover with the pastry", "Heat the oven to 200°C fan. Cut a circle from the pastry about 2 cm wider than the pan. Lay it over the apples, tuck the edge down inside the pan and prick the top a few times to let the steam out."],
+   "pl": ["Przykryj ciastem", "Nagrzej piekarnik do 200°C z termoobiegiem. Wytnij z ciasta koło o 2 cm szersze niż patelnia. Połóż je na jabłkach, wsuń brzeg do środka, między owoce a ściankę patelni, i nakłuj w kilku miejscach, żeby para miała ujście."]},
+  {"timer": 30,
+   "en": ["Bake", "Bake for 25–30 minutes, until the pastry is puffed, crisp and well browned and the caramel bubbles at the edge. If it colours too fast, cover it loosely with foil."],
+   "pl": ["Upiecz", "Piecz 25–30 minut, aż ciasto wyrośnie i mocno się zrumieni, a karmel zacznie bulgotać przy brzegach. Jeśli wierzch zbyt szybko ciemnieje, przykryj go luźno folią aluminiową."]},
+  {"timer": 5,
+   "en": ["Turn out and serve", "Leave the tart to stand for 5 minutes, no longer, or the caramel will set. Run a knife around the edge, cover the pan with a large plate and, wearing oven gloves, turn it over in one quick movement. Serve warm with the crème fraîche."],
+   "pl": ["Odwróć i podaj", "Odstaw tartę na 5 minut, nie dłużej, bo karmel zastygnie. Przejedź nożem wzdłuż brzegu, przykryj patelnię dużym talerzem i w rękawicach kuchennych odwróć jednym szybkim ruchem. Podawaj ciepłą, z crème fraîche."]}
+ ]
+}

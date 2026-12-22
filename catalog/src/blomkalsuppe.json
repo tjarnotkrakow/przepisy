@@ -1,0 +1,69 @@
+{
+ "slug": "blomkalsuppe",
+ "category": "Soup",
+ "country": "Norway",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 30, "rest": 0},
+ "serves": 4,
+ "kcal_est": 370,
+ "en": {
+  "title": "Norsk Blomkålsuppe",
+  "subtitle": "Norwegian cauliflower soup with milk, nutmeg and whole florets",
+  "cuisine": "Norwegian",
+  "tags": ["creamy soup", "vegetables", "weeknight", "budget"],
+  "intro": "Many Norwegians first met this soup as powder from a packet, which is a pity, because the real one takes 45 minutes and tastes clearly of cauliflower. Most of the head is blended with stock and milk; the smallest florets stay whole so that there is something to chew. The seasoning is kept to nutmeg and white pepper, and the colour stays pale from start to finish.",
+  "chef_tip": "Do not throw away the core: peeled and sliced, it cooks as fast as the florets and gives the soup body. Take the cauliflower off the heat as soon as it is soft, since overcooked it starts to smell of cabbage.",
+  "make_ahead": "The blended soup keeps for 3 days in the fridge. Store the whole florets separately and add them, with the cream, when you reheat it.",
+  "pairing": "Sparkling water with lemon, or a glass of dry white wine such as Chablis.",
+  "inspired_by": "Norwegian home cooking"
+ },
+ "pl": {
+  "title": "Norsk Blomkålsuppe",
+  "subtitle": "Norweska zupa kalafiorowa na mleku, z gałką muszkatołową i całymi różyczkami",
+  "cuisine": "norweska",
+  "tags": ["zupa krem", "warzywa", "na co dzień", "tanie"],
+  "intro": "Wielu Norwegów zna tę zupę głównie z torebki, a szkoda, bo prawdziwa jest gotowa w trzy kwadranse. Inaczej niż w naszej kalafiorowej nie ma tu ziemniaków ani koperku. Większość kalafiora miksuje się z bulionem i mlekiem na jasny krem, a najmniejsze różyczki zostają w całości. Z przypraw wystarczą gałka muszkatołowa i biały pieprz.",
+  "chef_tip": "Nie wyrzucaj głąba. Obrany i pokrojony w plasterki gotuje się tak szybko jak różyczki, a zupa będzie od niego gęstsza. Zdejmij kalafior z ognia, gdy tylko zmięknie, bo rozgotowany pachnie kapustą.",
+  "make_ahead": "Zmiksowana zupa wytrzyma w lodówce 3 dni. Całe różyczki trzymaj osobno i dodaj je razem ze śmietanką przy podgrzewaniu.",
+  "pairing": "Woda gazowana z cytryną albo kieliszek wytrawnego białego wina, na przykład chablis.",
+  "inspired_by": "norweska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [900, "g", "cauliflower", "1 medium head", "kalafior", "1 średnia główka"],
+   [750, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [35, "g", "plain flour", "", "mąka pszenna", ""],
+   [300, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [100, "ml", "whipping cream", "", "śmietanka 30%", ""],
+   [0.25, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [0.25, "tsp", "ground white pepper", "", "biały pieprz mielony", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [10, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [8, "", "rye crispbread", "about 10 g each", "kromek chrupkiego pieczywa żytniego", "po ok. 10 g"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Cut the cauliflower", "Set aside 250 g of the smallest florets, no bigger than a walnut. Break up the rest, peel the core and slice it thinly."],
+   "pl": ["Podziel kalafior", "Odłóż 250 g najmniejszych różyczek, nie większych niż orzech włoski. Resztę podziel na kawałki, a głąb obierz i pokrój w cienkie plasterki."]},
+  {"timer": 5,
+   "en": ["Cook the small florets", "Bring the stock to the boil in a large pan. Cook the small florets for 4–5 minutes, until just tender, and lift them out with a slotted spoon onto a plate."],
+   "pl": ["Ugotuj małe różyczki", "Zagotuj bulion w dużym garnku. Wrzuć małe różyczki i gotuj 4–5 minut, aż będą miękkie, ale jędrne. Przełóż je łyżką cedzakową na talerz."]},
+  {"timer": 12,
+   "en": ["Boil the rest", "Put the remaining cauliflower and the core into the same stock, cover and cook for 10–12 minutes, until a knife goes through easily. Blend until smooth with a stick blender."],
+   "pl": ["Ugotuj resztę", "Do tego samego bulionu włóż pozostały kalafior i głąb, przykryj i gotuj 10–12 minut, aż nóż wejdzie bez oporu. Zmiksuj blenderem ręcznym na gładko."]},
+  {"timer": 7,
+   "en": ["Make the white sauce", "In a second pan melt the butter over a low heat, stir in the flour and cook for 2 minutes without letting it colour. Add the milk little by little, whisking, and simmer for 4–5 minutes, until smooth and thick."],
+   "pl": ["Zrób biały sos", "W drugim garnku rozpuść masło na małym ogniu, wsyp mąkę i smaż 2 minuty, nie pozwalając jej się zrumienić. Po trochu wlewaj mleko, mieszając trzepaczką, i gotuj 4–5 minut, aż sos będzie gładki i gęsty."]},
+  {"timer": 4,
+   "en": ["Bring it together", "Whisk the white sauce into the blended cauliflower. Add the cream, nutmeg and white pepper and simmer for 3 minutes. Return the small florets, warm them for 1 minute and season with salt."],
+   "pl": ["Połącz wszystko", "Wmieszaj biały sos do zmiksowanego kalafiora. Dodaj śmietankę, gałkę muszkatołową i biały pieprz i gotuj 3 minuty na małym ogniu. Włóż różyczki, podgrzewaj jeszcze 1 minutę i dopraw solą."]},
+  {"timer": null,
+   "en": ["Serve with crispbread", "Ladle the soup into warm bowls, making sure that everyone gets some whole florets. Scatter with the parsley and serve 2 crispbreads with each bowl."],
+   "pl": ["Podaj z chrupkim pieczywem", "Rozlej zupę do podgrzanych talerzy, dzieląc sprawiedliwie całe różyczki. Posyp natką i do każdej porcji podaj 2 kromki chrupkiego pieczywa."]}
+ ]
+}

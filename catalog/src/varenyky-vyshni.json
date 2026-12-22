@@ -1,0 +1,75 @@
+{
+ "slug": "varenyky-vyshni",
+ "category": "Dessert",
+ "country": "Ukraine",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 25, "rest": 30},
+ "serves": 4,
+ "kcal_est": 610,
+ "en": {
+  "title": "Varenyky with Sour Cherries",
+  "subtitle": "Ukrainian boiled dumplings with sour cherries, sour cream and cherry syrup",
+  "cuisine": "Ukrainian",
+  "tags": ["dumplings", "fruit", "summer", "family dinner"],
+  "intro": "In Ukraine these dumplings belong to July, when the sour cherries ripen and whole families sit down to stone them. The dough is thin and soft, the filling properly tart, and the juice drained from the fruit is boiled down to a syrup. Sour cream goes on the table too.",
+  "chef_tip": "Drain the cherries well and mix them with the starch only just before filling, or the juice will wet the dough and the dumplings will open in the water. Frozen cherries work too: thaw them in a sieve first.",
+  "make_ahead": "Freeze the raw dumplings in a single layer on a tray, then tip them into a bag; they keep for 2 months. Boil from frozen, about 2 minutes longer.",
+  "pairing": "Black tea, cold kompot or a semi-dry Riesling.",
+  "inspired_by": "Ukrainian summer home cooking"
+ },
+ "pl": {
+  "title": "Wareniki z wiśniami",
+  "subtitle": "Ukraińskie pierogi z wiśniami, śmietaną i syropem z soku",
+  "cuisine": "ukraińska",
+  "tags": ["pierożki", "owoce", "lato", "rodzinny obiad"],
+  "intro": "W Ukrainie to danie lipcowe: dojrzewają wiśnie i cała rodzina siada do drylowania. Ciasto jest cienkie i miękkie, nadzienie porządnie kwaśne, a sok, który puściły owoce, gotuje się na syrop. Do tego śmietana, jak do naszych pierogów z owocami.",
+  "chef_tip": "Wiśnie dobrze odsącz, a skrobię dodaj dopiero tuż przed lepieniem. Inaczej sok rozmoczy ciasto i pierogi otworzą się w wodzie. Mrożone wiśnie też się nadają, tylko najpierw rozmroź je na sicie.",
+  "make_ahead": "Surowe pierogi zamroź w jednej warstwie na tacy, a potem przesyp do woreczka; wytrzymają 2 miesiące. Gotuj bez rozmrażania, około 2 minut dłużej.",
+  "pairing": "Czarna herbata, zimny kompot albo półwytrawny riesling.",
+  "inspired_by": "letnia kuchnia ukraińskich domów"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [300, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "typ 450 lub 500, i trochę do podsypania"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "", "egg", "", "jajko", ""],
+   [120, "ml", "warm water", "", "ciepła woda", ""],
+   [1, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [500, "g", "sour cherries", "weighed without stones", "wiśnie", "waga po wydrylowaniu"],
+   [80, "g", "caster sugar", "", "drobny cukier", ""],
+   [1, "tbsp", "potato starch", "", "skrobia ziemniaczana", ""]
+  ]},
+  {"en": "For cooking and serving", "pl": "Gotowanie i podanie", "items": [
+   [3000, "ml", "water", "for cooking", "woda", "do gotowania"],
+   [1, "tbsp", "coarse sea salt", "for the cooking water", "gruba sól morska", "do gotowania"],
+   [25, "g", "unsalted butter", "melted", "masło", "roztopione"],
+   [200, "g", "sour cream", "", "kwaśna śmietana 18%", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Sugar the cherries", "Mix the stoned cherries with the sugar and leave for 30 minutes to release their juice. Tip into a sieve set over a small pan and leave to drain; keep the juice."],
+   "pl": ["Zasyp wiśnie cukrem", "Wydrylowane wiśnie wymieszaj z cukrem i odstaw na 30 minut, żeby puściły sok. Przełóż na sito ustawione nad rondelkiem i zostaw do odsączenia. Soku nie wylewaj."]},
+  {"timer": 30,
+   "en": ["Make the dough", "Meanwhile, mix the flour and fine salt in a bowl. Add the egg, warm water and oil and knead for about 8 minutes, until smooth and elastic. Cover with an upturned bowl and rest for 30 minutes; rested dough rolls out easily and does not spring back."],
+   "pl": ["Zagnieć ciasto", "Tymczasem wymieszaj w misce mąkę z drobną solą. Dodaj jajko, ciepłą wodę i olej, wyrabiaj około 8 minut, aż ciasto będzie gładkie i elastyczne. Przykryj odwróconą miską i zostaw na 30 minut. Po odpoczynku łatwo się rozwałkuje i nie będzie się kurczyć."]},
+  {"timer": 5,
+   "en": ["Boil the syrup", "Bring the cherry juice to the boil and simmer for about 5 minutes, until slightly thickened. Leave to cool."],
+   "pl": ["Ugotuj syrop", "Sok z wiśni zagotuj i gotuj na małym ogniu około 5 minut, aż lekko zgęstnieje. Odstaw do ostygnięcia."]},
+  {"timer": null,
+   "en": ["Roll and cut", "Roll out the dough on a floured surface to about 2 mm and cut out circles 8 cm across. Knead the scraps together and roll again; you should get about 36. Keep the circles covered with a cloth."],
+   "pl": ["Rozwałkuj i wytnij krążki", "Rozwałkuj ciasto na podsypanym mąką blacie na grubość około 2 mm i wycinaj krążki o średnicy 8 cm. Ścinki zagnieć i rozwałkuj jeszcze raz. Wyjdzie około 36 krążków; trzymaj je pod ściereczką."]},
+  {"timer": null,
+   "en": ["Fill and seal", "Toss the drained cherries with the potato starch. Put 2–3 cherries on each circle, fold in half and pinch the edges together firmly. Lay the dumplings on a floured cloth, not touching."],
+   "pl": ["Ulep pierogi", "Odsączone wiśnie wymieszaj ze skrobią. Na każdy krążek połóż 2–3 wiśnie, złóż ciasto na pół i mocno zlep brzegi. Odkładaj pierogi na oprószoną mąką ściereczkę, tak żeby się nie stykały."]},
+  {"timer": 4,
+   "en": ["Boil", "Bring the water to the boil with the coarse salt. Put in about 10 dumplings, stir gently once so that they do not stick, and cook for 3–4 minutes from the moment they float. Lift out with a slotted spoon and cook the rest in batches."],
+   "pl": ["Ugotuj", "Zagotuj wodę z grubą solą. Wrzuć około 10 pierogów, raz delikatnie zamieszaj, żeby nie przywarły do dna, i gotuj 3–4 minuty od wypłynięcia. Wyjmij łyżką cedzakową, a resztę ugotuj tak samo, partiami."]},
+  {"timer": null,
+   "en": ["Serve", "Coat the hot dumplings with the melted butter. Serve with sour cream and pour over the cherry syrup."],
+   "pl": ["Podaj", "Gorące pierogi polej roztopionym masłem. Podawaj ze śmietaną i syropem wiśniowym."]}
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "shorbat-freekeh",
+ "category": "Soup",
+ "country": "Palestine",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 95, "rest": 0},
+ "serves": 6,
+ "kcal_est": 425,
+ "en": {
+  "title": "Shorbat freekeh",
+  "subtitle": "Light chicken soup with smoked green wheat, allspice, cardamom and lemon",
+  "cuisine": "Palestinian",
+  "tags": ["chicken", "smoky", "ramadan", "family dinner"],
+  "intro": "Freekeh is wheat harvested green and scorched over fire, so it brings its own smokiness to the pot. In Palestinian homes this soup often opens the meal that breaks the fast in Ramadan: warm, light and filling enough after a day without food. The grain stays slightly chewy, and lemon goes in at the very end.",
+  "chef_tip": "Buy cracked freekeh rather than whole grains, which need almost twice as long. Pick it over on a plate before rinsing, because small stones and bits of chaff do turn up.",
+  "make_ahead": "The broth and chicken can be cooked 2 days ahead. The finished soup thickens a lot overnight; add water or stock when you reheat it.",
+  "pairing": "Dates and water first, then the soup with lemon; laban (a salted yoghurt drink) or tamarind juice alongside.",
+  "inspired_by": "Ramadan tables in Palestinian homes"
+ },
+ "pl": {
+  "title": "Shorbat freekeh",
+  "subtitle": "Lekka zupa z kurczakiem i zieloną pszenicą opalaną nad ogniem, z kardamonem i cytryną",
+  "cuisine": "palestyńska",
+  "tags": ["kurczak", "z nutą dymu", "ramadan", "rodzinny obiad"],
+  "intro": "Freekeh to pszenica zebrana, zanim dojrzeje, i opalona nad ogniem. Dzięki temu zwykły rosół z kurczaka pachnie po niej lekko dymem, choć nic się tu nie wędzi. W palestyńskich domach tą zupą często zaczyna się wieczorny posiłek w czasie ramadanu. Jest lekka, ale syci, a sok z cytryny, dodany na końcu, odświeża smak.",
+  "chef_tip": "Szukaj freekeh łamanego, bo całe ziarna gotują się prawie dwa razy dłużej. Przed płukaniem rozsyp je na talerzu i przebierz: zdarzają się plewy i drobne kamyki.",
+  "make_ahead": "Wywar z kurczakiem ugotuj nawet 2 dni wcześniej. Gotowa zupa przez noc mocno gęstnieje, więc przy odgrzewaniu dolej wody albo bulionu.",
+  "pairing": "Na początek daktyle i woda, do zupy cytryna, a do picia laban (słony napój jogurtowy) albo napój z tamaryndowca.",
+  "inspired_by": "ramadanowe kolacje w palestyńskich domach"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [1000, "g", "chicken legs", "3–4 pieces", "ćwiartki z kurczaka", "3–4 sztuki"],
+   [2300, "ml", "water", "", "woda", ""],
+   [4, "", "green cardamom pods", "lightly crushed", "kardamon zielony (strąki)", "lekko zgnieciony"],
+   [6, "", "allspice berries", "", "ziele angielskie", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [200, "g", "freekeh", "cracked", "freekeh", "łamany"],
+   [2, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [2, "", "onions", "about 250 g in total", "cebule", "razem ok. 250 g"],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [20, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [1, "", "lemon", "cut into 6 wedges", "cytryna", "pokrojona na 6 cząstek"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 50,
+   "en": ["Cook the chicken", "Put the chicken in a large pan with the water, bring slowly to the boil and skim off the foam. Halve one onion and add it with the cardamom, allspice, bay leaves and 1.5 tsp of the salt. Simmer over a low heat for about 50 minutes, until the meat comes off the bone."],
+   "pl": ["Ugotuj kurczaka", "Włóż ćwiartki do dużego garnka, zalej wodą, powoli zagotuj i zbierz pianę. Dodaj jedną cebulę przekrojoną na pół, kardamon, ziele angielskie, liście laurowe i 1,5 łyżeczki soli. Gotuj na małym ogniu ok. 50 minut, aż mięso będzie odchodzić od kości."]},
+  {"timer": null,
+   "en": ["Rinse the freekeh", "Pick over the freekeh, then rinse it in a fine sieve under cold running water until the water is almost clear. Leave it to drain while the chicken finishes cooking."],
+   "pl": ["Opłucz freekeh", "Przebierz freekeh, wsyp na gęste sito i płucz pod zimną bieżącą wodą, aż będzie prawie przejrzysta. Zostaw ziarno na sicie, żeby odciekło, aż ugotuje się kurczak."]},
+  {"timer": null,
+   "en": ["Strain and shred", "Lift out the chicken and strain the broth; you need about 2000 ml, so top it up with water if necessary. Throw away the skin, bones, spices and boiled onion and pull the meat into bite-sized pieces."],
+   "pl": ["Przecedź wywar", "Wyjmij kurczaka i przecedź wywar. Potrzeba go ok. 2000 ml, więc w razie czego uzupełnij wodą. Skórę, kości, przyprawy i wygotowaną cebulę wyrzuć, a mięso podziel na małe kawałki."]},
+  {"timer": 10,
+   "en": ["Fry the onion and grain", "Finely chop the second onion and soften it in the olive oil over a medium heat for about 8 minutes. Add the freekeh and stir for 2 minutes, until it smells toasted."],
+   "pl": ["Podsmaż cebulę z ziarnem", "Drugą cebulę drobno posiekaj i szklij na oliwie na średnim ogniu ok. 8 minut. Wsyp freekeh i mieszaj 2 minuty, aż zapachnie jak prażone ziarno."]},
+  {"timer": 30,
+   "en": ["Simmer the soup", "Pour in the hot broth, add the pepper and bring to the boil. Simmer with the lid ajar for about 30 minutes, stirring now and then, until the grain is tender but still a little springy."],
+   "pl": ["Ugotuj zupę", "Wlej gorący wywar, dodaj pieprz i zagotuj. Gotuj pod uchyloną pokrywką na małym ogniu ok. 30 minut i od czasu do czasu zamieszaj. Ziarno ma być miękkie, ale nadal sprężyste."]},
+  {"timer": 5,
+   "en": ["Finish with lemon", "Return the chicken to the pan and warm it through for 5 minutes. Stir in the lemon juice, taste and add the remaining salt if needed. Serve with plenty of parsley and the lemon wedges."],
+   "pl": ["Dopraw cytryną", "Włóż mięso do zupy i podgrzewaj 5 minut. Wlej sok z cytryny, spróbuj i w razie potrzeby dodaj resztę soli. Podawaj z dużą ilością natki i cząstkami cytryny."]}
+ ]
+}

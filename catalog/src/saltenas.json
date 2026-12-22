@@ -1,0 +1,88 @@
+{
+ "slug": "saltenas",
+ "category": "Starter",
+ "country": "Bolivia",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 80, "cook": 60, "rest": 255},
+ "serves": 12,
+ "kcal_est": 390,
+ "en": {
+  "title": "Salteñas de Pollo",
+  "subtitle": "Baked Bolivian pastries with a juicy, lightly spicy chicken and potato filling",
+  "cuisine": "Bolivian",
+  "tags": ["pastry", "chicken", "street food", "snack"],
+  "intro": "Bolivians eat salteñas in the middle of the morning; by early afternoon the good places have usually sold out. What sets them apart from other empanadas is the soup inside: the stew goes into the pastry as a cold jelly and melts in the oven. You hold one upright, bite off a corner and drink the juice before you eat the rest.",
+  "chef_tip": "Seal the edge twice, first by pressing and then by plaiting, because one small gap is enough for the juice to run out. Ají panca paste is sold in Latin American shops online; 1 tbsp sweet paprika with 1 tsp chilli powder will do instead.",
+  "make_ahead": "Freeze the shaped, unbaked salteñas on a tray and then pack them in a bag for up to 2 months. Bake from frozen, giving them 5–6 minutes longer.",
+  "pairing": "Fresh orange juice or a cold fizzy drink, as at a Bolivian salteñería.",
+  "inspired_by": "Bolivian salteñerías"
+ },
+ "pl": {
+  "title": "Salteñas de pollo",
+  "subtitle": "Pieczone boliwijskie pierogi z soczystym, lekko ostrym farszem z kurczaka i ziemniaków",
+  "cuisine": "boliwijska",
+  "tags": ["wypieki", "kurczak", "street food", "przekąska"],
+  "intro": "W Boliwii to drugie śniadanie. Salteñas kupuje się przed południem, bo potem w dobrych lokalach już ich nie ma. Od innych empanad różni je to, że w środku jest prawie zupa: gulasz wkłada się do ciasta zimny, stężały na galaretę, a w piekarniku znów robi się płynny. Trzyma się je pionowo, odgryza róg i najpierw wypija sos.",
+  "chef_tip": "Brzeg zaklej dwa razy: najpierw mocno ściśnij, potem zapleć. Wystarczy mała szczelina i cały sos zostanie na blasze. Pastę ají panca kupisz w internetowych sklepach z produktami z Ameryki Łacińskiej, a zastąpi ją 1 łyżka słodkiej papryki z 1 łyżeczką mielonego chili.",
+  "make_ahead": "Ulepione, surowe salteñas zamroź na tacy, a potem przełóż do woreczka; wytrzymają 2 miesiące. Piecz bez rozmrażania, o 5–6 minut dłużej.",
+  "pairing": "Świeży sok pomarańczowy albo zimna oranżada, tak jak w boliwijskich barach.",
+  "inspired_by": "boliwijskie bary z salteñas"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [350, "ml", "chicken stock", "cold", "bulion drobiowy", "zimny"],
+   [10, "g", "powdered gelatine", "", "żelatyna w proszku", ""],
+   [2, "tbsp", "lard", "or neutral oil", "smalec", "albo olej"],
+   [1, "", "onion", "large, about 180 g, finely chopped", "cebula", "duża, ok. 180 g, drobno posiekana"],
+   [2, "tbsp", "ají panca paste", "Bolivians use the similar ají colorado", "pasta ají panca", "w Boliwii używa się podobnego ají colorado"],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1, "tsp", "dried oregano", "", "suszone oregano", ""],
+   [400, "g", "boneless chicken thighs", "in 1 cm dice", "filety z udek kurczaka", "w kostce 1 cm"],
+   [200, "g", "waxy potatoes", "peeled, in 1 cm dice", "ziemniaki sałatkowe", "obrane, w kostce 1 cm"],
+   [80, "g", "frozen peas", "", "groszek mrożony", ""],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1, "tbsp", "red wine vinegar", "", "ocet z czerwonego wina", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [3, "", "eggs", "for the filling, to be hard-boiled", "jajka", "do ugotowania na twardo"],
+   [12, "", "black olives", "about 40 g in total, pitted", "czarnych oliwek", "bez pestek, razem ok. 40 g"]
+  ]},
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [120, "g", "lard", "or unsalted butter", "smalec", "albo masło"],
+   [1, "tbsp", "annatto seeds", "or 1 tsp sweet paprika and 0.5 tsp turmeric, whisked into the melted lard", "nasiona annato", "albo 1 łyżeczka słodkiej papryki i 0,5 łyżeczki kurkumy, wymieszane z roztopionym smalcem"],
+   [500, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "typ 500 lub 550, plus trochę do wałkowania"],
+   [50, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "", "egg", "lightly beaten", "jajko", "roztrzepane"],
+   [160, "ml", "warm water", "", "ciepła woda", ""]
+  ]},
+  {"en": "To glaze", "pl": "Do posmarowania", "items": [
+   [1, "", "egg yolk", "beaten with 1 tsp water", "żółtko", "roztrzepane z 1 łyżeczką wody"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Start the filling", "Pour 100 ml of the cold stock into a cup, sprinkle over the gelatine and leave to swell. Melt the 2 tbsp of lard in a wide pan and fry the onion over medium heat for 10 minutes, until soft but not brown. Add the ají panca paste, cumin and oregano and stir for 1 minute."],
+   "pl": ["Zrób podstawę farszu", "Odlej do kubka 100 ml zimnego bulionu, wsyp żelatynę i zostaw, żeby napęczniała. W szerokim rondlu roztop 2 łyżki smalcu i smaż cebulę na średnim ogniu 10 minut. Ma zmięknąć, ale się nie zrumienić. Dodaj pastę ají panca, kumin i oregano i mieszaj 1 minutę."]},
+  {"timer": 15,
+   "en": ["Cook the stew", "Add the chicken and stir until it is no longer pink outside. Pour in the remaining 250 ml of stock and add the potatoes, sugar, vinegar, 1.5 tsp of salt and the pepper. Simmer gently for 15 minutes, until the potatoes are just tender. Take off the heat and stir in the gelatine until it dissolves, then the peas and parsley. The stew should be loose and soupy."],
+   "pl": ["Uduś kurczaka z ziemniakami", "Wrzuć kurczaka i mieszaj, aż straci surowy kolor. Wlej pozostałe 250 ml bulionu, dodaj ziemniaki, cukier, ocet, 1,5 łyżeczki soli i pieprz. Duś na małym ogniu 15 minut, aż ziemniaki będą miękkie, ale jeszcze całe. Zdejmij z ognia i wmieszaj napęczniałą żelatynę, aż się rozpuści. Wsyp groszek i natkę. Farsz powinien być rzadki jak gęsta zupa."]},
+  {"timer": 240,
+   "en": ["Chill until set", "Tip the stew into a shallow dish, let it cool and refrigerate for about 4 hours, until it sets to a firm jelly. It has to be cold and solid when you shape the pastries. Meanwhile, boil the 3 eggs for 10 minutes, cool, peel and quarter them."],
+   "pl": ["Schłodź farsz", "Przełóż farsz do płaskiego naczynia, ostudź i wstaw do lodówki na około 4 godziny, aż zetnie się w zwartą galaretę. Do lepienia musi być zimny i sztywny. Tymczasem ugotuj na twardo 3 jajka (10 minut), ostudź, obierz i pokrój w ćwiartki."]},
+  {"timer": 30,
+   "en": ["Make the dough", "Warm the 120 g lard with the annatto seeds over low heat for 5 minutes, until deep orange, then strain. Mix the flour with the caster sugar and the other 1.5 tsp of salt, pour in the hot fat and rub it in with a spoon. Add the egg and the warm water and knead for 5–6 minutes to a firm, smooth dough. Wrap and rest for 30 minutes at room temperature."],
+   "pl": ["Zagnieć ciasto", "Podgrzewaj 120 g smalcu z nasionami annato na małym ogniu 5 minut, aż zrobi się mocno pomarańczowy, i przecedź. Mąkę wymieszaj z drobnym cukrem i 1,5 łyżeczki soli, wlej gorący tłuszcz i rozetrzyj łyżką. Dodaj jajko i ciepłą wodę. Wyrabiaj 5–6 minut na twarde, gładkie ciasto, zawiń i zostaw na 30 minut w temperaturze pokojowej."]},
+  {"timer": null,
+   "en": ["Roll out the discs", "Divide the dough into 12 pieces of about 75 g and roll them into balls. On a lightly floured surface roll each one into a 14 cm disc, 3–4 mm thick, a little thinner at the edge than in the middle. Keep the dough you are not using covered."],
+   "pl": ["Rozwałkuj krążki", "Podziel ciasto na 12 części po około 75 g i uformuj kulki. Na lekko oprószonym mąką blacie rozwałkuj każdą na krążek o średnicy 14 cm i grubości 3–4 mm, przy brzegu trochę cieńszy niż w środku. Ciasto, które czeka, trzymaj pod przykryciem."]},
+  {"timer": null,
+   "en": ["Fill and plait", "Put a twelfth of the jellied filling (about 90 g) on each disc with an egg wedge and an olive. Moisten the edge, bring the two sides up over the filling and press them together firmly. Fold the seam over itself in small, tight pleats, like a rope. Stand the salteñas seam up on a lined baking tray and freeze for 15 minutes while the oven heats to 230°C fan."],
+   "pl": ["Nałóż farsz i zapleć", "Na każdy krążek połóż jedną dwunastą farszu (około 90 g), ćwiartkę jajka i oliwkę. Zwilż brzeg wodą, podnieś oba boki nad farsz i mocno je sklej. Szew zawijaj w drobne, ciasne zakładki, jak sznurek. Ustaw pierogi szwem do góry na blasze z papierem i włóż na 15 minut do zamrażarki, a piekarnik w tym czasie rozgrzej do 230°C z termoobiegiem."]},
+  {"timer": 18,
+   "en": ["Bake hot", "Brush the cold salteñas with the egg yolk and bake for 18–20 minutes, until golden brown with a few dark spots along the seam. Leave for 5 minutes before serving: the juice inside is boiling hot."],
+   "pl": ["Upiecz", "Posmaruj zimne salteñas żółtkiem i piecz 18–20 minut, aż będą złotobrązowe, z ciemniejszymi plamkami na szwie. Zanim je podasz, odczekaj 5 minut, bo sos w środku jest wrzący."]}
+ ]
+}

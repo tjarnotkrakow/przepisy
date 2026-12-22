@@ -1,0 +1,80 @@
+{
+ "slug": "bun-cha",
+ "category": "Main",
+ "country": "Vietnam",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 25, "rest": 60},
+ "serves": 4,
+ "kcal_est": 980,
+ "en": {
+  "title": "Bún Chả",
+  "subtitle": "Grilled pork patties and belly in sweet-sour broth, with rice noodles and herbs",
+  "cuisine": "Vietnamese",
+  "tags": ["grill", "pork", "noodles", "street food"],
+  "intro": "In Hanoi bún chả is lunch, and you find the stalls by following the smoke. Pork patties and slices of belly go from the charcoal straight into a bowl of warm, sweet-sour broth with a few pieces of pickled vegetable. Cold noodles and a heap of herbs come on separate plates, and you dip as you eat.",
+  "chef_tip": "Charcoal gives the right taste, but a cast-iron griddle pan works too. Get it very hot, open a window and grill in small batches, so that the meat chars instead of stewing.",
+  "make_ahead": "The meat can sit in the marinade for up to 24 hours. Mix the broth and the vegetables a day ahead and warm them slightly before serving.",
+  "pairing": "Cold light beer or unsweetened iced tea, as in Hanoi.",
+  "inspired_by": "Lunch stalls of Hanoi"
+ },
+ "pl": {
+  "title": "Bún chả",
+  "subtitle": "Grillowane kotleciki i boczek w słodko-kwaśnym bulionie, z makaronem ryżowym i ziołami",
+  "cuisine": "wietnamska",
+  "tags": ["z grilla", "wieprzowina", "kluski i nudle", "street food"],
+  "intro": "W Hanoi bún chả je się w porze obiadu, a do straganu trafia się po dymie. Kotleciki i plasterki boczku lądują prosto z rusztu w misce ciepłego, słodko-kwaśnego bulionu z kawałkami marynowanych warzyw. Zimny makaron i stos ziół stoją obok, a każdy macza je po trochu w swojej misce.",
+  "chef_tip": "Najlepszy jest grill na węgiel, ale żeliwna patelnia grillowa też da radę. Rozgrzej ją mocno, otwórz okno i smaż małymi partiami, żeby mięso się przypiekło, a nie dusiło we własnym sosie.",
+  "make_ahead": "Mięso może leżeć w marynacie do 24 godzin. Bulion z warzywami zrób nawet dzień wcześniej i lekko podgrzej przed podaniem.",
+  "pairing": "Zimne jasne piwo albo mrożona herbata bez cukru, tak jak w Hanoi.",
+  "inspired_by": "obiadowe stragany w Hanoi"
+ },
+ "ingredients": [
+  {"en": "For the pork", "pl": "Mięso i marynata", "items": [
+   [400, "g", "pork mince", "not too lean, ideally from the shoulder", "mielona wieprzowina", "niezbyt chuda, najlepiej z łopatki"],
+   [300, "g", "pork belly", "skinless, in slices 5 mm thick", "surowy boczek", "bez skóry, w plasterkach grubości 5 mm"],
+   [2, "", "spring onions", "finely chopped", "dymki", "drobno posiekane"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "tbsp", "lemongrass", "tender part only, very finely chopped", "trawa cytrynowa", "tylko miękka część, bardzo drobno posiekana"],
+   [2, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [1, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [1, "tbsp", "palm sugar", "grated, or light brown sugar", "cukier palmowy", "starty, może być też jasny brązowy"],
+   [1, "tbsp", "shallot oil", "or neutral oil", "olej szalotkowy", "albo zwykły olej"],
+   [1, "tsp", "ground black pepper", "", "mielony czarny pieprz", ""]
+  ]},
+  {"en": "For the dipping broth", "pl": "Bulion do maczania", "items": [
+   [500, "ml", "warm water", "", "ciepła woda", ""],
+   [5, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [5, "tbsp", "sugar", "", "cukier", ""],
+   [5, "tbsp", "rice vinegar", "", "ocet ryżowy", ""],
+   [150, "g", "kohlrabi", "peeled, thinly sliced", "kalarepa", "obrana, w cienkich plasterkach"],
+   [1, "", "carrot", "thinly sliced", "marchewka", "w cienkich plasterkach"],
+   [1, "", "garlic clove", "finely chopped", "ząbek czosnku", "drobno posiekany"],
+   [1, "", "red chilli", "finely sliced", "czerwona papryczka chili", "drobno pokrojona"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "rice vermicelli", "dried", "cienki makaron ryżowy (vermicelli)", "suchy"],
+   [100, "g", "lettuce", "separated into leaves", "sałata", "podzielona na liście"],
+   [30, "g", "fresh mint leaves", "", "listki mięty", ""],
+   [30, "g", "coriander", "", "świeża kolendra", ""],
+   [30, "g", "perilla leaves", "or shiso, or Thai basil", "liście perilli", "albo shiso lub bazylia tajska"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Marinate the pork", "Mix the spring onions, garlic, lemongrass, 2 tablespoons of fish sauce, the soy sauce, palm sugar, shallot oil and pepper. Work half into the mince until it turns sticky, and toss the belly slices in the rest. Shape the mince into 16 flat patties about 5 cm across. Cover and chill everything for 60 minutes."],
+   "pl": ["Zamarynuj mięso", "Wymieszaj dymkę, czosnek, trawę cytrynową, 2 łyżki sosu rybnego, sos sojowy, cukier palmowy, olej szalotkowy i pieprz. Połowę marynaty wyrób z mięsem mielonym, aż masa zacznie się kleić, a w reszcie obtocz boczek. Z mielonego uformuj 16 płaskich kotlecików o średnicy ok. 5 cm. Przykryj i wstaw wszystko do lodówki na 60 minut."]},
+  {"timer": null,
+   "en": ["Mix the broth", "Dissolve the sugar in the warm water and stir in the vinegar and 5 tablespoons of fish sauce. It should taste sweet, sour and salty in equal measure and be mild enough to sip. Add the kohlrabi, carrot, garlic and chilli and leave to steep while the pork marinates."],
+   "pl": ["Zrób bulion do maczania", "Rozpuść cukier w ciepłej wodzie, dodaj ocet i 5 łyżek sosu rybnego. Bulion ma być w równym stopniu słodki, kwaśny i słony, a przy tym na tyle łagodny, żeby dało się go pić. Włóż kalarepę, marchewkę, czosnek i chili. Warzywa zamarynują się w tym samym czasie co mięso."]},
+  {"timer": 3,
+   "en": ["Cook the noodles", "Cook the vermicelli in plenty of boiling water for 2–3 minutes, or as the packet says. Drain, rinse under cold water until cool and leave in the sieve, so that no water collects."],
+   "pl": ["Ugotuj makaron", "Gotuj makaron w dużej ilości wrzątku 2–3 minuty albo tak długo, jak podano na opakowaniu. Odcedź, przelej zimną wodą, aż wystygnie, i zostaw na sicie, żeby dobrze odciekł."]},
+  {"timer": 15,
+   "en": ["Grill the meat", "Heat a charcoal grill or a griddle pan until very hot. Grill the patties for 3–4 minutes on each side, until browned and 74°C in the middle, and the belly for 2–3 minutes on each side, until charred at the edges. Work in batches."],
+   "pl": ["Zgrilluj mięso", "Mocno rozgrzej grill albo patelnię grillową. Kotleciki grilluj 3–4 minuty z każdej strony, aż się przypieką, a w środku osiągną 74°C. Boczek potrzebuje 2–3 minut z każdej strony, jego brzegi powinny mocno ściemnieć. Rób to partiami."]},
+  {"timer": null,
+   "en": ["Serve and dip", "Warm the broth slightly, divide it with the vegetables between 4 bowls and add the hot meat. Put the noodles, lettuce, mint, coriander and perilla in the middle of the table. Dip a little of the noodles and herbs into the broth and eat them with the pork."],
+   "pl": ["Podaj i maczaj", "Lekko podgrzej bulion, rozlej go razem z warzywami do 4 misek i włóż gorące mięso. Makaron, sałatę, miętę, kolendrę i perillę postaw na środku stołu. Każdy macza w bulionie trochę makaronu i ziół i zjada je z mięsem."]}
+ ]
+}

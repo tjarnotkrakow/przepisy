@@ -1,0 +1,96 @@
+{
+ "slug": "boeuf-bourguignon",
+ "category": "Main",
+ "country": "France",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 40, "cook": 200, "rest": 720},
+ "serves": 6,
+ "kcal_est": 610,
+ "en": {
+  "title": "Boeuf Bourguignon",
+  "subtitle": "Beef braised in red wine with smoked bacon, small onions and mushrooms",
+  "cuisine": "French",
+  "tags": ["beef", "stew", "slow-cooked", "for guests"],
+  "intro": "A whole bottle of red wine goes into this Burgundian stew, first as a marinade and then as the sauce. The beef needs nearly three hours in a low oven, but hardly any attention. The onions and mushrooms are fried separately and added at the end, so they keep their shape and flavour.",
+  "chef_tip": "You do not need an expensive bottle: a dry, light-bodied red such as Pinot Noir is ideal. Beef shin works as well as chuck; it takes half an hour longer and gives an even thicker sauce.",
+  "make_ahead": "Better the next day. Cool, keep in the fridge for up to 3 days and reheat slowly over a low heat; add the parsley just before serving.",
+  "pairing": "Red Burgundy or another Pinot Noir, ideally the one you cooked with.",
+  "inspired_by": "Home cooking in Burgundy"
+ },
+ "pl": {
+  "title": "Wołowina po burgundzku",
+  "subtitle": "Boeuf bourguignon, czyli wołowina duszona w czerwonym winie z boczkiem, cebulkami i pieczarkami",
+  "cuisine": "francuska",
+  "tags": ["wołowina", "gulasz", "długo gotowane", "dla gości"],
+  "intro": "Do tego gulaszu idzie cała butelka czerwonego wina: najpierw marynuje się w nim mięso, a potem powstaje z niego sos. Wołowina siedzi w piekarniku blisko trzy godziny, ale nie trzeba przy niej stać. Cebulki i pieczarki smaży się osobno i dodaje na końcu, żeby się nie rozgotowały.",
+  "chef_tip": "Nie kupuj drogiej butelki, wystarczy wytrawne, niezbyt ciężkie wino, najlepiej pinot noir. Zamiast łopatki możesz wziąć pręgę: dusi się pół godziny dłużej, ale sos jest po niej jeszcze gęstszy.",
+  "make_ahead": "Następnego dnia smakuje jeszcze lepiej. Ostudź, trzymaj w lodówce do 3 dni i odgrzewaj powoli, na małym ogniu. Natką posyp dopiero przed podaniem.",
+  "pairing": "Czerwony burgund albo inne pinot noir, najlepiej to samo, które poszło do garnka.",
+  "inspired_by": "kuchnia domowa Burgundii"
+ },
+ "ingredients": [
+  {"en": "For the marinade", "pl": "Marynata", "items": [
+   [750, "ml", "dry red wine", "1 bottle, such as Pinot Noir", "wytrawne czerwone wino", "1 butelka, np. pinot noir"],
+   [1, "", "onion", "quartered", "cebula", "pokrojona w ćwiartki"],
+   [1, "", "carrot", "thickly sliced", "marchewka", "grubo pokrojona"],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "rozgniecione"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [2, "", "sprigs of thyme", "", "gałązki tymianku", ""],
+   [1, "tsp", "black peppercorns", "", "ziarna czarnego pieprzu", ""]
+  ]},
+  {"en": "For the stew", "pl": "Gulasz", "items": [
+   [1200, "g", "beef chuck", "cut into 5 cm cubes", "łopatka wołowa", "pokrojona w kostkę 5 cm"],
+   [150, "g", "smoked bacon lardons", "or thick bacon, cut into strips", "wędzony boczek", "pokrojony w grube słupki"],
+   [2, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [2, "", "onions", "finely diced", "cebule", "drobno posiekane"],
+   [2, "", "carrots", "thickly sliced", "marchewki", "pokrojone w grube plasterki"],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [3, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [400, "ml", "beef stock", "low-salt", "bulion wołowy", "mało słony"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "For the garnish", "pl": "Dodatki", "items": [
+   [250, "g", "pearl onions", "about 20, peeled; or small shallots", "małe cebulki", "ok. 20 sztuk, obrane; mogą być drobne szalotki, ale nie marynowane"],
+   [300, "g", "chestnut mushrooms", "quartered", "pieczarki brązowe", "pokrojone w ćwiartki"],
+   [2, "tbsp", "unsalted butter", "", "masło", ""],
+   [150, "ml", "water", "100 ml for the onions, the rest for the stew if needed", "woda", "100 ml do cebulek, reszta w razie potrzeby do gulaszu"],
+   [1, "tsp", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "", "garlic clove", "thinly sliced", "ząbek czosnku", "cienko pokrojony"],
+   [1, "tbsp", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "baguette", "to serve, or boiled potatoes", "bagietka", "do podania; mogą być też ziemniaki z wody"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Marinate the beef", "Put the beef in a large glass or ceramic bowl with the quartered onion, sliced carrot, crushed garlic, bay leaves, thyme and peppercorns. Pour over the wine, cover and chill for 12–24 hours, turning the meat once or twice."],
+   "pl": ["Zamarynuj mięso", "Włóż mięso do dużej szklanej lub ceramicznej miski razem z ćwiartkami cebuli, marchewką, rozgniecionym czosnkiem, liśćmi laurowymi, tymiankiem i pieprzem w ziarnach. Zalej winem, przykryj i wstaw do lodówki na 12–24 godziny. Raz lub dwa razy przemieszaj."]},
+  {"timer": null,
+   "en": ["Drain and dry the beef", "Drain the beef over a bowl and keep the wine, bay leaves and thyme. Discard the vegetables and peppercorns, which have given up their flavour. Dry the meat very well with kitchen paper; wet meat stews instead of browning."],
+   "pl": ["Odcedź i osusz mięso", "Odcedź mięso nad miską. Zachowaj wino, liście laurowe i tymianek, a warzywa oraz ziarna pieprzu wyrzuć, bo oddały już smak marynacie. Wołowinę bardzo dokładnie osusz papierowym ręcznikiem, inaczej zamiast się zrumienić, zacznie się dusić."]},
+  {"timer": 20,
+   "en": ["Brown the bacon and beef", "Heat the oven to 160°C fan. In a heavy ovenproof casserole, fry the bacon over medium heat for 5 minutes, until the fat runs, then lift it out. Add the oil, turn up the heat and brown the beef in batches for about 15 minutes in total. Season it and set aside with the bacon."],
+   "pl": ["Zrumień boczek i wołowinę", "Nagrzej piekarnik do 160°C z termoobiegiem. W ciężkim garnku, który można wstawić do piekarnika, smaż boczek 5 minut na średnim ogniu, aż wytopi się tłuszcz, i wyjmij. Dolej olej, zwiększ ogień i partiami mocno obsmaż mięso, w sumie około 15 minut. Oprósz solą i pieprzem i odłóż do boczku."]},
+  {"timer": 8,
+   "en": ["Fry the vegetables", "Lower the heat to medium and cook the diced onions and carrots in the same pot for 5 minutes. Add the tomato purée and fry for 2 minutes, until it darkens. Sprinkle in the flour and stir for 1 minute."],
+   "pl": ["Podsmaż warzywa", "Zmniejsz ogień do średniego i w tym samym garnku smaż 5 minut posiekaną cebulę z plasterkami marchewki. Dodaj koncentrat i smaż 2 minuty, aż ściemnieje. Oprósz mąką i mieszaj jeszcze 1 minutę."]},
+  {"timer": null,
+   "en": ["Add the wine and stock", "Pour in the wine from the marinade and scrape up everything stuck to the bottom. Let it bubble for 5 minutes, then add the stock, bay leaves, thyme, beef and bacon. The liquid should just cover the meat; top up with 50 ml water if it does not."],
+   "pl": ["Wlej wino i bulion", "Wlej wino z marynaty i zeskrob z dna wszystko, co przywarło. Gotuj 5 minut, po czym dodaj bulion, liście laurowe, tymianek, wołowinę i boczek. Płyn powinien ledwo zakrywać mięso. Jeśli go brakuje, dolej 50 ml wody."]},
+  {"timer": 165,
+   "en": ["Braise in the oven", "Bring to a simmer, cover and put in the oven for 2.5–3 hours, until the beef falls apart under a fork and the sauce coats a spoon. If the sauce is thin, take the lid off for the last 20 minutes."],
+   "pl": ["Duś w piekarniku", "Doprowadź do lekkiego wrzenia, przykryj i wstaw do piekarnika na 2,5–3 godziny. Mięso ma się rozpadać pod widelcem, a sos oblepiać łyżkę. Jeśli jest za rzadki, na ostatnie 20 minut zdejmij pokrywkę."]},
+  {"timer": 15,
+   "en": ["Glaze the small onions", "Melt half the butter in a frying pan, add the pearl onions, the sugar and 100 ml water. Cover and cook over medium heat for 10 minutes, until tender, then uncover and cook for about 5 minutes more, shaking the pan, until golden and shiny."],
+   "pl": ["Zglazuruj cebulki", "Na patelni rozpuść połowę masła, dodaj cebulki, cukier i 100 ml wody. Duś pod przykryciem na średnim ogniu 10 minut, aż zmiękną. Zdejmij pokrywkę i smaż jeszcze około 5 minut, potrząsając patelnią, aż będą złote i błyszczące."]},
+  {"timer": 8,
+   "en": ["Fry the mushrooms", "Fry the mushrooms in the rest of the butter over a high heat for 6–8 minutes, until their liquid has gone and they are well browned. Add the sliced garlic for the last minute and season lightly."],
+   "pl": ["Usmaż pieczarki", "Pieczarki smaż na reszcie masła na dużym ogniu 6–8 minut, aż odparuje z nich woda i dobrze się zrumienią. Pod sam koniec dorzuć pokrojony czosnek i lekko posól."]},
+  {"timer": 5,
+   "en": ["Finish and serve", "Remove the bay leaves and thyme. Stir the onions and mushrooms into the stew, heat through for 5 minutes and season with salt and pepper. Scatter with parsley and serve with baguette to mop up the sauce."],
+   "pl": ["Połącz i podaj", "Wyjmij liście laurowe i tymianek. Dodaj do gulaszu cebulki i pieczarki, podgrzewaj 5 minut i dopraw solą oraz pieprzem. Posyp natką i podaj z bagietką, żeby było czym zebrać sos."]}
+ ]
+}

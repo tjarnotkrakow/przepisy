@@ -1,0 +1,78 @@
+{
+ "slug": "smoked-salmon-wheaten",
+ "category": "Starter",
+ "country": "Ireland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 35, "rest": 30},
+ "serves": 4,
+ "kcal_est": 430,
+ "en": {
+  "title": "Smoked Salmon on Wheaten Bread",
+  "subtitle": "Home-baked Irish brown soda bread with smoked salmon and horseradish cream",
+  "cuisine": "Irish",
+  "tags": ["fish", "bread", "brunch"],
+  "intro": "In Ireland smoked salmon and brown soda bread turn up at Christmas, at weddings and on every other pub menu. The bread, called wheaten in the north, needs no yeast and no kneading, and it is in the oven after ten minutes of work. A little horseradish and lemon is all the fish needs.",
+  "chef_tip": "Take the salmon out of the fridge 15 minutes before serving: very cold fish tastes of little. Choose cold-smoked salmon in thin slices, not the hot-smoked kind that flakes.",
+  "make_ahead": "The bread is best on the day it is baked, but toasted it is still good after 2 days. The horseradish cream can be mixed a day ahead and kept in the fridge.",
+  "pairing": "Irish stout, or a dry white such as Muscadet.",
+  "inspired_by": "Irish pubs and home bakers"
+ },
+ "pl": {
+  "title": "Wędzony łosoś na irlandzkim chlebie sodowym",
+  "subtitle": "Domowy ciemny chleb bez drożdży, wędzony łosoś i krem chrzanowy",
+  "cuisine": "irlandzka",
+  "tags": ["ryby", "pieczywo", "na brunch"],
+  "intro": "W Irlandii wędzonego łososia na ciemnym chlebie sodowym podaje się na Boże Narodzenie, na weselach i w co drugim pubie. Chleb, na północy wyspy zwany wheaten, piecze się bez drożdży i bez wyrabiania, więc już po dziesięciu minutach pracy trafia do piekarnika. Do ryby wystarczy odrobina chrzanu i cytryny.",
+  "chef_tip": "Wyjmij łososia z lodówki 15 minut przed podaniem, bo mocno schłodzony prawie nie ma smaku. Kup rybę wędzoną na zimno, w cienkich plastrach. Ta wędzona na gorąco rozpada się na kawałki.",
+  "make_ahead": "Chleb jest najlepszy w dniu pieczenia, ale opieczony smakuje dobrze jeszcze przez 2 dni. Krem chrzanowy możesz zrobić dzień wcześniej i trzymać w lodówce.",
+  "pairing": "Irlandzki stout albo wytrawne białe wino, np. muscadet.",
+  "inspired_by": "irlandzkie puby i domowe wypieki"
+ },
+ "ingredients": [
+  {"en": "For the bread", "pl": "Chleb", "items": [
+   [200, "g", "wholegrain wheaten flour", "coarse wholemeal", "pełnoziarnista mąka pszenna", "typ 1850 lub 2000"],
+   [50, "g", "plain white flour", "plus a little for dusting", "mąka pszenna", "typ 550, i trochę do podsypania"],
+   [0.5, "tsp", "bicarbonate of soda", "", "soda oczyszczona", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [15, "g", "unsalted butter", "cold, diced", "masło", "zimne, pokrojone w kostkę"],
+   [220, "ml", "buttermilk", "cold", "maślanka", "zimna"]
+  ]},
+  {"en": "For the horseradish cream", "pl": "Krem chrzanowy", "items": [
+   [120, "g", "crème fraîche", "or thick soured cream", "crème fraîche", "albo gęsta śmietana 18%"],
+   [2, "tbsp", "horseradish cream", "or 1 tbsp freshly grated horseradish", "chrzan śmietankowy", "albo 1 łyżka świeżo startego chrzanu"],
+   [1, "tsp", "lemon juice", "", "sok z cytryny", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "ground black pepper", "to taste", "mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [200, "g", "Irish smoked salmon", "cold-smoked, thinly sliced", "wędzony łosoś", "najlepiej irlandzki, wędzony na zimno, w cienkich plastrach"],
+   [1, "", "lemon", "cut into wedges", "cytryna", "pokrojona w ósemki"],
+   [null, "", "capers", "in brine, drained, to serve", "kapary", "z zalewy, odsączone, do podania"],
+   [null, "", "mixed leaves", "to serve", "mieszanka sałat", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the dry ingredients", "Heat the oven to 200°C fan and line a baking tray with baking paper. Mix the wheaten and plain flour, the bicarbonate of soda and the salt in a large bowl, then rub in the cold butter with your fingertips until it disappears."],
+   "pl": ["Wymieszaj suche składniki", "Nagrzej piekarnik do 200°C z termoobiegiem, blachę wyłóż papierem do pieczenia. W dużej misce wymieszaj obie mąki, sodę i sól. Dodaj zimne masło i rozetrzyj je palcami z mąką, aż znikną grudki."]},
+  {"timer": null,
+   "en": ["Add the buttermilk", "Pour in the cold buttermilk and stir quickly with a knife until you have a soft, sticky dough. Bring it together with floured hands but do not knead it, or the bread will be tough."],
+   "pl": ["Wlej maślankę", "Wlej zimną maślankę i szybko wymieszaj nożem na miękkie, lepkie ciasto. Dłońmi oprószonymi mąką zbierz je w kulę, ale nie wyrabiaj, bo chleb będzie twardy."]},
+  {"timer": null,
+   "en": ["Shape the loaf", "Put the dough on the lined tray and pat it into a round about 3 cm thick. Dust with flour and cut a cross in the top, about 1 cm deep, so the middle bakes evenly."],
+   "pl": ["Uformuj bochenek", "Przełóż ciasto na blachę i uformuj okrągły, płaski bochenek o grubości około 3 cm. Oprósz mąką i natnij z wierzchu na krzyż, na głębokość około 1 cm, żeby środek dobrze się upiekł."]},
+  {"timer": 30,
+   "en": ["Bake", "Bake for 25–30 minutes, until the crust is well browned and the loaf sounds hollow when you tap the base."],
+   "pl": ["Upiecz", "Piecz 25–30 minut, aż skórka mocno się zrumieni, a bochenek będzie głucho brzmiał, gdy postukasz go od spodu."]},
+  {"timer": 30,
+   "en": ["Cool the bread", "Leave the loaf on a wire rack for at least 30 minutes. If you cut it hot, the crumb will be gummy."],
+   "pl": ["Ostudź chleb", "Zostaw bochenek na kratce na co najmniej 30 minut. Krojony na gorąco będzie w środku kleisty."]},
+  {"timer": null,
+   "en": ["Mix the horseradish cream", "Stir the crème fraîche with the horseradish and lemon juice, and season with salt and pepper. It should be sharp but not fierce."],
+   "pl": ["Zrób krem chrzanowy", "Wymieszaj crème fraîche z chrzanem i sokiem z cytryny, dopraw solą i pieprzem. Krem powinien być wyraźnie chrzanowy, ale nie może zagłuszyć ryby."]},
+  {"timer": null,
+   "en": ["Toast and assemble", "Cut the loaf into 8 slices about 1.5 cm thick and toast them in a dry frying pan for 1 minute on each side. Spread with the horseradish cream, lay the salmon on top and scatter with capers. Serve with the mixed leaves and lemon wedges."],
+   "pl": ["Opiecz chleb i złóż kanapki", "Pokrój chleb na 8 kromek o grubości około 1,5 cm i opiekaj na suchej patelni po 1 minucie z każdej strony. Posmaruj kremem chrzanowym, ułóż na nim łososia i posyp kaparami. Podaj z sałatą i cząstkami cytryny."]}
+ ]
+}

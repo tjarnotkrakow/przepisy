@@ -1,0 +1,74 @@
+{
+ "slug": "chorba-frik",
+ "category": "Soup",
+ "country": "Algeria",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 100, "rest": 0},
+ "serves": 6,
+ "kcal_est": 425,
+ "en": {
+  "title": "Chorba Frik",
+  "subtitle": "Light red lamb soup with cracked freekeh, chickpeas, coriander and dried mint",
+  "cuisine": "Algerian",
+  "tags": ["lamb", "ramadan", "beans", "family dinner"],
+  "intro": "In many Algerian homes a pot of chorba frik is on the stove every evening of Ramadan. Frik is wheat picked green and roasted over fire, so the soup has a faint smokiness without any smoked meat in it. It should be red and quite thin, with small cubes of lamb, a few chickpeas and grain that has just burst open. Lemon goes in at the table.",
+  "chef_tip": "Buy cracked freekeh, sold in Middle Eastern shops and health food stores. If you can only get whole grains, pulse them briefly in a coffee grinder. Coarse bulgur works too, but you will miss the smoky taste.",
+  "make_ahead": "The soup keeps for 3 days in the fridge. The grain goes on swelling, so thin it with water and check the salt when you reheat it.",
+  "pairing": "Dates and a glass of leben, the North African buttermilk, with bourek on the side.",
+  "inspired_by": "Ramadan evenings in eastern Algeria"
+ },
+ "pl": {
+  "title": "Chorba frik",
+  "subtitle": "Czerwona zupa z jagnięciną, zieloną pszenicą freekeh, ciecierzycą, kolendrą i suszoną miętą",
+  "cuisine": "algierska",
+  "tags": ["jagnięcina", "ramadan", "strączki", "rodzinny obiad"],
+  "intro": "Przez cały ramadan w wielu algierskich domach ta zupa stoi na kuchence co wieczór. Frik, u nas sprzedawany jako freekeh, to pszenica zebrana na zielono i opalana w ogniu, dlatego zupa lekko pachnie dymem, choć nie ma w niej nic wędzonego. Powinna być czerwona i raczej rzadka, z drobną kostką jagnięciny i ziarnem, które ledwo popękało. Cytrynę każdy wyciska sobie sam.",
+  "chef_tip": "Szukaj łamanego freekeh w sklepach arabskich i ze zdrową żywnością. Całe ziarno rozdrobnij krótko w młynku do kawy. Można wziąć gruby bulgur, tylko zabraknie wtedy dymnego aromatu.",
+  "make_ahead": "W lodówce postoi 3 dni. Ziarno dalej pęcznieje, więc przy odgrzewaniu dolej wody i sprawdź sól.",
+  "pairing": "Daktyle i szklanka lebenu albo zwykłej maślanki, a obok chrupiący burek.",
+  "inspired_by": "ramadanowe wieczory we wschodniej Algierii"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [500, "g", "lamb shoulder", "boneless, in 1.5 cm cubes", "łopatka jagnięca", "bez kości, w kostce 1,5 cm"],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [2, "", "onions", "about 120 g each, finely chopped", "cebule", "po ok. 120 g, drobno posiekane"],
+   [1, "", "celery stick", "with leaves, finely chopped", "łodyga selera naciowego", "z listkami, drobno posiekana"],
+   [1.5, "tsp", "ras el hanout", "", "ras el hanout", ""],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [400, "g", "tomatoes", "grated, skins discarded", "pomidory", "starte na tarce, bez skórki"],
+   [2000, "ml", "water", "", "woda", ""],
+   [120, "g", "freekeh", "cracked", "freekeh", "łamane"],
+   [240, "g", "tinned chickpeas", "drained weight", "ciecierzyca z puszki", "waga po odsączeniu"],
+   [40, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [1, "tbsp", "dried mint", "", "suszona mięta", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "", "lemons", "cut into wedges", "cytryny", "w ćwiartkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Sweat the lamb and onions", "Heat the olive oil in a large pot over medium heat. Add the lamb, onions, celery and half the coriander and cook for 12 minutes, stirring often. The meat should lose its raw colour and the onions go soft, but nothing needs to brown."],
+   "pl": ["Podduś mięso z cebulą", "W dużym garnku rozgrzej oliwę na średnim ogniu. Wrzuć jagnięcinę, cebulę, seler i połowę kolendry, duś 12 minut i często mieszaj. Mięso ma zmienić kolor, a cebula zmięknąć. Nic nie musi się rumienić."]},
+  {"timer": 5,
+   "en": ["Add spices and tomato", "Stir in the ras el hanout, paprika, pepper and salt, then the tomato purée. After 1 minute add the grated tomatoes and cook for 4 minutes, until the oil on the surface turns red."],
+   "pl": ["Dodaj przyprawy i pomidory", "Wsyp ras el hanout, paprykę, pieprz i sól, dołóż koncentrat. Po 1 minucie dodaj starte pomidory i smaż 4 minuty, aż tłuszcz na wierzchu zrobi się czerwony."]},
+  {"timer": 50,
+   "en": ["Simmer the broth", "Pour in the 2000 ml of water, bring to the boil and skim if needed. Cover and simmer over low heat for 50 minutes, until the lamb is almost tender."],
+   "pl": ["Gotuj wywar", "Wlej 2000 ml wody, zagotuj i w razie potrzeby zbierz pianę. Przykryj i gotuj na małym ogniu 50 minut, aż jagnięcina będzie prawie miękka."]},
+  {"timer": 25,
+   "en": ["Cook the freekeh", "Rinse the freekeh in a sieve and check it for small stones. Tip it into the pot and simmer for 25 minutes, stirring from time to time, because the grain likes to stick to the bottom."],
+   "pl": ["Wsyp freekeh", "Przepłucz ziarno na sicie i sprawdź, czy nie ma w nim kamyków. Wsyp do garnka i gotuj 25 minut. Od czasu do czasu zamieszaj, bo freekeh lubi przywierać do dna."]},
+  {"timer": 8,
+   "en": ["Add the chickpeas", "Add the chickpeas and cook for 8 minutes more. The grain should be soft and slightly burst, and the soup should still pour easily from the ladle; add some boiling water if it has thickened too much."],
+   "pl": ["Dołóż ciecierzycę", "Dodaj ciecierzycę i gotuj jeszcze 8 minut. Ziarno powinno być miękkie i lekko popękane, a zupa swobodnie spływać z chochli. Jeśli zgęstniała za bardzo, dolej trochę wrzątku."]},
+  {"timer": null,
+   "en": ["Finish with herbs", "Rub the dried mint between your palms into the pot, stir in the rest of the coriander and turn off the heat. Taste for salt. Ladle into bowls and serve with the lemon wedges."],
+   "pl": ["Dodaj zioła i podaj", "Suszoną miętę rozetrzyj w dłoniach prosto nad garnkiem, wsyp resztę kolendry i wyłącz ogień. Spróbuj i w razie potrzeby dosól. Rozlej do misek i podaj z ćwiartkami cytryny."]}
+ ]
+}

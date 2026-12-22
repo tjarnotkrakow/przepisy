@@ -1,0 +1,81 @@
+{
+ "slug": "jamaican-beef-patties",
+ "category": "Starter",
+ "country": "Jamaica",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 60, "cook": 50, "rest": 60},
+ "serves": 8,
+ "kcal_est": 530,
+ "en": {
+  "title": "Jamaican Beef Patties",
+  "subtitle": "Baked half-moons of turmeric pastry with a hot, moist filling of minced beef",
+  "cuisine": "Jamaican",
+  "tags": ["pastry", "beef", "street food", "oven"],
+  "intro": "Jamaicans buy a patty at lunchtime and often tuck it inside a soft coco bread, pastry in bread and all. The yellow case is flaky and a little salty, and the beef inside is finely minced, hot with Scotch bonnet and bound with breadcrumbs into something closer to a thick sauce than a dry stuffing.",
+  "chef_tip": "Work quickly and keep the fat cold, because the flakes come from pieces of butter and suet left in the dough. Let the filling cool completely: a warm one melts the pastry and the patties leak.",
+  "make_ahead": "Freeze the raw patties on a tray, then bag them; they keep for 2 months. Bake from frozen, adding about 8 minutes. Baked ones reheat well at 170°C fan for 10 minutes.",
+  "pairing": "Ginger beer or a cold lager, and a few drops of Scotch bonnet sauce.",
+  "inspired_by": "patty shops of Kingston"
+ },
+ "pl": {
+  "title": "Jamajskie paszteciki z wołowiną",
+  "subtitle": "Półksiężyce z żółtego ciasta z kurkumą, z ostrym i soczystym farszem z mielonej wołowiny",
+  "cuisine": "jamajska",
+  "tags": ["wypieki", "wołowina", "street food", "z piekarnika"],
+  "intro": "Na Jamajce patty to szybki lunch z piekarni, często wkładany jeszcze do miękkiej bułki coco bread. Listkujące się, lekko słone ciasto jest żółte od kurkumy. W środku jest drobno zmielona wołowina z ostrą papryczką, zagęszczona bułką tartą, bardziej jak gęsty sos niż suchy farsz.",
+  "chef_tip": "Pracuj szybko i pilnuj, żeby tłuszcz był zimny, bo ciasto listkuje się dzięki kawałkom masła i łoju. Farsz musi zupełnie wystygnąć. Ciepły rozpuści tłuszcz i paszteciki się rozkleją.",
+  "make_ahead": "Surowe paszteciki zamroź na tacy, a potem przełóż do woreczka – wytrzymają 2 miesiące. Piecz bez rozmrażania, około 8 minut dłużej. Upieczone odgrzewaj 10 minut w 170°C z termoobiegiem.",
+  "pairing": "Piwo imbirowe albo zimny lager i kilka kropel ostrego sosu z papryczek.",
+  "inspired_by": "piekarnie z patties w Kingston"
+ },
+ "ingredients": [
+  {"en": "For the pastry", "pl": "Ciasto", "items": [
+   [400, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "typ 450–550, plus trochę do podsypania"],
+   [2, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [120, "g", "unsalted butter", "very cold, cut into 1 cm cubes", "masło", "bardzo zimne, w kostkach 1 cm"],
+   [80, "g", "beef suet", "chilled, grated; or lard", "łój wołowy", "schłodzony, starty; albo smalec"],
+   [120, "ml", "iced water", "", "woda z lodem", ""],
+   [1, "tbsp", "white vinegar", "", "ocet spirytusowy", ""]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [1, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "", "onion", "about 120 g, very finely chopped", "cebula", "ok. 120 g, bardzo drobno posiekana"],
+   [3, "", "spring onions", "finely chopped", "dymki", "drobno posiekane"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "", "Scotch bonnet chilli", "or habanero, deseeded, finely chopped", "papryczka scotch bonnet", "albo habanero, bez pestek, drobno posiekana"],
+   [400, "g", "beef mince", "15–20% fat", "mielona wołowina", "15–20% tłuszczu"],
+   [1, "tsp", "dried thyme", "", "suszony tymianek", ""],
+   [1, "tsp", "ground allspice", "", "ziele angielskie mielone", ""],
+   [1, "tsp", "curry powder", "", "curry w proszku", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [200, "ml", "water", "", "woda", ""],
+   [40, "g", "breadcrumbs", "", "bułka tarta", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Rub in the fat", "Mix the flour, turmeric and 1 tsp of salt in a wide bowl. Add the cold butter and suet and rub them in briefly with your fingertips. Stop while there are still pieces the size of peas."],
+   "pl": ["Rozetrzyj tłuszcz z mąką", "W szerokiej misce wymieszaj mąkę, kurkumę i 1 łyżeczkę soli. Dodaj zimne masło i łój i szybko rozetrzyj opuszkami palców. Przestań, kiedy w mące są jeszcze grudki wielkości ziaren grochu."]},
+  {"timer": 60,
+   "en": ["Bring the dough together", "Stir the iced water with the vinegar, sprinkle it over the flour and mix with a fork, then press the dough into a lump without kneading. Flatten it into a block, wrap it and chill for 60 minutes."],
+   "pl": ["Połącz ciasto", "Wymieszaj wodę z lodem z octem (sam lód wyjmij), skrop mąkę i zamieszaj widelcem. Zbierz ciasto w jedną bryłę, nie wyrabiając. Spłaszcz je, zawiń w folię i wstaw do lodówki na 60 minut."]},
+  {"timer": 15,
+   "en": ["Cook the beef", "Fry the onion in the oil over medium heat for 5 minutes. Add the spring onions, garlic and Scotch bonnet for 1 minute, then the beef, thyme, allspice, curry powder, pepper and 1 tsp of salt. Cook for 8 minutes, breaking the meat up until no lumps are left."],
+   "pl": ["Podsmaż wołowinę", "Zeszklij cebulę na oleju na średnim ogniu, około 5 minut. Dodaj dymkę, czosnek i papryczkę, a po 1 minucie mięso, tymianek, ziele angielskie, curry, pieprz i 1 łyżeczkę soli. Smaż 8 minut, rozbijając mięso łyżką, aż nie będzie grudek."]},
+  {"timer": 6,
+   "en": ["Bind the filling", "Pour in 200 ml of water, stir in the breadcrumbs and simmer for about 6 minutes, until the filling is thick and moist and a spoon leaves a trail in it. Spread it on a plate and let it cool completely."],
+   "pl": ["Zagęść farsz", "Wlej 200 ml wody, wsyp bułkę tartą i duś około 6 minut, aż farsz będzie gęsty, ale wilgotny, a łyżka zostawi w nim ślad. Rozłóż go cienko na talerzu i całkowicie wystudź."]},
+  {"timer": null,
+   "en": ["Roll the pastry", "Heat the oven to 190°C fan. Cut the dough into 8 equal pieces and roll each one on a floured surface into a circle about 18 cm across and 3 mm thick. Trim the edges round a small plate if you want them neat."],
+   "pl": ["Rozwałkuj ciasto", "Rozgrzej piekarnik do 190°C z termoobiegiem. Podziel ciasto na 8 równych części i każdą rozwałkuj na podsypanym mąką blacie na placek o średnicy około 18 cm i grubości 3 mm. Jeśli zależy ci na równych brzegach, obetnij je nożem wokół talerzyka."]},
+  {"timer": null,
+   "en": ["Fill and seal", "Put an eighth of the filling on one half of each circle, leaving a 1.5 cm border. Moisten the edge with water, fold over, press out the air and crimp firmly with a fork. Prick each patty once on top and lay them on a lined tray."],
+   "pl": ["Nałóż farsz i sklej", "Na połowie każdego placka rozłóż jedną ósmą farszu, zostawiając 1,5 cm brzegu. Zwilż brzeg wodą, złóż placek na pół, wypchnij powietrze i mocno dociśnij widelcem. Nakłuj raz z wierzchu i układaj na blasze z papierem do pieczenia."]},
+  {"timer": 28,
+   "en": ["Bake", "Bake for 25–28 minutes, until the pastry is firm and dry and the crimped edges begin to turn golden. Leave for 5 minutes before eating, as the filling stays very hot. One patty per person makes a generous starter."],
+   "pl": ["Upiecz", "Piecz 25–28 minut, aż ciasto będzie sztywne i suche, a brzegi zaczną się złocić. Przed jedzeniem odczekaj 5 minut, bo farsz długo trzyma temperaturę. Jeden pasztecik na osobę to solidna przystawka."]}
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "karjalanpiirakat",
+ "category": "Starter",
+ "country": "Finland",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 70, "cook": 90, "rest": 70},
+ "serves": 8,
+ "kcal_est": 420,
+ "en": {
+  "title": "Karjalanpiirakat",
+  "subtitle": "Karelian pasties: thin rye crust, rice porridge and chopped egg butter",
+  "cuisine": "Finnish",
+  "tags": ["pastry", "rice", "breakfast", "snack"],
+  "intro": "Finns eat these oval pasties for breakfast, with soup, at weddings and from the supermarket freezer on a Tuesday. The recipe comes from Karelia and spread across the country with people resettled after the war. The rye crust is rolled so thin that you can almost see through it; the filling is plain, milky rice porridge.",
+  "chef_tip": "Roll with plenty of rye flour and turn the discs often. If they shrink back, leave them for 5 minutes under a cloth and roll again. The oven has to be really hot, or the crust dries out before it browns.",
+  "make_ahead": "Cook the porridge the day before and keep it in the fridge. Baked pasties freeze for 3 months; reheat them from frozen for 8–10 minutes at 200°C.",
+  "pairing": "Filter coffee, or a glass of cold milk or buttermilk.",
+  "inspired_by": "Karelian home baking"
+ },
+ "pl": {
+  "title": "Karjalanpiirakat",
+  "subtitle": "Karelskie pierożki z cienkiego ciasta żytniego z ryżem na mleku i masłem jajecznym",
+  "cuisine": "fińska",
+  "tags": ["wypieki", "ryż", "na śniadanie", "przekąska"],
+  "intro": "Mają kształt łódki, marszczone brzegi i ciasto żytnie tak cienkie, że prawie prześwituje. W środku jest gęsty ryż na mleku, ale słony, nie słodki. Pochodzą z Karelii, a do reszty Finlandii trafiły razem z ludźmi przesiedlonymi stamtąd po wojnie. Dziś je się je na śniadanie, do zupy i na weselach, najchętniej z masłem utartym z jajkiem na twardo.",
+  "chef_tip": "Podsypuj ciasto mąką żytnią i często obracaj placki. Jeśli się kurczą, daj im odpocząć 5 minut pod ściereczką i wałkuj dalej. Piekarnik musi być naprawdę gorący, bo w chłodniejszym ciasto wyschnie, zanim się zrumieni.",
+  "make_ahead": "Ryż na mleku ugotuj dzień wcześniej i trzymaj w lodówce. Upieczone pierożki można mrozić przez 3 miesiące, a potem bez rozmrażania podgrzać 8–10 minut w 200°C.",
+  "pairing": "Kawa przelewowa, zimne mleko albo maślanka.",
+  "inspired_by": "domowe wypieki z Karelii"
+ },
+ "ingredients": [
+  {"en": "For the rice porridge", "pl": "Ryż na mleku", "items": [
+   [300, "ml", "water", "", "woda", ""],
+   [180, "g", "pudding rice", "", "ryż okrągłoziarnisty", ""],
+   [750, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the rye crust", "pl": "Ciasto żytnie", "items": [
+   [200, "g", "rye flour", "plus 2–3 tablespoons for rolling", "mąka żytnia", "oraz 2–3 łyżki do podsypywania"],
+   [50, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [150, "ml", "cold water", "", "zimna woda", ""]
+  ]},
+  {"en": "For brushing", "pl": "Do smarowania", "items": [
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [3, "tbsp", "whole milk", "", "mleko 3,2%", ""]
+  ]},
+  {"en": "For the egg butter", "pl": "Masło jajeczne", "items": [
+   [3, "", "eggs", "", "jajka", ""],
+   [100, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 45,
+   "en": ["Cook the porridge", "Bring the 300 ml of water to the boil, add the rice and simmer until the water has been absorbed. Pour in the 750 ml of milk, bring back to a simmer and cook over the lowest heat for 45 minutes, stirring often, until thick enough to hold its shape. Stir in 1 teaspoon of salt."],
+   "pl": ["Ugotuj ryż na mleku", "Zagotuj 300 ml wody, wsyp ryż i gotuj na małym ogniu, aż ją wchłonie. Wlej 750 ml mleka, zagotuj i trzymaj na najmniejszym ogniu 45 minut, często mieszając, bo mleko lubi się przypalić. Ryż ma być tak gęsty, żeby nie spływał z łyżki. Dodaj 1 łyżeczkę soli."]},
+  {"timer": 60,
+   "en": ["Cool the filling", "Spread the porridge on a tray or wide plate, cover the surface and leave for about 60 minutes, until cold. Warm porridge would soak the thin crust."],
+   "pl": ["Ostudź farsz", "Rozłóż ryż na tacy lub szerokim talerzu, przykryj i zostaw na około 60 minut, aż wystygnie. Od ciepłego farszu cienkie ciasto by rozmokło."]},
+  {"timer": 9,
+   "en": ["Make the egg butter", "Boil the eggs for 9 minutes, cool under cold water and peel. Chop them finely and mash with the 100 g of soft butter and ¼ teaspoon of salt. Leave at room temperature, so it spreads easily."],
+   "pl": ["Utrzyj masło z jajkiem", "Gotuj jajka 9 minut, schłodź pod zimną wodą i obierz. Drobno je posiekaj i rozetrzyj widelcem z 100 g miękkiego masła i ¼ łyżeczki soli. Nie wkładaj do lodówki, żeby masło dało się rozsmarować."]},
+  {"timer": null,
+   "en": ["Mix and divide the dough", "Mix the rye flour, plain flour and 1 teaspoon of salt with the cold water and knead briefly to a firm, slightly sticky dough. Roll it into a log, cut into 16 pieces of about 25 g and cover them with a damp cloth."],
+   "pl": ["Zagnieć i podziel ciasto", "Połącz mąkę żytnią, mąkę pszenną i 1 łyżeczkę soli z zimną wodą i krótko zagnieć. Ciasto będzie zwarte i trochę lepkie. Uformuj z niego wałek, pokrój na 16 kawałków po około 25 g i przykryj wilgotną ściereczką."]},
+  {"timer": null,
+   "en": ["Roll the crusts", "On a surface dusted with rye flour, flatten each piece and roll it into an oval about 16 cm long and 1 mm thick. Brush off the loose flour and stack the finished crusts, with a little rye flour in between, under a cloth."],
+   "pl": ["Rozwałkuj placki", "Stolnicę posyp mąką żytnią. Każdy kawałek spłaszcz i rozwałkuj na owal długości około 16 cm i grubości 1 mm. Strząśnij nadmiar mąki. Gotowe placki układaj jeden na drugim, lekko podsypane, pod ściereczką."]},
+  {"timer": null,
+   "en": ["Fill and crimp", "Heat the oven to 250°C fan with a baking tray inside. Spread 2 heaped tablespoons of porridge, about 60 g, along each oval, leaving 1.5 cm free all round. Fold the edges in over the filling and pinch them into small pleats with your forefingers. The middle stays open."],
+   "pl": ["Nałóż farsz i zmarszcz brzegi", "Rozgrzej piekarnik do 250°C z termoobiegiem, razem z blachą. Na każdym owalu rozsmaruj 2 czubate łyżki ryżu, około 60 g, zostawiając 1,5 cm wolnego brzegu. Zawiń brzegi na farsz i palcami wskazującymi zaszczypuj je w drobne fałdki. Środek zostaje odkryty."]},
+  {"timer": 14,
+   "en": ["Bake very hot", "Slide the pasties, on baking paper, onto the hot tray in two batches. Bake each batch for 12–15 minutes, until the rice has brown spots and the edges are firm."],
+   "pl": ["Upiecz w wysokiej temperaturze", "Zsuń pierożki razem z papierem do pieczenia na gorącą blachę, w dwóch partiach. Piecz każdą 12–15 minut, aż na ryżu pojawią się brązowe plamki, a brzegi stwardnieją."]},
+  {"timer": 10,
+   "en": ["Brush, soften and serve", "Melt the 50 g of butter with the 3 tablespoons of milk and brush the hot pasties generously on both sides. Stack them under a cloth for 10 minutes, so the crust softens. Serve 2 per person, warm, with the egg butter on top."],
+   "pl": ["Posmaruj i podaj", "Rozpuść 50 g masła z 3 łyżkami mleka i obficie posmaruj gorące pierożki z obu stron. Ułóż je w stos i przykryj ściereczką na 10 minut, żeby ciasto zmiękło. Podawaj ciepłe, po 2 na osobę, z masłem jajecznym na wierzchu."]}
+ ]
+}

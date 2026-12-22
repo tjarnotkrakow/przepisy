@@ -1,0 +1,61 @@
+{
+ "slug": "zabaione",
+ "category": "Dessert",
+ "country": "Italy",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 10, "cook": 10, "rest": 0},
+ "serves": 4,
+ "kcal_est": 240,
+ "en": {
+  "title": "Zabaione",
+  "subtitle": "Warm Marsala and egg yolk foam with strawberries",
+  "cuisine": "Italian",
+  "tags": ["custard", "eggs", "quick", "fruit"],
+  "intro": "Three ingredients, one bowl and ten minutes of whisking: yolks, sugar and Marsala swell over hot water into a warm foam as thick as lightly whipped cream. It tastes of egg and fortified wine, sweet with a slight edge, and it goes to the table at once, because it begins to sink after a few minutes.",
+  "chef_tip": "The old Piedmontese measure is half an eggshell of Marsala per yolk and a tablespoon of sugar, so the recipe is easy to scale. If the bowl feels too hot to touch, lift it off the pan for a moment and keep whisking.",
+  "make_ahead": "Warm zabaione cannot wait. For a cold version, whisk it over iced water until cool, fold in 150 ml of whipped cream and keep in the fridge for up to 24 hours.",
+  "pairing": "The same Marsala, well chilled, and a few cantucci or sponge fingers for dipping.",
+  "inspired_by": "Home cooking of Piedmont"
+ },
+ "pl": {
+  "title": "Zabaione",
+  "subtitle": "Ciepła pianka z żółtek i marsali, podana z truskawkami",
+  "cuisine": "włoska",
+  "tags": ["krem", "jajka", "szybkie", "owoce"],
+  "intro": "Najprościej powiedzieć, że to włoski kogel-mogel z winem, tyle że ubijany na parze. Żółtka z cukrem i marsalą rosną nad gorącą wodą w ciepłą piankę, gęstą jak lekko ubita śmietanka. Smakuje żółtkiem i winem, jest słodka, ale nie mdła, i trzeba ją zjeść od razu, bo po kilku minutach zaczyna opadać.",
+  "chef_tip": "Dawna piemoncka miara to pół skorupki marsali i łyżka cukru na jedno żółtko, więc porcję łatwo przeliczyć. Gdy miska zaczyna parzyć w palce, zdejmij ją na chwilę z garnka, ale nie przerywaj ubijania.",
+  "make_ahead": "Ciepłe zabaione musi trafić na stół od razu. Wersję na zimno ubijaj dalej nad wodą z lodem, aż ostygnie, wmieszaj 150 ml ubitej śmietanki i trzymaj w lodówce najwyżej 24 godziny.",
+  "pairing": "Ta sama marsala, mocno schłodzona, i kilka cantucci albo podłużnych biszkoptów do maczania.",
+  "inspired_by": "domowa kuchnia Piemontu"
+ },
+ "ingredients": [
+  {"en": "For the zabaione", "pl": "Zabaione", "items": [
+   [6, "", "egg yolks", "from very fresh eggs", "żółtek", "z bardzo świeżych jajek"],
+   [90, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [120, "ml", "Marsala", "dry (secco)", "marsala", "wytrawna (secco)"],
+   [500, "ml", "water", "for the bain-marie", "woda", "do kąpieli wodnej"]
+  ]},
+  {"en": "For the fruit", "pl": "Owoce", "items": [
+   [300, "g", "strawberries", "or raspberries", "truskawki", "albo maliny"],
+   [1, "tsp", "caster sugar", "", "cukier drobny do wypieków", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the fruit", "Hull and quarter the strawberries; leave raspberries whole. Toss with 1 teaspoon of sugar and divide between 4 glasses. Do it first, as there will be no time later."],
+   "pl": ["Przygotuj owoce", "Truskawki odszypułkuj i pokrój na ćwiartki, maliny zostaw w całości. Wymieszaj z 1 łyżeczką cukru i rozłóż do 4 pucharków. Zrób to na początku, bo potem nie będzie kiedy."]},
+  {"timer": null,
+   "en": ["Heat the water", "Bring the water to the boil in a saucepan and turn it down until it barely simmers. Choose a large metal or glass bowl that sits on the rim without its base touching the water."],
+   "pl": ["Podgrzej wodę", "Zagotuj wodę w rondlu i zmniejsz ogień tak, żeby ledwie mrugała. Weź dużą metalową albo szklaną miskę, która oprze się o brzeg rondla i nie dotknie dnem wody."]},
+  {"timer": 2,
+   "en": ["Beat yolks with sugar", "Off the heat, whisk the yolks with the 90 g of sugar in the bowl for about 2 minutes, until pale and thick. Pour in the Marsala in a thin stream, whisking all the time."],
+   "pl": ["Utrzyj żółtka z cukrem", "Zanim postawisz miskę na rondlu, ubijaj w niej żółtka z 90 g cukru, około 2 minut, aż masa zjaśnieje i zgęstnieje. Cienkim strumieniem wlewaj marsalę, nie przerywając ubijania."]},
+  {"timer": 8,
+   "en": ["Whisk over the steam", "Set the bowl over the pan and whisk without stopping for 6–8 minutes, by hand or with an electric whisk, reaching right down to the bottom. The foam should triple in volume and hold a ribbon on the surface for a few seconds. A thermometer will show 70–75°C; any hotter and the yolks will scramble."],
+   "pl": ["Ubijaj na parze", "Postaw miskę na rondlu i ubijaj bez przerwy 6–8 minut, trzepaczką albo mikserem, sięgając do samego dna. Pianka powinna potroić objętość i spływać z trzepaczki wstążką, która przez kilka sekund utrzymuje się na powierzchni. Termometr pokaże wtedy 70–75°C. W wyższej temperaturze żółtka się zetną."]},
+  {"timer": null,
+   "en": ["Serve straight away", "Take the bowl off the pan and whisk for a few seconds more. Spoon the warm foam over the fruit in the glasses and carry it to the table at once."],
+   "pl": ["Podaj od razu", "Zdejmij miskę z rondla i ubijaj jeszcze kilka sekund. Wyłóż ciepłą piankę na owoce i od razu zanieś pucharki na stół."]}
+ ]
+}

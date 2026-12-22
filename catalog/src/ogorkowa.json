@@ -1,0 +1,73 @@
+{
+ "slug": "ogorkowa",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 95, "rest": 0},
+ "serves": 6,
+ "kcal_est": 320,
+ "en": {
+  "title": "Zupa Ogórkowa",
+  "subtitle": "Sour cucumber soup with pork ribs, potatoes, sour cream and dill",
+  "cuisine": "Polish",
+  "tags": ["fermented", "family dinner", "pork", "potatoes"],
+  "intro": "Brined cucumbers, not vinegar pickles, give this soup its clean, sharp taste. They are grated and fried in butter before they go into a stock made with pork ribs, along with potatoes and carrots. Sour cream softens the edges, and the meat from the ribs makes it a proper lunch.",
+  "chef_tip": "Add the cucumbers only when the potatoes are soft: in a sour stock potatoes stay hard however long you cook them. The best cucumbers are the oldest ones in the jar, soft and very sour.",
+  "make_ahead": "It tastes even better the next day. Keep it for up to 3 days in the fridge and reheat without boiling, so the cream does not split.",
+  "pairing": "Rye bread, and a glass of water with lemon or a light lager.",
+  "inspired_by": "Polish home cooking"
+ },
+ "pl": {
+  "title": "Zupa ogórkowa",
+  "subtitle": "Zupa z kiszonych ogórków na żeberkach, z ziemniakami, śmietaną i koperkiem",
+  "cuisine": "polska",
+  "tags": ["z kiszonką", "rodzinny obiad", "wieprzowina", "ziemniaki"],
+  "intro": "Do ogórkowej potrzeba dobrych ogórków: kiszonych, nie konserwowych. Starte i przesmażone na maśle trafiają do wywaru z żeberek, w którym ugotowały się już ziemniaki i marchewka. Śmietana łagodzi kwas, a mięso z żeberek sprawia, że nie trzeba już drugiego dania.",
+  "chef_tip": "Ogórki dodawaj dopiero wtedy, gdy ziemniaki są miękkie, bo w kwaśnym wywarze już nie zmiękną. Najlepsze ogórki to te z dna słoika, miękkie i mocno ukiszone, których nikt nie chce do kanapki.",
+  "make_ahead": "Następnego dnia jest jeszcze lepsza. W lodówce postoi do 3 dni; podgrzewaj ją, ale nie gotuj, żeby śmietana się nie zwarzyła.",
+  "pairing": "Kromka chleba żytniego, do picia woda z cytryną albo lekki lager.",
+  "inspired_by": "polska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the stock", "pl": "Wywar", "items": [
+   [500, "g", "pork ribs", "some of them can be smoked", "żeberka wieprzowe", "część może być wędzona"],
+   [1800, "ml", "cold water", "", "zimna woda", ""],
+   [1, "", "onion", "halved", "cebula", "przekrojona na pół"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [5, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [6, "", "fermented cucumbers", "about 400 g in total, coarsely grated, plus 150 ml of their brine", "ogórków kiszonych", "razem około 400 g, grubo startych, plus 150 ml wody ze słoika"],
+   [2, "tbsp", "unsalted butter", "", "masło", ""],
+   [500, "g", "potatoes", "cut into 1.5 cm dice", "ziemniaki", "pokrojone w kostkę 1,5 cm"],
+   [2, "", "carrots", "coarsely grated", "marchewki", "grubo starte"],
+   [80, "g", "parsley root", "or parsnip, coarsely grated", "korzeń pietruszki", "grubo starty"],
+   [150, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [3, "tbsp", "fresh dill", "chopped", "koperek", "posiekany"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Char the onion", "Put the onion halves cut side down in a dry pan over high heat and leave for about 5 minutes, until almost black. This gives the stock colour and a slight sweetness."],
+   "pl": ["Opal cebulę", "Połóż połówki cebuli przecięciem do dołu na suchej, mocno rozgrzanej patelni i zostaw na około 5 minut, aż prawie sczernieją. Wywar będzie miał od nich ładny kolor i lekką słodycz."]},
+  {"timer": 60,
+   "en": ["Make the stock", "Put the ribs in a pot, cover with the cold water and bring slowly to a simmer. Skim off the foam, then add the onion, bay leaves, allspice and peppercorns. Simmer gently for 60 minutes, until the meat comes away from the bones."],
+   "pl": ["Ugotuj wywar", "Włóż żeberka do garnka, zalej zimną wodą i powoli doprowadź do wrzenia. Zbierz pianę, dodaj cebulę, liście laurowe, ziele angielskie i pieprz. Gotuj 60 minut na małym ogniu, aż mięso zacznie odchodzić od kości."]},
+  {"timer": 15,
+   "en": ["Cook the vegetables", "Strain the stock and return it to the pot. Add the potatoes, carrots and parsley root and cook for about 15 minutes, until the potatoes are soft. Meanwhile, take the meat off the bones and cut it up."],
+   "pl": ["Ugotuj warzywa", "Przecedź wywar i wlej go z powrotem do garnka. Dodaj ziemniaki, marchewki i pietruszkę i gotuj około 15 minut, aż ziemniaki będą miękkie. Tymczasem obierz mięso z kości i pokrój."]},
+  {"timer": 8,
+   "en": ["Fry the cucumbers", "While the potatoes are cooking, melt the butter in a frying pan and fry the grated cucumbers over medium heat for 6–8 minutes, until most of the juice has boiled away."],
+   "pl": ["Przesmaż ogórki", "Gdy ziemniaki się gotują, rozpuść na patelni masło i smaż starte ogórki na średnim ogniu 6–8 minut, aż większość soku odparuje."]},
+  {"timer": 10,
+   "en": ["Add cucumbers and brine", "Add the cucumbers and meat to the soup, pour in half the brine and simmer for 10 minutes. Taste and add the rest of the brine if you want the soup sharper. Season with pepper; salt is often not needed."],
+   "pl": ["Dodaj ogórki", "Przełóż ogórki i mięso do zupy, wlej połowę wody z ogórków i gotuj 10 minut na małym ogniu. Spróbuj i jeśli wolisz kwaśniejszą, dolej resztę. Dopraw pieprzem, a solą tylko w razie potrzeby."]},
+  {"timer": null,
+   "en": ["Stir in the cream", "Mix a few spoonfuls of hot soup into the sour cream, then stir it into the pot. Heat through without boiling. Scatter with dill and serve."],
+   "pl": ["Zabiel śmietaną", "Zahartuj śmietanę kilkoma łyżkami gorącej zupy i wlej ją do garnka. Podgrzej, ale już nie gotuj. Posyp koperkiem i podawaj."]}
+ ]
+}

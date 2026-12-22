@@ -1,0 +1,70 @@
+{
+ "slug": "salatka-jarzynowa",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 40, "cook": 30, "rest": 180},
+ "serves": 10,
+ "kcal_est": 235,
+ "en": {
+  "title": "Sałatka Jarzynowa",
+  "subtitle": "Diced root vegetables, eggs, peas, apple and pickled cucumber in mayonnaise",
+  "cuisine": "Polish",
+  "tags": ["salad", "make ahead", "christmas", "easter"],
+  "intro": "No Polish Christmas, Easter or name-day party goes by without a big bowl of this salad, and every family argues about the apple. It is mild and creamy, with sour cucumber and a little mustard to keep it lively. The knife work matters most: if everything is about the size of a pea, each forkful has a bit of everything.",
+  "chef_tip": "Boil the vegetables in their skins and cut them only when they are completely cold. Peeled and diced beforehand, they soak up water, and warm potatoes turn the salad into a purée.",
+  "make_ahead": "Better on the second day. It keeps for 3 days in the fridge, covered; if you are making it earlier than that, mix in the mayonnaise on the day.",
+  "pairing": "Black tea with lemon at a family supper, or a cold light lager.",
+  "inspired_by": "Polish Christmas and Easter tables"
+ },
+ "pl": {
+  "title": "Sałatka jarzynowa",
+  "subtitle": "Klasyczna, z jabłkiem, ogórkiem kiszonym, groszkiem i jajkami, krojona w drobną kostkę",
+  "cuisine": "polska",
+  "tags": ["sałatka", "do zrobienia wcześniej", "Boże Narodzenie", "Wielkanoc"],
+  "intro": "Każda rodzina ma swoją wersję i każda uważa ją za jedyną słuszną. Ta jest z jabłkiem i z ogórkiem kiszonym, bo ich kwaśność dobrze robi majonezowi. Najwięcej zależy od noża: kostka ma być drobna, mniej więcej wielkości groszku, żeby na widelec trafiało wszystko naraz. Porcja wystarczy na święta i jeszcze na śniadanie następnego dnia.",
+  "chef_tip": "Warzywa gotuj nieobrane i krój dopiero wtedy, gdy zupełnie wystygną. Obrane przed gotowaniem nasiąkają wodą, a z ciepłych ziemniaków robi się papka.",
+  "make_ahead": "Najlepsza jest następnego dnia. Pod przykryciem postoi w lodówce 3 dni. Jeśli kroisz warzywa z większym wyprzedzeniem, majonez dodaj dopiero w dniu podania.",
+  "pairing": "Czarna herbata z cytryną albo zimne jasne piwo.",
+  "inspired_by": "świąteczny stół w polskim domu"
+ },
+ "ingredients": [
+  {"en": "For the vegetables and eggs", "pl": "Warzywa i jajka", "items": [
+   [400, "g", "waxy potatoes", "of similar size, unpeeled", "ziemniaki sałatkowe", "podobnej wielkości, w łupinach"],
+   [3, "", "carrots", "about 100 g each, unpeeled", "marchewki", "po ok. 100 g, nieobrane"],
+   [120, "g", "parsley root", "unpeeled", "korzeń pietruszki", "nieobrany"],
+   [100, "g", "celeriac", "in one piece, unpeeled", "seler korzeniowy", "w jednym kawałku, nieobrany"],
+   [4, "", "eggs", "", "jajka", ""]
+  ]},
+  {"en": "For the salad", "pl": "Dodatki i sos", "items": [
+   [240, "g", "tinned green peas", "drained weight", "groszek konserwowy", "waga po odsączeniu"],
+   [4, "", "fermented cucumbers", "about 60 g each", "ogórki kiszone", "po ok. 60 g"],
+   [1, "", "tart apple", "about 180 g", "kwaśne jabłko", "ok. 180 g, np. szara reneta"],
+   [180, "g", "mayonnaise", "", "majonez", ""],
+   [1, "tbsp", "Dijon mustard", "or Polish sarepska", "musztarda dijon", "albo sarepska"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Boil the vegetables", "Scrub the potatoes, carrots, parsley root and celeriac and put them, whole and unpeeled, in a large pan. Cover with cold water, bring to the boil and cook over a medium heat for 25–30 minutes. Take each one out as soon as a knife goes in easily; the thin roots will be ready first. They should be tender but not falling apart."],
+   "pl": ["Ugotuj warzywa", "Wyszoruj ziemniaki, marchewki, pietruszkę i seler. Włóż je w całości, nieobrane, do dużego garnka, zalej zimną wodą, zagotuj i gotuj na średnim ogniu 25–30 minut. Wyjmuj po kolei, kiedy nóż wchodzi bez oporu – cieńsze korzenie będą gotowe wcześniej. Mają być miękkie, ale nie mogą się rozpadać."]},
+  {"timer": 9,
+   "en": ["Boil the eggs", "Meanwhile, lower the eggs into a small pan of boiling water and cook for 9 minutes. Cool them under cold running water and peel."],
+   "pl": ["Ugotuj jajka", "W małym garnku zagotuj wodę, włóż jajka i gotuj je na twardo 9 minut. Przelej zimną wodą i obierz."]},
+  {"timer": 60,
+   "en": ["Let everything cool", "Spread the vegetables on a plate and leave them for about 1 hour, until completely cold. Then slip off the skins with a small knife."],
+   "pl": ["Wystudź warzywa", "Rozłóż warzywa na talerzu i zostaw na mniej więcej 1 godzinę, aż będą całkiem zimne. Potem ściągnij z nich skórkę małym nożykiem."]},
+  {"timer": null,
+   "en": ["Dice it small", "Cut the potatoes, carrots, parsley root, celeriac and eggs into 5 mm dice and put them in a large bowl. Dice the cucumbers to the same size and squeeze them lightly in your hand so that they do not water down the salad. Peel, core and dice the apple last, before it can turn brown."],
+   "pl": ["Pokrój w drobną kostkę", "Ziemniaki, marchewki, pietruszkę, seler i jajka pokrój w kostkę o boku 5 mm i przełóż do dużej miski. Tak samo pokrój ogórki i lekko odciśnij je w dłoni, żeby sałatka nie puściła wody. Jabłko obierz i pokrój na samym końcu, zanim zdąży ściemnieć."]},
+  {"timer": null,
+   "en": ["Mix with the mayonnaise", "Add the well-drained peas. Stir the mayonnaise with the mustard, salt and pepper, spoon it over the vegetables and fold with a large spoon, lifting from the bottom so that the potatoes stay whole."],
+   "pl": ["Wymieszaj z majonezem", "Dodaj dobrze odsączony groszek. Majonez rozmieszaj z musztardą, solą i pieprzem, przełóż do warzyw i wymieszaj dużą łyżką, zagarniając od spodu, żeby nie rozgnieść ziemniaków."]},
+  {"timer": 120,
+   "en": ["Chill and serve", "Cover the bowl and chill for at least 2 hours. The salad thickens and the flavours even out. Taste it cold, when it often needs a little more pepper, and serve with bread."],
+   "pl": ["Schłodź i podaj", "Przykryj miskę i wstaw do lodówki co najmniej na 2 godziny. Sałatka zgęstnieje i się przegryzie. Spróbuj jej jeszcze raz na zimno, bo często prosi się wtedy o odrobinę pieprzu. Podawaj z pieczywem."]}
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "slug": "semlor",
+ "category": "Dessert",
+ "country": "Sweden",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 15, "rest": 160},
+ "serves": 12,
+ "kcal_est": 480,
+ "en": {
+  "title": "Semlor",
+  "subtitle": "Swedish cardamom buns filled with almond paste and whipped cream for Shrove Tuesday",
+  "cuisine": "Swedish",
+  "tags": ["pastry", "carnival", "nuts", "for guests"],
+  "intro": "Semlor belong to Shrove Tuesday, although Swedish bakeries start selling them soon after New Year. Under the cream is a soft cardamom bun, hollowed out and filled with almond paste mixed with its own crumbs. The lid is there to scoop up the cream. Some people still eat theirs as hetvägg, in a bowl of hot milk.",
+  "chef_tip": "Grind the cardamom yourself if you can: ready-ground loses its smell quickly. Buy marzipan with at least 50% almonds, as the cheap kind is mostly sugar. The filling should be loose enough to drop from a spoon.",
+  "make_ahead": "Freeze the unfilled buns on the day you bake them; they keep for a month and thaw in 2 hours. Fill them no more than 2 hours before serving.",
+  "pairing": "Strong black coffee, or hot milk poured round the bun.",
+  "inspired_by": "Swedish bakeries before Lent"
+ },
+ "pl": {
+  "title": "Semlor",
+  "subtitle": "Szwedzkie bułeczki z kardamonem, masą migdałową i bitą śmietaną",
+  "cuisine": "szwedzka",
+  "tags": ["wypieki", "karnawał", "orzechy", "dla gości"],
+  "intro": "My mamy pączki w tłusty czwartek, Szwedzi mają semlor w ostatki, we wtorek przed Popielcem. To miękka drożdżowa bułka z kardamonem, wydrążona i napełniona masą migdałową, a na niej leży gruba warstwa bitej śmietany. Odciętą czapeczką najpierw nabiera się śmietanę, potem zjada się całą resztę. Są też zwolennicy starej szkoły: podają semlę w misce gorącego mleka.",
+  "chef_tip": "Kardamon najlepiej utłuc samemu, bo gotowy mielony szybko wietrzeje. Masę marcepanową wybierz taką, która ma co najmniej 50% migdałów – tania to głównie cukier. Gotowe nadzienie powinno samo spadać z łyżki.",
+  "make_ahead": "Bułeczki bez nadzienia zamroź w dniu pieczenia. Wytrzymają miesiąc, a rozmrożą się w 2 godziny. Napełniaj je najwyżej 2 godziny przed podaniem.",
+  "pairing": "Mocna czarna kawa albo gorące mleko, wlane do miseczki wokół bułki.",
+  "inspired_by": "szwedzkie cukiernie przed Wielkim Postem"
+ },
+ "ingredients": [
+  {"en": "For the buns", "pl": "Bułeczki", "items": [
+   [250, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [80, "g", "unsalted butter", "diced", "masło", "w kostkach"],
+   [25, "g", "fresh yeast", "or 8 g instant dried yeast", "świeże drożdże", "albo 8 g drożdży instant"],
+   [60, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [2, "tsp", "ground cardamom", "", "kardamon mielony", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "", "eggs", "medium; one for the dough, one for brushing", "jajka", "średnie; jedno do ciasta, drugie do smarowania"],
+   [480, "g", "plain flour", "all-purpose, 10–11% protein", "mąka pszenna", "typ 550"]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [250, "g", "marzipan", "at least 50% almonds, coarsely grated", "masa marcepanowa", "min. 50% migdałów, starta na grubych oczkach"],
+   [100, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [500, "ml", "double cream", "well chilled", "śmietanka 36%", "dobrze schłodzona"],
+   [2, "tbsp", "icing sugar", "for dusting", "cukier puder", "do posypania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the dough", "Warm the 250 ml milk with the butter until the butter has melted, then cool to lukewarm, about 37°C. Stir in the yeast, then add the sugar, cardamom, salt, one of the eggs and the flour. Knead for 10 minutes by hand or 7 minutes in a mixer, until the dough is smooth, soft and no longer sticks to the bowl."],
+   "pl": ["Zagnieć ciasto", "Podgrzej 250 ml mleka z masłem, aż masło się rozpuści, i ostudź do około 37°C. Rozprowadź w nim drożdże, dodaj cukier, kardamon, sól, jedno jajko i mąkę. Wyrabiaj 10 minut ręcznie albo 7 minut mikserem z hakiem. Gotowe ciasto jest gładkie, miękkie i odchodzi od miski."]},
+  {"timer": 60,
+   "en": ["Let it rise", "Cover the bowl and leave in a warm place for about 60 minutes, until the dough has doubled in size."],
+   "pl": ["Odstaw do wyrośnięcia", "Przykryj miskę ściereczką i postaw w ciepłym miejscu na około 60 minut. Ciasto powinno podwoić objętość."]},
+  {"timer": 40,
+   "en": ["Shape the buns", "Divide the dough into 12 pieces of about 78 g and roll each one into a tight, smooth ball. Set them well apart on two baking sheets lined with baking paper, cover and leave to rise for 40 minutes, until puffy. Heat the oven to 190°C fan towards the end of that time."],
+   "pl": ["Uformuj bułeczki", "Podziel ciasto na 12 kawałków po około 78 g i z każdego utocz gładką, napiętą kulkę. Ułóż je w dużych odstępach na dwóch blachach z papierem do pieczenia. Przykryj i zostaw na 40 minut, aż wyrosną i zrobią się puszyste. Pod koniec tego czasu nagrzej piekarnik do 190°C z termoobiegiem."]},
+  {"timer": 13,
+   "en": ["Bake and cool", "Beat the second egg and brush the buns with it. Bake at 190°C fan for 12–14 minutes, until they are deep golden. Cool on a wire rack under a tea towel for about 60 minutes; the cloth keeps the crust soft."],
+   "pl": ["Upiecz i ostudź", "Roztrzep drugie jajko i posmaruj nim bułeczki. Piecz 12–14 minut w 190°C z termoobiegiem na mocno złoty kolor. Studź na kratce około 60 minut pod ściereczką, wtedy skórka zostanie miękka."]},
+  {"timer": null,
+   "en": ["Mix the almond filling", "Cut a lid about 1.5 cm thick from each bun. Pull out some of the crumb with a fork, leaving a wall of 1 cm. Mash these crumbs with the grated marzipan and the 100 ml milk into a soft, slightly lumpy paste, and spoon it back into the buns."],
+   "pl": ["Przygotuj nadzienie migdałowe", "Z każdej bułki odetnij czapeczkę grubości około 1,5 cm. Widelcem wyskub trochę miąższu, zostawiając ściankę na 1 cm. Rozgnieć go ze startym marcepanem i 100 ml mleka na miękką masę, w której mogą zostać grudki. Napełnij nią bułeczki."]},
+  {"timer": null,
+   "en": ["Add the cream and lid", "Whip the cream, unsweetened, until it holds its shape. Pipe or spoon a thick layer over the almond filling, set the lids on top and dust with the icing sugar. Serve soon, while the cream is cold."],
+   "pl": ["Dodaj śmietanę i czapeczki", "Ubij śmietankę na sztywno, bez cukru. Wyciśnij ją z rękawa albo nałóż łyżką grubą warstwą na masę migdałową, przykryj czapeczkami i oprósz cukrem pudrem. Podawaj od razu, póki śmietana jest zimna."]}
+ ]
+}

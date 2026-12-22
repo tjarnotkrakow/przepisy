@@ -1,0 +1,66 @@
+{
+ "slug": "toast-skagen",
+ "category": "Starter",
+ "country": "Sweden",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 5, "rest": 30},
+ "serves": 4,
+ "kcal_est": 480,
+ "en": {
+  "title": "Toast Skagen",
+  "subtitle": "Bread fried in butter with prawns in dill mayonnaise and trout roe",
+  "cuisine": "Swedish",
+  "tags": ["seafood", "sandwich", "for guests", "party"],
+  "intro": "The best-known Swedish starter, invented in the 1950s by the Stockholm restaurateur Tore Wretman and named after a Danish fishing port. It is a prawn salad with mayonnaise, lemon and dill, piled on bread fried in butter and topped with roe. The bread has to be hot and the prawns cold.",
+  "chef_tip": "Dry the prawns really well, or the mayonnaise will turn watery. If you buy raw prawns, boil them for 2 minutes in salted water and cool them straight away in iced water.",
+  "make_ahead": "The prawns in mayonnaise keep for 6 hours in the fridge. Fry the bread and assemble the toasts just before serving.",
+  "pairing": "Dry sparkling wine or a chilled chablis; those who prefer beer should choose a pale lager.",
+  "inspired_by": "Tore Wretman's Stockholm restaurants"
+ },
+ "pl": {
+  "title": "Toast Skagen",
+  "subtitle": "Grzanka smażona na maśle, z krewetkami w koperkowym majonezie i kawiorem z pstrąga",
+  "cuisine": "szwedzka",
+  "tags": ["owoce morza", "kanapka", "dla gości", "na imprezę"],
+  "intro": "Najsłynniejsza szwedzka przystawka. Wymyślił ją w latach 50. XX wieku sztokholmski restaurator Tore Wretman, a nazwa pochodzi od duńskiego portu rybackiego. To sałatka z krewetek z majonezem, cytryną i koperkiem na chlebie usmażonym na maśle, z kawiorem na wierzchu. Chleb ma być gorący, a krewetki zimne.",
+  "chef_tip": "Bardzo dokładnie osusz krewetki, inaczej majonez się rozwodni. Jeśli kupisz surowe, gotuj je 2 minuty w osolonej wodzie i od razu wrzuć do wody z lodem.",
+  "make_ahead": "Krewetki w majonezie mogą czekać w lodówce 6 godzin. Chleb usmaż i złóż tosty tuż przed podaniem.",
+  "pairing": "Wytrawne wino musujące albo schłodzone chablis, a dla piwoszy jasny lager.",
+  "inspired_by": "sztokholmskie restauracje Torego Wretmana"
+ },
+ "ingredients": [
+  {"en": "For the dill mayonnaise", "pl": "Majonez koperkowy", "items": [
+   [1, "", "egg yolk", "at room temperature", "żółtko", "w temperaturze pokojowej"],
+   [1, "tsp", "Dijon mustard", "", "musztarda dijon", ""],
+   [100, "ml", "neutral oil", "such as rapeseed", "olej rzepakowy", "rafinowany"],
+   [1, "", "lemon", "zest finely grated, 1 tbsp juice, the rest cut into wedges", "cytryna", "starta skórka, 1 łyżka soku, reszta pokrojona w cząstki"],
+   [3, "tbsp", "fresh dill", "finely chopped, plus sprigs to serve", "koperek", "drobno posiekany, plus gałązki do podania"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "ground white pepper", "to taste", "mielony biały pieprz", "do smaku"]
+  ]},
+  {"en": "For the toasts", "pl": "Tosty", "items": [
+   [300, "g", "peeled prawns", "cooked, defrosted if frozen", "obrane krewetki", "gotowane, mrożone – rozmrożone"],
+   [4, "", "thick slices of white sourdough bread", "about 50 g each", "grube kromki jasnego chleba na zakwasie", "po ok. 50 g"],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [4, "tbsp", "trout roe", "or salmon roe", "kawior z pstrąga", "lub z łososia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the mayonnaise", "Whisk the egg yolk with the mustard and a pinch of salt. Add the oil, first drop by drop, then in a thin stream, whisking all the time, until thick. Stir in 1 tbsp of lemon juice, the lemon zest and the chopped dill, then season with white pepper."],
+   "pl": ["Ukręć majonez", "Wymieszaj trzepaczką żółtko z musztardą i szczyptą soli. Cały czas ubijając, dodawaj olej, najpierw po kropli, potem cienką strużką, aż majonez zgęstnieje. Dodaj 1 łyżkę soku z cytryny, startą skórkę i posiekany koperek, dopraw białym pieprzem."]},
+  {"timer": null,
+   "en": ["Mix in the prawns", "Pat the prawns very dry with kitchen paper. Leave the small ones whole and cut large ones into 2–3 pieces. Fold them into the mayonnaise, taste and add salt or lemon juice if needed."],
+   "pl": ["Dodaj krewetki", "Bardzo dokładnie osusz krewetki ręcznikiem papierowym. Małe zostaw w całości, duże pokrój na 2–3 kawałki. Wymieszaj z majonezem, spróbuj i w razie potrzeby dodaj soli lub soku z cytryny."]},
+  {"timer": 30,
+   "en": ["Chill", "Cover and put in the fridge for 30 minutes, so that the prawns are properly cold and take on the flavour of the dill."],
+   "pl": ["Schłodź", "Przykryj i wstaw na 30 minut do lodówki, żeby krewetki dobrze się schłodziły i przeszły smakiem koperku."]},
+  {"timer": 5,
+   "en": ["Fry the bread", "Melt the butter in a large frying pan over medium heat. Fry the bread for about 2 minutes on each side, until golden and crisp on the outside but still soft in the middle."],
+   "pl": ["Usmaż chleb", "Na dużej patelni rozpuść masło na średnim ogniu. Smaż chleb około 2 minuty z każdej strony, aż będzie złoty i chrupiący z wierzchu, a w środku nadal miękki."]},
+  {"timer": null,
+   "en": ["Assemble", "Put the hot bread on plates, pile the prawns on top and finish each toast with a tablespoon of trout roe and a sprig of dill. Serve at once with the lemon wedges."],
+   "pl": ["Złóż tosty", "Połóż gorący chleb na talerzach i rozłóż na nim krewetki w majonezie, usypując górkę. Na wierzchu połóż po łyżce kawioru i gałązce koperku. Podaj od razu z cząstkami cytryny."]}
+ ]
+}

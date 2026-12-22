@@ -1,0 +1,82 @@
+{
+ "slug": "ghormeh-sabzi",
+ "category": "Main",
+ "country": "Iran",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 195, "rest": 480},
+ "serves": 6,
+ "kcal_est": 900,
+ "en": {
+  "title": "Ghormeh Sabzi",
+  "subtitle": "Slow lamb and kidney bean stew with fried herbs, fenugreek and dried limes",
+  "cuisine": "Persian",
+  "tags": ["stew", "lamb", "slow-cooked", "family dinner"],
+  "intro": "Ask Iranians to name their national dish and many will say this one. Almost half a kilo of parsley, coriander and chives is fried until it turns nearly black-green, then simmered for hours with lamb and beans. Fenugreek adds a slight bitterness, dried limes a musky sourness, and the smell stays in the kitchen until the next day.",
+  "chef_tip": "Everything depends on the herbs: wash them the day before so they are bone dry, chop them finely by hand and do not stop frying while they are still bright green. No dried limes? Add 2 tbsp of lemon juice at the end; the stew will be sour but less fragrant.",
+  "make_ahead": "The stew is better on the second day and keeps for 4 days in the fridge. Fried herbs can be frozen in flat bags for 3 months, so it pays to fry a double batch.",
+  "pairing": "Doogh with mint, raw onion and pickled vegetables.",
+  "inspired_by": "Persian Friday family lunch"
+ },
+ "pl": {
+  "title": "Ghormeh sabzi",
+  "subtitle": "Długo duszona jagnięcina z fasolą, górą smażonych ziół i suszonymi limonkami",
+  "cuisine": "perska",
+  "tags": ["gulasz", "jagnięcina", "długo gotowane", "rodzinny obiad"],
+  "intro": "Na jeden garnek idzie tu prawie pół kilo ziół. Natkę, kolendrę i szczypiorek smaży się, aż zrobią się niemal czarne, a potem godzinami dusi z jagnięciną i fasolą. Gulasz jest kwaśny od suszonych limonek, lekko gorzki od kozieradki i pachnie tak, że sąsiedzi wiedzą, co na obiad. Wielu Irańczyków uważa go za swoje danie narodowe.",
+  "chef_tip": "Zioła umyj dzień wcześniej, żeby były zupełnie suche, siekaj je nożem i nie przerywaj smażenia, póki są jasnozielone. Bez suszonych limonek też się uda: na koniec wlej 2 łyżki soku z cytryny. Będzie kwaśno, choć nie tak aromatycznie.",
+  "make_ahead": "Na drugi dzień smakuje lepiej, a w lodówce postoi 4 dni. Smażone zioła można zamrozić na płasko w woreczkach na 3 miesiące, więc warto od razu zrobić podwójną porcję.",
+  "pairing": "Słony napój jogurtowy z miętą, surowa cebula i marynowane warzywa.",
+  "inspired_by": "irański piątkowy obiad rodzinny"
+ },
+ "ingredients": [
+  {"en": "For the stew", "pl": "Gulasz", "items": [
+   [150, "g", "dried red kidney beans", "", "czerwona fasola sucha", ""],
+   [6, "tbsp", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"],
+   [2, "", "onions", "about 300 g in total, finely chopped", "cebule", "łącznie ok. 300 g, drobno posiekane"],
+   [800, "g", "lamb shoulder", "boneless, in 4 cm cubes, or stewing beef", "łopatka jagnięca", "bez kości, w kostce 4 cm, albo wołowina gulaszowa"],
+   [1.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1300, "ml", "water", "hot", "woda", "gorąca"],
+   [4, "", "dried limes", "", "suszone limonki", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the herbs", "pl": "Zioła", "items": [
+   [200, "g", "flat-leaf parsley", "leaves and thin stems", "natka pietruszki", "listki z cienkimi łodyżkami"],
+   [120, "g", "fresh coriander", "leaves and thin stems", "świeża kolendra", "listki z cienkimi łodyżkami"],
+   [120, "g", "chives", "or the green part of leeks", "szczypiorek", "albo zielona część pora"],
+   [3, "tbsp", "dried fenugreek leaves", "", "suszone liście kozieradki (kasuri methi)", ""]
+  ]},
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [480, "g", "basmati rice", "", "ryż basmati", ""],
+   [1, "tbsp", "fine sea salt", "for the boiling water", "drobna sól morska", "do wody"],
+   [40, "g", "unsalted butter", "", "masło", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 480,
+   "en": ["Soak the beans", "Cover the beans with plenty of cold water and leave for at least 8 hours or overnight. Drain and rinse. Put them in fresh water, boil hard for 10 minutes to make them safe to eat, and drain again."],
+   "pl": ["Namocz fasolę", "Zalej fasolę dużą ilością zimnej wody i zostaw na co najmniej 8 godzin, najlepiej na noc. Odcedź i wypłucz. Zalej świeżą wodą, gotuj 10 minut na dużym ogniu, bo surowa i niedogotowana jest szkodliwa, a potem jeszcze raz odcedź."]},
+  {"timer": 20,
+   "en": ["Fry the herbs", "Finely chop the parsley, coriander and chives; they must be dry. Heat 4 tbsp of the oil in a wide pan and fry them over a medium heat for 15–20 minutes, stirring all the time towards the end, until dark green and much reduced. Add the fenugreek for the last minute, as it burns quickly."],
+   "pl": ["Usmaż zioła", "Natkę, kolendrę i szczypiorek drobno posiekaj; muszą być suche. Na szerokiej patelni rozgrzej 4 łyżki oleju i smaż zioła 15–20 minut na średnim ogniu, pod koniec bez przerwy mieszając. Mają mocno ściemnieć i stracić większość objętości. Kozieradkę dodaj na ostatnią minutę, bo łatwo się przypala."]},
+  {"timer": 15,
+   "en": ["Brown the meat", "In a heavy pot heat the remaining 2 tbsp of oil and fry the onions for 7–8 minutes, until golden. Add the lamb, turmeric and pepper and fry for another 6–7 minutes, until the meat has lost its raw colour."],
+   "pl": ["Obsmaż mięso", "W garnku z grubym dnem rozgrzej pozostałe 2 łyżki oleju i smaż cebulę 7–8 minut, aż się zezłoci. Dodaj jagnięcinę, kurkumę i pieprz. Smaż jeszcze 6–7 minut, aż mięso z wierzchu się zetnie i zacznie rumienić."]},
+  {"timer": 75,
+   "en": ["Simmer with the beans", "Add the beans, the fried herbs and the hot water. Bring to the boil, cover and simmer gently for 75 minutes. Do not add the limes yet: acid stops beans from softening."],
+   "pl": ["Duś z fasolą", "Dodaj fasolę i usmażone zioła, wlej gorącą wodę. Zagotuj, przykryj i duś na małym ogniu 75 minut. Limonek jeszcze nie wkładaj, bo w kwaśnym sosie fasola nie zmięknie."]},
+  {"timer": 75,
+   "en": ["Add the limes", "Pierce the dried limes in several places with a skewer and drop them in with 2 tsp of salt. Simmer for another 75 minutes, half covered. The meat should fall apart and a film of green oil rise to the top. Press the limes gently with a spoon if you want more sourness."],
+   "pl": ["Dodaj limonki", "Suszone limonki nakłuj w kilku miejscach patyczkiem i wrzuć do garnka razem z 2 łyżeczkami soli. Duś kolejne 75 minut pod uchyloną pokrywką. Mięso ma się rozpadać, a na wierzch powinien wypłynąć zielonkawy olej. Jeśli lubisz kwaśniej, lekko przyciśnij limonki łyżką."]},
+  {"timer": 6,
+   "en": ["Parboil the rice", "About 50 minutes before serving, rinse the rice until the water runs clear. Boil it in a large pot of water with 1 tbsp of salt for 5–6 minutes, until soft outside but firm in the middle, and drain."],
+   "pl": ["Obgotuj ryż", "Około 50 minut przed podaniem wypłucz ryż, aż woda będzie przejrzysta. Gotuj go w dużym garnku wody z 1 łyżką soli przez 5–6 minut. Z wierzchu ma być miękki, w środku jeszcze twardy. Odcedź."]},
+  {"timer": 30,
+   "en": ["Steam the rice", "Melt half the butter in the same pot, pile in the rice in a mound and dot with the rest. Wrap the lid in a cloth, cover tightly and steam over the lowest heat for 30 minutes. A golden crust, tahdig, will form at the bottom."],
+   "pl": ["Dogotuj ryż na parze", "W tym samym garnku roztop połowę masła, usyp na nim kopiec z ryżu i rozłóż na wierzchu resztę masła. Pokrywkę owiń ściereczką, szczelnie przykryj i trzymaj na najmniejszym ogniu 30 minut. Na dnie zrobi się złota skorupka, czyli tahdig."]},
+  {"timer": null,
+   "en": ["Serve", "Taste the stew for salt; it should be thick, with the sauce just covering the meat. Spoon the rice onto plates, break the crust over it and serve the stew alongside, with half a lime for anyone who likes it really sour."],
+   "pl": ["Podaj", "Spróbuj, czy gulasz jest dość słony. Ma być gęsty, z sosem ledwie przykrywającym mięso. Nałóż ryż na talerze, dodaj po kawałku chrupiącej skorupki, a obok gulasz. Kto lubi bardzo kwaśne, niech weźmie sobie połówkę limonki."]}
+ ]
+}

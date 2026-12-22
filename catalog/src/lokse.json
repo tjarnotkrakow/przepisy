@@ -1,0 +1,70 @@
+{
+ "slug": "lokse",
+ "category": "Starter",
+ "country": "Slovakia",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 90, "rest": 60},
+ "serves": 8,
+ "kcal_est": 310,
+ "en": {
+  "title": "Lokše",
+  "subtitle": "Thin potato flatbreads baked in a dry pan, buttered and rolled around braised cabbage",
+  "cuisine": "Slovak",
+  "tags": ["flatbread", "potatoes", "street food", "budget"],
+  "intro": "The smell of scorched flour and butter at a Slovak Christmas market comes from the lokše stall. The flatbreads are nothing but potato, flour and salt, rolled thin and baked without fat until brown blisters appear. With goose they are served plain and dripping with goose fat; with soft, sweet-peppery cabbage inside they make a meal on their own.",
+  "chef_tip": "Boil the potatoes the day before. Cold, dry potatoes need less flour, and less flour means lokše that stay soft instead of going leathery. New potatoes will not do.",
+  "make_ahead": "Baked, buttered lokše keep for 2 days in the fridge, stacked and wrapped. Warm them in a dry pan for half a minute on each side. The cabbage can be cooked up to 3 days ahead.",
+  "pairing": "Burčiak, the cloudy, half-fermented young wine, in autumn; mulled wine in winter; apple juice for children.",
+  "inspired_by": "Christmas markets in Bratislava"
+ },
+ "pl": {
+  "title": "Lokše",
+  "subtitle": "Słowackie cienkie placki ziemniaczane z suchej patelni, zwinięte z duszoną kapustą",
+  "cuisine": "słowacka",
+  "tags": ["placki", "ziemniaki", "street food", "tanie"],
+  "intro": "Na jarmarku w Bratysławie do stoiska z lokšami trafia się po zapachu przypieczonej mąki i masła. Ciasto przypomina to na kopytka, tylko że wałkuje się je cienko i piecze bez tłuszczu, aż wyskoczą brązowe bąble. Do pieczonej gęsi podaje się je same, ociekające gęsim smalcem. Z kapustą, miękką, słodkawą i mocno pieprzną, spokojnie zastąpią obiad.",
+  "chef_tip": "Ziemniaki ugotuj dzień wcześniej. Zimne i suche potrzebują mniej mąki, a im mniej mąki, tym bardziej miękkie placki. Młode ziemniaki się nie nadają.",
+  "make_ahead": "Upieczone i posmarowane masłem lokše, ułożone jedna na drugiej i zawinięte, wytrzymają w lodówce 2 dni. Odgrzewaj je pół minuty z każdej strony na suchej patelni. Kapustę możesz udusić nawet 3 dni wcześniej.",
+  "pairing": "Jesienią burčiak, czyli mętne młode wino w trakcie fermentacji, zimą grzaniec, a dla dzieci sok jabłkowy.",
+  "inspired_by": "jarmark bożonarodzeniowy w Bratysławie"
+ },
+ "ingredients": [
+  {"en": "For the flatbreads", "pl": "Placki", "items": [
+   [800, "g", "floury potatoes", "of similar size, unpeeled", "ziemniaki mączyste", "podobnej wielkości, nieobrane"],
+   [220, "g", "plain flour", "plus 2 tablespoons for rolling", "mąka pszenna", "plus 2 łyżki do podsypywania"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [80, "g", "unsalted butter", "melted", "masło", "roztopione"]
+  ]},
+  {"en": "For the cabbage", "pl": "Kapusta", "items": [
+   [700, "g", "white cabbage", "finely shredded", "biała kapusta", "cienko poszatkowana"],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [0.5, "tsp", "caraway seeds", "", "kminek", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [100, "ml", "water", "", "woda", ""],
+   [1, "tsp", "black pepper", "coarsely ground", "czarny pieprz mielony", "grubo mielony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Boil the potatoes", "Put the unpeeled potatoes in a pot, cover with water and boil for about 25 minutes, until a knife slides in easily. Drain, peel while still warm and put through a ricer. Spread the mash on a board and leave for at least 60 minutes, until quite cold."],
+   "pl": ["Ugotuj ziemniaki", "Nieobrane ziemniaki zalej wodą i gotuj około 25 minut, aż nóż wejdzie bez oporu. Odcedź, obierz jeszcze ciepłe i przeciśnij przez praskę. Rozłóż na desce i zostaw na co najmniej 60 minut, żeby całkiem wystygły."]},
+  {"timer": 35,
+   "en": ["Braise the cabbage", "Melt the 30 g of butter in a wide pan with the sugar and let it turn light brown. Add the onion and caraway, stir for 3 minutes, then add the cabbage and 1 teaspoon of salt. Pour in the 100 ml of water, cover and cook over low heat for 25 minutes. Uncover and cook for about 7 minutes more, until soft, golden and dry. Stir in the pepper."],
+   "pl": ["Uduś kapustę", "W szerokim rondlu rozpuść 30 g masła z cukrem i poczekaj, aż się lekko zbrązowi. Dodaj cebulę i kminek, mieszaj 3 minuty, potem dorzuć kapustę i 1 łyżeczkę soli. Wlej 100 ml wody, przykryj i duś 25 minut na małym ogniu. Odkryj i smaż jeszcze około 7 minut, aż kapusta będzie miękka, złota i sucha. Wsyp pieprz."]},
+  {"timer": null,
+   "en": ["Make the dough", "Sprinkle the cold potatoes with the flour and 1.5 teaspoons of salt and bring together quickly into a smooth dough. Do not knead for long, because potato dough gets stickier the more you work it. Roll it straight away into a log and cut into 8 pieces of about 115 g."],
+   "pl": ["Zagnieć ciasto", "Zimne ziemniaki posyp mąką i 1,5 łyżeczki soli, szybko zagnieć na gładkie ciasto. Nie wyrabiaj go długo, bo im dłużej, tym bardziej się lepi. Od razu uformuj wałek i pokrój na 8 kawałków po około 115 g."]},
+  {"timer": null,
+   "en": ["Roll them thin", "On a floured surface roll each piece into a round of about 22 cm, 2–3 mm thick, turning it often so that it does not stick. Roll the next one while the previous one is in the pan, and brush off loose flour, which would burn."],
+   "pl": ["Rozwałkuj placki", "Na blacie podsypanym mąką rozwałkuj każdy kawałek na placek o średnicy około 22 cm i grubości 2–3 mm. Często go obracaj, żeby nie przywarł. Następny wałkuj, gdy poprzedni jest już na patelni, i strzepuj nadmiar mąki, bo się przypala."]},
+  {"timer": 4,
+   "en": ["Bake in a dry pan", "Heat a heavy frying pan over medium-high heat with no fat. Bake each round for about 2 minutes on each side, until it blisters and shows dark brown spots but still bends easily."],
+   "pl": ["Upiecz na suchej patelni", "Patelnię z grubym dnem dobrze rozgrzej na dość dużym ogniu, bez tłuszczu. Piecz każdy placek około 2 minut z każdej strony, aż pojawią się bąble i ciemnobrązowe plamki. Ma się nadal swobodnie zginać."]},
+  {"timer": null,
+   "en": ["Butter, fill and roll", "Brush each flatbread on both sides with the 80 g of melted butter as soon as it leaves the pan and stack them under a cloth: the steam keeps them soft. Spread a heaped tablespoon or two of warm cabbage over each, roll up and serve one per person."],
+   "pl": ["Posmaruj, nałóż kapustę i zwiń", "Każdy placek zaraz po zdjęciu z patelni posmaruj z obu stron roztopionym masłem (na wszystkie masz 80 g) i odkładaj na stos pod ściereczką. Para sprawi, że zostaną miękkie. Na każdy nałóż jedną lub dwie czubate łyżki ciepłej kapusty, zwiń w rulon i podawaj po jednym na osobę."]}
+ ]
+}

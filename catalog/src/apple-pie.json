@@ -1,0 +1,83 @@
+{
+ "slug": "apple-pie",
+ "category": "Dessert",
+ "country": "United States",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 50, "cook": 60, "rest": 270},
+ "serves": 8,
+ "kcal_est": 560,
+ "en": {
+  "title": "Apple Pie",
+  "subtitle": "Flaky butter pastry with a cinnamon apple filling and a lattice top",
+  "cuisine": "American",
+  "tags": ["pie", "fruit", "autumn", "for guests"],
+  "intro": "What sets American apple pie apart is the pastry: made with cold butter in visible lumps, it bakes into flakes rather than crumbs. Inside there are thick layers of sliced apple with cinnamon and a little nutmeg, just sweet enough. Mix tart apples with sweeter ones, so that some slices melt and others keep their shape.",
+  "chef_tip": "Keep the butter and water very cold and stop mixing while you can still see lumps of butter: they melt in the oven and lift the pastry into layers. A metal or glass dish browns the base better than a ceramic one.",
+  "make_ahead": "The pastry keeps in the fridge for 3 days or in the freezer for 1 month. The baked pie is good for 2 days at room temperature; warm it briefly in the oven to crisp it up.",
+  "pairing": "Coffee, or warm apple juice with cinnamon; for adults, a glass of off-dry Riesling.",
+  "inspired_by": "American home baking"
+ },
+ "pl": {
+  "title": "Amerykańska szarlotka",
+  "subtitle": "Apple pie, czyli listkujące się maślane ciasto z jabłkami i cynamonem pod kratką",
+  "cuisine": "amerykańska",
+  "tags": ["tarta i pieróg", "owoce", "jesień", "dla gości"],
+  "intro": "Od polskiej szarlotki apple pie różni się przede wszystkim ciastem. Zimne masło zostaje w nim w sporych kawałkach, dlatego po upieczeniu spód i kratka listkują się, a nie kruszą. W środku jest gruba warstwa jabłek w plasterkach z cynamonem i odrobiną gałki, słodka w sam raz. Najlepiej wymieszać kwaśne jabłka ze słodszymi: jedne się rozpadną, drugie zachowają kształt.",
+  "chef_tip": "Masło i woda muszą być naprawdę zimne. Przestań mieszać, gdy w cieście widać jeszcze grudki masła, bo to one tworzą w piekarniku warstwy. Z jabłek najlepiej sprawdza się szara reneta pół na pół z jonagoldem lub ligolem.",
+  "make_ahead": "Surowe ciasto wytrzyma w lodówce 3 dni, a w zamrażarce miesiąc. Upieczona szarlotka jest dobra przez 2 dni w temperaturze pokojowej. Przed podaniem podgrzej ją chwilę w piekarniku, żeby ciasto znów było chrupiące.",
+  "pairing": "Kawa albo ciepły sok jabłkowy z cynamonem, a dla dorosłych kieliszek półwytrawnego rieslinga.",
+  "inspired_by": "amerykańskie domowe wypieki"
+ },
+ "ingredients": [
+  {"en": "For the pastry", "pl": "Ciasto", "items": [
+   [350, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "plus trochę do podsypania"],
+   [225, "g", "unsalted butter", "very cold, cut into 1 cm cubes", "masło", "bardzo zimne, pokrojone w kostkę 1 cm"],
+   [1, "tbsp", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [100, "ml", "iced water", "", "woda z lodem", ""],
+   [1, "tbsp", "cider vinegar", "", "ocet jabłkowy", ""]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [1200, "g", "apples", "half tart, half sweeter; about 1 kg once peeled", "jabłka", "pół na pół kwaśne i słodsze, po obraniu około 1 kg"],
+   [80, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [30, "g", "light brown sugar", "", "jasny brązowy cukier", ""],
+   [3, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [1, "tsp", "ground cinnamon", "", "cynamon mielony", ""],
+   [0.25, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [1, "tbsp", "unsalted butter", "cold, in small pieces", "masło", "zimne, w małych kawałkach"]
+  ]},
+  {"en": "To glaze", "pl": "Do posmarowania", "items": [
+   [1, "", "egg", "", "jajko", ""],
+   [1, "tbsp", "whole milk", "", "mleko 3,2%", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "vanilla ice cream", "", "lody waniliowe", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Make the pastry", "Mix the flour, 1 tbsp of caster sugar and 1 tsp of salt in a food processor. Add the cold butter cubes and pulse briefly until the largest pieces are the size of peas. Add the vinegar and iced water (without the ice) and pulse only until the dough begins to clump. Shape into two discs, one slightly larger, wrap and chill for 1 hour."],
+   "pl": ["Zrób ciasto", "W malakserze wymieszaj mąkę z 1 łyżką cukru i 1 łyżeczką soli. Dodaj kostki zimnego masła i miksuj krótkimi impulsami, aż największe kawałki będą wielkości ziaren grochu. Wlej ocet i lodowatą wodę (bez kostek lodu) i miksuj tylko do chwili, gdy ciasto zacznie się zbijać. Uformuj dwa krążki, jeden trochę większy, zawiń w folię i schładzaj 1 godzinę."]},
+  {"timer": null,
+   "en": ["Line the dish", "On a floured surface, roll the larger disc out to 3–4 mm thick. Line a deep 23 cm pie dish with it without stretching the pastry, and leave the edges hanging over. Put the dish in the fridge."],
+   "pl": ["Wyłóż formę", "Większy krążek rozwałkuj na podsypanym mąką blacie na grubość 3–4 mm. Wyłóż nim głęboką formę do tarty o średnicy 23 cm, nie naciągając ciasta. Brzegi niech wystają poza formę. Wstaw ją do lodówki."]},
+  {"timer": 10,
+   "en": ["Mix the filling", "Peel and core the apples and cut them into slices 5 mm thick. Toss with both sugars, the flour, cinnamon, nutmeg, salt and lemon juice and leave for 10 minutes, until the juices start to run."],
+   "pl": ["Przygotuj jabłka", "Jabłka obierz, usuń gniazda nasienne i pokrój w plasterki grubości 5 mm. Wymieszaj z oboma cukrami, mąką, cynamonem, gałką, solą i sokiem z cytryny. Odstaw na 10 minut, aż puszczą sok."]},
+  {"timer": null,
+   "en": ["Fill the pie", "Pile the apples and their juices into the dish, pressing them down lightly so that there are no big gaps; they should form a low mound. Dot with the small pieces of butter."],
+   "pl": ["Napełnij formę", "Przełóż jabłka z sokiem do formy i lekko dociśnij, żeby nie było między nimi dużych szczelin. Powinny utworzyć niewysoki kopczyk. Na wierzchu rozłóż kawałeczki masła."]},
+  {"timer": 30,
+   "en": ["Make the lattice", "Roll out the second disc to the same thickness and cut it into strips 1.5 cm wide. Weave them into a lattice over the apples. Trim the edges, fold the bottom crust over the ends of the strips and pinch to seal. Chill the pie for 30 minutes."],
+   "pl": ["Ułóż kratkę", "Drugi krążek rozwałkuj na taką samą grubość i pokrój w paski szerokości 1,5 cm. Ułóż z nich na jabłkach kratkę, przeplatając paski. Wyrównaj brzegi, zawiń dolne ciasto na końcówki pasków i dobrze zlep palcami. Wstaw na 30 minut do lodówki."]},
+  {"timer": 60,
+   "en": ["Bake", "Heat the oven to 200°C fan with a baking tray inside. Beat the egg with the milk and brush it over the pastry. Bake the pie on the hot tray for 20 minutes, then lower the heat to 175°C and bake for another 35–40 minutes, until deep golden, with juices bubbling thickly through the lattice. Cover the edges with foil if they brown too fast."],
+   "pl": ["Upiecz", "Nagrzej piekarnik do 200°C z termoobiegiem, razem z blachą. Jajko roztrzep z mlekiem i posmaruj nim ciasto. Postaw formę na gorącej blasze i piecz 20 minut, potem zmniejsz temperaturę do 175°C i piecz jeszcze 35–40 minut. Ciasto ma być ciemnozłote, a między paskami powinien bulgotać gęsty sok. Gdyby brzegi zbyt szybko ciemniały, osłoń je folią aluminiową."]},
+  {"timer": 180,
+   "en": ["Cool and serve", "Leave the pie on a wire rack for at least 3 hours, so that the filling sets and does not run when you cut it. Serve at room temperature or slightly warmed, with vanilla ice cream."],
+   "pl": ["Ostudź i podaj", "Studź na kratce co najmniej 3 godziny. Nadzienie zgęstnieje i nie wypłynie przy krojeniu. Podawaj w temperaturze pokojowej albo lekko podgrzaną, z lodami waniliowymi."]}
+ ]
+}

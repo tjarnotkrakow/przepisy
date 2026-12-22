@@ -1,0 +1,70 @@
+{
+ "slug": "sweetcorn-egg-soup",
+ "category": "Soup",
+ "country": "China",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 15, "rest": 0},
+ "serves": 4,
+ "kcal_est": 210,
+ "en": {
+  "title": "Cantonese Sweetcorn Egg Drop Soup",
+  "subtitle": "Thick sweetcorn soup with ribbons of egg, ginger and white pepper",
+  "cuisine": "Chinese",
+  "tags": ["quick", "eggs", "light", "weeknight"],
+  "intro": "Two tins of sweetcorn, three eggs and 25 minutes are enough for a soup that children in Hong Kong grow up on. Half the corn is blended, so the broth is thick and sweet, while the rest stays whole and pops between the teeth. White pepper and ginger stop it from tasting like pudding.",
+  "chef_tip": "The egg makes ribbons only if the soup is already thickened and moving slowly. Pour it in a thin stream, count to ten and only then stir; if you stir at once, the soup turns cloudy.",
+  "make_ahead": "Cook the soup up to the thickening and keep it for 2 days in the fridge. Reheat, bring to the boil and add the eggs just before serving.",
+  "pairing": "Jasmine tea, or steamed buns if the soup is the whole supper.",
+  "inspired_by": "Hong Kong family cooking"
+ },
+ "pl": {
+  "title": "Kantońska zupa kukurydziana z jajkiem",
+  "subtitle": "Gęsta zupa z kukurydzy ze wstążkami jajka, imbirem i białym pieprzem",
+  "cuisine": "chińska",
+  "tags": ["szybkie", "jajka", "lekkie", "na co dzień"],
+  "intro": "Dwie puszki kukurydzy, trzy jajka i 25 minut – tyle wystarczy na zupę, którą w Hongkongu zna się z dzieciństwa tak jak u nas pomidorową. Połowę ziaren się miksuje, dlatego wywar jest gęsty i słodki, a reszta zostaje w całości i przyjemnie strzela pod zębami. Dzięki białemu pieprzowi i imbirowi nie jest za słodka.",
+  "chef_tip": "Wstążki wyjdą tylko wtedy, gdy zupa jest już zagęszczona i ledwo pyrka. Wlej jajko cienkim strumieniem, policz do dziesięciu i dopiero zamieszaj. Mieszane od razu rozejdzie się i zupa zmętnieje.",
+  "make_ahead": "Ugotuj zupę do etapu zagęszczania i trzymaj w lodówce do 2 dni. Przed podaniem zagotuj ją i dopiero wtedy wlej jajka.",
+  "pairing": "Herbata jaśminowa, a jeśli zupa ma być całą kolacją – bułeczki na parze.",
+  "inspired_by": "kuchnia domowa Hongkongu"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [560, "g", "tinned sweetcorn", "drained weight, from 2 large tins", "kukurydza z puszki", "po odsączeniu, z 2 dużych puszek"],
+   [1000, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [1, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [15, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [3, "", "spring onions", "thinly sliced, white and green parts kept apart", "dymki", "cienko pokrojone, białe i zielone części osobno"],
+   [1, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [0.5, "tsp", "ground white pepper", "", "biały pieprz mielony", ""],
+   [0.5, "tsp", "fine sea salt", "or to taste", "drobna sól morska", "albo do smaku"]
+  ]},
+  {"en": "To thicken and finish", "pl": "Zagęszczenie i jajka", "items": [
+   [2.5, "tbsp", "potato starch", "", "skrobia ziemniaczana", ""],
+   [4, "tbsp", "cold water", "", "zimna woda", ""],
+   [3, "", "eggs", "beaten", "jajka", "roztrzepane"],
+   [2, "tsp", "toasted sesame oil", "", "prażony olej sezamowy", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Blend half the corn", "Blend half of the sweetcorn with 200 ml of the stock to a coarse cream. This replaces the tinned creamed corn used in Hong Kong. If you want no skins at all, press it through a sieve."],
+   "pl": ["Zmiksuj połowę kukurydzy", "Połowę kukurydzy zmiksuj z 200 ml bulionu na niezbyt gładki krem. Zastąpi on kukurydzę kremową z puszki, której używa się w Hongkongu. Jeśli przeszkadzają ci skórki, przetrzyj krem przez sito."]},
+  {"timer": 1,
+   "en": ["Fry the ginger", "Warm the oil in a large pot over medium heat and stir the ginger and the white parts of the spring onions in it for about 1 minute. They should smell strong but not brown."],
+   "pl": ["Podsmaż imbir", "W dużym garnku rozgrzej olej na średnim ogniu. Wrzuć imbir i białe części dymki i smaż, mieszając, około 1 minuty. Mają mocno zapachnieć, ale się nie zrumienić."]},
+  {"timer": 6,
+   "en": ["Simmer the soup", "Add the blended corn, the whole kernels and the remaining 800 ml of stock. Bring to the boil, then simmer for 6 minutes. Season with the soy sauce, white pepper and salt, going easy if your stock is salty."],
+   "pl": ["Ugotuj zupę", "Dodaj krem z kukurydzy, całe ziarna i pozostałe 800 ml bulionu. Zagotuj, zmniejsz ogień i gotuj 6 minut. Dopraw sosem sojowym, białym pieprzem i solą – ostrożnie, jeśli bulion jest słony."]},
+  {"timer": 1,
+   "en": ["Thicken it", "Mix the potato starch with the cold water until smooth. Pour it into the simmering soup in a thin stream, stirring all the time, and cook for 1 minute. The soup should lightly coat the back of a spoon."],
+   "pl": ["Zagęść zupę", "Rozmieszaj skrobię w zimnej wodzie, żeby nie było grudek. Wlewaj ją cienkim strumieniem do gotującej się zupy, cały czas mieszając, i gotuj 1 minutę. Zupa powinna lekko oblepiać łyżkę."]},
+  {"timer": null,
+   "en": ["Pour in the egg", "Turn the heat to the lowest setting. Stir the soup once in a circle and trickle in the beaten eggs from a height, through the prongs of a fork. Wait 10 seconds, then stir gently: the egg sets in soft ribbons."],
+   "pl": ["Wlej jajka", "Zmniejsz ogień do minimum. Zamieszaj zupę raz dookoła i z wysoka, po zębach widelca, wlewaj cienko roztrzepane jajka. Odczekaj 10 sekund i delikatnie zamieszaj. Jajko zetnie się w miękkie wstążki."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Take the pot off the heat and stir in the sesame oil. Ladle the soup into four bowls and scatter over the green parts of the spring onions. Put extra white pepper on the table."],
+   "pl": ["Dopraw i podaj", "Zdejmij garnek z ognia i wmieszaj olej sezamowy. Rozlej zupę do czterech misek i posyp zielonymi częściami dymki. Biały pieprz postaw na stole, może ktoś będzie chciał więcej."]}
+ ]
+}

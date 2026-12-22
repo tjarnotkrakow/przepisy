@@ -1,0 +1,78 @@
+{
+ "slug": "ndole",
+ "category": "Main",
+ "country": "Cameroon",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 105, "rest": 0},
+ "serves": 6,
+ "kcal_est": 820,
+ "en": {
+  "title": "Ndolé",
+  "subtitle": "Bitterleaf and peanut stew with beef and prawns, served with boiled plantains",
+  "cuisine": "Cameroonian",
+  "tags": ["stew", "beef", "seafood", "for guests"],
+  "intro": "Ndolé belongs to the Douala people of the Cameroonian coast and is now served at weddings and Sunday lunches all over the country. The leaves are properly bitter, so they are washed several times and then cooked in a thick cream of boiled peanuts, which softens the bitterness without hiding it. Beef goes into the stew, prawns and fried onions go on top.",
+  "chef_tip": "African shops sell bitterleaf frozen and already washed. If yours is dried, soak it overnight and boil it for 10 minutes with a pinch of bicarbonate of soda. Always taste a leaf first: it should be pleasantly bitter, like chicory.",
+  "make_ahead": "Without the prawns the stew keeps for 3 days in the fridge and freezes well. Reheat with a splash of water and fry the prawns and onions fresh.",
+  "pairing": "An off-dry white wine such as Chenin Blanc, or a cold beer.",
+  "inspired_by": "Douala celebration cooking"
+ },
+ "pl": {
+  "title": "Ndolé",
+  "subtitle": "Gulasz z gorzkich liści i orzeszków ziemnych z wołowiną, krewetkami i gotowanymi plantanami",
+  "cuisine": "kameruńska",
+  "tags": ["gulasz", "wołowina", "owoce morza", "dla gości"],
+  "intro": "Popisowe danie Kamerunu. Wywodzi się z kuchni ludu Duala z wybrzeża, a dziś podaje się je na weselach i niedzielnych obiadach w całym kraju. Liście ndolé są naprawdę gorzkie, dlatego płucze się je kilka razy, a potem dusi w gęstym kremie z gotowanych orzeszków ziemnych. Goryczka łagodnieje, ale nie znika. W środku jest wołowina, a na wierzchu krewetki i smażona cebula.",
+  "chef_tip": "Liści szukaj w zamrażarkach sklepów afrykańskich, zwykle są już wypłukane. Suszone namocz na noc i gotuj 10 minut ze szczyptą sody. Spróbuj jednego, zanim trafią do garnka: powinien być gorzki jak cykoria, nie bardziej.",
+  "make_ahead": "Gulasz bez krewetek wytrzyma 3 dni w lodówce, można go też zamrozić. Przy odgrzewaniu dolej trochę wody, a krewetki z cebulą usmaż na świeżo.",
+  "pairing": "Półwytrawne białe wino, na przykład chenin blanc, albo zimne piwo.",
+  "inspired_by": "odświętna kuchnia ludu Duala"
+ },
+ "ingredients": [
+  {"en": "For the stew", "pl": "Gulasz", "items": [
+   [600, "g", "stewing beef", "in 2 cm cubes", "wołowina gulaszowa", "w kostce 2 cm"],
+   [1700, "ml", "water", "1000 ml for the beef, 700 ml for the peanuts", "woda", "1000 ml do mięsa, 700 ml do orzeszków"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [250, "g", "peanuts", "raw, skinned", "orzeszki ziemne niesolone", "surowe, bez skórki"],
+   [1, "", "onion", "about 150 g, quartered", "cebula", "ok. 150 g, w ćwiartkach"],
+   [6, "", "garlic cloves", "", "ząbków czosnku", ""],
+   [30, "g", "fresh ginger", "peeled, sliced", "świeży imbir", "obrany, w plasterkach"],
+   [2, "tbsp", "ground dried crayfish", "or dried shrimp ground to a powder", "mielone suszone raki (krewetki afrykańskie)", "albo suszone krewetki zmielone na proszek"],
+   [1, "", "Scotch bonnet chilli", "or habanero, left whole", "papryczka scotch bonnet", "albo habanero, w całości"],
+   [500, "g", "bitterleaf", "frozen and washed, thawed, or 400 g spinach with 200 g kale", "liście ndolé (bitterleaf)", "mrożone, już wypłukane, po rozmrożeniu; albo 400 g szpinaku i 200 g jarmużu"]
+  ]},
+  {"en": "For the topping", "pl": "Na wierzch", "items": [
+   [300, "g", "raw prawns", "", "surowe krewetki obrane", ""],
+   [2, "", "onions", "about 150 g each, sliced", "cebule", "po ok. 150 g, w piórkach"],
+   [80, "ml", "groundnut oil", "", "olej arachidowy", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [3, "", "plantains", "yellow, about 280 g each with skin", "plantany", "żółte, po ok. 280 g ze skórką"],
+   [1500, "ml", "water", "for the plantains", "woda", "do plantanów"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Simmer the beef", "Put the beef in a pot with 1000 ml of water and 1 teaspoon of the salt, bring to the boil and skim. Cover and simmer over a low heat for 60 minutes, until tender. Keep the broth."],
+   "pl": ["Ugotuj wołowinę", "Zalej mięso 1000 ml wody, dodaj 1 łyżeczkę soli, zagotuj i zbierz pianę. Gotuj pod przykryciem na małym ogniu 60 minut, aż wołowina zmięknie. Wywaru nie wylewaj."]},
+  {"timer": 15,
+   "en": ["Make the peanut cream", "Boil the peanuts in 700 ml of water for 15 minutes, until they lose their raw taste, then drain. Blend them with the quartered onion, garlic, ginger and 300 ml of the beef broth to a thick, smooth cream."],
+   "pl": ["Zrób krem z orzeszków", "Orzeszki gotuj w 700 ml wody przez 15 minut, aż stracą surowy smak, i odcedź. Zmiksuj je z cebulą w ćwiartkach, czosnkiem, imbirem i 300 ml wywaru z mięsa na gęsty, gładki krem."]},
+  {"timer": null,
+   "en": ["Prepare the leaves", "Rinse the bitterleaf in several changes of cold water, rubbing it between your hands, until the water is almost clear and a leaf tastes only mildly bitter. Squeeze dry and chop. If you use spinach and kale, blanch the kale for 3 minutes and the spinach for 30 seconds, then squeeze and chop."],
+   "pl": ["Przygotuj liście", "Liście ndolé płucz w kilku zmianach zimnej wody i pocieraj w dłoniach, aż woda będzie prawie czysta, a goryczka łagodna. Odciśnij i posiekaj. Jeśli używasz szpinaku i jarmużu, sparz jarmuż przez 3 minuty, a szpinak przez 30 sekund, potem mocno je odciśnij i pokrój."]},
+  {"timer": 15,
+   "en": ["Cook the peanut sauce", "Stir the peanut cream into the beef and the rest of its broth. Add the ground crayfish, the whole chilli and the remaining teaspoon of salt. Simmer uncovered for 15 minutes over a low heat, stirring from the bottom every minute or two, as peanuts burn easily."],
+   "pl": ["Połącz krem z mięsem", "Do garnka z wołowiną i resztą wywaru wlej krem z orzeszków. Dodaj mielone suszone raki, całą papryczkę i drugą łyżeczkę soli. Gotuj bez przykrycia 15 minut na małym ogniu i co chwilę mieszaj od dna, bo orzeszki szybko się przypalają."]},
+  {"timer": 20,
+   "en": ["Boil the plantains", "Meanwhile, cut the plantains in half across, leaving the skin on, and slit the skin lengthways. Boil in 1500 ml of water for 20 minutes, until a knife goes in easily. Drain and peel."],
+   "pl": ["Ugotuj plantany", "W tym czasie przekrój plantany w poprzek na połówki, a skórkę natnij wzdłuż, ale jej nie zdejmuj. Gotuj w 1500 ml wody 20 minut, aż nóż będzie wchodził bez oporu. Odcedź i obierz."]},
+  {"timer": 10,
+   "en": ["Add the leaves", "Stir the bitterleaf into the stew and cook for 10 minutes. It should be thick enough to sit in a mound on the spoon; add a little water if it is stiff. Take out the chilli and taste for salt."],
+   "pl": ["Dodaj liście", "Wmieszaj liście do gulaszu i gotuj 10 minut. Powinien być tak gęsty, żeby trzymał się na łyżce, a gdyby wyszedł zbyt zbity, dolej odrobinę wody. Wyjmij papryczkę i sprawdź sól."]},
+  {"timer": 3,
+   "en": ["Fry the prawns and onions", "Heat the groundnut oil in a wide pan and fry the sliced onions for 5–6 minutes, until soft and golden at the edges. Add the prawns and fry for 2–3 minutes, until pink. Spoon them over the ndolé with all the oil from the pan. Serve half a plantain per person."],
+   "pl": ["Usmaż krewetki z cebulą", "Na szerokiej patelni rozgrzej olej i smaż cebulę w piórkach 5–6 minut, aż zmięknie i zezłoci się na brzegach. Dorzuć krewetki i smaż jeszcze 2–3 minuty, aż zróżowieją. Wyłóż wszystko na ndolé, razem z olejem z patelni. Na osobę podaj pół plantana."]}
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "manchow-soup",
+ "category": "Soup",
+ "country": "India",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 30, "rest": 0},
+ "serves": 4,
+ "kcal_est": 300,
+ "en": {
+  "title": "Vegetable Manchow Soup",
+  "subtitle": "Dark, thick Indo-Chinese vegetable soup with ginger, garlic and crisp fried noodles",
+  "cuisine": "Indian",
+  "tags": ["spicy", "vegetables", "noodles", "vegan"],
+  "intro": "Despite the name, you will not find this in Manchuria. Manchow belongs to Indo-Chinese cooking, which Chinese cooks in India adapted to local taste: more garlic, more chilli and plenty of soy sauce. The vegetables are cut very small and stay firm, the broth is dark and thick, and a handful of fried noodles goes on top at the last moment.",
+  "chef_tip": "Chop everything before you light the stove, because the soup itself takes 15 minutes. Add the dark soy sauce for colour and the light one for salt, and taste before adding any more.",
+  "make_ahead": "The fried noodles stay crisp for 3 days in an airtight jar. The soup is best fresh; if you reheat it, do so gently and thin it with a little stock.",
+  "pairing": "Jasmine tea or a cold, light lager.",
+  "inspired_by": "India's Chinese restaurants and street carts"
+ },
+ "pl": {
+  "title": "Zupa manchow z warzywami",
+  "subtitle": "Ciemna, gęsta i ostra zupa indyjsko-chińska z imbirem, czosnkiem i smażonym makaronem",
+  "cuisine": "indyjska",
+  "tags": ["ostre", "warzywa", "kluski i nudle", "wegańskie"],
+  "intro": "Nazwa kojarzy się z Mandżurią, ale tam tej zupy nie znajdziesz. To kuchnia indyjsko-chińska: chińscy kucharze w Indiach dostosowali swoje dania do miejscowych gustów, stąd więcej czosnku, chili i sosu sojowego. Warzywa kroi się bardzo drobno i gotuje krótko, żeby zostały jędrne. Garść chrupiącego makaronu trafia na wierzch w ostatniej chwili.",
+  "chef_tip": "Pokrój wszystko, zanim włączysz palnik, bo sama zupa gotuje się kwadrans. Ciemny sos sojowy jest tu dla koloru, a jasny zastępuje sól, dlatego spróbuj zupy, zanim dolejesz go więcej.",
+  "make_ahead": "Smażony makaron pozostanie chrupiący przez 3 dni w szczelnym słoiku. Zupa najlepsza jest świeża. Jeśli ją odgrzewasz, rób to powoli i dolej trochę bulionu.",
+  "pairing": "Herbata jaśminowa albo zimny, lekki lager.",
+  "inspired_by": "chińskie restauracje i uliczne wózki w Indiach"
+ },
+ "ingredients": [
+  {"en": "For the crisp noodles", "pl": "Chrupiący makaron", "items": [
+   [100, "g", "wheat noodles", "thin, egg-free", "chiński makaron pszenny", "cienki, bez jajek"],
+   [1, "tbsp", "cornflour", "", "skrobia kukurydziana", ""],
+   [400, "ml", "rapeseed oil", "for frying", "olej rzepakowy", "do smażenia"]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [5, "", "garlic cloves", "finely chopped", "ząbków czosnku", "drobno posiekanych"],
+   [20, "g", "fresh ginger", "finely chopped", "świeży imbir", "drobno posiekany"],
+   [2, "", "green chillies", "finely chopped", "zielone papryczki chili", "drobno posiekane"],
+   [3, "", "spring onions", "white and green parts separate, thinly sliced", "dymki", "białe i zielone części osobno, cienko pokrojone"],
+   [100, "g", "button mushrooms", "finely chopped", "pieczarki", "drobno posiekane"],
+   [1, "", "carrot", "about 80 g, in 5 mm dice", "marchewka", "ok. 80 g, w kostce 5 mm"],
+   [80, "g", "green beans", "thinly sliced", "fasolka szparagowa", "pokrojona w cienkie plasterki"],
+   [120, "g", "white cabbage", "finely shredded and chopped", "biała kapusta", "drobno poszatkowana i posiekana"],
+   [1200, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [2, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [1, "tbsp", "dark soy sauce", "", "ciemny sos sojowy", ""],
+   [0.5, "tsp", "ground white pepper", "", "biały pieprz mielony", ""],
+   [4, "tbsp", "cornflour", "", "skrobia kukurydziana", ""],
+   [80, "ml", "cold water", "", "zimna woda", ""],
+   [1, "tbsp", "rice vinegar", "", "ocet ryżowy", ""],
+   [10, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Cook and dry the noodles", "Boil the noodles for 1 minute less than the packet says. Drain, rinse under cold water and spread on a tea towel for 10 minutes, until dry to the touch. Toss with 1 tbsp cornflour and shake off the excess."],
+   "pl": ["Ugotuj i osusz makaron", "Gotuj makaron o 1 minutę krócej, niż podano na opakowaniu. Odcedź, przepłucz zimną wodą i rozłóż na ściereczce na 10 minut, aż będzie suchy w dotyku. Obtocz go w 1 łyżce skrobi i strząśnij nadmiar."]},
+  {"timer": 3,
+   "en": ["Fry the noodles", "Heat the rapeseed oil to 180°C in a deep pan. Fry the noodles in three batches for 2–3 minutes each, separating them with chopsticks, until golden and crisp. Drain on kitchen paper. Keep 2 tbsp of the oil for the soup."],
+   "pl": ["Usmaż makaron", "W głębokim garnku rozgrzej olej do 180°C. Smaż makaron w trzech partiach po 2–3 minuty, rozdzielając nitki pałeczkami, aż będzie złoty i chrupiący. Odsącz na papierowym ręczniku. Zachowaj 2 łyżki oleju do zupy."]},
+  {"timer": 1,
+   "en": ["Fry the aromatics", "Heat the 2 tbsp reserved oil in a wok or wide pot over a high heat. Add the garlic, ginger, chillies and the white parts of the spring onions and stir-fry for 1 minute, until fragrant but not brown."],
+   "pl": ["Podsmaż czosnek z imbirem", "W woku albo szerokim garnku rozgrzej na dużym ogniu 2 łyżki odłożonego oleju. Wrzuć czosnek, imbir, papryczki i białe części dymki. Smaż 1 minutę, mieszając, aż zaczną pachnieć, ale nie pozwól im zbrązowieć."]},
+  {"timer": 3,
+   "en": ["Add the vegetables", "Add the mushrooms, carrot and green beans and stir-fry for 2 minutes. Add the cabbage and give it 1 minute more. The vegetables should still be crunchy."],
+   "pl": ["Dodaj warzywa", "Wrzuć pieczarki, marchewkę i fasolkę, smaż 2 minuty, cały czas mieszając. Dodaj kapustę i smaż jeszcze 1 minutę. Warzywa powinny zostać jędrne."]},
+  {"timer": 5,
+   "en": ["Pour in the stock", "Add the vegetable stock, both soy sauces and the white pepper. Bring to the boil and simmer for 5 minutes."],
+   "pl": ["Wlej bulion", "Do warzyw wlej bulion oraz jasny i ciemny sos sojowy, dodaj biały pieprz. Zagotuj, zmniejsz ogień i gotuj 5 minut."]},
+  {"timer": 2,
+   "en": ["Thicken the soup", "Stir 4 tbsp cornflour into the cold water until smooth. Pour it into the simmering soup in a thin stream, stirring, and cook for 2 minutes, until glossy and thick enough to coat a spoon. Take off the heat and stir in the vinegar and coriander."],
+   "pl": ["Zagęść zupę", "Rozprowadź 4 łyżki skrobi w zimnej wodzie. Wlewaj cienkim strumieniem do gotującej się zupy, stale mieszając, i gotuj 2 minuty, aż zgęstnieje, zacznie lśnić i będzie oblepiać łyżkę. Zdejmij z ognia, dodaj ocet i kolendrę."]},
+  {"timer": null,
+   "en": ["Top and serve", "Ladle into 4 bowls, scatter with the green parts of the spring onions and put a nest of fried noodles on top. Serve immediately, before the noodles go soft."],
+   "pl": ["Podaj z makaronem", "Rozlej zupę do 4 misek, posyp zieloną częścią dymki i na wierzchu połóż garść smażonego makaronu. Podawaj natychmiast, zanim makaron zmięknie."]}
+ ]
+}

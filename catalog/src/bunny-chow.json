@@ -1,0 +1,87 @@
+{
+ "slug": "bunny-chow",
+ "category": "Main",
+ "country": "South Africa",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 115, "rest": 0},
+ "serves": 4,
+ "kcal_est": 1180,
+ "en": {
+  "title": "Durban Bunny Chow",
+  "subtitle": "Hot red lamb and potato curry in a hollowed-out quarter loaf of white bread",
+  "cuisine": "South African",
+  "tags": ["lamb", "curry", "street food", "spicy"],
+  "intro": "No rabbit is involved. Bunny chow is the takeaway of Durban's Indian community: a quarter of a white loaf, hollowed out and filled to the brim with fiery red curry. In the shops you simply ask for a quarter mutton. You eat it with your hands, starting with the soft bread plug dipped in the gravy and working down to the soaked walls.",
+  "chef_tip": "You need an unsliced tin loaf with a soft crumb and a firm crust; a crusty sourdough has holes that let the gravy out. Kashmiri chilli gives the red colour without too much heat, so add a teaspoon of hot chilli powder if you want the real Durban level.",
+  "make_ahead": "The curry is better the next day and keeps for 3 days in the fridge. Warm it through thoroughly and hollow out the bread only when you are ready to eat.",
+  "pairing": "A cold lager, or a tall glass of salted lassi.",
+  "inspired_by": "the curry houses of Durban"
+ },
+ "pl": {
+  "title": "Bunny chow z Durbanu",
+  "subtitle": "Ostre curry z jagnięciny i ziemniaków w wydrążonej ćwiartce białego chleba",
+  "cuisine": "południowoafrykańska",
+  "tags": ["jagnięcina", "curry", "street food", "ostre"],
+  "intro": "Mimo nazwy królika tu nie ma. Bunny chow wymyślili Indusi z Durbanu: ćwiartkę białego chleba wydrąża się i napełnia po brzegi czerwonym, ostrym curry. Je się to rękami: najpierw macza się w sosie wycięty miękisz, a na końcu zostaje najlepsze, czyli nasiąknięte ścianki.",
+  "chef_tip": "Kup niekrojony chleb z formy, miękki w środku i z mocną skórką. Przez dziury w chlebie na zakwasie sos wycieknie. Chili kaszmirskie daje głównie kolor; jeśli chcesz ostrości jak w Durbanie, dodaj łyżeczkę zwykłego mielonego chili.",
+  "make_ahead": "Curry następnego dnia jest jeszcze lepsze, a w lodówce wytrzyma 3 dni. Dobrze je podgrzej, a chleb wydrąż dopiero przed samym jedzeniem.",
+  "pairing": "Zimny lager albo duża szklanka słonego lassi.",
+  "inspired_by": "bary z curry w Durbanie"
+ },
+ "ingredients": [
+  {"en": "For the masala", "pl": "Masala", "items": [
+   [2, "tbsp", "Kashmiri chilli powder", "or 1 tbsp hot paprika and 1 tbsp sweet paprika", "chili kaszmirskie mielone", "albo 1 łyżka ostrej i 1 łyżka słodkiej papryki"],
+   [1, "tbsp", "ground coriander", "", "kolendra mielona", ""],
+   [2, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [1, "tsp", "garam masala", "", "garam masala", ""]
+  ]},
+  {"en": "For the curry", "pl": "Curry", "items": [
+   [3, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [2, "", "onions", "finely chopped", "cebule", "drobno posiekane"],
+   [12, "", "curry leaves", "fresh or frozen, from an Asian shop", "liści curry", "świeżych lub mrożonych, ze sklepu azjatyckiego"],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [15, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [700, "g", "lamb shoulder", "boneless, cut into 3 cm cubes; or mutton", "łopatka jagnięca", "bez kości, w kostce po 3 cm; może być baranina"],
+   [400, "g", "tinned chopped tomatoes", "", "pomidory krojone z puszki", ""],
+   [400, "ml", "water", "", "woda", ""],
+   [400, "g", "potatoes", "peeled, cut into 3 cm chunks", "ziemniaki", "obrane, w kawałkach po 3 cm"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the sambal", "pl": "Sambal", "items": [
+   [2, "", "carrots", "coarsely grated", "marchewki", "starte na grubych oczkach"],
+   [1, "", "onion", "small, very thinly sliced", "cebula", "mała, w bardzo cienkich piórkach"],
+   [1, "", "green chilli", "finely chopped", "zielona papryczka chili", "drobno posiekana"],
+   [2, "tbsp", "white wine vinegar", "", "ocet z białego wina", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [800, "g", "white bread", "1 large unsliced tin loaf", "chleb pszenny", "1 duży bochenek z formy, niekrojony"],
+   [10, "g", "fresh coriander", "", "świeża kolendra", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Fry the onions", "Mix the chilli powder, ground coriander, cumin and turmeric in a small bowl; keep the garam masala for the end. Heat the oil in a heavy pot with the cinnamon stick, add the onions and fry over medium heat for 10–12 minutes, until well browned."],
+   "pl": ["Zrumień cebulę", "Wymieszaj w miseczce chili, mieloną kolendrę, kumin i kurkumę, a garam masalę zostaw na koniec. Rozgrzej olej z cynamonem w garnku z grubym dnem, wrzuć cebulę i smaż na średnim ogniu 10–12 minut, aż mocno się zrumieni."]},
+  {"timer": 2,
+   "en": ["Bloom the spices", "Add the curry leaves, garlic and ginger and stir for 1 minute. Lower the heat, tip in the spice mix with 2 tablespoons of the water and stir for 1 minute, until the oil turns red. Chilli burns quickly, so do not walk away."],
+   "pl": ["Podsmaż przyprawy", "Dodaj liście curry, czosnek i imbir, mieszaj 1 minutę. Zmniejsz ogień, wsyp mieszankę przypraw, wlej 2 łyżki odmierzonej wody i smaż 1 minutę, aż olej zrobi się czerwony. Nie odchodź od garnka, bo chili szybko się przypala."]},
+  {"timer": 65,
+   "en": ["Simmer the lamb", "Turn the lamb in the spices for 5 minutes, until it is coated and no longer raw outside. Add the tomatoes, the rest of the water and 1½ teaspoons of salt. Cover and simmer over low heat for 60 minutes, stirring now and then."],
+   "pl": ["Uduś jagnięcinę", "Włóż mięso i obracaj je w przyprawach 5 minut, aż przestanie być surowe z wierzchu. Dodaj pomidory, resztę wody i 1½ łyżeczki soli. Duś pod przykryciem na małym ogniu 60 minut i co jakiś czas zamieszaj."]},
+  {"timer": 30,
+   "en": ["Add the potatoes", "Stir in the potatoes and cook, half covered, for 25–30 minutes, until both lamb and potatoes are soft. Crush a few pieces of potato to thicken the gravy. Stir in the garam masala and take out the cinnamon."],
+   "pl": ["Dodaj ziemniaki", "Dołóż ziemniaki i gotuj pod uchyloną pokrywką 25–30 minut, aż i one, i mięso będą miękkie. Rozgnieć kilka kawałków ziemniaka, to sos zgęstnieje. Wsyp garam masalę i wyjmij cynamon."]},
+  {"timer": 15,
+   "en": ["Mix the sambal", "Toss the carrots with the sliced onion, green chilli, vinegar and the remaining ½ teaspoon of salt. Leave for 15 minutes, until the onion has softened a little."],
+   "pl": ["Wymieszaj sambal", "Połącz marchewki z cebulą w piórkach, zieloną papryczką, octem i pozostałą ½ łyżeczki soli. Odstaw na 15 minut, żeby cebula trochę zmiękła."]},
+  {"timer": null,
+   "en": ["Hollow out the bread", "Cut the loaf in half across, then cut each half across again, to get 4 quarters. Stand them on end and cut out the soft inside in one piece, leaving walls and a base about 1.5 cm thick. In the middle pieces make sure not to cut right through."],
+   "pl": ["Wydrąż chleb", "Przekrój bochenek w poprzek na pół, a potem każdą połowę jeszcze raz w poprzek, żeby wyszły 4 kawałki. Postaw je na sztorc i wytnij miękisz w całości, zostawiając ścianki i dno grubości około 1,5 cm. Uważaj, żeby w środkowych kawałkach nie przeciąć dna na wylot."]},
+  {"timer": null,
+   "en": ["Fill and serve", "Ladle the hot curry into the bread, letting some gravy run over the edge. Scatter with fresh coriander, put the bread plug on top and serve at once with the sambal. Forks are not needed, but napkins are."],
+   "pl": ["Napełnij i podaj", "Nałóż gorące curry do chleba tak, żeby trochę sosu spłynęło po brzegu. Posyp świeżą kolendrą, na wierzchu połóż wycięty miękisz i od razu podawaj z sambalem. Widelce są zbędne, serwetki nie."]}
+ ]
+}

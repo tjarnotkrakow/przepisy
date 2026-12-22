@@ -1,0 +1,75 @@
+{
+ "slug": "zeama",
+ "category": "Soup",
+ "country": "Moldova",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 115, "rest": 0},
+ "serves": 6,
+ "kcal_est": 500,
+ "en": {
+  "title": "Zeamă",
+  "subtitle": "Clear chicken soup with homemade noodles, soured with wheat-bran borș and full of herbs",
+  "cuisine": "Moldovan",
+  "tags": ["chicken", "clear soup", "noodles", "family dinner"],
+  "intro": "Moldovans rank zeamă next to mămăligă as the taste of home, and it is the soup guests are given on the morning after a wedding. It looks like a clear chicken broth but it is sour: fermented wheat-bran borș goes in at the end, together with lovage, dill and parsley. A farmyard hen gives the best flavour, and the egg noodles are cut at home.",
+  "chef_tip": "Bottled borș is sold in Romanian and Moldovan shops and online. Failing that, use 300 ml of the clear liquid from the top of a bottle of żurek starter, or 4 tablespoons of lemon juice, added little by little.",
+  "make_ahead": "The broth and chicken keep for 3 days in the fridge without noodles or herbs. Dry the cut noodles on a cloth and they will last a week in a jar.",
+  "pairing": "A thick slice of bread, a fresh hot chilli to bite on and a glass of dry Moldovan white wine.",
+  "inspired_by": "village cooking in Moldova"
+ },
+ "pl": {
+  "title": "Zeamă",
+  "subtitle": "Klarowna, kwaśna zupa na kurczaku, z domowym makaronem i mnóstwem ziół",
+  "cuisine": "mołdawska",
+  "tags": ["kurczak", "zupa czysta", "kluski i nudle", "rodzinny obiad"],
+  "intro": "Zeamă to dla Mołdawian smak domu, tak samo jak mamałyga, a rano po weselu podaje się ją gościom, żeby postawić ich na nogi. Z wyglądu przypomina rosół, ale jest kwaśna: pod koniec wlewa się do niej borș, czyli zakwas z pszennych otrąb, i wsypuje lubczyk, koperek oraz natkę. Najlepsza wychodzi z wiejskiej kury, z cienko krojonym makaronem własnej roboty.",
+  "chef_tip": "Borș w butelkach kupisz w sklepach rumuńskich i mołdawskich, także online. Zamiast niego weź 300 ml klarownego płynu z wierzchu butelki zakwasu na żurek albo 4 łyżki soku z cytryny. Dolewaj stopniowo i próbuj.",
+  "make_ahead": "Wywar z mięsem postoi w lodówce 3 dni, byle bez makaronu i ziół. Pokrojony makaron wysusz na ściereczce, w słoiku przetrwa tydzień.",
+  "pairing": "Gruba kromka chleba, świeża ostra papryczka do pogryzania i kieliszek białego wytrawnego wina z Mołdawii.",
+  "inspired_by": "wiejska kuchnia Mołdawii"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [1, "", "whole chicken", "free-range, about 1500 g in total, jointed", "kurczak (cały)", "wiejski, około 1500 g, podzielony na części"],
+   [2800, "ml", "cold water", "", "zimna woda", ""],
+   [1, "", "onion", "peeled, left whole", "cebula", "obrana, w całości"],
+   [2, "", "carrots", "sliced into rounds", "marchewki", "w plasterkach"],
+   [80, "g", "parsley root", "or parsnip, sliced", "korzeń pietruszki", "albo pasternak, w plasterkach"],
+   [8, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the noodles", "pl": "Makaron", "items": [
+   [200, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "i trochę do podsypania"],
+   [2, "", "eggs", "", "jajka", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [300, "ml", "wheat-bran borș", "or a substitute, see the tip", "borș (zakwas z otrąb pszennych)", "albo zamiennik, patrz wskazówka"],
+   [10, "g", "lovage", "chopped, or 2 tsp dried", "świeży lubczyk", "posiekany, albo 2 łyżeczki suszonego"],
+   [15, "g", "fresh dill", "chopped", "koperek", "posiekany"],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 90,
+   "en": ["Simmer the chicken", "Put the chicken in a large pot with the cold water and bring slowly to the boil, skimming off the foam. Add the onion, peppercorns, bay leaves and 2 teaspoons of salt. Simmer over the lowest heat, lid ajar, for 90 minutes, or about 2.5 hours for an old hen, until the meat comes off the bone. The water should barely move, otherwise the soup turns cloudy."],
+   "pl": ["Ugotuj wywar", "Włóż kurczaka do dużego garnka, zalej zimną wodą i powoli zagotuj, zbierając pianę. Dodaj cebulę, ziarna pieprzu, liście laurowe i 2 łyżeczki soli. Gotuj 90 minut na najmniejszym ogniu, pod uchyloną pokrywką, aż mięso zacznie odchodzić od kości. Stara kura potrzebuje około 2,5 godziny. Woda ma ledwie pyrkać, inaczej zupa zmętnieje."]},
+  {"timer": 30,
+   "en": ["Make the noodle dough", "Meanwhile, knead the flour, eggs and salt into a firm, smooth dough; this takes 8–10 minutes. If it stays crumbly, wet your hands. Wrap it in cling film and leave for 30 minutes."],
+   "pl": ["Zagnieć ciasto na makaron", "Tymczasem zagnieć mąkę z jajkami i solą na twarde, gładkie ciasto. Zajmie to 8–10 minut; gdyby się kruszyło, zwilż dłonie. Zawiń je w folię i odstaw na 30 minut."]},
+  {"timer": null,
+   "en": ["Cut the noodles", "Roll the dough on a floured board into two sheets as thin as you can, about 1 mm. Let them dry for 10 minutes, until they no longer stick. Dust with flour, roll each one up and slice into ribbons 2 mm wide. Shake them loose on a cloth."],
+   "pl": ["Pokrój makaron", "Rozwałkuj ciasto na oprószonym mąką blacie na dwa placki, jak najcieniej, na około 1 mm. Niech podeschną 10 minut, aż przestaną się kleić. Oprósz je mąką, zwiń w rulon i pokrój w nitki szerokości 2 mm. Rozrzuć makaron na ściereczce."]},
+  {"timer": 15,
+   "en": ["Cook the vegetables", "Lift out the chicken and discard the onion and bay leaves. Add the carrots and parsley root to the broth and cook for 15 minutes, until tender. Take the meat off the bones and pull it into large pieces."],
+   "pl": ["Dodaj warzywa", "Wyjmij mięso, a cebulę i liście laurowe wyrzuć. Do wywaru włóż marchewki i korzeń pietruszki, gotuj 15 minut do miękkości. W tym czasie obierz mięso z kości i podziel na duże kawałki."]},
+  {"timer": 5,
+   "en": ["Add noodles and borș", "Drop the noodles into the simmering broth and cook for 3–4 minutes. Bring the borș to the boil in a small pan, then pour it into the soup a ladle at a time, tasting as you go: it should be clearly sour, but you should still taste the chicken. Return the meat to the pot."],
+   "pl": ["Wrzuć makaron i zakwaś zupę", "Do lekko wrzącego wywaru wrzuć makaron i gotuj 3–4 minuty. Borș zagotuj w osobnym rondelku i wlewaj po chochli, próbując. Zupa ma być wyraźnie kwaśna, ale smak kurczaka nie może zniknąć. Włóż mięso z powrotem."]},
+  {"timer": 5,
+   "en": ["Finish with herbs", "Take the pot off the heat, stir in the lovage, dill and parsley, cover and leave for 5 minutes. Taste for salt and serve hot, with some chicken in every bowl."],
+   "pl": ["Dodaj zioła", "Zdejmij garnek z ognia, wsyp lubczyk, koperek i natkę, przykryj i zostaw na 5 minut. Sprawdź, czy zupa jest dość słona. Podawaj gorącą, z kawałkiem mięsa w każdym talerzu."]}
+ ]
+}

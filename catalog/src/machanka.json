@@ -1,0 +1,81 @@
+{
+ "slug": "machanka",
+ "category": "Main",
+ "country": "Belarus",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 145, "rest": 0},
+ "serves": 6,
+ "kcal_est": 1050,
+ "en": {
+  "title": "Machanka with Blini",
+  "subtitle": "Pork, ribs and sausage braised in soured cream gravy, with thick yeast pancakes",
+  "cuisine": "Belarusian",
+  "tags": ["pork", "pancakes", "family dinner", "slow-cooked"],
+  "intro": "The name comes from the verb for dipping, and that is how you eat it: tear off a piece of pancake, drag it through the gravy and pick up some meat on the way. Three kinds of pork go into the pot: shoulder, ribs and a raw garlic sausage, and the gravy is thickened with flour and soured cream. The pancakes have to be thick and made with yeast, because thin ones fall apart in the sauce.",
+  "chef_tip": "Stir a ladle of hot gravy into the sour cream before it goes into the pot, and do not let the sauce boil hard afterwards, or it will split. The gravy should be as thick as pouring cream: thin it with stock, not water.",
+  "make_ahead": "The braise is better the next day; cook it up to the point before the sour cream, chill for up to 2 days, then reheat and finish. Pancakes can be warmed in the oven, wrapped in foil, for 10 minutes at 150°C fan.",
+  "pairing": "Bread kvass or a light lager, and pickled cucumbers on the side.",
+  "inspired_by": "Belarusian country inns"
+ },
+ "pl": {
+  "title": "Maczanka białoruska z blinami",
+  "subtitle": "Łopatka, żeberka i kiełbasa w śmietanowym sosie, z grubymi drożdżowymi blinami do maczania",
+  "cuisine": "białoruska",
+  "tags": ["wieprzowina", "naleśniki", "rodzinny obiad", "długo gotowane"],
+  "intro": "Maczanka, bo się macza: odrywasz kawałek blina, przeciągasz go przez sos i po drodze zgarniasz mięso. Z krakowską ma wspólną tylko nazwę. Do garnka idą łopatka, żeberka i surowa kiełbasa z czosnkiem, a sos zaciąga się mąką i śmietaną. Bliny muszą być grube, na drożdżach, bo cienkie rozpadłyby się w sosie.",
+  "chef_tip": "Zahartuj śmietanę chochlą gorącego sosu, a potem nie gotuj go już mocno, bo się zwarzy. Dobry sos ma konsystencję płynnej śmietanki. Za gęsty rozrzedź bulionem, nie wodą.",
+  "make_ahead": "Mięso jest lepsze na drugi dzień. Uduś je bez śmietany i trzymaj w lodówce do 2 dni, a śmietanę dodaj po odgrzaniu. Bliny podgrzej w folii przez 10 minut w 150°C z termoobiegiem.",
+  "pairing": "Kwas chlebowy albo jasne piwo, do tego ogórki kiszone.",
+  "inspired_by": "białoruskie karczmy"
+ },
+ "ingredients": [
+  {"en": "For the meat and gravy", "pl": "Mięso i sos", "items": [
+   [600, "g", "pork ribs", "cut into single ribs", "żeberka wieprzowe", "pocięte na pojedyncze żeberka"],
+   [600, "g", "pork shoulder", "boneless, in 4 cm cubes", "łopatka wieprzowa", "bez kości, w kostce 4 cm"],
+   [300, "g", "raw pork sausages", "coarse, with garlic", "surowa kiełbasa wieprzowa", "grubo mielona, z czosnkiem"],
+   [1, "tbsp", "lard", "", "smalec", ""],
+   [2, "", "onions", "about 300 g in total, diced", "cebule", "razem około 300 g, w kostce"],
+   [2, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [4, "tbsp", "plain flour", "about 40 g", "mąka pszenna", "około 40 g"],
+   [800, "ml", "pork stock", "or chicken stock, hot", "bulion wieprzowy", "albo drobiowy, gorący"],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "freshly ground", "czarny pieprz mielony", "świeżo zmielony"],
+   [250, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"]
+  ]},
+  {"en": "For the blini", "pl": "Bliny", "items": [
+   [350, "g", "plain flour", "", "mąka pszenna", ""],
+   [7, "g", "instant dried yeast", "", "drożdże instant", ""],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [500, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [2, "", "eggs", "", "jajka", ""],
+   [6, "tbsp", "rapeseed oil", "2 for the batter, 4 for frying", "olej rzepakowy", "2 łyżki do ciasta, 4 do smażenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Brown the meat", "Heat the oven to 160°C fan. Season the ribs and shoulder with 1½ teaspoons of salt and the pepper. Melt the lard in a heavy ovenproof pot and brown the meat in batches, then the whole sausages, about 20 minutes in all. Lift everything out and cut the sausages into thick slices."],
+   "pl": ["Obsmaż mięso", "Nagrzej piekarnik do 160°C z termoobiegiem. Żeberka i łopatkę natrzyj 1½ łyżeczki soli i pieprzem. W ciężkim garnku, który można wstawić do piekarnika, rozgrzej smalec i obsmaż mięso partiami, a na końcu całą kiełbasę. Zajmie to razem około 20 minut. Wyjmij wszystko, a kiełbasę pokrój w grube plastry."]},
+  {"timer": 8,
+   "en": ["Start the gravy", "Fry the onions in the fat left in the pot for 6 minutes, until golden. Add the garlic and the 4 tablespoons of flour and stir for 2 minutes, until the flour smells nutty. Pour in the hot stock a little at a time, whisking, and scrape up everything stuck to the bottom."],
+   "pl": ["Zacznij sos", "Na tłuszczu, który został w garnku, smaż cebulę 6 minut, aż się zezłoci. Dodaj czosnek i 4 łyżki mąki i mieszaj 2 minuty, aż zasmażka zapachnie orzechami. Po trochu wlewaj gorący bulion, cały czas mieszając trzepaczką, i zeskrob wszystko, co przywarło do dna."]},
+  {"timer": 90,
+   "en": ["Braise in the oven", "Return the ribs and shoulder to the pot with the bay leaves and allspice, cover and put in the oven for 90 minutes. Add the sausage for the last 30 minutes. The meat should be soft enough to break with a fork."],
+   "pl": ["Duś w piekarniku", "Włóż do sosu żeberka i łopatkę, dodaj liście laurowe i ziele angielskie. Przykryj i wstaw do piekarnika na 90 minut. Na ostatnie 30 minut dołóż kiełbasę. Mięso ma być tak miękkie, żeby dało się je rozdzielić widelcem."]},
+  {"timer": 60,
+   "en": ["Mix the batter", "As soon as the pot is in the oven, stir together 350 g of flour, the yeast, sugar and 1 teaspoon of salt. Whisk in the lukewarm milk, the eggs and 2 tablespoons of the rapeseed oil until smooth; the batter should be thicker than for crêpes. Cover and leave in a warm place for about 1 hour. It should double and be full of bubbles."],
+   "pl": ["Zrób ciasto na bliny", "Gdy mięso trafi do piekarnika, wymieszaj 350 g mąki, drożdże, cukier i 1 łyżeczkę soli. Wlej letnie mleko, dodaj jajka i 2 łyżki oleju i wymieszaj trzepaczką na gładko. Ciasto powinno być gęstsze niż naleśnikowe. Przykryj je i odstaw w ciepłe miejsce na około 1 godzinę. Ma podwoić objętość i zrobić się pełne bąbelków."]},
+  {"timer": 25,
+   "en": ["Fry the blini", "Start when the braise has about 20 minutes to go. Do not stir the risen batter. Heat a film of the remaining oil in two pans over a medium heat and fry 2 pancakes at a time in each, a small ladle of batter apiece, about 12 cm across and at least 5 mm thick. Give them 2 minutes on the first side and 1–2 on the second. You should get 18; keep them warm under a cloth."],
+   "pl": ["Usmaż bliny", "Zacznij, gdy mięsu zostało około 20 minut. Wyrośniętego ciasta już nie mieszaj. Na dwóch patelniach rozgrzej na średnim ogniu trochę pozostałego oleju. Na każdą nakładaj po 2 placki z małej chochli ciasta, o średnicy około 12 cm i grubości co najmniej 5 mm. Smaż 2 minuty z jednej strony i 1–2 z drugiej. Wyjdzie 18 sztuk. Trzymaj je w cieple pod ściereczką."]},
+  {"timer": 5,
+   "en": ["Finish with sour cream", "Take the pot out of the oven and fish out the bay leaves. Stir a ladle of hot gravy into the sour cream, pour it back into the pot and heat gently for 5 minutes on the hob without boiling. Taste for salt."],
+   "pl": ["Dodaj śmietanę", "Wyjmij garnek z piekarnika i wyłów liście laurowe. Śmietanę zahartuj chochlą gorącego sosu, wlej do garnka i podgrzewaj 5 minut na małym ogniu, nie dopuszczając do wrzenia. Sprawdź, czy sos jest dość słony."]},
+  {"timer": null,
+   "en": ["Serve for dipping", "Put the meat and plenty of gravy into warm shallow bowls and bring the blini to the table in a stack, 3 for each person. Eat with your hands: tear, dip and scoop."],
+   "pl": ["Podaj do maczania", "Rozłóż mięso z dużą ilością sosu do podgrzanych misek, a bliny postaw na stole w stosie, po 3 na osobę. Jedz rękami: odrywaj kawałki, maczaj w sosie i nabieraj nimi mięso."]}
+ ]
+}

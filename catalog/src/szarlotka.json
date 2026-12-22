@@ -1,0 +1,73 @@
+{
+ "slug": "szarlotka",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 40, "cook": 75, "rest": 60},
+ "serves": 10,
+ "kcal_est": 400,
+ "en": {
+  "title": "Szarlotka",
+  "subtitle": "Polish apple cake with a shortcrust base, cinnamon apples and buttery crumble",
+  "cuisine": "Polish",
+  "tags": ["cake", "fruit", "autumn", "make ahead"],
+  "intro": "A good szarlotka is mostly apples: a thick, sharp, cinnamon-scented layer between a crisp base and a rough buttery crumble. The apples are cooked briefly first, so the bottom stays dry and the slices hold together. Eat it slightly warm, or cold from the tin the next day.",
+  "chef_tip": "Choose sharp cooking apples. In Poland that means szara reneta or antonówka; elsewhere Bramley or Granny Smith. If you only have sweet apples, use half the sugar and a little more lemon juice.",
+  "make_ahead": "It keeps for 3 days, covered, at cool room temperature. To crisp up the crumble, warm the slices for 8 minutes at 150°C fan. Raw dough and cooked apples can also be frozen separately.",
+  "pairing": "Vanilla ice cream or whipped cream with a warm slice, and a glass of black tea.",
+  "inspired_by": "Polish home baking"
+ },
+ "pl": {
+  "title": "Szarlotka",
+  "subtitle": "Kruche ciasto z grubą warstwą jabłek z cynamonem i maślaną kruszonką",
+  "cuisine": "polska",
+  "tags": ["ciasto", "owoce", "jesień", "do zrobienia wcześniej"],
+  "intro": "W dobrej szarlotce najwięcej jest jabłek: kwaskowatych, pachnących cynamonem, zamkniętych między kruchym spodem a grubą maślaną kruszonką. Tutaj najpierw krótko się je praży, dzięki czemu spód nie nasiąka, a kawałki się nie rozpadają. Najlepsza jest lekko ciepła, ale następnego dnia, na zimno prosto z formy, też jest dobra.",
+  "chef_tip": "Kup szarą renetę, a jesienią szukaj antonówki – to najlepsze jabłka na szarlotkę. Jeśli masz tylko słodkie jabłka, daj o połowę mniej cukru i trochę więcej soku z cytryny.",
+  "make_ahead": "Pod przykryciem, w chłodnym miejscu, postoi 3 dni. Kruszonka znów będzie chrupiąca, jeśli podgrzejesz kawałki przez 8 minut w 150°C z termoobiegiem. Surowe ciasto i uprażone jabłka można też osobno zamrozić.",
+  "pairing": "Do ciepłej szarlotki gałka lodów waniliowych albo bita śmietana, do picia czarna herbata.",
+  "inspired_by": "polskie wypieki domowe"
+ },
+ "ingredients": [
+  {"en": "For the shortcrust", "pl": "Kruche ciasto", "items": [
+   [300, "g", "plain flour", "soft white flour", "mąka pszenna", "typ 450"],
+   [180, "g", "unsalted butter", "cold, cubed, plus a little for the tin", "masło", "zimne, pokrojone w kostkę, plus trochę do formy"],
+   [80, "g", "icing sugar", "", "cukier puder", ""],
+   [2, "", "egg yolks", "", "żółtka", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the apples", "pl": "Jabłka", "items": [
+   [1500, "g", "tart apples", "peeled, cored, cut into 1.5 cm dice", "kwaśne jabłka", "np. szara reneta; obrane, bez gniazd nasiennych, pokrojone w kostkę 1,5 cm"],
+   [80, "g", "granulated sugar", "", "cukier", ""],
+   [2, "tsp", "ground cinnamon", "", "cynamon mielony", ""],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [30, "g", "raisins", "optional", "rodzynki", "opcjonalnie"],
+   [2, "tbsp", "breadcrumbs", "to dust the base", "bułka tarta", "do posypania spodu"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [null, "", "icing sugar", "for dusting", "cukier puder", "do oprószenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the shortcrust", "Rub the cold butter into the flour, icing sugar and salt until it looks like coarse breadcrumbs. Add the egg yolks and vanilla and press together into a dough. Divide it into two pieces, one twice as big as the other. Wrap both; put the larger one in the fridge and the smaller one in the freezer for 30 minutes."],
+   "pl": ["Zagnieć kruche ciasto", "Posiekaj zimne masło z mąką, cukrem pudrem i solą, aż powstaną drobne grudki. Dodaj żółtka i wanilię i szybko zagnieć ciasto. Podziel je na dwie części, jedną dwa razy większą od drugiej, i zawiń w folię. Większą włóż na 30 minut do lodówki, mniejszą do zamrażarki."]},
+  {"timer": 15,
+   "en": ["Cook the apples", "Put the apples, lemon juice, sugar and raisins in a wide pan. Cook over medium heat for 12–15 minutes, stirring now and then, until the apples start to soften and the juice has evaporated; most of the pieces should keep their shape. Stir in the cinnamon and leave to cool."],
+   "pl": ["Upraż jabłka", "Włóż do szerokiego garnka jabłka, sok z cytryny, cukier i rodzynki. Praż na średnim ogniu 12–15 minut, od czasu do czasu mieszając, aż jabłka zaczną mięknąć, a sok odparuje. Większość kawałków powinna pozostać cała. Wymieszaj z cynamonem i ostudź."]},
+  {"timer": 15,
+   "en": ["Bake the base", "Heat the oven to 180°C fan. Grease a 24 cm square tin or a 26 cm round one and line it with baking paper. Press the larger piece of dough evenly over the base, prick with a fork and bake for 12–15 minutes, until lightly golden."],
+   "pl": ["Podpiecz spód", "Rozgrzej piekarnik do 180°C z termoobiegiem. Kwadratową formę o boku 24 cm albo tortownicę o średnicy 26 cm natłuść i wyłóż papierem do pieczenia. Wylep dno większą częścią ciasta, nakłuj widelcem i piecz 12–15 minut, aż lekko się zezłoci."]},
+  {"timer": null,
+   "en": ["Layer the cake", "Scatter the breadcrumbs over the hot base; they soak up any juice from the fruit. Spread the apples on top in an even layer. Coarsely grate the frozen dough over them, or crumble it with your fingers, leaving some bigger lumps."],
+   "pl": ["Wyłóż jabłka", "Gorący spód posyp bułką tartą, która wchłonie resztę soku. Rozłóż na nim równo jabłka. Zmrożone ciasto zetrzyj nad jabłkami na tarce o grubych oczkach albo pokrusz palcami, ale zostaw trochę większych grudek."]},
+  {"timer": 45,
+   "en": ["Bake until golden", "Bake at 180°C fan for 40–45 minutes, until the crumble is well browned and the apples bubble at the edges. If the top colours too fast, cover it loosely with foil."],
+   "pl": ["Upiecz", "Piecz 40–45 minut w 180°C z termoobiegiem, aż kruszonka mocno się zezłoci, a jabłka zaczną bulgotać przy brzegach. Gdyby wierzch za szybko się rumienił, przykryj go luźno folią aluminiową."]},
+  {"timer": 30,
+   "en": ["Cool and serve", "Leave the cake in the tin for at least 30 minutes; straight from the oven it falls apart. Dust with icing sugar and cut into squares or wedges."],
+   "pl": ["Ostudź i podaj", "Zostaw szarlotkę w formie na co najmniej 30 minut, bo gorąca się rozsypuje. Oprósz cukrem pudrem i pokrój."]}
+ ]
+}

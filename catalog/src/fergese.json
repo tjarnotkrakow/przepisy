@@ -1,0 +1,73 @@
+{
+ "slug": "fergese",
+ "category": "Starter",
+ "country": "Albania",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 70, "rest": 15},
+ "serves": 6,
+ "kcal_est": 400,
+ "en": {
+  "title": "Fërgesë Tirane",
+  "subtitle": "Hot bake of roasted peppers, tomatoes and salty curd cheese, eaten with bread",
+  "cuisine": "Albanian",
+  "tags": ["dip", "cheese", "vegetables", "sharing"],
+  "intro": "Tirana's best-known dish arrives at the table still bubbling in a small clay pan, and everybody reaches for the bread. Roasted peppers and tomatoes are cooked down and thickened with curd cheese fried briefly in butter and flour. It is served as a starter or, with a salad, as a light summer supper. There is also a version with liver, but the pepper one is what most cooks make at home.",
+  "chef_tip": "Gjizë is a dry, salty Albanian curd cheese. Ricotta with feta comes close; semi-fat twaróg pressed through a sieve is even closer in taste, only a little more sour. Pour off any whey first, or the bake will be runny.",
+  "make_ahead": "Roast and peel the peppers up to 2 days ahead. You can also assemble the whole dish in the morning, keep it in the fridge and bake it for 5 minutes longer.",
+  "pairing": "A glass of cold dry white wine or a small raki, as in the taverns of Tirana.",
+  "inspired_by": "Tirana's traditional taverns"
+ },
+ "pl": {
+  "title": "Fërgesë z Tirany",
+  "subtitle": "Zapiekana pasta z pieczonej papryki, pomidorów i słonego sera, na gorąco, z chlebem",
+  "cuisine": "albańska",
+  "tags": ["pasta i dip", "ser", "warzywa", "do dzielenia się"],
+  "intro": "Najbardziej znane danie Tirany wjeżdża na stół w małym glinianym naczyniu, jeszcze bulgoczące, i wszyscy od razu sięgają po chleb. Pieczoną paprykę i pomidory smaży się na gęsto i łączy z serem podgrzanym na maśle z mąką. Może być przystawką albo, z sałatką, lekką letnią kolacją. Istnieje też wersja z wątróbką, ale w domach najczęściej robi się tę z papryką.",
+  "chef_tip": "Gjizë to suchy, słony albański twaróg. Ricotta z fetą jest do niego podobna, a jeszcze bliższy w smaku będzie nasz twaróg półtłusty przetarty przez sito, tylko trochę kwaśniejszy. Ser dobrze odsącz z serwatki, inaczej zapiekanka wyjdzie rzadka.",
+  "make_ahead": "Paprykę możesz upiec i obrać nawet 2 dni wcześniej. Całe danie możesz też złożyć rano, wstawić do lodówki, a potem piec o 5 minut dłużej.",
+  "pairing": "Kieliszek zimnego wytrawnego białego wina albo rakii, jak w tawernach Tirany.",
+  "inspired_by": "tradycyjne tawerny Tirany"
+ },
+ "ingredients": [
+  {"en": "For the vegetables", "pl": "Warzywa", "items": [
+   [3, "", "red peppers", "about 180 g each", "czerwone papryki", "po ok. 180 g"],
+   [2, "", "green peppers", "about 150 g each", "zielone papryki", "po ok. 150 g"],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [2, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "", "red chilli", "deseeded and finely chopped", "czerwona papryczka chili", "bez pestek, drobno posiekana"],
+   [500, "g", "tomatoes", "ripe, peeled and chopped", "pomidory", "dojrzałe, obrane i pokrojone"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "dried oregano", "", "suszone oregano", ""]
+  ]},
+  {"en": "For the cheese", "pl": "Ser", "items": [
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [20, "g", "plain flour", "", "mąka pszenna", ""],
+   [250, "g", "ricotta", "well drained; in place of Albanian gjizë", "ricotta", "dobrze odsączona, zamiast albańskiego gjizë"],
+   [150, "g", "feta", "crumbled", "ser feta", "pokruszony"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "country bread", "sliced", "chleb wiejski", "pokrojony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Roast the peppers", "Put the whole red and green peppers on a tray and roast at 220°C fan for 25–30 minutes, turning once, until the skins blister and blacken in places."],
+   "pl": ["Upiecz papryki", "Czerwone i zielone papryki połóż w całości na blasze i piecz 25–30 minut w 220°C z termoobiegiem. Raz je obróć. Skórka ma popękać i miejscami sczernieć."]},
+  {"timer": 15,
+   "en": ["Peel and chop", "Move the peppers to a bowl, cover with a plate and leave for 15 minutes. Pull off the skins, discard the stalks and seeds and cut the flesh into 1 cm pieces. Lower the oven to 200°C fan."],
+   "pl": ["Obierz i pokrój", "Przełóż papryki do miski, przykryj talerzem i odstaw na 15 minut. Zdejmij skórkę, wyrzuć ogonki i nasiona, a miąższ pokrój w kostkę 1 cm. Zmniejsz temperaturę piekarnika do 200°C z termoobiegiem."]},
+  {"timer": 15,
+   "en": ["Cook down the tomatoes", "Heat the olive oil in a frying pan and fry the garlic and chilli for 30 seconds. Add the tomatoes and salt and cook for 12–15 minutes over a medium heat, until thick, with almost no liquid left. Stir in the peppers and oregano."],
+   "pl": ["Odparuj pomidory", "Na patelni rozgrzej oliwę i smaż czosnek z chili przez 30 sekund. Dodaj pomidory i sól, smaż 12–15 minut na średnim ogniu, aż zgęstnieją i prawie cały sok odparuje. Wmieszaj papryki i oregano."]},
+  {"timer": 4,
+   "en": ["Make the cheese sauce", "Melt the butter in a saucepan, add the flour and stir for 2 minutes. Add the ricotta and two thirds of the feta and stir over a low heat for another 2 minutes, until you have a thick, slightly grainy sauce. Taste before adding any salt, as feta is salty."],
+   "pl": ["Podgrzej ser", "W rondlu roztop masło, wsyp mąkę i mieszaj 2 minuty. Dodaj ricottę i dwie trzecie fety, podgrzewaj jeszcze 2 minuty na małym ogniu, cały czas mieszając. Powstanie gęsty, lekko grudkowaty sos. Spróbuj, zanim dosolisz, bo feta jest słona."]},
+  {"timer": 20,
+   "en": ["Bake until bubbling", "Mix the cheese with the vegetables and spread in a clay or other ovenproof dish, about 22 cm across. Scatter the rest of the feta on top and bake for 18–20 minutes, until browned in spots and bubbling at the edges."],
+   "pl": ["Zapiecz", "Połącz ser z warzywami i przełóż do glinianego lub innego żaroodpornego naczynia o średnicy około 22 cm. Posyp resztą fety i piecz 18–20 minut, aż wierzch się przyrumieni, a brzegi zaczną bulgotać."]},
+  {"timer": null,
+   "en": ["Serve hot with bread", "Put the dish in the middle of the table with the sliced bread and let everyone dip. Warn your guests that the clay is very hot."],
+   "pl": ["Podaj gorące z chlebem", "Postaw naczynie na środku stołu, obok połóż pokrojony chleb i niech każdy sam macza. Uprzedź gości, że glina jest bardzo gorąca."]}
+ ]
+}

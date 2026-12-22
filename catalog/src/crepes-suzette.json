@@ -1,0 +1,70 @@
+{
+ "slug": "crepes-suzette",
+ "category": "Dessert",
+ "country": "France",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 40, "rest": 30},
+ "serves": 4,
+ "kcal_est": 590,
+ "en": {
+  "title": "Crêpes Suzette",
+  "subtitle": "Thin crêpes in orange butter caramel, flamed with orange liqueur",
+  "cuisine": "French",
+  "tags": ["pancakes", "citrus", "caramel", "for guests"],
+  "intro": "In old-fashioned restaurants a waiter would wheel up a trolley and set fire to these at the table. At home a frying pan does just as well. The crêpes, folded into quarters, soak in a sauce of caramel, orange juice and butter that is bitter, sour and sweet at once.",
+  "chef_tip": "Let the sugar go properly amber, since pale caramel makes a flat, sugary sauce. For flaming turn off the extractor fan, never pour from the bottle, and keep a lid within reach. If you would rather not, simmer the liqueur in the sauce for 2 minutes.",
+  "make_ahead": "Fry the crêpes up to 2 days ahead and keep them wrapped in the fridge, or freeze them with baking paper in between. The sauce can be made in the afternoon and warmed up.",
+  "pairing": "A small glass of the same orange liqueur, or strong black coffee.",
+  "inspired_by": "old French restaurant desserts"
+ },
+ "pl": {
+  "title": "Crêpes Suzette",
+  "subtitle": "Cienkie naleśniki w karmelowo-pomarańczowym sosie, flambirowane likierem",
+  "cuisine": "francuska",
+  "tags": ["naleśniki", "cytrusy", "karmel", "dla gości"],
+  "intro": "Kiedyś kelner podjeżdżał z wózkiem i podpalał naleśniki na oczach gości. W domu wystarczy patelnia i zapałka. Złożone w trójkąty naleśniki nasiąkają sosem z karmelu, soku pomarańczowego i masła, słodkim, ale z wyraźną goryczką i kwaskiem.",
+  "chef_tip": "Karmel musi mieć kolor bursztynu, bo z bladego wyjdzie zwykły słodki syrop. Przed podpaleniem wyłącz okap, nigdy nie lej alkoholu prosto z butelki i miej pod ręką pokrywkę. Nie chcesz ognia? Gotuj sos z likierem przez 2 minuty.",
+  "make_ahead": "Naleśniki usmaż nawet 2 dni wcześniej i trzymaj zawinięte w lodówce albo zamroź, przekładając papierem do pieczenia. Sos możesz zrobić po południu, a wieczorem tylko podgrzać.",
+  "pairing": "Kieliszek tego samego likieru pomarańczowego albo mocna czarna kawa.",
+  "inspired_by": "desery dawnych francuskich restauracji"
+ },
+ "ingredients": [
+  {"en": "For the crêpes", "pl": "Naleśniki", "items": [
+   [125, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "tbsp", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "", "eggs", "medium", "jajka", "średnie"],
+   [300, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [40, "g", "unsalted butter", "melted; 25 g for the batter, the rest for frying", "masło", "roztopione; 25 g do ciasta, reszta do smażenia"]
+  ]},
+  {"en": "For the orange sauce", "pl": "Sos pomarańczowy", "items": [
+   [80, "g", "granulated sugar", "", "cukier", ""],
+   [200, "ml", "orange juice", "freshly squeezed, from about 3 oranges", "sok pomarańczowy", "świeżo wyciśnięty, z ok. 3 pomarańczy"],
+   [2, "tsp", "orange zest", "finely grated, from unwaxed fruit", "skórka otarta z pomarańczy", "drobno starta, z wyszorowanych owoców"],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [80, "g", "unsalted butter", "cold, diced", "masło", "zimne, pokrojone w kostkę"],
+   [75, "ml", "orange liqueur", "40%, such as Cointreau or Grand Marnier", "likier pomarańczowy", "40%, np. Cointreau albo Grand Marnier"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the batter", "Mix the flour, caster sugar and salt in a bowl. Whisk in the eggs and about a third of the milk until smooth, then the rest of the milk and 25 g of the melted butter. Rest the batter for 30 minutes; it should be as thin as single cream."],
+   "pl": ["Zrób ciasto", "Wymieszaj w misce mąkę, cukier drobny i sól. Dodaj jajka i mniej więcej jedną trzecią mleka, rozetrzyj na gładko, potem wlej resztę mleka i 25 g roztopionego masła. Odstaw na 30 minut. Ciasto ma być rzadkie jak śmietanka do kawy."]},
+  {"timer": 20,
+   "en": ["Fry the crêpes", "Heat a 20 cm frying pan over a medium-high heat and wipe it with a little of the remaining melted butter. Pour in about 40 ml of batter, tilt the pan to spread it and fry for 1 minute, then 30 seconds on the other side. Make 12 crêpes, stacking them under a cloth."],
+   "pl": ["Usmaż naleśniki", "Rozgrzej patelnię o średnicy 20 cm na średnio dużym ogniu i przetrzyj odrobiną pozostałego masła. Wlej ok. 40 ml ciasta, rozprowadź je, przechylając patelnię, i smaż 1 minutę, a po odwróceniu 30 sekund. Usmaż 12 naleśników. Odkładaj je jeden na drugi pod ściereczkę."]},
+  {"timer": 5,
+   "en": ["Make the caramel", "Sprinkle the granulated sugar in an even layer over a wide, pale-coloured frying pan. Melt it over a medium heat for about 5 minutes, swirling the pan rather than stirring, until it is clear and amber."],
+   "pl": ["Zrób karmel", "Na szerokiej patelni, najlepiej jasnej, rozsyp cukier równą warstwą. Rozpuszczaj go na średnim ogniu ok. 5 minut. Nie mieszaj, tylko poruszaj patelnią, aż karmel będzie przejrzysty i bursztynowy."]},
+  {"timer": 6,
+   "en": ["Add the orange and butter", "Take the pan off the heat and pour in the orange and lemon juice; the caramel will spit and harden. Put it back and simmer for 5–6 minutes, until the lumps dissolve and the sauce is syrupy. Stir in the zest, then the cold butter a few pieces at a time, and 25 ml of the liqueur."],
+   "pl": ["Dodaj sok i masło", "Zdejmij patelnię z ognia i wlej sok z pomarańczy i cytryny. Karmel zacznie pryskać i stwardnieje, to normalne. Postaw z powrotem i gotuj 5–6 minut, aż grudki się rozpuszczą, a sos zrobi się syropowaty. Dodaj skórkę z pomarańczy, potem po parę kostek zimnego masła, na koniec 25 ml likieru."]},
+  {"timer": 3,
+   "en": ["Soak the crêpes", "Over a low heat lay one crêpe at a time in the sauce, turn it over and fold it into quarters. Push it to the side of the pan and go on with the next. When all 12 are in, spoon the sauce over them for a minute."],
+   "pl": ["Namocz naleśniki w sosie", "Na małym ogniu wkładaj do sosu po jednym naleśniku, odwróć go, złóż na cztery i odsuń na brzeg patelni. Kiedy wszystkie 12 będzie już w środku, przez minutę polewaj je sosem."]},
+  {"timer": null,
+   "en": ["Flame and serve", "Turn off the extractor fan. Warm the other 50 ml of liqueur in a small pan until it just steams, take it off the hob, light it with a long match and pour it over the crêpes. Shake gently until the flames die. Serve at once, 3 crêpes each with plenty of sauce."],
+   "pl": ["Podpal i podaj", "Wyłącz okap. Podgrzej w małym rondelku pozostałe 50 ml likieru, tylko do pierwszej pary, i zdejmij z kuchenki. Podpal długą zapałką i polej naleśniki. Lekko potrząsaj patelnią, aż płomień zgaśnie. Podawaj od razu, po 3 naleśniki na osobę, z dużą ilością sosu."]}
+ ]
+}

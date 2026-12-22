@@ -1,0 +1,72 @@
+{
+ "slug": "oyakodon",
+ "category": "Main",
+ "country": "Japan",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 40, "rest": 20},
+ "serves": 2,
+ "kcal_est": 790,
+ "en": {
+  "title": "Oyakodon",
+  "subtitle": "Chicken and softly set egg simmered in dashi and soy, over a bowl of rice",
+  "cuisine": "Japanese",
+  "tags": ["chicken", "eggs", "rice", "high protein"],
+  "intro": "The name means “parent and child bowl”, after the chicken and the egg. It is the sort of lunch Japanese cooks make from what is already in the fridge: onion and thigh meat simmer for a few minutes in sweetened dashi, then the egg goes in twice, so that part of it sets and part stays runny. The rice underneath soaks up the broth. Once the rice is cooked, two bowls take about a quarter of an hour.",
+  "chef_tip": "Beat the eggs with only a few strokes, so that you still see streaks of white; that gives the marbled look. As the egg stays soft, use very fresh eggs and scald the shells first. For small children, pregnant women and anyone unwell, cook it until firm.",
+  "make_ahead": "Mix the sauce and slice the chicken and onion up to a day ahead. The egg part cannot wait: eat it as soon as it leaves the pan.",
+  "pairing": "Hot green tea or roasted hojicha; miso soup and pickles on the side.",
+  "inspired_by": "Japanese home cooking and soba shops"
+ },
+ "pl": {
+  "title": "Oyakodon",
+  "subtitle": "Kurczak i ledwo ścięte jajko w bulionie dashi z sosem sojowym, podane na ryżu",
+  "cuisine": "japońska",
+  "tags": ["kurczak", "jajka", "ryż", "dużo białka"],
+  "intro": "„Oyako” znaczy „rodzic i dziecko”, a chodzi o kurczaka i jajko, które spotykają się w jednej misce. W Japonii to zwykły domowy obiad z tego, co jest w lodówce. Cebula i mięso z udka gotują się krótko w słodkawym dashi, a jajko wlewa się na dwa razy, żeby część się ścięła, a część została płynna. Kiedy ryż jest już gotowy, dwie porcje robi się w kwadrans.",
+  "chef_tip": "Jajek nie ubijaj, wystarczy kilka ruchów pałeczkami, tak żeby było widać smugi białka. Ponieważ zostają na wpół płynne, weź bardzo świeże i sparz skorupki wrzątkiem. Dla małych dzieci, kobiet w ciąży i osób osłabionych zetnij je do końca.",
+  "make_ahead": "Sos możesz wymieszać, a mięso i cebulę pokroić dzień wcześniej. Samo danie nie poczeka, trzeba je zjeść prosto z patelni.",
+  "pairing": "Gorąca zielona herbata albo palona hojicha, a obok zupa miso i japońskie pikle.",
+  "inspired_by": "japońska kuchnia domowa i bary z makaronem soba"
+ },
+ "ingredients": [
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [180, "g", "short-grain rice", "", "ryż krótkoziarnisty", ""],
+   [220, "ml", "cold water", "", "zimna woda", ""]
+  ]},
+  {"en": "For the chicken and egg", "pl": "Kurczak z jajkiem", "items": [
+   [300, "g", "boneless chicken thighs", "skin on or off", "filety z udek kurczaka", "ze skórą albo bez"],
+   [1, "", "onion", "about 150 g", "cebula", "ok. 150 g"],
+   [200, "ml", "dashi", "", "bulion dashi", ""],
+   [3, "tbsp", "soy sauce", "Japanese", "sos sojowy", "japoński"],
+   [3, "tbsp", "mirin", "", "mirin", ""],
+   [1, "tbsp", "sake", "", "sake", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [4, "", "eggs", "very fresh, shells scalded", "jajka", "bardzo świeże, sparzone"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [2, "", "spring onions", "thinly sliced, or a few sprigs of mitsuba", "dymki", "cienko pokrojone, albo kilka gałązek mitsuby"],
+   [1, "pinch", "shichimi togarashi", "", "shichimi togarashi", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 42,
+   "en": ["Cook the rice", "Rinse the rice until the water is almost clear, drain and leave in a pan with the 220 ml of cold water for 20 minutes. Bring to the boil, cover and cook over the lowest heat for 12 minutes, then rest off the heat for 10 minutes with the lid on."],
+   "pl": ["Ugotuj ryż", "Płucz ryż, aż woda będzie prawie przejrzysta. Odcedź, zalej w garnku 220 ml zimnej wody i odstaw na 20 minut. Zagotuj, przykryj i gotuj 12 minut na najmniejszym ogniu, a potem zostaw pod przykryciem na 10 minut już bez ognia."]},
+  {"timer": null,
+   "en": ["Cut and mix", "Cut the chicken at a slant into 2–3 cm pieces and the onion into slices 5 mm thick. Stir the dashi, soy sauce, mirin, sake and sugar in a jug. Break 2 eggs into each of two small bowls and beat with chopsticks, 5–6 strokes, no more."],
+   "pl": ["Pokrój i wymieszaj", "Kurczaka pokrój na ukos w kawałki 2–3 cm, a cebulę w plasterki grubości 5 mm. W dzbanku wymieszaj dashi, sos sojowy, mirin, sake i cukier. Do dwóch miseczek wbij po 2 jajka i zamieszaj pałeczkami, 5–6 ruchów, nie więcej."]},
+  {"timer": 6,
+   "en": ["Simmer the chicken", "Work one portion at a time. Put half the onion and half the sauce in a small pan, about 18 cm across, and bring to a simmer. Lay in half the chicken and cook over medium heat for 5–6 minutes, turning once, until it is cooked through (74°C) and the onion is soft."],
+   "pl": ["Ugotuj kurczaka", "Przygotowuj po jednej porcji. Na małej patelni, średnicy ok. 18 cm, zagotuj połowę sosu z połową cebuli. Włóż połowę kurczaka i gotuj 5–6 minut na średnim ogniu, raz obracając, aż mięso dojdzie (74°C), a cebula zmięknie."]},
+  {"timer": 1,
+   "en": ["Add the egg in two stages", "Pour two thirds of one bowl of egg over the chicken in a circle, from the middle outwards. Cook for 40–60 seconds, shaking the pan gently, until the egg is half set around the edges."],
+   "pl": ["Wlej jajko na dwa razy", "Dwie trzecie jajka z jednej miseczki wlej na kurczaka, kolistym ruchem, od środka ku brzegom. Gotuj 40–60 sekund, lekko potrząsając patelnią, aż jajko przy brzegach na wpół się zetnie."]},
+  {"timer": 1,
+   "en": ["Finish under the lid", "Pour on the rest of the egg, scatter with half the spring onions and cover. After 20 seconds take the pan off the heat and wait for another 30 seconds. The top should be glossy and soft but no longer transparent."],
+   "pl": ["Dokończ pod przykryciem", "Wlej resztę jajka, posyp połową dymki i przykryj. Po 20 sekundach zdejmij patelnię z ognia i odczekaj jeszcze 30 sekund. Wierzch ma być lśniący i miękki, ale już nieprzezroczysty."]},
+  {"timer": null,
+   "en": ["Slide onto the rice", "Put half the rice in a deep bowl and slide the chicken and egg over it in one movement, with all the sauce. Sprinkle with shichimi togarashi and serve at once. Cook the second portion in the same way."],
+   "pl": ["Zsuń na ryż", "Połowę ryżu nałóż do głębokiej miski i jednym ruchem zsuń na niego kurczaka z jajkiem i całym sosem. Posyp shichimi togarashi i od razu podawaj. Tak samo zrób drugą porcję."]}
+ ]
+}

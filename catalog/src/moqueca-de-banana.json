@@ -1,0 +1,76 @@
+{
+ "slug": "moqueca-de-banana",
+ "category": "Main",
+ "country": "Brazil",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 40, "rest": 0},
+ "serves": 4,
+ "kcal_est": 780,
+ "en": {
+  "title": "Plantain Moqueca",
+  "subtitle": "Ripe plantains in a coconut, tomato and red palm oil sauce, with rice",
+  "cuisine": "Brazilian",
+  "tags": ["vegan", "coconut", "one pot", "weeknight"],
+  "intro": "Moqueca is a Brazilian coastal stew that usually has fish in it; here thick slices of ripe plantain take its place. They are sweet but hold their shape, and the sauce of tomatoes, peppers and coconut milk with lime keeps them from tasting like dessert. Red palm oil gives the stew its orange colour.",
+  "chef_tip": "Buy plantains, not dessert bananas, and wait until the skin is almost black. If you can only find ordinary bananas, take firm, slightly green ones and cook them for just 4 minutes. Replace red palm oil with rapeseed oil and a teaspoon of smoked paprika.",
+  "make_ahead": "The sauce keeps for 3 days in the fridge. Add the plantains only when you reheat it, because they go mushy after a day.",
+  "pairing": "A cold lager or a caipirinha; without alcohol, water with lime and mint.",
+  "inspired_by": "home cooking on the Brazilian coast"
+ },
+ "pl": {
+  "title": "Moqueca z plantanami",
+  "subtitle": "Dojrzałe plantany w sosie z mleczka kokosowego, pomidorów i czerwonego oleju palmowego, z ryżem",
+  "cuisine": "brazylijska",
+  "tags": ["wegańskie", "kokos", "z jednego garnka", "na co dzień"],
+  "intro": "Moqueca to gulasz z brazylijskiego wybrzeża, zwykle z rybą, a tu z grubymi plastrami dojrzałych plantanów. Są słodkie, ale nie rozpadają się w garnku, a sos z pomidorów, papryki i mleczka kokosowego z limonką sprawia, że nie smakują jak deser. Pomarańczowy kolor daje czerwony olej palmowy.",
+  "chef_tip": "Kup plantany, czyli banany warzywne, i poczekaj, aż skórka prawie zczernieje. Jeśli masz tylko zwykłe banany, weź twarde, lekko zielone i gotuj je zaledwie 4 minuty. Czerwony olej palmowy zastąpisz rzepakowym z łyżeczką wędzonej papryki.",
+  "make_ahead": "Sos wytrzyma 3 dni w lodówce. Plantany dodaj dopiero przy odgrzewaniu, bo następnego dnia robią się papkowate.",
+  "pairing": "Zimny lager albo caipirinha, a bez alkoholu woda z limonką i miętą.",
+  "inspired_by": "kuchnia domowa z wybrzeża Brazylii"
+ },
+ "ingredients": [
+  {"en": "For the moqueca", "pl": "Moqueca", "items": [
+   [3, "", "very ripe plantains", "with almost black skins, about 160 g each when peeled", "bardzo dojrzałe plantany", "z prawie czarną skórką, po około 160 g każdy po obraniu"],
+   [1, "tbsp", "lime juice", "", "sok z limonki", ""],
+   [3, "tbsp", "dendê oil", "unrefined red palm oil", "czerwony olej palmowy (dendê)", "nierafinowany"],
+   [1, "", "large onion", "sliced", "duża cebula", "pokrojona w piórka"],
+   [2, "", "red bell peppers", "cut into strips", "czerwone papryki", "pokrojone w paski"],
+   [1, "", "yellow bell pepper", "cut into strips", "żółta papryka", "pokrojona w paski"],
+   [4, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "", "red chilli", "deseeded and finely chopped", "czerwona papryczka chili", "bez pestek, drobno posiekana"],
+   [4, "", "ripe tomatoes", "diced, about 400 g in total", "dojrzałe pomidory", "pokrojone w kostkę, razem około 400 g"],
+   [400, "ml", "coconut milk", "full-fat", "mleczko kokosowe", "pełnotłuste"],
+   [100, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [30, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [280, "g", "white rice", "rinsed", "biały ryż", "przepłukany"],
+   [560, "ml", "water", "for the rice", "woda", "do ryżu"],
+   [1, "", "lime", "cut into wedges", "limonka", "pokrojona w ćwiartki"],
+   [null, "", "farofa", "toasted cassava flour, optional", "farofa", "prażona mąka maniokowa, można pominąć"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the plantains", "Peel the plantains and cut them on the diagonal into slices 1.5 cm thick. Toss with the lime juice and a pinch of the salt."],
+   "pl": ["Przygotuj plantany", "Obierz plantany i pokrój ukośnie na plastry grubości 1,5 cm. Wymieszaj je z sokiem z limonki i szczyptą soli z odmierzonej łyżeczki."]},
+  {"timer": 15,
+   "en": ["Cook the rice", "Put the rice in a saucepan with the water and a pinch of salt. Bring to the boil, cover and cook over a very low heat for about 15 minutes. Leave covered until serving."],
+   "pl": ["Ugotuj ryż", "Wsyp ryż do garnka, wlej wodę i dodaj szczyptę soli. Zagotuj, przykryj i gotuj na bardzo małym ogniu około 15 minut. Do podania trzymaj pod przykryciem."]},
+  {"timer": 8,
+   "en": ["Fry the onion and peppers", "Heat 2 tablespoons of dendê oil in a wide pot. Fry the onion and peppers over a medium heat for about 7 minutes, until soft. Add the garlic and chilli and fry for 1 minute."],
+   "pl": ["Podsmaż cebulę i papryki", "W szerokim garnku rozgrzej 2 łyżki oleju dendê. Smaż cebulę i papryki na średnim ogniu około 7 minut, aż zmiękną. Dodaj czosnek i chili i smaż jeszcze 1 minutę."]},
+  {"timer": 15,
+   "en": ["Simmer the sauce", "Add the tomatoes and the remaining salt and cook for 5 minutes, until they break down. Pour in the coconut milk and stock, add half the coriander and simmer uncovered over a low heat for 10 minutes. Season with pepper."],
+   "pl": ["Ugotuj sos", "Dodaj pomidory i resztę soli i duś 5 minut, aż się rozpadną. Wlej mleczko kokosowe i bulion, wsyp połowę kolendry i gotuj bez przykrycia na małym ogniu 10 minut. Dopraw pieprzem."]},
+  {"timer": 10,
+   "en": ["Add the plantains", "Lay the plantains in the sauce so that they are almost covered. Cover and simmer over a low heat for 8–10 minutes, until soft but still whole. Do not stir, only shake the pot."],
+   "pl": ["Dodaj plantany", "Ułóż plantany w sosie tak, żeby były prawie całe zanurzone. Duś pod przykryciem na małym ogniu 8–10 minut, aż zmiękną, ale się nie rozpadną. Nie mieszaj, tylko potrząśnij garnkiem."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Drizzle with the remaining tablespoon of dendê oil and scatter with the rest of the coriander. Serve with the rice, lime wedges and farofa."],
+   "pl": ["Skrop olejem i podaj", "Polej pozostałą łyżką oleju dendê i posyp resztą kolendry. Podawaj z ryżem, ćwiartkami limonki i farofą."]}
+ ]
+}

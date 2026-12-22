@@ -1,0 +1,74 @@
+{
+ "slug": "souffle-au-fromage",
+ "category": "Main",
+ "country": "France",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 40, "rest": 10},
+ "serves": 4,
+ "kcal_est": 530,
+ "en": {
+  "title": "Soufflé au Fromage",
+  "subtitle": "Tall baked cheese soufflé with a creamy middle, served with green salad",
+  "cuisine": "French",
+  "tags": ["cheese", "eggs", "oven", "for guests"],
+  "intro": "A cheese soufflé has a worse reputation than it deserves. It is a thick béchamel with egg yolks and gruyère, lightened with beaten whites, and the oven does the rest. What you do need is punctual guests: it stands tall for two or three minutes, then slowly sinks, still delicious but less of a show.",
+  "chef_tip": "Beat the whites only until the peak bends at the tip. Stiff, dry whites break into lumps, and by the time you have folded them in, the air has gone. Do not open the oven for the first 20 minutes.",
+  "make_ahead": "The béchamel with yolks and cheese can wait a day in the fridge; warm it until just lukewarm before folding in the whites. The filled dish can stand in the fridge for 1 hour, but then needs 3–4 minutes longer in the oven.",
+  "pairing": "A dry white from the Jura or Savoy, or a dry cider.",
+  "inspired_by": "French bourgeois home cooking"
+ },
+ "pl": {
+  "title": "Suflet serowy",
+  "subtitle": "Wysoki suflet z gruyère’em, kremowy w środku, z zieloną sałatą",
+  "cuisine": "francuska",
+  "tags": ["ser", "jajka", "z piekarnika", "dla gości"],
+  "intro": "Suflet ma opinię dania dla odważnych, a to tylko gęsty beszamel z żółtkami i serem, do którego wmieszano pianę. Resztę robi piekarnik. Trudniej o punktualnych gości, bo suflet stoi wysoko przez dwie, trzy minuty, a potem powoli siada. Gdy opadnie, smakuje tak samo dobrze, tylko robi mniejsze wrażenie.",
+  "chef_tip": "Pianę ubijaj do chwili, gdy jej czubek zagina się na końcu trzepaczki. Sztywna i sucha rozpada się na grudki, i zanim się ją wmiesza, całe powietrze ucieknie. Przez pierwsze 20 minut nie otwieraj piekarnika.",
+  "make_ahead": "Beszamel z żółtkami i serem może poczekać dobę w lodówce, ale przed dodaniem piany lekko go podgrzej, żeby był letni. Napełnione naczynie wytrzyma w lodówce 1 godzinę, piecz je wtedy o 3–4 minuty dłużej.",
+  "pairing": "Wytrawne białe wino z Jury albo Sabaudii, ewentualnie wytrawny cydr.",
+  "inspired_by": "francuska kuchnia mieszczańska"
+ },
+ "ingredients": [
+  {"en": "For the soufflé", "pl": "Suflet", "items": [
+   [65, "g", "unsalted butter", "15 g of it soft, for the dish", "masło", "w tym 15 g miękkiego do naczynia"],
+   [15, "g", "breadcrumbs", "fine, for the dish", "bułka tarta", "drobna, do naczynia"],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [300, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [5, "", "eggs", "medium, at room temperature", "jajek", "średnich, w temperaturze pokojowej"],
+   [150, "g", "Gruyère", "or Comté, finely grated", "gruyère", "albo comté, drobno starty"],
+   [1, "tsp", "Dijon mustard", "", "musztarda dijon", ""],
+   [0.25, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "For the salad", "pl": "Sałata", "items": [
+   [150, "g", "mixed salad leaves", "", "mieszanka sałat", ""],
+   [2, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [2, "tsp", "white wine vinegar", "", "ocet z białego wina", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the dish", "Heat the oven to 180°C fan with the shelf in the lower third. Brush a straight-sided soufflé dish of about 1.5 litres with the 15 g of soft butter, stroking upwards on the sides, then coat it with the breadcrumbs and tip out the excess. Separate the eggs."],
+   "pl": ["Przygotuj naczynie", "Rozgrzej piekarnik do 180°C z termoobiegiem, kratkę ustaw w dolnej jednej trzeciej. Naczynie do sufletu o prostych ściankach i pojemności ok. 1,5 litra wysmaruj 15 g miękkiego masła, po bokach pociągając pędzlem do góry. Obsyp bułką tartą i wytrzep nadmiar. Oddziel żółtka od białek."]},
+  {"timer": 7,
+   "en": ["Cook the béchamel", "Melt the remaining 50 g butter in a saucepan, stir in the flour and cook for 2 minutes over a medium heat without browning. Whisk in the milk a little at a time and simmer for 3–4 minutes, stirring all the while, until very thick. Take off the heat."],
+   "pl": ["Ugotuj beszamel", "Rozpuść w rondlu pozostałe 50 g masła, wsyp mąkę i smaż 2 minuty na średnim ogniu, tak żeby się nie zrumieniła. Porcjami wlewaj mleko, mieszając trzepaczką, i gotuj 3–4 minuty, cały czas mieszając, aż sos będzie bardzo gęsty. Zdejmij z ognia."]},
+  {"timer": 10,
+   "en": ["Add the yolks and cheese", "Let the sauce cool for 10 minutes. Beat in the egg yolks one by one, then the Gruyère, mustard, nutmeg, half the salt and some pepper. The mixture should taste slightly too strong, as the whites will tone it down."],
+   "pl": ["Dodaj żółtka i ser", "Studź sos 10 minut. Wmieszaj żółtka, po jednym, potem gruyère, musztardę, gałkę, połowę soli i trochę pieprzu. Masa ma być doprawiona trochę za mocno, bo białka złagodzą smak."]},
+  {"timer": null,
+   "en": ["Beat the whites", "In a perfectly clean bowl whisk the egg whites with a small pinch of the remaining salt, slowly at first, then faster. Stop when the foam is glossy and holds a soft peak that bends over at the tip."],
+   "pl": ["Ubij pianę", "Do idealnie czystej miski wlej białka, dodaj małą szczyptę pozostałej soli i ubijaj, najpierw wolno, potem szybciej. Skończ, gdy piana będzie lśniąca, a czubek zacznie się miękko zaginać."]},
+  {"timer": null,
+   "en": ["Fold together", "Stir a quarter of the whites into the cheese base to loosen it. Fold in the rest in two goes with a large spatula, cutting down and turning over, until only a few white streaks are left. Pour into the dish, smooth the top and run your thumb round the inside of the rim to help it rise straight."],
+   "pl": ["Połącz masy", "Wmieszaj do masy serowej jedną czwartą piany, żeby ją rozluźnić. Resztę dodaj w dwóch porcjach i łącz szerokimi ruchami szpatułki, od dna do góry, aż zostanie tylko parę białych smug. Przelej do naczynia, wyrównaj wierzch i przeciągnij kciukiem dookoła, przy samym brzegu. Suflet urośnie wtedy prosto."]},
+  {"timer": 28,
+   "en": ["Bake", "Bake for 28–30 minutes without opening the door for the first 20. The soufflé is ready when it is well risen and dark gold and trembles slightly when you nudge the dish. The middle should still be creamy."],
+   "pl": ["Upiecz", "Piecz 28–30 minut i przez pierwsze 20 nie otwieraj drzwiczek. Suflet jest gotowy, gdy mocno wyrośnie, porządnie się zrumieni i lekko zadrży po potrząśnięciu naczyniem. W środku ma zostać kremowy."]},
+  {"timer": null,
+   "en": ["Dress the salad and serve", "In the last minutes whisk the olive oil and vinegar with the rest of the salt and toss the salad leaves in it. Carry the soufflé straight to the table and serve with two spoons, giving everyone some crust and some of the soft centre."],
+   "pl": ["Dopraw sałatę i podaj", "Pod koniec pieczenia wymieszaj oliwę z octem i resztą soli i polej sałatę. Suflet nieś od razu na stół. Nakładaj dwiema łyżkami, tak żeby każdy dostał trochę skórki i trochę miękkiego środka."]}
+ ]
+}

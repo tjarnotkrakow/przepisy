@@ -1,0 +1,77 @@
+{
+ "slug": "flaounes",
+ "category": "Starter",
+ "country": "Cyprus",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 30, "rest": 135},
+ "serves": 12,
+ "kcal_est": 490,
+ "en": {
+  "title": "Flaounes",
+  "subtitle": "Easter breads filled with halloumi, sheep's cheese, mint and raisins, in a sesame crust",
+  "cuisine": "Cypriot",
+  "tags": ["easter", "cheese", "bread", "make ahead"],
+  "intro": "Cypriot families bake flaounes by the dozen before Easter and eat the first ones when the Lenten fast ends. The dough is folded over a stiff cheese filling that puffs up and browns where it shows. Inside it is salty, minty and dotted with raisins, and the mahleb and mastic give it a faint scent of cherry stones and pine.",
+  "chef_tip": "The filling must be thick enough to roll into a ball; if it spreads, add another spoonful of semolina and wait 15 minutes. In Cyprus it is made with a special cheese called flaouna or pafitiko, which halloumi mixed with a hard sheep's cheese replaces well.",
+  "make_ahead": "The filling can stand in the fridge overnight, which is how many cooks do it. Baked flaounes keep for 2 days in a tin or 5 days in the fridge, and freeze for 2 months; warm them for 10 minutes in a 160°C oven.",
+  "pairing": "Black tea or Cypriot coffee in the morning, a dry white wine later in the day.",
+  "inspired_by": "Easter baking in Cypriot homes"
+ },
+ "pl": {
+  "title": "Flaounes",
+  "subtitle": "Wielkanocne bułki z halloumi, owczym serem, miętą i rodzynkami, w sezamowej skórce",
+  "cuisine": "cypryjska",
+  "tags": ["Wielkanoc", "ser", "pieczywo", "do zrobienia wcześniej"],
+  "intro": "Przed Wielkanocą na Cyprze piecze się flaounes całymi blachami, a pierwsze zjada się zaraz po zakończeniu postu. W drożdżowe ciasto zawija się gęsty serowy farsz, który w piecu rośnie i rumieni się tam, gdzie wystaje. Jest słony i miętowy, co chwilę trafia się słodki rodzynek, a mahlep i mastyks dodają zapachu pestek wiśni i żywicy.",
+  "chef_tip": "Farsz powinien dać się ulepić w kulkę. Jeśli się rozpływa, dosyp łyżkę kaszy manny i odczekaj 15 minut. Cypryjczycy mają do tego osobny ser, zwany flaouna albo pafitiko; mieszanka halloumi z twardym serem owczym dobrze go zastępuje.",
+  "make_ahead": "Farsz możesz zrobić wieczorem i zostawić na noc w lodówce, tak jak wiele osób na Cyprze. Upieczone flaounes wytrzymają 2 dni w zamkniętym pojemniku, 5 dni w lodówce, a w zamrażarce 2 miesiące. Przed podaniem podgrzej 10 minut w 160°C.",
+  "pairing": "Rano czarna herbata albo kawa po cypryjsku, wieczorem kieliszek białego wytrawnego wina.",
+  "inspired_by": "cypryjskie wypieki wielkanocne"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [300, "g", "halloumi", "coarsely grated", "halloumi", "starte na grubych oczkach"],
+   [300, "g", "kefalotyri", "finely grated; or pecorino, or another hard sheep's cheese", "kefalotyri", "drobno starte; może być pecorino albo inny twardy ser owczy"],
+   [60, "g", "semolina", "", "kasza manna", ""],
+   [2, "tbsp", "dried mint", "", "suszona mięta", ""],
+   [80, "g", "raisins", "", "rodzynki", ""],
+   [1, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [4, "", "eggs", "medium, beaten", "jajka", "rozmiar M, roztrzepane"]
+  ]},
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "strong white flour", "bread flour", "mąka pszenna chlebowa", "typ 650–750"],
+   [7, "g", "instant dried yeast", "1 sachet", "drożdże instant", "1 saszetka"],
+   [1, "tbsp", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "g", "mastic", "about 4 small tears; leave it out if you cannot find it", "mastyks", "ok. 4 małe grudki; jeśli go nie masz, pomiń"],
+   [1, "tsp", "mahleb", "ground; or 2 drops of almond extract", "mahlep", "mielony; w zamian 2 krople aromatu migdałowego"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [270, "ml", "warm water", "plus 1 tbsp for the sesame seeds", "ciepła woda", "plus 1 łyżka do sezamu"],
+   [4, "tbsp", "olive oil", "", "oliwa z oliwek", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [100, "g", "sesame seeds", "", "sezam", ""],
+   [1, "", "egg", "beaten", "jajko", "roztrzepane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Mix the filling", "Combine the halloumi, kefalotyri, semolina, mint, raisins and baking powder. Work in the 4 beaten eggs a little at a time; you want a stiff paste, so stop early if it loosens. Cover and chill for 2 hours, so that the semolina swells. Make the dough when half this time has passed."],
+   "pl": ["Wymieszaj farsz", "Połącz halloumi, kefalotyri, kaszę mannę, miętę, rodzynki i proszek do pieczenia. Dodawaj po trochu 4 roztrzepane jajka. Masa ma być sztywna, więc przerwij wcześniej, jeśli zaczyna się rozluźniać. Przykryj i wstaw na 2 godziny do lodówki, żeby kasza napęczniała. W połowie tego czasu zabierz się za ciasto."]},
+  {"timer": 60,
+   "en": ["Knead the dough", "Crush the mastic to a powder with the sugar in a mortar. Mix it with the flour, yeast, mahleb and salt, add 270 ml of warm water and the olive oil, and knead for 8–10 minutes until smooth and elastic. Cover and leave somewhere warm for 1 hour, until doubled."],
+   "pl": ["Zagnieć ciasto", "Utrzyj mastyks z cukrem w moździerzu na proszek. Wymieszaj z mąką, drożdżami, mahlepem i solą, wlej 270 ml ciepłej wody i oliwę. Wyrabiaj 8–10 minut, aż ciasto będzie gładkie i sprężyste. Przykryj i odstaw w ciepłe miejsce na 1 godzinę, aż podwoi objętość."]},
+  {"timer": null,
+   "en": ["Prepare the sesame", "Stir the sesame seeds with 1 tbsp of water so that they are just damp and spread them on a flat tray. Divide the filling into 12 balls of about 80 g each and flatten them slightly."],
+   "pl": ["Przygotuj sezam", "Wymieszaj sezam z 1 łyżką wody, tak żeby tylko zwilgotniał, i rozsyp na płaskiej tacy. Z farszu ulep 12 kulek, po około 80 g każda, i lekko je spłaszcz."]},
+  {"timer": null,
+   "en": ["Roll and fill", "Divide the dough into 12 pieces and roll each into a 14 cm circle. Press one side firmly into the sesame, turn it over and put the filling in the middle of the plain side. Fold in four sides to make a square, leaving some of the cheese showing, and press the corners with a fork."],
+   "pl": ["Uformuj bułki", "Podziel ciasto na 12 części i każdą rozwałkuj na krążek o średnicy 14 cm. Dociśnij go jedną stroną do sezamu, odwróć i na czystej stronie połóż farsz. Zawiń ciasto z czterech stron w kwadrat, tak żeby pośrodku było widać ser, a rogi dociśnij widelcem."]},
+  {"timer": 15,
+   "en": ["Let them rise", "Arrange the flaounes on two lined baking trays, well apart, and leave for 15 minutes. Heat the oven to 180°C fan. Brush the tops, including the exposed cheese, with the last beaten egg."],
+   "pl": ["Odstaw do wyrośnięcia", "Rozłóż flaounes w odstępach na dwóch blachach wyłożonych papierem i zostaw na 15 minut. Rozgrzej piekarnik do 180°C z termoobiegiem. Posmaruj wierzch ostatnim roztrzepanym jajkiem, także tam, gdzie wystaje ser."]},
+  {"timer": 28,
+   "en": ["Bake until golden", "Bake both trays for 25–30 minutes, swapping them halfway, until the pastry is deep golden and the filling has puffed up. Cool on a rack for at least 20 minutes; they are good warm but slice more neatly when cold."],
+   "pl": ["Upiecz na złoto", "Piecz obie blachy razem 25–30 minut, w połowie zamieniając je miejscami, aż ciasto mocno się zezłoci, a farsz urośnie. Studź na kratce co najmniej 20 minut. Na ciepło są pyszne, ale równo dają się kroić dopiero po wystygnięciu."]}
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "slug": "khizou-mchermel",
+ "category": "Starter",
+ "country": "Morocco",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 15, "rest": 30},
+ "serves": 4,
+ "kcal_est": 200,
+ "en": {
+  "title": "Khizou Mchermel",
+  "subtitle": "Boiled carrots in warm chermoula with garlic, cumin and lemon",
+  "cuisine": "Moroccan",
+  "tags": ["salad", "vegan", "vegetables", "budget"],
+  "intro": "A Moroccan meal often opens with a whole row of small cooked salads, and this one costs next to nothing. The carrots are boiled with garlic, then turned in a warm chermoula of olive oil, cumin, paprika, herbs and lemon while they are still steaming, so they take in the flavour as they cool. Sweet, sour and garlicky, it tastes best at room temperature.",
+  "chef_tip": "Cook the carrots until a knife goes in with slight resistance: soft enough to soak up the oil, firm enough to hold their shape. Thick old carrots should be halved lengthways and their woody core cut out.",
+  "make_ahead": "Better on the second day; it keeps for 4 days in the fridge. Take it out half an hour before serving, because cold olive oil sets.",
+  "pairing": "Bread and olives, with mint tea or a dry white wine.",
+  "inspired_by": "Cooked salads of the Moroccan home table"
+ },
+ "pl": {
+  "title": "Khizou mchermel",
+  "subtitle": "Gotowana marchewka w ciepłej chermouli z czosnkiem, kuminem i cytryną",
+  "cuisine": "marokańska",
+  "tags": ["sałatka", "wegańskie", "warzywa", "tanie"],
+  "intro": "Marokański obiad często zaczyna się od kilku małych sałatek z gotowanych warzyw. Ta kosztuje grosze, a znika pierwsza. Plasterki marchewki gotują się z czosnkiem, a potem jeszcze gorące trafiają do chermouli, czyli oliwy z kuminem, papryką, ziołami i cytryną, i stygnąc, chłoną jej smak. Wychodzi słodko, kwaśno i mocno czosnkowo.",
+  "chef_tip": "Nóż ma wchodzić w marchewkę z lekkim oporem: wtedy chłonie oliwę, ale się nie rozpada. Grube, stare marchewki przekrój wzdłuż i wytnij z nich twardy rdzeń.",
+  "make_ahead": "Drugiego dnia jest lepsza niż pierwszego, w lodówce postoi 4 dni. Wyjmij ją pół godziny przed podaniem, bo oliwa na zimno tężeje.",
+  "pairing": "Chleb i oliwki, a do picia herbata z miętą albo wytrawne białe wino.",
+  "inspired_by": "sałatki z gotowanych warzyw z marokańskich domów"
+ },
+ "ingredients": [
+  {"en": "For the carrots", "pl": "Marchewka", "items": [
+   [8, "", "carrots", "about 800 g in total", "marchewek", "razem ok. 800 g"],
+   [3, "", "garlic cloves", "peeled, whole", "ząbki czosnku", "obrane, w całości"],
+   [1, "tsp", "fine sea salt", "for the cooking water", "drobna sól morska", "do gotowania"],
+   [1000, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "For the chermoula", "pl": "Chermoula", "items": [
+   [4, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1.5, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [0.25, "tsp", "cayenne pepper", "", "pieprz cayenne", ""],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [10, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [10, "g", "fresh coriander", "finely chopped", "świeża kolendra", "drobno posiekana"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Slice the carrots", "Peel the carrots and cut them into coins about 7 mm thick, slightly on the diagonal. Keep them all the same thickness so that they cook evenly."],
+   "pl": ["Pokrój marchewki", "Obierz marchewki i pokrój lekko na ukos w plasterki grubości około 7 mm. Pilnuj, żeby były równe, bo inaczej jedne się rozgotują, a drugie zostaną twarde."]},
+  {"timer": 10,
+   "en": ["Boil with garlic", "Bring the 1000 ml of water to the boil with 1 teaspoon of salt. Add the carrots and the whole garlic cloves and cook for 8–10 minutes, until just tender. Scoop out 60 ml of the cooking water, then drain."],
+   "pl": ["Ugotuj z czosnkiem", "Zagotuj 1000 ml wody z 1 łyżeczką soli. Wrzuć marchewki i całe ząbki czosnku, gotuj 8–10 minut, aż będą miękkie, ale jeszcze jędrne. Odlej 60 ml wody z gotowania, resztę odcedź."]},
+  {"timer": 1,
+   "en": ["Warm the chermoula", "Mash the boiled garlic with a fork. Put it in a wide pan with the olive oil, paprika, cumin and cayenne and warm over low heat for 1 minute, until it smells good. Paprika burns easily and turns bitter, so do not let the oil sizzle hard."],
+   "pl": ["Podgrzej chermoulę", "Ugotowany czosnek rozgnieć widelcem. Przełóż na szeroką patelnię, dodaj oliwę, paprykę, kumin i cayenne i podgrzewaj na małym ogniu 1 minutę, aż przyprawy zaczną pachnieć. Oliwa nie może mocno skwierczeć, bo papryka się przypali i zgorzknieje."]},
+  {"timer": 3,
+   "en": ["Glaze the carrots", "Add the hot carrots, the 60 ml of cooking water and ½ teaspoon of salt. Turn them gently over medium heat for 3 minutes, until the liquid has almost gone and the coins are coated in red oil."],
+   "pl": ["Obtocz marchewki", "Wrzuć na patelnię gorące marchewki, wlej 60 ml wody z gotowania i dodaj ½ łyżeczki soli. Mieszaj delikatnie na średnim ogniu 3 minuty, aż płyn prawie odparuje, a plasterki pokryją się czerwoną oliwą."]},
+  {"timer": 30,
+   "en": ["Season and let it stand", "Take the pan off the heat and fold in the lemon juice, parsley and coriander. Leave for 30 minutes, taste again and add salt or lemon if it needs it. Serve just warm or at room temperature."],
+   "pl": ["Dopraw i odstaw", "Zdejmij patelnię z ognia, wmieszaj sok z cytryny, natkę i kolendrę. Po 30 minutach spróbuj jeszcze raz i w razie potrzeby dodaj soli albo cytryny. Podawaj sałatkę letnią lub w temperaturze pokojowej."]}
+ ]
+}

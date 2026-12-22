@@ -1,0 +1,78 @@
+{
+ "slug": "sopa-de-frijol-negro",
+ "category": "Soup",
+ "country": "Mexico",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 95, "rest": 480},
+ "serves": 6,
+ "kcal_est": 480,
+ "en": {
+  "title": "Sopa de Frijol Negro",
+  "subtitle": "Black bean soup with chipotle, sour cream and crisp tortilla strips",
+  "cuisine": "Mexican",
+  "tags": ["beans", "smoky", "budget", "winter"],
+  "intro": "Black beans, onion and garlic make a thick, dark soup, and two dried chipotles give it smoke and mild heat. Half of it is blended and half left whole, so there is something to chew. The toppings matter: cool cream, salty cheese, avocado and crunchy strips of tortilla.",
+  "chef_tip": "Epazote is a pungent Mexican herb that is traditionally cooked with beans. In Poland you will find it dried, in online shops; if you do not have any, use a bay leaf, take it out before blending and add chopped coriander at the end.",
+  "make_ahead": "The soup keeps for 3 days in the fridge and freezes well. It thickens as it cools, so add a little water when reheating; fry the tortilla strips fresh.",
+  "pairing": "A dark Mexican lager or water with lime.",
+  "inspired_by": "home cooking of southern Mexico"
+ },
+ "pl": {
+  "title": "Sopa de frijol negro",
+  "subtitle": "Zupa z czarnej fasoli z chipotle, śmietaną i chrupiącymi paskami tortilli",
+  "cuisine": "meksykańska",
+  "tags": ["strączki", "z nutą dymu", "tanie", "zima"],
+  "intro": "Z czarnej fasoli, cebuli i czosnku wychodzi gęsta, ciemna zupa, a dwie suszone papryczki chipotle dodają jej dymnego smaku i łagodnej ostrości. Miksuje się tylko połowę, żeby zostały też całe ziarna. Nie pomijaj dodatków: zimnej śmietany, słonego sera, awokado i chrupiących pasków tortilli.",
+  "chef_tip": "Epazote to meksykańskie zioło o ostrym zapachu, które tradycyjnie gotuje się z fasolą. W Polsce kupisz je suszone, w sklepach internetowych. Jeśli go nie masz, dodaj liść laurowy (wyjmij go przed miksowaniem), a na koniec dosyp posiekanej kolendry.",
+  "make_ahead": "Zupa postoi w lodówce 3 dni i dobrze znosi mrożenie. Po wystudzeniu gęstnieje, więc przy podgrzewaniu dolej trochę wody. Paski tortilli usmaż na świeżo.",
+  "pairing": "Ciemny meksykański lager albo woda z limonką.",
+  "inspired_by": "kuchnia domowa południowego Meksyku"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [400, "g", "dried black beans", "", "sucha czarna fasola", ""],
+   [1, "tbsp", "vegetable oil", "", "olej roślinny", ""],
+   [1, "", "large white onion", "finely chopped", "duża biała cebula", "drobno posiekana"],
+   [3, "", "garlic cloves", "chopped", "ząbki czosnku", "posiekane"],
+   [1, "tsp", "ground cumin", "", "mielony kmin rzymski", ""],
+   [1, "tsp", "dried oregano", "preferably Mexican", "suszone oregano", "najlepiej meksykańskie"],
+   [2, "", "chipotle chillies", "stalks and seeds removed", "suszone papryczki chipotle", "bez ogonków i pestek"],
+   [1500, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [1, "", "epazote sprig", "or 1 tsp dried epazote", "gałązka epazote", "lub 1 łyżeczka suszonego"],
+   [1, "tsp", "fine sea salt", "or to taste", "drobna sól morska", "lub do smaku"],
+   [0.5, "tsp", "freshly ground black pepper", "", "świeżo mielony czarny pieprz", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "", "corn tortillas", "", "tortille kukurydziane", ""],
+   [200, "ml", "neutral oil", "for frying", "olej rzepakowy", "do smażenia"],
+   [150, "ml", "sour cream", "or Mexican crema", "kwaśna śmietana 18%", "lub crema mexicana"],
+   [100, "g", "queso fresco", "or feta, crumbled", "queso fresco", "lub feta, pokruszony"],
+   [1, "", "avocado", "diced", "awokado", "pokrojone w kostkę"],
+   [1, "", "lime", "cut into wedges", "limonka", "pokrojona w cząstki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 480,
+   "en": ["Soak the beans", "Sort through the beans, rinse them and put them in a large bowl. Cover with cold water to at least 5 cm above the beans and leave for 8 hours or overnight. Drain and rinse."],
+   "pl": ["Namocz fasolę", "Fasolę przebierz, opłucz i wsyp do dużej miski. Zalej zimną wodą, tak żeby sięgała co najmniej 5 cm ponad ziarna, i zostaw na 8 godzin albo na całą noc. Odcedź i przepłucz."]},
+  {"timer": 8,
+   "en": ["Fry the onion and spices", "Heat the vegetable oil in a large pot over medium heat. Set aside a quarter of the onion for serving and fry the rest for about 6 minutes, until golden. Add the garlic, cumin, oregano and chipotles and stir for 1 minute."],
+   "pl": ["Podsmaż cebulę z przyprawami", "W dużym garnku rozgrzej na średnim ogniu olej roślinny. Jedną czwartą cebuli odłóż do podania, resztę smaż około 6 minut na złoto. Dodaj czosnek, kmin, oregano oraz chipotle i mieszaj przez 1 minutę."]},
+  {"timer": 60,
+   "en": ["Cook the beans", "Add the beans and the stock and bring to the boil. Turn down the heat, half-cover and simmer for about 60 minutes, until the beans are almost soft. If they are no longer covered by liquid, add some hot water."],
+   "pl": ["Ugotuj fasolę", "Wsyp fasolę, wlej bulion i zagotuj. Zmniejsz ogień, przykryj częściowo i gotuj około 60 minut, aż fasola będzie prawie miękka. Jeśli ziarna zaczną wystawać ponad płyn, dolej gorącej wody."]},
+  {"timer": 15,
+   "en": ["Add the epazote", "Add the epazote, salt and pepper and cook for another 15 minutes. The beans are ready when you can easily squash them between your fingers; older beans may take longer."],
+   "pl": ["Dodaj epazote", "Dodaj epazote, sól i pieprz i gotuj jeszcze 15 minut. Fasola jest gotowa, gdy bez trudu rozgnieciesz ją w palcach. Starsza może potrzebować więcej czasu."]},
+  {"timer": null,
+   "en": ["Blend half the soup", "Take out the epazote sprig. Blend half the soup with both chipotles until smooth and pour it back into the pot. If it is too thick, thin it with hot water. Check the salt and keep it warm."],
+   "pl": ["Zmiksuj połowę zupy", "Wyjmij gałązkę epazote. Połowę zupy zmiksuj na gładko razem z obiema papryczkami chipotle i wlej z powrotem do garnka. Jeśli zupa jest zbyt gęsta, rozrzedź ją gorącą wodą. Sprawdź, czy nie brakuje soli, i trzymaj garnek w cieple."]},
+  {"timer": 10,
+   "en": ["Fry the tortilla strips", "Cut the tortillas into strips 0.5 cm wide. Heat the neutral oil in a small saucepan to 180°C and fry the strips in batches for 1–2 minutes, until golden. Drain on kitchen paper and salt lightly."],
+   "pl": ["Usmaż paski tortilli", "Tortille pokrój w paski szerokości 0,5 cm. W małym rondlu rozgrzej olej rzepakowy do 180°C i smaż paski partiami przez 1–2 minuty na złoto. Odsącz na ręczniku papierowym i lekko posól."]},
+  {"timer": null,
+   "en": ["Serve with the toppings", "Ladle the hot soup into bowls. Add a spoonful of cream, some crumbled cheese, avocado, the reserved raw onion and a handful of tortilla strips. Serve with lime wedges to squeeze over."],
+   "pl": ["Podaj z dodatkami", "Rozlej gorącą zupę do misek. Do każdej dodaj łyżkę śmietany, trochę pokruszonego sera, awokado, odłożoną surową cebulę i garść pasków tortilli. Podaj z cząstkami limonki do wyciśnięcia."]}
+ ]
+}

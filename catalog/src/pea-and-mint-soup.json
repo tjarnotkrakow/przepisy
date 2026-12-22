@@ -1,0 +1,66 @@
+{
+ "slug": "pea-and-mint-soup",
+ "category": "Soup",
+ "country": "United Kingdom",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 25, "rest": 0},
+ "serves": 4,
+ "kcal_est": 290,
+ "en": {
+  "title": "Pea and Mint Soup",
+  "subtitle": "Bright green blended soup of frozen peas, spring onions and mint with crème fraîche",
+  "cuisine": "British",
+  "tags": ["creamy soup", "light", "quick", "vegetables"],
+  "intro": "Peas and mint go together in Britain the way cucumber and dill do in Poland. This soup needs no season, because frozen peas are picked young and stay sweeter than most fresh ones from a shop. It takes about half an hour, tastes fresh and sweet with a little lemon, and is just as good cold on a hot day.",
+  "chef_tip": "Cook the peas for 3 minutes and no longer, and blend the soup at once: that is all it takes to keep the colour. For a very smooth soup, press it through a sieve to catch the skins.",
+  "make_ahead": "It keeps for 2 days in the fridge, though the green fades a little. To serve it chilled, cool the pan quickly in cold water, thin the soup with a splash of stock and season again, since cold food needs more salt.",
+  "pairing": "A glass of sauvignon blanc, or sparkling water with cucumber and lemon.",
+  "inspired_by": "British summer lunches"
+ },
+ "pl": {
+  "title": "Zupa krem z groszku z miętą",
+  "subtitle": "Zielona zupa z mrożonego groszku, dymki i świeżej mięty, z crème fraîche",
+  "cuisine": "brytyjska",
+  "tags": ["zupa krem", "lekkie", "szybkie", "warzywa"],
+  "intro": "Groszek z miętą to dla Brytyjczyka taka oczywistość jak dla nas mizeria z koperkiem. Zupę można gotować przez cały rok, bo mrożony groszek zbiera się młody i zwykle jest słodszy niż ten w strąkach ze sklepu. Całość zajmuje nieco ponad pół godziny. Zupa jest lekka, słodkawa, z odrobiną cytryny, a w upał można ją podać prosto z lodówki.",
+  "chef_tip": "Groszek gotuj 3 minuty, ani chwili dłużej, i od razu zmiksuj zupę, wtedy zostanie intensywnie zielona. Jeśli przeszkadzają ci łupinki, przetrzyj ją przez sito.",
+  "make_ahead": "W lodówce postoi 2 dni, choć trochę zblednie. Na zimno: szybko ostudź garnek w zimnej wodzie, rozrzedź zupę odrobiną bulionu i dopraw jeszcze raz, bo schłodzona wydaje się mniej słona.",
+  "pairing": "Kieliszek sauvignon blanc albo woda gazowana z ogórkiem i cytryną.",
+  "inspired_by": "brytyjskie letnie obiady"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [20, "g", "unsalted butter", "", "masło", ""],
+   [6, "", "spring onions", "sliced, a few green rings kept for serving", "dymek", "w krążkach; trochę szczypioru zostaw do podania"],
+   [200, "g", "floury potatoes", "peeled, in 1 cm cubes", "ziemniaki mączyste", "obrane, w kostce 1 cm"],
+   [900, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [600, "g", "frozen peas", "", "groszek mrożony", ""],
+   [20, "g", "fresh mint", "leaves only", "świeża mięta", "same listki"],
+   [null, "", "water", "hot, to thin the soup if needed", "woda", "gorąca, do rozrzedzenia, jeśli trzeba"],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [0.5, "tsp", "fine sea salt", "less if the stock is salty", "drobna sól morska", "mniej, jeśli bulion jest słony"],
+   [0.25, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [100, "g", "crème fraîche", "or thick sour cream", "crème fraîche", "albo gęsta kwaśna śmietana 18%"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 4,
+   "en": ["Soften the spring onions", "Melt the butter in a pan over a low heat. Add the spring onions and cook for 4 minutes, stirring, until they are soft but still green."],
+   "pl": ["Zeszklij dymkę", "Rozpuść masło w garnku na małym ogniu. Wrzuć dymkę i duś ją 4 minuty, mieszając. Ma zmięknąć, ale się nie zrumienić."]},
+  {"timer": 12,
+   "en": ["Cook the potato", "Add the potato cubes and the stock. Bring to the boil, cover and simmer for 12 minutes, until the potato can be crushed against the side of the pan. It is there to thicken the soup, so it must be fully soft."],
+   "pl": ["Ugotuj ziemniaki", "Dodaj pokrojone ziemniaki i bulion, zagotuj i trzymaj pod przykryciem na małym ogniu przez 12 minut. Ziemniaki mają zagęścić zupę, więc gotuj je do pełnej miękkości, aż dadzą się rozgnieść o ściankę garnka."]},
+  {"timer": 3,
+   "en": ["Add the peas", "Tip in the frozen peas and turn up the heat. Once the soup boils again, cook for 3 minutes. Scoop out 4 tablespoons of whole peas and keep them for serving."],
+   "pl": ["Dodaj groszek", "Wsyp mrożony groszek i zwiększ ogień. Od ponownego zagotowania licz 3 minuty. Odłóż 4 łyżki całych ziaren do dekoracji."]},
+  {"timer": null,
+   "en": ["Blend with the mint", "Take the pan off the heat. Keep back a few small mint leaves and add the rest to the soup with the lemon juice, salt and pepper. Blend for 2 minutes, until smooth. If it seems thick, add a splash of hot water."],
+   "pl": ["Zmiksuj z miętą", "Zdejmij garnek z ognia. Kilka małych listków mięty odłóż, resztę dodaj do zupy razem z sokiem z cytryny, solą i pieprzem. Miksuj 2 minuty na gładko. Jeśli zupa jest za gęsta, dolej trochę gorącej wody."]},
+  {"timer": null,
+   "en": ["Serve with crème fraîche", "Taste for salt and lemon. Ladle into bowls, swirl a spoonful of crème fraîche into each and finish with the whole peas, green onion rings and mint leaves."],
+   "pl": ["Podaj z crème fraîche", "Sprawdź, czy nie brakuje soli albo cytryny. Rozlej zupę do misek, w każdej rozprowadź łyżkę crème fraîche, a na wierzchu połóż cały groszek, szczypior i listki mięty."]}
+ ]
+}

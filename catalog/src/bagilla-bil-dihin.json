@@ -1,0 +1,75 @@
+{
+ "slug": "bagilla-bil-dihin",
+ "category": "Main",
+ "country": "Iraq",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 105, "rest": 720},
+ "serves": 4,
+ "kcal_est": 800,
+ "en": {
+  "title": "Bagilla bil Dihin",
+  "subtitle": "Broad beans on broth-soaked bread with fried eggs, sizzling ghee and dried mint",
+  "cuisine": "Iraqi",
+  "tags": ["breakfast", "beans", "eggs", "budget"],
+  "intro": "This is the breakfast people in Baghdad queue for on a Friday morning, and nobody plans lunch after it. Yesterday's bread is dipped in the cooking water of the beans until it gives way, then buried under beans, a fried egg and a ladle of smoking ghee. Butnij, a dried wild mint from Iraq, smells of both mint and oregano.",
+  "chef_tip": "Look for whole brown broad beans in Middle Eastern shops, where they are sold as ful or bagilla. Butnij is rare outside Iraq; two parts dried mint to one part oregano comes close.",
+  "make_ahead": "Cook the beans up to 3 days ahead and keep them in the fridge in their broth, which you need for the bread. Soak the bread, fry the eggs and heat the ghee at the last minute.",
+  "pairing": "Black tea, strong and very sweet, in a small glass.",
+  "inspired_by": "Breakfast stalls of Baghdad"
+ },
+ "pl": {
+  "title": "Bagilla bil dihin",
+  "subtitle": "Bób na chlebie namoczonym w wywarze, z jajkiem sadzonym, gorącym ghee i suszoną miętą",
+  "cuisine": "iracka",
+  "tags": ["na śniadanie", "strączki", "jajka", "tanie"],
+  "intro": "Po talerz bagilli stoi się w Bagdadzie w kolejce, zwłaszcza w piątek rano, a obiadu nikt już potem nie potrzebuje. Wczorajszy chleb macza się w wywarze z bobu, aż zmięknie, przykrywa bobem i sadzonym jajkiem, a na koniec polewa gorącym ghee, tak żeby zaskwierczało. Zapach daje butnidż, dzika iracka mięta, trochę podobna do oregano.",
+  "chef_tip": "Całego brązowego bobu szukaj w sklepach arabskich, bywa podpisany „ful” albo „bagilla”. Butnidżu raczej nie znajdziesz, ale dwie części suszonej mięty i jedna oregano dadzą bardzo podobny smak.",
+  "make_ahead": "Bób ugotuj nawet 3 dni wcześniej i trzymaj w lodówce razem z wywarem, bo przyda się do chleba. Moczenie chleba, jajka i ghee zostaw na ostatnią chwilę.",
+  "pairing": "Czarna herbata w małej szklance, mocna i bardzo słodka.",
+  "inspired_by": "bagdadzkie bary śniadaniowe"
+ },
+ "ingredients": [
+  {"en": "For the beans", "pl": "Bób", "items": [
+   [350, "g", "dried broad beans", "whole, brown, in their skins", "suchy bób", "cały, brązowy, w łupinach"],
+   [2000, "ml", "water", "for cooking", "woda", "do gotowania"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""]
+  ]},
+  {"en": "For the plate", "pl": "Chleb i jajka", "items": [
+   [4, "", "flatbreads", "stale, about 80 g each", "podpłomyki (płaskie chlebki)", "czerstwe, po ok. 80 g"],
+   [80, "g", "ghee", "", "ghee", ""],
+   [4, "", "eggs", "", "jajka", ""],
+   [2, "tsp", "dried mint", "", "suszona mięta", ""],
+   [1, "tsp", "dried oregano", "", "suszone oregano", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "", "onion", "about 100 g, in thin wedges", "cebula", "ok. 100 g, w cienkich cząstkach"],
+   [4, "", "fermented cucumbers", "", "ogórki kiszone", ""],
+   [1, "", "lemon", "in wedges", "cytryna", "w ćwiartkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the beans", "Cover the broad beans with three times their volume of cold water and leave for 12 hours, or overnight. They will double in size. Drain and rinse them, and throw out any that still float or stay as hard as stone."],
+   "pl": ["Namocz bób", "Zalej bób zimną wodą, tak żeby było jej trzy razy więcej niż ziaren, i zostaw na 12 godzin albo na całą noc. Spęcznieje dwukrotnie. Odcedź go i opłucz, a sztuki, które pływają albo są nadal twarde jak kamień, wyrzuć."]},
+  {"timer": 90,
+   "en": ["Cook until tender", "Put the beans in a large pot with the fresh water, bring to the boil and skim. Cover and simmer for 80–90 minutes, adding the salt after an hour. The beans should keep their shape but squash to a cream when pressed. Older beans can take 30 minutes longer."],
+   "pl": ["Ugotuj do miękkości", "Przełóż bób do dużego garnka, wlej świeżą wodę, zagotuj i zbierz pianę. Gotuj pod przykryciem na małym ogniu 80–90 minut, a po godzinie posól. Ziarna mają zostać całe, ale łatwo rozgniatać się w palcach na gładką pastę. Stary bób może potrzebować 30 minut więcej."]},
+  {"timer": null,
+   "en": ["Season the broth", "Lift the beans out with a slotted spoon and keep them covered. Keep about 600 ml of broth in the pot and pour off the rest; if there is less, top it up with hot water. Stir in the lemon juice and taste for salt: the broth should be well seasoned, as nothing else salts the bread."],
+   "pl": ["Dopraw wywar", "Bób wyjmij łyżką cedzakową i trzymaj pod przykryciem. W garnku zostaw około 600 ml wywaru, a resztę odlej. Jeśli jest go mniej, dolej gorącej wody. Wlej sok z cytryny i spróbuj. Wywar ma być porządnie słony, bo tylko on doprawia chleb."]},
+  {"timer": null,
+   "en": ["Soak the bread", "Tear the flatbreads into large pieces. Bring the broth to a simmer and dip the bread in it for 20–30 seconds, until soft but not falling apart. Divide it between 4 deep plates, spoon the beans on top and add a small ladle of broth to each."],
+   "pl": ["Namocz chleb", "Porwij chlebki na duże kawałki. Zagotuj wywar i zanurzaj w nim chleb na 20–30 sekund, aż zmięknie, ale jeszcze się nie rozpadnie. Rozłóż go na 4 głębokie talerze, przykryj bobem i podlej każdą porcję małą chochlą wywaru."]},
+  {"timer": 4,
+   "en": ["Fry the eggs", "Heat 20 g of the ghee in a large pan over medium heat and fry the eggs for 3–4 minutes, until the whites are set and lacy at the edge and the yolks are still soft. Lay one on each plate and scatter over the dried mint and oregano."],
+   "pl": ["Usmaż jajka", "Na dużej patelni rozgrzej 20 g ghee i smaż jajka na średnim ogniu 3–4 minuty. Białka mają się ściąć i zrumienić na brzegach, żółtka zostać płynne. Na każdym talerzu połóż jedno jajko, posyp suszoną miętą i oregano."]},
+  {"timer": null,
+   "en": ["Pour over hot ghee", "Heat the remaining 60 g of ghee until it shimmers and just starts to smoke. Pour a tablespoon over each plate, straight onto the herbs, so that it hisses and the smell rises. Stand back, because it spits."],
+   "pl": ["Polej gorącym ghee", "Pozostałe 60 g ghee rozgrzej, aż zacznie lekko dymić. Na każdy talerz wlej po łyżce, prosto na zioła, żeby zaskwierczało i zapachniało. Odsuń się, bo pryska."]},
+  {"timer": null,
+   "en": ["Serve with sharp things", "Take the plates to the table at once with the raw onion, fermented cucumbers and lemon wedges. Break the yolk into the beans and bread and squeeze over plenty of lemon."],
+   "pl": ["Podaj z czymś kwaśnym", "Od razu podawaj z surową cebulą, ogórkami kiszonymi i cytryną. Rozetnij żółtko, żeby spłynęło na bób i chleb, i wszystko mocno skrop sokiem z cytryny."]}
+ ]
+}

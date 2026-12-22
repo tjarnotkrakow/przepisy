@@ -1,0 +1,72 @@
+{
+ "slug": "ciulama-de-ciuperci",
+ "category": "Main",
+ "country": "Romania",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 40, "rest": 0},
+ "serves": 4,
+ "kcal_est": 615,
+ "en": {
+  "title": "Ciulama de ciuperci",
+  "subtitle": "Mushrooms in white sauce with sour cream and dill, over soft polenta",
+  "cuisine": "Romanian",
+  "tags": ["mushrooms", "comfort food", "weeknight", "porridge"],
+  "intro": "Ciulama is the Romanian way with a white sauce: flour cooked in butter, let down with milk and finished with sour cream. There is a chicken version too, but with mushrooms it makes a full meatless dinner in under an hour. Plenty of dill keeps it fresh, and the soft mămăligă underneath does the job of bread.",
+  "chef_tip": "Salt the mushrooms only once their liquid has boiled away. Salted at the start, they stew instead of frying and the sauce turns grey and thin.",
+  "make_ahead": "The mushrooms in sauce keep for 2 days in the fridge; warm them gently with a splash of milk. Cook the polenta fresh, or fry cold slices of it in butter the next day.",
+  "pairing": "A dry Fetească albă or another light white wine; on a weekday, a glass of cold kefir.",
+  "inspired_by": "home cooking in Moldavia and Transylvania"
+ },
+ "pl": {
+  "title": "Ciulama de ciuperci",
+  "subtitle": "Pieczarki w białym sosie ze śmietaną i koperkiem, na miękkiej mamałydze",
+  "cuisine": "rumuńska",
+  "tags": ["grzyby", "comfort food", "na co dzień", "kasza"],
+  "intro": "Ciulama to rumuńska potrawka w białym sosie: zasmażka na maśle, mleko, a na koniec kwaśna śmietana. Robi się ją też z kurczakiem, ale pieczarki w zupełności wystarczą, żeby w niecałą godzinę mieć porządny obiad bez mięsa. Dużo koperku dodaje sosowi świeżości, a miękka mamałyga zbiera go z talerza do ostatniej kropli.",
+  "chef_tip": "Pieczarki posól dopiero wtedy, gdy odparuje z nich woda. Posolone na początku duszą się zamiast smażyć, a sos wychodzi szary i rzadki.",
+  "make_ahead": "Pieczarki w sosie postoją w lodówce 2 dni. Podgrzewaj je powoli, z odrobiną mleka. Mamałygę lepiej ugotować na świeżo, a tę, która zostanie, pokroić następnego dnia i usmażyć na maśle.",
+  "pairing": "Lekkie białe wino, na przykład ze szczepu fetească albă, a na co dzień szklanka zimnego kefiru.",
+  "inspired_by": "kuchnia domowa rumuńskiej Mołdawii i Siedmiogrodu"
+ },
+ "ingredients": [
+  {"en": "For the mushrooms", "pl": "Pieczarki w sosie", "items": [
+   [800, "g", "button mushrooms", "thickly sliced", "pieczarki", "w grubych plasterkach"],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [2, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [70, "g", "unsalted butter", "", "masło", ""],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [400, "ml", "whole milk", "warm", "mleko 3,2%", "ciepłe"],
+   [150, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [20, "g", "fresh dill", "chopped", "koperek", "posiekany"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "freshly ground, to taste", "czarny pieprz mielony", "świeżo zmielony, do smaku"]
+  ]},
+  {"en": "For the mămăligă", "pl": "Mamałyga", "items": [
+   [240, "g", "polenta", "coarse, not instant", "kasza kukurydziana (polenta)", "zwykła, nie błyskawiczna"],
+   [1200, "ml", "water", "", "woda", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [20, "g", "unsalted butter", "", "masło", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Start the mămăligă", "Bring the water to the boil in a heavy-based pot with 1 teaspoon of salt. Pour in the polenta in a thin stream, whisking all the time so that no lumps form, then turn the heat to low."],
+   "pl": ["Zacznij od mamałygi", "W garnku z grubym dnem zagotuj wodę z 1 łyżeczką soli. Wsypuj kaszę cienkim strumieniem i cały czas mieszaj trzepaczką, żeby nie zrobiły się grudki. Zmniejsz ogień do małego."]},
+  {"timer": 25,
+   "en": ["Cook the polenta", "Cook for 25–30 minutes with the lid ajar, stirring with a wooden spoon every few minutes and scraping the bottom. It should be soft and slide slowly off the spoon; if it gets too thick, add a little hot water. It will spit, so take care."],
+   "pl": ["Ugotuj mamałygę", "Gotuj 25–30 minut pod uchyloną pokrywką. Co kilka minut zamieszaj drewnianą łyżką, sięgając do dna. Gotowa mamałyga jest miękka i powoli zsuwa się z łyżki. Gdyby była za gęsta, dolej trochę gorącej wody. Uważaj, bo pryska."]},
+  {"timer": 20,
+   "en": ["Fry the mushrooms", "While the polenta cooks, melt 30 g of the butter in a wide pan and soften the onion for 5 minutes. Turn the heat up, add the mushrooms and fry for about 15 minutes, until all their liquid has gone and they begin to brown. Add the garlic, season with salt and fry for 1 minute more."],
+   "pl": ["Usmaż pieczarki", "Kiedy mamałyga się gotuje, rozpuść na szerokiej patelni 30 g masła i zeszklij cebulę, około 5 minut. Zwiększ ogień, wrzuć pieczarki i smaż około 15 minut, aż odparuje z nich cała woda i zaczną się rumienić. Dodaj czosnek, posól i smaż jeszcze 1 minutę."]},
+  {"timer": 5,
+   "en": ["Make the white sauce", "Melt another 40 g of butter in a saucepan, stir in the flour and cook for 2 minutes without letting it colour. Pour in the warm milk in three goes, whisking until smooth each time. Simmer for 5 minutes, until the sauce coats a spoon and no longer tastes of flour."],
+   "pl": ["Zrób biały sos", "W rondelku rozpuść kolejne 40 g masła, wsyp mąkę i smaż 2 minuty, nie rumieniąc. Ciepłe mleko wlej w trzech porcjach i za każdym razem wymieszaj trzepaczką do gładkości. Gotuj 5 minut na małym ogniu, aż sos zacznie oblepiać łyżkę i przestanie smakować mąką."]},
+  {"timer": null,
+   "en": ["Bring it together", "Tip the mushrooms into the sauce. Mix the sour cream with 3 tablespoons of hot sauce, stir it back into the pan and warm through without boiling. Add most of the dill, some pepper and more salt if it needs it."],
+   "pl": ["Połącz sos z pieczarkami", "Przełóż pieczarki do sosu. Śmietanę zahartuj 3 łyżkami gorącego sosu, wlej do rondla i podgrzej całość, ale nie zagotuj. Dodaj większość koperku i pieprz, sprawdź, czy nie brakuje soli."]},
+  {"timer": null,
+   "en": ["Serve over polenta", "Beat the last 20 g of butter into the mămăligă and spoon it into deep plates. Make a hollow in the middle, fill it with the mushrooms and sauce and scatter over the remaining dill."],
+   "pl": ["Podaj na mamałydze", "Wmieszaj w mamałygę ostatnie 20 g masła i nałóż ją do głębokich talerzy. Zrób na środku wgłębienie, nałóż w nie pieczarki z sosem i posyp resztą koperku."]}
+ ]
+}

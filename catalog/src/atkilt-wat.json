@@ -1,0 +1,70 @@
+{
+ "slug": "atkilt-wat",
+ "category": "Main",
+ "country": "Ethiopia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 55, "rest": 10},
+ "serves": 4,
+ "kcal_est": 620,
+ "en": {
+  "title": "Atkilt Wat",
+  "subtitle": "Cabbage, potatoes and carrots braised in their own juices with turmeric and ginger",
+  "cuisine": "Ethiopian",
+  "tags": ["vegan", "vegetables", "one pot", "budget"],
+  "intro": "Among the red, fiery stews on an Ethiopian platter there is nearly always one yellow, gentle one, and this is it. Cabbage, carrots and potatoes cook slowly under a lid with turmeric, garlic and ginger, with hardly any added water. No butter goes in, so it suits the many fasting days of the Orthodox calendar, and children like it because it is not hot.",
+  "chef_tip": "Resist adding more water. The cabbage looks far too bulky at first, but it shrinks to about half and gives off plenty of liquid; extra water only turns the dish into soup.",
+  "make_ahead": "Good for 3 days in the fridge and pleasant at room temperature too. Reheat it in a covered pan over a low heat and do not freeze it, as the potatoes go watery.",
+  "pairing": "Spiced red lentils and injera on the same plate; to drink, ginger tea or a light lager.",
+  "inspired_by": "Ethiopian Orthodox fasting cooking"
+ },
+ "pl": {
+  "title": "Atkilt wat",
+  "subtitle": "Kapusta z ziemniakami i marchewką duszona we własnym soku z kurkumą i imbirem",
+  "cuisine": "etiopska",
+  "tags": ["wegańskie", "warzywa", "z jednego garnka", "tanie"],
+  "intro": "Na etiopskiej tacy, wśród czerwonych, ostrych gulaszy, prawie zawsze leży kopczyk czegoś żółtego i łagodnego. To właśnie atkilt wat: kapusta, marchewka i ziemniaki duszone powoli pod przykryciem z kurkumą, czosnkiem i imbirem, prawie bez wody. Masła się nie dodaje, więc danie nadaje się na dni postne, a tych w etiopskim kalendarzu jest mnóstwo. Lubią je też dzieci, bo nie jest ostre.",
+  "chef_tip": "Nie dolewaj więcej wody, choćby kusiło. Kapusty z początku wydaje się o wiele za dużo, ale skurczy się o połowę i puści sporo soku. Najlepsza jest zwykła biała, a wiosną młoda, którą wystarczy dusić o 10 minut krócej.",
+  "make_ahead": "W lodówce wytrzyma 3 dni i jest dobre także w temperaturze pokojowej. Odgrzewaj na małym ogniu pod przykryciem. Nie zamrażaj, bo ziemniaki po rozmrożeniu są wodniste.",
+  "pairing": "Na jednym talerzu z ostrą czerwoną soczewicą i indżerą. Do picia herbata z imbirem albo lekkie jasne piwo.",
+  "inspired_by": "postna kuchnia etiopskich prawosławnych"
+ },
+ "ingredients": [
+  {"en": "For the vegetables", "pl": "Warzywa", "items": [
+   [80, "ml", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [2, "", "onions", "sliced, about 300 g in total", "cebule", "w piórkach, razem ok. 300 g"],
+   [5, "", "garlic cloves", "finely chopped", "ząbków czosnku", "drobno posiekanych"],
+   [20, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [1.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [3, "", "carrots", "about 100 g each, in 1 cm batons", "marchewki", "po ok. 100 g, w słupki grubości 1 cm"],
+   [500, "g", "waxy potatoes", "peeled, in 3 cm chunks", "ziemniaki sałatkowe", "obrane, w kawałkach 3 cm"],
+   [100, "ml", "water", "", "woda", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [800, "g", "white cabbage", "cored, in 3 cm squares", "biała kapusta", "bez głąba, w kwadraty 3 cm"],
+   [2, "", "green chillies", "halved lengthways and deseeded", "zielone papryczki chili", "przekrojone wzdłuż, bez pestek"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "", "injera", "or flatbreads", "indżery", "mogą być inne płaskie chlebki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Soften the onions", "Heat the oil in a wide, heavy pot over a medium heat. Add the onions and cook for 8 minutes, stirring now and then, until soft and translucent. They should stay pale, because this dish is meant to be yellow, not brown."],
+   "pl": ["Zeszklij cebulę", "W szerokim garnku z grubym dnem rozgrzej olej na średnim ogniu. Wrzuć cebulę i smaż 8 minut, od czasu do czasu mieszając, aż będzie miękka i szklista. Nie rumień jej, bo całe danie ma być żółte, a nie brązowe."]},
+  {"timer": 2,
+   "en": ["Add the turmeric", "Stir in the garlic, ginger and turmeric and cook for 2 minutes over a low heat, until the oil is bright yellow and smells of ginger."],
+   "pl": ["Dodaj kurkumę", "Zmniejsz ogień, dodaj czosnek, imbir i kurkumę. Mieszaj 2 minuty, aż olej zrobi się intensywnie żółty i zapachnie imbirem."]},
+  {"timer": 10,
+   "en": ["Start the root vegetables", "Add the carrots, potatoes, water and half the salt and stir to coat everything in the yellow oil. Cover and cook over a medium-low heat for 10 minutes. They need a head start, as they take longer than the cabbage."],
+   "pl": ["Podduś marchew i ziemniaki", "Włóż marchewki i ziemniaki, wlej wodę, dodaj połowę soli i wymieszaj, żeby wszystko pokryło się żółtym olejem. Duś pod przykryciem 10 minut na niedużym ogniu. Te warzywa miękną dłużej niż kapusta, dlatego idą pierwsze."]},
+  {"timer": 25,
+   "en": ["Pile in the cabbage", "Add the cabbage in two or three lots, sprinkling the remaining salt between them and letting each one wilt a little before the next. Cover tightly and cook over a low heat for 25 minutes. Turn the vegetables gently from the bottom up two or three times."],
+   "pl": ["Dołóż kapustę", "Kapustę dodawaj w dwóch lub trzech partiach, a każdą posyp częścią pozostałej soli. Następną dokładaj, gdy poprzednia trochę zmięknie. Szczelnie przykryj i duś na małym ogniu 25 minut. Dwa, trzy razy delikatnie przełóż warzywa od dołu do góry."]},
+  {"timer": 8,
+   "en": ["Finish uncovered", "Lay the chillies on top and cook uncovered for another 8 minutes, until the juices have almost gone. The potatoes should be soft but whole and the cabbage tender and glossy. Taste for salt."],
+   "pl": ["Odparuj sok", "Połóż na wierzchu papryczki i duś bez przykrycia jeszcze 8 minut, aż sok prawie całkiem odparuje. Ziemniaki mają być miękkie, ale całe, a kapusta delikatna i błyszcząca. Spróbuj, czy nie brakuje soli."]},
+  {"timer": 10,
+   "en": ["Rest and serve", "Take the pot off the heat and leave it covered for 10 minutes. Spoon the vegetables onto the injera, warm rather than piping hot, and fish out the chillies for anyone who wants them."],
+   "pl": ["Odstaw i podaj", "Zdejmij garnek z ognia i zostaw pod przykryciem na 10 minut. Warzywa wyłóż na indżerę; najlepsze są ciepłe, ale nie gorące. Papryczki oddaj temu, kto lubi ostre."]}
+ ]
+}

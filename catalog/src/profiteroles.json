@@ -1,0 +1,79 @@
+{
+ "slug": "profiteroles",
+ "category": "Dessert",
+ "country": "France",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 50, "cook": 60, "rest": 60},
+ "serves": 8,
+ "kcal_est": 500,
+ "en": {
+  "title": "Profiteroles",
+  "subtitle": "Choux buns filled with vanilla custard, under warm chocolate sauce",
+  "cuisine": "French",
+  "tags": ["pastry", "chocolate", "party"],
+  "intro": "Profiteroles are three things on one plate: crisp choux buns, cold vanilla custard inside them and a chocolate sauce poured on while still warm. Each part can be made ahead, so on the day you only have to fill the buns and heat the sauce. This makes about 32 small buns, four per person.",
+  "chef_tip": "The usual mistake is too much egg, which makes the buns spread and go flat. Add the last of it by the spoonful and stop when the dough slowly drops from the spoon, leaving a V-shaped ribbon.",
+  "make_ahead": "The custard keeps for 2 days in the fridge and the unfilled buns for 2 days in an airtight tin; crisp them up for 5 minutes at 150°C fan. Fill them just before serving, or they turn soft.",
+  "pairing": "Banyuls, tawny port or strong coffee.",
+  "inspired_by": "French patisserie"
+ },
+ "pl": {
+  "title": "Profiterole",
+  "subtitle": "Małe ptysie z kremem waniliowym, polane ciepłym sosem czekoladowym",
+  "cuisine": "francuska",
+  "tags": ["wypieki", "czekolada", "na imprezę"],
+  "intro": "Chrupiące ciasto parzone, zimny krem waniliowy i sos czekoladowy, którym polewa się ptysie na sam koniec, póki jest ciepły. Wszystko da się przygotować wcześniej, a przed podaniem zostaje tylko nadziać ptysie i podgrzać sos. Z tej porcji wychodzi około 32 małych ptysiów, po cztery na osobę.",
+  "chef_tip": "Najczęstszy błąd to za dużo jajek: ptysie się rozlewają i wychodzą płaskie. Ostatnią porcję dodawaj po łyżce i przestań, gdy ciasto powoli spada z łyżki, a resztka zwisa z niej w kształcie litery V.",
+  "make_ahead": "Krem wytrzyma 2 dni w lodówce, a puste ptysie 2 dni w szczelnym pudełku. Przed nadzianiem wstaw je na 5 minut do piekarnika nagrzanego do 150°C z termoobiegiem, żeby znów były chrupiące. Nadziewaj tuż przed podaniem, bo szybko miękną.",
+  "pairing": "Słodkie banyuls, porto tawny albo mocna kawa.",
+  "inspired_by": "klasyka francuskiego cukiernictwa"
+ },
+ "ingredients": [
+  {"en": "For the choux pastry", "pl": "Ciasto parzone", "items": [
+   [125, "ml", "water", "", "woda", ""],
+   [125, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [100, "g", "unsalted butter", "cubed", "masło", "pokrojone w kostkę"],
+   [1, "tsp", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [150, "g", "plain flour", "sifted", "mąka pszenna typ 450", "przesiana"],
+   [4, "", "large eggs", "at room temperature, beaten", "duże jajka", "w temperaturze pokojowej, roztrzepane"]
+  ]},
+  {"en": "For the vanilla custard", "pl": "Krem waniliowy", "items": [
+   [400, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [1, "", "vanilla pod", "split, seeds scraped out", "laska wanilii", "przecięta wzdłuż, z wyskrobanymi ziarenkami"],
+   [4, "", "egg yolks", "", "żółtka", ""],
+   [80, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [30, "g", "cornflour", "", "skrobia kukurydziana", ""],
+   [15, "g", "unsalted butter", "softened", "masło", "miękkie"]
+  ]},
+  {"en": "For the chocolate sauce", "pl": "Sos czekoladowy", "items": [
+   [150, "g", "dark chocolate", "60–70%, chopped", "gorzka czekolada", "60–70%, posiekana"],
+   [120, "ml", "double cream", "", "śmietanka 36%", ""],
+   [20, "g", "unsalted butter", "", "masło", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Heat the milk and mix the yolks", "For the custard, heat the 400 ml milk with the vanilla pod and seeds until it steams, then remove the pod. Whisk the yolks with the 80 g sugar and the cornflour. Pour in a third of the hot milk, whisking, then tip everything back into the pan."],
+   "pl": ["Podgrzej mleko i utrzyj żółtka", "Na krem podgrzej 400 ml mleka z laską i ziarenkami wanilii, aż zacznie parować, po czym wyjmij laskę. Utrzyj żółtka z 80 g cukru i skrobią. Wlej do nich jedną trzecią gorącego mleka, cały czas mieszając trzepaczką, i przelej wszystko z powrotem do garnka."]},
+  {"timer": 60,
+   "en": ["Cook and chill the custard", "Bring to the boil over medium heat, whisking all the time, and boil for 1 minute so the custard thickens and loses its starchy taste. Take off the heat and stir in the softened butter. Scrape into a bowl, press cling film onto the surface and chill for at least 1 hour."],
+   "pl": ["Ugotuj i schłodź krem", "Doprowadź do wrzenia na średnim ogniu, nie przestając mieszać trzepaczką, i gotuj 1 minutę, aż krem zgęstnieje i straci mączny posmak. Zdejmij z ognia i wmieszaj miękkie masło. Przełóż do miski, przykryj folią tak, żeby dotykała powierzchni kremu, i chłodź w lodówce co najmniej 1 godzinę."]},
+  {"timer": null,
+   "en": ["Cook the choux dough", "Heat the oven to 180°C fan. Bring the water, 125 ml milk, cubed butter, sugar and salt to a rolling boil. Take the pan off the heat, tip in all the flour at once and stir until smooth. Return to a low heat for 2 minutes, stirring, until the dough forms a ball and leaves a thin film on the base."],
+   "pl": ["Zaparz ciasto", "Nagrzej piekarnik do 180°C z termoobiegiem. Zagotuj wodę ze 125 ml mleka, pokrojonym masłem, cukrem i solą. Zdejmij garnek z ognia, wsyp naraz całą mąkę i energicznie wymieszaj na gładko. Postaw znów na małym ogniu i mieszaj 2 minuty, aż ciasto zbije się w kulę, a na dnie zostanie cienka warstewka."]},
+  {"timer": null,
+   "en": ["Beat in the eggs", "Tip the dough into a bowl and beat for 2 minutes to cool it slightly. Beat in the eggs in four or five additions, making the dough smooth each time. Stop when it is glossy and slowly drops from the spoon in a V shape; you may not need the last spoonful of egg."],
+   "pl": ["Wmieszaj jajka", "Przełóż ciasto do miski i ucieraj mikserem 2 minuty, żeby trochę ostygło. Dodawaj jajka w czterech lub pięciu porcjach, za każdym razem ucierając na gładko. Przestań, gdy ciasto będzie lśniące i zacznie powoli spadać z łyżki. Może się okazać, że ostatnia łyżka jajek nie będzie potrzebna."]},
+  {"timer": 40,
+   "en": ["Pipe and bake", "Pipe about 32 rounds, 4 cm wide and 4 cm apart, onto two lined baking trays and smooth the peaks with a wet finger. Bake for 25 minutes without opening the door, then for 10 minutes at 150°C fan. Pierce each bun in the side and leave in the switched-off oven for 5 minutes with the door ajar."],
+   "pl": ["Wyciśnij i upiecz", "Na dwie blachy wyłożone papierem wyciśnij rękawem około 32 kulek o średnicy 4 cm, w odstępach co 4 cm. Czubki wygładź mokrym palcem. Piecz 25 minut, nie otwierając piekarnika, a potem 10 minut w 150°C z termoobiegiem. Nakłuj każdy ptyś z boku i zostaw jeszcze na 5 minut w wyłączonym piekarniku, przy uchylonych drzwiczkach."]},
+  {"timer": 30,
+   "en": ["Cool and fill", "Cool the buns on a wire rack for about 30 minutes. Whisk the cold custard until smooth, spoon it into a piping bag with a small nozzle and fill each bun through the hole in the side."],
+   "pl": ["Ostudź i nadziej", "Studź ptysie na kratce około 30 minut. Zimny krem wymieszaj trzepaczką na gładko, przełóż do rękawa cukierniczego z wąską końcówką i napełnij ptysie przez otwór z boku."]},
+  {"timer": 2,
+   "en": ["Make the sauce and serve", "Heat the cream until it steams and pour it over the chocolate. Wait for 2 minutes, stir until smooth, then stir in the butter. Pile the buns on a dish, pour over the warm sauce and serve at once."],
+   "pl": ["Zrób sos i podaj", "Podgrzej śmietankę, aż zacznie parować, i zalej nią czekoladę. Odczekaj 2 minuty, wymieszaj na gładko i dodaj masło. Ułóż ptysie na półmisku, polej ciepłym sosem i od razu podawaj."]}
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "slug": "creme-de-palmito",
+ "category": "Soup",
+ "country": "Brazil",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 260,
+ "en": {
+  "title": "Creme de Palmito",
+  "subtitle": "Smooth hearts of palm soup with leek, milk and chives",
+  "cuisine": "Brazilian",
+  "tags": ["creamy soup", "vegetables", "weeknight", "for guests"],
+  "intro": "Hearts of palm are the pale, tender core of the palm stem and taste somewhere between artichoke and white asparagus. Brazilians put them in pies and salads and, on cool evenings in the south, in this ivory soup. It is ready in under an hour, and apart from a little white pepper, nutmeg is the only spice it needs.",
+  "chef_tip": "Rinse the hearts of palm well. The brine is sour with citric acid, and if too much of it gets into the pan the milk will curdle. For the same reason the milk goes in at the end and must not boil.",
+  "make_ahead": "The puréed base without milk keeps for 3 days in the fridge or 2 months in the freezer. Add the milk when you reheat it.",
+  "pairing": "Toast rubbed with garlic, and a glass of dry sparkling wine or apple juice.",
+  "inspired_by": "winter suppers in southern Brazil"
+ },
+ "pl": {
+  "title": "Creme de palmito",
+  "subtitle": "Gładki krem z serc palmy z porem, mlekiem i szczypiorkiem",
+  "cuisine": "brazylijska",
+  "tags": ["zupa krem", "warzywa", "na co dzień", "dla gości"],
+  "intro": "Serca palmy, czyli jasny, miękki rdzeń pędu, smakują trochę jak karczochy, a trochę jak białe szparagi. Brazylijczycy dodają je do tart i sałatek, a na południu kraju w chłodne wieczory gotują z nich jasną, kremową zupę. Jest gotowa w niecałą godzinę, a z przypraw potrzebuje tylko gałki muszkatołowej i szczypty białego pieprzu.",
+  "chef_tip": "Dobrze opłucz serca palmy. Zalewa zawiera kwas cytrynowy i jeśli zostanie jej za dużo, mleko się zwarzy. Z tego samego powodu mleko wlewa się na końcu i już się go nie gotuje.",
+  "make_ahead": "Zmiksowana zupa bez mleka postoi w lodówce 3 dni, a w zamrażarce 2 miesiące. Mleko dolej dopiero przy odgrzewaniu.",
+  "pairing": "Grzanki natarte czosnkiem, do tego wytrawne wino musujące albo sok jabłkowy.",
+  "inspired_by": "zimowe kolacje na południu Brazylii"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [500, "g", "tinned hearts of palm", "from tins or jars, drained weight", "serca palmy z puszki", "albo ze słoika, waga po odsączeniu"],
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "about 150 g, chopped", "cebula", "ok. 150 g, posiekana"],
+   [1, "", "leek", "white and pale green part, about 150 g, sliced", "por", "biała i jasnozielona część, ok. 150 g, w plasterkach"],
+   [2, "", "garlic cloves", "sliced", "ząbki czosnku", "w plasterkach"],
+   [30, "g", "plain flour", "", "mąka pszenna", ""],
+   [700, "ml", "vegetable stock", "hot", "bulion warzywny", "gorący"],
+   [400, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [0.25, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [0.25, "tsp", "ground white pepper", "", "biały pieprz mielony", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [10, "g", "chives", "finely chopped", "szczypiorek", "drobno posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the hearts of palm", "Drain the hearts of palm, rinse them under cold water and pat dry. Set aside 100 g of the best-looking ones, cut into 5 mm rounds, for the top. Chop the rest and throw away any piece whose outer layer is hard and stringy."],
+   "pl": ["Przygotuj serca palmy", "Serca palmy odcedź, opłucz zimną wodą i osusz. 100 g najładniejszych pokrój w plasterki grubości 5 mm i odłóż na wierzch. Resztę posiekaj, a twarde, łykowate kawałki wyrzuć."]},
+  {"timer": 10,
+   "en": ["Soften the vegetables", "Melt 40 g of the butter in a large pan over low heat. Add the onion, leek and garlic and cook for 10 minutes, stirring often. They should be soft and translucent but not coloured, or the soup will lose its pale shade."],
+   "pl": ["Zeszklij warzywa", "Rozpuść 40 g masła w dużym garnku na małym ogniu. Wrzuć cebulę, por i czosnek i duś 10 minut, często mieszając. Mają zmięknąć i się zeszklić. Jeśli się zrumienią, zupa nie będzie jasna."]},
+  {"timer": 2,
+   "en": ["Stir in the flour", "Sprinkle over the flour and stir for 2 minutes. Pour in the hot stock in three additions, stirring each time until there are no lumps."],
+   "pl": ["Dodaj mąkę", "Warzywa oprósz mąką i mieszaj 2 minuty na małym ogniu. Wlej gorący bulion w trzech porcjach i za każdym razem rozprowadź go tak, żeby nie było grudek."]},
+  {"timer": 15,
+   "en": ["Simmer", "Add the chopped hearts of palm and bring to the boil. Cover and simmer over low heat for 15 minutes, until the leek falls apart when pressed with a spoon."],
+   "pl": ["Ugotuj zupę", "Wrzuć posiekane serca palmy i zagotuj. Przykryj i gotuj na małym ogniu 15 minut, aż por będzie rozpadał się pod naciskiem łyżki."]},
+  {"timer": null,
+   "en": ["Blend and strain", "Blend for 2–3 minutes, until completely smooth, then press through a sieve into a clean pan. Do not skip the sieve: hearts of palm always leave a few fine fibres behind."],
+   "pl": ["Zmiksuj i przetrzyj", "Miksuj 2–3 minuty, aż zupa będzie zupełnie gładka, a potem przetrzyj ją przez sitko do czystego garnka. Nie pomijaj sitka, bo z serc palmy zawsze zostaje trochę cienkich włókien."]},
+  {"timer": 4,
+   "en": ["Add the milk and serve", "Stir in the milk, nutmeg and white pepper and heat gently for 3–4 minutes without letting it boil. Season with salt. In a small frying pan, warm the sliced hearts of palm in the remaining 10 g of butter for 1 minute. Ladle the soup into 4 bowls and top with the slices and chives."],
+   "pl": ["Wlej mleko i podaj", "Dodaj mleko, gałkę muszkatołową i biały pieprz. Podgrzewaj powoli 3–4 minuty, ale nie zagotuj. Posól do smaku. Na małej patelni przez 1 minutę podgrzej plasterki serc palmy na pozostałych 10 g masła. Rozlej zupę do 4 misek, ułóż na niej plasterki i posyp szczypiorkiem."]}
+ ]
+}

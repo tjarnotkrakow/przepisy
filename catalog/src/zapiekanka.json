@@ -1,0 +1,64 @@
+{
+ "slug": "zapiekanka",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 30, "rest": 0},
+ "serves": 4,
+ "kcal_est": 690,
+ "en": {
+  "title": "Zapiekanka",
+  "subtitle": "Long toasted baguette with mushrooms, melted cheese and a stripe of ketchup",
+  "cuisine": "Polish",
+  "tags": ["street food", "mushrooms", "oven", "party"],
+  "intro": "Poland's own fast food dates from the 1970s, when it was sold from small roadside caravans and there was little else to eat on the move. It survived the arrival of burgers and pizza, and in Kraków people still queue for it late at night at the round market hall on Plac Nowy. The rules are simple: a crisp base, well-fried mushrooms, plenty of cheese and ketchup on top.",
+  "chef_tip": "Fry the mushrooms until the pan is dry and they begin to brown. Any water left in them goes straight into the bread. A ripe, well-melting cheese such as Gouda works better than a ball of mozzarella.",
+  "make_ahead": "The mushroom mixture keeps for 3 days in the fridge. Assemble the zapiekanki just before baking so that the bread stays crisp.",
+  "pairing": "Cold lager, or cola if you want to be faithful to the street stall.",
+  "inspired_by": "the stalls on Plac Nowy in Kraków"
+ },
+ "pl": {
+  "title": "Zapiekanka",
+  "subtitle": "Długa bagietka z pieczarkami, ciągnącym się serem, ketchupem i szczypiorkiem",
+  "cuisine": "polska",
+  "tags": ["street food", "grzyby", "z piekarnika", "na imprezę"],
+  "intro": "Dworzec, przyczepa kempingowa z okienkiem i głód po nocnym koncercie – wiadomo, o co chodzi. Zapiekanka pamięta lata siedemdziesiąte, a pod krakowskim Okrąglakiem na placu Nowym nadal stoi się po nią w kolejce. W domu wychodzi lepsza, bo nikt nie oszczędza na pieczarkach, a bagietkę można podpiec, zanim cokolwiek na nią trafi.",
+  "chef_tip": "Pieczarki smaż tak długo, aż woda całkiem odparuje i zaczną się rumienić, inaczej bagietka rozmięknie. Ser zetrzyj z kawałka; dojrzała gouda topi się lepiej niż mozzarella z zalewy.",
+  "make_ahead": "Farsz z pieczarek postoi w lodówce 3 dni. Same zapiekanki składaj tuż przed pieczeniem, żeby pieczywo zostało chrupiące.",
+  "pairing": "Zimne jasne piwo, a w wersji z budki – cola.",
+  "inspired_by": "budki z zapiekankami na krakowskim placu Nowym"
+ },
+ "ingredients": [
+  {"en": "For the zapiekanki", "pl": "Zapiekanki", "items": [
+   [2, "", "baguettes", "about 250 g each", "bagietki", "po ok. 250 g"],
+   [500, "g", "button mushrooms", "coarsely grated or finely chopped", "pieczarki", "starte na grubych oczkach lub drobno posiekane"],
+   [2, "", "onions", "about 100 g each, finely chopped", "cebule", "po ok. 100 g, drobno posiekane"],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [240, "g", "Gouda", "coarsely grated", "gouda", "starta na grubych oczkach"]
+  ]},
+  {"en": "To serve", "pl": "Na wierzch", "items": [
+   [100, "g", "tomato ketchup", "mild or hot", "ketchup", "łagodny albo pikantny"],
+   [15, "g", "chives", "finely snipped", "szczypiorek", "drobno posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Soften the onion", "Melt the butter in a large frying pan over a medium heat. Add the onions and fry for 5 minutes, until soft and just golden."],
+   "pl": ["Zeszklij cebulę", "Na dużej patelni roztop masło. Dodaj cebulę i smaż na średnim ogniu 5 minut, aż zmięknie i lekko się zezłoci."]},
+  {"timer": 12,
+   "en": ["Fry the mushrooms dry", "Add the mushrooms, turn up the heat and fry for 10–12 minutes, stirring now and then. First they will release a lot of water, then it will boil away and they will start to brown. Season with the salt and pepper."],
+   "pl": ["Podsmaż pieczarki", "Dorzuć pieczarki, zwiększ ogień i smaż 10–12 minut, mieszając co jakiś czas. Najpierw puszczą dużo wody, potem woda odparuje i zaczną się rumienić. Wtedy dopraw je solą i pieprzem."]},
+  {"timer": 3,
+   "en": ["Crisp the baguettes", "Heat the oven to 200°C fan. Slice the baguettes in half lengthways and press the crumb down a little with a spoon, to make room for the filling. If they are too long for your tray, cut them across as well. Lay them cut side up and bake for 3 minutes, until the surface is dry."],
+   "pl": ["Podpiecz bagietki", "Rozgrzej piekarnik do 200°C z termoobiegiem. Bagietki przekrój wzdłuż na pół i lekko ugnieć miąższ łyżką, żeby zmieściło się więcej farszu. Jeśli nie mieszczą się na blasze, przetnij je jeszcze w poprzek. Ułóż przekrojem do góry i podpiekaj 3 minuty, aż z wierzchu obeschną."]},
+  {"timer": 9,
+   "en": ["Fill and bake", "Spread the mushrooms over the four halves, right to the ends, and cover with the cheese. Bake for 8–10 minutes, until the cheese bubbles and the crust is crisp and golden at the edges."],
+   "pl": ["Nałóż farsz i zapiecz", "Pieczarki rozłóż na czterech połówkach, aż po same końce, i zasyp serem. Zapiekaj 8–10 minut, aż ser się roztopi i zacznie bąbelkować, a brzegi bagietki będą złote i chrupiące."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Squeeze the ketchup in a zigzag along each zapiekanka, scatter thickly with chives and serve at once, one long half per person."],
+   "pl": ["Polej ketchupem i podaj", "Wzdłuż każdej zapiekanki poprowadź zygzak z ketchupu i posyp ją grubo szczypiorkiem. Podawaj od razu, po jednej długiej połówce na osobę."]}
+ ]
+}

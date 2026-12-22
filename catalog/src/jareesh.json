@@ -1,0 +1,80 @@
+{
+ "slug": "jareesh",
+ "category": "Main",
+ "country": "Saudi Arabia",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 100, "rest": 120},
+ "serves": 6,
+ "kcal_est": 450,
+ "en": {
+  "title": "Jareesh",
+  "subtitle": "Cracked wheat simmered with yoghurt and milk, under cumin onions and black lime",
+  "cuisine": "Saudi",
+  "tags": ["porridge", "comfort food", "slow-cooked", "ramadan"],
+  "intro": "Najd, the dry plateau around Riyadh, is wheat country, and jareesh is what it does with the grain: crushed, cooked for well over an hour and beaten with soured milk until it is thick and creamy. It eats like a tangy, savoury porridge. The topping, called kishna, carries most of the flavour: onions fried brown in ghee with cumin, chilli and ground black lime.",
+  "chef_tip": "Black limes, sold in Middle Eastern shops, are easy to grind: crack one open, take out the bitter pips and blitz the rest. If you have none, stir a teaspoon of lemon zest into the finished onions.",
+  "make_ahead": "The wheat keeps for 3 days in the fridge and thickens a lot; reheat it gently with a cup of milk or stock, stirring. Fry the onions fresh, or crisp them up again in a dry pan.",
+  "pairing": "A tomato and cucumber salad, cold laban or kefir and, afterwards, coffee with cardamom.",
+  "inspired_by": "Home cooking of Najd"
+ },
+ "pl": {
+  "title": "Jareesh",
+  "subtitle": "Kasza pszenna gotowana z jogurtem i mlekiem, z cebulą smażoną z kuminem i czarną limonką",
+  "cuisine": "saudyjska",
+  "tags": ["kasza", "comfort food", "długo gotowane", "ramadan"],
+  "intro": "Najlepsze leży na wierzchu: kishna, czyli cebula usmażona w ghee na brązowo, z kuminem, chili i mieloną czarną limonką. Pod nią jest łamana pszenica, którą na płaskowyżu Nadżd, wokół Rijadu, gotuje się ponad godzinę, a potem uciera z kwaśnym mlekiem albo jogurtem, aż zrobi się gęsta i kremowa.",
+  "chef_tip": "Czarne limonki ze sklepu arabskiego łatwo zmielić: rozłup jedną, wyjmij gorzkie pestki, a resztę wrzuć do młynka. Jeśli ich nie masz, wymieszaj gotową cebulę z łyżeczką otartej skórki z cytryny.",
+  "make_ahead": "Kasza postoi w lodówce 3 dni i mocno zgęstnieje. Podgrzewaj ją powoli ze szklanką mleka albo bulionu, cały czas mieszając. Cebulę najlepiej usmażyć tuż przed podaniem, a wczorajszą podsuszyć na patelni bez tłuszczu.",
+  "pairing": "Sałatka z pomidorów i ogórków, zimny laban albo kefir, a na koniec kawa z kardamonem.",
+  "inspired_by": "kuchnia domowa Nadżdu"
+ },
+ "ingredients": [
+  {"en": "For the wheat", "pl": "Kasza", "items": [
+   [350, "g", "cracked wheat", "raw, not bulgur", "kasza pszenna", "nie bulgur"],
+   [20, "g", "ghee", "", "ghee", ""],
+   [1, "", "onion", "about 150 g, finely chopped", "cebula", "ok. 150 g, drobno posiekana"],
+   [2, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [1400, "ml", "vegetable stock", "hot", "bulion warzywny", "gorący"],
+   [1, "", "dried lime", "black, pierced a few times", "suszona limonka", "czarna, nakłuta w kilku miejscach"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the yoghurt mixture", "pl": "Jogurt z mlekiem", "items": [
+   [400, "g", "plain yoghurt", "full fat, at room temperature", "jogurt naturalny", "pełnotłusty, w temperaturze pokojowej"],
+   [300, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [1, "tbsp", "plain flour", "", "mąka pszenna", ""]
+  ]},
+  {"en": "For the kishna", "pl": "Cebula (kishna)", "items": [
+   [60, "g", "ghee", "", "ghee", ""],
+   [3, "", "onions", "about 150 g each, thinly sliced", "cebule", "po ok. 150 g, w cienkich piórkach"],
+   [2, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1, "", "dried lime", "black, pips removed, ground", "suszona limonka", "czarna, bez pestek, zmielona"],
+   [0.5, "tsp", "chilli flakes", "", "płatki chili", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Soak the wheat", "Rinse the cracked wheat, cover it with plenty of cold water and leave for 2 hours. It will cook faster and more evenly. Drain well in a fine sieve."],
+   "pl": ["Namocz kaszę", "Kaszę przepłucz, zalej dużą ilością zimnej wody i zostaw na 2 godziny. Dzięki temu ugotuje się szybciej i równo. Dokładnie odcedź ją na gęstym sicie."]},
+  {"timer": 7,
+   "en": ["Start the pot", "Melt 20 g of ghee in a heavy pot and soften the chopped onion for 6 minutes. Add the garlic and stir for 1 minute, until it smells sweet but has not coloured."],
+   "pl": ["Zeszklij cebulę", "W garnku z grubym dnem rozpuść 20 g ghee i zeszklij na nim posiekaną cebulę, około 6 minut. Dodaj czosnek i mieszaj jeszcze 1 minutę, nie rumieniąc go."]},
+  {"timer": 60,
+   "en": ["Simmer until soft", "Add the wheat, hot stock, whole dried lime, 1 teaspoon of salt and the pepper. Bring to the boil, cover and cook on a low heat for 60 minutes. Stir every 10 minutes, right down to the bottom, until the grains are swollen and very soft."],
+   "pl": ["Gotuj do miękkości", "Wsyp kaszę, wlej gorący bulion, dodaj całą suszoną limonkę, 1 łyżeczkę soli i pieprz. Zagotuj, przykryj i gotuj 60 minut na małym ogniu. Co 10 minut zamieszaj aż od dna. Ziarna mają napęcznieć i całkiem zmięknąć."]},
+  {"timer": 25,
+   "en": ["Brown the onions", "While the wheat cooks, melt 60 g of ghee in a wide pan and fry the sliced onions with ½ teaspoon of salt over medium heat for 20–25 minutes, until brown and crisp in places. Stir in the cumin, ground lime and chilli flakes for the last minute."],
+   "pl": ["Zrumień cebulę", "Kiedy kasza się gotuje, rozgrzej na szerokiej patelni 60 g ghee. Smaż cebulę w piórkach z ½ łyżeczki soli na średnim ogniu 20–25 minut, aż będzie brązowa i miejscami chrupiąca. Na ostatnią minutę dodaj kumin, mieloną limonkę i płatki chili."]},
+  {"timer": 25,
+   "en": ["Add yoghurt and milk", "Whisk the yoghurt, milk and flour until smooth; the flour stops the yoghurt from splitting. Stir in a ladle of the hot wheat, then pour everything back into the pot. Simmer uncovered on a low heat for 25 minutes, stirring often, until thick and creamy."],
+   "pl": ["Dodaj jogurt z mlekiem", "Rozmieszaj trzepaczką jogurt, mleko i mąkę, aż znikną grudki; dzięki mące jogurt się nie zwarzy. Zahartuj go chochlą gorącej kaszy i wlej do garnka. Gotuj bez przykrycia na małym ogniu 25 minut, często mieszając, aż całość będzie gęsta i kremowa."]},
+  {"timer": null,
+   "en": ["Beat it smooth", "Take out the whole lime. Beat the jareesh hard with a wooden spoon for 2 minutes, so that part of the grain breaks down. It should fall slowly off the spoon; loosen it with a little hot water if it stands up stiffly. Taste for salt."],
+   "pl": ["Utrzyj kaszę", "Wyjmij całą limonkę. Ucieraj kaszę energicznie drewnianą łyżką przez 2 minuty, żeby część ziaren się rozpadła. Powinna powoli spływać z łyżki, więc za gęstą rozrzedź odrobiną gorącej wody. Spróbuj i w razie potrzeby dosól."]},
+  {"timer": null,
+   "en": ["Top with onions", "Spread the jareesh in a wide, shallow dish and make a few hollows with the back of a spoon. Pile the onions in the middle and let their ghee run into the hollows. Serve hot."],
+   "pl": ["Wyłóż cebulę na wierzch", "Rozłóż jareesh na szerokim, płytkim półmisku i zrób grzbietem łyżki kilka wgłębień. Na środku ułóż cebulę, a ghee z patelni niech spłynie w zagłębienia. Podawaj gorące."]}
+ ]
+}

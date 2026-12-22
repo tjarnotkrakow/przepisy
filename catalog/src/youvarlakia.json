@@ -1,0 +1,73 @@
+{
+ "slug": "youvarlakia",
+ "category": "Soup",
+ "country": "Greece",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 45, "rest": 0},
+ "serves": 4,
+ "kcal_est": 570,
+ "en": {
+  "title": "Youvarlakia",
+  "subtitle": "Beef and rice meatballs with dill in a lemony, egg-thickened broth",
+  "cuisine": "Greek",
+  "tags": ["beef", "one pot", "winter", "family dinner"],
+  "intro": "Greek children grow up on this soup, and grown-ups ask for it when the weather turns. The meatballs are full of herbs, with raw rice that cooks inside them and pokes out like small spikes. Just before serving the broth is thickened with egg and lemon, which makes it yellow, smooth and pleasantly sour without any cream.",
+  "chef_tip": "After the egg and lemon go in, the soup must not boil again, or the egg will scramble into flakes. If you worry about it, whisk 1 teaspoon of cornflour into the eggs; it makes the sauce much more forgiving.",
+  "make_ahead": "Shape the meatballs a day ahead or freeze them raw. Once the egg and lemon are in, eat the soup the same day and warm up leftovers very gently, below a simmer.",
+  "pairing": "Bread with a good crust, a piece of feta and a glass of dry Greek white wine.",
+  "inspired_by": "Greek family cooking"
+ },
+ "pl": {
+  "title": "Youvarlakia",
+  "subtitle": "Zupa z pulpecikami z wołowiny i ryżu, z koperkiem, zagęszczona jajkiem i cytryną",
+  "cuisine": "grecka",
+  "tags": ["wołowina", "z jednego garnka", "zima", "rodzinny obiad"],
+  "intro": "To grecka krewna naszej zupy z pulpetami, tyle że kwaśna od cytryny i pełna koperku. Do mięsa wrzuca się surowy ryż, który gotuje się w środku i wystaje z pulpecików jak kolce jeża. Na koniec wywar zaciąga się jajkiem z sokiem z cytryny. Robi się wtedy żółty i gładki, choć nie ma w nim ani kropli śmietany.",
+  "chef_tip": "Po dodaniu jajek zupa nie może się już zagotować, bo zrobią się z nich kłaczki. Dla pewności wymieszaj je najpierw z 1 łyżeczką skrobi kukurydzianej, wtedy trudniej się zetną.",
+  "make_ahead": "Pulpeciki ulep dzień wcześniej albo zamroź surowe. Zupę zaciągniętą jajkiem zjedz tego samego dnia, a resztę podgrzewaj bardzo powoli, nie doprowadzając do wrzenia.",
+  "pairing": "Chleb z chrupiącą skórką, kawałek fety i kieliszek greckiego białego wina wytrawnego.",
+  "inspired_by": "grecka kuchnia rodzinna"
+ },
+ "ingredients": [
+  {"en": "For the meatballs", "pl": "Pulpeciki", "items": [
+   [500, "g", "beef mince", "", "mielona wołowina", ""],
+   [80, "g", "pudding rice", "rinsed", "ryż okrągłoziarnisty", "opłukany"],
+   [1, "", "onion", "about 120 g, grated", "cebula", "ok. 120 g, starta"],
+   [3, "tbsp", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [3, "tbsp", "fresh dill", "finely chopped", "koperek", "drobno posiekany"],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the broth", "pl": "Zupa", "items": [
+   [1400, "ml", "chicken stock", "light; or water with 1 tsp of salt", "bulion drobiowy", "lekki; może być też woda z 1 łyżeczką soli"],
+   [2, "", "carrots", "about 80 g each, sliced", "marchewki", "po ok. 80 g, w plasterkach"],
+   [300, "g", "waxy potatoes", "peeled, in 2 cm cubes", "ziemniaki sałatkowe", "obrane, w kostkach po 2 cm"]
+  ]},
+  {"en": "For the egg-lemon sauce", "pl": "Sos jajeczno-cytrynowy", "items": [
+   [2, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [4, "tbsp", "lemon juice", "from about 1.5 lemons", "sok z cytryny", "z ok. 1,5 cytryny"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the meatballs", "Put the mince in a bowl with the rice, onion, parsley, 2 tbsp of the dill, the olive oil, salt and pepper. Knead for 2–3 minutes until the mixture is sticky; this is what holds the meatballs together, as there is no egg in them."],
+   "pl": ["Wyrób mięso", "Przełóż mięso do miski, dodaj ryż, cebulę, natkę, 2 łyżki koperku, oliwę, sól i pieprz. Wyrabiaj ręką 2–3 minuty, aż masa zacznie się kleić. Nie ma w niej jajka, więc to dzięki wyrabianiu pulpeciki się nie rozpadną."]},
+  {"timer": null,
+   "en": ["Shape them", "With wet hands, roll the mixture into 28 balls the size of a walnut, about 27 g each. Put them on a plate. Bring the stock to the boil in a wide pot."],
+   "pl": ["Ulep pulpeciki", "Mokrymi dłońmi uformuj 28 kulek wielkości orzecha włoskiego, po około 27 g. Odkładaj je na talerz. W szerokim garnku zagotuj bulion."]},
+  {"timer": 10,
+   "en": ["Start the soup", "Turn the heat down so that the stock barely bubbles. Lower in the meatballs one by one, add the carrots and simmer for 10 minutes, half covered. Shake the pot now and then instead of stirring."],
+   "pl": ["Wrzuć mięso do bulionu", "Zmniejsz ogień, żeby bulion tylko pyrkał. Wkładaj pulpeciki po jednym, dodaj marchewkę i gotuj 10 minut pod uchyloną pokrywką. Zamiast mieszać, co jakiś czas potrząśnij garnkiem."]},
+  {"timer": 20,
+   "en": ["Add the potatoes", "Add the potatoes and simmer for another 20 minutes, until they are tender and the rice in the meatballs is soft. Cut one open to check: the meat must not be pink. Take the pot off the heat and leave it for 5 minutes to cool slightly."],
+   "pl": ["Dodaj ziemniaki", "Dorzuć ziemniaki i gotuj kolejne 20 minut, aż zmiękną, a ryż w pulpecikach będzie ugotowany. Przekrój jeden i sprawdź: mięso w środku nie może być różowe. Zdejmij garnek z ognia i odczekaj 5 minut, żeby zupa trochę przestygła."]},
+  {"timer": null,
+   "en": ["Whisk eggs and lemon", "Beat the eggs in a bowl for 1 minute until frothy, then whisk in the lemon juice. Still whisking, slowly pour in 3 ladles of hot broth, a little at a time, to warm the eggs."],
+   "pl": ["Zahartuj jajka", "Roztrzepuj jajka w misce przez 1 minutę, aż się spienią, i wmieszaj sok z cytryny. Cały czas mieszając trzepaczką, wlewaj powoli gorący wywar, w sumie 3 chochle, żeby jajka stopniowo się ogrzały."]},
+  {"timer": 3,
+   "en": ["Thicken and serve", "Pour the egg mixture back into the pot, moving the pot in circles. Warm over the lowest heat for 2–3 minutes, without boiling, until the broth coats a spoon. Serve 7 meatballs per bowl, with the remaining 1 tbsp of dill on top."],
+   "pl": ["Zagęść i podaj", "Wlej jajka do garnka, poruszając nim kolistym ruchem. Podgrzewaj 2–3 minuty na najmniejszym ogniu, nie gotując, aż zupa zacznie oblepiać łyżkę. Nakładaj po 7 pulpecików na talerz i posyp resztą koperku (1 łyżka)."]}
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "slug": "yuca-con-mojo",
+ "category": "Starter",
+ "country": "Cuba",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 50, "rest": 0},
+ "serves": 6,
+ "kcal_est": 350,
+ "en": {
+  "title": "Yuca con Mojo",
+  "subtitle": "Boiled cassava with a hot dressing of garlic, citrus juice and olive oil",
+  "cuisine": "Cuban",
+  "tags": ["vegan", "citrus", "sharing", "festive"],
+  "intro": "On Christmas Eve this goes on the Cuban table next to roast pork, black beans and rice. Cassava on its own is dense and mild, something between a potato and a chestnut, which is why it can take so much garlic, sour orange and oil. The mojo is poured on hot, so the onion wilts and the juice soaks into every crack.",
+  "chef_tip": "Peeled frozen cassava from Asian, African and Latin American shops is cheaper than fresh and cooks more evenly. Never eat cassava raw or half-cooked: it has to be peeled and boiled until soft, and the cooking water goes down the sink.",
+  "make_ahead": "Boil the cassava a day ahead and keep it in the fridge, then fry it until crisp and pour the fresh mojo over. The mojo itself loses its fragrance, so make it at the last moment.",
+  "pairing": "A mojito or a light lager, or orange juice with sparkling water.",
+  "inspired_by": "Cuban Christmas Eve supper"
+ },
+ "pl": {
+  "title": "Yuca con mojo",
+  "subtitle": "Gotowany maniok z gorącym sosem z czosnku, soku z cytrusów i oliwy",
+  "cuisine": "kubańska",
+  "tags": ["wegańskie", "cytrusy", "do dzielenia się", "na święta"],
+  "intro": "Na Kubie bez tego nie ma Wigilii: maniok stoi na stole obok pieczonej wieprzowiny, ryżu i czarnej fasoli. Sam jest łagodny i zwarty, trochę jak ziemniak, a trochę jak kasztan, dlatego potrzebuje mnóstwa czosnku, kwaśnego soku i oliwy. Mojo wylewa się na niego gorące, żeby cebula zwiotczała, a sok wsiąkł w każde pęknięcie.",
+  "chef_tip": "Najwygodniejszy jest obrany maniok z zamrażarki, do kupienia w sklepach azjatyckich i afrykańskich. Wychodzi taniej niż świeży i gotuje się równiej. Nigdy nie jedz go na surowo ani niedogotowanego: trzeba go obrać i ugotować do miękkości, a wodę po gotowaniu wylać.",
+  "make_ahead": "Maniok możesz ugotować dzień wcześniej i trzymać w lodówce, a potem obsmażyć na chrupko i polać świeżym mojo. Samego sosu nie rób na zapas, bo szybko traci aromat.",
+  "pairing": "Mojito, lekkie jasne piwo albo sok pomarańczowy z wodą gazowaną.",
+  "inspired_by": "kubańska kolacja wigilijna"
+ },
+ "ingredients": [
+  {"en": "For the cassava", "pl": "Maniok", "items": [
+   [1000, "g", "cassava", "peeled weight; or frozen peeled cassava", "maniok", "waga po obraniu; może być obrany mrożony"],
+   [2500, "ml", "cold water", "", "zimna woda", ""],
+   [2.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the mojo", "pl": "Mojo", "items": [
+   [90, "ml", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "white onion", "about 150 g, thinly sliced", "biała cebula", "ok. 150 g, w cienkich piórkach"],
+   [8, "", "garlic cloves", "pounded or finely chopped", "ząbków czosnku", "utłuczonych albo drobno posiekanych"],
+   [0.5, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [90, "ml", "orange juice", "freshly squeezed; or use only sour orange juice, 150 ml in all", "sok pomarańczowy", "świeżo wyciśnięty; albo sam sok z gorzkich pomarańczy, razem 150 ml"],
+   [60, "ml", "lime juice", "", "sok z limonki", ""],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Cut the cassava", "If the cassava is fresh, cut it into 8 cm lengths, slit the bark and the pink layer underneath and prise both off with a knife, then rinse. Halve the thickest pieces lengthways. Frozen cassava can go into the pot without thawing."],
+   "pl": ["Potnij maniok", "Świeży maniok pokrój na kawałki długości 8 cm. Natnij korę razem z różową warstwą pod spodem, podważ nożem i zdejmij, a kawałki opłucz. Najgrubsze przekrój wzdłuż na pół. Mrożonego nie musisz rozmrażać."]},
+  {"timer": 30,
+   "en": ["Boil until it splits", "Put the cassava in a large pot with the cold water and 2 teaspoons of the salt. Bring to the boil and simmer, half covered, for 25–30 minutes. It is done when the pieces open at the ends and a fork goes in without resistance; older roots can take 10 minutes longer."],
+   "pl": ["Gotuj, aż popęka", "Włóż maniok do dużego garnka, zalej zimną wodą i dodaj 2 łyżeczki soli. Zagotuj, a potem gotuj 25–30 minut na małym ogniu, pod uchyloną pokrywką. Jest gotowy, kiedy kawałki otwierają się na końcach, a widelec wchodzi bez oporu. Starszy może potrzebować 10 minut więcej."]},
+  {"timer": null,
+   "en": ["Drain and clean", "Drain the cassava well and throw the water away. Open the pieces and pull out the tough string that runs through the middle. Arrange the cassava on a warm platter and cover it."],
+   "pl": ["Odcedź i oczyść", "Dobrze odcedź maniok, a wodę wylej. Rozchyl kawałki i wyciągnij ze środka twardą, zdrewniałą żyłkę. Ułóż maniok na podgrzanym półmisku i przykryj."]},
+  {"timer": 5,
+   "en": ["Warm the garlic and onion", "Heat the olive oil in a small pan over medium-low heat. Add the onion and cook for 3 minutes, then add the garlic, cumin and remaining half teaspoon of salt. Cook for 1–2 minutes, only until the garlic smells sweet; brown garlic makes the mojo bitter."],
+   "pl": ["Podgrzej cebulę i czosnek", "W małym rondlu rozgrzej oliwę na dość małym ogniu. Wrzuć cebulę i smaż 3 minuty, potem dodaj czosnek, kumin i pozostałe pół łyżeczki soli. Trzymaj na ogniu 1–2 minuty, tylko do chwili, gdy czosnek zapachnie. Zrumieniony jest gorzki."]},
+  {"timer": 1,
+   "en": ["Add the citrus juice", "Take the pan off the heat and stand back: the oil will spit. Pour in the orange and lime juice, return to the heat and let it bubble for 1 minute."],
+   "pl": ["Wlej sok", "Zdejmij rondel z ognia i odsuń się trochę, bo tłuszcz będzie pryskał. Wlej sok pomarańczowy i sok z limonki, postaw z powrotem na ogniu i pogotuj 1 minutę."]},
+  {"timer": null,
+   "en": ["Pour over and serve", "Pour the hot mojo over the cassava, onion included, and turn the pieces once so that they are coated. Scatter with the parsley and serve at once, as cassava hardens when it cools."],
+   "pl": ["Polej i podaj", "Gorące mojo razem z cebulą wylej na maniok i raz obróć kawałki, żeby całe były w sosie. Posyp natką i od razu podawaj, bo stygnący maniok twardnieje."]}
+ ]
+}

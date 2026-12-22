@@ -1,0 +1,76 @@
+{
+ "slug": "burnt-aubergine-tahini",
+ "category": "Starter",
+ "country": "Israel",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 40, "rest": 10},
+ "serves": 4,
+ "kcal_est": 300,
+ "en": {
+  "title": "Burnt Aubergine with Tahini",
+  "subtitle": "Whole charred aubergine, peeled and served with lemon tahini, herbs and pomegranate",
+  "cuisine": "Middle Eastern",
+  "tags": ["smoky", "vegetables", "sharing"],
+  "intro": "Leave a whole aubergine under a fierce grill until the skin is black and it looks ruined, and the inside turns soft and smoky. All that is left to do is peel it and add something sharp: lemon tahini, pomegranate seeds, a little chilli oil. Serve it in the middle of the table with warm bread to scoop it up.",
+  "chef_tip": "With a gas hob or a barbecue you get even more smoke: char the aubergines directly over the flame for 15–20 minutes, turning them with tongs. Prick them first, or they can burst.",
+  "make_ahead": "The tahini sauce keeps for 3 days in the fridge; loosen it with a little water. The aubergines can be charred and peeled a day ahead and brought back to room temperature.",
+  "pairing": "A dry rosé, or water with lemon and mint.",
+  "inspired_by": "Yotam Ottolenghi"
+ },
+ "pl": {
+  "title": "Opalany bakłażan z tahini",
+  "subtitle": "Bakłażan pieczony do czarnej skórki, z cytrynowym sosem tahini, ziołami i granatem",
+  "cuisine": "bliskowschodnia",
+  "tags": ["z nutą dymu", "warzywa", "do dzielenia się"],
+  "intro": "Bakłażana trzeba zostawić pod mocno rozgrzanym grillem tak długo, aż sczernieje i będzie wyglądał na spalonego. W środku jest wtedy miękki i pachnie dymem. Wystarczy zdjąć skórkę i dodać coś kwaśnego i ostrego: sos tahini z cytryną, pestki granatu i oliwę z chili. Postaw półmisek na środku stołu, a obok ciepłe pieczywo do nabierania.",
+  "chef_tip": "Na kuchence gazowej albo na grillu w ogrodzie bakłażan jeszcze mocniej przejdzie dymem: opalaj go bezpośrednio nad ogniem 15–20 minut, obracając szczypcami. Wcześniej koniecznie nakłuj skórkę, żeby nie pękł.",
+  "make_ahead": "Sos tahini wytrzyma w lodówce 3 dni, przed podaniem rozrzedź go odrobiną wody. Bakłażany możesz upiec i obrać dzień wcześniej, a przed podaniem ogrzać do temperatury pokojowej.",
+  "pairing": "Wytrawne różowe wino albo woda z cytryną i miętą.",
+  "inspired_by": "kuchnia Yotama Ottolenghiego"
+ },
+ "ingredients": [
+  {"en": "For the aubergines", "pl": "Bakłażany", "items": [
+   [4, "", "medium aubergines", "about 250 g each", "średnie bakłażany", "po około 250 g"],
+   [0.5, "tsp", "flaky sea salt", "plus a pinch for the sauce", "płatki soli morskiej", "i szczypta do sosu"]
+  ]},
+  {"en": "For the tahini sauce", "pl": "Sos tahini", "items": [
+   [120, "g", "tahini", "well stirred", "tahini", "dobrze wymieszane"],
+   [1, "", "lemon", "large, grated zest and juice", "cytryna", "duża, starta skórka i sok"],
+   [2, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [0.5, "tsp", "ground cumin", "", "mielony kumin (kmin rzymski)", ""],
+   [100, "ml", "ice-cold water", "", "lodowata woda", ""]
+  ]},
+  {"en": "For the chilli oil", "pl": "Oliwa z chili", "items": [
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "tsp", "Aleppo chilli", "or sweet smoked paprika", "płatki chili Aleppo", "albo słodka papryka wędzona"],
+   [1, "", "small red chilli", "deseeded, thinly sliced", "mała czerwona papryczka chili", "bez pestek, pokrojona w cienkie plasterki"]
+  ]},
+  {"en": "To finish", "pl": "Do podania", "items": [
+   [100, "g", "pomegranate seeds", "", "pestki granatu", ""],
+   [15, "g", "fresh mint leaves", "roughly torn", "świeże liście mięty", "porwane na kawałki"],
+   [15, "g", "fresh coriander leaves", "roughly torn", "świeże liście kolendry", "porwane na kawałki"],
+   [null, "", "pita breads", "warm, to serve", "chlebki pita", "ciepłe, do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 40,
+   "en": ["Char the aubergines", "Heat the oven grill to its highest setting. Prick the aubergines all over with a knife, lay them on a foil-lined tray and set it about 10 cm below the element. Grill for 35–40 minutes, turning every 10 minutes, until the skin is black all over and the flesh has collapsed."],
+   "pl": ["Opal bakłażany", "Rozgrzej grill w piekarniku na najwyższą moc. Nakłuj bakłażany nożem z każdej strony, ułóż na blasze wyłożonej folią aluminiową i wstaw około 10 cm pod grzałkę. Grilluj 35–40 minut, obracając co 10 minut, aż skórka będzie cała czarna, a bakłażany miękkie i zapadnięte."]},
+  {"timer": 10,
+   "en": ["Let them steam", "Put the aubergines in a bowl, cover with a plate and leave for 10 minutes. The steam loosens the burnt skin."],
+   "pl": ["Odstaw pod przykryciem", "Przełóż bakłażany do miski, przykryj talerzem i zostaw na 10 minut. Dzięki parze spalona skórka łatwo odejdzie."]},
+  {"timer": null,
+   "en": ["Peel and drain", "Peel off the burnt skin, keeping the stalks on if you can. Do not rinse the flesh, or you will wash away the smoke. Leave it in a colander for a few minutes to drain, then season with the flaky salt."],
+   "pl": ["Obierz i odsącz", "Zdejmij spaloną skórkę, najlepiej nie odrywając ogonków. Nie płucz miąższu, bo zmyjesz dymny smak. Zostaw bakłażany na kilka minut w durszlaku, żeby odciekły, potem posyp płatkami soli."]},
+  {"timer": null,
+   "en": ["Make the tahini sauce", "Whisk the tahini with the lemon zest and juice, garlic, cumin and a pinch of salt. It will go stiff. Add the ice-cold water a little at a time, whisking, until the sauce is pale and as thick as pouring cream. You may not need all of it."],
+   "pl": ["Zrób sos tahini", "Wymieszaj trzepaczką tahini ze skórką i sokiem z cytryny, czosnkiem, kuminem i szczyptą soli. Pasta najpierw mocno zgęstnieje. Dolewaj po trochu lodowatą wodę i ubijaj, aż sos zrobi się jasny i gęsty jak śmietanka. Możliwe, że nie zużyjesz całej wody."]},
+  {"timer": 1,
+   "en": ["Make the chilli oil", "Warm the olive oil with the Aleppo chilli in a small pan over a low heat for 1 minute, until it turns red and smells good. It must not smoke. Take off the heat and add the sliced fresh chilli."],
+   "pl": ["Zrób oliwę z chili", "W rondelku podgrzewaj oliwę z płatkami chili Aleppo na małym ogniu 1 minutę, aż się zabarwi i zacznie pachnieć. Nie może dymić. Zdejmij z ognia i dodaj pokrojoną świeżą papryczkę."]},
+  {"timer": null,
+   "en": ["Assemble and serve", "Spread most of the tahini sauce over a large platter. Lay the aubergines on top, open them up a little and spoon over the rest of the sauce. Scatter with pomegranate seeds, mint and coriander, drizzle with the chilli oil and serve with warm pita bread."],
+   "pl": ["Ułóż na półmisku i podaj", "Rozsmaruj większość sosu tahini na dużym półmisku. Połóż na nim bakłażany, lekko je rozchyl i polej resztą sosu. Posyp pestkami granatu, miętą i kolendrą, skrop oliwą z chili. Podaj z ciepłą pitą."]}
+ ]
+}

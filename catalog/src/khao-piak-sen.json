@@ -1,0 +1,81 @@
+{
+ "slug": "khao-piak-sen",
+ "category": "Soup",
+ "country": "Laos",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 80, "rest": 15},
+ "serves": 4,
+ "kcal_est": 780,
+ "en": {
+  "title": "Khao Piak Sen",
+  "subtitle": "Chicken soup with chewy homemade rice and tapioca noodles, lemongrass and fried garlic",
+  "cuisine": "Lao",
+  "tags": ["noodles", "chicken", "comfort food", "family dinner"],
+  "intro": "The name means roughly 'wet rice strands', and the soup is what Lao families cook for breakfast, for a cold or for a crowd of cousins. The noodles go into the broth raw, still dusted with starch, so the soup thickens by itself while they turn springy and slightly see-through. Fried garlic, lime and chilli are added at the table.",
+  "chef_tip": "The water for the dough must be boiling, otherwise the rice flour will not bind and the noodles will crumble. If you have no time for the dough, buy fresh udon: the shape is close and the chewiness similar.",
+  "make_ahead": "The broth and the shredded chicken keep for 3 days in the fridge. Freeze the raw noodles, well dusted, in one layer and drop them into the boiling broth straight from the freezer.",
+  "pairing": "Iced lemongrass tea or a light lager.",
+  "inspired_by": "Lao morning noodle stalls and home kitchens"
+ },
+ "pl": {
+  "title": "Khao piak sen",
+  "subtitle": "Rosół z trawą cytrynową, kurczakiem i domowymi kluskami z mąki ryżowej i tapioki",
+  "cuisine": "laotańska",
+  "tags": ["kluski i nudle", "kurczak", "comfort food", "rodzinny obiad"],
+  "intro": "Laotańczycy jedzą tę zupę na śniadanie, przy przeziębieniu i wtedy, gdy zjedzie się pół rodziny. Surowe kluski, jeszcze oprószone skrobią, wrzuca się prosto do rosołu, dzięki czemu wywar sam gęstnieje, a kluski robią się sprężyste i lekko przezroczyste. Smażony czosnek, limonkę i chili każdy dodaje sobie przy stole.",
+  "chef_tip": "Woda do ciasta musi być wrząca, bo inaczej ciasto z mąki ryżowej się nie sklei i kluski będą się kruszyć. Nie masz czasu na zagniatanie? Weź świeży makaron udon – jest podobnie gruby i sprężysty.",
+  "make_ahead": "Rosół i obrane mięso postoją w lodówce 3 dni. Surowe kluski obsyp skrobią, zamroź w jednej warstwie i wrzucaj do wrzącego rosołu bez rozmrażania.",
+  "pairing": "Mrożona herbata z trawy cytrynowej albo lekki lager.",
+  "inspired_by": "laotańskie poranne stragany i kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Rosół", "items": [
+   [1000, "g", "chicken legs", "skin on", "ćwiartki z kurczaka", "ze skórą"],
+   [2200, "ml", "water", "cold", "woda", "zimna"],
+   [3, "", "lemongrass stalks", "bruised and cut into 3", "łodygi trawy cytrynowej", "zgniecione i pokrojone na 3 części"],
+   [30, "g", "galangal", "sliced; or fresh ginger, 20 g", "galangal", "w plasterkach; albo świeży imbir, 20 g"],
+   [5, "", "makrut lime leaves", "torn; or 3 strips of lime zest", "liści limonki kaffir", "porwanych; albo 3 paski skórki z limonki"],
+   [2, "", "shallots", "halved", "szalotki", "przekrojone na pół"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "tbsp", "fish sauce", "", "sos rybny", ""]
+  ]},
+  {"en": "For the noodles", "pl": "Kluski", "items": [
+   [200, "g", "rice flour", "ordinary, not glutinous", "mąka ryżowa", "zwykła, nie z ryżu kleistego"],
+   [220, "g", "tapioca starch", "20 g of it for dusting", "skrobia z tapioki", "w tym 20 g do podsypywania"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [310, "ml", "boiling water", "", "wrzątek", ""]
+  ]},
+  {"en": "Fried garlic and toppings", "pl": "Smażony czosnek i dodatki", "items": [
+   [8, "", "garlic cloves", "finely chopped", "ząbków czosnku", "drobno posiekanych"],
+   [4, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [4, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone"],
+   [15, "g", "fresh coriander", "roughly chopped", "świeża kolendra", "grubo posiekana"],
+   [1, "", "lime", "cut into wedges", "limonka", "pokrojona w cząstki"],
+   [1, "tsp", "chilli flakes", "", "płatki chili", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 50,
+   "en": ["Simmer the broth", "Put the chicken in a large pot with the 2200 ml water and bring slowly to the boil, skimming off the foam. Add the lemongrass, galangal, lime leaves, shallots and the 1.5 teaspoons of salt. Simmer gently, half covered, for 50 minutes, until the meat comes off the bone easily (at least 74°C)."],
+   "pl": ["Ugotuj rosół", "Włóż kurczaka do dużego garnka, zalej 2200 ml wody i powoli zagotuj, zbierając szumowiny. Dodaj trawę cytrynową, galangal, liście limonki, szalotki i 1,5 łyżeczki soli. Gotuj 50 minut pod uchyloną pokrywką, tak żeby tylko pyrkało, aż mięso będzie łatwo odchodzić od kości (co najmniej 74°C)."]},
+  {"timer": 15,
+   "en": ["Make the dough", "Mix the rice flour with 200 g of the tapioca starch and the 0.5 teaspoon of salt. Pour in the boiling water in two goes, stirring with a wooden spoon. When you can touch it, knead for 5 minutes to a smooth, soft dough like modelling clay. Wrap and rest for 15 minutes."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę ryżową z 200 g skrobi z tapioki i 0,5 łyżeczki soli. Wlej wrzątek na dwa razy, mieszając drewnianą łyżką. Gdy da się dotknąć ciasta, wyrabiaj je 5 minut, aż będzie gładkie i miękkie jak plastelina. Zawiń w folię i odstaw na 15 minut."]},
+  {"timer": 5,
+   "en": ["Fry the garlic", "Put the garlic and the oil in a small cold pan and warm over medium-low heat for about 5 minutes, stirring. Take it off when the garlic is pale gold, as it darkens further in the hot oil. Keep both garlic and oil."],
+   "pl": ["Usmaż czosnek", "Czosnek zalej olejem na małej zimnej patelni i podgrzewaj około 5 minut na umiarkowanym ogniu, cały czas mieszając. Zdejmij, gdy będzie jasnozłoty, bo w gorącym oleju jeszcze ściemnieje. Zachowaj i czosnek, i olej."]},
+  {"timer": null,
+   "en": ["Cut the noodles", "Divide the dough into 4 pieces and keep three covered. Roll each one out on some of the remaining 20 g of starch to a sheet 3 mm thick, dust it, fold it loosely and cut into strips 4–5 mm wide. Shake them apart with starchy fingers."],
+   "pl": ["Pokrój kluski", "Podziel ciasto na 4 części, trzy trzymaj pod przykryciem. Każdą rozwałkuj na grubość 3 mm, podsypując pozostałymi 20 g skrobi, oprósz po wierzchu, luźno złóż i pokrój w paski szerokości 4–5 mm. Rozdziel je palcami obtoczonymi w skrobi."]},
+  {"timer": null,
+   "en": ["Shred the chicken", "Lift the chicken out of the broth, let it cool a little, then pull the meat into shreds and throw away the skin and bones. Strain the broth back into the pot, season with the fish sauce and bring it to a rolling boil."],
+   "pl": ["Obierz mięso", "Wyjmij kurczaka, przestudź i porwij mięso na paski; skórę i kości wyrzuć. Przecedź rosół z powrotem do garnka, dopraw sosem rybnym i doprowadź do mocnego wrzenia."]},
+  {"timer": 6,
+   "en": ["Cook the noodles in the broth", "Drop in the noodles a handful at a time, stirring so they do not stick. Cook for 5–6 minutes, until they float, look translucent at the edges and are chewy right through. The starch will turn the broth cloudy and lightly thick; add a splash of water if it gets too thick."],
+   "pl": ["Ugotuj kluski w rosole", "Wrzucaj kluski garściami i mieszaj, żeby się nie posklejały. Gotuj 5–6 minut, aż wypłyną, zrobią się na brzegach przezroczyste i będą sprężyste, bez mącznego środka. Rosół zmętnieje i lekko zgęstnieje od skrobi. Gdyby zrobił się za gęsty, dolej trochę wody."]},
+  {"timer": null,
+   "en": ["Serve", "Return the chicken to the pot for a minute, then ladle into four bowls. Spoon over the fried garlic with its oil, scatter with the spring onions and coriander, and put the lime wedges and chilli flakes on the table."],
+   "pl": ["Podaj", "Włóż mięso na minutę do garnka, a potem rozlej zupę do czterech misek. Polej czosnkiem razem z olejem, posyp dymką i kolendrą. Cząstki limonki i płatki chili postaw na stole."]}
+ ]
+}

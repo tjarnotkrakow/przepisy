@@ -1,0 +1,72 @@
+{
+ "slug": "spanakopita",
+ "category": "Starter",
+ "country": "Greece",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 60, "rest": 15},
+ "serves": 8,
+ "kcal_est": 380,
+ "en": {
+  "title": "Spanakopita",
+  "subtitle": "Greek filo pie with spinach, feta, spring onions and dill",
+  "cuisine": "Greek",
+  "tags": ["pie", "cheese", "vegetables", "picnic"],
+  "intro": "Greek bakeries sell it from early morning, cut into big squares and wrapped in paper: spinach, feta and a great deal of dill between thin sheets of filo. At home it is easiest to bake one large tray and cut it up. It tastes as good cold as warm, which is why it travels to picnics and offices.",
+  "chef_tip": "Squeeze the spinach as hard as you can, in handfuls or in a tea towel. Any water left in it ends up in the base, and the pastry will not crisp.",
+  "make_ahead": "The unbaked pie can wait overnight in the fridge, well covered; bake it straight from the fridge for 5–10 minutes longer. Reheat leftovers in the oven, not the microwave, which makes filo soft.",
+  "pairing": "A dry white such as Moschofilero; in the morning, strong Greek coffee.",
+  "inspired_by": "Greek bakeries"
+ },
+ "pl": {
+  "title": "Spanakopita",
+  "subtitle": "Grecki placek z ciasta filo ze szpinakiem, fetą, dymką i koperkiem",
+  "cuisine": "grecka",
+  "tags": ["tarta i pieróg", "ser", "warzywa", "na piknik"],
+  "intro": "W greckich piekarniach sprzedaje się ją od rana, pokrojoną w duże kwadraty i zawiniętą w papier: szpinak, feta i mnóstwo koperku między cienkimi arkuszami filo. W domu najwygodniej upiec całą blachę i pokroić. Na zimno smakuje równie dobrze jak na ciepło, więc nadaje się i na piknik, i do pracy.",
+  "chef_tip": "Wyciśnij szpinak najmocniej, jak potrafisz, partiami w dłoniach albo w ściereczce. Woda, która w nim zostanie, spłynie na spód i ciasto nie będzie chrupiące.",
+  "make_ahead": "Surowy placek może przeczekać noc w lodówce, dobrze przykryty; piecz go wtedy prosto z lodówki, o 5–10 minut dłużej. Odgrzewaj w piekarniku, bo w mikrofalówce filo mięknie.",
+  "pairing": "Wytrawne białe wino, np. moschofilero, a rano mocna kawa po grecku.",
+  "inspired_by": "greckie piekarnie"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [800, "g", "fresh spinach", "or 600 g frozen leaf spinach, thawed", "świeży szpinak", "albo 600 g mrożonego w liściach, rozmrożonego"],
+   [3, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [1, "", "large onion", "finely diced", "duża cebula", "drobno posiekana"],
+   [4, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone, ze szczypiorem"],
+   [250, "g", "feta", "crumbled", "feta", "pokruszona"],
+   [2, "", "eggs", "lightly beaten", "jajka", "roztrzepane"],
+   [50, "g", "fresh dill", "chopped", "koperek", "posiekany"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "For the pastry", "pl": "Ciasto", "items": [
+   [300, "g", "filo pastry sheets", "about 12 sheets", "ciasto filo", "ok. 12 arkuszy"],
+   [100, "ml", "olive oil", "for brushing", "oliwa z oliwek", "do smarowania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Wilt the spinach", "Wilt the fresh spinach in batches in a large dry pot over a medium-high heat, about 5 minutes in all. Tip into a colander, rinse with cold water, squeeze very dry and chop. Frozen spinach only needs squeezing and chopping."],
+   "pl": ["Przygotuj szpinak", "Wrzucaj świeży szpinak partiami do dużego, suchego, gorącego garnka i mieszaj, aż zwiędnie, w sumie około 5 minut. Przełóż na durszlak, przelej zimną wodą, bardzo mocno wyciśnij i posiekaj. Mrożony wystarczy wycisnąć i posiekać."]},
+  {"timer": 8,
+   "en": ["Cook the onion", "Heat 3 tbsp of extra virgin olive oil in a frying pan and cook the onion over a medium heat for 6–8 minutes, until translucent. Add the spring onions for the last minute, then leave to cool a little."],
+   "pl": ["Zeszklij cebulę", "Rozgrzej na patelni 3 łyżki oliwy extra virgin i smaż cebulę na średnim ogniu 6–8 minut, aż się zeszkli. Na ostatnią minutę dodaj dymkę. Odstaw, żeby trochę przestygła."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Mix the spinach with the onions, feta, dill and eggs. Add plenty of pepper, but taste before adding salt, because feta is salty."],
+   "pl": ["Wymieszaj farsz", "Wymieszaj szpinak z cebulą, fetą, koperkiem i jajkami. Pieprzu daj sporo, a zanim dodasz sól, spróbuj, bo feta jest słona."]},
+  {"timer": null,
+   "en": ["Lay the base", "Heat the oven to 170°C fan and brush a 30 × 25 cm tin with olive oil. Lay in 6 sheets of filo one at a time, brushing each with oil and letting the edges hang over the sides. Keep the rest under a damp cloth."],
+   "pl": ["Ułóż spód", "Nagrzej piekarnik do 170°C z termoobiegiem i posmaruj oliwą blachę 30 × 25 cm. Układaj w niej po jednym 6 arkuszy filo, każdy smarując oliwą; brzegi niech zwisają na zewnątrz. Pozostałe arkusze trzymaj pod wilgotną ściereczką."]},
+  {"timer": null,
+   "en": ["Fill and cover", "Spread the filling evenly over the pastry and fold the overhanging edges in over it. Cover with the remaining 6 sheets, again brushing each with oil, and tuck the edges down the sides of the tin."],
+   "pl": ["Nałóż farsz i przykryj", "Rozłóż farsz równo na cieście i zawiń na niego zwisające brzegi. Przykryj pozostałymi 6 arkuszami, znowu każdy smarując oliwą, a brzegi wsuń w dół przy ściankach blachy."]},
+  {"timer": 45,
+   "en": ["Score and bake", "Score the top sheets with a sharp knife into 8 pieces, so the pastry does not shatter when you cut it later. Sprinkle with a few drops of water. Bake for 40–45 minutes, until deep golden and crisp."],
+   "pl": ["Natnij i upiecz", "Natnij wierzchnie arkusze ostrym nożem na 8 porcji, wtedy ciasto nie pokruszy się przy krojeniu. Skrop kilkoma kroplami wody. Piecz 40–45 minut, aż placek mocno się zezłoci i będzie chrupiący."]},
+  {"timer": 15,
+   "en": ["Rest and cut", "Leave in the tin for 15 minutes, until the filling firms up, then cut along the scored lines down to the base. Serve warm or cold."],
+   "pl": ["Odstaw i pokrój", "Zostaw w blasze na 15 minut, żeby farsz stężał, a potem pokrój do samego spodu, wzdłuż nacięć. Podawaj na ciepło albo na zimno."]}
+ ]
+}

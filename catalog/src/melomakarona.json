@@ -1,0 +1,76 @@
+{
+ "slug": "melomakarona",
+ "category": "Dessert",
+ "country": "Greece",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 35, "rest": 120},
+ "serves": 15,
+ "kcal_est": 440,
+ "en": {
+  "title": "Melomakarona",
+  "subtitle": "Olive oil and orange Christmas biscuits soaked in honey syrup, with walnuts",
+  "cuisine": "Greek",
+  "tags": ["biscuits", "christmas", "honey", "nuts"],
+  "intro": "In December Greek kitchens smell of orange, clove and hot honey. These oval biscuits contain olive oil instead of butter and come out of the oven dry and crumbly, then go straight into cold syrup. After a night in the tin they are moist all the way through but still hold their shape.",
+  "chef_tip": "Stop mixing the moment the flour disappears. Kneading makes the dough elastic, the oil leaks out and the biscuits turn hard and refuse to drink the syrup.",
+  "make_ahead": "Make them at least a day before you need them. They keep for 3 weeks in a closed tin at room temperature; do not refrigerate them or the honey will crystallise.",
+  "pairing": "Greek coffee, or a small glass of brandy after dinner.",
+  "inspired_by": "Christmas baking in Greek homes"
+ },
+ "pl": {
+  "title": "Melomakarona",
+  "subtitle": "Świąteczne ciastka na oliwie i soku z pomarańczy, z syropem miodowym i orzechami",
+  "cuisine": "grecka",
+  "tags": ["ciasteczka", "Boże Narodzenie", "miód", "orzechy"],
+  "intro": "W grudniu greckie kuchnie pachną pomarańczą, goździkami i gorącym miodem, prawie jak nasze przy pieczeniu pierników. Zamiast masła do ciasta idzie oliwa. Owalne ciastka wychodzą z pieca suche i kruche, od razu trafiają do zimnego syropu, a po nocy w puszce są wilgotne na wylot i wciąż trzymają kształt.",
+  "chef_tip": "Przestań mieszać, gdy tylko zniknie sucha mąka. Od wyrabiania ciasto robi się sprężyste, puszcza oliwę, a upieczone ciastka są twarde i nie wciągają syropu.",
+  "make_ahead": "Upiecz je co najmniej dzień wcześniej. W zamkniętej puszce, w temperaturze pokojowej, wytrzymają 3 tygodnie. Nie wkładaj ich do lodówki, bo miód się skrystalizuje.",
+  "pairing": "Kawa po grecku, a po kolacji mały kieliszek brandy.",
+  "inspired_by": "bożonarodzeniowe wypieki w greckich domach"
+ },
+ "ingredients": [
+  {"en": "For the syrup", "pl": "Syrop", "items": [
+   [250, "g", "granulated sugar", "", "cukier", ""],
+   [200, "ml", "water", "", "woda", ""],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [200, "g", "honey", "thyme or wildflower", "miód", "tymiankowy albo wielokwiatowy"]
+  ]},
+  {"en": "For the biscuits", "pl": "Ciastka", "items": [
+   [500, "g", "plain flour", "all-purpose", "mąka pszenna", "typ 450–550"],
+   [100, "g", "semolina", "fine", "kasza manna", "drobna"],
+   [1, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [2, "tsp", "ground cinnamon", "", "cynamon mielony", ""],
+   [0.5, "tsp", "ground cloves", "", "goździki mielone", ""],
+   [230, "ml", "olive oil", "mild", "oliwa z oliwek", "łagodna"],
+   [80, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [120, "ml", "orange juice", "freshly squeezed", "sok pomarańczowy", "świeżo wyciśnięty"],
+   [1, "tsp", "bicarbonate of soda", "", "soda oczyszczona", ""],
+   [50, "ml", "brandy", "Greek Metaxa, for example", "brandy", "np. grecka metaxa"],
+   [1, "tbsp", "orange zest", "finely grated", "skórka otarta z pomarańczy", "drobno starta"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [100, "g", "walnuts", "finely chopped", "orzechy włoskie", "drobno posiekane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 90,
+   "en": ["Boil the syrup first", "Put the granulated sugar, water and cinnamon stick in a pan, bring to the boil and simmer for 5 minutes without stirring. Take off the heat, stir in the honey and leave for about 90 minutes to cool completely. Cold syrup is what makes the hot biscuits absorb it without falling apart."],
+   "pl": ["Zacznij od syropu", "Zagotuj zwykły cukier z wodą i laską cynamonu, a potem gotuj 5 minut na małym ogniu, nie mieszając. Zdejmij z ognia, wmieszaj miód i zostaw na około 90 minut, aż całkiem wystygnie. Syrop musi być zimny: wtedy gorące ciastka go wciągną i się nie rozpadną."]},
+  {"timer": null,
+   "en": ["Mix dry and wet", "Combine the flour, semolina, baking powder, ground cinnamon and cloves. In a large bowl whisk the olive oil with the caster sugar for 2 minutes. Stir the bicarbonate of soda into the orange juice, let it foam, and add it to the oil with the brandy and orange zest."],
+   "pl": ["Przygotuj składniki", "Wymieszaj mąkę, kaszę mannę, proszek do pieczenia, mielony cynamon i goździki. W dużej misce ubijaj trzepaczką oliwę z drobnym cukrem przez 2 minuty. Sodę wsyp do soku pomarańczowego i gdy się spieni, wlej go do oliwy razem z brandy i skórką."]},
+  {"timer": null,
+   "en": ["Bring the dough together", "Tip in the dry ingredients and fold gently with your hands, just until no flour is visible. The dough should be soft, oily and a little crumbly. Heat the oven to 170°C fan."],
+   "pl": ["Połącz ciasto", "Wsyp suche składniki do mokrych i zagarniaj dłońmi od spodu, tylko do chwili, gdy nie widać mąki. Ciasto ma być miękkie, tłuste i trochę się kruszyć. Rozgrzej piekarnik do 170°C z termoobiegiem."]},
+  {"timer": null,
+   "en": ["Shape the ovals", "Pinch off 30 pieces of about 35 g and mould each into an oval 6 cm long. Press the top lightly against the fine side of a grater or prick it with a fork; the pattern holds the syrup and nuts. Arrange on two trays lined with baking paper."],
+   "pl": ["Uformuj ciastka", "Odrywaj po około 35 g ciasta i formuj owale długości 6 cm. Wyjdzie 30 sztuk. Wierzch lekko dociśnij do drobnych oczek tarki albo ponakłuwaj widelcem, bo na nierównym wierzchu lepiej trzymają się syrop i orzechy. Ułóż na dwóch blachach z papierem do pieczenia."]},
+  {"timer": 25,
+   "en": ["Bake until brown", "Bake for about 25 minutes, swapping the trays halfway, until evenly brown on top and underneath. They should be fully dry inside, so give them 3 minutes more rather than less."],
+   "pl": ["Upiecz na brązowo", "Piecz około 25 minut, w połowie zamieniając blachy miejscami, aż ciastka równo zbrązowieją, także od spodu. W środku mają być całkiem suche, więc w razie wątpliwości dodaj im jeszcze 3 minuty."]},
+  {"timer": 30,
+   "en": ["Soak and scatter", "Drop the hot biscuits into the cold syrup, 6 at a time, for about 1 minute, turning them once. Lift out with a slotted spoon onto a rack, scatter with walnuts and leave for 30 minutes to drain. Serve 2 per person."],
+   "pl": ["Nasącz i posyp", "Wkładaj gorące ciastka do zimnego syropu, po 6 naraz, na około 1 minutę, i raz je obróć. Wyławiaj łyżką cedzakową na kratkę, posypuj orzechami i zostaw na 30 minut, żeby obciekły. Na osobę licz po 2 sztuki."]}
+ ]
+}

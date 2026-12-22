@@ -1,0 +1,67 @@
+{
+ "slug": "suspiro-limena",
+ "category": "Dessert",
+ "country": "Peru",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 30, "cook": 55, "rest": 180},
+ "serves": 6,
+ "kcal_est": 450,
+ "en": {
+  "title": "Suspiro a la Limeña",
+  "subtitle": "Thick milk caramel custard topped with port meringue and cinnamon",
+  "cuisine": "Peruvian",
+  "tags": ["custard", "festive", "for guests", "make ahead"],
+  "intro": "The name means “the sigh of a woman from Lima”, and the story goes that the poet José Gálvez gave it to a dessert his wife used to make. The base is manjar blanco, milk cooked down slowly to a pale caramel cream and enriched with egg yolks. Because it is very sweet, the meringue is made with port and the portions are small.",
+  "chef_tip": "No sugar thermometer? Drop a little of the port syrup into cold water: at 118°C you can roll it into a soft ball between your fingers. If it dissolves, boil it a little longer.",
+  "make_ahead": "The custard keeps for 2 days in the fridge, covered. Make the meringue on the day; topped glasses hold for about 6 hours in the fridge.",
+  "pairing": "Unsweetened espresso or black tea, or a small glass of the port you used for the meringue.",
+  "inspired_by": "Traditional desserts of Lima"
+ },
+ "pl": {
+  "title": "Suspiro a la limeña",
+  "subtitle": "Gęsty krem z karmelizowanego mleka z bezą na porto i cynamonem",
+  "cuisine": "peruwiańska",
+  "tags": ["krem", "na święta", "dla gości", "do zrobienia wcześniej"],
+  "intro": "Nazwa znaczy „westchnienie mieszkanki Limy”. Podobno wymyślił ją poeta José Gálvez dla deseru, który robiła jego żona. Na dnie jest manjar blanco: mleko długo gotowane na jasny, karmelowy krem i wzbogacone żółtkami. Deser jest bardzo słodki, dlatego do bezy dodaje się porto, a porcje są nieduże.",
+  "chef_tip": "Nie masz termometru cukierniczego? Wpuść odrobinę syropu z porto do zimnej wody. Przy 118°C da się z niego ulepić w palcach miękką kulkę. Jeśli się rozpuszcza, gotuj syrop jeszcze chwilę.",
+  "make_ahead": "Krem postoi pod przykryciem w lodówce 2 dni. Bezę ubij w dniu podania; gotowe desery wytrzymają w lodówce około 6 godzin.",
+  "pairing": "Espresso albo czarna herbata bez cukru, ewentualnie kieliszek tego samego porto, które trafiło do bezy.",
+  "inspired_by": "tradycyjne desery z Limy"
+ },
+ "ingredients": [
+  {"en": "For the manjar blanco custard", "pl": "Krem manjar blanco", "items": [
+   [400, "g", "sweetened condensed milk", "weigh it, as tins vary in size", "mleko skondensowane słodzone", "odważ, bo puszki bywają większe"],
+   [400, "ml", "evaporated milk", "unsweetened", "mleko skondensowane niesłodzone", "7,5% tłuszczu"],
+   [4, "", "egg yolks", "", "żółtka", ""],
+   [1, "tsp", "pure vanilla extract", "", "naturalny ekstrakt waniliowy", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the port meringue", "pl": "Beza z porto", "items": [
+   [120, "g", "caster sugar", "", "drobny cukier do wypieków", ""],
+   [4, "tbsp", "ruby port", "", "porto ruby", ""],
+   [2, "", "egg whites", "at room temperature", "białka", "w temperaturze pokojowej"],
+   [null, "", "ground cinnamon", "for dusting", "mielony cynamon", "do oprószenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 40,
+   "en": ["Cook down the milk", "Pour both milks into a wide, heavy pan and add the salt. Bring to a gentle simmer over a medium-low heat and cook for 35–40 minutes, stirring often at first and constantly towards the end, until thick and pale caramel in colour. When you draw a spoon across the base, you should see the bottom of the pan for a second or two."],
+   "pl": ["Zagęść mleko", "Oba mleka wlej do szerokiego garnka z grubym dnem i dodaj sól. Doprowadź do lekkiego wrzenia i gotuj na dość małym ogniu 35–40 minut. Na początku mieszaj często, pod koniec bez przerwy, aż masa zgęstnieje i nabierze jasnokarmelowego koloru. Po przeciągnięciu łyżką dno garnka ma być widoczne przez sekundę lub dwie."]},
+  {"timer": 3,
+   "en": ["Add the yolks", "Take the pan off the heat. Beat the yolks in a bowl, whisk in 3 tbsp of the hot milk, one at a time, then stir the mixture back into the pan. Cook over a low heat for 2–3 minutes, stirring all the time and without letting it boil, until the custard is thick and glossy. Stir in the vanilla."],
+   "pl": ["Dodaj żółtka", "Zdejmij garnek z ognia. Roztrzep żółtka w misce i zahartuj je: wmieszaj trzepaczką, jedna po drugiej, 3 łyżki gorącego mleka. Wlej żółtka do garnka i podgrzewaj na małym ogniu 2–3 minuty, cały czas mieszając i nie dopuszczając do wrzenia, aż krem będzie gęsty i lśniący. Wmieszaj wanilię."]},
+  {"timer": 180,
+   "en": ["Chill the custard", "Divide the custard between 6 small glasses, about 100 g in each. Lay cling film directly on the surface so that no skin forms, cool, then chill for at least 3 hours."],
+   "pl": ["Schłodź krem", "Rozłóż krem do 6 małych szklaneczek, po około 100 g. Połóż folię spożywczą bezpośrednio na kremie, żeby nie zrobił się kożuch, ostudź i wstaw do lodówki na co najmniej 3 godziny."]},
+  {"timer": 5,
+   "en": ["Boil the port syrup", "Put the sugar and port in a small saucepan and stir until the sugar is wet. Bring to the boil and cook without stirring for about 5 minutes, until the syrup reaches 118°C."],
+   "pl": ["Ugotuj syrop z porto", "Do małego rondelka wsyp cukier, wlej porto i zamieszaj, żeby cukier namókł. Zagotuj i gotuj już bez mieszania około 5 minut, aż syrop osiągnie 118°C."]},
+  {"timer": 7,
+   "en": ["Make the meringue", "When the syrup is almost ready, whisk the egg whites to soft peaks. With the mixer running, pour in the hot syrup in a thin stream down the side of the bowl. Whisk for 5–7 minutes more, until the meringue is stiff, glossy and barely warm."],
+   "pl": ["Ubij bezę", "Gdy syrop jest prawie gotowy, ubij białka na miękką pianę. Nie wyłączając miksera, wlewaj gorący syrop cienkim strumieniem po ściance miski. Ubijaj jeszcze 5–7 minut, aż beza będzie sztywna, lśniąca i ledwo ciepła."]},
+  {"timer": null,
+   "en": ["Top and serve", "Pipe or spoon the meringue in a swirl on top of the cold custard and dust with cinnamon. Serve straight away or keep in the fridge until needed. The meringue is not baked: the hot syrup has already cooked it."],
+   "pl": ["Udekoruj i podaj", "Wyciśnij bezę z rękawa cukierniczego na zimny krem albo nałóż ją łyżką i oprósz cynamonem. Podaj od razu lub wstaw do lodówki. Tej bezy się nie piecze, bo białka zaparzył już gorący syrop."]}
+ ]
+}

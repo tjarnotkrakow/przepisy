@@ -1,0 +1,71 @@
+{
+ "slug": "chakalaka",
+ "category": "Starter",
+ "country": "South Africa",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 30, "rest": 0},
+ "serves": 6,
+ "kcal_est": 290,
+ "en": {
+  "title": "Chakalaka",
+  "subtitle": "Spicy carrot, pepper and baked bean relish with curry powder, served with bread",
+  "cuisine": "South African",
+  "tags": ["vegetables", "spicy", "vegan", "quick"],
+  "intro": "At a South African braai there is meat on the fire, a pot of stiff maize pap and a bowl of chakalaka between them. It is a loose, spicy mix of grated carrots, peppers and tomatoes with a tin of baked beans stirred in, and it takes half an hour. Warm, it is close to a stew; cold the next day, it works like a pickle.",
+  "chef_tip": "Grate the carrots on the coarse side of the grater and stop cooking while they still have some bite. If your baked beans are very sweet, add a splash of vinegar at the end.",
+  "make_ahead": "It keeps for 5 days in a jar in the fridge and is best from the second day. Serve it cold or warm it up with a spoonful of water.",
+  "pairing": "A cold lager, or ginger beer if you want it without alcohol.",
+  "inspired_by": "braais and township kitchens around Johannesburg"
+ },
+ "pl": {
+  "title": "Chakalaka",
+  "subtitle": "Ostre warzywa z curry, duszone z pomidorami i fasolą z puszki, podawane z chlebem",
+  "cuisine": "południowoafrykańska",
+  "tags": ["warzywa", "ostre", "wegańskie", "szybkie"],
+  "intro": "Na południowoafrykańskim braai, czyli grillu ze znajomymi, chakalaka stoi zawsze obok mięsa. To tarta marchewka, papryka i pomidory podsmażone z curry i imbirem, a na koniec wymieszane z puszką fasoli w sosie pomidorowym. Na ciepło przypomina gęste leczo, na zimno sprawdza się jak pikle do kiełbasy albo kanapki.",
+  "chef_tip": "Marchewkę zetrzyj na grubych oczkach i nie rozgotuj, powinna lekko chrupać. Jeśli fasola z puszki jest bardzo słodka, dodaj na koniec odrobinę octu.",
+  "make_ahead": "W słoiku w lodówce wytrzyma 5 dni, a najlepsza jest od drugiego dnia. Podawaj na zimno albo podgrzej z łyżką wody.",
+  "pairing": "Zimny lager, a bez alkoholu – piwo imbirowe.",
+  "inspired_by": "grille i domowa kuchnia w townshipach Johannesburga"
+ },
+ "ingredients": [
+  {"en": "For the chakalaka", "pl": "Chakalaka", "items": [
+   [3, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "", "onion", "large, chopped", "cebula", "duża, posiekana"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [15, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [2, "", "green chillies", "finely chopped", "zielone papryczki chili", "drobno posiekane"],
+   [1, "tbsp", "curry powder", "medium or hot", "curry w proszku", "średnie lub ostre"],
+   [1, "", "green pepper", "diced", "zielona papryka", "pokrojona w kostkę"],
+   [1, "", "red pepper", "diced", "czerwona papryka", "pokrojona w kostkę"],
+   [3, "", "carrots", "about 300 g in total, coarsely grated", "marchewki", "razem około 300 g, starte na grubych oczkach"],
+   [400, "g", "tinned chopped tomatoes", "", "pomidory krojone z puszki", ""],
+   [400, "g", "baked beans in tomato sauce", "1 tin", "fasola w sosie pomidorowym z puszki", "1 puszka, bez mięsa"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "white bread", "sliced", "chleb pszenny", "pokrojony w kromki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 6,
+   "en": ["Soften the onion", "Heat the oil in a wide pan or shallow pot over medium heat. Add the onion and fry for 6 minutes, until soft and starting to turn golden at the edges."],
+   "pl": ["Zeszklij cebulę", "Rozgrzej olej na szerokiej, głębokiej patelni na średnim ogniu. Wrzuć cebulę i smaż 6 minut, aż zmięknie i zacznie się złocić na brzegach."]},
+  {"timer": 2,
+   "en": ["Add the spices", "Stir in the garlic, ginger, green chillies and curry powder. Keep stirring for 1–2 minutes, until the kitchen smells of curry; add a spoonful of water if the spices stick."],
+   "pl": ["Dodaj przyprawy", "Dorzuć czosnek, imbir, papryczki i curry. Mieszaj przez 1–2 minuty, aż przyprawy mocno zapachną. Gdyby przywierały, dodaj łyżkę wody."]},
+  {"timer": 8,
+   "en": ["Cook the peppers and carrots", "Add the diced peppers and fry for 5 minutes. Stir in the grated carrots and cook for 3 minutes more, until they give off some juice and shrink a little."],
+   "pl": ["Podsmaż paprykę i marchewkę", "Wsyp pokrojoną paprykę i smaż 5 minut. Dodaj startą marchewkę i smaż kolejne 3 minuty, aż puści sok i trochę zmniejszy objętość."]},
+  {"timer": 10,
+   "en": ["Simmer with the tomatoes", "Pour in the tomatoes and add the salt. Simmer uncovered over medium-low heat for 8–10 minutes, stirring now and then, until the sauce is thick and no longer watery."],
+   "pl": ["Duś z pomidorami", "Wlej pomidory i dodaj sól. Duś bez przykrycia na niedużym ogniu 8–10 minut, od czasu do czasu mieszając, aż sos zgęstnieje i przestanie być wodnisty."]},
+  {"timer": 3,
+   "en": ["Stir in the beans", "Add the baked beans with their sauce and heat through for 3 minutes. Stir gently so that the beans stay whole, then taste for salt and chilli."],
+   "pl": ["Wmieszaj fasolę", "Dodaj fasolę razem z sosem i podgrzewaj 3 minuty. Mieszaj delikatnie, żeby ziarna się nie rozpadły. Spróbuj, czy nie trzeba dosolić albo dodać chili."]},
+  {"timer": null,
+   "en": ["Serve warm or cold", "Serve straight away with the bread, or leave to cool and keep in the fridge until the next day. It is just as good beside pap, grilled meat or sausages."],
+   "pl": ["Podaj na ciepło lub na zimno", "Podawaj od razu z chlebem albo wystudź i wstaw do lodówki na następny dzień. Chakalakę je się też z pap, czyli gęstą papką z białej mąki kukurydzianej, a na grillu stawia się ją obok mięsa i kiełbasek."]}
+ ]
+}

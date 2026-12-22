@@ -1,0 +1,72 @@
+{
+ "slug": "asado-de-tira-chimichurri",
+ "category": "Main",
+ "country": "Argentina",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 50, "rest": 60},
+ "serves": 4,
+ "kcal_est": 890,
+ "en": {
+  "title": "Asado de tira with chimichurri",
+  "subtitle": "Cross-cut beef ribs from the grill with garlic, parsley and vinegar sauce",
+  "cuisine": "Argentine",
+  "tags": ["beef", "grill", "sauce", "summer"],
+  "intro": "Tira means “strip”: a long, narrow piece of short rib sawn across the bones, fatty, chewy in a good way and full of beef flavour. Coarse salt is the only seasoning it gets on the grill. The chimichurri is stirred together at least an hour earlier, so that the dried oregano softens and the garlic calms down.",
+  "chef_tip": "Ask the butcher to saw the ribs across the bones into strips 1.5 cm thick. If yours are 4–5 cm thick, as is common in Argentina, grill them slowly over gentle embers, 40 minutes bone side down and 10 minutes on the other side.",
+  "make_ahead": "Chimichurri is best after a night in the fridge and keeps there for 4 days in a jar. Take it out an hour before the meal, because it has little taste when ice-cold.",
+  "pairing": "A Malbec from Mendoza, or sparkling water with lemon.",
+  "inspired_by": "Sunday asado in Argentina"
+ },
+ "pl": {
+  "title": "Asado de tira z chimichurri",
+  "subtitle": "Żeberka wołowe cięte w poprzek kości, z grilla, z sosem z natki, czosnku i octu",
+  "cuisine": "argentyńska",
+  "tags": ["wołowina", "z grilla", "z sosem", "lato"],
+  "intro": "Tira to po hiszpańsku pasek, w tym wypadku długi i wąski kawałek żeber wołowych, przeciętych piłą w poprzek kości. Mięso jest tłuste, sprężyste i ma mocny smak wołowiny. Na ruszcie dostaje tylko grubą sól. Chimichurri miesza się co najmniej godzinę wcześniej, żeby suszone oregano zmiękło, a czosnek przestał być tak ostry.",
+  "chef_tip": "Poproś rzeźnika, żeby pociął szponder z kością piłą w poprzek żeber na paski grubości 1,5 cm. Jeśli masz grubsze, 4–5 cm, jakie często piecze się w Argentynie, grilluj je powoli nad słabym żarem: 40 minut kością do dołu i 10 minut z drugiej strony.",
+  "make_ahead": "Chimichurri jest najlepsze po nocy w lodówce, a w słoiku postoi tam 4 dni. Wyjmij je godzinę przed jedzeniem, bo zimne ma mniej smaku.",
+  "pairing": "Malbec z Mendozy albo woda gazowana z cytryną.",
+  "inspired_by": "niedzielne asado w Argentynie"
+ },
+ "ingredients": [
+  {"en": "For the ribs", "pl": "Żeberka", "items": [
+   [1400, "g", "beef short ribs", "bone in, sawn across the bones into strips 1.5 cm thick", "żeberka wołowe", "z kością, pocięte w poprzek kości na paski grubości 1,5 cm"],
+   [1, "tbsp", "coarse sea salt", "", "gruba sól morska", ""]
+  ]},
+  {"en": "For the chimichurri", "pl": "Chimichurri", "items": [
+   [40, "g", "flat-leaf parsley", "leaves and thin stalks", "natka pietruszki", "liście i cienkie łodyżki"],
+   [4, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "tbsp", "dried oregano", "", "suszone oregano", ""],
+   [1, "tsp", "chilli flakes", "", "płatki chili", ""],
+   [2, "tbsp", "warm water", "", "ciepła woda", ""],
+   [4, "tbsp", "red wine vinegar", "3 for the sauce, 1 for the salad", "ocet z czerwonego wina", "3 łyżki do sosu, 1 do sałatki"],
+   [120, "ml", "sunflower oil", "100 ml for the sauce, the rest for the salad", "olej słonecznikowy", "100 ml do sosu, reszta do sałatki"],
+   [1, "tsp", "fine sea salt", "half for the sauce, half for the salad", "drobna sól morska", "połowa do sosu, połowa do sałatki"]
+  ]},
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [600, "g", "tomatoes", "ripe, cut into wedges", "pomidory", "dojrzałe, pokrojone w ósemki"],
+   [1, "", "white onion", "about 120 g, thinly sliced", "biała cebula", "około 120 g, w cienkich piórkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Stir the chimichurri", "Mix the oregano and chilli flakes with the warm water and 0.5 tsp of fine salt and leave for 5 minutes. Chop the parsley finely by hand. Stir in the parsley, garlic, 3 tbsp of vinegar and 100 ml of the sunflower oil. Leave at room temperature for 1 hour."],
+   "pl": ["Wymieszaj chimichurri", "Oregano i płatki chili zalej ciepłą wodą, dodaj 0,5 łyżeczki drobnej soli i odstaw na 5 minut. Posiekaj natkę drobno nożem, nie w blenderze. Dodaj ją do oregano razem z czosnkiem, 3 łyżkami octu i 100 ml oleju. Zostaw na 1 godzinę w temperaturze pokojowej."]},
+  {"timer": 30,
+   "en": ["Light the fire", "Take the ribs out of the fridge. Light the charcoal and wait about 30 minutes, until it is covered with grey ash and you can hold your hand at grill height for only 3 seconds. For a grill pan, heat it empty over a high heat for the last 5 minutes."],
+   "pl": ["Rozpal grill", "Wyjmij żeberka z lodówki. Rozpal węgiel i poczekaj około 30 minut, aż pokryje się szarym popiołem, a dłoń nad rusztem wytrzyma tylko 3 sekundy. Jeśli używasz patelni grillowej, rozgrzej ją pustą na dużym ogniu przez ostatnie 5 minut."]},
+  {"timer": null,
+   "en": ["Salt the ribs", "Pat the ribs dry and sprinkle both sides with the coarse salt just before they go on the grill. No oil or marinade is needed: there is enough fat in the meat."],
+   "pl": ["Posól mięso", "Osusz żeberka i tuż przed grillowaniem posyp je z obu stron grubą solą. Olej ani marynata nie są potrzebne, tłuszczu w tym mięsie wystarczy."]},
+  {"timer": 16,
+   "en": ["Grill the strips", "Grill in 2 batches, 4 minutes on the first side and 3–4 minutes on the second, until well browned and crisp along the fat. If the dripping fat flares up, move the strips to the edge. The meat should be medium, just pink next to the bone."],
+   "pl": ["Grilluj żeberka", "Grilluj w 2 partiach, 4 minuty z pierwszej strony i 3–4 minuty z drugiej, aż mięso mocno się zrumieni, a tłuszcz będzie chrupiący. Gdy kapiący tłuszcz się zapali, przesuń paski na brzeg rusztu. W środku mają być średnio wysmażone, lekko różowe przy kości."]},
+  {"timer": 5,
+   "en": ["Rest the meat, dress the salad", "Leave the ribs on a board for 5 minutes. Meanwhile, toss the tomatoes and onion with the remaining vinegar, oil and fine salt."],
+   "pl": ["Odstaw mięso, dopraw sałatkę", "Zostaw żeberka na desce na 5 minut. W tym czasie wymieszaj pomidory i cebulę z resztą octu, oleju i drobnej soli."]},
+  {"timer": null,
+   "en": ["Serve with the sauce", "Cut the strips between the bones, spoon over some of the chimichurri and put the rest on the table with the tomato salad."],
+   "pl": ["Podaj z sosem", "Potnij paski między kośćmi i polej częścią chimichurri. Resztę sosu postaw na stole razem z sałatką z pomidorów."]}
+ ]
+}

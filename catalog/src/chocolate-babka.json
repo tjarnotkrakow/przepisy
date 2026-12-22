@@ -1,0 +1,87 @@
+{
+ "slug": "chocolate-babka",
+ "category": "Dessert",
+ "country": "Israel",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 50, "cook": 45, "rest": 180},
+ "serves": 10,
+ "kcal_est": 370,
+ "en": {
+  "title": "Chocolate Babka",
+  "subtitle": "Twisted yeast loaf filled with dark chocolate and brushed with syrup",
+  "cuisine": "Israeli",
+  "tags": ["chocolate", "pastry", "make ahead"],
+  "intro": "Babka came to Israel with Jewish families from Eastern Europe, and bakeries there now sell it in long, shiny, twisted loaves. The dough is rich with butter and egg, the filling is mostly dark chocolate, and the hot syrup poured over at the end keeps the loaf soft for days. Allow half a day, though most of that is the dough rising.",
+  "chef_tip": "If the rolled dough is too soft to cut cleanly, put it in the freezer for 10–15 minutes. The layers will stay sharp and the chocolate will not smear.",
+  "make_ahead": "Well wrapped, the babka stays soft for 3 days at room temperature. It also freezes well for up to 2 months, whole or in slices.",
+  "pairing": "Strong coffee or a glass of cold milk.",
+  "inspired_by": "Tel Aviv bakeries"
+ },
+ "pl": {
+  "title": "Izraelska babka czekoladowa",
+  "subtitle": "Zaplatane ciasto drożdżowe z gorzką czekoladą, nasączone syropem",
+  "cuisine": "izraelska",
+  "tags": ["czekolada", "wypieki", "do zrobienia wcześniej"],
+  "intro": "Ta babka bardziej przypomina zaplataną struclę niż naszą babkę wielkanocną. Do Izraela trafiła z żydowskimi rodzinami z Europy Wschodniej, a dziś kupuje się ją tam w niemal każdej piekarni. Ciasto jest maślane, nadzienie to głównie gorzka czekolada, a gorący syrop wylany na koniec sprawia, że babka przez kilka dni pozostaje miękka. Zaplanuj na nią pół dnia, choć przez większość tego czasu ciasto po prostu rośnie.",
+  "chef_tip": "Jeśli rulon jest zbyt miękki, żeby go równo przekroić, włóż go na 10–15 minut do zamrażalnika. Warstwy będą wyraźne, a czekolada się nie rozmaże.",
+  "make_ahead": "Dobrze owinięta babka jest miękka przez 3 dni w temperaturze pokojowej. Możesz ją też zamrozić, w całości albo w plastrach, nawet na 2 miesiące.",
+  "pairing": "Mocna kawa albo szklanka zimnego mleka.",
+  "inspired_by": "piekarnie w Tel Awiwie"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [300, "g", "strong white flour", "bread flour, plus a little for dusting", "mąka pszenna chlebowa", "typ 650 lub 750, i trochę do podsypania"],
+   [5, "g", "instant dried yeast", "", "drożdże instant", ""],
+   [50, "g", "granulated sugar", "", "cukier", ""],
+   [5, "g", "fine sea salt", "", "drobna sól morska", ""],
+   [120, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [1, "", "large egg", "at room temperature", "jajko", "duże (L), w temperaturze pokojowej"],
+   [80, "g", "unsalted butter", "soft, diced", "masło", "miękkie, pokrojone w kostkę"]
+  ]},
+  {"en": "For the chocolate filling", "pl": "Nadzienie czekoladowe", "items": [
+   [100, "g", "dark chocolate", "60–70% cocoa, chopped", "gorzka czekolada", "60–70% kakao, posiekana"],
+   [70, "g", "unsalted butter", "", "masło", ""],
+   [60, "g", "brown sugar", "", "brązowy cukier", ""],
+   [25, "g", "unsweetened cocoa powder", "", "kakao", ""],
+   [1, "tsp", "instant coffee granules", "crushed to a powder", "kawa rozpuszczalna", "roztarta na proszek"]
+  ]},
+  {"en": "For the syrup", "pl": "Syrop", "items": [
+   [80, "g", "granulated sugar", "", "cukier", ""],
+   [60, "ml", "water", "", "woda", ""],
+   [1, "tbsp", "dark rum", "optional, or 1 tsp vanilla extract", "ciemny rum", "opcjonalnie, albo 1 łyżeczka ekstraktu waniliowego"]
+  ]},
+  {"en": "To glaze", "pl": "Do posmarowania", "items": [
+   [1, "", "egg", "beaten", "jajko", "roztrzepane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Knead the dough", "Put the flour, yeast, sugar and salt in the bowl of a stand mixer. Add the milk and the large egg and mix with the dough hook on low speed for 2 minutes. Add the soft butter piece by piece, then knead on medium speed for 8–10 minutes, until the dough is smooth and comes away from the bowl."],
+   "pl": ["Zagnieć ciasto", "Do misy miksera wsyp mąkę, drożdże, cukier i sól. Dodaj mleko i duże jajko i mieszaj hakiem na niskich obrotach 2 minuty. Potem po kawałku dodaj miękkie masło i wyrabiaj na średnich obrotach 8–10 minut, aż ciasto będzie gładkie i zacznie odchodzić od ścianek."]},
+  {"timer": 90,
+   "en": ["Let the dough rise", "Shape the dough into a ball, put it back in the bowl, cover and leave in a warm place for about 90 minutes, until doubled in size."],
+   "pl": ["Odstaw do wyrośnięcia", "Uformuj z ciasta kulę, włóż ją z powrotem do misy, przykryj i zostaw w ciepłym miejscu na około 90 minut, aż podwoi objętość."]},
+  {"timer": null,
+   "en": ["Make the filling", "Melt the chocolate with the butter in a bowl set over a pan of gently simmering water. Take off the heat, stir in the brown sugar, cocoa and coffee, and leave to cool until thick enough to spread."],
+   "pl": ["Zrób nadzienie", "Czekoladę i masło rozpuść w misce ustawionej nad garnkiem z lekko gotującą się wodą. Zdejmij z ognia, wmieszaj brązowy cukier, kakao i kawę, po czym odstaw, aż masa zgęstnieje i będzie się dobrze rozsmarowywać."]},
+  {"timer": null,
+   "en": ["Roll up the dough", "Roll out the dough on a lightly floured surface to a rectangle of about 35 × 25 cm. Spread with the filling, leaving a 1 cm border along one long side. Roll up tightly from the other long side and pinch the seam closed."],
+   "pl": ["Zwiń ciasto w rulon", "Na lekko oprószonym mąką blacie rozwałkuj ciasto na prostokąt około 35 × 25 cm. Posmaruj nadzieniem, zostawiając 1 cm wolnego brzegu wzdłuż jednego dłuższego boku. Zwiń ciasno, zaczynając od przeciwnego dłuższego boku, i dobrze zlep brzeg."]},
+  {"timer": null,
+   "en": ["Cut and twist", "Cut the roll in half lengthwise with a sharp knife. Turn the cut sides up and twist the two strands around each other, keeping the layers of chocolate on show. Lift into a 25 × 11 cm loaf tin lined with baking paper, tucking the ends under."],
+   "pl": ["Przekrój i zapleć", "Ostrym nożem przekrój rulon wzdłuż na pół. Obróć oba pasma przekrojem do góry i zapleć je jedno wokół drugiego tak, żeby warstwy czekolady były na wierzchu. Przełóż do keksówki 25 × 11 cm wyłożonej papierem do pieczenia, a końce podwiń pod spód."]},
+  {"timer": 60,
+   "en": ["Let it rise again", "Cover loosely and leave in a warm place for 45–60 minutes, until the loaf is puffy and nearly reaches the rim. Towards the end heat the oven to 170°C fan."],
+   "pl": ["Odstaw jeszcze raz", "Przykryj luźno i zostaw w ciepłym miejscu na 45–60 minut, aż babka wyraźnie urośnie i prawie wypełni foremkę. Pod koniec nagrzej piekarnik do 170°C z termoobiegiem."]},
+  {"timer": 40,
+   "en": ["Bake", "Brush the top gently with the beaten egg. Bake for 35–40 minutes, until deep brown and a skewer comes out free of raw dough; melted chocolate on it is fine. Cover with foil if the top colours too quickly."],
+   "pl": ["Upiecz", "Delikatnie posmaruj wierzch roztrzepanym jajkiem. Piecz 35–40 minut, aż babka mocno się zrumieni, a na wbitym patyczku nie będzie surowego ciasta (ślady czekolady nie szkodzą). Jeśli wierzch za szybko ciemnieje, przykryj go folią aluminiową."]},
+  {"timer": 3,
+   "en": ["Boil the syrup", "While the babka bakes, bring the granulated sugar and water to the boil in a small pan and simmer for 3 minutes. Take off the heat and stir in the rum."],
+   "pl": ["Ugotuj syrop", "Gdy babka się piecze, zagotuj w rondelku cukier z wodą i trzymaj na małym ogniu 3 minuty. Zdejmij z ognia i wlej rum."]},
+  {"timer": 30,
+   "en": ["Soak and cool", "Spoon the hot syrup over the babka as soon as it comes out of the oven; it will look like too much, but it soaks in. Leave in the tin for 30 minutes, then lift out and slice."],
+   "pl": ["Nasącz i ostudź", "Od razu po wyjęciu z piekarnika polej babkę gorącym syropem. Będzie się wydawało, że jest go za dużo, ale cały wsiąknie. Zostaw babkę w foremce na 30 minut, potem wyjmij i pokrój."]}
+ ]
+}

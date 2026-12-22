@@ -1,0 +1,74 @@
+{
+ "slug": "caldo-tlalpeno",
+ "category": "Soup",
+ "country": "Mexico",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 65, "rest": 0},
+ "serves": 6,
+ "kcal_est": 380,
+ "en": {
+  "title": "Caldo tlalpeño",
+  "subtitle": "Smoky chicken broth with chipotle, chickpeas, green beans and courgette",
+  "cuisine": "Mexican",
+  "tags": ["clear soup", "chicken", "smoky", "family dinner"],
+  "intro": "This soup takes its name from Tlalpan, once a village south of Mexico City and now part of it. It starts as an ordinary chicken soup and changes completely when the chipotle goes in: the broth turns amber, smoky and warming, though not fierce. Chickpeas make it filling, and lime and cool avocado go in at the table.",
+  "chef_tip": "Add the chipotle a little at a time and taste. The small tins are hot, and the heat grows as the soup stands. If you can find epazote, use a few leaves instead of the coriander stalks: it has a sharp, resinous taste that Mexicans expect here.",
+  "make_ahead": "The broth and shredded chicken keep for 3 days in the fridge. Cook the green beans and courgettes on the day, so they stay green.",
+  "pairing": "A pale Mexican lager, or water with lime and mint.",
+  "inspired_by": "lunch counters of Mexico City"
+ },
+ "pl": {
+  "title": "Caldo tlalpeño",
+  "subtitle": "Zupa z kurczaka z wędzoną papryczką chipotle, ciecierzycą, fasolką i cukinią",
+  "cuisine": "meksykańska",
+  "tags": ["zupa czysta", "kurczak", "z nutą dymu", "rodzinny obiad"],
+  "intro": "Nazwa pochodzi od Tlalpan, dawnej wsi, a dziś południowej dzielnicy miasta Meksyk. Najpierw gotuje się zwykły wywar z kurczaka, cebuli i czosnku, ale potem do garnka trafia chipotle, czyli wędzone jalapeño, i zupa robi się bursztynowa, dymna i przyjemnie ostra. Ciecierzyca sprawia, że można się tą zupą najeść. Limonkę i awokado każdy dodaje sobie sam.",
+  "chef_tip": "Chipotle dodawaj po trochu i próbuj, bo papryczki z puszki potrafią być bardzo ostre, a zupa z każdą godziną nabiera mocy. Jeśli trafisz na epazote, wrzuć kilka listków zamiast łodyg kolendry. Ma ostry, żywiczny smak, z którego ta zupa jest znana.",
+  "make_ahead": "Wywar i obrane mięso postoją w lodówce 3 dni. Fasolkę i cukinię ugotuj w dniu podania, wtedy zostaną zielone.",
+  "pairing": "Jasny meksykański lager albo woda z limonką i miętą.",
+  "inspired_by": "bary obiadowe w mieście Meksyk"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [1000, "g", "bone-in chicken thighs", "skin removed", "udka kurczaka z kością i skórą", "zdejmij skórę"],
+   [2200, "ml", "water", "", "woda", ""],
+   [1, "", "white onion", "about 150 g, halved", "biała cebula", "około 150 g, przekrojona na pół"],
+   [4, "", "garlic cloves", "peeled", "ząbki czosnku", "obrane"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [20, "g", "fresh coriander", "stalks and leaves separated", "świeża kolendra", "osobno łodygi, osobno listki"]
+  ]},
+  {"en": "For the soup", "pl": "Dodatki do zupy", "items": [
+   [40, "g", "chipotles in adobo", "2 chillies with 1 tablespoon of the sauce", "papryczki chipotle w sosie adobo", "2 papryczki i 1 łyżka sosu"],
+   [3, "", "carrots", "about 250 g in total, sliced", "marchewki", "razem około 250 g, w plasterkach"],
+   [200, "g", "green beans", "cut into 3 cm pieces", "fasolka szparagowa", "pokrojona na kawałki 3 cm"],
+   [2, "", "courgettes", "about 400 g in total, in 2 cm dice", "cukinie", "razem około 400 g, w kostce 2 cm"],
+   [240, "g", "tinned chickpeas", "drained weight, rinsed", "ciecierzyca z puszki", "waga po odsączeniu, opłukana"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "", "avocados", "diced", "awokado", "w kostce"],
+   [2, "", "limes", "cut into wedges", "limonki", "pokrojone w ćwiartki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 40,
+   "en": ["Simmer the broth", "Put the chicken in a large pot with the water, onion, garlic, bay leaves, coriander stalks and salt. Bring slowly to the boil, skim off the foam and simmer gently for 40 minutes. Do not let it boil hard, or the broth will turn cloudy."],
+   "pl": ["Ugotuj wywar", "Włóż do dużego garnka kurczaka, cebulę, czosnek, liście laurowe i łodygi kolendry, zalej wodą i posól. Powoli zagotuj, zbierz pianę i gotuj 40 minut na małym ogniu. Wywar ma tylko mrugać, bo inaczej zmętnieje."]},
+  {"timer": null,
+   "en": ["Shred the chicken", "Lift out the chicken; the meat should come off the bone easily. Let it cool for a few minutes and pull it into large shreds. Strain the broth back into the pot and keep the soft garlic."],
+   "pl": ["Obierz mięso", "Wyjmij kurczaka. Mięso powinno łatwo odchodzić od kości. Gdy trochę przestygnie, podziel je na grube włókna. Wywar przecedź z powrotem do garnka, ale zachowaj miękki czosnek."]},
+  {"timer": null,
+   "en": ["Add the chipotle", "Mash the garlic with one of the chipotles and the adobo sauce, thin with a ladle of broth and stir into the pot. Slip in the second chipotle whole: it gives smoke without much heat and is easy to fish out."],
+   "pl": ["Dodaj chipotle", "Rozgnieć czosnek z jedną papryczką chipotle i sosem adobo, rozprowadź chochlą wywaru i wlej do garnka. Drugą papryczkę wrzuć w całości. Odda dym, a niewiele ostrości, i łatwo ją potem wyłowić."]},
+  {"timer": 5,
+   "en": ["Cook the carrots", "Bring the broth back to a simmer, add the carrots and cook for 5 minutes, until they begin to soften."],
+   "pl": ["Ugotuj marchewkę", "Znów zagotuj wywar, wrzuć marchewkę i gotuj 5 minut, aż zacznie mięknąć."]},
+  {"timer": 10,
+   "en": ["Add the green vegetables", "Add the green beans and chickpeas and simmer for 5 minutes, then the courgettes and simmer for 5 minutes more. The vegetables should be cooked but still hold their shape."],
+   "pl": ["Dorzuć zielone warzywa", "Dodaj fasolkę i ciecierzycę, gotuj 5 minut. Potem wrzuć cukinię i gotuj jeszcze 5 minut. Warzywa mają być miękkie, ale nie rozgotowane."]},
+  {"timer": 2,
+   "en": ["Warm through and serve", "Return the chicken to the pot for 2 minutes and taste for salt. Ladle into bowls and top with avocado and coriander leaves. Serve with lime wedges; the soup needs that squeeze of juice."],
+   "pl": ["Podgrzej mięso i podaj", "Włóż mięso do zupy na 2 minuty i sprawdź, czy nie trzeba dosolić. Rozlej do misek, na wierzch daj awokado i listki kolendry. Obok postaw limonkę i nie żałuj soku, bo dopiero z nim zupa smakuje jak trzeba."]}
+ ]
+}

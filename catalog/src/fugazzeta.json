@@ -1,0 +1,70 @@
+{
+ "slug": "fugazzeta",
+ "category": "Main",
+ "country": "Argentina",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 35, "rest": 120},
+ "serves": 6,
+ "kcal_est": 720,
+ "en": {
+  "title": "Fugazzeta",
+  "subtitle": "Two-crust Buenos Aires pizza filled with mozzarella and covered in onions",
+  "cuisine": "Argentine",
+  "tags": ["cheese", "oven", "bread", "sharing"],
+  "intro": "There is no tomato sauce on this pizza, and nobody in Buenos Aires misses it. A thick base and a thin lid enclose a layer of mozzarella that runs out when you cut it, and on top a heap of onions turns sweet and singes at the tips. The name comes from the Genoese word for focaccia, brought by Italian immigrants.",
+  "chef_tip": "Salt the onions and squeeze them well; otherwise the lid turns soggy. Use mozzarella in a block, because the kind in brine gives off too much water.",
+  "make_ahead": "The dough can rise overnight in the fridge instead of on the worktop; take it out an hour before shaping. Leftover slices reheat well in a dry pan with a lid.",
+  "pairing": "Cold lager, or a glass of sweet Moscato, as in the old pizzerias of Buenos Aires.",
+  "inspired_by": "the pizzerias of Buenos Aires"
+ },
+ "pl": {
+  "title": "Fugazzeta",
+  "subtitle": "Dwuwarstwowa pizza z Buenos Aires, z mozzarellą w środku i cebulą na wierzchu",
+  "cuisine": "argentyńska",
+  "tags": ["ser", "z piekarnika", "pieczywo", "do dzielenia się"],
+  "intro": "To pizza bez sosu pomidorowego i nikt w Buenos Aires za nim nie tęskni. Między grubym spodem a cienką pokrywką z ciasta jest tyle mozzarelli, że przy krojeniu wypływa na talerz. Na wierzchu leży sterta cebuli, słodkiej i przypieczonej na końcach. Nazwę przywieźli włoscy imigranci: fugassa to po genueńsku focaccia.",
+  "chef_tip": "Cebulę posól i porządnie odciśnij, inaczej wierzch rozmoknie. Weź mozzarellę w bloku, bo ta z zalewy puszcza za dużo wody.",
+  "make_ahead": "Ciasto może rosnąć przez noc w lodówce zamiast na blacie, wyjmij je tylko godzinę przed formowaniem. Kawałki z poprzedniego dnia odgrzej na suchej patelni pod przykryciem.",
+  "pairing": "Zimny lager albo kieliszek słodkiego moscato, jak w starych pizzeriach Buenos Aires.",
+  "inspired_by": "pizzerie Buenos Aires"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "strong white flour", "plus a little for dusting", "mąka pszenna chlebowa", "plus trochę do podsypywania"],
+   [5, "g", "instant dried yeast", "", "drożdże instant", ""],
+   [320, "ml", "warm water", "", "ciepła woda", ""],
+   [2, "tsp", "fine sea salt", "1.5 for the dough, 0.5 for the onions", "drobna sól morska", "1,5 do ciasta, 0,5 do cebuli"],
+   [5, "tbsp", "olive oil", "2 for the dough, 2 for the pan, 1 for the onions", "oliwa z oliwek", "2 do ciasta, 2 do formy, 1 do cebuli"]
+  ]},
+  {"en": "For the filling and top", "pl": "Nadzienie i wierzch", "items": [
+   [3, "", "onions", "sweet, about 500 g in total, sliced 2 mm thin", "cebule", "słodkie, razem około 500 g, w piórkach grubości 2 mm"],
+   [500, "g", "low-moisture mozzarella", "sliced or coarsely grated", "mozzarella w bloku", "w plastrach albo grubo starta"],
+   [2, "tsp", "dried oregano", "", "suszone oregano", ""],
+   [40, "g", "Parmesan", "or a vegetarian hard cheese, finely grated", "parmezan", "albo twardy ser na podpuszczce mikrobiologicznej, drobno starty"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 90,
+   "en": ["Make the dough", "Mix the flour and yeast, add the warm water, 2 tbsp of oil and 1.5 tsp of salt and knead for 10 minutes, until smooth and elastic. Cover and leave in a warm place for 1.5 hours, until doubled in size."],
+   "pl": ["Wyrób ciasto", "Wymieszaj mąkę z drożdżami, dodaj ciepłą wodę, 2 łyżki oliwy i 1,5 łyżeczki soli. Wyrabiaj 10 minut, aż ciasto będzie gładkie i elastyczne. Przykryj i odstaw w ciepłe miejsce na 1,5 godziny, aż podwoi objętość."]},
+  {"timer": 30,
+   "en": ["Salt the onions", "While the dough rises, toss the onions with 0.5 tsp of salt and leave for 30 minutes. Squeeze out the liquid with your hands and mix the onions with 1 tbsp of oil."],
+   "pl": ["Posól cebulę", "Gdy ciasto rośnie, wymieszaj cebulę z 0,5 łyżeczki soli i zostaw na 30 minut. Odciśnij ją mocno w dłoniach i wymieszaj z 1 łyżką oliwy."]},
+  {"timer": 20,
+   "en": ["Line the pan", "Pour 2 tbsp of olive oil into a round metal pan 30 cm across and at least 4 cm deep. Divide the dough into two pieces of about 520 g and 320 g. Press the larger one over the base and up the sides. Cover both and rest for 20 minutes. Heat the oven to 220°C fan."],
+   "pl": ["Wyłóż formę", "Wlej 2 łyżki oliwy do okrągłej metalowej formy o średnicy 30 cm i wysokości co najmniej 4 cm. Podziel ciasto na dwa kawałki, około 520 g i 320 g. Większym wylep dno i boki. Przykryj oba i odstaw na 20 minut. Piekarnik rozgrzej do 220°C z termoobiegiem."]},
+  {"timer": 7,
+   "en": ["Bake the base briefly", "Prick the base with a fork and bake for 6–7 minutes, until it is set but still white. This stops the cheese from soaking into raw dough."],
+   "pl": ["Podpiecz spód", "Nakłuj spód widelcem i piecz 6–7 minut. Ma się ściąć, ale pozostać biały. Dzięki temu pod serem nie zostanie surowe ciasto."]},
+  {"timer": null,
+   "en": ["Fill and cover", "Spread the mozzarella over the base and add half the oregano. Roll the smaller piece of dough into a thin 30 cm circle, lay it on top and press it firmly onto the edge of the base. Cut 3 small slits for the steam."],
+   "pl": ["Nadziej i przykryj", "Rozłóż na spodzie mozzarellę i posyp połową oregano. Mniejszy kawałek ciasta rozwałkuj na cienki krąg o średnicy 30 cm, połóż na serze i mocno dociśnij do brzegów spodu. Zrób 3 małe nacięcia, żeby uchodziła para."]},
+  {"timer": 25,
+   "en": ["Add the onions and bake", "Cover the lid with the onions right to the edge and sprinkle with the Parmesan and remaining oregano. Bake for 22–25 minutes, until the crust is golden brown and the onion tips are dark."],
+   "pl": ["Wyłóż cebulę i upiecz", "Rozłóż cebulę na cieście aż po same brzegi, posyp parmezanem i resztą oregano. Piecz 22–25 minut, aż ciasto się zezłoci, a końce cebuli ściemnieją."]},
+  {"timer": 5,
+   "en": ["Rest and slice", "Leave in the pan for 5 minutes, or all the cheese will run out at the first cut. Slide onto a board and cut into 6 wedges."],
+   "pl": ["Odczekaj i pokrój", "Zostaw pizzę w formie na 5 minut, bo inaczej cały ser wypłynie przy pierwszym cięciu. Przełóż na deskę i pokrój na 6 trójkątów."]}
+ ]
+}

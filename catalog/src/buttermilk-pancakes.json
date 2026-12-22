@@ -1,0 +1,71 @@
+{
+ "slug": "buttermilk-pancakes",
+ "category": "Dessert",
+ "country": "United States",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 20, "rest": 10},
+ "serves": 4,
+ "kcal_est": 700,
+ "en": {
+  "title": "Buttermilk Pancakes",
+  "subtitle": "Thick, soft griddle pancakes with blueberries, butter and maple syrup",
+  "cuisine": "American",
+  "tags": ["pancakes", "breakfast", "brunch", "fruit"],
+  "intro": "A diner stack: three pancakes as thick as a finger, a pat of butter sliding off the top and more maple syrup than seems reasonable. The height comes from buttermilk meeting bicarbonate of soda, which starts to bubble as soon as they touch. The batter is barely sweet, so the syrup can do its job.",
+  "chef_tip": "Stop stirring while the batter is still lumpy. A smooth batter has been overworked and gives flat, rubbery pancakes; the lumps disappear in the pan.",
+  "make_ahead": "Mix the dry ingredients the night before. Cooked pancakes freeze well for a month, with paper between them; reheat in a toaster straight from the freezer.",
+  "pairing": "Filter coffee or cold orange juice.",
+  "inspired_by": "American diner breakfasts"
+ },
+ "pl": {
+  "title": "Pancakes na maślance",
+  "subtitle": "Grube, puszyste placuszki z borówkami, masłem i syropem klonowym",
+  "cuisine": "amerykańska",
+  "tags": ["naleśniki", "na śniadanie", "na brunch", "owoce"],
+  "intro": "Śniadanie z amerykańskiego baru: trzy placki grubości palca, na nich kawałek topniejącego masła i syrop klonowy, którego nikt nie żałuje. Rosną, bo soda zaczyna bąbelkować, gdy tylko zetknie się z kwaśną maślanką. Samo ciasto jest prawie niesłodkie, żeby z syropem nie było za słodko.",
+  "chef_tip": "Przestań mieszać, kiedy w cieście są jeszcze grudki. Znikną na patelni, a z wymieszanego na gładko wychodzą placki płaskie i gumowate.",
+  "make_ahead": "Suche składniki wymieszaj wieczorem. Usmażone placki, przełożone papierem, można zamrozić na miesiąc i odgrzewać w tosterze bez rozmrażania.",
+  "pairing": "Kawa z ekspresu przelewowego albo zimny sok pomarańczowy.",
+  "inspired_by": "śniadania w amerykańskich barach"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [300, "g", "plain flour", "", "mąka pszenna", ""],
+   [2, "tbsp", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [2, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [1, "tsp", "bicarbonate of soda", "level", "soda oczyszczona", "płaska"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [450, "ml", "buttermilk", "at room temperature", "maślanka", "w temperaturze pokojowej"],
+   [2, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [50, "g", "unsalted butter", "melted and cooled", "masło", "roztopione i przestudzone"],
+   [100, "g", "blueberries", "", "borówki amerykańskie", ""],
+   [1, "tbsp", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [40, "g", "unsalted butter", "in 4 slices", "masło", "w 4 plasterkach"],
+   [120, "ml", "maple syrup", "", "syrop klonowy", ""],
+   [100, "g", "blueberries", "", "borówki amerykańskie", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Combine the dry ingredients", "Whisk the flour, sugar, baking powder, bicarbonate of soda and salt in a large bowl, so that the raising agents are evenly spread, and make a well in the middle."],
+   "pl": ["Wymieszaj suche składniki", "W dużej misce dokładnie wymieszaj trzepaczką mąkę, cukier, proszek do pieczenia, sodę i sól. Na środku zrób wgłębienie."]},
+  {"timer": 10,
+   "en": ["Make the batter", "Beat the buttermilk with the eggs and the 50 g of melted butter. Pour into the flour and fold together with 12–15 strokes of a spatula, leaving it thick and lumpy. Let it stand for 10 minutes, and do not stir it again, or you will lose the bubbles."],
+   "pl": ["Zrób ciasto", "Roztrzep maślankę z jajkami i 50 g roztopionego masła. Wlej do mąki i zamieszaj szpatułką najwyżej 12–15 razy. Ciasto ma zostać gęste i grudkowate. Odstaw na 10 minut i już go nie mieszaj, żeby nie uciekły pęcherzyki."]},
+  {"timer": 3,
+   "en": ["Fry the first side", "Heat a large non-stick pan over a medium-low heat and wipe it with a little of the oil. Drop in small ladlefuls of batter, about 75 g each, to make rounds of 10 cm, 3–4 at a time. Press a few blueberries into each, using 100 g in all, and cook for 2–3 minutes."],
+   "pl": ["Usmaż pierwszą stronę", "Rozgrzej dużą patelnię z nieprzywierającą powłoką na niezbyt dużym ogniu i przetrzyj ją odrobiną oleju. Nakładaj małą chochelką po około 75 g ciasta, tak żeby powstały placki o średnicy 10 cm, po 3–4 naraz. W każdy wciśnij kilka borówek, razem 100 g. Smaż 2–3 minuty."]},
+  {"timer": 2,
+   "en": ["Flip once", "When bubbles burst on the surface and the edges look dry, turn the pancakes and cook for 1–2 minutes more. They will puff up; do not press them down. The centre should spring back when touched."],
+   "pl": ["Przewróć raz", "Gdy na wierzchu zaczną pękać bąbelki, a brzegi zmatowieją, przewróć placki i smaż jeszcze 1–2 minuty. Urosną, więc ich nie przyklepuj. Gotowy placek po naciśnięciu palcem wraca do kształtu."]},
+  {"timer": null,
+   "en": ["Keep warm", "Lay the finished pancakes on a rack in the oven at 80°C while you fry the rest, oiling the pan lightly each time. You should get 12. If they brown too fast, turn the heat down."],
+   "pl": ["Trzymaj w cieple", "Usmażone placki układaj na kratce w piekarniku nagrzanym do 80°C i smaż następne, za każdym razem lekko natłuszczając patelnię. Powinno ich wyjść 12. Jeśli za szybko ciemnieją, zmniejsz ogień."]},
+  {"timer": null,
+   "en": ["Stack and serve", "Pile three pancakes on each plate and put a slice of butter on top while they are hot. Scatter over the remaining blueberries and pour 2 tablespoons of maple syrup over each stack."],
+   "pl": ["Ułóż i podaj", "Na każdym talerzu ułóż po trzy placki i połóż na gorących plasterek masła. Posyp resztą borówek i polej 2 łyżkami syropu klonowego na porcję."]}
+ ]
+}

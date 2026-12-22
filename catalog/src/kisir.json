@@ -1,0 +1,75 @@
+{
+ "slug": "kisir",
+ "category": "Starter",
+ "country": "Turkey",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 10, "rest": 50},
+ "serves": 6,
+ "kcal_est": 300,
+ "en": {
+  "title": "Kısır",
+  "subtitle": "Red bulgur salad with pepper paste, pomegranate molasses and herbs in lettuce leaves",
+  "cuisine": "Turkish",
+  "tags": ["salad", "vegan", "make ahead", "party"],
+  "intro": "When Turkish women meet for afternoon tea, a bowl of kısır is usually on the table next to the cakes. Fine bulgur only needs soaking; tomato and pepper pastes fried in oil turn it red, and lemon with pomegranate molasses makes it properly sour. Unlike tabbouleh, there is more grain here than herbs, and you can eat it with your hands, wrapped in a lettuce leaf.",
+  "chef_tip": "You need the finest bulgur (köftelik), as the coarse kind stays hard when soaked. Instead of Turkish pepper paste, use 1 extra tablespoon of tomato purée with a teaspoon of hot paprika.",
+  "make_ahead": "It improves overnight and keeps for 3 days in the fridge. Add the fresh herbs on the day you serve it and freshen it up with lemon juice.",
+  "pairing": "Black tea, as in Turkey, or cold şalgam, a sour drink of fermented purple carrots.",
+  "inspired_by": "Home cooking of southern Turkey"
+ },
+ "pl": {
+  "title": "Kısır",
+  "subtitle": "Czerwona sałatka z bulguru z pastą paprykową, melasą z granatów i ziołami, w liściach sałaty",
+  "cuisine": "turecka",
+  "tags": ["sałatka", "wegańskie", "do zrobienia wcześniej", "na imprezę"],
+  "intro": "Gdy Turczynki spotykają się po południu na herbacie, obok ciast prawie zawsze stoi miska kısıru. Drobnego bulguru się nie gotuje, wystarczy go zalać. Czerwony jest od koncentratu i pasty paprykowej podsmażonych na oliwie, a kwaśny od cytryny i melasy z granatów. W odróżnieniu od tabbouleh kaszy jest tu więcej niż zieleniny. Je się ją palcami, zawiniętą w liść sałaty.",
+  "chef_tip": "Kup najdrobniejszy bulgur, na tureckich opakowaniach „köftelik”, bo gruby po samym zalaniu zostanie twardy. Pastę paprykową zastąpi 1 dodatkowa łyżka koncentratu z łyżeczką ostrej papryki.",
+  "make_ahead": "Następnego dnia jest jeszcze lepszy, a w lodówce postoi 3 dni. Zioła dodaj dopiero w dniu podania i odśwież całość sokiem z cytryny.",
+  "pairing": "Czarna herbata, jak w Turcji, albo zimny şalgam, czyli kwaśny napój z kiszonej fioletowej marchwi.",
+  "inspired_by": "domowa kuchnia południowej Turcji"
+ },
+ "ingredients": [
+  {"en": "For the bulgur", "pl": "Bulgur", "items": [
+   [250, "g", "fine bulgur", "the finest you can find", "bulgur drobny", "najdrobniejszy, jaki znajdziesz"],
+   [300, "ml", "boiling water", "", "wrzątek", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the red base", "pl": "Czerwona baza", "items": [
+   [5, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [1, "tbsp", "Turkish pepper paste", "mild or hot", "turecka pasta paprykowa (biber salçası)", "łagodna albo ostra"],
+   [2, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1, "tsp", "Aleppo pepper", "or chilli flakes", "papryka Aleppo (pul biber)", "albo płatki chili"]
+  ]},
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [3, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [3, "tbsp", "pomegranate molasses", "", "melasa z granatów", ""],
+   [5, "", "spring onions", "thinly sliced", "dymek", "cienko pokrojonych"],
+   [40, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [15, "g", "fresh mint", "leaves, finely chopped", "świeża mięta", "listki, drobno posiekane"],
+   [2, "", "little gem lettuces", "about 150 g each, separated into leaves", "sałaty little gem", "po około 150 g, podzielone na liście"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Soak the bulgur", "Put the bulgur and salt in a wide bowl and pour over the boiling water. Stir once, cover with a plate and leave for 20 minutes, until all the water has been absorbed. The grains should be soft but still separate."],
+   "pl": ["Zalej bulgur", "Wsyp bulgur i sól do szerokiej miski i zalej wrzątkiem. Raz zamieszaj, przykryj talerzem i odstaw na 20 minut, aż wchłonie całą wodę. Ziarenka mają być miękkie, ale osobne."]},
+  {"timer": 10,
+   "en": ["Fry the pastes", "While the bulgur soaks, soften the onion in the olive oil over medium heat for 7 minutes, without browning. Add the tomato purée, pepper paste, cumin and Aleppo pepper and fry for 2–3 minutes, stirring, until the oil turns red."],
+   "pl": ["Podsmaż pasty", "W tym czasie szklij cebulę na oliwie 7 minut, na średnim ogniu, tak żeby się nie zrumieniła. Dodaj koncentrat, pastę paprykową, kmin i paprykę Aleppo. Smaż, mieszając, 2–3 minuty, aż oliwa zabarwi się na czerwono."]},
+  {"timer": null,
+   "en": ["Colour the bulgur", "Fluff up the bulgur with a fork and scrape in the hot onion mixture with all its oil. Mix with your hand, once it is cool enough, rubbing the paste into the grains until they are evenly red and there are no lumps."],
+   "pl": ["Połącz bulgur z bazą", "Rozluźnij bulgur widelcem i dodaj gorącą cebulę razem z całą oliwą. Gdy trochę przestygnie, wymieszaj ręką i wcieraj pastę w kaszę, aż wszędzie będzie tak samo czerwona i bez grudek."]},
+  {"timer": null,
+   "en": ["Season and add the herbs", "Stir in the lemon juice and pomegranate molasses. Add the spring onions, parsley and mint and toss lightly. Taste: kısır should be clearly sour and a little hot."],
+   "pl": ["Dopraw i dodaj zioła", "Wlej sok z cytryny i melasę z granatów, wymieszaj. Dodaj dymkę, natkę i miętę i jeszcze raz delikatnie wymieszaj. Spróbuj: kısır powinien być wyraźnie kwaśny i trochę pikantny."]},
+  {"timer": 30,
+   "en": ["Let it stand", "Cover the salad and leave at room temperature for 30 minutes, so that the bulgur takes up the lemon and oil. If it seems dry, add a spoonful of water."],
+   "pl": ["Odstaw sałatkę", "Przykryj miskę i zostaw na 30 minut w temperaturze pokojowej, żeby bulgur wchłonął sok z cytryny i oliwę. Jeśli wyda ci się sucha, dolej łyżkę wody."]},
+  {"timer": null,
+   "en": ["Serve in lettuce", "Lay the lettuce leaves on a platter and put a heaped tablespoon of kısır in each, or serve the salad in a bowl with the leaves on the side for everyone to fill their own."],
+   "pl": ["Podaj w sałacie", "Rozłóż na półmisku liście sałaty i na każdy nałóż czubatą łyżkę kısıru. Możesz też postawić sałatkę w misce, a liście obok, i niech każdy zawija sam."]}
+ ]
+}

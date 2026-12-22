@@ -1,0 +1,67 @@
+{
+ "slug": "obatzda",
+ "category": "Starter",
+ "country": "Germany",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 0, "rest": 120},
+ "serves": 6,
+ "kcal_est": 410,
+ "en": {
+  "title": "Obatzda",
+  "subtitle": "Bavarian spread of ripe camembert, butter and beer with paprika and caraway",
+  "cuisine": "German",
+  "tags": ["cheese", "dip", "no-cook", "party"],
+  "intro": "In a Bavarian beer garden this orange, paprika-tinted cheese spread is what people order with a cold beer and a pretzel. It began as a way to use up overripe camembert, mashed with butter, a splash of beer and caraway. It takes 20 minutes of work and tastes best with something salty and crusty.",
+  "chef_tip": "Use cheese close to its best-before date: it should give when pressed and be soft right to the middle. A young, chalky camembert will not mash smoothly.",
+  "make_ahead": "Without the onion the spread keeps in the fridge for up to 3 days. Stir in the onion just before serving, because it turns bitter as it stands.",
+  "pairing": "A cold Helles or a wheat beer, as in the beer garden; dry cider works too.",
+  "inspired_by": "Bavarian beer gardens"
+ },
+ "pl": {
+  "title": "Obatzda",
+  "subtitle": "Pasta z dojrzałego camemberta z masłem, piwem, papryką i kminkiem",
+  "cuisine": "niemiecka",
+  "tags": ["ser", "pasta i dip", "bez gotowania", "na imprezę"],
+  "intro": "W bawarskim ogródku piwnym do kufla piwa i precla zamawia się właśnie to: pomarańczową od papryki pastę z dojrzałego camemberta. Wymyślono ją, żeby zużyć ser, który już prawie ucieka z deski – wystarczy rozgnieść go z masłem, kminkiem i odrobiną piwa. Pracy jest na 20 minut, a najlepiej smakuje z czymś słonym i chrupiącym.",
+  "chef_tip": "Weź camembert, któremu kończy się termin ważności. Dobry ugina się pod palcem i jest miękki aż do środka; młody, z białym, kredowym środkiem nie da się rozgnieść na gładko.",
+  "make_ahead": "Bez cebuli pasta postoi w lodówce do 3 dni. Cebulę dodaj tuż przed podaniem, bo z czasem robi się gorzka.",
+  "pairing": "Zimny jasny lager albo piwo pszeniczne, jak w Bawarii. Dobry będzie też wytrawny cydr.",
+  "inspired_by": "bawarskie ogródki piwne"
+ },
+ "ingredients": [
+  {"en": "For the spread", "pl": "Pasta", "items": [
+   [200, "g", "ripe camembert", "at room temperature", "dojrzały camembert", "w temperaturze pokojowej"],
+   [100, "g", "ripe Brie", "at room temperature", "dojrzały brie", "w temperaturze pokojowej"],
+   [60, "g", "unsalted butter", "soft", "masło niesolone", "miękkie"],
+   [40, "ml", "cold lager", "or wheat beer", "jasny lager", "albo piwo pszeniczne"],
+   [1, "", "onion", "small, very finely chopped", "cebula", "mała, bardzo drobno posiekana"],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [0.5, "tsp", "hot paprika", "or to taste", "papryka ostra mielona", "albo do smaku"],
+   [0.5, "tsp", "ground caraway seeds", "", "mielony kminek", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [6, "", "soft pretzels", "or slices of dark rye bread", "miękkich precli", "albo kromki ciemnego chleba"],
+   [null, "", "sweet paprika", "for dusting", "papryka słodka mielona", "do posypania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mash the cheese", "Cut the camembert and Brie into pieces and put them in a large bowl. If the rind is thick or smells of ammonia, trim it off; a thin one can stay. Mash with a fork until mostly smooth, with a few small lumps left."],
+   "pl": ["Rozgnieć ser", "Pokrój camembert i brie na kawałki i włóż do dużej miski. Grubą skórkę albo taką, która pachnie amoniakiem, odetnij; cienka może zostać. Rozgnieć sery widelcem prawie na gładko, zostawiając trochę małych grudek."]},
+  {"timer": 2,
+   "en": ["Work in the butter", "Add the soft butter and beat with a wooden spoon for about 2 minutes, until the mixture is creamy and even."],
+   "pl": ["Utrzyj z masłem", "Dodaj miękkie masło i ucieraj drewnianą łyżką około 2 minut, aż masa będzie kremowa i jednolita."]},
+  {"timer": null,
+   "en": ["Add the beer and spices", "Pour in the lager a little at a time, stirring until it is absorbed. Add the sweet and hot paprika, the caraway and some pepper. Taste before salting, because the cheese is already salty."],
+   "pl": ["Dodaj piwo i przyprawy", "Wlewaj piwo po trochu, za każdym razem mieszając, aż się wchłonie. Dodaj słodką i ostrą paprykę, kminek i pieprz. Zanim posolisz, spróbuj, bo ser sam jest słony."]},
+  {"timer": 120,
+   "en": ["Chill", "Cover the bowl and put it in the fridge for 2 hours, so the spread firms up and the spices come through."],
+   "pl": ["Schłodź", "Przykryj miskę i wstaw ją do lodówki na 2 godziny. Pasta stężeje i nabierze smaku przypraw."]},
+  {"timer": null,
+   "en": ["Stir in the onion and serve", "Take the spread out of the fridge a few minutes before serving and stir in the chopped onion. If it is too stiff, loosen it with a spoonful of lager. Dust with sweet paprika and serve with the pretzels."],
+   "pl": ["Dodaj cebulę i podaj", "Wyjmij pastę z lodówki kilka minut przed podaniem i wmieszaj cebulę. Jeśli jest za twarda, wmieszaj łyżkę piwa. Posyp słodką papryką i podaj z preclami."]}
+ ]
+}

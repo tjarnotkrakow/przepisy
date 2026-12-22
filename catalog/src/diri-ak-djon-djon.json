@@ -1,0 +1,74 @@
+{
+ "slug": "diri-ak-djon-djon",
+ "category": "Main",
+ "country": "Haiti",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 55, "rest": 30},
+ "serves": 6,
+ "kcal_est": 430,
+ "en": {
+  "title": "Diri ak Djon Djon",
+  "subtitle": "Black rice cooked in dried mushroom broth with peas, cashews, thyme and cloves",
+  "cuisine": "Haitian",
+  "tags": ["rice", "mushrooms", "vegan", "festive"],
+  "intro": "The rice turns charcoal black without a drop of colouring. That comes from djon djon, thin-stalked mushrooms from the north of Haiti, which are soaked and squeezed out while the cook keeps only the dark water. It smells of woodland and cloves, and it is cooked for weddings, communions and Christmas rather than for a Tuesday night.",
+  "chef_tip": "Haitian shops sell djon djon online. The best European stand-in is the dried black trumpet mushroom, which colours the rice dark grey; dried porcini give a fine flavour but brown rice.",
+  "make_ahead": "The mushroom broth keeps for 3 days in the fridge or 3 months in the freezer. Leftover rice reheats well in a covered pan with a spoonful of water; chill it within an hour of cooking.",
+  "pairing": "Sliced avocado and pikliz on the side; to drink, cold hibiscus tea or a light lager.",
+  "inspired_by": "festive cooking of northern Haiti"
+ },
+ "pl": {
+  "title": "Diri ak djon djon",
+  "subtitle": "Czarny ryż gotowany w wywarze z suszonych grzybów, z groszkiem, nerkowcami i goździkami",
+  "cuisine": "haitańska",
+  "tags": ["ryż", "grzyby", "wegańskie", "na święta"],
+  "intro": "Ten ryż jest naprawdę czarny, i to bez grama barwnika. Kolor daje woda po djon djon, drobnych grzybach z północy Haiti: moczy się je, gotuje i mocno odciska, a same grzyby wyrzuca. Całość pachnie lasem i goździkami, trochę jak nasza Wigilia. Haitańczycy gotują go na wesela, komunie i Boże Narodzenie.",
+  "chef_tip": "Djon djon kupisz w internecie, ale mamy dobry zamiennik z polskich lasów: suszony lejkowiec dęty, czyli czarną trąbkę. Zabarwi ryż na ciemnoszaro. Na borowikach też będzie smacznie, tylko brązowo.",
+  "make_ahead": "Wywar grzybowy postoi 3 dni w lodówce albo 3 miesiące w zamrażarce. Ugotowany ryż schłodź w ciągu godziny, a potem odgrzewaj pod przykryciem z łyżką wody.",
+  "pairing": "Plasterki awokado i pikliz, a do picia zimny napar z hibiskusa albo lekkie jasne piwo.",
+  "inspired_by": "świąteczna kuchnia północnego Haiti"
+ },
+ "ingredients": [
+  {"en": "For the mushroom broth", "pl": "Wywar grzybowy", "items": [
+   [40, "g", "dried djon djon mushrooms", "or dried black trumpets", "suszone grzyby djon djon", "albo suszony lejkowiec dęty (czarna trąbka)"],
+   [1000, "ml", "water", "hot", "woda", "gorąca"]
+  ]},
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [3, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [2, "", "shallots", "about 40 g each, finely chopped", "szalotki", "po ok. 40 g, drobno posiekane"],
+   [3, "", "spring onions", "finely sliced", "dymki", "drobno pokrojone"],
+   [4, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [80, "g", "cashews", "unsalted", "orzechy nerkowca", "niesolone"],
+   [400, "g", "long-grain rice", "rinsed until the water runs clear, drained", "ryż długoziarnisty", "przepłukany do czystej wody, odsączony"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [4, "", "thyme sprigs", "", "gałązki tymianku", ""],
+   [1, "", "Scotch bonnet chilli", "or habanero, left whole", "papryczka scotch bonnet", "albo habanero, w całości"],
+   [4, "", "cloves", "whole", "goździki", "w całości"],
+   [200, "g", "frozen peas", "", "groszek mrożony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the mushrooms", "Look through the mushrooms and pick out any bits of grit or straw. Pour the hot water over them and leave for 30 minutes; the water will turn black."],
+   "pl": ["Namocz grzyby", "Przebierz grzyby i usuń ewentualny piasek i źdźbła. Zalej je gorącą wodą i odstaw na 30 minut. Woda zrobi się czarna."]},
+  {"timer": 10,
+   "en": ["Cook and strain the broth", "Bring the mushrooms to the boil in their soaking water and simmer for 10 minutes. Strain through a sieve lined with muslin and squeeze hard. Discard the djon djon, which are tough; black trumpets can be chopped and added with the rice. Top up the broth with water to 750 ml."],
+   "pl": ["Ugotuj i odcedź wywar", "Zagotuj grzyby w wodzie, w której się moczyły, i trzymaj 10 minut na małym ogniu. Przelej przez sitko wyłożone gazą i mocno odciśnij. Djon djon wyrzuć, bo są łykowate, a czarne trąbki możesz posiekać i dodać do ryżu. Wywar uzupełnij wodą do 750 ml."]},
+  {"timer": 7,
+   "en": ["Fry the aromatics", "Heat the oil in a wide heavy pot over medium heat. Cook the shallots and spring onions for 4 minutes until soft, add the garlic and cashews and stir for another 2–3 minutes, until the nuts begin to colour."],
+   "pl": ["Podsmaż cebulki i orzechy", "W szerokim garnku z grubym dnem rozgrzej olej na średnim ogniu. Szklij szalotki i dymkę 4 minuty, potem dorzuć czosnek i nerkowce i mieszaj jeszcze 2–3 minuty, aż orzechy zaczną się rumienić."]},
+  {"timer": 2,
+   "en": ["Coat the rice", "Add the drained rice and stir for 2 minutes, until every grain shines with oil. This keeps the grains separate later."],
+   "pl": ["Obsmaż ryż", "Wsyp odsączony ryż i mieszaj 2 minuty, aż każde ziarno będzie błyszczało od oleju. Dzięki temu ryż po ugotowaniu się nie sklei."]},
+  {"timer": 6,
+   "en": ["Boil in the black broth", "Press the cloves into the Scotch bonnet so that you can find them later. Pour in the 750 ml of broth, add the salt, thyme and the studded chilli and boil uncovered for about 6 minutes, until the liquid has sunk to the level of the rice."],
+   "pl": ["Zalej ryż wywarem", "Wbij goździki w papryczkę, żeby potem łatwo je było znaleźć. Wlej 750 ml wywaru, dodaj sól, tymianek i papryczkę. Gotuj bez przykrycia około 6 minut, aż płyn opadnie do poziomu ryżu."]},
+  {"timer": 18,
+   "en": ["Steam with the peas", "Scatter the frozen peas on top, cover with a tight lid and turn the heat to its lowest. Cook for 18 minutes without lifting the lid."],
+   "pl": ["Dodaj groszek i przykryj", "Rozsyp na wierzchu zamrożony groszek, szczelnie przykryj garnek i zmniejsz ogień do minimum. Gotuj 18 minut i nie podnoś pokrywki."]},
+  {"timer": 10,
+   "en": ["Rest and fluff", "Take the pot off the heat and leave it covered for 10 minutes. Remove the chilli with its cloves and the thyme stalks, then fluff the rice with a fork, mixing in the peas."],
+   "pl": ["Odstaw i rozluźnij ryż", "Zdejmij garnek z ognia i zostaw pod przykryciem na 10 minut. Wyjmij papryczkę z goździkami i gałązki tymianku, a ryż rozluźnij widelcem i wymieszaj z groszkiem."]}
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "slug": "paris-brest",
+ "category": "Dessert",
+ "country": "France",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 80, "cook": 80, "rest": 180},
+ "serves": 8,
+ "kcal_est": 520,
+ "en": {
+  "title": "Paris-Brest",
+  "subtitle": "Choux ring with flaked almonds, filled with hazelnut praline cream",
+  "cuisine": "French",
+  "tags": ["pastry", "nuts", "custard", "for guests"],
+  "intro": "The ring stands for a bicycle wheel: the cake was named after the Paris–Brest–Paris race. Under a crisp lid with almonds sits crème mousseline, a pastry cream whipped with butter and home-made hazelnut praline. It tastes of roasted nuts more than of sugar, and it is a good project for a free Saturday.",
+  "chef_tip": "Praline seems to fail before it works. First you get crumbs, then a dry lump, and only after several minutes of blending does the oil come out and the paste turn runny. Rest the motor if it gets hot. In a hurry, buy 150 g of ready-made hazelnut praline paste.",
+  "make_ahead": "Praline keeps for a month in a jar; the pastry cream can be made a day ahead. Freeze the baked empty ring and crisp it for 5 minutes at 160°C. Once filled, the cake is best the same day.",
+  "pairing": "Strong espresso, or a glass of Vouvray demi-sec.",
+  "inspired_by": "French pâtisseries"
+ },
+ "pl": {
+  "title": "Paris-Brest",
+  "subtitle": "Wieniec z ciasta parzonego z migdałami, przełożony kremem z orzechów laskowych",
+  "cuisine": "francuska",
+  "tags": ["wypieki", "orzechy", "krem", "dla gości"],
+  "intro": "To ciasto ma kształt koła od roweru, bo nazwano je na cześć wyścigu Paryż–Brest–Paryż. Z wierzchu jest chrupiące i obsypane migdałami, a w środku ma krem budyniowy utarty z masłem i domowym praliné, czyli pastą z orzechów laskowych w karmelu. Jest bardziej orzechowe niż słodkie. Zarezerwuj na nie wolną sobotę.",
+  "chef_tip": "Przy praliné łatwo stracić cierpliwość. Najpierw w blenderze są okruchy, potem sucha bryła, a dopiero po kilku minutach orzechy puszczają olej i pasta robi się płynna. Jeśli silnik się grzeje, daj mu odpocząć. Jeśli się spieszysz, kup 150 g gotowej pasty praliné z orzechów laskowych.",
+  "make_ahead": "Praliné wytrzyma miesiąc w słoiku, a krem budyniowy możesz ugotować dzień wcześniej. Upieczony, pusty wieniec można zamrozić, a potem odświeżyć 5 minut w 160°C. Po przełożeniu najlepiej zjeść go tego samego dnia.",
+  "pairing": "Mocne espresso albo kieliszek półwytrawnego vouvray.",
+  "inspired_by": "francuskie cukiernie"
+ },
+ "ingredients": [
+  {"en": "For the praline", "pl": "Praliné", "items": [
+   [100, "g", "hazelnuts", "", "orzechy laskowe", ""],
+   [70, "g", "granulated sugar", "", "cukier", ""]
+  ]},
+  {"en": "For the pastry cream", "pl": "Krem", "items": [
+   [350, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [4, "", "egg yolks", "", "żółtka", ""],
+   [50, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [35, "g", "cornflour", "", "skrobia kukurydziana", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [150, "g", "unsalted butter", "soft, at room temperature", "masło", "miękkie, w temperaturze pokojowej"]
+  ]},
+  {"en": "For the choux ring", "pl": "Ciasto parzone", "items": [
+   [150, "ml", "water", "", "woda", ""],
+   [65, "g", "unsalted butter", "diced", "masło", "pokrojone w kostkę"],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [90, "g", "plain flour", "sifted", "mąka pszenna", "przesiana"],
+   [3, "", "eggs", "medium, about 150 g without shells", "jajka", "średnie, razem ok. 150 g bez skorupek"],
+   [25, "g", "flaked almonds", "", "płatki migdałów", ""],
+   [10, "g", "icing sugar", "for dusting", "cukier puder", "do posypania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Make the praline", "Roast the hazelnuts at 160°C fan for 12 minutes and rub off the skins in a cloth. Melt the granulated sugar in a dry pan to an amber caramel, stir in the nuts and tip onto baking paper. Once cold and hard, break it up and blend for 5–8 minutes to a runny paste."],
+   "pl": ["Zrób praliné", "Praż orzechy 12 minut w 160°C z termoobiegiem i zetrzyj z nich skórki w ściereczce. Na suchej patelni roztop cukier na bursztynowy karmel, wmieszaj orzechy i wyłóż na papier do pieczenia. Gdy masa wystygnie i stwardnieje, połam ją i miksuj 5–8 minut na płynną pastę."]},
+  {"timer": 120,
+   "en": ["Cook the pastry cream", "Whisk the yolks with the caster sugar and cornflour. Heat the milk to just below boiling, whisk it slowly into the yolks and return everything to the pan. Stir over a medium heat until it thickens, then let it bubble for 1 minute. Add the vanilla, cover with cling film touching the surface and cool for 2 hours, down to room temperature."],
+   "pl": ["Ugotuj krem budyniowy", "Rozetrzyj żółtka z cukrem drobnym i skrobią. Podgrzej mleko prawie do wrzenia, powoli wlej do żółtek, mieszając, i przelej z powrotem do rondla. Mieszaj na średnim ogniu, aż krem zgęstnieje, i gotuj jeszcze 1 minutę. Dodaj ekstrakt waniliowy, przykryj folią, tak żeby dotykała kremu, i studź 2 godziny do temperatury pokojowej."]},
+  {"timer": 5,
+   "en": ["Start the choux", "Bring the water, the 65 g of diced butter and the salt to a full boil. Take the pan off the heat, add the flour all at once and beat until smooth. Put it back over a medium heat and stir for 2 minutes to dry the dough, until it leaves a thin film on the base. Cool for 5 minutes."],
+   "pl": ["Zaparz ciasto", "Zagotuj wodę z solą i 65 g masła. Zdejmij rondel z ognia, wsyp naraz całą mąkę i energicznie wymieszaj na gładko. Postaw z powrotem na średnim ogniu i osuszaj ciasto 2 minuty, cały czas mieszając, aż na dnie pojawi się cienki nalot. Studź 5 minut."]},
+  {"timer": null,
+   "en": ["Beat in the eggs", "Beat the eggs in a jug and set aside 1 tablespoon for glazing. Work the rest into the dough little by little, beating well each time. Stop when the dough is glossy and falls from the spoon in a slow V; you may not need all the egg."],
+   "pl": ["Dodaj jajka", "Roztrzep jajka i odłóż 1 łyżkę do posmarowania. Resztę dodawaj do ciasta małymi porcjami, za każdym razem dobrze mieszając. Skończ, gdy ciasto będzie lśniące i zacznie powoli spływać z łyżki, zostawiając na niej trójkąt w kształcie litery V. Może się okazać, że nie zużyjesz całej masy jajecznej."]},
+  {"timer": 50,
+   "en": ["Pipe and bake the ring", "Heat the oven to 170°C fan. Draw a 20 cm circle on baking paper and turn it over. With a 1.5 cm nozzle pipe one ring along the line, a second just inside it and a third on top. Brush with the reserved egg and scatter with the almonds. Bake for 40 minutes without opening the door, then 10 minutes with it slightly ajar. Cool on a rack."],
+   "pl": ["Wyciśnij i upiecz wieniec", "Rozgrzej piekarnik do 170°C z termoobiegiem. Narysuj na papierze do pieczenia koło o średnicy 20 cm i odwróć papier. Rękawem cukierniczym z tylką 1,5 cm wyciśnij jeden pierścień po linii, drugi tuż przy nim od środka, a trzeci na wierzchu. Posmaruj odłożonym jajkiem i posyp migdałami. Piecz 40 minut, nie otwierając drzwiczek, i jeszcze 10 minut przy lekko uchylonych. Studź na kratce."]},
+  {"timer": null,
+   "en": ["Whip the mousseline", "Beat the 150 g of soft butter for 3 minutes, until pale. Add the cooled pastry cream a spoonful at a time, then the praline, whisking until light and smooth. The butter and cream must be equally warm. If the mixture looks curdled, warm the bowl briefly over steam and whisk again."],
+   "pl": ["Utrzyj krem z masłem", "Ucieraj 150 g miękkiego masła 3 minuty, aż zbieleje. Dodawaj po łyżce wystudzony krem budyniowy, potem praliné, i ubijaj, aż masa będzie puszysta i gładka. Masło i krem muszą mieć tę samą temperaturę. Jeśli masa wygląda na zwarzoną, potrzymaj miskę chwilę nad parą i ubijaj dalej."]},
+  {"timer": 60,
+   "en": ["Fill, chill and dust", "Saw the ring in half horizontally with a bread knife. Pipe the cream onto the base in thick swirls with a star nozzle and put the lid on. Chill for 1 hour. Take out 15 minutes before serving, dust with icing sugar and cut into 8 pieces with the bread knife."],
+   "pl": ["Przełóż i schłodź", "Nożem do chleba przekrój wieniec w poziomie. Na spód wyciśnij krem tylką w kształcie gwiazdki, w grubych rozetach, i przykryj górą. Wstaw na 1 godzinę do lodówki. Wyjmij 15 minut przed podaniem, posyp cukrem pudrem i pokrój nożem do chleba na 8 porcji."]}
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "slug": "skillet-cornbread",
+ "category": "Starter",
+ "country": "United States",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 25, "rest": 20},
+ "serves": 8,
+ "kcal_est": 315,
+ "en": {
+  "title": "Skillet Cornbread",
+  "subtitle": "Quick buttermilk cornbread baked in a hot cast-iron pan",
+  "cuisine": "American",
+  "tags": ["bread", "quick", "oven", "sharing"],
+  "intro": "Southern cooks heat the empty pan in the oven first, so the batter sizzles as it goes in and sets into a brown, buttery crust. Inside, the bread is coarse, moist and a little sour from the buttermilk. Whether it may contain sugar is an old argument in the South; two spoonfuls of honey is a compromise. Eat it warm with chili, braised greens or plain butter.",
+  "chef_tip": "Polish cornmeal is often milled as fine as flour. For the proper sandy crumb, replace 80 g of it with coarse polenta. No cast iron? Use a heavy ovenproof pan or a 24 cm metal cake tin.",
+  "make_ahead": "Best on the day it is baked. Wrap leftovers and use them within 2 days, toasted in butter, or freeze the wedges for 2 months.",
+  "pairing": "A glass of cold buttermilk or sweet iced tea.",
+  "inspired_by": "home baking of the American South"
+ },
+ "pl": {
+  "title": "Chleb kukurydziany z patelni",
+  "subtitle": "Szybki cornbread na maślance, pieczony w rozgrzanej żeliwnej patelni",
+  "cuisine": "amerykańska",
+  "tags": ["pieczywo", "szybkie", "z piekarnika", "do dzielenia się"],
+  "intro": "Na amerykańskim Południu do piekarnika najpierw trafia pusta patelnia. Wylane na nią ciasto aż skwierczy i od razu łapie rumianą, maślaną skórkę. W środku chleb jest wilgotny, trochę piaskowy i lekko kwaskowy od maślanki. O to, czy wolno go słodzić, Południowcy kłócą się od pokoleń, więc dwie łyżki miodu niech będą kompromisem. Jedz go na ciepło, do chili albo z samym masłem.",
+  "chef_tip": "Mąka kukurydziana w polskich sklepach jest zwykle bardzo drobna. Jeśli zastąpisz 80 g kaszą kukurydzianą, miąższ będzie przyjemnie ziarnisty. Zamiast żeliwnej patelni sprawdzi się inna ciężka, bez plastikowej rączki, albo metalowa forma o średnicy 24 cm.",
+  "make_ahead": "Najlepszy jest w dniu pieczenia. To, co zostanie, zawiń i zjedz w ciągu 2 dni, najlepiej podsmażone na maśle, albo zamroź w kawałkach na 2 miesiące.",
+  "pairing": "Szklanka zimnej maślanki albo słodka mrożona herbata.",
+  "inspired_by": "domowe wypieki amerykańskiego Południa"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [240, "g", "cornmeal", "yellow", "mąka kukurydziana", "żółta"],
+   [130, "g", "plain flour", "", "mąka pszenna", ""],
+   [3, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [0.5, "tsp", "bicarbonate of soda", "", "soda oczyszczona", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [400, "ml", "buttermilk", "at room temperature", "maślanka", "w temperaturze pokojowej"],
+   [2, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [2, "tbsp", "honey", "", "miód", ""]
+  ]},
+  {"en": "For the pan", "pl": "Patelnia", "items": [
+   [100, "g", "unsalted butter", "in pieces", "masło", "w kawałkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Heat the pan", "Put a cast-iron pan about 25 cm across in the oven and heat it to 200°C fan. Give the pan at least 10 minutes at full temperature, as the crust depends on it."],
+   "pl": ["Rozgrzej patelnię", "Wstaw żeliwną patelnię o średnicy około 25 cm do piekarnika i nagrzej go do 200°C z termoobiegiem. Potem trzymaj ją w środku jeszcze co najmniej 10 minut. Bez gorącej patelni nie będzie skórki."]},
+  {"timer": 10,
+   "en": ["Mix the batter", "Whisk the cornmeal, flour, baking powder, soda and salt in a large bowl. In a jug beat the buttermilk with the eggs and honey, pour into the dry mix and stir until no dry flour shows. Leave for 10 minutes so that the cornmeal swells."],
+   "pl": ["Wymieszaj ciasto", "W dużej misce połącz obie mąki, proszek, sodę i sól. W dzbanku roztrzep maślankę z jajkami i miodem, wlej do suchych składników i mieszaj tylko do chwili, gdy znikną ślady mąki. Odstaw na 10 minut, żeby mąka kukurydziana napęczniała."]},
+  {"timer": 2,
+   "en": ["Melt the butter", "Take the hot pan out with thick gloves, drop in the butter and swirl for 1–2 minutes until it foams and coats the sides. Pour all but about a tablespoon of it into the batter and stir quickly."],
+   "pl": ["Roztop masło", "Załóż grube rękawice, wyjmij gorącą patelnię i wrzuć na nią masło. Obracaj nią 1–2 minuty, aż masło się spieni i pokryje boki. Zostaw na dnie mniej więcej łyżkę, a resztę wlej do ciasta i szybko wymieszaj."]},
+  {"timer": 22,
+   "en": ["Bake the bread", "Scrape the batter into the hot pan, where it should hiss at the edges, and smooth the top. Bake on the middle shelf for 20–22 minutes, until golden and pulling away from the sides. A skewer in the centre should come out clean."],
+   "pl": ["Upiecz", "Przełóż ciasto na gorącą patelnię i wyrównaj wierzch. Na brzegach powinno zasyczeć. Piecz 20–22 minuty na środkowej półce, aż chleb się zezłoci i zacznie odstawać od ścianek. Patyczek wbity w środek ma być suchy."]},
+  {"timer": 10,
+   "en": ["Cool and cut", "Leave the cornbread in the pan for 10 minutes; straight from the oven it crumbles. Cut into 8 wedges and serve warm. Remember that the handle stays hot for a long time."],
+   "pl": ["Przestudź i pokrój", "Zostaw chleb na patelni na 10 minut, bo prosto z pieca się kruszy. Pokrój go na 8 trójkątów i podawaj ciepły. Uważaj na rączkę, bo długo jest gorąca."]}
+ ]
+}

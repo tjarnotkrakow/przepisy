@@ -1,0 +1,77 @@
+{
+ "slug": "khachapuri-adjaruli",
+ "category": "Starter",
+ "country": "Georgia",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 20, "rest": 75},
+ "serves": 4,
+ "kcal_est": 650,
+ "en": {
+  "title": "Khachapuri Adjaruli",
+  "subtitle": "Georgian bread boats filled with melted cheese, egg yolk and butter",
+  "cuisine": "Georgian",
+  "tags": ["cheese", "bread", "sharing", "oven"],
+  "intro": "Adjara lies on the Black Sea, so its khachapuri is shaped like a boat. The bread is baked with a heap of cheese in the middle; the yolk and butter go in at the very end and are stirred into the hot filling at the table. You tear off the crust from the pointed ends inwards and dip it. One large boat is enough for two as a starter.",
+  "chef_tip": "Sulguni is sold in Georgian shops and online. The best stand-in is firm, low-moisture mozzarella, the kind sold in a block; fresh mozzarella in brine lets out too much water and makes the bread soggy.",
+  "make_ahead": "The dough can rise slowly in the fridge for up to 24 hours. Take it out an hour before shaping. Once baked, khachapuri does not wait: eat it straight from the oven.",
+  "pairing": "A dry amber Rkatsiteli, or a cold lager.",
+  "inspired_by": "Adjarian bakeries on the Black Sea"
+ },
+ "pl": {
+  "title": "Chaczapuri adżarskie",
+  "subtitle": "Gruzińskie łódki z ciasta drożdżowego z roztopionym serem, żółtkiem i masłem",
+  "cuisine": "gruzińska",
+  "tags": ["ser", "pieczywo", "do dzielenia się", "z piekarnika"],
+  "intro": "Adżaria leży nad Morzem Czarnym, więc tamtejsze chaczapuri ma kształt łodzi. Ciasto piecze się z górą sera w środku, a żółtko i masło dodaje na samym końcu i miesza z gorącym nadzieniem już przy stole. Potem odrywa się skórkę, zaczynając od czubków, i macza ją w serze. Jedna duża łódka wystarczy na przystawkę dla dwóch osób.",
+  "chef_tip": "Suluguni kupisz w gruzińskich sklepach i w internecie. Najlepiej zastąpi go twarda mozzarella w bloku, taka do pizzy; mozzarella z zalewy puści za dużo wody i ciasto rozmięknie.",
+  "make_ahead": "Ciasto może wyrastać powoli w lodówce, nawet 24 godziny. Wyjmij je godzinę przed formowaniem. Upieczone chaczapuri nie może czekać, trzeba je zjeść prosto z piekarnika.",
+  "pairing": "Wytrawne bursztynowe rkaciteli albo zimny lager.",
+  "inspired_by": "adżarskie piekarnie nad Morzem Czarnym"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [300, "g", "strong white flour", "plus a little for dusting", "mąka pszenna chlebowa", "i trochę do podsypania"],
+   [4, "g", "instant dried yeast", "", "drożdże instant", ""],
+   [1, "tsp", "sugar", "", "cukier", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [190, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [1, "tbsp", "olive oil", "", "oliwa z oliwek", ""]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [200, "g", "sulguni cheese", "coarsely grated", "ser suluguni", "starty na grubych oczkach"],
+   [100, "g", "feta", "crumbled", "feta", "pokruszona"]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [1, "", "egg", "beaten, for brushing", "jajko", "roztrzepane, do posmarowania"],
+   [2, "", "egg yolks", "", "żółtka", ""],
+   [30, "g", "unsalted butter", "", "masło niesolone", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Knead the dough", "Mix the flour, yeast, sugar and salt in a bowl. Pour in the milk and olive oil and bring together, then knead for about 10 minutes, until the dough is soft, smooth and no longer sticks to your hands."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj w misce mąkę, drożdże, cukier i sól. Wlej mleko i oliwę, połącz składniki i wyrabiaj około 10 minut, aż ciasto będzie miękkie, gładkie i przestanie kleić się do rąk."]},
+  {"timer": 60,
+   "en": ["Leave to rise", "Cover the bowl with a cloth and leave in a warm place for about 60 minutes, until doubled in size."],
+   "pl": ["Odstaw do wyrośnięcia", "Przykryj miskę ściereczką i odstaw w ciepłe miejsce na około 60 minut, aż ciasto podwoi objętość."]},
+  {"timer": null,
+   "en": ["Mix the cheeses", "Taste the sulguni first, because some batches are much saltier than others; if yours is very salty, use only half of the feta. Combine the two cheeses."],
+   "pl": ["Wymieszaj sery", "Najpierw spróbuj suluguni, bo raz bywa łagodny, a raz mocno słony. Jeśli jest bardzo słony, daj tylko połowę fety. Wymieszaj oba sery."]},
+  {"timer": null,
+   "en": ["Shape the boats", "Divide the dough in half. On a floured surface roll each piece into an oval about 30 cm long. Roll both long sides in towards the middle to make a rim, then pinch the ends firmly together into points. Move the boats onto a tray lined with paper and open them up in the middle."],
+   "pl": ["Uformuj łódki", "Podziel ciasto na pół. Na posypanym mąką blacie rozwałkuj każdą część na owal długości około 30 cm. Oba dłuższe boki zwiń do środka, żeby powstał rant, a końce mocno zlep w szpic. Przełóż łódki na blachę wyłożoną papierem i rozchyl w środku."]},
+  {"timer": 15,
+   "en": ["Fill and rest", "Divide the cheese between the boats, heaping it up in the middle, and brush the rims with the beaten egg. Leave for 15 minutes while the oven heats to 220°C fan."],
+   "pl": ["Napełnij i odstaw", "Nałóż ser do łódek, z górką pośrodku, i posmaruj ranty roztrzepanym jajkiem. Odstaw na 15 minut, a w tym czasie nagrzej piekarnik do 220°C z termoobiegiem."]},
+  {"timer": 15,
+   "en": ["Bake", "Bake for 13–15 minutes, until the rims are well browned and the cheese is bubbling."],
+   "pl": ["Upiecz", "Piecz 13–15 minut, aż ranty mocno się zrumienią, a ser zacznie bulgotać."]},
+  {"timer": 1,
+   "en": ["Add the yolks", "Make a hollow in the cheese with a spoon, slide a yolk into each boat and return to the oven for 1 minute, just to warm the yolk through."],
+   "pl": ["Dodaj żółtka", "Łyżką zrób w serze wgłębienie, do każdej łódki wsuń żółtko i wstaw do piekarnika jeszcze na 1 minutę, tylko żeby się ogrzało."]},
+  {"timer": null,
+   "en": ["Serve at once", "Put half the butter on each boat and serve immediately. At the table, stir the yolk and butter into the cheese with a fork, then tear off the crust and dip it in."],
+   "pl": ["Podaj od razu", "Na każdą łódkę połóż połowę masła i od razu podaj. Przy stole wymieszaj widelcem żółtko i masło z serem, a potem odrywaj kawałki skórki i maczaj je w środku."]}
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "slug": "eton-mess",
+ "category": "Dessert",
+ "country": "United Kingdom",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 90, "rest": 60},
+ "serves": 6,
+ "kcal_est": 370,
+ "en": {
+  "title": "Eton Mess",
+  "subtitle": "Broken meringue, strawberries and softly whipped cream",
+  "cuisine": "British",
+  "tags": ["summer", "fruit", "for guests"],
+  "intro": "The name is accurate: this is a mess of broken meringue, strawberries and cream, linked with Eton College, where it has been served since the nineteenth century. It cannot be spoiled by clumsy plating, and you can do nearly everything in advance. All that matters is ripe fruit and cream that is not whipped too stiff.",
+  "chef_tip": "Short of time? Use about 150 g of plain shop-bought meringues and start at the strawberry step. If they are very sweet, leave the icing sugar out of the cream.",
+  "make_ahead": "The meringues keep for 1 week in an airtight tin. Fold everything together no more than 15 minutes before serving, because meringue softens quickly in cream.",
+  "pairing": "Sparkling wine, elderflower cordial with sparkling water, or black tea.",
+  "inspired_by": "Eton College and English summer parties"
+ },
+ "pl": {
+  "title": "Eton mess",
+  "subtitle": "Angielski deser z pokruszonej bezy, truskawek i bitej śmietany",
+  "cuisine": "brytyjska",
+  "tags": ["lato", "owoce", "dla gości"],
+  "intro": "„Mess” to po angielsku bałagan i tak ten deser wygląda: połamana beza, truskawki i śmietana wymieszane w jednej misce. Eton to szkoła, w której podaje się go od XIX wieku. Nie musi ładnie wyglądać, a prawie wszystko da się zrobić wcześniej. Ważne są tylko dojrzałe owoce i śmietana ubita niezbyt sztywno.",
+  "chef_tip": "Nie masz czasu na pieczenie? Kup około 150 g zwykłych białych bezików i zacznij od truskawek. Jeśli bezy są bardzo słodkie, nie dodawaj cukru pudru do śmietany.",
+  "make_ahead": "Bezy w szczelnej puszce wytrzymają tydzień. Całość wymieszaj najwyżej 15 minut przed podaniem, bo beza w śmietanie szybko mięknie.",
+  "pairing": "Wino musujące, syrop z kwiatów czarnego bzu z wodą gazowaną albo czarna herbata.",
+  "inspired_by": "Eton College i angielskie letnie przyjęcia"
+ },
+ "ingredients": [
+  {"en": "For the meringue", "pl": "Beza", "items": [
+   [3, "", "egg whites", "at room temperature", "białka jaj", "w temperaturze pokojowej"],
+   [150, "g", "caster sugar", "", "drobny cukier", ""],
+   [1, "tsp", "white wine vinegar", "or lemon juice", "ocet z białego wina", "albo sok z cytryny"]
+  ]},
+  {"en": "For the strawberries", "pl": "Truskawki", "items": [
+   [600, "g", "strawberries", "hulled", "truskawki", "bez szypułek"],
+   [1, "tbsp", "caster sugar", "", "drobny cukier", ""],
+   [1, "tsp", "lemon zest", "", "skórka otarta z cytryny", ""]
+  ]},
+  {"en": "For the cream", "pl": "Śmietana", "items": [
+   [400, "ml", "double cream", "well chilled", "śmietanka 36%", "dobrze schłodzona"],
+   [1, "tbsp", "icing sugar", "", "cukier puder", ""],
+   [0.5, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Whisk the meringue", "Heat the oven to 100°C fan and line a baking tray with paper. In a clean, dry bowl, whisk the egg whites to soft peaks. Add the 150 g of caster sugar 1 tbsp at a time, whisking all the while, until the meringue is stiff and glossy and no longer feels grainy between your fingers. Whisk in the vinegar."],
+   "pl": ["Ubij bezę", "Rozgrzej piekarnik do 100°C z termoobiegiem, blachę wyłóż papierem. W czystej, suchej misce ubij białka na miękką pianę. Dosypuj 150 g drobnego cukru po 1 łyżce, cały czas ubijając, aż piana będzie sztywna i lśniąca, a roztarta w palcach nie zazgrzyta cukrem. Na koniec wmieszaj ocet."]},
+  {"timer": 90,
+   "en": ["Bake", "Spoon the meringue onto the tray in about 12 heaps. Bake for 90 minutes, until the meringues are dry and lift off the paper easily; they should stay white."],
+   "pl": ["Upiecz", "Nałóż łyżką na blachę około 12 kopczyków. Piecz 90 minut, aż bezy wyschną i będą łatwo odchodzić od papieru. Powinny zostać białe."]},
+  {"timer": 60,
+   "en": ["Leave to dry", "Switch off the oven and leave the meringues inside with the door slightly open for about 60 minutes, until completely cool."],
+   "pl": ["Zostaw do wyschnięcia", "Wyłącz piekarnik, uchyl drzwiczki i zostaw bezy w środku na około 60 minut, aż zupełnie wystygną."]},
+  {"timer": 15,
+   "en": ["Prepare the strawberries", "Crush a third of the strawberries with a fork together with 1 tbsp of caster sugar. Cut the rest into quarters, add to the crushed ones with the lemon zest and leave for 15 minutes to release their juice."],
+   "pl": ["Przygotuj truskawki", "Jedną trzecią truskawek rozgnieć widelcem z 1 łyżką drobnego cukru. Resztę pokrój na ćwiartki, dodaj do rozgniecionych razem ze skórką z cytryny i odstaw na 15 minut, żeby puściły sok."]},
+  {"timer": null,
+   "en": ["Whip the cream", "Whip the cold cream with the icing sugar and vanilla until it just holds its shape. Stop early, as it will thicken further when you mix it with the fruit."],
+   "pl": ["Ubij śmietanę", "Zimną śmietankę ubij z cukrem pudrem i wanilią, tylko do chwili, gdy zacznie trzymać kształt. Lepiej skończyć trochę za wcześnie, bo przy mieszaniu z owocami jeszcze zgęstnieje."]},
+  {"timer": null,
+   "en": ["Make the mess", "Break the meringues into pieces of different sizes. Fold most of them and most of the strawberries into the cream with 2–3 strokes, so that streaks of juice remain. Spoon into glasses, top with the remaining fruit and meringue and serve at once."],
+   "pl": ["Zrób bałagan", "Połam bezy na większe i mniejsze kawałki. Większość bezy i truskawek wmieszaj w śmietanę 2–3 ruchami łyżki, tak żeby zostały smugi soku. Nałóż do pucharków, na wierzchu ułóż resztę owoców i bezy. Podawaj od razu."]}
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "slug": "burrata-charred-peaches",
+ "category": "Starter",
+ "country": "Italy",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 25, "rest": 0},
+ "serves": 4,
+ "kcal_est": 650,
+ "en": {
+  "title": "Burrata with Charred Peaches",
+  "subtitle": "Hot peaches, creamy burrata, chilli honey and basil oil",
+  "cuisine": "Italian",
+  "tags": ["summer", "cheese", "fruit", "for guests"],
+  "intro": "Hot peaches from the griddle, creamy burrata, honey with a kick of chilli and bright green basil oil: this is a late-summer starter that needs very little cooking. The peaches should be ripe enough to smell but still firm, or they will fall apart on the griddle. Nectarines work just as well.",
+  "chef_tip": "Take the burrata out of the fridge 30 minutes before serving, as the filling stays stiff when cold. If you cannot find it, use good mozzarella and add a spoonful of mascarpone to each plate.",
+  "make_ahead": "The basil oil keeps for 2 days in the fridge in a closed jar, and chilli honey made with dried flakes keeps for weeks in the cupboard; with fresh chilli, use it the same day. Grill the peaches just before serving.",
+  "pairing": "A dry sparkling wine such as Franciacorta or Prosecco brut.",
+  "inspired_by": "Modern Italian cooking"
+ },
+ "pl": {
+  "title": "Burrata z grillowanymi brzoskwiniami",
+  "subtitle": "Gorące brzoskwinie, kremowy ser, miód z chili i oliwa bazyliowa",
+  "cuisine": "włoska",
+  "tags": ["lato", "ser", "owoce", "dla gości"],
+  "intro": "Gorące brzoskwinie prosto z patelni grillowej, kremowa burrata, miód z odrobiną chili i zielona oliwa z bazylii. To przystawka na koniec lata, przy której prawie nie ma gotowania. Brzoskwinie powinny już pachnieć, ale być jeszcze jędrne, bo inaczej rozpadną się na patelni. Równie dobre będą nektarynki.",
+  "chef_tip": "Wyjmij burratę z lodówki 30 minut przed podaniem, bo zimna ma zbity, twardawy środek. Zamiast niej możesz podać dobrą mozzarellę i dołożyć na każdy talerz łyżkę mascarpone.",
+  "make_ahead": "Oliwa bazyliowa wytrzyma 2 dni w lodówce w zamkniętym słoiku, a miód z suszonym chili kilka tygodni w szafce (ze świeżą papryczką zużyj go tego samego dnia). Brzoskwinie grilluj tuż przed podaniem.",
+  "pairing": "Wytrawne wino musujące, na przykład franciacorta albo prosecco brut.",
+  "inspired_by": "nowoczesna kuchnia włoska"
+ },
+ "ingredients": [
+  {"en": "For the charred peaches", "pl": "Grillowane brzoskwinie", "items": [
+   [4, "", "peaches", "ripe, still firm, halved and stoned", "brzoskwinie", "dojrzałe, ale jędrne, przekrojone na pół, bez pestek"],
+   [1, "tbsp", "olive oil", "for brushing", "oliwa z oliwek", "do posmarowania"],
+   [null, "", "flaky sea salt", "to taste", "sól morska w płatkach", "do smaku"]
+  ]},
+  {"en": "For the basil oil", "pl": "Oliwa bazyliowa", "items": [
+   [40, "g", "fresh basil leaves", "without stalks", "świeże liście bazylii", "bez łodyżek"],
+   [60, "ml", "olive oil", "mild", "oliwa z oliwek", "łagodna"]
+  ]},
+  {"en": "For the chilli honey", "pl": "Miód z chili", "items": [
+   [3, "tbsp", "honey", "runny, mild, such as acacia", "miód", "płynny, łagodny, np. akacjowy"],
+   [1, "tsp", "chilli flakes", "or half a small fresh chilli, finely sliced", "płatki chili", "albo pół małej świeżej papryczki, drobno pokrojonej"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [250, "g", "burrata", "2 balls of 125 g, half per person", "burrata", "2 kulki po 125 g, pół kulki na osobę"],
+   [40, "g", "hazelnuts", "unsalted", "orzechy laskowe", "niesolone"],
+   [200, "g", "sourdough bread", "4 thick slices", "chleb na zakwasie", "4 grube kromki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Toast the hazelnuts", "Toast the hazelnuts in a dry pan over medium heat for 4–5 minutes, shaking it often, until they smell nutty and the skins begin to split. Tip into a tea towel, rub off as much of the skin as you can and chop roughly."],
+   "pl": ["Upraż orzechy", "Orzechy laskowe praż na suchej patelni na średnim ogniu 4–5 minut, często nią potrząsając, aż zaczną pachnieć, a skórki popękają. Przesyp na ściereczkę, potrzyj, żeby pozbyć się skórek, i grubo posiekaj."]},
+  {"timer": null,
+   "en": ["Make the basil oil", "Blend the basil with the 60 ml of olive oil for about 45 seconds until bright green. Stop there, because a hot blender dulls the colour. Pour through a fine sieve or muslin and press gently."],
+   "pl": ["Zrób oliwę bazyliową", "Zmiksuj bazylię z 60 ml oliwy przez około 45 sekund, aż będzie intensywnie zielona. Nie miksuj dłużej, bo od ciepła blendera straci kolor. Przecedź przez gęste sitko lub gazę, lekko dociskając."]},
+  {"timer": 2,
+   "en": ["Warm the honey", "Warm the honey with the chilli flakes and a small pinch of flaky salt in a small pan over low heat for 1–2 minutes, until runny. Do not let it boil. Leave it to infuse while you cook the peaches."],
+   "pl": ["Podgrzej miód", "W małym rondelku na małym ogniu podgrzewaj miód z płatkami chili i małą szczyptą soli przez 1–2 minuty, aż zrobi się rzadki. Nie doprowadzaj do wrzenia. Odstaw, żeby przeszedł smakiem chili."]},
+  {"timer": 10,
+   "en": ["Heat the griddle", "Put a heavy griddle pan over high heat for 10 minutes; a drop of water should sizzle and vanish at once. Brush the cut sides of the peaches with 1 tbsp of olive oil and season them lightly with salt."],
+   "pl": ["Rozgrzej patelnię", "Ustaw ciężką patelnię grillową na dużym ogniu i rozgrzewaj 10 minut. Kropla wody powinna zasyczeć i od razu zniknąć. Przekrojone strony brzoskwiń posmaruj 1 łyżką oliwy i lekko posól."]},
+  {"timer": 4,
+   "en": ["Char the peaches", "Lay the peaches cut side down and leave them alone for 3–4 minutes, until they have dark stripes and begin to soften. Turn them over for 30 seconds, then move them to a plate. Toast the sourdough slices in the same pan."],
+   "pl": ["Zgrilluj brzoskwinie", "Połóż brzoskwinie przekrojoną stroną do dołu i nie ruszaj przez 3–4 minuty, aż pojawią się ciemne paski, a owoce zaczną mięknąć. Odwróć na 30 sekund i przełóż na talerz. Na tej samej patelni opiecz kromki chleba."]},
+  {"timer": null,
+   "en": ["Tear the burrata", "Drain the burrata and tear each ball in half over a plate, so that you catch the cream. Put one half on each of 4 plates and season the creamy centre with a little salt."],
+   "pl": ["Rozerwij burratę", "Odsącz burratę i nad talerzem, żeby nie uciekła śmietanka, rozerwij każdą kulkę na pół. Rozłóż połówki na 4 talerze i lekko posól kremowy środek."]},
+  {"timer": null,
+   "en": ["Assemble and serve", "Put 2 warm peach halves next to each piece of burrata. Spoon over the chilli honey and the basil oil and scatter with hazelnuts. Serve at once with the toast."],
+   "pl": ["Ułóż na talerzach i podaj", "Obok burraty ułóż po 2 ciepłe połówki brzoskwini. Polej miodem z chili i oliwą bazyliową, posyp orzechami. Podawaj od razu z grzankami."]}
+ ]
+}

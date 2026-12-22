@@ -1,6 +1,7 @@
 import { renderRecipe, fmtTime } from './recipe.js';
 import { renderPlanner } from './planner.js';
-import { t, getLang, setLang, applyStatic, countRecipes, courseLine, countCountries } from './i18n.js';
+import { renderShopping, parseMenu, readPeople, defaultPortions } from './shopping.js';
+import { t, getLang, setLang, applyStatic, countRecipes, courseLine, countCountries, unitLabel, CONTINENTS } from './i18n.js';
 
 /* ---------- tiny helpers ---------- */
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -180,6 +181,14 @@ function sortedCountryLabels() {
     .sort((a, b) => a.label.localeCompare(b.label, getLang()));
 }
 
+/** [{ id, label, countries: [{country, label}] }] – only continents and countries that have recipes. */
+function byContinent() {
+  const present = sortedCountryLabels();
+  return Object.entries(CONTINENTS)
+    .map(([id, list]) => ({ id, label: t('continent.' + id), countries: present.filter((c) => list.includes(c.country)) }))
+    .filter((c) => c.countries.length);
+}
+
 /* ---------- featured: a random dish (with a photo when there are any), kept until "Pick another" ---------- */
 let featuredSlug = '';
 function pickFeatured() {
@@ -230,7 +239,7 @@ function homeHTML(q) {
   <div class="hero-copy">
     <p class="label">${esc(t('hero.label'))}</p>
     <h1 class="display">${t('hero.titleHtml')}</h1>
-    <p class="lede">${esc(t('hero.lede'))}</p>
+    <p class="lede">${esc(t('hero.lede', { recipes: countRecipes(recipes.length), countries: countCountries(allCountries().length) }))}</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#recipes">${esc(t('hero.browse'))}</a>
       <button class="btn btn-ghost" type="button" id="pick">${esc(t('hero.pick'))}</button>
@@ -276,7 +285,7 @@ ${featuredHTML(feature)}
   <div id="moreSlot"></div>
 </section>
 
-<section class="countries reveal"><h2>${esc(t('countries.title'))}</h2><div class="country-pills">${buildCountryPills()}</div></section>
+<section class="countries reveal"><h2>${esc(t('countries.title'))}</h2>${buildCountryPills()}</section>
 
 <section class="quote">
   <blockquote>${esc(t('quote.text'))}</blockquote>
@@ -286,13 +295,16 @@ ${featuredHTML(feature)}
 
 function buildCountryOptions(q) {
   const counts = countryCounts(q);
-  const sorted = sortedCountryLabels();
   let html = `<option value=""${!q.country ? ' selected' : ''}>${esc(t('country.all'))}</option>`;
-  sorted.forEach(({ country, label }) => {
-    const n = counts[country] || 0;
-    const sel = q.country === country ? ' selected' : '';
-    const dis = n === 0 && q.country !== country ? ' disabled' : '';
-    html += `<option value="${esc(country)}"${sel}${dis}>${esc(label)} (${n})</option>`;
+  byContinent().forEach((c) => {
+    html += `<optgroup label="${esc(c.label)}">`;
+    c.countries.forEach(({ country, label }) => {
+      const n = counts[country] || 0;
+      const sel = q.country === country ? ' selected' : '';
+      const dis = n === 0 && q.country !== country ? ' disabled' : '';
+      html += `<option value="${esc(country)}"${sel}${dis}>${esc(label)} (${n})</option>`;
+    });
+    html += '</optgroup>';
   });
   return html;
 }
@@ -302,12 +314,15 @@ function buildCountryPills() {
   recipes.forEach((r) => {
     if (r.country) counts[r.country] = (counts[r.country] || 0) + 1;
   });
-  const sorted = sortedCountryLabels();
-  return sorted.map(({ country, label }) => {
-    const n = counts[country] || 0;
+  const pill = ({ country, label }) => {
     const href = queryToHash({ cat: '', diet: '', diff: '', time: '', sort: 'featured', country });
-    return `<a class="country-pill" href="${esc(href)}" data-country="${esc(country)}">${esc(label)} <small>${n}</small></a>`;
-  }).join('');
+    return `<a class="country-pill" href="${esc(href)}" data-country="${esc(country)}">${esc(label)} <small>${counts[country] || 0}</small></a>`;
+  };
+  // one fold-out per continent; the first one starts open
+  return byContinent().map((c, i) => `<details class="continent"${i === 0 ? ' open' : ''}>
+    <summary><span>${esc(c.label)}</span> <small>${esc(countCountries(c.countries.length))}</small></summary>
+    <div class="country-pills">${c.countries.map(pill).join('')}</div>
+  </details>`).join('');
 }
 
 function gridHTML(q) {
@@ -401,9 +416,28 @@ function currentHash() {
   return location.hash || '#/';
 }
 
+let routeToken = 0;   // a slow answer must not paint over the page the reader has moved on to
+
+/** Paint a page that needs data first. draw(data) runs only when the reader is still on the same route. */
+function renderAsync(app, load, draw) {
+  const token = routeToken;
+  app.innerHTML = '<section class="page page-loading" aria-busy="true"></section>';
+  return load().then((data) => {
+    if (token !== routeToken) return;
+    app.innerHTML = '';
+    draw(data);
+    afterRender();
+  }).catch(() => {
+    if (token !== routeToken) return;
+    app.innerHTML = `<section class="page"><h1>${esc(t('load.title'))}</h1><p>${esc(t('load.text'))}</p></section>`;
+  });
+}
+
 function render() {
   const app = $('#app');
-  if (!app) return;
+  if (!app) return Promise.resolve();
+  routeToken += 1;
+  let ready = Promise.resolve();
   const hash = currentHash();
   const [pathPart, queryPart] = hash.replace(/^#/, '').split('?');
   const path = pathPart || '/';
@@ -432,6 +466,9 @@ function render() {
     html = '';
     title = t('title.plan');
     key = path;
+  } else if (path === '/shop') {
+    title = t('title.shop');
+    key = path;
   } else if (path === '/saved') {
     html = savedHTML();
     title = t('title.saved');
@@ -448,10 +485,20 @@ function render() {
   const recipe = path.startsWith('/r/') ? bySlug.get(decodeURIComponent(path.slice(3))) : null;
 
   if (recipe) {
-    app.innerHTML = '';
-    renderRecipe(app, recipe, recipes, { isSaved, toggleSave, toast });
+    ready = renderAsync(app, () => loadRecipe(recipe.slug),
+      (full) => renderRecipe(app, full, recipes, { isSaved, toggleSave, toast }));
   } else if (path === '/plan') {
-    renderPlanner(app, recipes, { t, esc });
+    renderPlanner(app, recipes, { t, esc, bySlug });
+  } else if (path === '/shop') {
+    const people = readPeople();
+    const wanted = parseMenu(new URLSearchParams(queryPart || '').get('d')).filter((m) => bySlug.has(m.slug));
+    if (!wanted.length) app.innerHTML = `<section class="page"><h1>${esc(t('shop.title'))}</h1><p>${esc(t('shop.none'))}</p><p><a class="btn btn-primary" href="#/plan">${esc(t('nav.plan'))}</a></p></section>`;
+    else {
+      ready = renderAsync(app, () => Promise.all([loadProducts(), ...wanted.map((m) => loadRecipe(m.slug))]), ([products, ...full]) => {
+        const menu = full.map((r, i) => ({ recipe: r, portions: wanted[i].portions ?? defaultPortions(r, people) }));
+        renderShopping(app, menu, { t, esc, lang: getLang(), unitLabel, toast, products });
+      });
+    }
   } else {
     app.innerHTML = html;
     if (path === '/' || path === '') paintGrid(q);
@@ -471,6 +518,7 @@ function render() {
   markActiveNav(path, q);
   afterRender();
   lastRouteKey = `${path}?${queryPart || ''}`;
+  return ready;
 }
 
 function markActiveNav(path, q) {
@@ -482,7 +530,7 @@ function markActiveNav(path, q) {
   });
   const planLink = $('.main-nav a[href="#/plan"]');
   if (planLink) {
-    if (path === '/plan') planLink.setAttribute('aria-current', 'page');
+    if (path === '/plan' || path === '/shop') planLink.setAttribute('aria-current', 'page');
     else planLink.removeAttribute('aria-current');
   }
   const savedLink = $('.main-nav a[href="#/saved"]');
@@ -520,24 +568,30 @@ function afterRender() {
 let qIndex = [];
 let qActive = -1;
 
+/** Lower case without diacritics, so that "zurek", "pho" or "creme brulee" find Żurek, Phở and Crème brûlée. */
+const PLAIN = { ł: 'l', đ: 'd', ø: 'o', ı: 'i', æ: 'ae', œ: 'oe', ß: 'ss', ð: 'd', þ: 'th', ə: 'e' };
+const fold = (s) => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’ʻ]/g, '').replace(/[łđøıæœßðþə]/g, (c) => PLAIN[c]);
+
 function buildIndex() {
-  qIndex = recipes.map((r) => {
-    const words = [r.title, r.subtitle, r.cuisine, r.category, r.difficulty, t(`cat.${r.category}`), t(`diff.${r.difficulty}`), t('country.' + r.country), r.country, r.diet ? t('diet.' + r.diet) : '']
-      .concat(r.tags || [])
-      .concat((r.ingredients || []).flatMap((g) => (g.items || g.ings || []).map((i) => i.name || i)))
-      .join(' ')
-      .toLowerCase();
-    return { r, words };
-  });
+  qIndex = recipes.map((r) => ({
+    r,
+    title: fold(r.title),
+    words: fold([r.title, r.subtitle, r.cuisine, r.category, t(`cat.${r.category}`), t(`diff.${r.difficulty}`), t('country.' + r.country), r.country,
+      t('diet.' + r.diet), (r.tags || []).join(' '), r.words].join(' ')),
+  }));
 }
 
+/** Every word must match; hits in the title come first. */
 function searchMatches(term) {
-  const words = term.toLowerCase().split(/\s+/).filter(Boolean);
+  const words = fold(term).split(/\s+/).filter(Boolean);
   if (!words.length) return [];
+  const rank = (x) => (x.title.startsWith(words[0]) ? 0 : words.every((w) => x.title.includes(w)) ? 1 : words.some((w) => x.title.includes(w)) ? 2 : 3);
   return qIndex
-    .filter(({ words: w }) => words.every((word) => w.includes(word)))
+    .filter((x) => words.every((word) => x.words.includes(word)))
+    .map((x, i) => ({ r: x.r, i, k: rank(x) }))
+    .sort((a, b) => a.k - b.k || a.i - b.i)
     .slice(0, 12)
-    .map(({ r }) => r);
+    .map((x) => x.r);
 }
 
 function renderResults(list) {
@@ -809,11 +863,30 @@ document.addEventListener('submit', (e) => {
 
 /* ---------- language ---------- */
 const dataCache = {};
+async function getJSON(url) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.json();
+}
+/** The full recipe (ingredients, steps …) in the current language; the index only has what cards and the planner need. */
+const fullCache = new Map();
+function loadRecipe(slug) {
+  const url = `data/${getLang()}/r/${encodeURIComponent(slug)}.json`;
+  if (!fullCache.has(url)) {
+    const p = getJSON(url);
+    fullCache.set(url, p);
+    p.catch(() => fullCache.delete(url));   // try again next time
+  }
+  return fullCache.get(url);
+}
+let products = null;
+function loadProducts() {
+  if (!products) { products = getJSON('data/shop.json'); products.catch(() => { products = null; }); }
+  return products;
+}
 async function loadRecipes(lang) {
   if (!dataCache[lang]) {
-    const res = await fetch(lang === 'pl' ? 'data/recipes.pl.json' : 'data/recipes.json');
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    dataCache[lang] = await res.json();
+    dataCache[lang] = await getJSON(`data/${lang}/index.json`);
   }
   recipes = dataCache[lang];
   bySlug = new Map(recipes.map((r) => [r.slug, r]));
@@ -836,7 +909,7 @@ document.addEventListener('click', async (e) => {
   const q = $('#q');
   if (q && q.value) renderResults(searchMatches(q.value));
   lastRouteKey = '';
-  render();
+  await render();
   window.scrollTo({ top: y, behavior: 'auto' });
 });
 

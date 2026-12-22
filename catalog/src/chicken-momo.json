@@ -1,0 +1,83 @@
+{
+ "slug": "chicken-momo",
+ "category": "Starter",
+ "country": "Nepal",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 75, "cook": 45, "rest": 30},
+ "serves": 6,
+ "kcal_est": 450,
+ "en": {
+  "title": "Chicken Momo with Tomato Achar",
+  "subtitle": "Juicy steamed chicken dumplings with a roasted tomato and sesame dip",
+  "cuisine": "Nepali",
+  "tags": ["dumplings", "steamed", "chicken", "street food"],
+  "intro": "Everyone in Kathmandu eats momo: office workers, students and taxi drivers all stop for a plate, counted out by the ten. The dumplings came over the mountains from Tibet, but the seasoning is Nepali, with cumin, coriander and tingling timur pepper. Half the pleasure is the achar, a loose, smoky tomato sauce thickened with sesame.",
+  "chef_tip": "Roll each circle thinner at the edge than in the middle, so the pleats are not doughy and the base does not tear. Timur is a cousin of Sichuan pepper with a grapefruit scent; Sichuan pepper from any Asian shop will do.",
+  "make_ahead": "Freeze the raw momos on a floured tray, then bag them for up to 2 months; steam from frozen for 14 minutes. The achar keeps for 3 days in the fridge.",
+  "pairing": "A light lager or hot ginger tea.",
+  "inspired_by": "the momo stalls of Kathmandu"
+ },
+ "pl": {
+  "title": "Momo z kurczakiem i pomidorowym acharem",
+  "subtitle": "Soczyste pierożki na parze z sosem z opiekanych pomidorów i sezamu",
+  "cuisine": "nepalska",
+  "tags": ["pierożki", "na parze", "kurczak", "street food"],
+  "intro": "W Katmandu momo je się na lunch, po szkole i w drodze z pracy, zwykle po dziesięć sztuk na talerzu. Pierożki przyszły zza gór, z Tybetu, ale doprawia się je już po nepalsku: kuminem, kolendrą i pieprzem timur, od którego mrowi język. Połowa przyjemności to achar, rzadki sos z opiekanych pomidorów zagęszczony sezamem.",
+  "chef_tip": "Rozwałkuj krążki tak, żeby brzegi były cieńsze niż środek. Fałdki nie wyjdą wtedy zbyt grube, a spód się nie przerwie. Timur to krewny pieprzu syczuańskiego o zapachu grejpfruta, więc syczuański spokojnie go zastąpi.",
+  "make_ahead": "Surowe momo zamroź na tacy oprószonej mąką i przesyp do woreczka, przechowasz je tak do 2 miesięcy. Nie rozmrażaj ich, tylko od razu gotuj na parze 14 minut. Achar postoi w lodówce 3 dni.",
+  "pairing": "Lekki lager albo gorąca herbata z imbirem.",
+  "inspired_by": "budki z momo w Katmandu"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [400, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "typ 500, plus trochę do podsypywania"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [210, "ml", "warm water", "", "ciepła woda", ""]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [450, "g", "chicken mince", "from the thigh if possible", "mielone mięso z kurczaka", "najlepiej z udek"],
+   [5, "", "spring onions", "finely chopped", "dymek", "drobno posiekanych"],
+   [20, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [4, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [15, "g", "fresh coriander", "finely chopped", "świeża kolendra", "drobno posiekana"],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [4, "tbsp", "cold water", "", "zimna woda", ""]
+  ]},
+  {"en": "For the achar", "pl": "Achar", "items": [
+   [500, "g", "tomatoes", "ripe, whole", "pomidory", "dojrzałe, w całości"],
+   [50, "g", "sesame seeds", "", "sezam", ""],
+   [3, "", "dried red chillies", "", "suszone czerwone papryczki chili", ""],
+   [2, "", "garlic cloves", "peeled", "ząbki czosnku", "obrane"],
+   [1, "tsp", "Sichuan peppercorns", "or Nepali timur", "pieprz syczuański", "albo nepalski timur"],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Knead the dough", "Mix the flour with ½ teaspoon of salt and pour in the warm water. Knead for 8 minutes, until smooth, firm and elastic. Cover with a damp cloth and rest for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z ½ łyżeczki soli i wlej ciepłą wodę. Zagniataj 8 minut, aż ciasto będzie gładkie, zwarte i sprężyste. Przykryj wilgotną ściereczką i odstaw na 30 minut."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Put the chicken, spring onions, ginger, garlic, fresh coriander, cumin, ground coriander, salt and rapeseed oil in a bowl. Add the cold water a spoonful at a time, stirring hard in one direction for 3 minutes, until the mixture is sticky. The water turns to juice inside the dumplings. Keep it in the fridge."],
+   "pl": ["Wyrób farsz", "Włóż do miski mięso, dymkę, imbir, czosnek, świeżą i mieloną kolendrę, kumin, sól i olej. Dolewaj zimną wodę po łyżce i mieszaj energicznie w jedną stronę przez 3 minuty, aż masa zrobi się lepka. Ta woda zamieni się w pierożkach w sok. Wstaw farsz do lodówki."]},
+  {"timer": 15,
+   "en": ["Char the tomatoes", "Lay the tomatoes under a very hot grill or in a dry cast-iron pan and cook for about 15 minutes, turning, until the skins are blackened in places and the flesh is soft. Slip off the loosest skins."],
+   "pl": ["Opiecz pomidory", "Ułóż pomidory pod mocno rozgrzanym grillem w piekarniku albo na suchej żeliwnej patelni. Opiekaj około 15 minut, obracając, aż skórka miejscami sczernieje, a miąższ zmięknie. Zdejmij tę skórkę, która sama odchodzi."]},
+  {"timer": 4,
+   "en": ["Blend the achar", "Toast the sesame in a dry pan for 3–4 minutes, until golden, adding the dried chillies and peppercorns for the last minute. Grind to a powder, then blend with the tomatoes, peeled garlic, lemon juice and ½ teaspoon of salt. The achar should pour; add a little water if it is too thick."],
+   "pl": ["Zmiksuj achar", "Praż sezam na suchej patelni 3–4 minuty na złoto, a na ostatnią minutę dorzuć suszone papryczki i pieprz. Zmiel wszystko na proszek i zmiksuj z pomidorami, obranym czosnkiem, sokiem z cytryny i ½ łyżeczki soli. Achar powinien dać się lać. Jeśli jest za gęsty, dodaj trochę wody."]},
+  {"timer": null,
+   "en": ["Roll the circles", "Roll the dough into a rope and cut it into 36 pieces of about 17 g each. Keep them covered. On a lightly floured board, roll each into a circle 8–9 cm across, with a thin edge and a slightly thicker middle."],
+   "pl": ["Rozwałkuj krążki", "Uformuj z ciasta wałek i pokrój go na 36 kawałków, po około 17 g. Trzymaj je pod ściereczką. Na lekko oprószonym mąką blacie rozwałkuj każdy na krążek o średnicy 8–9 cm, z cienkim brzegiem i trochę grubszym środkiem."]},
+  {"timer": null,
+   "en": ["Pleat the momos", "Put a heaped teaspoon of filling, about 18 g, in the middle of a circle. Pinch the edge into small pleats, turning the dumpling as you go, and twist the top shut like a little purse. Set the finished ones on a floured tray under a cloth."],
+   "pl": ["Ulep momo", "Na środek krążka nałóż czubatą łyżeczkę farszu, około 18 g. Obracając pierożek w dłoni, zbieraj brzeg w małe fałdki i na końcu skręć je u góry jak sakiewkę. Gotowe odkładaj na tacę oprószoną mąką i przykrywaj ściereczką."]},
+  {"timer": 11,
+   "en": ["Steam and serve", "Oil two tiers of a steamer or line them with baking paper. Arrange the momos 2 cm apart and steam over boiling water for 10–11 minutes, until the dough is shiny and no longer sticky and the filling has reached 74°C. Steam the second batch the same way. Serve 6 each, very hot, with the achar."],
+   "pl": ["Ugotuj na parze i podaj", "Dwa poziomy parowaru natłuść albo wyłóż papierem do pieczenia. Układaj momo co 2 cm i gotuj na parze nad wrzątkiem 10–11 minut, aż ciasto będzie lśniące i przestanie się kleić, a farsz osiągnie 74°C. Drugą partię ugotuj tak samo. Podawaj bardzo gorące, po 6 na osobę, z acharem."]}
+ ]
+}

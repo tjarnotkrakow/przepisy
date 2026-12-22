@@ -1,0 +1,91 @@
+{
+ "slug": "bandeja-paisa",
+ "category": "Main",
+ "country": "Colombia",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 45, "cook": 150, "rest": 720},
+ "serves": 4,
+ "kcal_est": 1670,
+ "en": {
+  "title": "Bandeja Paisa",
+  "subtitle": "Antioquian platter of beans, rice, minced beef, pork crackling, chorizo, egg and plantain",
+  "cuisine": "Colombian",
+  "tags": ["beans", "pork", "beef", "for guests"],
+  "intro": "Paisas are the people of Antioquia, the mountain region around Medellín, and bandeja is the tray or oval platter this comes on. There is so much of it that it is eaten at midday, and nobody plans much for the afternoon. The beans hold it together: thick, stewed with tomato and spring onion, and spooned up with everything else, from the crackling to the sweet fried plantain.",
+  "chef_tip": "Organise it backwards: beans and hogao can be made the day before, crackling and rice look after themselves, and only the chorizo, plantain and eggs are fried at the last minute. Ask the butcher for pork belly with the skin on, or there will be no crackling.",
+  "make_ahead": "The beans are better on the second day and freeze well for 3 months. The hogao keeps for 4 days in the fridge. Everything else should be cooked fresh.",
+  "pairing": "A cold light lager, or aguapanela: panela dissolved in hot water and served over ice with lime.",
+  "inspired_by": "Antioquian country lunches"
+ },
+ "pl": {
+  "title": "Bandeja paisa",
+  "subtitle": "Kolumbijski półmisek: fasola, ryż, mielona wołowina, skwarek z boczku, chorizo, jajko i plantan",
+  "cuisine": "kolumbijska",
+  "tags": ["strączki", "wieprzowina", "wołowina", "dla gości"],
+  "intro": "Paisas to mieszkańcy Antioquii, górzystego regionu wokół Medellín, a bandeja to taca albo półmisek. Jedzenia jest na nim tyle, że podaje się go w południe i na resztę dnia niczego się już nie planuje. Najważniejsza jest fasola: gęsta, duszona z pomidorami i dymką. Miesza się ją na talerzu z całą resztą, od chrupiącego boczku po słodkie smażone plantany.",
+  "chef_tip": "Rozplanuj pracę od końca. Fasolę i hogao zrób dzień wcześniej, boczek i ryż prawie nie wymagają uwagi, a na ostatnią chwilę zostaw tylko chorizo, plantany i jajka. Boczek kup ze skórą, bo bez niej nie wyjdzie chicharrón, czyli chrupiący skwarek.",
+  "make_ahead": "Fasola następnego dnia jest jeszcze lepsza, a w zamrażarce wytrzyma 3 miesiące. Hogao przechowasz w lodówce do 4 dni. Pozostałe dodatki przygotuj na świeżo.",
+  "pairing": "Zimne, lekkie piwo albo aguapanela, czyli panela rozpuszczona w gorącej wodzie, podana z lodem i limonką.",
+  "inspired_by": "wiejskie obiady w Antioquii"
+ },
+ "ingredients": [
+  {"en": "For the beans and hogao", "pl": "Fasola i hogao", "items": [
+   [250, "g", "dried red kidney beans", "soaked overnight", "czerwona fasola sucha", "namoczona przez noc"],
+   [1500, "ml", "water", "plus more for soaking", "woda", "plus woda do namoczenia"],
+   [3, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [5, "", "spring onions", "chopped", "dymek", "posiekanych"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [400, "g", "tomatoes", "grated or finely chopped", "pomidory", "starte albo drobno posiekane"],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [2, "tsp", "fine sea salt", "for the beans, hogao and mince", "drobna sól morska", "do fasoli, hogao i mięsa"]
+  ]},
+  {"en": "For the meats", "pl": "Mięsa", "items": [
+   [350, "g", "pork belly", "skin on, in one piece", "surowy boczek", "ze skórą, w jednym kawałku"],
+   [0.5, "tsp", "bicarbonate of soda", "", "soda oczyszczona", ""],
+   [0.5, "tsp", "fine sea salt", "for the pork belly", "drobna sól morska", "do boczku"],
+   [250, "ml", "water", "for the pork belly", "woda", "do boczku"],
+   [300, "g", "beef mince", "", "mielona wołowina", ""],
+   [200, "g", "chorizo", "4 small fresh sausages, about 50 g each", "chorizo", "4 małe surowe kiełbaski po ok. 50 g; albo surowa biała kiełbasa z wędzoną papryką"]
+  ]},
+  {"en": "For the rice and arepas", "pl": "Ryż i arepy", "items": [
+   [280, "g", "long-grain rice", "rinsed", "ryż długoziarnisty", "opłukany"],
+   [520, "ml", "water", "for the rice", "woda", "do ryżu"],
+   [120, "g", "precooked white cornmeal", "masarepa, not ordinary cornmeal", "mąka kukurydziana na arepy (masarepa)", "zwykła mąka kukurydziana się nie nadaje"],
+   [200, "ml", "warm water", "for the arepas", "ciepła woda", "do arep"],
+   [1, "tsp", "fine sea salt", "half for the rice, half for the arepas", "drobna sól morska", "pół do ryżu, pół do arep"]
+  ]},
+  {"en": "To finish the platter", "pl": "Na półmisek", "items": [
+   [2, "", "plantains", "very ripe, about 200 g each", "plantany", "bardzo dojrzałe, po ok. 200 g"],
+   [4, "", "eggs", "", "jajka", ""],
+   [4, "tbsp", "neutral oil", "for frying the plantains and eggs", "olej o neutralnym smaku", "do smażenia plantanów i jajek"],
+   [1, "", "avocado", "large, ripe", "awokado", "duże, dojrzałe"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 90,
+   "en": ["Cook the beans", "Drain the soaked beans, cover with 1500 ml of fresh water and boil hard for 10 minutes. Turn the heat down and simmer, partly covered, for about 80 minutes, until completely soft. Top up with hot water if they start to show above the liquid."],
+   "pl": ["Ugotuj fasolę", "Odcedź namoczoną fasolę, zalej 1500 ml świeżej wody i gotuj 10 minut na dużym ogniu. Zmniejsz ogień, częściowo przykryj i gotuj jeszcze około 80 minut, aż będzie zupełnie miękka. Gdy zacznie wystawać z wody, dolej gorącej."]},
+  {"timer": 12,
+   "en": ["Make the hogao", "Heat 3 tablespoons of oil and soften the spring onions and garlic for 3 minutes. Add the tomatoes, cumin and 1 tsp of salt and cook for 12 minutes, until thick and glossy. This is hogao, the base of half the Colombian kitchen."],
+   "pl": ["Zrób hogao", "Na 3 łyżkach oleju zeszklij dymkę z czosnkiem, około 3 minut. Dodaj pomidory, kumin i 1 łyżeczkę soli, smaż 12 minut, aż sos zgęstnieje i zacznie błyszczeć. To właśnie hogao, od którego zaczyna się pół kolumbijskiej kuchni."]},
+  {"timer": 20,
+   "en": ["Thicken the beans", "Stir half the hogao and another half teaspoon of salt into the beans. Crush a ladleful against the side of the pan and simmer uncovered for 20 minutes, until the sauce coats the beans."],
+   "pl": ["Zagęść fasolę", "Wmieszaj do fasoli połowę hogao i pół łyżeczki soli. Chochlę fasoli rozgnieć o ściankę garnka. Gotuj bez przykrycia 20 minut, aż sos zgęstnieje i oblepi ziarna."]},
+  {"timer": 55,
+   "en": ["Crisp the pork belly", "Cut the belly into 4 strips and slash the meat every 2 cm, down to the skin but not through it. Rub with its salt and the bicarbonate. Lay in a pan with 250 ml of water and simmer for about 40 minutes until dry, then fry in its own fat for 15 minutes, turning, until the skin is crisp."],
+   "pl": ["Wysmaż boczek", "Pokrój boczek na 4 paski. Mięso ponacinaj co 2 cm aż do skóry, ale jej nie przecinaj. Natrzyj odmierzoną solą i sodą, włóż do rondla z 250 ml wody i gotuj około 40 minut, aż woda odparuje. Potem smaż go 15 minut we własnym tłuszczu i obracaj, aż skóra będzie chrupiąca."]},
+  {"timer": 25,
+   "en": ["Cook the rice", "Bring the rice to the boil with 520 ml of water and half a teaspoon of salt. Cover tightly and cook on the lowest heat for 15 minutes, then leave off the heat for 10 minutes and fluff up."],
+   "pl": ["Ugotuj ryż", "Zagotuj ryż w 520 ml wody z połową łyżeczki soli. Przykryj szczelnie i trzymaj 15 minut na najmniejszym ogniu, potem 10 minut poza ogniem. Spulchnij widelcem."]},
+  {"timer": 12,
+   "en": ["Shape and toast the arepas", "Mix the cornmeal, warm water and half a teaspoon of salt, wait 5 minutes and knead until smooth. Shape 4 flat cakes, 9 cm across. Cook in a dry pan over a medium heat for 6 minutes on each side, until spotted with brown."],
+   "pl": ["Zrób arepy", "Wymieszaj masarepę z ciepłą wodą i połową łyżeczki soli, odczekaj 5 minut i zagnieć na gładko. Uformuj 4 płaskie placki o średnicy 9 cm. Piecz na suchej patelni, na średnim ogniu, po 6 minut z każdej strony, aż pojawią się brązowe plamki."]},
+  {"timer": 10,
+   "en": ["Fry the mince", "Fry the mince in a hot pan without extra fat for 6 minutes, breaking it up very finely. Add the rest of the hogao and the last half teaspoon of salt and cook for 4 minutes, until moist but not wet."],
+   "pl": ["Podsmaż mięso", "Mieloną wołowinę smaż na mocno rozgrzanej patelni bez tłuszczu 6 minut, rozdrabniając ją jak najdrobniej. Dodaj resztę hogao i ostatnie pół łyżeczki soli. Po 4 minutach mięso ma być wilgotne, ale bez sosu."]},
+  {"timer": 20,
+   "en": ["Fry the rest and serve", "Cook the chorizo over a medium heat for 10–12 minutes, to 70°C inside. Fry the plantains, sliced on the diagonal, in the oil for 2–3 minutes a side, then the eggs in the same pan. Put beans and rice on 4 large plates, arrange everything around them and finish with avocado."],
+   "pl": ["Usmaż resztę i podaj", "Chorizo smaż na średnim ogniu 10–12 minut, do 70°C w środku. Plantany pokrój ukośnie i smaż na oleju po 2–3 minuty z każdej strony, a na tej samej patelni usmaż potem jajka. Na 4 duże talerze nałóż fasolę i ryż, wokół ułóż całą resztę, na koniec awokado."]}
+ ]
+}

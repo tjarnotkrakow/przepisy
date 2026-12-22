@@ -1,0 +1,75 @@
+{
+ "slug": "romazava",
+ "category": "Soup",
+ "country": "Madagascar",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 140, "rest": 0},
+ "serves": 6,
+ "kcal_est": 480,
+ "en": {
+  "title": "Romazava",
+  "subtitle": "Clear beef broth with tomatoes, ginger and a heap of peppery greens, with rice",
+  "cuisine": "Malagasy",
+  "tags": ["beef", "clear soup", "rice", "family dinner"],
+  "intro": "Madagascar's national dish is a plain-looking broth of beef and leaves with a surprise in it. One of the greens, paracress or brèdes mafane, makes the lips and tongue tingle like a mild electric current. Outside the island a little Sichuan pepper gives a similar effect. The soup itself is light and gingery, and it is eaten with, or over, a big plate of white rice.",
+  "chef_tip": "If you can get paracress, use 100 g of leaves and buds in place of the same weight of rocket and leave out the Sichuan pepper. The plant grows easily from seed in a pot, sold as toothache plant.",
+  "make_ahead": "Cook the beef and broth up to 2 days ahead; the fat sets on top and is easy to lift off. Add the greens only when you reheat it.",
+  "pairing": "Ranovola, the Malagasy drink of water boiled with toasted rice, or a light lager.",
+  "inspired_by": "Home cooking of the Malagasy highlands"
+ },
+ "pl": {
+  "title": "Romazava",
+  "subtitle": "Klarowny wywar wołowy z pomidorami, imbirem i dużą ilością zieleniny, podawany z ryżem",
+  "cuisine": "malgaska",
+  "tags": ["wołowina", "zupa czysta", "ryż", "rodzinny obiad"],
+  "intro": "Na pierwszy rzut oka to zwykły rosół z wołowiną i zieleniną, ale do narodowego dania Madagaskaru trafiają też liście brèdes mafane, od których wargi i język mrowią, jakby przeszedł po nich słaby prąd. W Polsce trudno je kupić, ale podobnie działa odrobina pieprzu syczuańskiego. Sam wywar jest lekki i imbirowy. Je się go z dużą porcją białego ryżu, który można też od razu zalać zupą.",
+  "chef_tip": "Brèdes mafane to akmella (Acmella oleracea), zwana też rośliną na ból zęba. Świeżej raczej nie kupisz, ale nasiona są w sklepach internetowych, a do uprawy wystarczy doniczka na balkonie. Weź 100 g liści i kwiatów zamiast takiej samej ilości rukoli i pomiń pieprz syczuański.",
+  "make_ahead": "Mięso z wywarem możesz ugotować 2 dni wcześniej. Tłuszcz zastygnie na wierzchu i łatwo go zdejmiesz. Liście dodaj dopiero przy odgrzewaniu.",
+  "pairing": "Ranovola, malgaski napój z wody zagotowanej z przypieczonym ryżem, albo lekki lager.",
+  "inspired_by": "domowa kuchnia malgaskich wyżyn"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [800, "g", "beef shin", "or brisket, in 3 cm cubes", "pręga wołowa", "albo mostek, w kostkę 3 cm"],
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [2, "", "onions", "finely chopped, about 250 g in total", "cebule", "drobno posiekane, razem ok. 250 g"],
+   [5, "", "garlic cloves", "finely chopped", "ząbków czosnku", "drobno posiekanych"],
+   [25, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [2000, "ml", "water", "", "woda", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [300, "g", "tomatoes", "diced", "pomidory", "w kostkę"],
+   [200, "g", "spinach", "coarsely torn", "szpinak", "grubo porwany"],
+   [150, "g", "rocket", "or watercress", "rukola", "albo rukiew wodna"],
+   [0.5, "tsp", "Sichuan peppercorns", "finely crushed; in place of paracress", "pieprz syczuański", "drobno utłuczony; zamiast brèdes mafane"]
+  ]},
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [360, "g", "long-grain rice", "rinsed", "ryż długoziarnisty", "wypłukany"],
+   [600, "ml", "water", "", "woda", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Brown the beef", "Pat the beef dry. Heat the oil in a large pot over a high heat and brown the cubes in two batches, about 5 minutes each. Do not crowd the pot, or the meat will boil in its own juice."],
+   "pl": ["Obsmaż mięso", "Osusz wołowinę. W dużym garnku mocno rozgrzej olej i zrumień mięso w dwóch partiach, każdą około 5 minut. Nie wkładaj wszystkiego naraz, bo mięso zacznie się gotować we własnym soku."]},
+  {"timer": 6,
+   "en": ["Add the aromatics", "Return all the beef to the pot, lower the heat and add the onions. Cook for 4 minutes, then add the garlic and half the ginger and stir for 2 minutes, until fragrant but not brown."],
+   "pl": ["Dodaj cebulę i imbir", "Włóż całe mięso z powrotem do garnka, zmniejsz ogień i dodaj cebulę. Smaż 4 minuty, potem dorzuć czosnek i połowę imbiru. Mieszaj 2 minuty, tak żeby zapachniały, ale się nie przypaliły."]},
+  {"timer": 100,
+   "en": ["Simmer the broth", "Pour in the 2000 ml of water, add 2 teaspoons of salt and bring slowly to a simmer. Skim off the foam. Cover, leaving a small gap, and cook over a low heat for 90–100 minutes, until the beef is tender. It should barely bubble; that keeps the broth clear."],
+   "pl": ["Gotuj wywar", "Wlej 2000 ml wody, dodaj 2 łyżeczki soli i powoli doprowadź do wrzenia. Zbierz pianę. Przykryj, zostawiając szparę, i gotuj na małym ogniu 90–100 minut, do miękkości mięsa. Wywar ma tylko pyrkać, wtedy zostanie klarowny."]},
+  {"timer": 15,
+   "en": ["Cook the rice", "About 30 minutes before the end, put the rice in a pot with 600 ml of water and half a teaspoon of salt. Bring to the boil, cover and cook over the lowest heat for 15 minutes. Take off the heat and leave covered."],
+   "pl": ["Ugotuj ryż", "Około 30 minut przed końcem wsyp ryż do osobnego garnka, wlej 600 ml wody i dodaj pół łyżeczki soli. Zagotuj, przykryj i trzymaj 15 minut na najmniejszym ogniu. Zdejmij z palnika, ale nie odkrywaj."]},
+  {"timer": 10,
+   "en": ["Add the tomatoes", "Stir the tomatoes and the rest of the ginger into the soup and simmer uncovered for 10 minutes. The tomatoes should soften but still be visible as pieces."],
+   "pl": ["Dodaj pomidory", "Do zupy wrzuć pomidory i resztę imbiru. Gotuj bez przykrycia 10 minut. Pomidory mają zmięknąć, ale się nie rozgotować."]},
+  {"timer": 3,
+   "en": ["Stir in the greens", "Add the spinach and rocket by the handful and cook for 2–3 minutes, just until wilted. Add the crushed Sichuan pepper, take the pot off the heat, taste and season with salt."],
+   "pl": ["Wrzuć liście", "Garściami dodaj szpinak i rukolę. Gotuj 2–3 minuty, tylko aż zwiędną. Wsyp utłuczony pieprz syczuański, zdejmij garnek z ognia, spróbuj i w razie potrzeby dosól."]},
+  {"timer": null,
+   "en": ["Serve with rice", "Ladle the soup into deep bowls, sharing out the beef and leaves, and serve the rice on a separate plate. Everyone spoons broth over the rice, or rice into the broth."],
+   "pl": ["Podaj z ryżem", "Rozlej zupę do głębokich misek, równo rozdzielając mięso i liście. Ryż postaw obok na osobnym talerzu. Jedni polewają go wywarem, inni dorzucają po łyżce do zupy."]}
+ ]
+}

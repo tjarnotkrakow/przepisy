@@ -1,0 +1,74 @@
+{
+ "slug": "conchas",
+ "category": "Dessert",
+ "country": "Mexico",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 18, "rest": 170},
+ "serves": 12,
+ "kcal_est": 400,
+ "en": {
+  "title": "Conchas",
+  "subtitle": "Soft sweet buns with a crumbly sugar crust scored like a shell, vanilla and chocolate",
+  "cuisine": "Mexican",
+  "tags": ["bread", "breakfast", "oven", "chocolate"],
+  "intro": "In a Mexican bakery you take a tray and tongs and pick your own pan dulce, and conchas usually go first. The bun is close to brioche but lighter and less buttery. The sweetest part is on top, a layer of short, sandy paste that cracks along the cuts as the dough rises. Half of these are vanilla, half are chocolate.",
+  "chef_tip": "The butter for the crust should be soft, not melted, or the pattern will run off the bun. If the paste sticks to your hands, press it between two pieces of baking paper. A concha cutter makes the shell lines in one go, but a small knife is enough.",
+  "make_ahead": "The dough can rise slowly in the fridge overnight; shape it cold and allow 90 minutes for the second rise. Conchas are best on the day, but freeze well for 2 months.",
+  "pairing": "Hot chocolate with cinnamon, or milky coffee, for dunking.",
+  "inspired_by": "Mexican neighbourhood bakeries"
+ },
+ "pl": {
+  "title": "Conchas",
+  "subtitle": "Miękkie słodkie bułeczki z kruchą skorupką naciętą jak muszla, waniliowe i kakaowe",
+  "cuisine": "meksykańska",
+  "tags": ["pieczywo", "na śniadanie", "z piekarnika", "czekolada"],
+  "intro": "W meksykańskiej piekarni klient bierze tacę i szczypce i sam wybiera słodkie bułki, a conchas znikają zwykle pierwsze. Nazwa znaczy „muszle”. Ciasto przypomina nasze drożdżowe na maśle, a najsłodsza jest krucha, piaskowa skorupka, która pęka wzdłuż nacięć, kiedy bułka rośnie. Z tej porcji wyjdzie sześć waniliowych i sześć kakaowych.",
+  "chef_tip": "Masło na skorupkę ma być miękkie, ale nie roztopione, bo wzór spłynie z bułki. Jeśli masa klei się do rąk, spłaszczaj ją między dwoma kawałkami papieru do pieczenia. W Meksyku używa się specjalnej wykrawaczki z wzorem muszli, w domu wystarczy mały nóż.",
+  "make_ahead": "Ciasto może rosnąć przez noc w lodówce. Formuj je zimne i daj mu 90 minut na drugie wyrastanie. Bułki są najlepsze w dniu pieczenia, ale można je zamrozić na 2 miesiące.",
+  "pairing": "Gorąca czekolada z cynamonem albo kawa z mlekiem, do maczania.",
+  "inspired_by": "osiedlowe piekarnie w Meksyku"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "strong white flour", "", "mąka pszenna chlebowa", ""],
+   [100, "g", "granulated sugar", "", "cukier", ""],
+   [7, "g", "instant dried yeast", "", "drożdże instant", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [180, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [2, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [2, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [100, "g", "unsalted butter", "soft, in cubes", "masło", "miękkie, w kostkach"]
+  ]},
+  {"en": "For the shell crust", "pl": "Skorupka", "items": [
+   [120, "g", "plain flour", "", "mąka pszenna", ""],
+   [100, "g", "icing sugar", "", "cukier puder", ""],
+   [100, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [10, "g", "unsweetened cocoa powder", "", "kakao", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 18,
+   "en": ["Knead the dough", "Mix the strong flour, granulated sugar, yeast and salt in a bowl. Add the milk, eggs and 2 teaspoons of vanilla and knead for 8 minutes. Work in the 100 g of soft butter a few cubes at a time, then knead for another 10 minutes, until the dough is smooth, stretchy and comes away from the bowl."],
+   "pl": ["Wyrób ciasto", "Wymieszaj w misce mąkę chlebową, cukier, drożdże i sól. Dodaj mleko, jajka i 2 łyżeczki ekstraktu waniliowego, wyrabiaj 8 minut. Potem po kilka kostek dodawaj 100 g miękkiego masła i wyrabiaj jeszcze 10 minut, aż ciasto będzie gładkie, elastyczne i zacznie odchodzić od miski."]},
+  {"timer": 90,
+   "en": ["Let the dough rise", "Shape the dough into a ball, cover and leave in a warm place for about 90 minutes, until doubled in size."],
+   "pl": ["Odstaw do wyrośnięcia", "Uformuj z ciasta kulę, przykryj i zostaw w ciepłym miejscu na około 90 minut, aż podwoi objętość."]},
+  {"timer": null,
+   "en": ["Make the crust paste", "Beat the other 100 g of butter with the icing sugar and 1 teaspoon of vanilla until pale. Stir in 110 g of the plain flour. Divide in half: work the remaining 10 g of flour into one part and the cocoa into the other. Both should feel like soft modelling clay. Shape 6 balls from each."],
+   "pl": ["Przygotuj masę na skorupki", "Utrzyj pozostałe 100 g masła z cukrem pudrem i 1 łyżeczką ekstraktu waniliowego na jasną masę. Wmieszaj 110 g mąki pszennej. Podziel masę na pół: do jednej części dodaj ostatnie 10 g mąki, do drugiej kakao. Obie mają być miękkie jak plastelina. Z każdej zrób 6 kulek."]},
+  {"timer": null,
+   "en": ["Shape the buns", "Knock the air out of the dough and divide it into 12 pieces of about 80 g. Roll each into a tight, smooth ball and set them well apart on two trays lined with baking paper. Flatten them slightly with your palm."],
+   "pl": ["Uformuj bułki", "Odgazuj ciasto i podziel je na 12 części po około 80 g. Z każdej zrób gładką, napiętą kulkę. Ułóż je w dużych odstępach na dwóch blachach wyłożonych papierem do pieczenia i lekko spłaszcz dłonią."]},
+  {"timer": 60,
+   "en": ["Cover, score and rise again", "Press each ball of paste into a disc about 8 cm wide, lay it on a bun and press gently so that it sticks. With a small knife cut curved lines into the crust, like the ribs of a shell, without reaching the dough. Leave uncovered for 45–60 minutes, until puffy."],
+   "pl": ["Nałóż skorupki i natnij wzór", "Rozpłaszcz każdą kulkę masy na krążek o średnicy około 8 cm, połóż na bułce i lekko dociśnij, żeby się przykleił. Małym nożem natnij łukowate linie jak na muszli, ale nie przecinaj samego ciasta. Zostaw bez przykrycia na 45–60 minut, aż bułki wyraźnie urosną."]},
+  {"timer": 18,
+   "en": ["Bake the conchas", "Heat the oven to 170°C fan. Bake both trays for 16–18 minutes, swapping them halfway, until the bases are golden and the exposed dough is light brown. The vanilla crust should stay pale."],
+   "pl": ["Upiecz bułki", "Rozgrzej piekarnik do 170°C z termoobiegiem. Wstaw obie blachy i piecz 16–18 minut, w połowie zamieniając je miejscami. Spody mają być złote, a ciasto między pęknięciami lekko rumiane. Waniliowa skorupka powinna zostać jasna."]},
+  {"timer": 20,
+   "en": ["Cool before eating", "Move the buns to a rack and leave for at least 20 minutes: the crust is fragile while hot and turns crisp and crumbly as it cools. Eat the same day."],
+   "pl": ["Ostudź", "Przełóż bułki na kratkę i odczekaj co najmniej 20 minut. Gorąca skorupka łatwo się łamie, a kiedy wystygnie, robi się krucha i sypka. Zjedz tego samego dnia."]}
+ ]
+}

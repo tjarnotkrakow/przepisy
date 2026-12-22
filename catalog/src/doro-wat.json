@@ -1,0 +1,78 @@
+{
+ "slug": "doro-wat",
+ "category": "Main",
+ "country": "Ethiopia",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 40, "cook": 120, "rest": 30},
+ "serves": 6,
+ "kcal_est": 500,
+ "en": {
+  "title": "Doro Wat",
+  "subtitle": "Ethiopian chicken stew with onions, berbere and hard-boiled eggs",
+  "cuisine": "Ethiopian",
+  "tags": ["stew", "chicken", "spicy", "festive"],
+  "intro": "In Ethiopia doro wat is cooked for Christmas, Easter and important guests. The thick, dark red sauce is mostly onions, cooked down slowly without any fat, and only then joined by spiced butter and berbere, a hot chilli and spice mix. Everyone gets a piece of chicken and a whole egg, and the stew is scooped up with torn pieces of injera, the sour Ethiopian flatbread.",
+  "chef_tip": "No berbere? Mix 3 tablespoons of sweet paprika, 2 teaspoons of cayenne pepper, 1 teaspoon each of ground coriander and ginger, and a pinch each of fenugreek, cardamom, cinnamon and allspice. Go easy on the cayenne if you do not like your food very hot.",
+  "make_ahead": "Doro wat is even better the next day and keeps in the fridge for 3 days. Add the eggs when you reheat it. The spiced butter keeps for a month in a jar in the fridge.",
+  "pairing": "Tej, the Ethiopian honey wine, is traditional; a medium-sweet mead is close to it. A light lager works too.",
+  "inspired_by": "Ethiopian festive cooking"
+ },
+ "pl": {
+  "title": "Doro wat",
+  "subtitle": "Etiopski gulasz z kurczaka z dużą ilością cebuli, przyprawą berbere i jajkami",
+  "cuisine": "etiopska",
+  "tags": ["gulasz", "kurczak", "ostre", "na święta"],
+  "intro": "W Etiopii doro wat gotuje się na Boże Narodzenie, Wielkanoc i dla ważnych gości. Gęsty, ciemnoczerwony sos to przede wszystkim cebula, długo duszona bez tłuszczu. Dopiero potem dodaje się do niej przyprawione masło i berbere, ostrą mieszankę przypraw z chili. Każdy dostaje kawałek kurczaka i całe jajko, a sos nabiera się kawałkami indżery, kwaśnego etiopskiego placka.",
+  "chef_tip": "Nie masz berbere? Wymieszaj 3 łyżki słodkiej papryki, 2 łyżeczki pieprzu cayenne, po 1 łyżeczce mielonej kolendry i imbiru oraz po szczypcie kozieradki, kardamonu, cynamonu i ziela angielskiego. Jeśli nie lubisz bardzo ostrych dań, daj mniej cayenne.",
+  "make_ahead": "Następnego dnia doro wat jest jeszcze lepsze, a w lodówce wytrzyma 3 dni. Jajka dodaj dopiero przy odgrzewaniu. Masło z przyprawami możesz trzymać w słoiku w lodówce przez miesiąc.",
+  "pairing": "W Etiopii pije się do niego tedż, czyli wino miodowe. U nas najbliżej mu do półsłodkiego miodu pitnego; dobry jest też jasny lager.",
+  "inspired_by": "świąteczna kuchnia Etiopii"
+ },
+ "ingredients": [
+  {"en": "For the spiced butter (niter kibbeh)", "pl": "Masło z przyprawami (niter kibbeh)", "items": [
+   [100, "g", "unsalted butter", "", "masło", ""],
+   [4, "", "green cardamom pods", "crushed", "strąki kardamonu", "rozgniecione"],
+   [0.5, "tsp", "fenugreek seeds", "", "nasiona kozieradki", ""],
+   [0.5, "tsp", "ground ginger", "", "imbir mielony", ""],
+   [0.25, "tsp", "ground turmeric", "", "kurkuma", ""]
+  ]},
+  {"en": "For the stew", "pl": "Gulasz", "items": [
+   [1500, "g", "chicken legs", "6 whole legs, skinned, drumsticks and thighs separated", "ćwiartki z kurczaka", "6 sztuk, bez skóry, przeciętych w stawie na pałkę i udziec"],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [1.5, "tsp", "fine sea salt", "plus extra to taste", "drobna sól morska", "plus trochę do smaku"],
+   [1000, "g", "onions", "very finely chopped", "cebule", "bardzo drobno posiekane"],
+   [4, "tbsp", "berbere", "", "berbere", ""],
+   [6, "", "garlic cloves", "finely chopped", "ząbków czosnku", "drobno posiekanych"],
+   [1, "tbsp", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [300, "ml", "chicken stock", "", "bulion drobiowy", ""],
+   [6, "", "eggs", "hard-boiled, peeled", "jajek", "ugotowanych na twardo, obranych"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "injera", "or thin wheat flatbreads", "indżera", "albo cienkie pszenne placki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Marinate the chicken", "Cut 2–3 slashes in each piece of chicken down to the bone. Rub with the lemon juice and 1.5 tsp salt and leave in the fridge for 30 minutes."],
+   "pl": ["Zamarynuj kurczaka", "Natnij każdy kawałek kurczaka w 2–3 miejscach aż do kości. Natrzyj sokiem z cytryny i 1,5 łyżeczki soli i wstaw na 30 minut do lodówki."]},
+  {"timer": 15,
+   "en": ["Make the spiced butter", "Melt the butter in a small pan over your lowest heat. Add the cardamom, fenugreek, ground ginger and turmeric and keep it barely bubbling for 15 minutes, until the milk solids settle on the bottom and turn golden. Strain through a fine sieve; you will have about 6 tbsp."],
+   "pl": ["Przygotuj masło z przyprawami", "Rozpuść masło w rondelku na najmniejszym ogniu. Dodaj kardamon, kozieradkę, mielony imbir i kurkumę i podgrzewaj 15 minut, tak żeby masło ledwo bulgotało, aż na dnie zbierze się złocisty osad. Przecedź przez gęste sitko; zostanie około 6 łyżek."]},
+  {"timer": 40,
+   "en": ["Cook down the onions", "Meanwhile, put the onions in a heavy pot without any fat. Cook over a medium-low heat for about 40 minutes, stirring often, until they collapse into a golden brown paste. If they catch, add a spoonful of the stock. Do not hurry this step, because the onions are the sauce."],
+   "pl": ["Uduś cebulę", "W tym czasie włóż cebulę do garnka z grubym dnem, bez tłuszczu. Duś na niezbyt dużym ogniu około 40 minut, często mieszając, aż zrobi się z niej złotobrązowa pasta. Gdy zacznie przywierać, dodaj łyżkę bulionu. Nie przyspieszaj, bo to właśnie cebula tworzy sos."]},
+  {"timer": 12,
+   "en": ["Fry the berbere", "Add 4 tbsp of the spiced butter and the berbere to the onions. Fry over a low heat for 10 minutes, stirring all the time, because the spices burn easily. Add the garlic and grated ginger and fry for 2 minutes more."],
+   "pl": ["Podsmaż berbere", "Dodaj do cebuli berbere i 4 łyżki przyprawionego masła. Smaż na małym ogniu 10 minut, cały czas mieszając, bo przyprawy łatwo się przypalają. Dorzuć czosnek i starty imbir i smaż jeszcze 2 minuty."]},
+  {"timer": 45,
+   "en": ["Simmer the chicken", "Pour in the rest of the stock, add the chicken and turn it in the sauce. Cover and simmer over a low heat for 45 minutes, turning the pieces once. The meat should come away from the bone easily and be at least 74°C inside. If the sauce is thin, take off the lid for the last 10 minutes."],
+   "pl": ["Uduś kurczaka", "Wlej resztę bulionu, włóż kurczaka i obróć go w sosie. Duś pod przykryciem na małym ogniu 45 minut, w połowie przełóż kawałki na drugą stronę. Mięso ma łatwo odchodzić od kości i mieć w środku co najmniej 74°C. Jeśli sos jest za rzadki, na ostatnie 10 minut zdejmij pokrywkę."]},
+  {"timer": 10,
+   "en": ["Add the eggs", "Prick the eggs all over with a fork so that they take in the sauce. Put them in the pot with the remaining spiced butter, spoon the sauce over them and heat for 10 minutes. Taste and add salt if needed."],
+   "pl": ["Dodaj jajka", "Ponakłuwaj jajka widelcem, żeby lepiej przeszły sosem. Włóż je do garnka razem z resztą masła z przyprawami, polej sosem i podgrzewaj 10 minut. Spróbuj i w razie potrzeby dosól."]},
+  {"timer": null,
+   "en": ["Serve with injera", "Line a large platter with injera and spoon the stew into the middle, giving everyone a whole leg and an egg. Put more injera on the side: you tear it and use it to pick up the meat and sauce."],
+   "pl": ["Podaj z indżerą", "Wyłóż duży półmisek indżerą, a na środek nałóż gulasz, licząc na osobę pałkę, udziec i całe jajko. Obok połóż więcej placków: rwie się je na kawałki i nabiera nimi mięso i sos."]}
+ ]
+}

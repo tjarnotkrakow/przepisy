@@ -1,0 +1,73 @@
+{
+ "slug": "jota",
+ "category": "Soup",
+ "country": "Slovenia",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 125, "rest": 720},
+ "serves": 6,
+ "kcal_est": 450,
+ "en": {
+  "title": "Jota",
+  "subtitle": "Thick sauerkraut soup with borlotti beans, potatoes and smoked ribs",
+  "cuisine": "Slovenian",
+  "tags": ["fermented", "winter", "beans", "pork"],
+  "intro": "On the Karst plateau, where the bora wind blows in winter, people cook jota by the big pot and reheat it for days. Sauerkraut makes it sour, smoked ribs make it salty, and half the beans and potatoes are crushed so that a spoon almost stands in it. The same soup is cooked across the border in Trieste.",
+  "chef_tip": "Cook the sauerkraut in its own pan until the end. Acid stops beans and potatoes from softening, and if everything goes in together the beans stay hard however long you wait.",
+  "make_ahead": "Jota is clearly better on the second day. It keeps for 4 days in the fridge and freezes for 3 months; loosen it with a little water when reheating.",
+  "pairing": "Teran, the dark, sharp red wine of the Karst, and a slice of country bread.",
+  "inspired_by": "farmhouse kitchens of the Karst"
+ },
+ "pl": {
+  "title": "Jota",
+  "subtitle": "Gęsta zupa z kiszonej kapusty, fasoli i ziemniaków na wędzonych żeberkach",
+  "cuisine": "słoweńska",
+  "tags": ["z kiszonką", "zima", "strączki", "wieprzowina"],
+  "intro": "Pomyśl o kapuśniaku z fasolą, tak gęstym, że łyżka prawie w nim stoi. Na słoweńskim Krasie, gdzie zimą wieje bora, jotę gotuje się w dużym garnku i odgrzewa przez kilka dni. Kwas jest od kapusty, sól i dym od wędzonych żeberek, a połowę fasoli i ziemniaków rozgniata się, żeby zagęściły zupę. Tę samą zupę gotują po drugiej stronie granicy, w Trieście.",
+  "chef_tip": "Kapustę gotuj osobno i dodaj na końcu. W kwaśnym wywarze fasola i ziemniaki nie miękną, więc jeśli wrzucisz wszystko razem, fasola zostanie twarda, choćby stała na ogniu pół dnia.",
+  "make_ahead": "Na drugi dzień jota jest wyraźnie lepsza. W lodówce postoi 4 dni, w zamrażarce 3 miesiące. Przy odgrzewaniu rozrzedź ją odrobiną wody.",
+  "pairing": "Teran, ciemne i kwaskowate czerwone wino z Krasu, do tego kromka wiejskiego chleba.",
+  "inspired_by": "wiejskie kuchnie słoweńskiego Krasu"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [200, "g", "dried borlotti beans", "or dried pinto beans", "fasola borlotti sucha", "albo pinto"],
+   [600, "g", "smoked pork ribs", "in 2 or 3 pieces", "wędzone żeberka", "w 2–3 kawałkach"],
+   [2000, "ml", "water", "", "woda", ""],
+   [400, "g", "potatoes", "peeled, in 2 cm cubes", "ziemniaki", "obrane, w kostce 2 cm"],
+   [500, "g", "sauerkraut", "drained and roughly chopped", "kiszona kapusta", "odciśnięta i grubo pokrojona"],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [6, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""]
+  ]},
+  {"en": "To finish", "pl": "Zasmażka", "items": [
+   [3, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [4, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "freshly ground, to taste", "czarny pieprz mielony", "świeżo zmielony, do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the beans", "Cover the beans with plenty of cold water and leave for 12 hours or overnight. Drain and rinse."],
+   "pl": ["Namocz fasolę", "Zalej fasolę dużą ilością zimnej wody i zostaw na 12 godzin, najlepiej na noc. Odcedź ją i opłucz."]},
+  {"timer": 75,
+   "en": ["Cook the beans with the ribs", "Put the beans, ribs and 2 bay leaves in a large pot with 1600 ml of the water. Boil hard for 10 minutes and skim, then lower the heat, half-cover and simmer for about 65 minutes, until the beans are almost tender. Do not add salt; the ribs will do that."],
+   "pl": ["Gotuj fasolę z żeberkami", "Włóż do dużego garnka fasolę, żeberka i 2 liście laurowe, wlej 1600 ml wody. Gotuj 10 minut na dużym ogniu i zbierz pianę. Potem zmniejsz ogień, przykryj garnek nie do końca i gotuj jeszcze około 65 minut, aż fasola będzie prawie miękka. Nie sól, bo żeberka są słone."]},
+  {"timer": 45,
+   "en": ["Cook the sauerkraut separately", "Meanwhile taste the sauerkraut and rinse it briefly if it is very sour. Put it in a second pan with the remaining 400 ml of water, the third bay leaf and the peppercorns. Cover and simmer for 45 minutes, until soft."],
+   "pl": ["Osobno ugotuj kapustę", "Tymczasem spróbuj kapusty i jeśli jest bardzo kwaśna, krótko ją przepłucz. Włóż do drugiego garnka, dolej pozostałe 400 ml wody, dorzuć trzeci liść laurowy i ziarna pieprzu. Gotuj pod przykryciem na małym ogniu 45 minut, do miękkości."]},
+  {"timer": 20,
+   "en": ["Add the potatoes", "Add the potato cubes to the beans and cook for 20 minutes, until both are completely soft. Lift out the ribs and discard the bay leaves."],
+   "pl": ["Dodaj ziemniaki", "Wrzuć ziemniaki do fasoli i gotuj 20 minut, aż i one, i fasola będą zupełnie miękkie. Wyjmij żeberka i liście laurowe."]},
+  {"timer": null,
+   "en": ["Mash half and strip the ribs", "Crush about half of the beans and potatoes against the side of the pot with a masher. Pull the meat off the ribs, cut it into bite-sized pieces and return it to the soup."],
+   "pl": ["Rozgnieć połowę, obierz żeberka", "Tłuczkiem do ziemniaków rozgnieć w garnku mniej więcej połowę fasoli i ziemniaków. Mięso oddziel od kości, pokrój na nieduże kawałki i wrzuć z powrotem do zupy."]},
+  {"timer": 3,
+   "en": ["Fry the garlic and flour", "Heat the olive oil in a small pan, add the flour and stir for 2 minutes until light brown. Add the garlic, count to 30 and loosen with a ladle of soup. Whisk smooth."],
+   "pl": ["Zrób zasmażkę", "Na małej patelni rozgrzej oliwę, wsyp mąkę i mieszaj 2 minuty, aż lekko zbrązowieje. Dodaj czosnek, policz do 30 i rozprowadź zasmażkę chochlą zupy, żeby nie było grudek."]},
+  {"timer": 20,
+   "en": ["Bring it together", "Stir the sauerkraut with its liquid and the garlic mixture into the beans. Simmer gently for 20 minutes, stirring so that the bottom doesn't catch. Season with pepper and, only if needed, salt. Let it stand for a few minutes before serving."],
+   "pl": ["Połącz wszystko", "Do fasoli przełóż kapustę razem z wywarem, dodaj zasmażkę i gotuj na małym ogniu 20 minut. Mieszaj, bo gęsta zupa łatwo się przypala. Dopraw pieprzem i dopiero na końcu sprawdź, czy trzeba ją dosolić. Przed podaniem niech kilka minut postoi."]}
+ ]
+}

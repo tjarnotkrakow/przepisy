@@ -1,0 +1,79 @@
+{
+ "slug": "locro",
+ "category": "Soup",
+ "country": "Argentina",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 195, "rest": 720},
+ "serves": 10,
+ "kcal_est": 610,
+ "en": {
+  "title": "Locro criollo",
+  "subtitle": "Thick stew-like soup of white corn, squash, beans, beef and pork",
+  "cuisine": "Argentine",
+  "tags": ["chowder", "slow-cooked", "pork", "festive"],
+  "intro": "On 25 May and 9 July, Argentina's two national days, locro is cooked in huge pots in squares, schools and back gardens. White corn and squash simmer with ribs, shin and chorizo until the spoon almost stands up. The red spring-onion oil on top, called quiquirimichi, brings the heat, and each person takes as much as they like.",
+  "chef_tip": "Cracked white corn, sold online as maíz blanco partido, thickens the pot by itself. If you cannot get it, use the same weight of pearl barley and add it with the squash; the taste is different, but the thickness is right.",
+  "make_ahead": "Locro is better the next day. It keeps for 3 days in the fridge and 3 months in the freezer; add a little water when reheating and stir it often, as it catches easily.",
+  "pairing": "Crusty bread and a glass of Malbec.",
+  "inspired_by": "25 May celebrations in Argentina"
+ },
+ "pl": {
+  "title": "Locro criollo",
+  "subtitle": "Bardzo gęsta zupa z białej kukurydzy, dyni, fasoli, wołowiny i wieprzowiny",
+  "cuisine": "argentyńska",
+  "tags": ["gęsta zupa", "długo gotowane", "wieprzowina", "na święta"],
+  "intro": "25 maja i 9 lipca, w dwa święta narodowe, Argentyńczycy gotują locro w wielkich garach: na placach, w szkołach i w ogródkach. To coś między grochówką a gulaszem, z białą kukurydzą, dynią, żeberkami, pręgą i chorizo, tak gęste, że łyżka prawie stoi. Ostrość daje quiquirimichi, czerwony olej z dymką, którego każdy dolewa sobie sam.",
+  "chef_tip": "Łamana biała kukurydza (w sklepach internetowych: maíz blanco partido) sama zagęszcza zupę. Jeśli jej nie dostaniesz, weź tyle samo pęczaku i dodaj go razem z dynią. Smak będzie inny, ale gęstość taka jak trzeba.",
+  "make_ahead": "Najlepsze jest odgrzewane. W lodówce wytrzyma 3 dni, w zamrażarce 3 miesiące. Przy odgrzewaniu dolej trochę wody i często mieszaj, bo łatwo się przypala.",
+  "pairing": "Chleb z chrupiącą skórką i kieliszek malbeka.",
+  "inspired_by": "argentyńskie obchody 25 maja"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [350, "g", "dried white hominy", "cracked; or 800 g tinned, drained, added with the squash", "suszona biała kukurydza", "łamana; albo 800 g hominy z puszki po odsączeniu, dodane razem z dynią"],
+   [150, "g", "dried white beans", "", "biała fasola sucha", ""],
+   [2, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [100, "g", "smoked bacon", "in 1 cm cubes", "wędzony boczek", "w kostce 1 cm"],
+   [2, "", "onions", "about 300 g in total, chopped", "cebule", "razem około 300 g, posiekane"],
+   [600, "g", "pork ribs", "cut between the bones", "żeberka wieprzowe", "pocięte między kośćmi"],
+   [400, "g", "beef shin", "in 3 cm cubes", "pręga wołowa", "w kostce 3 cm"],
+   [1, "tbsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [2, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [3000, "ml", "water", "plus more for soaking", "woda", "plus woda do moczenia"],
+   [1000, "g", "butternut squash", "peeled weight, in 2 cm cubes", "dynia piżmowa", "waga po obraniu, w kostce 2 cm"],
+   [200, "g", "chorizo", "in 1 cm slices", "chorizo", "w plastrach grubości 1 cm"],
+   [3, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the quiquirimichi", "pl": "Quiquirimichi", "items": [
+   [5, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [6, "", "spring onions", "white and green parts sliced separately", "dymek", "osobno pokrojone białe i zielone części"],
+   [1, "tbsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [1, "tsp", "chilli flakes", "", "płatki chili", ""],
+   [2, "tbsp", "water", "", "woda", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the corn and beans", "Put the hominy and the beans in separate bowls, cover with plenty of cold water and leave for 12 hours. Drain and rinse them."],
+   "pl": ["Namocz kukurydzę i fasolę", "Kukurydzę i fasolę wsyp do dwóch osobnych misek, zalej dużą ilością zimnej wody i zostaw na 12 godzin. Potem odcedź i opłucz."]},
+  {"timer": 20,
+   "en": ["Brown the meat", "Heat 2 tbsp of sunflower oil in a pot of at least 7 litres. Fry the bacon and onions for 8 minutes over a medium heat. Add the ribs and beef and turn them in the fat for 10–12 minutes, until they lose their raw colour. Stir in 1 tbsp of the paprika and the cumin off the heat."],
+   "pl": ["Obsmaż mięso", "W garnku o pojemności co najmniej 7 litrów rozgrzej 2 łyżki oleju. Smaż boczek z cebulą 8 minut na średnim ogniu. Dodaj żeberka i pręgę i obsmażaj 10–12 minut, aż mięso przestanie być surowe z wierzchu. Zdejmij garnek z ognia, wsyp 1 łyżkę papryki oraz kumin i zamieszaj."]},
+  {"timer": 90,
+   "en": ["Start the long simmer", "Add the hominy, the beans and 3000 ml of water. Bring to the boil, boil hard for 10 minutes and skim. Turn the heat down, half cover and simmer for 80 minutes, stirring now and then."],
+   "pl": ["Zacznij gotowanie", "Dodaj kukurydzę, fasolę i 3000 ml wody. Zagotuj, trzymaj na dużym ogniu 10 minut i zbierz pianę. Zmniejsz ogień i gotuj 80 minut pod uchyloną pokrywką, od czasu do czasu mieszając."]},
+  {"timer": 75,
+   "en": ["Add squash and chorizo", "Stir in the squash, chorizo and salt. Simmer for another 75 minutes, until the squash has fallen apart and the corn, beans and meat are soft. Stir along the bottom every few minutes towards the end, and add a splash of water if it gets too stiff."],
+   "pl": ["Dodaj dynię i chorizo", "Dorzuć dynię, chorizo i sól. Gotuj kolejne 75 minut, aż dynia się rozpadnie, a kukurydza, fasola i mięso będą miękkie. Pod koniec mieszaj co kilka minut, sięgając łyżką do dna. Gdyby zupa zrobiła się zbyt gęsta, dolej trochę wody."]},
+  {"timer": 5,
+   "en": ["Make the red oil", "Warm 5 tbsp of oil in a small pan and soften the white parts of the spring onions for 3 minutes. Take off the heat, stir in the remaining 1 tbsp of paprika, the chilli flakes and 2 tbsp of water, then the green parts. Return to a low heat for 1–2 minutes."],
+   "pl": ["Zrób czerwony olej", "W rondelku podgrzej 5 łyżek oleju i duś w nim białe części dymki 3 minuty. Zdejmij z ognia, dodaj pozostałą 1 łyżkę papryki, płatki chili i 2 łyżki wody, a na końcu zielone części. Podgrzewaj na małym ogniu jeszcze 1–2 minuty."]},
+  {"timer": null,
+   "en": ["Mash and season", "Lift out the ribs, pull the meat off and return it to the pot; discard the bones. Press some of the squash and corn against the side of the pot with a wooden spoon, until the soup is thick and golden. Taste for salt."],
+   "pl": ["Zagęść i dopraw", "Wyjmij żeberka, obierz mięso i wrzuć je z powrotem, kości wyrzuć. Drewnianą łyżką rozgnieć o ściankę garnka część dyni i kukurydzy, aż zupa będzie gęsta i złocista. Spróbuj i w razie potrzeby dosól."]},
+  {"timer": null,
+   "en": ["Serve with quiquirimichi", "Ladle into deep bowls and put the red oil on the table, so that everyone can spoon over their own."],
+   "pl": ["Podaj z quiquirimichi", "Rozlej locro do głębokich misek, a czerwony olej postaw na stole. Niech każdy poleje swoją porcję, jak lubi."]}
+ ]
+}

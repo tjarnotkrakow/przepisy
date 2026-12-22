@@ -1,0 +1,72 @@
+{
+ "slug": "gougeres",
+ "category": "Starter",
+ "country": "France",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 35, "rest": 0},
+ "serves": 8,
+ "kcal_est": 295,
+ "en": {
+  "title": "Gougères",
+  "subtitle": "Small Burgundian cheese puffs with Gruyère and mustard",
+  "cuisine": "French",
+  "tags": ["cheese", "party", "snack", "oven"],
+  "intro": "Choux pastry with grated Gruyère beaten in: a crisp shell, an almost hollow middle and a strong smell of baked cheese. In Burgundy they are handed round with a glass of wine before dinner, and in the cellars at tastings. They look like patisserie, but all you need is a saucepan, a wooden spoon and two trays.",
+  "chef_tip": "Judge the dough by the spoon: it should fall off slowly and leave a V-shaped flap behind. Hold back the last bit of egg until you have checked, because runny dough cannot be rescued and the puffs bake flat.",
+  "make_ahead": "Freeze the raw mounds on a tray, then tip them into a bag. Bake from frozen, adding 5 minutes. Baked puffs crisp up again in 5 minutes at 160°C.",
+  "pairing": "Crémant de Bourgogne or a glass of Chablis.",
+  "inspired_by": "the Burgundian apéritif"
+ },
+ "pl": {
+  "title": "Gougères",
+  "subtitle": "Małe burgundzkie ptysie serowe z gruyère’em i musztardą",
+  "cuisine": "francuska",
+  "tags": ["ser", "na imprezę", "przekąska", "z piekarnika"],
+  "intro": "To ciasto parzone jak na ptysie, tylko z dużą ilością tartego gruyère’a: chrupiące z wierzchu, prawie puste w środku i mocno pachnące zapieczonym serem. W Burgundii podaje się je do kieliszka wina przed kolacją i na degustacjach w winiarskich piwnicach. Wyglądają jak z cukierni, a potrzebne są tylko garnek, drewniana łyżka i dwie blachy.",
+  "chef_tip": "Ciasto sprawdzaj na łyżce: ma powoli spadać, a z łyżki powinien zwisać trójkątny język. Ostatnią porcję jajka dodaj dopiero po takiej próbie, bo zbyt rzadkiego ciasta nie da się uratować i ptysie wyjdą płaskie.",
+  "make_ahead": "Surowe kopczyki zamroź na tacy, a potem przesyp do woreczka. Piecz prosto z zamrażarki, o 5 minut dłużej. Upieczone ptysie odzyskają chrupkość po 5 minutach w 160°C.",
+  "pairing": "Crémant de Bourgogne albo kieliszek chablis.",
+  "inspired_by": "burgundzki aperitif"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [125, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [125, "ml", "water", "", "woda", ""],
+   [115, "g", "unsalted butter", "cubed", "masło niesolone", "pokrojone w kostkę"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.25, "tsp", "ground cayenne pepper", "", "pieprz cayenne", ""],
+   [150, "g", "plain flour", "sifted", "mąka pszenna typ 450", "przesiana"],
+   [4, "", "eggs", "medium, beaten", "jajka", "rozmiar M, roztrzepane"],
+   [120, "g", "Gruyère", "finely grated", "gruyère", "drobno starty"],
+   [1, "tsp", "Dijon mustard", "", "musztarda dijon", ""],
+   [0.5, "tsp", "ground black pepper", "", "mielony czarny pieprz", ""]
+  ]},
+  {"en": "For the top", "pl": "Na wierzch", "items": [
+   [30, "g", "Gruyère", "finely grated", "gruyère", "drobno starty"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the trays", "Heat the oven to 190°C fan and line two baking trays with paper. Have the flour, beaten eggs and cheese measured out, because the dough moves quickly."],
+   "pl": ["Przygotuj blachy", "Nagrzej piekarnik do 190°C z termoobiegiem, a dwie blachy wyłóż papierem do pieczenia. Odmierz wcześniej mąkę, jajka i ser, bo potem wszystko idzie szybko."]},
+  {"timer": null,
+   "en": ["Boil the milk and butter", "Put the milk, water, butter, salt and cayenne in a saucepan over medium heat. When the butter has melted, bring to a full boil and take the pan off the heat at once, so the water does not boil away."],
+   "pl": ["Zagotuj mleko z masłem", "Do garnka wlej mleko i wodę, dodaj masło, sól i pieprz cayenne i postaw na średnim ogniu. Gdy masło się rozpuści, doprowadź do wrzenia i od razu zdejmij z ognia, żeby woda nie odparowała."]},
+  {"timer": 2,
+   "en": ["Scald the flour", "Tip in all the flour at once and beat with a wooden spoon until the dough comes together in a ball. Return to low heat and stir for 2 minutes to dry it out; a thin film will form on the bottom of the pan."],
+   "pl": ["Zaparz mąkę", "Wsyp całą mąkę naraz i mieszaj energicznie drewnianą łyżką, aż ciasto zbije się w kulę. Postaw garnek na małym ogniu i mieszaj jeszcze 2 minuty, żeby ciasto się osuszyło. Na dnie pojawi się cienki nalot."]},
+  {"timer": null,
+   "en": ["Beat in the eggs", "Leave the dough to cool for 5 minutes, so the eggs do not set. Beat in the eggs in four or five additions, waiting each time until the dough is smooth again. It should end up glossy, thick and only just falling from the spoon."],
+   "pl": ["Wmieszaj jajka", "Odstaw ciasto na 5 minut, żeby jajka się w nim nie ścięły. Dodawaj je w czterech lub pięciu porcjach i za każdym razem mieszaj, aż masa znów będzie gładka. Gotowe ciasto jest lśniące, gęste i ledwo spada z łyżki."]},
+  {"timer": null,
+   "en": ["Add the cheese and pipe", "Stir in 120 g of the Gruyère, the mustard and the black pepper. Pipe or spoon walnut-sized mounds onto the trays, about 4 cm apart; you should get around 40. Smooth any points with a damp finger and sprinkle with the remaining 30 g of cheese."],
+   "pl": ["Dodaj ser i uformuj ptysie", "Wmieszaj 120 g gruyère’a, musztardę i czarny pieprz. Rękawem cukierniczym albo dwiema łyżeczkami układaj na blachach kopczyki wielkości orzecha włoskiego, w odstępach około 4 cm; powinno ich wyjść około 40. Czubki przygładź mokrym palcem i posyp ptysie pozostałymi 30 g sera."]},
+  {"timer": 25,
+   "en": ["Bake", "Bake for 22–25 minutes, until deep golden and light when you pick one up. Keep the door shut for the first 15 minutes or the puffs will sink; swap the trays round after that."],
+   "pl": ["Upiecz", "Piecz 22–25 minut, aż ptysie mocno się zezłocą i będą lekkie, gdy weźmiesz je do ręki. Przez pierwsze 15 minut nie otwieraj piekarnika, bo opadną; potem możesz zamienić blachy miejscami."]},
+  {"timer": null,
+   "en": ["Let the steam out and serve", "Prick each puff with the tip of a knife so the steam escapes and the shell stays crisp. Serve warm, within an hour if you can."],
+   "pl": ["Wypuść parę i podaj", "Każdy ptyś nakłuj czubkiem noża, żeby para uciekła, a skórka została chrupiąca. Podawaj ciepłe, najlepiej w ciągu godziny od upieczenia."]}
+ ]
+}

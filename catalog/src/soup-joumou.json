@@ -1,0 +1,83 @@
+{
+ "slug": "soup-joumou",
+ "category": "Soup",
+ "country": "Haiti",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 120, "rest": 240},
+ "serves": 8,
+ "kcal_est": 310,
+ "en": {
+  "title": "Soup Joumou",
+  "subtitle": "Haitian squash soup with marinated beef, cabbage, root vegetables and rigatoni",
+  "cuisine": "Haitian",
+  "tags": ["chowder", "beef", "new year", "family dinner"],
+  "intro": "Haitians all over the world eat this soup on 1 January, the day their country declared independence in 1804. Under French rule the enslaved people who cooked it were not allowed to taste it, so a full bowl on New Year's morning means freedom. The broth is made from puréed squash, with beef, cabbage, roots and pasta, and a squeeze of lime at the end.",
+  "chef_tip": "Haitians use giraumon, a green-skinned winter squash. Hokkaido is close in taste and does not need peeling; a floury kabocha is even better. Avoid watery Halloween pumpkins.",
+  "make_ahead": "The beef can marinate for up to 24 hours. The soup keeps for 3 days in the fridge, but cook the pasta separately if you plan leftovers, because it swells and drinks the broth.",
+  "pairing": "Buttered white bread for dipping, a spoonful of pikliz, and black coffee afterwards.",
+  "inspired_by": "Haitian Independence Day breakfast"
+ },
+ "pl": {
+  "title": "Soup joumou",
+  "subtitle": "Haitańska zupa dyniowa z marynowaną wołowiną, kapustą, warzywami korzeniowymi i rigatoni",
+  "cuisine": "haitańska",
+  "tags": ["gęsta zupa", "wołowina", "Nowy Rok", "rodzinny obiad"],
+  "intro": "Pierwszego stycznia Haitańczycy na całym świecie zaczynają dzień od tej zupy, bo tego dnia w 1804 roku ich kraj ogłosił niepodległość. Wcześniej niewolnicy gotowali ją francuskim panom, a sami nie mogli jej nawet spróbować. Wywar na wołowinie zagęszcza się zmiksowaną dynią, dorzuca kapustę, warzywa korzeniowe i makaron, a na koniec wlewa sok z limonki.",
+  "chef_tip": "Na Haiti gotuje się ją na giraumon, zimowej dyni o zielonej skórce. U nas najbliższa jest hokkaido, której nie trzeba obierać, albo mączysta kabocha. Wielka dynia na lampiony jest zbyt wodnista.",
+  "make_ahead": "Mięso może się marynować do 24 godzin. Gotowa zupa wytrzyma 3 dni w lodówce, ale jeśli planujesz dokładkę na jutro, ugotuj makaron osobno, bo pęcznieje i wypija wywar.",
+  "pairing": "Biały chleb z masłem do maczania, łyżka pikliz, a po zupie czarna kawa.",
+  "inspired_by": "haitańskie śniadanie w Dzień Niepodległości"
+ },
+ "ingredients": [
+  {"en": "For the marinated beef", "pl": "Wołowina w marynacie", "items": [
+   [700, "g", "stewing beef", "cut into 3 cm cubes", "wołowina gulaszowa", "w kostkach po 3 cm"],
+   [30, "g", "flat-leaf parsley", "", "natka pietruszki", ""],
+   [5, "", "garlic cloves", "peeled", "ząbków czosnku", "obranych"],
+   [3, "", "spring onions", "roughly chopped", "dymki", "grubo pokrojone"],
+   [5, "", "thyme sprigs", "leaves only", "gałązek tymianku", "same listki"],
+   [3, "tbsp", "lime juice", "from about 2 limes", "sok z limonki", "z ok. 2 limonek"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "onion", "about 150 g, chopped", "cebula", "ok. 150 g, posiekana"],
+   [2000, "ml", "water", "", "woda", ""],
+   [3, "", "cloves", "whole", "goździki", "w całości"],
+   [900, "g", "Hokkaido squash", "deseeded, unpeeled, cut into chunks", "dynia hokkaido", "bez pestek, ze skórką, w dużych kawałkach"],
+   [300, "g", "potatoes", "peeled, cut into 2 cm cubes", "ziemniaki", "obrane, w kostce 2 cm"],
+   [2, "", "carrots", "about 80 g each, sliced", "marchewki", "po ok. 80 g, w plasterkach"],
+   [200, "g", "turnips", "peeled, cut into 2 cm cubes; or swede", "rzepa biała", "obrana, w kostce 2 cm; albo brukiew"],
+   [2, "", "celery sticks", "sliced", "łodygi selera naciowego", "pokrojone w plasterki"],
+   [1, "", "Scotch bonnet chilli", "or habanero, left whole", "papryczka scotch bonnet", "albo habanero, w całości"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [200, "g", "white cabbage", "cut into 2 cm strips", "biała kapusta", "pokrojona w paski szerokości 2 cm"],
+   [120, "g", "rigatoni", "", "rigatoni", ""],
+   [1, "tbsp", "lime juice", "", "sok z limonki", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 240,
+   "en": ["Marinate the beef", "Blend the parsley, garlic, spring onions, thyme, 3 tablespoons of lime juice, 1.5 tsp of salt and the pepper to a coarse green paste, the Haitian epis. Rub it into the beef, cover and chill for 4 hours."],
+   "pl": ["Zamarynuj wołowinę", "Zmiksuj natkę, czosnek, dymkę, tymianek, 3 łyżki soku z limonki, 1,5 łyżeczki soli i pieprz na grubą zieloną pastę, czyli haitańskie epis. Natrzyj nią mięso, przykryj i wstaw do lodówki na 4 godziny."]},
+  {"timer": 10,
+   "en": ["Brown the meat", "Heat the olive oil in a pot of at least 5 litres over medium-high heat. Add the beef with its marinade and the onion and fry for about 10 minutes, stirring, until the juices have boiled away and the meat begins to colour."],
+   "pl": ["Obsmaż mięso", "W garnku o pojemności co najmniej 5 litrów rozgrzej oliwę na średnio dużym ogniu. Włóż mięso z marynatą i cebulę. Smaż około 10 minut, mieszając, aż sok odparuje, a wołowina zacznie się rumienić."]},
+  {"timer": 50,
+   "en": ["Start the broth", "Pour in the water and add the cloves. Bring to the boil, skim, then cover and simmer over low heat for 50 minutes."],
+   "pl": ["Nastaw wywar", "Wlej wodę, wrzuć goździki i zagotuj. Zbierz pianę, przykryj garnek i gotuj na małym ogniu 50 minut."]},
+  {"timer": 25,
+   "en": ["Cook and purée the squash", "Lay the squash on top of the meat and simmer for 25 minutes, until it is completely soft. Lift it out with a slotted spoon and pick out the 3 cloves, so that none ends up in the blender. Blend the squash with a ladleful of broth until smooth and stir it back into the pot."],
+   "pl": ["Ugotuj i zmiksuj dynię", "Ułóż dynię na mięsie i gotuj 25 minut, aż będzie zupełnie miękka. Wyjmij ją łyżką cedzakową i wyłów 3 goździki, żeby żaden nie trafił do blendera. Zmiksuj dynię na gładko z chochlą wywaru i wmieszaj z powrotem do garnka."]},
+  {"timer": 15,
+   "en": ["Add the root vegetables", "Add the potatoes, carrots, turnips, celery, the whole Scotch bonnet and 1.5 tsp of salt. Simmer for 15 minutes, stirring along the bottom, because the purée catches easily."],
+   "pl": ["Dodaj warzywa korzeniowe", "Włóż ziemniaki, marchewkę, rzepę, seler naciowy, całą papryczkę i 1,5 łyżeczki soli. Gotuj 15 minut na małym ogniu. Mieszaj przy samym dnie, bo zupa z dynią łatwo przywiera."]},
+  {"timer": 13,
+   "en": ["Add cabbage and pasta", "Stir in the cabbage and rigatoni and cook for 12–13 minutes, until the pasta is tender. The soup should be thick but still pour from the ladle; loosen it with hot water if you need to."],
+   "pl": ["Dorzuć kapustę i makaron", "Dodaj kapustę i rigatoni i gotuj 12–13 minut, aż makaron zmięknie. Zupa ma być gęsta, ale wciąż lejąca. Gdyby zgęstniała za bardzo, dolej gorącej wody."]},
+  {"timer": null,
+   "en": ["Finish with lime", "Take out the Scotch bonnet before it bursts, stir in 1 tablespoon of lime juice and taste for salt. The beef should break apart under a spoon. Serve very hot."],
+   "pl": ["Dopraw limonką", "Wyjmij papryczkę, zanim się rozpadnie. Wlej 1 łyżkę soku z limonki i sprawdź, czy zupa jest dość słona. Wołowina powinna dać się podzielić łyżką. Podawaj bardzo gorącą."]}
+ ]
+}

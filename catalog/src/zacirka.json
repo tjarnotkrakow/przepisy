@@ -1,0 +1,64 @@
+{
+ "slug": "zacirka",
+ "category": "Soup",
+ "country": "Belarus",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 20, "rest": 0},
+ "serves": 4,
+ "kcal_est": 440,
+ "en": {
+  "title": "Zacirka",
+  "subtitle": "Hot milk soup with hand-rubbed crumbs of egg dough and melting butter",
+  "cuisine": "Belarusian",
+  "tags": ["breakfast", "budget", "quick", "comfort food"],
+  "intro": "Flour, an egg and a pair of hands: zacirka was village food for mornings when there was milk in the house and not much else. The dough is never rolled, only rubbed between the palms into crumbs the size of peas. They cook up chewy in the middle, while the loose flour around them thickens the milk to something like thin custard.",
+  "chef_tip": "Add the egg to the flour in drops, not all at once, and stop when there is no dry flour left at the bottom of the bowl. If the crumbs clump into one lump, dust them with flour and rub them apart again.",
+  "make_ahead": "Rub the crumbs in the evening, spread them on a cloth-lined plate and leave uncovered in the fridge; next morning breakfast takes 15 minutes. The finished soup thickens as it stands, so thin leftovers with hot milk.",
+  "pairing": "Linden tea, or nothing at all: the milk is drink enough.",
+  "inspired_by": "Belarusian village cooking"
+ },
+ "pl": {
+  "title": "Zacirka",
+  "subtitle": "Białoruska zupa mleczna z zacierkami tartymi w dłoniach, z kawałkiem masła",
+  "cuisine": "białoruska",
+  "tags": ["na śniadanie", "tanie", "szybkie", "comfort food"],
+  "intro": "Kto pamięta zacierki na mleku od babci, od razu pozna zacirkę. Ciasta się nie wałkuje ani nie ściera na tarce, tylko pociera w dłoniach, aż powstaną kuleczki wielkości grochu. W środku zostają jędrne, a mąka, która się z nich osypie, lekko zagęszcza mleko. Na wsi jadało się ją rano, gdy w domu było mleko i niewiele poza tym.",
+  "chef_tip": "Jajko dodawaj do mąki po trochu, nie wszystko naraz, i przestań, gdy na dnie miski nie będzie już suchej mąki. Jeśli zacierki sklejają się w jedną bryłę, oprósz je mąką i rozetrzyj jeszcze raz.",
+  "make_ahead": "Zacierki możesz zrobić wieczorem, rozłożyć na talerzu wyłożonym ściereczką i wstawić bez przykrycia do lodówki. Rano śniadanie będzie gotowe w 15 minut. Zupa z czasem gęstnieje, więc przy odgrzewaniu dolej gorącego mleka.",
+  "pairing": "Herbata lipowa albo nic, bo talerz zupy mlecznej wystarcza i za jedzenie, i za picie.",
+  "inspired_by": "wiejska kuchnia Białorusi"
+ },
+ "ingredients": [
+  {"en": "For the crumbs", "pl": "Zacierki", "items": [
+   [200, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "i trochę do oprószenia"],
+   [1, "", "egg", "", "jajko", ""],
+   [2, "tbsp", "cold water", "", "zimna woda", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [400, "ml", "water", "", "woda", ""],
+   [1000, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "pinch", "granulated sugar", "", "cukier", ""],
+   [40, "g", "unsalted butter", "", "masło", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Wet the flour", "Beat the egg with the 2 tablespoons of cold water and ½ teaspoon of salt. Spread the flour in a wide bowl. Sprinkle the egg over it a little at a time, stirring with a fork, until the flour gathers into uneven flakes."],
+   "pl": ["Skrop mąkę jajkiem", "Roztrzep jajko z 2 łyżkami zimnej wody i ½ łyżeczki soli. Wsyp mąkę do szerokiej miski. Skrapiaj ją jajkiem po trochu i mieszaj widelcem, aż zbierze się w nierówne grudki."]},
+  {"timer": null,
+   "en": ["Rub the crumbs", "Take a handful at a time and rub it between your palms, letting the crumbs fall back into the bowl. Carry on for 5–7 minutes, until they are firm and about the size of peas. Break up the big ones and dust them with a pinch of flour if they stick. Leave the loose flour in: it thickens the soup."],
+   "pl": ["Rozetrzyj ciasto w dłoniach", "Nabieraj ciasto po garści i pocieraj w dłoniach, tak żeby zacierki spadały z powrotem do miski. Po 5–7 minutach powinny być zwarte i wielkości grochu. Większe rozerwij, a lepkie oprósz szczyptą mąki. Sypkiej mąki nie odsiewaj, bo zagęści zupę."]},
+  {"timer": 4,
+   "en": ["Start them in water", "Bring the 400 ml of water to the boil in a wide pot with the other ½ teaspoon of salt. Shake in the crumbs while stirring and cook for 3–4 minutes over a medium heat. Starting in water stops them sticking and keeps the milk from catching."],
+   "pl": ["Obgotuj je w wodzie", "W szerokim garnku zagotuj 400 ml wody z drugą ½ łyżeczki soli. Mieszając, wsyp zacierki i gotuj 3–4 minuty na średnim ogniu. Dzięki temu się nie posklejają, a mleko się nie przypali."]},
+  {"timer": 10,
+   "en": ["Add the milk", "Warm the milk in a separate pan until it steams, then pour it over the crumbs. Add the sugar and simmer over a low heat for 8–10 minutes, stirring often along the bottom, until the crumbs are tender and the soup coats a spoon lightly."],
+   "pl": ["Wlej mleko", "W drugim garnku podgrzej mleko, aż zacznie parować, i wlej je do zacierek. Dodaj cukier i gotuj na małym ogniu 8–10 minut, często mieszając od dna. Zacierki mają być miękkie, a zupa lekko gęsta."]},
+  {"timer": null,
+   "en": ["Serve with butter", "Taste and add a pinch more salt or sugar if you like. Ladle the soup into four bowls and put 10 g of butter in each. Eat it straight away, while the butter is still melting."],
+   "pl": ["Podaj z masłem", "Spróbuj i w razie potrzeby dosól albo dosłodź. Rozlej zupę do czterech misek i do każdej włóż 10 g masła. Jedz od razu, zanim masło całkiem się roztopi."]}
+ ]
+}

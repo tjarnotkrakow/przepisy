@@ -1,0 +1,83 @@
+{
+ "slug": "dobos-torte",
+ "category": "Dessert",
+ "country": "Hungary",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 90, "cook": 45, "rest": 120},
+ "serves": 12,
+ "kcal_est": 470,
+ "en": {
+  "title": "Dobos Torte",
+  "subtitle": "Six thin sponge layers with chocolate buttercream and a crisp caramel lid",
+  "cuisine": "Hungarian",
+  "tags": ["cake", "chocolate", "caramel", "for guests"],
+  "intro": "József C. Dobos, a Budapest confectioner, presented this cake in 1885 and made his name with it: thin sponge layers, chocolate buttercream, which was a novelty at the time, and a sheet of hard caramel on top. The caramel is not poured over the cake. It covers one separate layer, which is cut into wedges before it sets.",
+  "chef_tip": "Have everything ready before you make the caramel: the sponge layer on baking paper, a long knife and a piece of butter to grease it. You have about a minute before the caramel hardens.",
+  "make_ahead": "The cake without its caramel lid keeps in the fridge for up to 2 days. Make the lid on the day you serve it, because caramel turns sticky in the cold and damp.",
+  "pairing": "Strong espresso, or a small glass of sweet Tokaji Aszú.",
+  "inspired_by": "Budapest patisseries"
+ },
+ "pl": {
+  "title": "Tort Dobosza",
+  "subtitle": "Sześć cienkich blatów biszkoptowych, maślany krem czekoladowy i chrupiący karmel na wierzchu",
+  "cuisine": "węgierska",
+  "tags": ["ciasto", "czekolada", "karmel", "dla gości"],
+  "intro": "József C. Dobos, cukiernik z Budapesztu, pokazał ten tort w 1885 roku i to on przyniósł mu sławę: cienkie blaty, maślany krem czekoladowy, wtedy zupełna nowość, i tafla twardego karmelu na wierzchu. Karmelem nie polewa się całego tortu. Pokrywa się nim jeden osobny blat i kroi go na trójkąty, zanim zastygnie.",
+  "chef_tip": "Zanim zaczniesz robić karmel, połóż blat na papierze do pieczenia, przygotuj długi nóż i kawałek masła do smarowania ostrza. Karmel twardnieje mniej więcej w minutę.",
+  "make_ahead": "Tort bez karmelowego wierzchu postoi w lodówce do 2 dni. Blat z karmelem zrób w dniu podania, bo w zimnie i wilgoci zaczyna się kleić.",
+  "pairing": "Mocne espresso albo kieliszek słodkiego tokaju aszú.",
+  "inspired_by": "budapeszteńskie cukiernie"
+ },
+ "ingredients": [
+  {"en": "For the sponge layers", "pl": "Blaty biszkoptowe", "items": [
+   [5, "", "eggs", "separated, at room temperature", "jajek", "w temperaturze pokojowej, osobno żółtka i białka"],
+   [150, "g", "caster sugar", "", "drobny cukier", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [130, "g", "plain flour", "fine cake flour if you have it", "mąka pszenna", "tortowa, typ 450"],
+   [30, "g", "cornflour", "", "skrobia kukurydziana", ""],
+   [30, "g", "unsalted butter", "melted and cooled", "masło niesolone", "roztopione i ostudzone"]
+  ]},
+  {"en": "For the chocolate buttercream", "pl": "Krem czekoladowy", "items": [
+   [250, "g", "unsalted butter", "soft", "masło niesolone", "miękkie"],
+   [120, "g", "dark chocolate", "70% cocoa, melted and cooled", "gorzka czekolada", "70% kakao, roztopiona i ostudzona"],
+   [150, "g", "icing sugar", "sifted", "cukier puder", "przesiany"],
+   [2, "tbsp", "milk", "at room temperature", "mleko", "w temperaturze pokojowej"],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""]
+  ]},
+  {"en": "For the caramel lid", "pl": "Karmel", "items": [
+   [150, "g", "caster sugar", "", "drobny cukier", ""],
+   [3, "tbsp", "water", "", "woda", ""],
+   [10, "g", "unsalted butter", "for greasing the knife", "masło niesolone", "do smarowania noża"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the paper", "Heat the oven to 180°C fan. Draw a 20 cm circle on each of 6 sheets of baking paper and turn them over. Sift the flour with the cornflour."],
+   "pl": ["Przygotuj papier", "Nagrzej piekarnik do 180°C z termoobiegiem. Na 6 arkuszach papieru do pieczenia narysuj po jednym kole o średnicy 20 cm i odwróć je rysunkiem do spodu. Przesiej mąkę razem ze skrobią."]},
+  {"timer": 6,
+   "en": ["Beat the eggs", "Beat the egg yolks with half the caster sugar and the vanilla for 5–6 minutes, until pale and thick. In a clean bowl whisk the whites to soft peaks, then add the rest of the sugar a spoonful at a time and whisk until glossy and firm."],
+   "pl": ["Ubij jajka", "Ubijaj żółtka z połową drobnego cukru i wanilią 5–6 minut, aż masa będzie jasna i gęsta. W czystej misce ubij białka na miękką pianę, potem po łyżce dodawaj resztę cukru i ubijaj, aż piana będzie sztywna i lśniąca."]},
+  {"timer": null,
+   "en": ["Fold the batter together", "Fold a third of the whites into the yolks. Fold in the flour and the rest of the whites in turns, in two batches, with a large spatula. Last, fold in the melted butter, poured down the side of the bowl."],
+   "pl": ["Połącz ciasto", "Wmieszaj do żółtek jedną trzecią piany. Dodawaj na zmianę mąkę i resztę piany, w dwóch turach, delikatnie mieszając dużą szpatułką. Na koniec wlej po ściance miski roztopione masło i krótko wymieszaj."]},
+  {"timer": 8,
+   "en": ["Bake the layers", "Spread the batter thinly and evenly inside the 6 circles. Bake two at a time for 7–8 minutes, until golden and springy. Turn out onto a rack, peel off the paper and leave to cool for about 30 minutes. Trim the edges so that all the layers match."],
+   "pl": ["Upiecz blaty", "Rozsmaruj ciasto cienko i równo na 6 narysowanych kołach. Piecz po dwa blaty naraz przez 7–8 minut, aż się zezłocą i będą sprężyste. Odwróć na kratkę, zdejmij papier i studź około 30 minut. Wyrównaj brzegi, żeby wszystkie blaty były tej samej wielkości."]},
+  {"timer": null,
+   "en": ["Make the buttercream", "Beat the soft butter for about 5 minutes, until white and fluffy. Add the icing sugar in three batches, then the cooled chocolate, milk and vanilla. Beat until smooth."],
+   "pl": ["Zrób krem", "Ubijaj miękkie masło około 5 minut, aż będzie białe i puszyste. Dodaj w trzech porcjach cukier puder, a potem ostudzoną czekoladę, mleko i wanilię. Miksuj, aż krem będzie gładki."]},
+  {"timer": 60,
+   "en": ["Fill the cake", "Put the best-looking layer aside for the caramel. Sandwich the other five with about half the buttercream and spread the rest over the top and sides, keeping back 4 tablespoons. Chill for 1 hour."],
+   "pl": ["Przełóż tort", "Najładniejszy blat odłóż na karmel. Pozostałe pięć przełóż mniej więcej połową kremu, resztą posmaruj wierzch i boki; zostaw tylko 4 łyżki na później. Wstaw tort do lodówki na 1 godzinę."]},
+  {"timer": 8,
+   "en": ["Boil the caramel", "Lay the reserved layer on baking paper and grease a long knife with the butter. Heat the caster sugar and water in a small heavy-based pan without stirring, just swirling it, for about 8 minutes, until amber (170–175°C)."],
+   "pl": ["Ugotuj karmel", "Połóż odłożony blat na papierze do pieczenia, a długi nóż posmaruj masłem. Podgrzewaj cukier z wodą w małym garnku z grubym dnem około 8 minut, aż karmel będzie bursztynowy (170–175°C). Nie mieszaj, tylko poruszaj garnkiem."]},
+  {"timer": null,
+   "en": ["Cover and cut the lid", "Pour the caramel over the layer at once and spread it with the knife into a thin sheet. After a few seconds, when it starts to set, cut it into 12 wedges, greasing the blade again as you go. Be careful: caramel burns badly."],
+   "pl": ["Zrób karmelowy wierzch", "Od razu wylej karmel na blat i nożem rozprowadź go cienką warstwą. Po kilku sekundach, gdy zacznie tężeć, pokrój blat na 12 trójkątów; w trakcie jeszcze raz natłuść ostrze. Uważaj, bo gorący karmel mocno parzy."]},
+  {"timer": null,
+   "en": ["Finish the cake", "Take the cake out of the fridge 30 minutes before serving. Pipe or spoon the reserved buttercream onto it in 12 small mounds and lean a caramel wedge against each, slightly tilted, like the blades of a fan. Cut between the wedges."],
+   "pl": ["Wykończ tort", "Wyjmij tort z lodówki 30 minut przed podaniem. Z odłożonego kremu zrób na wierzchu 12 małych kopczyków i oprzyj na każdym karmelowy trójkąt, lekko ukośnie, jak skrzydła wiatraka. Krój między trójkątami."]}
+ ]
+}

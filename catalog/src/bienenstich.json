@@ -1,0 +1,84 @@
+{
+ "slug": "bienenstich",
+ "category": "Dessert",
+ "country": "Germany",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 50, "cook": 45, "rest": 270},
+ "serves": 12,
+ "kcal_est": 510,
+ "en": {
+  "title": "Bienenstich",
+  "subtitle": "German yeast cake with a honey and almond crust and vanilla cream",
+  "cuisine": "German",
+  "tags": ["cake", "custard", "honey", "nuts"],
+  "intro": "The name means “bee sting”, and where it came from is anyone’s guess; the honey in the topping is the likeliest reason. A flat yeast cake is baked under a layer of almonds in butter and honey, which turns into a thin, brittle caramel. Once cold, it is split and filled with a thick layer of vanilla cream. Germans buy it at the bakery and eat it with their Sunday afternoon coffee.",
+  "chef_tip": "Cut the almond lid into wedges before you put it back on the cream. If you cut through the whole cake, the hard top pushes the filling out at the sides.",
+  "make_ahead": "The pastry cream can be made the day before. The filled cake is best on the day, while the almonds are still crisp; it keeps for 2 days in the fridge.",
+  "pairing": "Filter coffee, or a glass of cold milk.",
+  "inspired_by": "German neighbourhood bakeries"
+ },
+ "pl": {
+  "title": "Bienenstich",
+  "subtitle": "Niemieckie ciasto drożdżowe z chrupiącymi migdałami w miodzie i kremem waniliowym",
+  "cuisine": "niemiecka",
+  "tags": ["ciasto", "krem", "miód", "orzechy"],
+  "intro": "Nazwa znaczy „użądlenie pszczoły” i nikt nie wie na pewno, skąd się wzięła – pewnie z miodu w polewie. Niski placek drożdżowy piecze się pod warstwą migdałów w maśle i miodzie, która zmienia się w cienki, chrupiący karmel. Wystudzone ciasto przekrawa się i przekłada grubą warstwą kremu waniliowego. W Niemczech kupuje się je w piekarni i je do niedzielnej popołudniowej kawy.",
+  "chef_tip": "Wierzch z migdałami pokrój na porcje, zanim położysz go na kremie. Gdy kroi się całe ciasto naraz, twarda skorupka wypycha krem na boki.",
+  "make_ahead": "Krem budyniowy możesz ugotować dzień wcześniej. Przełożone ciasto jest najlepsze tego samego dnia, póki migdały chrupią; w lodówce postoi 2 dni.",
+  "pairing": "Kawa z ekspresu przelewowego albo szklanka zimnego mleka.",
+  "inspired_by": "niemieckie piekarnie osiedlowe"
+ },
+ "ingredients": [
+  {"en": "For the yeast dough", "pl": "Ciasto drożdżowe", "items": [
+   [350, "g", "strong white flour", "type 550", "mąka pszenna typ 550", "luksusowa"],
+   [160, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [15, "g", "fresh yeast", "or 5 g instant dried yeast", "świeże drożdże", "lub 5 g drożdży instant"],
+   [50, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "", "egg", "at room temperature", "jajko", "w temperaturze pokojowej"],
+   [60, "g", "butter", "softened, plus a little for the tin", "masło", "miękkie, i trochę do formy"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the honey-almond topping", "pl": "Polewa migdałowa", "items": [
+   [100, "g", "butter", "", "masło", ""],
+   [80, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [2, "tbsp", "honey", "", "miód", ""],
+   [2, "tbsp", "double cream", "", "śmietanka 36%", ""],
+   [150, "g", "flaked almonds", "", "płatki migdałowe", ""]
+  ]},
+  {"en": "For the vanilla cream", "pl": "Krem waniliowy", "items": [
+   [500, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [1, "", "vanilla pod", "split lengthways, seeds scraped out", "laska wanilii", "przekrojona wzdłuż, z wyskrobanymi ziarenkami"],
+   [5, "", "egg yolks", "", "żółtek", ""],
+   [100, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [50, "g", "cornflour", "", "skrobia kukurydziana", ""],
+   [200, "ml", "double cream", "well chilled", "śmietanka 36%", "dobrze schłodzona"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Knead the dough", "Stir the yeast and a teaspoon of the sugar into the lukewarm milk and leave for 5 minutes. Add the flour, the rest of the dough sugar, the egg and the salt, then knead for 8–10 minutes, working in the soft butter a piece at a time. The dough should be smooth and only slightly sticky."],
+   "pl": ["Zagnieć ciasto", "Rozpuść drożdże z łyżeczką cukru w letnim mleku i odstaw na 5 minut. Dodaj mąkę, resztę cukru przeznaczonego na ciasto, jajko i sól i wyrabiaj 8–10 minut, stopniowo dokładając miękkie masło. Ciasto ma być gładkie i tylko trochę lepkie."]},
+  {"timer": 60,
+   "en": ["Leave to rise", "Cover the bowl and leave the dough in a warm place for about 60 minutes, until doubled in size."],
+   "pl": ["Odstaw do wyrośnięcia", "Przykryj miskę i odstaw ciasto w ciepłe miejsce na około 60 minut, aż podwoi objętość."]},
+  {"timer": null,
+   "en": ["Cook the pastry cream", "Meanwhile heat the milk with the vanilla pod and seeds until steaming. Whisk the yolks with the 100 g of sugar and the cornflour, pour in the hot milk in a thin stream, whisking, and return everything to the pan. Boil for 1 minute, whisking all the time, until very thick. Take out the pod, press cling film onto the surface and leave to cool, then chill."],
+   "pl": ["Ugotuj krem", "Tymczasem podgrzej mleko z laską i ziarenkami wanilii, aż zacznie parować. Żółtka utrzyj ze 100 g cukru i skrobią, cienkim strumieniem wlej gorące mleko, cały czas mieszając trzepaczką, i przelej wszystko z powrotem do garnka. Gotuj 1 minutę, nie przestając mieszać, aż krem mocno zgęstnieje. Wyjmij laskę wanilii, przykryj krem folią spożywczą tak, żeby dotykała powierzchni, ostudź i wstaw do lodówki."]},
+  {"timer": 30,
+   "en": ["Press into the tin", "Butter a 28 cm springform tin. Press the dough into it with your fingers, right up to the edge, cover and leave to rise for 30 minutes."],
+   "pl": ["Wyłóż formę ciastem", "Tortownicę o średnicy 28 cm wysmaruj masłem. Rozciągnij w niej ciasto palcami aż do brzegów, przykryj i odstaw na 30 minut do wyrośnięcia."]},
+  {"timer": null,
+   "en": ["Make the topping", "Melt the butter with the 80 g of sugar, the honey and the 2 tablespoons of cream. Let it bubble for 1 minute, then stir in the flaked almonds and take off the heat. Leave until just warm, so it does not flatten the dough. Heat the oven to 170°C fan."],
+   "pl": ["Przygotuj polewę", "Roztop masło z 80 g cukru, miodem i 2 łyżkami śmietanki. Gdy zacznie bulgotać, gotuj 1 minutę, wsyp płatki migdałowe, wymieszaj i zdejmij z ognia. Przestudź, bo pod gorącą polewą ciasto opadnie. Nagrzej piekarnik do 170°C z termoobiegiem."]},
+  {"timer": 28,
+   "en": ["Bake", "Spread the almonds over the dough with a spoon, taking care not to press down. Bake for 25–28 minutes, until the top is evenly golden brown. Put a tray underneath, as a little caramel may leak out."],
+   "pl": ["Upiecz", "Rozłóż migdały na cieście łyżką, nie dociskając. Piecz 25–28 minut, aż wierzch będzie równo złotobrązowy. Pod tortownicę podstaw blachę, bo trochę karmelu może wypłynąć."]},
+  {"timer": 120,
+   "en": ["Cool the cake", "After 10 minutes run a knife round the edge, before the caramel hardens onto the tin. Take off the ring and leave the cake on a rack for about 2 hours, until completely cold."],
+   "pl": ["Ostudź ciasto", "Po 10 minutach przejedź nożem wzdłuż brzegu, zanim karmel zastygnie i przyklei się do formy. Zdejmij obręcz i zostaw ciasto na kratce na około 2 godziny, aż całkiem ostygnie."]},
+  {"timer": 60,
+   "en": ["Fill and chill", "Whip the chilled cream until stiff. Whisk the cold pastry cream until smooth and fold in the whipped cream. Split the cake horizontally and cut the almond lid into 12 wedges. Spread the cream over the base, set the wedges on top and chill for 1 hour before serving."],
+   "pl": ["Przełóż i schłodź", "Ubij schłodzoną śmietankę na sztywno. Zimny krem budyniowy rozmieszaj trzepaczką na gładko i delikatnie połącz z ubitą śmietanką. Przekrój ciasto w poziomie, a wierzch z migdałami pokrój na 12 trójkątów. Na spodzie rozsmaruj krem, ułóż na nim trójkąty i przed podaniem wstaw ciasto do lodówki na 1 godzinę."]}
+ ]
+}

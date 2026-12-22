@@ -1,0 +1,63 @@
+{
+ "slug": "bruschetta-al-pomodoro",
+ "category": "Starter",
+ "country": "Italy",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 10, "rest": 15},
+ "serves": 4,
+ "kcal_est": 360,
+ "en": {
+  "title": "Bruschetta al Pomodoro",
+  "subtitle": "Toasted sourdough rubbed with garlic, with ripe tomatoes and basil",
+  "cuisine": "Italian",
+  "tags": ["summer", "quick", "bread", "snack"],
+  "intro": "Bruschetta is only as good as its tomatoes, so make it in summer, when they are ripe and fragrant. Salting them for a quarter of an hour draws off the water and keeps the bread crisp. The garlic never goes into the topping: you rub it over the hot toast, which grates it like fine sandpaper.",
+  "chef_tip": "Tomatoes from the fridge taste of very little, so keep them at room temperature. Out of season, use small cherry tomatoes, which have more flavour than large winter ones.",
+  "make_ahead": "You can chop and salt the tomatoes up to 2 hours ahead. Toast the bread and add the topping just before serving, because it softens within minutes.",
+  "pairing": "A Vermentino, a dry Prosecco or, for a non-alcoholic option, sparkling water with lemon.",
+  "inspired_by": "Roman trattorias"
+ },
+ "pl": {
+  "title": "Bruschetta al pomodoro",
+  "subtitle": "Grzanki z chleba na zakwasie natarte czosnkiem, z dojrzałymi pomidorami i bazylią",
+  "cuisine": "włoska",
+  "tags": ["lato", "szybkie", "pieczywo", "przekąska"],
+  "intro": "Dobra bruschetta to przede wszystkim dobre pomidory, dlatego najlepiej robić ją latem, gdy są dojrzałe i pachną. Wystarczy je posolić i odstawić na kwadrans, a puszczą nadmiar wody i chleb nie rozmięknie. Czosnku nie dodaje się do pomidorów, tylko naciera się nim gorącą grzankę, która ściera go jak tarka. A czyta się to „brusketta”.",
+  "chef_tip": "Pomidorów nie trzymaj w lodówce, bo tracą smak. Latem najlepsze będą malinowe, a poza sezonem koktajlowe, które mają więcej smaku niż duże, zimowe pomidory.",
+  "make_ahead": "Pomidory możesz pokroić i posolić do 2 godzin wcześniej. Chleb opiecz i obłóż dopiero przed samym podaniem, bo mięknie w kilka minut.",
+  "pairing": "Vermentino, wytrawne prosecco, a bez alkoholu woda gazowana z cytryną.",
+  "inspired_by": "kuchnia rzymskich trattorii"
+ },
+ "ingredients": [
+  {"en": "For the tomatoes", "pl": "Pomidory", "items": [
+   [500, "g", "tomatoes", "ripe, at room temperature", "pomidory", "dojrzałe, w temperaturze pokojowej"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [10, "", "fresh basil leaves", "torn", "świeżych listków bazylii", "porwanych"],
+   [2, "tbsp", "extra virgin olive oil", "plus more to finish", "oliwa z oliwek extra virgin", "plus trochę do skropienia"]
+  ]},
+  {"en": "For the bread", "pl": "Grzanki", "items": [
+   [320, "g", "sourdough bread", "8 slices, about 1.5 cm thick", "chleb na zakwasie", "8 kromek grubości około 1,5 cm"],
+   [2, "tbsp", "extra virgin olive oil", "for brushing", "oliwa z oliwek extra virgin", "do posmarowania chleba"],
+   [1, "", "garlic clove", "halved lengthways", "ząbek czosnku", "przekrojony wzdłuż na pół"],
+   [null, "", "flaky sea salt", "to finish", "sól morska w płatkach", "do posypania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Salt the tomatoes", "Cut the tomatoes into 1–2 cm pieces, discarding the hard cores. Put them in a sieve set over a bowl, mix with the fine sea salt and leave to drain for 15 minutes. Keep the juice."],
+   "pl": ["Posól pomidory", "Pomidory pokrój w kostkę wielkości 1–2 cm, a twarde środki wytnij. Wrzuć je na sitko ustawione nad miską, wymieszaj z drobną solą i zostaw na 15 minut, żeby obciekły. Sok zachowaj."]},
+  {"timer": null,
+   "en": ["Dress the tomatoes", "Tip the drained tomatoes into a clean bowl. Add most of the basil, 2 tbsp of olive oil and a spoonful of the tomato juice and toss gently. Taste: the topping should be well seasoned, as the bread needs it."],
+   "pl": ["Dopraw pomidory", "Przełóż odsączone pomidory do czystej miski. Dodaj większość bazylii, 2 łyżki oliwy i łyżkę zachowanego soku. Delikatnie wymieszaj i spróbuj. Pomidory powinny być wyraźnie doprawione, bo trafią na chleb."]},
+  {"timer": 6,
+   "en": ["Toast the bread", "Brush the sourdough lightly with olive oil on both sides. Toast in a hot griddle pan or a heavy frying pan for 2–3 minutes on each side, until browned and crisp on the outside but still soft in the middle."],
+   "pl": ["Opiecz chleb", "Kromki lekko posmaruj oliwą z obu stron. Opiekaj na rozgrzanej patelni grillowej lub żeliwnej po 2–3 minuty z każdej strony, aż się zrumienią i będą chrupiące z wierzchu, ale miękkie w środku."]},
+  {"timer": null,
+   "en": ["Rub with garlic", "Rub one side of each hot slice with the cut garlic clove. A few strokes are enough for a mild flavour; keep going if you like it stronger."],
+   "pl": ["Natrzyj czosnkiem", "Gorące grzanki natrzyj z jednej strony przekrojonym ząbkiem czosnku. Kilka pociągnięć da delikatny smak, a jeśli lubisz mocniejszy, nie żałuj czosnku."]},
+  {"timer": null,
+   "en": ["Top and serve", "Heap the tomatoes onto the warm toast. Drizzle with a little more olive oil, sprinkle with flaky sea salt and the remaining basil and serve straight away."],
+   "pl": ["Nałóż pomidory i podaj", "Na ciepłe grzanki nałóż po solidnej porcji pomidorów. Skrop oliwą, posyp płatkami soli i resztą bazylii. Podawaj od razu."]}
+ ]
+}

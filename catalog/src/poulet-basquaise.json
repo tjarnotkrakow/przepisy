@@ -1,0 +1,75 @@
+{
+ "slug": "poulet-basquaise",
+ "category": "Main",
+ "country": "France",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 70, "rest": 0},
+ "serves": 4,
+ "kcal_est": 880,
+ "en": {
+  "title": "Poulet Basquaise",
+  "subtitle": "Chicken thighs braised with peppers, tomatoes, ham and Espelette pepper",
+  "cuisine": "French",
+  "tags": ["chicken", "one pot", "summer", "family dinner"],
+  "intro": "Red and green peppers, tomatoes and onion cook down into piperade, the best-known sauce of the French Basque Country. Here it is a bed for browned chicken, with a little cured ham for salt. The heat is gentle: Espelette pepper is fruity rather than fierce.",
+  "chef_tip": "Leave the skin above the sauce while the chicken braises, otherwise the browning you worked for goes soft. Watery winter tomatoes are not worth it; take a 400 g tin of whole plum tomatoes instead.",
+  "make_ahead": "It tastes even better the next day and keeps for 3 days in the fridge. The pepper sauce alone freezes well and is good with eggs.",
+  "pairing": "Irouléguy, the red of the Basque hills, or a chilled rosé.",
+  "inspired_by": "home cooking in the French Basque Country"
+ },
+ "pl": {
+  "title": "Kurczak po baskijsku",
+  "subtitle": "Udka duszone z papryką, pomidorami, szynką i piment d’Espelette",
+  "cuisine": "francuska",
+  "tags": ["kurczak", "z jednego garnka", "lato", "rodzinny obiad"],
+  "intro": "Najlepsza pora na to danie to sierpień, kiedy papryka jest tania, a pomidory naprawdę dojrzałe. Dusi się je z cebulą na piperade, najbardziej znany sos francuskiego Kraju Basków. Dochodzi trochę dojrzewającej szynki i zrumienione udka. Ostrość jest umiarkowana, bo papryka z Espelette jest bardziej owocowa niż paląca.",
+  "chef_tip": "Układaj kurczaka tak, żeby skóra wystawała ponad sos, inaczej zmięknie i całe rumienienie pójdzie na marne. Zimą zamiast wodnistych pomidorów weź puszkę całych pomidorów bez skórki, 400 g.",
+  "make_ahead": "Następnego dnia smakuje nawet lepiej, w lodówce postoi 3 dni. Sam sos z papryki można zamrozić, dobry jest też z jajkami.",
+  "pairing": "Czerwone irouléguy z baskijskich wzgórz albo schłodzone wino różowe.",
+  "inspired_by": "kuchnia domowa francuskiego Kraju Basków"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [1200, "g", "bone-in chicken thighs", "8 thighs, skin on, about 150 g each", "udka kurczaka z kością i skórą", "8 sztuk po ok. 150 g, sama górna część"],
+   [1.5, "tsp", "fine sea salt", "plus more for the rice", "drobna sól morska", "i więcej do ryżu"],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""]
+  ]},
+  {"en": "For the pepper sauce", "pl": "Sos", "items": [
+   [80, "g", "Bayonne ham", "or prosciutto or serrano, in strips", "szynka bajońska", "albo parmeńska lub serrano, w paskach"],
+   [2, "", "onions", "about 300 g in total, sliced", "cebule", "razem ok. 300 g, w piórkach"],
+   [2, "", "red peppers", "about 400 g in total, in strips", "czerwone papryki", "razem ok. 400 g, w paskach"],
+   [2, "", "green peppers", "about 350 g in total, in strips", "zielone papryki", "razem ok. 350 g, w paskach"],
+   [4, "", "garlic cloves", "sliced", "ząbki czosnku", "w plasterkach"],
+   [150, "ml", "dry white wine", "", "białe wino wytrawne", ""],
+   [600, "g", "tomatoes", "ripe, skinned and chopped", "pomidory", "dojrzałe, sparzone, obrane i pokrojone"],
+   [2, "", "thyme sprigs", "", "gałązki tymianku", ""],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [1.5, "tsp", "Espelette pepper", "or 1 tsp sweet paprika and ½ tsp Aleppo pepper", "piment d’Espelette", "albo 1 łyżeczka słodkiej papryki i ½ łyżeczki papryki Aleppo"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "long-grain rice", "", "ryż długoziarnisty", ""],
+   [null, "", "water", "for the rice", "woda", "do ryżu"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Brown the chicken", "Pat the chicken thighs dry and rub them with 1 tsp of the salt. Heat the olive oil in a wide, shallow casserole over a medium-high heat. Fry the chicken skin side down for 9 minutes without moving it, then 3 minutes on the other side. Lift out."],
+   "pl": ["Obsmaż kurczaka", "Osusz udka i natrzyj 1 łyżeczką soli. W szerokim, płaskim garnku rozgrzej oliwę na średnio dużym ogniu. Smaż mięso skórą do dołu 9 minut bez ruszania, potem 3 minuty z drugiej strony. Wyjmij."]},
+  {"timer": 17,
+   "en": ["Soften the peppers", "Pour off all but 2 tablespoons of the fat. Fry the ham in it for 2 minutes and set it aside. Add the onions, the red and green peppers and the remaining ½ tsp salt and cook over a medium heat for 15 minutes, stirring now and then, until soft."],
+   "pl": ["Podduś papryki", "Odlej tłuszcz, zostaw tylko 2 łyżki. Podsmaż na nim szynkę przez 2 minuty i odłóż ją na bok. Wrzuć cebule, czerwone i zielone papryki i pozostałe ½ łyżeczki soli. Duś na średnim ogniu 15 minut, mieszając od czasu do czasu, aż warzywa zmiękną."]},
+  {"timer": 4,
+   "en": ["Add garlic and wine", "Stir in the garlic and cook for 1 minute, until you can smell it. Pour in the wine and let it bubble for 3 minutes, scraping up the brown bits from the bottom."],
+   "pl": ["Dodaj czosnek i wino", "Wrzuć czosnek i smaż 1 minutę, aż zapachnie. Wlej wino i gotuj 3 minuty na większym ogniu, zeskrobując z dna to, co przywarło."]},
+  {"timer": 35,
+   "en": ["Braise the chicken", "Add the tomatoes, thyme, bay leaf and 1 tsp of the Espelette pepper. Bring to the boil, then put the chicken back, skin side up and above the sauce. Simmer over a low heat with the lid ajar for 35 minutes, until the meat comes away from the bone and reaches at least 74°C."],
+   "pl": ["Duś kurczaka", "Dodaj pomidory, tymianek, liść laurowy i 1 łyżeczkę piment d’Espelette. Zagotuj i ułóż udka skórą do góry, tak żeby wystawała z sosu. Duś na małym ogniu pod uchyloną pokrywką 35 minut, aż mięso zacznie odchodzić od kości i będzie miało w środku co najmniej 74°C."]},
+  {"timer": 18,
+   "en": ["Cook the rice", "While the chicken braises, boil the rice in plenty of salted water for 15–18 minutes, or as the packet says. Drain and cover."],
+   "pl": ["Ugotuj ryż", "Kiedy kurczak się dusi, ugotuj ryż w dużej ilości osolonej wody, 15–18 minut albo tyle, ile podaje opakowanie. Odcedź i przykryj."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Take out the thyme and bay leaf. If the sauce is thin, lift the chicken out and boil it down for a few minutes. Stir in the ham and sprinkle with the remaining ½ tsp Espelette pepper. Serve 2 thighs each, with plenty of sauce over the rice."],
+   "pl": ["Wykończ i podaj", "Wyjmij tymianek i liść laurowy. Jeśli sos jest rzadki, odłóż udka na talerz i odparuj go przez kilka minut. Wmieszaj szynkę i posyp pozostałą ½ łyżeczki piment d’Espelette. Podawaj po 2 udka na osobę, z ryżem i dużą ilością sosu."]}
+ ]
+}

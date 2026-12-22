@@ -1,0 +1,63 @@
+{
+ "slug": "miyeokguk",
+ "category": "Soup",
+ "country": "South Korea",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 70, "rest": 20},
+ "serves": 4,
+ "kcal_est": 235,
+ "en": {
+  "title": "Miyeokguk (Seaweed Soup)",
+  "subtitle": "Clear Korean soup of beef brisket and wakame seaweed with garlic and sesame oil",
+  "cuisine": "Korean",
+  "tags": ["clear soup", "beef", "light", "one pot"],
+  "intro": "'Did you have your miyeokguk?' is a birthday question in Korea. Mothers are given this soup in the weeks after giving birth, and their children go on eating it once a year as a reminder. The taste is gentle: soft, slippery seaweed, tender beef and a broth that turns milky from the sesame oil and smells faintly of the sea.",
+  "chef_tip": "Twenty grams of dried seaweed looks like nothing but swells to about ten times its weight, so weigh it. Soup soy sauce (guk-ganjang) is saltier and paler than the usual kind and keeps the broth light.",
+  "make_ahead": "Better on the second day, when the seaweed is softer. It keeps for 3 days in the fridge; it also freezes well.",
+  "pairing": "Rice, kimchi and roasted barley tea.",
+  "inspired_by": "Korean birthday breakfasts"
+ },
+ "pl": {
+  "title": "Miyeokguk (zupa z wodorostów)",
+  "subtitle": "Lekka koreańska zupa na mostku wołowym, z wakame, czosnkiem i olejem sezamowym",
+  "cuisine": "koreańska",
+  "tags": ["zupa czysta", "wołowina", "lekkie", "z jednego garnka"],
+  "intro": "„Jadłeś już miyeokguk?” – to w Korei typowe urodzinowe pytanie. Tę zupę dostają kobiety po porodzie, a ich dzieci jedzą ją potem w każde urodziny, na pamiątkę. Smak ma łagodny: miękkie, śliskie wodorosty, kruche mięso i wywar, który od oleju sezamowego robi się lekko mleczny i delikatnie pachnie morzem.",
+  "chef_tip": "Odważ wodorosty, bo 20 g suszu wygląda jak garstka, a po namoczeniu waży mniej więcej dziesięć razy tyle. Sos sojowy do zup (guk-ganjang) jest bardziej słony i jaśniejszy od zwykłego, dzięki niemu wywar nie ciemnieje.",
+  "make_ahead": "Drugiego dnia wodorosty są bardziej miękkie, a zupa lepsza. W lodówce postoi 3 dni, można ją też zamrozić.",
+  "pairing": "Ryż, kimchi i herbata z prażonego jęczmienia.",
+  "inspired_by": "koreańskie śniadanie urodzinowe"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [20, "g", "wakame", "Korean miyeok, in long strands if possible", "suszone wakame", "koreańskie miyeok, najlepiej w długich pasmach"],
+   [300, "g", "beef brisket", "cut across the grain into thin 3 cm pieces", "mostek wołowy", "pokrojony w poprzek włókien w cienkie kawałki długości 3 cm"],
+   [2, "tbsp", "toasted sesame oil", "", "prażony olej sezamowy", ""],
+   [5, "", "garlic cloves", "finely chopped", "ząbków czosnku", "drobno posiekanych"],
+   [2, "tbsp", "light soy sauce", "ideally Korean soup soy (guk-ganjang)", "jasny sos sojowy", "najlepiej koreański do zup (guk-ganjang)"],
+   [1900, "ml", "water", "", "woda", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "cooked rice", "", "ugotowany ryż", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Soak the seaweed", "Cover the wakame with plenty of cold water and leave for 20 minutes, until it has opened out and feels soft. Rinse twice, rubbing it between your hands, squeeze out the water and cut into pieces 4–5 cm long."],
+   "pl": ["Namocz wodorosty", "Zalej wakame dużą ilością zimnej wody i odstaw na 20 minut, aż się rozwinie i zmięknie. Przepłucz dwa razy, przecierając w dłoniach, odciśnij i pokrój na odcinki długości 4–5 cm."]},
+  {"timer": 4,
+   "en": ["Fry the beef", "Pat the brisket dry with kitchen paper. Heat the sesame oil in a heavy pan over medium heat and fry the beef with half the garlic for 3–4 minutes, stirring, until it is no longer red. Do not let the oil smoke."],
+   "pl": ["Podsmaż mięso", "Osusz mostek papierowym ręcznikiem. W garnku z grubym dnem rozgrzej na średnim ogniu olej sezamowy i smaż mięso z połową czosnku 3–4 minuty, mieszając, aż przestanie być czerwone. Pilnuj, żeby olej nie zaczął dymić."]},
+  {"timer": 3,
+   "en": ["Fry the seaweed", "Add the wakame and 1 tablespoon of the soy sauce and stir for 3 minutes, until the seaweed turns a darker green and has soaked up the oil. This is where most of the flavour of the soup comes from."],
+   "pl": ["Podsmaż wodorosty", "Dodaj wakame i 1 łyżkę sosu sojowego. Smaż 3 minuty, cały czas mieszając, aż wodorosty ściemnieją i wchłoną tłuszcz. Nie skracaj tego etapu, bo bez niego zupa będzie wodnista w smaku."]},
+  {"timer": 60,
+   "en": ["Simmer", "Pour in the water, bring to the boil and skim. Add the rest of the garlic, half-cover and simmer gently for 60 minutes, until the beef is tender and the broth slightly cloudy. If it drops below the level of the seaweed, top it up with a little boiling water."],
+   "pl": ["Gotuj na małym ogniu", "Wlej wodę, zagotuj i zbierz szumowiny. Dorzuć resztę czosnku, przykryj, zostawiając szparę, i gotuj 60 minut, tak żeby zupa tylko pyrkała. Mięso ma być miękkie, a wywar lekko mętny. Gdyby wodorosty wystawały ponad płyn, dolej trochę wrzątku."]},
+  {"timer": null,
+   "en": ["Season and serve", "Stir in the second tablespoon of soy sauce and half the salt, taste, and add the rest if the soup needs it. Ladle into deep bowls and serve very hot, with rice on the side or stirred into the soup."],
+   "pl": ["Dopraw i podaj", "Wlej drugą łyżkę sosu sojowego, wsyp połowę soli, spróbuj i w razie potrzeby dodaj resztę. Rozlej do głębokich misek i podaj bardzo gorącą, z ryżem obok albo wsypanym prosto do zupy."]}
+ ]
+}

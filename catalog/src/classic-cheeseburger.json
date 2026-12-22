@@ -1,0 +1,75 @@
+{
+ "slug": "classic-cheeseburger",
+ "category": "Main",
+ "country": "United States",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 15, "rest": 0},
+ "serves": 4,
+ "kcal_est": 780,
+ "en": {
+  "title": "Classic Cheeseburger",
+  "subtitle": "Seared beef patty with melted Cheddar, pickles and burger sauce in a toasted bun",
+  "cuisine": "American",
+  "tags": ["beef", "sandwich", "weeknight", "high protein"],
+  "intro": "This is the burger of American diners and back gardens: coarse beef, salt, a very hot pan and cheese that melts down the sides. Nothing goes into the meat, no egg, onion or breadcrumbs, because those make it a meatball. The rest is contrast, with a cold salad, sharp gherkins and a pink sauce that takes a minute to stir together.",
+  "chef_tip": "Fat keeps a burger juicy, so ask for coarsely minced chuck with about 20% fat. Very lean mince will be dry however carefully you cook it.",
+  "make_ahead": "Shape the patties up to a day ahead, stack them with baking paper in between and chill, but salt them only when the pan is hot. The sauce keeps for 4 days in the fridge.",
+  "pairing": "A cold lager or a root beer.",
+  "inspired_by": "American roadside diners"
+ },
+ "pl": {
+  "title": "Klasyczny cheeseburger",
+  "subtitle": "Mocno przypieczony kotlet wołowy z cheddarem, ogórkiem i sosem w opieczonej bułce",
+  "cuisine": "amerykańska",
+  "tags": ["wołowina", "kanapka", "na co dzień", "dużo białka"],
+  "intro": "Grubo mielona wołowina, sól, bardzo gorąca patelnia i ser, który spływa po bokach. Do amerykańskiego burgera nie dodaje się jajka, cebuli ani bułki tartej, bo wtedy wychodzi kotlet mielony. Resztę robią dodatki: zimna sałata, kwaśny ogórek i różowy sos, który miesza się w minutę.",
+  "chef_tip": "Soczystość daje tłuszcz. Poproś w sklepie o grubo zmieloną łopatkę lub karkówkę wołową z mniej więcej 20% tłuszczu, bo z chudego mięsa burger zawsze wyjdzie suchy.",
+  "make_ahead": "Kotlety możesz uformować dzień wcześniej i trzymać w lodówce, przełożone papierem do pieczenia. Posól je dopiero przed samym smażeniem. Sos wytrzyma w lodówce 4 dni.",
+  "pairing": "Zimne jasne piwo albo cola z lodem.",
+  "inspired_by": "amerykańskie przydrożne bary"
+ },
+ "ingredients": [
+  {"en": "For the patties", "pl": "Kotlety", "items": [
+   [600, "g", "beef mince", "coarsely ground chuck with about 20% fat, cold", "mielona wołowina", "z łopatki lub karkówki, grubo mielona, około 20% tłuszczu, zimna"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1, "tbsp", "rapeseed oil", "for frying", "olej rzepakowy", "do smażenia"],
+   [100, "g", "Cheddar", "4 slices, or American cheese", "cheddar", "4 plastry; może być też topiony ser do burgerów"]
+  ]},
+  {"en": "For the burger sauce", "pl": "Sos", "items": [
+   [80, "g", "mayonnaise", "", "majonez", ""],
+   [2, "tbsp", "tomato ketchup", "", "ketchup", ""],
+   [2, "tsp", "Dijon mustard", "or yellow American mustard", "musztarda dijon", "albo łagodna amerykańska"],
+   [1, "", "gherkin", "about 30 g, very finely chopped", "ogórek konserwowy", "około 30 g, bardzo drobno posiekany"]
+  ]},
+  {"en": "To build", "pl": "Bułki i dodatki", "items": [
+   [4, "", "burger buns", "about 75 g each, split", "bułki do hamburgerów", "po około 75 g, przekrojone"],
+   [20, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [60, "g", "butterhead lettuce", "4 large leaves", "sałata masłowa", "4 duże liście"],
+   [150, "g", "tomatoes", "1 large one, cut into 4 thick slices", "pomidory", "1 duży, pokrojony na 4 grube plastry"],
+   [1, "", "red onion", "small, about 60 g, in thin rings", "czerwona cebula", "mała, około 60 g, w cienkich krążkach"],
+   [2, "", "gherkins", "about 30 g each, sliced", "ogórki konserwowe", "po około 30 g, pokrojone w plasterki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Shape the patties", "Divide the cold mince into four 150 g portions. Press each one loosely into a disc about 1.5 cm thick and 1 cm wider than the bun, handling it as little as possible. Push a shallow dent into the middle with your thumb so the patty stays flat, and return them to the fridge."],
+   "pl": ["Uformuj kotlety", "Zimne mięso podziel na cztery porcje po 150 g. Z każdej uformuj krążek o grubości około 1,5 cm, o 1 cm szerszy od bułki. Nie ugniataj mięsa mocniej, niż trzeba. Na środku zrób kciukiem płytkie wgłębienie, żeby kotlet nie wybrzuszył się na patelni, i odłóż do lodówki."]},
+  {"timer": null,
+   "en": ["Stir the sauce", "Mix the mayonnaise, ketchup, mustard and the finely chopped gherkin in a small bowl. Taste it: it should be tangy, not just sweet, so add a spoonful of brine from the gherkin jar if needed."],
+   "pl": ["Wymieszaj sos", "Połącz w miseczce majonez, ketchup, musztardę i drobno posiekany ogórek. Spróbuj: sos ma być wyraźnie kwaskowy. Jeśli wyszedł za słodki, dolej trochę zalewy ze słoika z ogórkami."]},
+  {"timer": 2,
+   "en": ["Toast the buns", "Spread the cut sides of the buns with the butter. Lay them face down in a wide heavy pan over a medium heat for 1–2 minutes, until golden, and set aside. The toasted layer stops the sauce and juices from soaking in."],
+   "pl": ["Zrumień bułki", "Posmaruj bułki masłem od strony przekroju i połóż tą stroną na dużej ciężkiej patelni. Opiekaj 1–2 minuty na średnim ogniu, aż się zezłocą. Dzięki temu nie rozmiękną od sosu i soku z mięsa."]},
+  {"timer": 4,
+   "en": ["Sear the first side", "Wipe the pan, add the rapeseed oil and heat over a high heat until it shimmers. Season the patties with the salt and pepper on both sides and lay them in the pan; use two pans if they touch. Leave them alone for 4 minutes, until a dark brown crust forms."],
+   "pl": ["Obsmaż pierwszą stronę", "Wytrzyj patelnię, wlej olej i mocno rozgrzej na dużym ogniu. Posól i popieprz kotlety z obu stron, po czym ułóż je tak, żeby się nie stykały. W razie potrzeby weź dwie patelnie. Smaż 4 minuty bez ruszania, aż od spodu powstanie ciemnobrązowa skórka."]},
+  {"timer": 4,
+   "en": ["Flip and melt the cheese", "Turn the patties, never pressing them with the spatula, and cook for 2 minutes. Put a slice of Cheddar on each, cover the pan and cook for 1–2 minutes more. They are safely done at 74°C in the centre, when the juices run clear."],
+   "pl": ["Odwróć i dodaj ser", "Przewróć kotlety i smaż 2 minuty. Nie dociskaj ich łopatką, bo wycieknie sok. Na każdym połóż plaster cheddara, przykryj patelnię i trzymaj na ogniu jeszcze 1–2 minuty. Mięso jest gotowe, gdy ma w środku 74°C, a wypływający sok jest przejrzysty."]},
+  {"timer": null,
+   "en": ["Build the burgers", "Spread sauce over both halves of each bun. On the base put a lettuce leaf and a slice of tomato, then the patty with its cheese, the sliced gherkins and onion rings. Close, press down gently and serve at once."],
+   "pl": ["Złóż burgery", "Posmaruj sosem obie połówki bułek. Na spodzie połóż liść sałaty i plaster pomidora, na nich kotlet z serem, plasterki ogórka i krążki cebuli. Przykryj, lekko dociśnij i od razu podawaj."]}
+ ]
+}

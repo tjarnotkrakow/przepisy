@@ -1,0 +1,81 @@
+{
+ "slug": "shorbat-rumman",
+ "category": "Soup",
+ "country": "Iraq",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 125, "rest": 0},
+ "serves": 6,
+ "kcal_est": 570,
+ "en": {
+  "title": "Shorbat Rumman",
+  "subtitle": "Lamb soup with split peas, beetroot, spinach, rice and pomegranate juice",
+  "cuisine": "Iraqi",
+  "tags": ["lamb", "sweet and sour", "slow-cooked", "autumn"],
+  "intro": "Pomegranate goes into the pot here, not on top as decoration. Its juice and molasses turn a plain broth of lamb and split peas dark red and sharp, while the beetroot and a spoonful of sugar round it off. Iraqis make it when the weather cools and the fruit is ripe, and finish it with dried mint sizzled in oil.",
+  "chef_tip": "Add the pomegranate only when the split peas are soft, because acid stops them cooking. Buy juice with no added sugar, and taste the molasses first: some brands are much sweeter than others.",
+  "make_ahead": "It keeps for 3 days in the fridge and tastes better on the second. The rice goes on drinking the broth, so thin the soup with water when you reheat it. Add the mint oil fresh.",
+  "pairing": "Warm flatbread and a glass of black tea, or salted yoghurt thinned with cold water.",
+  "inspired_by": "Iraqi autumn home cooking"
+ },
+ "pl": {
+  "title": "Shorbat rumman",
+  "subtitle": "Zupa z granatów na jagnięcinie, z łuskanym grochem, burakami, szpinakiem i ryżem",
+  "cuisine": "iracka",
+  "tags": ["jagnięcina", "słodko-kwaśne", "długo gotowane", "jesień"],
+  "intro": "Granat zwykle trafia na talerz jako ozdoba, a tu robi całą robotę. Sok i melasa zakwaszają zwykły wywar z jagnięciny i grochu i barwią go na ciemnoczerwono, a buraki dodają trochę słodyczy. W Iraku ta zupa pojawia się jesienią, kiedy dojrzewają owoce. Tuż przed podaniem polewa się ją olejem ze skwierczącą suszoną miętą.",
+  "chef_tip": "Sok i melasę wlej dopiero wtedy, gdy groch jest miękki, bo w kwaśnym już się nie dogotuje. Kup sok bez dodatku cukru, a melasy najpierw spróbuj, bo jedne są o wiele słodsze od innych.",
+  "make_ahead": "W lodówce postoi 3 dni i na drugi dzień smakuje jeszcze lepiej. Ryż stale chłonie płyn, więc przy odgrzewaniu dolej wody. Miętę podsmaż na świeżo.",
+  "pairing": "Ciepły płaski chlebek i szklanka czarnej herbaty albo słony jogurt rozmieszany z zimną wodą.",
+  "inspired_by": "iracka kuchnia domowa jesienią"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [800, "g", "lamb neck", "on the bone, in thick slices", "karkówka jagnięca", "z kością, w grubych plastrach"],
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "", "onion", "about 200 g, chopped", "cebula", "ok. 200 g, pokrojona w kostkę"],
+   [1, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [2000, "ml", "water", "", "woda", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [120, "g", "yellow split peas", "rinsed", "żółty groch łuskany", "opłukany"],
+   [250, "g", "beetroot", "peeled, in 1 cm dice", "buraki", "obrane, w kostce 1 cm"],
+   [60, "g", "long-grain rice", "rinsed", "ryż długoziarnisty", "opłukany"],
+   [400, "ml", "pomegranate juice", "unsweetened", "sok z granatów", "bez cukru"],
+   [3, "tbsp", "pomegranate molasses", "", "melasa z granatów", ""],
+   [1, "tbsp", "granulated sugar", "or to taste", "cukier", "albo do smaku"],
+   [200, "g", "spinach", "coarsely chopped", "szpinak", "grubo posiekany"],
+   [20, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]},
+  {"en": "For the mint oil", "pl": "Olej miętowy", "items": [
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "tbsp", "dried mint", "", "suszona mięta", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 18,
+   "en": ["Brown the lamb", "Heat 2 tablespoons of oil in a heavy pot and brown the lamb on all sides over medium-high heat, about 10 minutes. Lift it out, add the onion to the fat and fry for 7 minutes, until golden. Stir in the turmeric and pepper for 1 minute."],
+   "pl": ["Obsmaż jagnięcinę", "W garnku z grubym dnem rozgrzej 2 łyżki oleju i obsmaż mięso ze wszystkich stron na dość dużym ogniu, około 10 minut. Wyjmij je, a na tłuszcz wrzuć cebulę i smaż 7 minut, aż się zezłoci. Dodaj kurkumę i pieprz, mieszaj jeszcze 1 minutę."]},
+  {"timer": 45,
+   "en": ["Simmer the broth", "Return the lamb, add the cinnamon stick, water and salt and bring slowly to the boil. Skim off the foam, half cover and simmer gently for 45 minutes."],
+   "pl": ["Ugotuj wywar", "Włóż mięso z powrotem, dodaj laskę cynamonu, wodę i sól. Powoli zagotuj, zbierz szumowiny i gotuj 45 minut na małym ogniu, pod uchyloną pokrywką."]},
+  {"timer": 40,
+   "en": ["Add peas and beetroot", "Tip in the split peas and beetroot and simmer for another 40 minutes. The peas should crush easily between your fingers and the meat should come away from the bone. If not, give them 10 minutes more."],
+   "pl": ["Dodaj groch i buraki", "Wsyp groch, wrzuć buraki i gotuj kolejne 40 minut. Groch ma się łatwo rozgniatać w palcach, a mięso odchodzić od kości. Jeśli tak nie jest, daj im jeszcze 10 minut."]},
+  {"timer": null,
+   "en": ["Strip the bones", "Take out the lamb and the cinnamon stick. Pull the meat off the bones in bite-sized pieces, throw away the bones and any large lumps of fat, and put the meat back in the pot."],
+   "pl": ["Obierz mięso", "Wyjmij mięso i cynamon. Jagnięcinę oddziel od kości i podziel na nieduże kawałki, a kości i grubszy tłuszcz wyrzuć. Mięso włóż z powrotem do garnka."]},
+  {"timer": 15,
+   "en": ["Pour in the pomegranate", "Stir in the rice, pomegranate juice, molasses and sugar. Simmer uncovered for 15 minutes, stirring now and then, until the rice is soft and the soup has thickened slightly."],
+   "pl": ["Wlej sok z granatów", "Wsyp ryż i cukier, wlej sok i melasę. Gotuj 15 minut bez przykrycia, od czasu do czasu mieszając, aż ryż będzie miękki, a zupa lekko zgęstnieje."]},
+  {"timer": 3,
+   "en": ["Wilt the greens", "Add the spinach and parsley and cook for 3 minutes. Taste: the soup should be sharp with a sweet edge, so adjust it with a little more molasses, sugar or salt."],
+   "pl": ["Dorzuć szpinak", "Dodaj szpinak z natką i gotuj 3 minuty. Spróbuj: zupa ma być kwaśna, z lekką słodyczą. W razie potrzeby dopraw ją melasą, cukrem albo solą."]},
+  {"timer": null,
+   "en": ["Sizzle the mint", "Warm the last 2 tablespoons of oil in a small pan, take it off the heat and stir in the dried mint. It should foam for a few seconds without turning brown. Ladle out the soup and swirl the mint oil over it."],
+   "pl": ["Podsmaż miętę", "W rondelku podgrzej ostatnie 2 łyżki oleju, zdejmij z ognia i wsyp suszoną miętę. Ma się przez chwilę pienić, ale nie zbrązowieć, bo zgorzknieje. Rozlej zupę do misek i polej olejem miętowym."]}
+ ]
+}

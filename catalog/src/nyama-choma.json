@@ -1,0 +1,71 @@
+{
+ "slug": "nyama-choma",
+ "category": "Main",
+ "country": "Kenya",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 100, "rest": 40},
+ "serves": 6,
+ "kcal_est": 420,
+ "en": {
+  "title": "Nyama Choma with Kachumbari",
+  "subtitle": "Goat grilled slowly over charcoal, with a fresh tomato and red onion salad",
+  "cuisine": "Kenyan",
+  "tags": ["goat", "grill", "summer", "sharing"],
+  "intro": "The name is Swahili for roast meat, and in Kenya it means a whole afternoon: you choose your piece of goat, order drinks and wait while it cooks over charcoal. There are no spice rubs, only salt water with a little garlic and lemon, smoke and time. The meat arrives chopped on a wooden board, pleasantly chewy with crisp edges, and is eaten by hand with kachumbari, a sharp tomato and onion salad.",
+  "chef_tip": "No grill? Roast the meat on a rack at 160°C fan for 1 hour 25 minutes, basting it with the salt water, then turn the oven up to 220°C for a final 10–15 minutes to crisp the outside.",
+  "make_ahead": "Salt the meat up to a day ahead and keep it in the fridge. Kachumbari can be cut an hour early, but add the salt and lime only just before serving, or it goes watery.",
+  "pairing": "A cold lager, or ginger beer. Ugali, stiff white maize porridge, is the usual side.",
+  "inspired_by": "Nairobi's nyama choma joints"
+ },
+ "pl": {
+  "title": "Nyama choma z kachumbari",
+  "subtitle": "Kozina powoli pieczona na węglu drzewnym, z sałatką z pomidorów i czerwonej cebuli",
+  "cuisine": "kenijska",
+  "tags": ["koźlina", "z grilla", "lato", "do dzielenia się"],
+  "intro": "W suahili to po prostu pieczone mięso, a w Kenii sposób na całe popołudnie. Wybiera się kawał koziny, zamawia coś do picia i czeka, aż dojdzie nad żarem. Mieszanek przypraw się nie używa, wystarczy słona woda z czosnkiem i cytryną, dym i czas. Mięso trafia na stół posiekane na drewnianej desce, sprężyste, z chrupiącymi brzegami. Je się je palcami, z kwaśną sałatką kachumbari.",
+  "chef_tip": "Kozinę kupisz u rolników, w sklepach halal i online, a jeśli jej nie znajdziesz, weź udziec jagnięcy. Bez grilla piecz mięso na kratce w 160°C z termoobiegiem przez 1 godzinę i 25 minut, polewając słoną wodą. Potem podkręć piekarnik do 220°C i przypiekaj jeszcze 10–15 minut.",
+  "make_ahead": "Mięso możesz natrzeć solą dzień wcześniej i trzymać w lodówce. Warzywa na kachumbari pokrój najwyżej godzinę przed jedzeniem, a sól i limonkę dodaj na końcu, żeby sałatka nie puściła wody.",
+  "pairing": "Zimny lager albo piwo imbirowe. Typowym dodatkiem jest ugali, czyli zwarta masa z białej mąki kukurydzianej, gęstsza od polenty.",
+  "inspired_by": "bary z mięsem z grilla w Nairobi"
+ },
+ "ingredients": [
+  {"en": "For the meat", "pl": "Mięso", "items": [
+   [2000, "g", "goat meat", "leg or ribs on the bone, in 3 large pieces; or leg of lamb", "kozina", "udziec lub żebra z kością, w 3 dużych kawałkach; może być udziec jagnięcy"],
+   [1, "tbsp", "coarse sea salt", "", "gruba sól morska", ""],
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [150, "ml", "warm water", "", "ciepła woda", ""],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "rozgniecione"],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""]
+  ]},
+  {"en": "For the kachumbari", "pl": "Kachumbari", "items": [
+   [1, "", "red onion", "about 150 g, very thinly sliced", "czerwona cebula", "ok. 150 g, bardzo cienko pokrojona"],
+   [500, "ml", "cold water", "for soaking the onion", "zimna woda", "do namoczenia cebuli"],
+   [500, "g", "tomatoes", "firm, diced", "pomidory", "jędrne, w kostkę"],
+   [1, "", "green chilli", "finely chopped", "zielona papryczka chili", "drobno posiekana"],
+   [20, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [2, "tbsp", "lime juice", "", "sok z limonki", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Salt the meat", "Rub the goat with 2 teaspoons of the coarse salt and all the oil and leave at room temperature for 30 minutes. Dissolve the last teaspoon of coarse salt in the warm water and stir in the garlic and lemon juice. This is the basting water."],
+   "pl": ["Posól mięso", "Natrzyj kozinę 2 łyżeczkami grubej soli i całym olejem, po czym zostaw na 30 minut w temperaturze pokojowej. Ostatnią łyżeczkę grubej soli rozpuść w ciepłej wodzie, dodaj czosnek i sok z cytryny. Tym będziesz polewać mięso."]},
+  {"timer": null,
+   "en": ["Light the charcoal", "Light a charcoal grill and wait until the coals are covered with grey ash. Push most of them to one side, so that you have a hot zone and a gentle one. With the lid on, the temperature should be about 160°C."],
+   "pl": ["Rozpal węgiel", "Rozpal grill i poczekaj, aż węgle pokryją się szarym popiołem. Większość zgarnij na jedną stronę, żeby mieć strefę gorącą i chłodniejszą. Pod pokrywą powinno być około 160°C."]},
+  {"timer": 85,
+   "en": ["Roast slowly", "Lay the meat on the gentler side, bone down, and close the lid. Roast for 80–85 minutes, turning and basting with the salt water every 15 minutes. Add a few coals when the heat drops. The centre should reach at least 75°C; goat is eaten well done."],
+   "pl": ["Piecz powoli", "Połóż mięso po chłodniejszej stronie, kością do dołu, i zamknij pokrywę. Piecz 80–85 minut. Co 15 minut obracaj i polewaj słoną wodą, a gdy żar słabnie, dołóż kilka węgli. W środku powinno być co najmniej 75°C, bo kozinę je się dobrze wypieczoną."]},
+  {"timer": 10,
+   "en": ["Prepare the onion", "While the meat roasts, cover the sliced onion for the kachumbari with cold water for 10 minutes, then drain and squeeze it gently. It stays crisp but loses its harsh bite."],
+   "pl": ["Wymocz cebulę", "Gdy mięso się piecze, zalej cebulę do sałatki zimną wodą na 10 minut, potem odcedź i lekko odciśnij. Nadal będzie chrupiąca, ale przestanie piec w język."]},
+  {"timer": 10,
+   "en": ["Crisp the outside", "Move the meat over the hot coals for 10 minutes, turning it often, until the fat sizzles and the edges are brown and crisp. Lift it onto a wooden board and rest for 10 minutes."],
+   "pl": ["Przypiecz z wierzchu", "Przesuń mięso nad gorący żar na 10 minut i często obracaj, aż tłuszcz zaskwierczy, a brzegi będą brązowe i chrupiące. Przełóż na drewnianą deskę i odczekaj 10 minut."]},
+  {"timer": null,
+   "en": ["Mix the salad and serve", "Toss the onion with the tomatoes, green chilli, coriander, lime juice and fine salt. Cut the meat off the bone and chop it into bite-size pieces, or chop straight through thin ribs with a cleaver. Serve on the board with the kachumbari beside it and a little heap of salt for dipping if you like."],
+   "pl": ["Wymieszaj sałatkę i podaj", "Połącz cebulę z pomidorami, zielonym chili, kolendrą, sokiem z limonki i drobną solą. Mięso odetnij od kości i posiekaj na małe kawałki, a cienkie żebra porąb tasakiem razem z kością. Podaj na desce, obok wyłóż kachumbari. Kto chce, macza mięso w odrobinie soli."]}
+ ]
+}

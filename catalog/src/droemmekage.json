@@ -1,0 +1,74 @@
+{
+ "slug": "droemmekage",
+ "category": "Dessert",
+ "country": "Denmark",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 35, "rest": 30},
+ "serves": 16,
+ "kcal_est": 330,
+ "en": {
+  "title": "Drømmekage fra Brovst",
+  "subtitle": "Vanilla sponge under a chewy crust of coconut, butter and brown sugar",
+  "cuisine": "Danish",
+  "tags": ["cake", "coconut", "caramel", "party"],
+  "intro": "Dream cake comes from Brovst, a small town in North Jutland, and has been a fixture of Danish coffee tables and school parties since the 1960s. A soft, pale sponge is baked almost to the end, spread with hot coconut caramel and returned to the oven. The bottom stays light while the top turns sticky and brown.",
+  "chef_tip": "Do not open the oven in the first 20 minutes. The sponge has to be set before the topping goes on, otherwise the weight of it will sink the middle.",
+  "make_ahead": "Covered, the cake stays soft for 3 days at room temperature and freezes well for 2 months, cut into pieces.",
+  "pairing": "Strong filter coffee or a glass of cold milk.",
+  "inspired_by": "North Jutland home baking"
+ },
+ "pl": {
+  "title": "Drømmekage fra Brovst",
+  "subtitle": "Puszyste ciasto waniliowe z ciągnącą się warstwą kokosu i brązowego cukru",
+  "cuisine": "duńska",
+  "tags": ["ciasto", "kokos", "karmel", "na imprezę"],
+  "intro": "Ciasto marzenie, bo tak tłumaczy się jego nazwę, pochodzi z miasteczka Brovst na północy Jutlandii i od lat 60. piecze je cała Dania: na urodziny, do szkoły, do kawy. Robi się je na raty. Najpierw piecze się jasne, lekkie ciasto, potem smaruje je gorącą masą z kokosu, masła i brązowego cukru i wstawia do piekarnika jeszcze na chwilę. Kto pierwszy, bierze kawałek z rogu.",
+  "chef_tip": "Przez pierwsze 20 minut nie otwieraj piekarnika. Ciasto musi być ścięte, zanim trafi na nie ciężka masa kokosowa, bo inaczej zapadnie się w środku.",
+  "make_ahead": "Przykryte pozostaje miękkie przez 3 dni, nie trzeba go wkładać do lodówki. Pokrojone na kawałki możesz zamrozić na 2 miesiące.",
+  "pairing": "Mocna kawa z ekspresu przelewowego albo szklanka zimnego mleka.",
+  "inspired_by": "domowe wypieki z północnej Jutlandii"
+ },
+ "ingredients": [
+  {"en": "For the sponge", "pl": "Ciasto", "items": [
+   [4, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [280, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [2, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [250, "g", "plain flour", "", "mąka pszenna", ""],
+   [2.5, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [200, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [50, "g", "unsalted butter", "", "masło", ""]
+  ]},
+  {"en": "For the coconut topping", "pl": "Masa kokosowa", "items": [
+   [125, "g", "unsalted butter", "", "masło", ""],
+   [220, "g", "dark brown sugar", "", "ciemny brązowy cukier", ""],
+   [75, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [125, "g", "desiccated coconut", "", "wiórki kokosowe", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the tin", "Heat the oven to 170°C fan and line a deep baking tin, about 24 x 34 cm, with baking paper. Warm the 200 ml of milk with the 50 g of butter until the butter melts, then set aside."],
+   "pl": ["Przygotuj formę", "Rozgrzej piekarnik do 170°C z termoobiegiem. Wyłóż papierem do pieczenia wysoką blaszkę o wymiarach około 24 x 34 cm. Podgrzej 200 ml mleka z 50 g masła, aż masło się rozpuści, i odstaw."]},
+  {"timer": 6,
+   "en": ["Whisk the eggs", "Whisk the eggs, caster sugar and vanilla on high speed for 6 minutes, until thick, almost white and three times the volume. This air is what makes the sponge light."],
+   "pl": ["Ubij jajka", "Ubijaj jajka z drobnym cukrem i wanilią na najwyższych obrotach przez 6 minut, aż masa będzie gęsta, prawie biała i trzy razy większa. Od tego zależy, czy ciasto wyjdzie puszyste."]},
+  {"timer": null,
+   "en": ["Fold in the flour and milk", "Mix the flour with the baking powder and ¼ teaspoon of salt. Sift it over the eggs in two parts and fold in gently. Pour the warm milk and butter down the side of the bowl and fold until just smooth; the batter will be runny."],
+   "pl": ["Dodaj mąkę i mleko", "Wymieszaj mąkę z proszkiem do pieczenia i ¼ łyżeczki soli. Przesiej ją na jajka w dwóch turach i delikatnie wmieszaj szpatułką. Wlej po ściance miski ciepłe mleko z masłem i mieszaj tylko do połączenia. Ciasto będzie rzadkie."]},
+  {"timer": 25,
+   "en": ["Bake the sponge", "Pour the batter into the tin and bake for 23–25 minutes, until pale gold and springy. A skewer pushed into the middle should come out clean."],
+   "pl": ["Upiecz ciasto", "Przelej ciasto do blaszki i piecz 23–25 minut, aż będzie jasnozłote i sprężyste. Patyczek wbity w środek powinien wyjść suchy."]},
+  {"timer": 3,
+   "en": ["Boil the topping", "About 5 minutes before the sponge is ready, melt the 125 g of butter with the brown sugar, 75 ml of milk and ¼ teaspoon of salt. Let it bubble for 2–3 minutes, stirring, then mix in the coconut."],
+   "pl": ["Ugotuj masę kokosową", "Jakieś 5 minut przed końcem pieczenia rozpuść 125 g masła z brązowym cukrem, 75 ml mleka i ¼ łyżeczki soli. Gotuj 2–3 minuty, mieszając, a potem wsyp wiórki kokosowe."]},
+  {"timer": 8,
+   "en": ["Caramelise the top", "Take out the sponge and raise the oven to 200°C fan. Drop the hot topping over the cake in spoonfuls and spread it gently to the edges. Bake for 6–8 minutes, until the coconut is deep brown and bubbling."],
+   "pl": ["Zapiecz wierzch", "Wyjmij ciasto i zwiększ temperaturę do 200°C z termoobiegiem. Nakładaj gorącą masę łyżką, w wielu miejscach, i ostrożnie rozsmaruj ją aż po brzegi. Piecz 6–8 minut, aż kokos mocno się zrumieni i zacznie bulgotać."]},
+  {"timer": 30,
+   "en": ["Cool and cut", "Leave the cake in the tin for at least 30 minutes, so the caramel sets. Cut into 16 pieces with a serrated knife and serve barely warm or cold."],
+   "pl": ["Ostudź i pokrój", "Zostaw ciasto w blaszce co najmniej 30 minut, żeby karmel stężał. Pokrój nożem z ząbkami na 16 kawałków. Smakuje i lekko ciepłe, i zimne."]}
+ ]
+}

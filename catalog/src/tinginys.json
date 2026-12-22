@@ -1,0 +1,62 @@
+{
+ "slug": "tinginys",
+ "category": "Dessert",
+ "country": "Lithuania",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 10, "rest": 250},
+ "serves": 14,
+ "kcal_est": 345,
+ "en": {
+  "title": "Tinginys",
+  "subtitle": "No-bake chocolate log with broken tea biscuits, condensed milk and hazelnuts",
+  "cuisine": "Lithuanian",
+  "tags": ["no-bake", "chocolate", "biscuits", "make ahead"],
+  "intro": "The name means “lazybones”, and the recipe lives up to it: break biscuits, melt butter with cocoa and condensed milk, roll it all up and wait. Sliced, the log shows a mosaic of pale biscuit in dark, fudgy cocoa. Children can make most of it themselves, and it turns up at birthdays next to the proper cakes.",
+  "chef_tip": "Break the biscuits by hand into pieces about the size of a thumbnail. Crumbs soak up the cocoa and the log turns dry and uniform, while large pieces make it fall apart when you slice it.",
+  "make_ahead": "It keeps for a week in the fridge and 2 months in the freezer. Cut it cold, then let the slices stand for 10 minutes before serving.",
+  "pairing": "A glass of cold milk or a strong black coffee.",
+  "inspired_by": "Lithuanian home kitchens and birthday tables"
+ },
+ "pl": {
+  "title": "Tinginys",
+  "subtitle": "Litewski blok czekoladowy z herbatnikami, mlekiem skondensowanym i orzechami laskowymi",
+  "cuisine": "litewska",
+  "tags": ["bez pieczenia", "czekolada", "ciasteczka", "do zrobienia wcześniej"],
+  "intro": "Po litewsku tinginys to leń i lepszej nazwy dla tego deseru nie ma. Łamiesz herbatniki, roztapiasz masło z kakao i mlekiem skondensowanym, zwijasz wałek i czekasz. Kto pamięta blok czekoladowy z mlekiem w proszku, poczuje się jak w domu, choć ten jest bardziej ciągnący i mocniej kakaowy.",
+  "chef_tip": "Herbatniki połam rękami na kawałki wielkości paznokcia kciuka. Z okruchów zrobi się jednolita, sucha masa, a przy zbyt dużych kawałkach wałek będzie się rozpadał przy krojeniu.",
+  "make_ahead": "W lodówce poleży tydzień, w zamrażarce 2 miesiące. Krój zimny, a potem daj plasterkom 10 minut, żeby trochę zmiękły.",
+  "pairing": "Szklanka zimnego mleka albo mocna czarna kawa.",
+  "inspired_by": "litewska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the log", "pl": "Blok", "items": [
+   [400, "g", "butter biscuits", "plain rectangular tea biscuits", "herbatniki maślane", "zwykłe, prostokątne"],
+   [100, "g", "hazelnuts", "", "orzechy laskowe", ""],
+   [150, "g", "unsalted butter", "cubed", "masło", "pokrojone w kostkę"],
+   [400, "g", "sweetened condensed milk", "about 1 tin", "słodzone mleko skondensowane", "ok. 1 puszki"],
+   [40, "g", "unsweetened cocoa powder", "", "kakao", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 6,
+   "en": ["Toast the hazelnuts", "Toast the hazelnuts in a dry pan over medium heat for 5–6 minutes, shaking often, until the skins crack and they smell toasted. Rub off the loose skins in a tea towel and chop the nuts roughly."],
+   "pl": ["Upraż orzechy", "Praż orzechy laskowe na suchej patelni na średnim ogniu 5–6 minut, często potrząsając, aż skórki popękają, a orzechy zaczną pachnieć. Zawiń je w ściereczkę, zetrzyj luźne skórki i grubo posiekaj."]},
+  {"timer": null,
+   "en": ["Break the biscuits", "Snap the biscuits by hand into pieces of 1–2 cm and put them in a large bowl with the hazelnuts. A few crumbs are fine; they help to bind the log."],
+   "pl": ["Połam herbatniki", "Herbatniki połam rękami na kawałki po 1–2 cm i wrzuć do dużej miski razem z orzechami. Trochę okruszków nie zaszkodzi, skleją całość."]},
+  {"timer": 4,
+   "en": ["Melt the cocoa mixture", "Melt the butter over low heat. Sift in the cocoa and add the salt, whisking until no lumps are left. Pour in the condensed milk and stir for 2–3 minutes, until hot, glossy and a little thicker. Do not boil it: condensed milk burns quickly."],
+   "pl": ["Zrób masę kakaową", "Roztop masło na małym ogniu. Wsyp przez sitko kakao, dodaj sól i mieszaj trzepaczką, aż znikną grudki. Wlej mleko skondensowane i podgrzewaj 2–3 minuty, mieszając, aż masa będzie gorąca, błyszcząca i trochę gęstsza. Nie gotuj jej, bo mleko łatwo się przypala."]},
+  {"timer": 10,
+   "en": ["Fold together", "Pour the hot cocoa mixture over the biscuits and nuts and fold with a spatula until every piece is coated. Leave for 10 minutes: as it cools it becomes stiff enough to shape."],
+   "pl": ["Połącz z herbatnikami", "Zalej herbatniki i orzechy gorącą masą i mieszaj łopatką, aż każdy kawałek będzie nią oblepiony. Odstaw na 10 minut. Gdy przestygnie, zgęstnieje i da się formować."]},
+  {"timer": 240,
+   "en": ["Roll and chill", "Tip the mixture onto a large sheet of cling film or baking paper and shape it into a log about 28 cm long. Wrap tightly, twist the ends like a sweet wrapper and roll on the worktop, pressing out any air. Chill for at least 4 hours."],
+   "pl": ["Zwiń i schłodź", "Wyłóż masę na duży arkusz folii spożywczej albo papieru do pieczenia i uformuj wałek długości około 28 cm. Zawiń ciasno, skręć końce jak w cukierku i poturlaj po blacie, wyciskając powietrze. Chłodź co najmniej 4 godziny."]},
+  {"timer": null,
+   "en": ["Slice and serve", "Unwrap the log and cut it into 14 slices, about 2 cm thick, with a heavy, sharp knife. Wipe the blade between cuts to keep the pattern clean."],
+   "pl": ["Pokrój i podaj", "Odwiń blok i ciężkim, ostrym nożem pokrój na 14 plastrów grubości około 2 cm. Po każdym cięciu wytrzyj ostrze, wtedy wzór będzie wyraźny."]}
+ ]
+}

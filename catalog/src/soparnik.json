@@ -1,0 +1,71 @@
+{
+ "slug": "soparnik",
+ "category": "Starter",
+ "country": "Croatia",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 60, "cook": 35, "rest": 40},
+ "serves": 8,
+ "kcal_est": 320,
+ "en": {
+  "title": "Soparnik",
+  "subtitle": "Thin flat pie of Swiss chard and spring onions, brushed with garlic oil",
+  "cuisine": "Croatian",
+  "tags": ["vegan", "pie", "sharing", "vegetables"],
+  "intro": "Soparnik comes from Poljica, a district of stony hills behind Split, where it is still baked a metre wide on an open hearth, under hot ash. Two sheets of plain dough, thin as card, hold a layer of raw chard with spring onions and parsley. The garlic and olive oil go on afterwards, while the crust is hot enough to soak them up. This version makes two pies that fit a home oven.",
+  "chef_tip": "The chard must be completely dry, otherwise it steams and the base goes soggy. Wash it several hours ahead, or even the evening before, and leave it spread out on tea towels.",
+  "make_ahead": "It is good warm or cold and keeps for 2 days wrapped in a cloth. Refresh it for 4 minutes in an oven at 200°C, not in the microwave, which makes the crust leathery.",
+  "pairing": "A young red from Dalmatia, or bevanda, red wine mixed with water.",
+  "inspired_by": "hearth baking in the Poljica hills"
+ },
+ "pl": {
+  "title": "Soparnik",
+  "subtitle": "Cienki placek z boćwiną i dymką, po upieczeniu smarowany oliwą z czosnkiem",
+  "cuisine": "chorwacka",
+  "tags": ["wegańskie", "tarta i pieróg", "do dzielenia się", "warzywa"],
+  "intro": "W regionie Poljica, na kamienistych wzgórzach za Splitem, soparnik ma metr średnicy i piecze się na palenisku, pod gorącym popiołem. To dwa cienkie płaty zwykłego ciasta, a między nimi surowa boćwina z dymką i natką. Oliwę z czosnkiem daje się dopiero na koniec, na gorący placek, żeby wsiąkła w skórkę. Z tego przepisu wyjdą dwa mniejsze, w sam raz do domowego piekarnika.",
+  "chef_tip": "Boćwina musi być zupełnie sucha, bo inaczej puści wodę i spód rozmięknie. Umyj ją kilka godzin wcześniej, a nawet poprzedniego wieczoru, i rozłóż na ściereczkach.",
+  "make_ahead": "Smakuje na ciepło i na zimno, a zawinięty w ściereczkę wytrzyma 2 dni. Odświeżaj go 4 minuty w piekarniku nagrzanym do 200°C, bo w mikrofalówce ciasto robi się gumowe.",
+  "pairing": "Młode czerwone wino z Dalmacji albo bevanda, czyli czerwone wino z wodą.",
+  "inspired_by": "wypieki z paleniska w regionie Poljica"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [420, "g", "plain flour", "400 g for the dough, the rest for rolling", "mąka pszenna", "typ 500 lub 550; 400 g do ciasta, reszta do podsypania"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [200, "ml", "warm water", "", "ciepła woda", ""]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [800, "g", "Swiss chard", "washed and thoroughly dried", "boćwina", "czyli burak liściowy, umyta i dobrze wysuszona"],
+   [6, "", "spring onions", "thinly sliced", "dymek", "cienko pokrojone"],
+   [30, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the garlic oil", "pl": "Oliwa czosnkowa", "items": [
+   [4, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [4, "", "garlic cloves", "very finely chopped", "ząbki czosnku", "bardzo drobno posiekane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the dough", "Mix 400 g of the flour with 1 teaspoon of salt, 3 tablespoons of olive oil and the warm water. Knead for 8 minutes, until smooth and fairly firm. Divide into 4 equal balls of about 160 g, cover with a bowl and leave for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Połącz 400 g mąki z 1 łyżeczką soli, 3 łyżkami oliwy i ciepłą wodą. Wyrabiaj 8 minut na gładkie, dość zwarte ciasto. Podziel je na 4 równe kule, po około 160 g, przykryj miską i zostaw na 30 minut."]},
+  {"timer": null,
+   "en": ["Cut the chard", "Cut out the thick white stalks and keep them for a soup. Roll up the leaves and slice them into ribbons 1 cm wide. Toss with the spring onions and parsley, but do not add salt yet, because it draws out water."],
+   "pl": ["Pokrój boćwinę", "Wytnij grube białe łodygi i zachowaj je do zupy. Liście zwiń i pokrój we wstążki szerokości 1 cm. Wymieszaj z dymką i natką. Jeszcze nie sól, bo zielenina puści wodę."]},
+  {"timer": null,
+   "en": ["Heat the oven and roll", "Put a heavy baking tray in the oven and heat to 230°C fan. On a floured surface roll 2 balls of dough into circles 30 cm across, about 2 mm thick. Lay one of them on a sheet of baking paper."],
+   "pl": ["Rozgrzej piekarnik i rozwałkuj ciasto", "Wstaw do piekarnika ciężką blachę i nastaw 230°C z termoobiegiem. Na oprószonym blacie rozwałkuj 2 kule ciasta na koła o średnicy 30 cm i grubości około 2 mm. Jedno połóż na arkuszu papieru do pieczenia."]},
+  {"timer": null,
+   "en": ["Fill and seal", "Only now mix the chard with 2 tablespoons of olive oil and 1 teaspoon of salt. Spread half of it over the base in an even layer, leaving 1.5 cm free at the edge. Cover with the second circle, press out the air and roll the edges together inwards. Prick the top in a few places with a fork."],
+   "pl": ["Nałóż farsz i sklej", "Dopiero teraz wymieszaj boćwinę z 2 łyżkami oliwy i 1 łyżeczką soli. Połowę rozłóż równo na cieście, zostawiając 1,5 cm wolnego brzegu. Przykryj drugim kołem, wyciśnij powietrze i zawiń oba brzegi razem do środka. Wierzch nakłuj w kilku miejscach widelcem."]},
+  {"timer": 17,
+   "en": ["Bake both pies", "Slide the pie on its paper onto the hot tray and bake for 15–18 minutes, until the crust is dry with brown blisters. Meanwhile stir the garlic into the extra virgin oil and assemble the second pie. Bake it in the same way."],
+   "pl": ["Upiecz oba placki", "Zsuń placek razem z papierem na gorącą blachę i piecz 15–18 minut, aż ciasto będzie suche i pojawią się na nim brązowe bąble. Tymczasem wymieszaj czosnek z oliwą extra virgin i złóż drugi placek. Upiecz go tak samo."]},
+  {"timer": 10,
+   "en": ["Brush with garlic oil and cut", "Brush each pie with half the garlic oil as soon as it comes out, spreading the garlic evenly. Leave for 10 minutes. Cut into parallel strips and then on the slant, so that you get diamonds. Eat with your fingers; no cutlery is needed."],
+   "pl": ["Posmaruj i pokrój", "Od razu po wyjęciu posmaruj każdy placek połową oliwy, równo rozprowadzając czosnek. Odczekaj 10 minut. Pokrój w równoległe pasy, a potem na ukos, tak żeby powstały romby. Soparnik je się palcami, bez sztućców."]}
+ ]
+}

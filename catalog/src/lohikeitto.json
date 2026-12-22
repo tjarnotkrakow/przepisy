@@ -1,0 +1,72 @@
+{
+ "slug": "lohikeitto",
+ "category": "Soup",
+ "country": "Finland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 800,
+ "en": {
+  "title": "Lohikeitto",
+  "subtitle": "Creamy salmon soup with potatoes, leek, allspice and a lot of dill",
+  "cuisine": "Finnish",
+  "tags": ["fish", "one pot", "weeknight", "winter"],
+  "intro": "On a cold day in Helsinki this is what the market hall smells of: dill, butter and salmon. The broth is light, with cream but never flour, and allspice gives it a faint warmth. It takes under an hour and makes a full meal with buttered rye bread.",
+  "chef_tip": "If you buy salmon with the skin on, or can get a head and bones, simmer the trimmings in the stock for 20 minutes and strain it. Never boil the soup once the fish is in.",
+  "make_ahead": "Best on the day it is made. Leftovers keep for 1 day in the fridge; warm them very gently so the salmon does not turn dry.",
+  "pairing": "Cold milk, as many Finns drink with it, or a light lager.",
+  "inspired_by": "Helsinki market halls"
+ },
+ "pl": {
+  "title": "Lohikeitto",
+  "subtitle": "Fińska zupa z łososia z ziemniakami, porem, śmietanką i dużą ilością koperku",
+  "cuisine": "fińska",
+  "tags": ["ryby", "z jednego garnka", "na co dzień", "zima"],
+  "intro": "W zimny dzień w helsińskiej hali targowej pachnie koperkiem, masłem i łososiem, bo tę zupę gotuje się tam na okrągło. Smakuje delikatnie, trochę jak nasza koperkowa, tylko z porządnym kawałkiem ryby w każdej łyżce. Wywar zabiela się śmietanką, ale nigdy mąką, więc zostaje lekki. Z kromką żytniego chleba z masłem to pełny obiad.",
+  "chef_tip": "Kupujesz łososia ze skórą albo trafiła ci się głowa i ości? Gotuj je 20 minut w bulionie, a potem go przecedź. Gdy ryba jest już w garnku, zupa nie może wrzeć.",
+  "make_ahead": "Najlepsza jest świeżo ugotowana. Resztę można trzymać w lodówce 1 dzień i podgrzać bardzo powoli, żeby łosoś nie wysechł.",
+  "pairing": "Zimne mleko, które Finowie często piją do obiadu, albo lekkie jasne piwo.",
+  "inspired_by": "hale targowe w Helsinkach"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "leek", "about 200 g, white and pale green part, sliced", "por", "około 200 g, biała i jasnozielona część, w plasterkach"],
+   [1, "", "carrot", "about 100 g, thinly sliced", "marchewka", "około 100 g, w cienkich plasterkach"],
+   [600, "g", "waxy potatoes", "peeled, in 2 cm cubes", "ziemniaki sałatkowe", "obrane, w kostce 2 cm"],
+   [1000, "ml", "fish stock", "", "bulion rybny", ""],
+   [8, "", "allspice berries", "", "ziaren ziela angielskiego", ""],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [500, "g", "salmon fillet", "skinless, in 3 cm cubes", "filet z łososia", "bez skóry, w kostce 3 cm"],
+   [200, "ml", "whipping cream", "", "śmietanka 30%", ""],
+   [25, "g", "fresh dill", "chopped", "koperek", "posiekany"],
+   [0.25, "tsp", "ground white pepper", "", "biały pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [200, "g", "rye bread", "dark, sliced", "chleb żytni", "ciemny, w kromkach"],
+   [20, "g", "salted butter", "", "masło solone", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Soften the leek", "Melt the unsalted butter in a large pan over medium-low heat. Add the leek and carrot and cook for 5 minutes, stirring, until the leek is soft but has not coloured."],
+   "pl": ["Zeszklij por", "Rozpuść masło w dużym garnku na niezbyt dużym ogniu. Wrzuć por z marchewką i smaż 5 minut, mieszając, aż por zmięknie. Nie powinien się rumienić."]},
+  {"timer": 15,
+   "en": ["Cook the potatoes", "Add the potatoes, stock, allspice, bay leaf and salt. Bring to the boil, then simmer for 12–15 minutes, until the potatoes are tender but still have clean edges."],
+   "pl": ["Ugotuj ziemniaki", "Dodaj ziemniaki, bulion, ziele angielskie, liść laurowy i sól. Zagotuj, zmniejsz ogień i gotuj 12–15 minut. Ziemniaki mają zmięknąć, ale się nie rozpadać."]},
+  {"timer": 2,
+   "en": ["Pour in the cream", "Stir in the cream and let the soup come back to a gentle simmer for 2 minutes. Do this before the fish goes in, so you will not have to stir once the salmon is in the pan."],
+   "pl": ["Wlej śmietankę", "Dolej śmietankę i podgrzewaj 2 minuty, aż zupa znów zacznie lekko pyrkać. Zrób to przed dodaniem ryby, bo potem lepiej już nie mieszać w garnku."]},
+  {"timer": 4,
+   "en": ["Poach the salmon", "Slide in the salmon in one layer, turn the heat right down and cover. Leave for 3–4 minutes without boiling, until the cubes are opaque outside and flake when pressed."],
+   "pl": ["Dodaj łososia", "Ułóż kawałki łososia w zupie jedną warstwą, zmniejsz ogień do minimum i przykryj. Zostaw na 3–4 minuty, nie dopuszczając do wrzenia. Ryba jest gotowa, gdy zmatowieje i pod naciskiem rozdziela się na płatki."]},
+  {"timer": 5,
+   "en": ["Add dill and rest", "Take the pan off the heat. Scatter in most of the dill and the white pepper, shake the pan gently instead of stirring, and leave for 5 minutes. Taste for salt and fish out the bay leaf."],
+   "pl": ["Wsyp koperek", "Zdejmij garnek z ognia, wsyp większość koperku i biały pieprz. Zamiast mieszać, delikatnie potrząśnij garnkiem i odczekaj 5 minut. Wyjmij liść laurowy, spróbuj i w razie potrzeby dosól."]},
+  {"timer": null,
+   "en": ["Serve with rye bread", "Ladle into deep bowls, sharing out the salmon evenly, and sprinkle with the rest of the dill. Serve with rye bread spread with the salted butter."],
+   "pl": ["Podaj z chlebem", "Rozlej zupę do głębokich talerzy, pilnując, żeby łososia starczyło dla każdego, i posyp resztą koperku. Podaj z żytnim chlebem posmarowanym solonym masłem."]}
+ ]
+}

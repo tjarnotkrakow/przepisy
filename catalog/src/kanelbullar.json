@@ -1,0 +1,76 @@
+{
+ "slug": "kanelbullar",
+ "category": "Dessert",
+ "country": "Sweden",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 15, "rest": 100},
+ "serves": 12,
+ "kcal_est": 350,
+ "en": {
+  "title": "Kanelbullar",
+  "subtitle": "Swedish cinnamon buns with cardamom in the dough and pearl sugar on top",
+  "cuisine": "Swedish",
+  "tags": ["pastry", "coffee", "brunch"],
+  "intro": "What sets these apart from other cinnamon rolls is the cardamom, which goes into the dough, and the pearl sugar instead of icing. They are less sweet than American ones and a little chewier. Swedes eat them with coffee at fika, the daily break, and even have a cinnamon bun day, 4 October.",
+  "chef_tip": "Buy cardamom pods, shell them and crush the seeds in a mortar just before baking. Ready-ground cardamom loses most of its scent within a few weeks.",
+  "make_ahead": "Best on the day of baking. Freeze the rest as soon as they are cool; defrost and warm them for 5 minutes at 150°C fan.",
+  "pairing": "Filter coffee, or a glass of cold milk for the children.",
+  "inspired_by": "Swedish fika tradition"
+ },
+ "pl": {
+  "title": "Kanelbullar",
+  "subtitle": "Szwedzkie bułeczki cynamonowe z kardamonem w cieście i cukrem perłowym",
+  "cuisine": "szwedzka",
+  "tags": ["wypieki", "kawa", "na brunch"],
+  "intro": "Od innych cynamonek różni je kardamon dodany do ciasta i cukier perłowy na wierzchu zamiast lukru. Są mniej słodkie od amerykańskich i trochę bardziej zwarte. Szwedzi jedzą je do kawy podczas fiki, czyli codziennej przerwy, a 4 października obchodzą nawet dzień bułeczki cynamonowej.",
+  "chef_tip": "Kup kardamon w strąkach, wyłuskaj ziarenka i utłucz je w moździerzu tuż przed pieczeniem. Mielony ze słoiczka po kilku tygodniach prawie nie pachnie.",
+  "make_ahead": "Najlepsze są w dniu pieczenia. Resztę zamroź, gdy tylko ostygną, a potem rozmroź i odgrzej przez 5 minut w 150°C z termoobiegiem.",
+  "pairing": "Kawa przelewowa, a dla dzieci szklanka zimnego mleka.",
+  "inspired_by": "szwedzka tradycja fiki"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [250, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [100, "g", "butter", "cut into pieces", "masło", "pokrojone na kawałki"],
+   [500, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "typ 550, plus trochę do podsypania"],
+   [7, "g", "instant dried yeast", "1 sachet, or 25 g fresh yeast dissolved in the lukewarm milk", "drożdże instant", "1 saszetka, albo 25 g świeżych, rozpuszczonych w letnim mleku"],
+   [60, "g", "caster sugar", "", "drobny cukier", ""],
+   [2, "tsp", "ground cardamom", "freshly ground if possible", "kardamon mielony", "najlepiej świeżo utłuczony"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "", "large egg", "beaten", "duże jajko", "roztrzepane"]
+  ]},
+  {"en": "For the cinnamon filling", "pl": "Nadzienie cynamonowe", "items": [
+   [100, "g", "butter", "very soft", "masło", "bardzo miękkie"],
+   [100, "g", "light brown sugar", "", "jasny cukier trzcinowy", ""],
+   [1, "tbsp", "ground cinnamon", "", "cynamon mielony", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [1, "", "large egg", "beaten, for brushing", "duże jajko", "roztrzepane, do posmarowania"],
+   [40, "g", "pearl sugar", "or roughly crushed sugar cubes", "cukier perłowy", "lub grubo potłuczony cukier w kostkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Warm the milk and butter", "Melt the butter in a small pan, take it off the heat and pour in the milk. The mixture should be lukewarm, about 37°C. If it feels hot on your wrist, let it cool, or it will kill the yeast."],
+   "pl": ["Podgrzej mleko z masłem", "Rozpuść masło w małym garnku, zdejmij z ognia i wlej mleko. Płyn powinien być letni, około 37°C. Kapnij odrobinę na nadgarstek: jeśli jest gorący, poczekaj, bo zabije drożdże."]},
+  {"timer": 10,
+   "en": ["Knead the dough", "Mix the flour, yeast, sugar, cardamom and salt in a large bowl. Add the milk and butter and the egg and knead for about 10 minutes, by hand or in a mixer with a dough hook, until smooth and elastic. The dough should be soft; add flour only if it cannot be handled."],
+   "pl": ["Zagnieć ciasto", "W dużej misce wymieszaj mąkę, drożdże, cukier, kardamon i sól. Dodaj mleko z masłem oraz jajko i wyrabiaj ręcznie lub hakiem miksera około 10 minut, aż ciasto będzie gładkie i sprężyste. Ma być miękkie, więc mąki dosypuj tylko wtedy, gdy nie da się go wyrabiać."]},
+  {"timer": 60,
+   "en": ["Let it rise", "Cover the bowl with a tea towel and leave in a warm place for about 60 minutes, until the dough has doubled in size."],
+   "pl": ["Odstaw do wyrośnięcia", "Przykryj miskę ściereczką i postaw w ciepłym miejscu na około 60 minut, aż ciasto podwoi objętość."]},
+  {"timer": null,
+   "en": ["Fill and slice", "Mix the soft butter with the brown sugar and cinnamon. Roll the dough out on a floured surface to a 40 × 30 cm rectangle and spread the filling right to the edges. Roll up tightly from a long side and cut into 12 slices, just over 3 cm thick."],
+   "pl": ["Zwiń i pokrój", "Utrzyj miękkie masło z cukrem trzcinowym i cynamonem. Na podsypanym mąką blacie rozwałkuj ciasto na prostokąt 40 × 30 cm i posmaruj nadzieniem aż po brzegi. Zwiń ciasno od dłuższego boku i pokrój na 12 plastrów o grubości trochę ponad 3 cm."]},
+  {"timer": 40,
+   "en": ["Let the buns rise", "Place the buns cut side up on two baking trays lined with baking paper, well apart. Cover with a tea towel and leave for 30–40 minutes, until puffy. Towards the end, heat the oven to 200°C fan."],
+   "pl": ["Odstaw bułeczki", "Ułóż bułeczki przekrojem do góry na dwóch blachach z papierem do pieczenia, zostawiając spore odstępy. Przykryj ściereczką i odstaw na 30–40 minut, aż wyraźnie urosną. Pod koniec nagrzej piekarnik do 200°C z termoobiegiem."]},
+  {"timer": 12,
+   "en": ["Glaze and bake", "Brush the buns gently with beaten egg and sprinkle with the pearl sugar. Bake for 10–12 minutes, until golden brown. Keep an eye on them from the eighth minute, as they colour fast."],
+   "pl": ["Posmaruj i upiecz", "Delikatnie posmaruj bułeczki roztrzepanym jajkiem i posyp cukrem perłowym. Piecz 10–12 minut na złotobrązowy kolor. Od ósmej minuty zaglądaj do piekarnika, bo szybko się rumienią."]},
+  {"timer": null,
+   "en": ["Cool", "Move the buns to a wire rack and cover them with a clean tea towel while they cool, so they stay soft. Serve lukewarm or cold, with coffee."],
+   "pl": ["Ostudź", "Przełóż bułeczki na kratkę i na czas studzenia przykryj czystą ściereczką, żeby nie obeschły. Podawaj letnie albo zimne, do kawy."]}
+ ]
+}

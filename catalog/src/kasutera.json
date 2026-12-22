@@ -1,0 +1,67 @@
+{
+ "slug": "kasutera",
+ "category": "Dessert",
+ "country": "Japan",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 45, "rest": 720},
+ "serves": 6,
+ "kcal_est": 245,
+ "en": {
+  "title": "Kasutera (Nagasaki Castella)",
+  "subtitle": "Tall, moist honey sponge without butter, with a sugar-crystal base",
+  "cuisine": "Japanese",
+  "tags": ["cake", "honey", "make ahead"],
+  "intro": "Portuguese traders brought this sponge to Nagasaki in the 16th century, and the name goes back to Castile. Japan kept the recipe and changed the rest: bread flour for a fine, bouncy crumb, honey for moisture, coarse sugar that stays crunchy underneath. There is no butter and no baking powder, so all the lift comes from the eggs. It needs a night wrapped up before it is ready to cut.",
+  "chef_tip": "The crumb depends on the foam. Beat until a ribbon of it stays on the surface for a good 5 seconds, then finish on the lowest speed for a minute, which breaks up the big bubbles.",
+  "make_ahead": "It has to be baked the day before. Well wrapped, it stays moist for 4 days at room temperature, and slices freeze for a month.",
+  "pairing": "A cup of sencha or matcha, or a glass of cold milk.",
+  "inspired_by": "Nagasaki's castella bakeries"
+ },
+ "pl": {
+  "title": "Kasutera (biszkopt z Nagasaki)",
+  "subtitle": "Wysoki, wilgotny biszkopt na miodzie, bez masła, z kryształkami cukru na spodzie",
+  "cuisine": "japońska",
+  "tags": ["ciasto", "miód", "do zrobienia wcześniej"],
+  "intro": "Taki biszkopt przywieźli do Nagasaki w XVI wieku portugalscy kupcy, a jego nazwa pochodzi od Kastylii. Japończycy zrobili z niego coś własnego: mąka chlebowa daje drobny, sprężysty miękisz, miód trzyma wilgoć, a gruby cukier chrupie od spodu. Masła i proszku do pieczenia tu nie ma, ciasto podnoszą same ubite jajka. Zawinięte w folię musi przeleżeć noc, dopiero wtedy jest naprawdę dobre.",
+  "chef_tip": "Wszystko zależy od piany. Ubijaj, aż spływająca z trzepaczki wstążka utrzyma się na powierzchni przez dobre 5 sekund, a potem jeszcze minutę na najniższych obrotach, żeby rozbić duże pęcherzyki.",
+  "make_ahead": "Biszkopt trzeba upiec dzień wcześniej. Szczelnie zawinięty będzie wilgotny przez 4 dni w temperaturze pokojowej, a plastry można zamrozić na miesiąc.",
+  "pairing": "Sencha albo matcha, a dla dzieci szklanka zimnego mleka.",
+  "inspired_by": "cukiernie w Nagasaki"
+ },
+ "ingredients": [
+  {"en": "For the sponge", "pl": "Biszkopt", "items": [
+   [4, "", "eggs", "size L, at room temperature", "jajka", "rozmiar L, w temperaturze pokojowej"],
+   [120, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [50, "g", "honey", "mild and runny", "miód", "łagodny, płynny"],
+   [2, "tbsp", "whole milk", "", "mleko 3,2%", ""],
+   [120, "g", "strong white flour", "about 12% protein", "mąka pszenna chlebowa", "typ 750, około 12% białka"]
+  ]},
+  {"en": "For the base", "pl": "Spód", "items": [
+   [2, "tbsp", "demerara sugar", "in place of Japanese zarame", "cukier trzcinowy demerara", "gruby, zamiast japońskiego zarame"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the tin", "Heat the oven to 160°C fan. Line a 22 × 11 cm loaf tin with baking paper so that it rises 3 cm above the rim. Scatter the demerara sugar evenly over the bottom. Warm the milk and stir in the honey."],
+   "pl": ["Przygotuj foremkę", "Rozgrzej piekarnik do 160°C z termoobiegiem. Keksówkę o wymiarach 22 × 11 cm wyłóż papierem do pieczenia, tak żeby wystawał 3 cm ponad brzeg. Spód równo posyp cukrem demerara. Podgrzej mleko i rozpuść w nim miód."]},
+  {"timer": 10,
+   "en": ["Beat the eggs", "Set a bowl with the eggs and caster sugar over a pan of barely simmering water and whisk by hand until lukewarm, about 40°C. Take it off the heat and beat with an electric mixer on high speed for 6–8 minutes, until pale, thick and at least four times bigger."],
+   "pl": ["Ubij jajka", "Miskę z jajkami i drobnym cukrem ustaw nad garnkiem z lekko parującą wodą i mieszaj trzepaczką, aż masa będzie letnia, około 40°C. Zdejmij ją i ubijaj mikserem na wysokich obrotach 6–8 minut. Ma zjaśnieć, zgęstnieć i zwiększyć objętość co najmniej czterokrotnie."]},
+  {"timer": null,
+   "en": ["Add the honey and flour", "Pour in the warm honey milk and beat for a few seconds. Sift in the flour in three additions, mixing each on the lowest speed only until it disappears. Unlike an ordinary sponge, this batter can take the mixer, because bread flour has to build a little structure."],
+   "pl": ["Dodaj miód i mąkę", "Wlej ciepłe mleko z miodem i ubijaj jeszcze kilka sekund. Mąkę przesiewaj do masy w trzech porcjach i każdą mieszaj na najniższych obrotach, tylko do połączenia. Zwykły biszkopt by tego nie zniósł, ale tu mikser nie szkodzi, bo mąka chlebowa ma związać ciasto."]},
+  {"timer": null,
+   "en": ["Remove the bubbles", "Pour the batter into the tin from a height. Draw a skewer through it in zigzags ten times or so, down to the sugar but without scraping it up, and knock the tin once on the worktop. This is how the crumb gets its even, fine holes."],
+   "pl": ["Pozbądź się pęcherzyków", "Wlej ciasto do foremki z wysokości. Przeciągnij przez nie patyczkiem zygzakiem, mniej więcej dziesięć razy, uważając, żeby nie poderwać cukru z dna. Stuknij foremką raz o blat. Dzięki temu miękisz będzie drobny i równy."]},
+  {"timer": 45,
+   "en": ["Bake", "Bake for 10 minutes, until the top begins to colour, then turn the oven down to 140°C fan and bake for 35 minutes more. The top should be dark golden and spring back when pressed, and a skewer should come out clean. Cover with foil if it browns too fast."],
+   "pl": ["Upiecz", "Piecz 10 minut, aż wierzch zacznie się rumienić, potem zmniejsz temperaturę do 140°C z termoobiegiem i piecz jeszcze 35 minut. Wierzch ma być ciemnozłoty i sprężysty pod palcem, a patyczek suchy. Jeśli ciasto za szybko ciemnieje, przykryj je folią aluminiową."]},
+  {"timer": 720,
+   "en": ["Wrap and rest", "Drop the tin once from a height of 10 cm to stop the cake sinking. Turn it out upside down onto cling film, peel the paper from the sides only and wrap tightly while still hot. Leave for 12 hours at room temperature, still upside down, so that the top flattens and the steam goes back into the crumb."],
+   "pl": ["Zawiń i odstaw", "Upuść foremkę raz z wysokości 10 cm, wtedy ciasto nie opadnie. Wyjmij je do góry dnem na folię spożywczą, odklej papier tylko z boków i jeszcze gorące szczelnie zawiń. Zostaw odwrócone na 12 godzin w temperaturze pokojowej. Wierzch się wyrówna, a para wróci do środka."]},
+  {"timer": null,
+   "en": ["Slice", "Turn the cake the right way up and trim the four sides with a long, sharp knife, wiping it after each cut. Cut into 12 slices and serve two per person. Peel the paper from the base carefully, so that the sugar crystals stay on the cake."],
+   "pl": ["Pokrój", "Odwróć ciasto i długim, ostrym nożem wyrównaj cztery boki, wycierając ostrze po każdym cięciu. Pokrój na 12 plastrów i podaj po dwa na osobę. Papier od spodu odklejaj ostrożnie, żeby kryształki cukru zostały na cieście."]}
+ ]
+}

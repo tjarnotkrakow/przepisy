@@ -1,0 +1,71 @@
+{
+ "slug": "caldo-de-feijao",
+ "category": "Soup",
+ "country": "Brazil",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 85, "rest": 480},
+ "serves": 6,
+ "kcal_est": 400,
+ "en": {
+  "title": "Caldo de Feijão",
+  "subtitle": "Smooth black bean soup with crisp bacon and smoked sausage",
+  "cuisine": "Brazilian",
+  "tags": ["creamy soup", "beans", "pork", "winter"],
+  "intro": "In Brazilian bars this soup is often served in a small cup or glass, as a hot snack with a cold beer. Black beans are cooked until soft, blended with onion and garlic fried in bacon fat, and topped with crisp bacon and sausage. In a bowl with some bread it is a full supper.",
+  "chef_tip": "Keep the cooking water from the beans, because it gives the soup its dark colour and thickness. In a hurry, use 3 tins of black beans with their liquid and 700 ml of water and skip the soaking and long cooking.",
+  "make_ahead": "The soup keeps for 3 days in the fridge or 3 months in the freezer. It thickens as it stands, so add water when you reheat it. Fry fresh bacon for the topping.",
+  "pairing": "A cold lager or a caipirinha, as in a Brazilian bar.",
+  "inspired_by": "Brazilian bars"
+ },
+ "pl": {
+  "title": "Caldo de feijão",
+  "subtitle": "Zupa krem z czarnej fasoli z chrupiącym boczkiem i wędzoną kiełbasą",
+  "cuisine": "brazylijska",
+  "tags": ["zupa krem", "strączki", "wieprzowina", "zima"],
+  "intro": "W brazylijskich barach tę zupę podaje się często w kubku lub szklaneczce, na gorąco, do zimnego piwa. Czarną fasolę gotuje się do miękkości, miksuje z cebulą i czosnkiem podsmażonymi na tłuszczu z boczku, a na wierzch trafia chrupiący boczek i kiełbasa. W misce, z kawałkiem chleba, wystarczy za całą kolację.",
+  "chef_tip": "Nie wylewaj wody z gotowania fasoli, bo to ona daje zupie ciemny kolor i gęstość. Gdy się spieszysz, weź 3 puszki czarnej fasoli razem z zalewą i 700 ml wody, a moczenie i długie gotowanie pomiń.",
+  "make_ahead": "Zupa wytrzyma 3 dni w lodówce albo 3 miesiące w zamrażarce. Z czasem gęstnieje, więc przy odgrzewaniu dolej wody. Boczek do posypania usmaż na świeżo.",
+  "pairing": "Zimny lager albo caipirinha, jak w brazylijskim barze.",
+  "inspired_by": "brazylijskie bary"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [300, "g", "dried black beans", "", "czarna fasola sucha", ""],
+   [1800, "ml", "water", "", "woda", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [100, "g", "smoked bacon", "diced", "wędzony boczek", "pokrojony w kostkę"],
+   [200, "g", "smoked sausage", "sliced; linguiça calabresa in Brazil", "kiełbasa wędzona", "np. śląska, w plasterkach; w Brazylii linguiça calabresa"],
+   [1, "", "large onion", "finely chopped", "duża cebula", "drobno posiekana"],
+   [4, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [0.5, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [3, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone"],
+   [15, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [60, "g", "farofa", "toasted cassava flour, optional", "farofa", "prażona mąka maniokowa, można pominąć"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Soak the beans", "Cover the beans with plenty of cold water and leave overnight, at least 8 hours. Drain and rinse."],
+   "pl": ["Namocz fasolę", "Zalej fasolę dużą ilością zimnej wody i zostaw na noc, co najmniej na 8 godzin. Odcedź i przepłucz."]},
+  {"timer": 70,
+   "en": ["Cook the beans", "Put the beans in a large pot with 1800 ml of fresh water and the bay leaves. Bring to the boil, skim, then simmer half covered for 60–75 minutes, until the beans are completely soft."],
+   "pl": ["Ugotuj fasolę", "Włóż fasolę do dużego garnka, wlej 1800 ml świeżej wody i dodaj liście laurowe. Zagotuj, zbierz pianę i gotuj na małym ogniu pod uchyloną pokrywką 60–75 minut, aż fasola będzie zupełnie miękka."]},
+  {"timer": 12,
+   "en": ["Fry the bacon and sausage", "While the beans cook, fry the bacon in a dry frying pan for about 6 minutes, until crisp, and lift it out. Brown the sausage in the fat for about 3 minutes on each side and take it out too."],
+   "pl": ["Usmaż boczek i kiełbasę", "Gdy fasola się gotuje, smaż boczek na suchej patelni około 6 minut, aż będzie chrupiący, i wyjmij na talerz. Na wytopionym tłuszczu zrumień kiełbasę, po około 3 minuty z każdej strony, i też odłóż."]},
+  {"timer": 6,
+   "en": ["Fry the onion and garlic", "Fry the onion in the same fat for about 5 minutes, until golden. Add the garlic and cumin and fry for 1 minute more."],
+   "pl": ["Podsmaż cebulę i czosnek", "Na tym samym tłuszczu smaż cebulę około 5 minut, aż się zezłoci. Dodaj czosnek i kumin i smaż jeszcze 1 minutę."]},
+  {"timer": 10,
+   "en": ["Blend and simmer", "Take the bay leaves out of the beans, add the onion and garlic with all the fat and blend until smooth. Simmer for 10 minutes; add water if the soup is too thick. Season with salt and pepper."],
+   "pl": ["Zmiksuj i zagotuj", "Wyjmij z fasoli liście laurowe, dodaj cebulę i czosnek z całym tłuszczem i zmiksuj na gładko. Gotuj jeszcze 10 minut, a jeśli zupa jest za gęsta, dolej wody. Dopraw solą i pieprzem."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle into cups or bowls and top with the bacon, sausage, spring onions and coriander. Serve the farofa separately."],
+   "pl": ["Podaj z dodatkami", "Rozlej do kubków lub misek, na wierzch połóż boczek, kiełbasę, dymkę i kolendrę. Farofę podaj osobno."]}
+ ]
+}

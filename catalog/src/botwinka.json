@@ -1,0 +1,73 @@
+{
+ "slug": "botwinka",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 35, "rest": 0},
+ "serves": 6,
+ "kcal_est": 210,
+ "en": {
+  "title": "Botwinka",
+  "subtitle": "Hot spring soup of young beetroot, stems and leaves, with new potatoes and dill",
+  "cuisine": "Polish",
+  "tags": ["spring", "light", "vegetables", "eggs"],
+  "intro": "In May the markets fill with bunches of beetroot no bigger than radishes, sold for their leaves as much as for the roots. All of it goes into this soup, which turns a startling pink once the soured cream is in. It is milder and greener in taste than winter barszcz, and unlike chłodnik, which starts from the same bunch, it is eaten hot.",
+  "chef_tip": "Add the lemon juice as soon as the stock goes in. The acid fixes the colour; without it the soup fades to a brownish red.",
+  "make_ahead": "The soup without cream, eggs and dill keeps for 2 days in the fridge. Warm it gently and do not let it boil once the cream is in.",
+  "pairing": "Cold kefir, or a light wheat beer.",
+  "inspired_by": "Polish spring cooking"
+ },
+ "pl": {
+  "title": "Botwinka",
+  "subtitle": "Majowa zupa z młodych buraczków z liśćmi, z ziemniakami, koperkiem i jajkiem",
+  "cuisine": "polska",
+  "tags": ["wiosna", "lekkie", "warzywa", "jajka"],
+  "intro": "Pierwsze pęczki botwinki na targu to znak, że zaczął się maj. Do garnka idzie wszystko: buraczki, łodygi i liście, tylko każde w swoim czasie. Zupa jest łagodna, lekko kwaskowa, a po zabieleniu robi się tak różowa, że aż trudno uwierzyć, że to bez barwnika. Z tego samego pęczka powstaje chłodnik, ale tę wersję je się na gorąco, z młodymi ziemniakami.",
+  "chef_tip": "Sok z cytryny wlej od razu po bulionie, a nie na końcu. Kwas utrwala kolor, bez niego zupa zrobi się brunatna.",
+  "make_ahead": "Bez śmietany, jajek i koperku zupa postoi w lodówce 2 dni. Podgrzewaj ją powoli, a po zabieleniu już nie gotuj.",
+  "pairing": "Zimny kefir albo lekkie piwo pszeniczne.",
+  "inspired_by": "wiosenna kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [600, "g", "young beetroot with leaves", "2 bunches", "botwinka", "2 pęczki"],
+   [20, "g", "unsalted butter", "", "masło", ""],
+   [2, "", "carrots", "about 80 g each, coarsely grated", "marchewki", "po ok. 80 g, starte na grubych oczkach"],
+   [1500, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [2, "tbsp", "lemon juice", "plus more to taste", "sok z cytryny", "i trochę do smaku"],
+   [400, "g", "new potatoes", "scrubbed, cut into 2 cm cubes", "młode ziemniaki", "wyszorowane, pokrojone w kostkę 2 cm"],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [150, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [3, "", "eggs", "", "jajka", ""],
+   [20, "g", "fresh dill", "chopped", "koperek", "posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the bunches", "Wash the beetroot in several changes of water, as sand hides at the base of the stems. Cut off the roots, scrub or thinly peel them and slice into matchsticks. Cut the stems into 1 cm pieces and the leaves into strips. Keep the three piles apart."],
+   "pl": ["Przygotuj botwinkę", "Umyj botwinkę w kilku wodach, bo u nasady łodyg zbiera się piasek. Odetnij buraczki, wyszoruj je albo cienko obierz i pokrój w słupki. Łodygi potnij na kawałki długości 1 cm, a liście w paski. Każdą część trzymaj osobno."]},
+  {"timer": 5,
+   "en": ["Sweat the roots", "Melt the butter in a large pan over a medium heat, add the beetroot matchsticks and carrots and cook for 5 minutes, stirring."],
+   "pl": ["Podduś buraczki", "W dużym garnku roztop masło, dodaj pokrojone buraczki i marchewki. Duś na średnim ogniu 5 minut, mieszając."]},
+  {"timer": 12,
+   "en": ["Add stock and potatoes", "Pour in the stock and the 2 tablespoons of lemon juice, then add the potatoes, sugar and salt. Bring to the boil and simmer over a low heat for 12 minutes, until the potatoes are almost tender."],
+   "pl": ["Wlej bulion i dodaj ziemniaki", "Zalej warzywa bulionem i 2 łyżkami soku z cytryny. Wrzuć ziemniaki, dodaj cukier i sól. Zagotuj, a potem gotuj na małym ogniu 12 minut, aż ziemniaki będą prawie miękkie."]},
+  {"timer": 9,
+   "en": ["Boil the eggs", "In the meantime cook the eggs in boiling water for 9 minutes. Cool them under cold water, peel and cut in half."],
+   "pl": ["Ugotuj jajka", "Jajka włóż do wrzątku i gotuj 9 minut na twardo. Przelej je zimną wodą, obierz i przekrój na pół."]},
+  {"timer": 7,
+   "en": ["Add stems, then leaves", "Add the stems to the soup and cook for 4 minutes, then the leaves for 3 minutes more. The leaves should wilt but stay bright."],
+   "pl": ["Dorzuć łodygi i liście", "Do zupy wrzuć łodygi i gotuj 4 minuty, potem dodaj liście i gotuj jeszcze 3 minuty. Liście mają zmięknąć, ale zachować kolor."]},
+  {"timer": null,
+   "en": ["Stir in the cream", "Mix the sour cream with a few spoonfuls of hot soup and pour it into the pan. Heat through without boiling. Season with the pepper and, if the soup tastes too sweet, a little more lemon juice."],
+   "pl": ["Zabiel zupę", "Wymieszaj śmietanę z kilkoma łyżkami gorącej zupy i wlej do garnka. Podgrzej, ale nie doprowadzaj do wrzenia. Dopraw pieprzem, a jeśli zupa jest zbyt słodka, dodaj jeszcze trochę soku z cytryny."]},
+  {"timer": null,
+   "en": ["Serve", "Stir in most of the dill. Ladle the soup into six bowls, put half an egg in each and scatter the remaining dill on top."],
+   "pl": ["Podaj", "Wsyp większość koperku i zamieszaj. Rozlej zupę do sześciu talerzy, do każdego włóż połówkę jajka i posyp resztą koperku."]}
+ ]
+}

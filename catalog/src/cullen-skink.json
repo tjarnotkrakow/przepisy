@@ -1,0 +1,74 @@
+{
+ "slug": "cullen-skink",
+ "category": "Soup",
+ "country": "United Kingdom",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 40, "rest": 0},
+ "serves": 4,
+ "kcal_est": 570,
+ "en": {
+  "title": "Cullen Skink",
+  "subtitle": "Scottish smoked haddock soup with potatoes, leek and milk",
+  "cuisine": "British",
+  "tags": ["chowder", "fish", "potatoes", "smoky"],
+  "intro": "Cullen is a fishing town on the Moray coast of Scotland, and skink is the Scots word for shin of beef and for the soup once made from it. On the coast the beef gave way to smoked haddock, with potatoes and milk: the fish is poached in the milk, which takes on the smoke and becomes the base of the soup. Some of the potatoes are crushed at the end, so it turns thick without any flour.",
+  "chef_tip": "You need cold-smoked, undyed haddock, which is still raw inside. If you can only find hot-smoked fish, skip the poaching: simply warm it in the milk for 2 minutes and carry on.",
+  "make_ahead": "Best on the day it is made, but it keeps in the fridge for 24 hours. Reheat gently without boiling. It does not freeze well.",
+  "pairing": "A dry white without oak, such as Chablis, or a cold pilsner.",
+  "inspired_by": "Scottish home cooking from the Moray coast"
+ },
+ "pl": {
+  "title": "Cullen skink",
+  "subtitle": "Szkocka zupa z wędzonego łupacza z ziemniakami, porem i mlekiem",
+  "cuisine": "brytyjska",
+  "tags": ["gęsta zupa", "ryby", "ziemniaki", "z nutą dymu"],
+  "intro": "Cullen to rybackie miasteczko na północno-wschodnim wybrzeżu Szkocji, a słowo „skink” oznaczało po szkocku goleń wołową i gotowaną na niej zupę. Na wybrzeżu wołowinę zastąpił wędzony łupacz z ziemniakami i mlekiem. Ryba gotuje się w mleku, które nabiera smaku dymu i staje się podstawą zupy. Na koniec część ziemniaków się rozgniata, więc zupa jest gęsta bez grama mąki.",
+  "chef_tip": "Łupacz ma być wędzony na zimno, czyli w środku wciąż surowy. W Polsce łatwiej o wędzonego dorsza lub halibuta. Zwykle są wędzone na gorąco, więc nie trzeba ich gotować: podgrzej je tylko 2 minuty w mleku i dalej postępuj według przepisu.",
+  "make_ahead": "Najlepsza jest w dniu gotowania, ale w lodówce postoi 24 godziny. Podgrzewaj ją powoli, nie dopuszczając do wrzenia. Nie nadaje się do mrożenia.",
+  "pairing": "Białe wytrawne wino bez beczki, na przykład chablis, albo zimny pilsner.",
+  "inspired_by": "szkocka kuchnia domowa z wybrzeża Moray"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [400, "g", "smoked haddock fillets", "cold-smoked, undyed", "filety z wędzonego łupacza", "wędzone na zimno, niebarwione"],
+   [600, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [300, "ml", "water", "", "woda", ""],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "finely diced", "cebula", "drobno pokrojona"],
+   [1, "", "leek", "white and pale green parts, thinly sliced", "por", "biała i jasnozielona część, cienko pokrojona"],
+   [500, "g", "floury potatoes", "peeled, cut into 1.5 cm dice", "ziemniaki mączyste", "obrane, pokrojone w kostkę 1,5 cm"],
+   [100, "ml", "single cream", "", "śmietanka 18%", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "ground white pepper", "to taste", "biały pieprz mielony", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "tbsp", "chives", "finely snipped", "szczypiorek", "drobno posiekany"],
+   [200, "g", "sourdough bread", "4 slices, toasted", "chleb na zakwasie", "4 kromki, opieczone"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Poach the haddock", "Put the haddock in a wide pan with the milk, water and bay leaf. Heat until the milk steams, then cook over low heat for 6–8 minutes without boiling, until the fish is opaque and flakes easily. Lift it out with a slotted spoon. Strain the milk into a jug and keep it."],
+   "pl": ["Ugotuj rybę w mleku", "Łupacza włóż do szerokiego garnka, wlej mleko i wodę, dodaj liść laurowy. Podgrzewaj, aż mleko zacznie parować, a potem gotuj na małym ogniu 6–8 minut, nie dopuszczając do wrzenia. Ryba powinna być matowa i łatwo się rozdzielać. Wyjmij ją łyżką cedzakową, a mleko przecedź do dzbanka i zachowaj."]},
+  {"timer": null,
+   "en": ["Flake the fish", "When the fish is cool enough to handle, pull off the skin and break the flesh into large flakes. Feel for bones with your fingertips and remove them."],
+   "pl": ["Rozdziel rybę", "Gdy ryba przestygnie, zdejmij skórę i podziel mięso na duże płatki. Sprawdź palcami, czy nie zostały ości, i usuń je."]},
+  {"timer": 10,
+   "en": ["Soften the onion and leek", "Melt the butter in the same pan over medium-low heat. Add the onion, leek and a pinch of salt and cook for 8–10 minutes, stirring, until soft but not browned."],
+   "pl": ["Zeszklij cebulę i pora", "W tym samym garnku rozpuść masło na niedużym ogniu. Dodaj cebulę, pora i szczyptę soli i duś 8–10 minut, mieszając. Warzywa mają zmięknąć, ale się nie zrumienić."]},
+  {"timer": 15,
+   "en": ["Cook the potatoes", "Add the potatoes and pour in the strained milk. Bring to a gentle simmer and cook for 12–15 minutes, stirring from time to time so that the milk does not catch, until the potatoes are tender."],
+   "pl": ["Ugotuj ziemniaki", "Wsyp ziemniaki i wlej przecedzone mleko. Doprowadź do lekkiego wrzenia i gotuj 12–15 minut, aż ziemniaki będą miękkie. Co jakiś czas zamieszaj, żeby mleko się nie przypaliło."]},
+  {"timer": null,
+   "en": ["Thicken the soup", "Crush about a third of the potatoes against the side of the pan with a fork or masher and stir them in. The soup should be thick, but with plenty of whole pieces left."],
+   "pl": ["Zagęść zupę", "Mniej więcej jedną trzecią ziemniaków rozgnieć widelcem lub tłuczkiem o ściankę garnka i wymieszaj. Zupa ma być gęsta, ale z wyraźnymi kawałkami."]},
+  {"timer": 3,
+   "en": ["Return the fish", "Pour in the cream, add the flaked haddock and warm through over low heat for 3 minutes without boiling. Season with white pepper and taste before adding salt, because the fish is salty."],
+   "pl": ["Dodaj rybę i śmietankę", "Wlej śmietankę, włóż rybę i podgrzewaj 3 minuty na małym ogniu, nie gotując. Dopraw białym pieprzem, a zanim posolisz, spróbuj, bo ryba jest słona."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle into deep bowls, scatter with chives and serve with the toasted sourdough bread."],
+   "pl": ["Podaj", "Rozlej zupę do głębokich misek, posyp szczypiorkiem i podaj z opieczonym chlebem."]}
+ ]
+}

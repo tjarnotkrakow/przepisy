@@ -1,0 +1,67 @@
+{
+ "slug": "ful-medames",
+ "category": "Starter",
+ "country": "Egypt",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 180, "rest": 720},
+ "serves": 4,
+ "kcal_est": 560,
+ "en": {
+  "title": "Ful Medames",
+  "subtitle": "Slow-cooked broad beans with garlic, cumin, lemon and tahini, eaten with flatbread",
+  "cuisine": "Egyptian",
+  "tags": ["breakfast", "beans", "slow-cooked", "budget"],
+  "intro": "Ful is Egypt's everyday breakfast, often bought from a cart where the beans have been simmering overnight in a big narrow-necked pot. They are small brown broad beans, cooked until creamy and crushed only a little, then sharpened with lemon, garlic and cumin. Eaten with bread instead of a spoon, a bowl of it will easily last you until the afternoon.",
+  "chef_tip": "Look for the smallest beans, sold as ful or fava in Middle Eastern shops; the skins of large ones stay tough. In a hurry, take two 400 g tins of ful, warm the beans for 10 minutes in some of their liquid and start from the mashing.",
+  "make_ahead": "The plain cooked beans keep for 4 days in the fridge in their liquid, and freeze well. Add garlic, lemon and toppings only to the portion you are about to eat.",
+  "pairing": "Strong sweet black tea, with or without mint.",
+  "inspired_by": "breakfast carts in Cairo"
+ },
+ "pl": {
+  "title": "Ful medames",
+  "subtitle": "Długo gotowany bób z czosnkiem, kminem rzymskim, cytryną i tahini, jedzony z pitą",
+  "cuisine": "egipska",
+  "tags": ["na śniadanie", "strączki", "długo gotowane", "tanie"],
+  "intro": "W Egipcie ful je się na śniadanie, często prosto z ulicznego wózka, na którym bób przez całą noc pyrkał w wielkim garze z wąską szyjką. To drobne, brązowe ziarna gotowane tak długo, aż zrobią się kremowe. Tylko lekko się je rozgniata i doprawia cytryną, czosnkiem i kminem rzymskim. Nabiera się je chlebem i jest się sytym do popołudnia.",
+  "chef_tip": "Kup jak najdrobniejszy bób, w sklepach arabskich podpisany „ful” albo „fava”, bo skórka dużych ziaren zostaje twarda. Gdy nie masz czasu, weź dwie puszki ful po 400 g, podgrzewaj bób 10 minut w odrobinie zalewy i zacznij od rozgniatania.",
+  "make_ahead": "Sam ugotowany bób postoi w wywarze 4 dni w lodówce i dobrze się mrozi. Czosnek, cytrynę i dodatki dawaj tylko do porcji, którą zaraz zjesz.",
+  "pairing": "Mocna, słodka czarna herbata, z miętą albo bez.",
+  "inspired_by": "śniadaniowe wózki w Kairze"
+ },
+ "ingredients": [
+  {"en": "For the beans", "pl": "Bób", "items": [
+   [200, "g", "dried broad beans", "small, whole, brown (ful)", "suchy bób", "drobny, cały, brązowy (ful)"],
+   [1500, "ml", "water", "plus water for soaking and for the eggs", "woda", "i dodatkowo do moczenia oraz do jajek"],
+   [3, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1.5, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [3, "tbsp", "lemon juice", "", "sok z cytryny", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [3, "tbsp", "tahini", "", "tahini", ""],
+   [3, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [150, "g", "tomatoes", "ripe, finely diced", "pomidory", "dojrzałe, w drobnej kostce"],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [4, "", "eggs", "", "jajka", ""],
+   [4, "", "pitta breads", "about 60 g each, warm", "chlebki pita", "po ok. 60 g, ciepłe"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the beans", "Pick over the broad beans, cover them with at least three times their volume of cold water and leave for 12 hours. Drain and rinse. They should have swollen to about double their size."],
+   "pl": ["Namocz bób", "Przebierz bób, zalej go co najmniej trzy razy większą ilością zimnej wody i zostaw na 12 godzin. Odcedź i opłucz. Ziarna powinny napęcznieć mniej więcej dwukrotnie."]},
+  {"timer": 180,
+   "en": ["Cook them slowly", "Put the beans in a heavy pot with the 1500 ml of water. Bring to the boil, skim, cover and cook over the lowest heat for 2½–3 hours, until the beans, skins included, crush easily against the roof of your mouth. Top up with hot water if they start to show above the surface."],
+   "pl": ["Gotuj powoli", "Przełóż bób do garnka z grubym dnem i wlej 1500 ml wody. Zagotuj, zbierz pianę, przykryj i gotuj na najmniejszym ogniu 2½–3 godziny, aż ziarna razem ze skórką będą zupełnie miękkie. Gdyby zaczęły wystawać ponad wodę, dolej wrzątku."]},
+  {"timer": 9,
+   "en": ["Boil the eggs", "Towards the end of the cooking, lower the eggs into boiling water and cook for 9 minutes. Cool in cold water, peel and quarter them."],
+   "pl": ["Ugotuj jajka", "Pod koniec gotowania bobu włóż jajka do wrzątku i gotuj 9 minut. Ostudź w zimnej wodzie, obierz i pokrój w ćwiartki."]},
+  {"timer": null,
+   "en": ["Mash and season", "Drain the beans, keeping the liquid, and return them to the pot with 150 ml of it. Crush the garlic with the salt, add to the beans with the cumin and lemon juice, and mash roughly: about a third should stay whole. Loosen with more of the liquid until it falls slowly from the spoon."],
+   "pl": ["Rozgnieć i dopraw", "Odcedź bób, ale zachowaj wywar. Włóż ziarna z powrotem do garnka i wlej 150 ml tego płynu. Rozetrzyj czosnek z solą, dodaj do bobu razem z kminem i sokiem z cytryny i rozgnieć niedbale, tak żeby jedna trzecia ziaren została cała. Dolewaj wywaru, aż masa będzie powoli spływać z łyżki."]},
+  {"timer": null,
+   "en": ["Top and serve", "Spread the warm ful in 4 shallow bowls. Spoon over the tahini and olive oil, add the tomatoes, parsley and egg quarters, and serve at once with warm pitta. Tear off a piece of bread and scoop."],
+   "pl": ["Podaj z dodatkami", "Rozłóż ciepły ful do 4 płytkich misek. Polej tahini i oliwą, dodaj pomidory, natkę i ćwiartki jajek i od razu podaj z ciepłą pitą. Je się rękami: odrywasz kawałek chleba i nabierasz."]}
+ ]
+}

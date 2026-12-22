@@ -1,0 +1,67 @@
+{
+ "slug": "artsoppa",
+ "category": "Soup",
+ "country": "Sweden",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 80, "rest": 0},
+ "serves": 6,
+ "kcal_est": 480,
+ "en": {
+  "title": "Ärtsoppa",
+  "subtitle": "Swedish yellow split pea soup with salted pork, marjoram and mustard",
+  "cuisine": "Swedish",
+  "tags": ["comfort food", "one pot", "budget", "winter"],
+  "intro": "In Sweden pea soup is Thursday food: schools, canteens and the army have served it on that day for generations, with pancakes and jam to follow. It is mild and plain, seasoned only with pork, marjoram and thyme. The mustard comes separately, and everyone stirs in as much as they like.",
+  "chef_tip": "Salt only at the end, once the pork has given up its own. If the soup gets too thick, top it up with boiling water: cold water slows the peas down.",
+  "make_ahead": "It keeps for 3 days in the fridge and thickens overnight. Loosen it with water when you reheat it. It freezes well too.",
+  "pairing": "A pale lager. Swedes also drink warm punsch with it, a sweet arrack liqueur.",
+  "inspired_by": "Traditional Swedish home cooking"
+ },
+ "pl": {
+  "title": "Ärtsoppa",
+  "subtitle": "Szwedzka grochówka z żółtego grochu z solonym boczkiem, majerankiem i musztardą",
+  "cuisine": "szwedzka",
+  "tags": ["comfort food", "z jednego garnka", "tanie", "zima"],
+  "intro": "W Szwecji grochówkę je się w czwartki: od pokoleń podają ją tego dnia szkoły, stołówki i wojsko, a po niej są naleśniki z dżemem. Jest łagodniejsza od naszej, bez wędzonej kiełbasy i czosnku. Musztardę stawia się na stole osobno i każdy dodaje jej tyle, ile lubi.",
+  "chef_tip": "Posól dopiero na końcu, gdy boczek odda swoją sól. Jeśli zupa za bardzo zgęstnieje, dolej wrzątku – od zimnej wody groch mięknie wolniej.",
+  "make_ahead": "W lodówce wytrzyma 3 dni. Przez noc mocno gęstnieje, więc przy odgrzewaniu dolej wody. Można ją też zamrozić.",
+  "pairing": "Jasny lager. Szwedzi piją do niej także ciepły punsch, słodki likier na bazie araku.",
+  "inspired_by": "tradycyjna szwedzka kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [250, "g", "salted pork", "belly, cut into 1 cm dice; unsmoked if you can get it", "solony boczek", "najlepiej niewędzony, pokrojony w kostkę 1 cm; może być też surowy wędzony"],
+   [1, "", "onion", "finely diced", "cebula", "drobno posiekana"],
+   [1, "", "carrot", "diced", "marchewka", "pokrojona w kostkę"],
+   [300, "g", "yellow split peas", "rinsed", "żółty groch łuskany", "połówki, opłukany"],
+   [1500, "ml", "water", "", "woda", ""],
+   [1, "tsp", "dried marjoram", "", "majeranek", ""],
+   [0.5, "tsp", "dried thyme", "", "suszony tymianek", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "grain mustard", "hot or sweet-hot", "musztarda gruboziarnista", "ostra lub słodko-ostra"],
+   [null, "", "knäckebröd", "Swedish rye crispbread", "pieczywo chrupkie", "żytnie, np. szwedzkie knäckebröd"],
+   [null, "", "butter", "for the crispbread", "masło", "do pieczywa"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Render the pork", "Put the diced pork in a cold, heavy-based pot and set it over medium heat, with no added fat. Fry for 6–8 minutes, until the fat runs and the edges turn golden. Lift out with a slotted spoon and leave the fat in the pot."],
+   "pl": ["Wytop tłuszcz z boczku", "Włóż boczek do zimnego garnka z grubym dnem i postaw na średnim ogniu, bez dodatkowego tłuszczu. Smaż 6–8 minut, aż tłuszcz się wytopi, a brzegi się zezłocą. Wyjmij boczek łyżką cedzakową, a tłuszcz zostaw w garnku."]},
+  {"timer": 7,
+   "en": ["Soften the vegetables", "Add the onion and carrot to the pork fat. Cook over low heat for 6–7 minutes, stirring now and then, until the onion is translucent but not browned."],
+   "pl": ["Podsmaż warzywa", "Na tłuszcz z boczku wrzuć cebulę i marchewkę. Smaż na małym ogniu 6–7 minut, co jakiś czas mieszając, aż cebula się zeszkli. Nie powinna się zrumienić."]},
+  {"timer": 60,
+   "en": ["Cook the peas", "Add the split peas, water and thyme and bring to the boil. Skim off the foam, return the pork to the pot and half-cover with a lid. Simmer over low heat for about 60 minutes, stirring from time to time, until the peas fall apart and thicken the soup."],
+   "pl": ["Ugotuj groch", "Dodaj groch, wodę i tymianek, zagotuj. Zbierz pianę, włóż boczek z powrotem i przykryj garnek, zostawiając szparę. Gotuj na małym ogniu około 60 minut, co jakiś czas mieszając od dna, aż groch się rozpadnie i zagęści zupę."]},
+  {"timer": 5,
+   "en": ["Season", "Rub the marjoram between your fingers into the soup and simmer for another 5 minutes. Taste, then season with plenty of black pepper and, only if needed, salt."],
+   "pl": ["Dopraw", "Wsyp majeranek, rozcierając go w palcach, i gotuj jeszcze 5 minut. Spróbuj, dodaj dużo pieprzu, a sól tylko wtedy, gdy jej brakuje."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle the soup into deep bowls and put the mustard on the table for everyone to stir in. Serve with knäckebröd and butter."],
+   "pl": ["Podaj", "Nalej zupę do głębokich talerzy, a musztardę postaw na stole, żeby każdy dodał jej sobie sam. Podaj z chrupkim pieczywem i masłem."]}
+ ]
+}

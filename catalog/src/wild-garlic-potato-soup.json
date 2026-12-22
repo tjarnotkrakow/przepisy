@@ -1,0 +1,72 @@
+{
+ "slug": "wild-garlic-potato-soup",
+ "category": "Soup",
+ "country": "Ireland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 30, "rest": 0},
+ "serves": 4,
+ "kcal_est": 320,
+ "en": {
+  "title": "Potato and Wild Garlic Soup",
+  "subtitle": "A smooth, bright green spring soup with cream and toasted seeds",
+  "cuisine": "Irish",
+  "tags": ["spring", "creamy soup", "potatoes"],
+  "intro": "Wild garlic has a short season, from late March to early May, and a potato soup is one of the best things to do with it. The leaves go in at the very end, off the heat, so the soup stays bright green and tastes of mild garlic and chives. Potatoes alone give it body, so there is no need for flour.",
+  "chef_tip": "In Poland wild garlic is a partly protected plant, so do not pick it in the forest: buy it at a market or greengrocer in spring, or grow it in the garden. Out of season use 80 g of baby spinach, a small garlic clove and a few chives.",
+  "make_ahead": "Cook the potato and leek base a day ahead and keep it in the fridge. Add the wild garlic and blend just before serving, or the colour will fade.",
+  "pairing": "Sauvignon Blanc, or sparkling water with lemon and mint.",
+  "inspired_by": "Irish spring home cooking"
+ },
+ "pl": {
+  "title": "Zupa ziemniaczana z czosnkiem niedźwiedzim",
+  "subtitle": "Gładka, intensywnie zielona zupa ze śmietanką i prażonymi pestkami",
+  "cuisine": "irlandzka",
+  "tags": ["wiosna", "zupa krem", "ziemniaki"],
+  "intro": "Sezon na czosnek niedźwiedzi jest krótki, od końca marca do początku maja, a zupa ziemniaczana to jeden z najlepszych pomysłów na jego liście. Dodaje się je na samym końcu, już po zdjęciu garnka z ognia, dzięki czemu zupa zachowuje kolor i smakuje łagodnym czosnkiem i szczypiorkiem. Zagęszczają ją same ziemniaki, bez mąki.",
+  "chef_tip": "Czosnek niedźwiedzi jest w Polsce pod częściową ochroną, więc nie zrywaj go w lesie. Wiosną kupisz go na targu i w warzywniaku, dobrze rośnie też w ogrodzie. Poza sezonem weź 80 g młodego szpinaku, mały ząbek czosnku i trochę szczypiorku.",
+  "make_ahead": "Ziemniaki z porem możesz ugotować w bulionie dzień wcześniej i wstawić do lodówki. Czosnek niedźwiedzi dodaj i zmiksuj dopiero przed podaniem, inaczej zupa straci kolor.",
+  "pairing": "Sauvignon blanc albo woda gazowana z cytryną i miętą.",
+  "inspired_by": "wiosenna kuchnia domowa Irlandii"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [30, "g", "butter", "", "masło", ""],
+   [1, "", "leek", "white and pale green parts, thinly sliced", "por", "biała i jasnozielona część, w cienkich półplasterkach"],
+   [500, "g", "floury potatoes", "peeled, cut into 1.5 cm cubes", "ziemniaki mączyste", "obrane, pokrojone w kostkę o boku 1,5 cm"],
+   [900, "ml", "vegetable stock", "hot", "bulion warzywny", "gorący"],
+   [80, "g", "wild garlic leaves", "about 2 large handfuls, roughly chopped", "liście czosnku niedźwiedziego", "około 2 dużych garści, grubo posiekane"],
+   [100, "ml", "single cream", "", "śmietanka 18%", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground white pepper", "to taste", "świeżo mielony biały pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [30, "g", "mixed seeds", "such as pumpkin and sunflower", "mieszanka pestek i ziaren", "np. dynia i słonecznik"],
+   [50, "ml", "crème fraîche", "or soured cream", "crème fraîche", "albo kwaśna śmietana 18%"],
+   [1, "tbsp", "wild garlic leaves", "cut into thin strips", "liście czosnku niedźwiedziego", "pokrojone w cienkie paski"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 3,
+   "en": ["Toast the seeds", "Tip the seeds into a dry frying pan and toast over a medium heat for 2–3 minutes, shaking the pan, until they smell nutty and start to pop. Transfer to a plate straight away so they do not burn."],
+   "pl": ["Upraż pestki", "Wsyp pestki na suchą patelnię i praż na średnim ogniu 2–3 minuty, potrząsając patelnią, aż zaczną pachnieć i strzelać. Od razu przesyp je na talerzyk, żeby się nie przypaliły."]},
+  {"timer": 6,
+   "en": ["Sweat the leek", "Melt the butter in a heavy-based saucepan over a low to medium heat. Add the leek and a generous pinch of salt and cook gently for 5–6 minutes, until soft but not browned."],
+   "pl": ["Podduś pora", "W garnku z grubym dnem rozpuść masło na niewielkim ogniu. Dodaj pora i sporą szczyptę soli. Duś 5–6 minut, aż zmięknie. Pilnuj, żeby się nie przyrumienił."]},
+  {"timer": 15,
+   "en": ["Cook the potatoes", "Stir in the potatoes, pour in the hot vegetable stock and bring to a simmer. Cook for about 15 minutes, until the cubes fall apart when pressed with a spoon."],
+   "pl": ["Ugotuj ziemniaki", "Dodaj ziemniaki, wymieszaj z porem i zalej gorącym bulionem warzywnym. Zagotuj i trzymaj na małym ogniu około 15 minut, aż kostki będą się rozpadać pod naciskiem łyżki."]},
+  {"timer": 2,
+   "en": ["Add the wild garlic", "Take the pan off the heat, stir in the chopped wild garlic and leave for 2 minutes, until the leaves wilt. Do not boil them: they turn drab and lose their flavour."],
+   "pl": ["Dodaj czosnek niedźwiedzi", "Zdejmij garnek z ognia, wsyp posiekany czosnek niedźwiedzi, wymieszaj i odstaw na 2 minuty, żeby liście zwiędły. Nie gotuj ich, bo zszarzeją i stracą smak."]},
+  {"timer": null,
+   "en": ["Blend the soup", "Blend with a stick blender, or in batches in a jug blender, until completely smooth and green. If the soup is too thick, let it down with a little hot water."],
+   "pl": ["Zmiksuj zupę", "Zmiksuj blenderem ręcznym, albo partiami w kielichowym, na zupełnie gładki, zielony krem. Jeśli krem wyjdzie za gęsty, dolej trochę gorącej wody."]},
+  {"timer": 1,
+   "en": ["Stir in the cream", "Return the pan to a low heat, stir in the single cream and warm for 1 minute without letting it boil. Season with salt and white pepper."],
+   "pl": ["Wlej śmietankę", "Postaw garnek z powrotem na małym ogniu, wlej śmietankę i podgrzewaj 1 minutę, nie doprowadzając do wrzenia. Dopraw solą i białym pieprzem."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle into warm bowls. Add a spoonful of crème fraîche to each and scatter with the toasted seeds and strips of raw wild garlic."],
+   "pl": ["Podaj", "Rozlej zupę do podgrzanych misek. Do każdej dodaj po łyżce crème fraîche i posyp prażonymi pestkami i paskami surowego czosnku niedźwiedziego."]}
+ ]
+}

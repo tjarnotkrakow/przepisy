@@ -1,0 +1,80 @@
+{
+ "slug": "ryba-po-grecku",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 40, "cook": 55, "rest": 300},
+ "serves": 6,
+ "kcal_est": 440,
+ "en": {
+  "title": "Ryba po Grecku",
+  "subtitle": "Fried white fish under a blanket of stewed root vegetables and tomato",
+  "cuisine": "Polish",
+  "tags": ["fish", "christmas", "make ahead", "vegetables"],
+  "intro": "The name says Greek-style fish, yet a Greek guest would be puzzled: this is a Polish dish, and in many homes one of the twelve on the Christmas Eve table. Fried fillets lie under a thick layer of carrot, celeriac, parsley root and leek, stewed with tomato purée until sweet and lightly sour. It can be eaten warm, but after a night in the fridge the fish takes on the taste of the sauce and is at its best.",
+  "chef_tip": "Fry the fish thoroughly and let it cool before it meets the vegetables, or it will fall apart. Hake, pollock and zander work as well as cod; dry thawed fish very carefully.",
+  "make_ahead": "Made for cooking in advance: it is best after a night in the fridge and good for 3 days. Do not freeze it, as the fish turns watery.",
+  "pairing": "Dried-fruit kompot on Christmas Eve, a dry Riesling on other days.",
+  "inspired_by": "the Polish Christmas Eve supper"
+ },
+ "pl": {
+  "title": "Ryba po grecku",
+  "subtitle": "Smażone filety pod grubą warstwą duszonych warzyw z koncentratem pomidorowym",
+  "cuisine": "polska",
+  "tags": ["ryby", "Boże Narodzenie", "do zrobienia wcześniej", "warzywa"],
+  "intro": "Grecka jest tylko z nazwy, za to w wielu polskich domach nie ma bez niej Wigilii. O smaku decydują warzywa: starta marchewka, seler, pietruszka i por, duszone powoli z koncentratem, aż będą słodkie i lekko kwaskowe. Nie żałuj ich, bo mają rybę całkiem przykryć. Zrobiona dzień wcześniej smakuje najlepiej, ale można ją też zjeść od razu, na ciepło.",
+  "chef_tip": "Usmażona ryba powinna przestygnąć, zanim położysz na niej warzywa – wtedy się nie rozpadnie. Zamiast dorsza weź morszczuka, mintaja albo sandacza. Mrożone filety rozmroź i bardzo dokładnie osusz.",
+  "make_ahead": "Zrób ją dzień przed Wigilią, a w lodówce postoi 3 dni. Nie zamrażaj, bo ryba zrobi się wodnista.",
+  "pairing": "Na Wigilię kompot z suszu, poza świętami wytrawny riesling.",
+  "inspired_by": "wigilijny stół"
+ },
+ "ingredients": [
+  {"en": "For the fish", "pl": "Ryba", "items": [
+   [900, "g", "cod fillet", "or hake, skinless, in 12 pieces", "filet z dorsza", "albo morszczuka, bez skóry, w 12 kawałkach"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [50, "g", "plain flour", "", "mąka pszenna", ""],
+   [80, "ml", "rapeseed oil", "for frying", "olej rzepakowy", "do smażenia"]
+  ]},
+  {"en": "For the vegetables", "pl": "Warzywa", "items": [
+   [3, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [2, "", "onions", "about 100 g each, thinly sliced", "cebule", "po ok. 100 g, w cienkich piórkach"],
+   [1, "", "leek", "about 150 g, white and light green part, thinly sliced", "por", "ok. 150 g, biała i jasnozielona część, w cienkich półplasterkach"],
+   [5, "", "carrots", "about 100 g each, coarsely grated", "marchewek", "po ok. 100 g, startych na grubych oczkach"],
+   [150, "g", "parsley root", "coarsely grated", "korzeń pietruszki", "starty na grubych oczkach"],
+   [200, "g", "celeriac", "coarsely grated", "seler korzeniowy", "starty na grubych oczkach"],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [5, "", "allspice berries", "", "ziaren ziela angielskiego", ""],
+   [250, "ml", "water", "", "woda", ""],
+   [100, "g", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [2, "tsp", "granulated sugar", "", "cukier", ""],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Soften the onion and leek", "Heat the 3 tablespoons of oil in a wide, deep pan over a medium heat. Add the onions and leek and cook for 8 minutes, until soft but not brown."],
+   "pl": ["Zeszklij cebulę i por", "W szerokim, głębokim rondlu rozgrzej 3 łyżki oleju. Dodaj cebulę i por, smaż na średnim ogniu 8 minut, aż zmiękną, ale nie zbrązowieją."]},
+  {"timer": 20,
+   "en": ["Stew the roots", "Add the carrots, parsley root, celeriac, bay leaves and allspice. Fry for 5 minutes, stirring, then pour in the water, cover and stew over a low heat for 15 minutes, until tender with a trace of bite."],
+   "pl": ["Uduś warzywa korzeniowe", "Dorzuć marchewki, pietruszkę, seler, liście laurowe i ziele angielskie. Smaż 5 minut, mieszając, potem wlej wodę, przykryj i duś na małym ogniu 15 minut. Warzywa mają być miękkie, ale nie rozgotowane."]},
+  {"timer": 5,
+   "en": ["Season with tomato", "Stir in the tomato purée, paprika, sugar, lemon juice and 1 teaspoon of salt. Cook uncovered for 5 minutes, until thick and glossy. Taste: it should be a little sharper than you want, as cold food tastes milder. Take out the bay leaves and allspice."],
+   "pl": ["Dopraw koncentratem", "Dodaj koncentrat, paprykę, cukier, sok z cytryny i 1 łyżeczkę soli. Duś bez przykrycia 5 minut, aż sos zgęstnieje. Doprawiaj odważnie, bo na zimno wszystko smakuje łagodniej. Wyjmij liście laurowe i ziele angielskie."]},
+  {"timer": null,
+   "en": ["Season and flour the fish", "Pat the fish dry with kitchen paper, check for bones and season with 1 teaspoon of salt and the pepper. Coat in the flour just before frying and shake off the excess."],
+   "pl": ["Przygotuj rybę", "Osusz rybę papierowym ręcznikiem, sprawdź, czy nie ma ości, i oprósz 1 łyżeczką soli i pieprzem. Obtaczaj ją w mące tuż przed smażeniem, a nadmiar strząśnij."]},
+  {"timer": 16,
+   "en": ["Fry the fillets", "Heat half the frying oil in a large pan over a medium-high heat. Fry 6 pieces for 3–4 minutes on each side, until golden and flaking easily, then do the same with the remaining oil and fish. Drain on kitchen paper and cool slightly."],
+   "pl": ["Usmaż filety", "Na dużej patelni rozgrzej połowę oleju do smażenia. Smaż 6 kawałków na dość dużym ogniu, po 3–4 minuty z każdej strony, aż się zezłocą i zaczną rozdzielać na płatki. Tak samo usmaż drugą partię na reszcie oleju. Odsącz na papierowym ręczniku i lekko przestudź."]},
+  {"timer": null,
+   "en": ["Layer the dish", "Spread a third of the vegetables in a deep dish, lay the fish on top in one layer and cover it completely with the rest of the vegetables and their sauce. To eat it warm, serve it now, with bread or potatoes."],
+   "pl": ["Ułóż warstwy", "Na dnie głębokiego półmiska rozłóż jedną trzecią warzyw, na nich ułóż rybę w jednej warstwie i całkowicie przykryj ją resztą warzyw z sosem. Jeśli chcesz ją zjeść na ciepło, podaj od razu, z pieczywem albo ziemniakami."]},
+  {"timer": 300,
+   "en": ["Chill and serve cold", "For the cold version let the dish cool for 1 hour, cover and chill for at least 4 hours, best overnight. Take it out 15 minutes before serving."],
+   "pl": ["Schłodź i podaj na zimno", "Na zimno jest jeszcze lepsza. Studź ją 1 godzinę, potem przykryj i wstaw do lodówki co najmniej na 4 godziny, a najlepiej na całą noc. Wyjmij ją 15 minut przed podaniem."]}
+ ]
+}

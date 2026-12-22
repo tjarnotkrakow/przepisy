@@ -1,0 +1,84 @@
+{
+ "slug": "coq-au-vin",
+ "category": "Main",
+ "country": "France",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 95, "rest": 490},
+ "serves": 4,
+ "kcal_est": 880,
+ "en": {
+  "title": "Coq au Vin",
+  "subtitle": "Chicken braised in red wine with smoked bacon, small onions and mushrooms",
+  "cuisine": "French",
+  "tags": ["chicken", "slow-cooked", "winter", "for guests"],
+  "intro": "Coq au vin was a way of dealing with a tough old rooster: a night in red wine, then long, slow cooking. An ordinary chicken needs only an hour in the oven, but the marinade is still worth the wait, as it seasons the meat and tints it purple. Smoked bacon, small onions and mushrooms finish the sauce.",
+  "chef_tip": "Four whole chicken legs, about 1.2 kg in total, are even better here than a whole bird, since they do not dry out. If you use a whole chicken, add the breast pieces 20 minutes after the legs.",
+  "make_ahead": "It keeps for 2 days in the fridge and gains from the rest. Reheat it slowly, covered, over a low heat.",
+  "pairing": "A light red such as Pinot Noir or Beaujolais.",
+  "inspired_by": "French bistros and the cooking of Burgundy"
+ },
+ "pl": {
+  "title": "Coq au vin",
+  "subtitle": "Kurczak duszony w czerwonym winie z boczkiem, cebulkami i pieczarkami",
+  "cuisine": "francuska",
+  "tags": ["kurczak", "długo gotowane", "zima", "dla gości"],
+  "intro": "Dosłownie „kogut w winie”, bo dawniej był to sposób na starego, twardego koguta: noc w winie, a potem długie duszenie. Dzisiejszemu kurczakowi wystarczy godzina w piekarniku, ale z marynaty nie warto rezygnować, bo daje mięsu smak i lekko fioletowy kolor. Do sosu trafiają jeszcze wędzony boczek, małe cebulki i pieczarki.",
+  "chef_tip": "Zamiast całego kurczaka możesz wziąć cztery tylne ćwiartki, razem około 1,2 kg, bo mięso z nóg się nie wysusza. Jeśli jednak używasz całego, kawałki piersi włóż do garnka 20 minut później niż resztę.",
+  "make_ahead": "W lodówce postoi 2 dni i tylko na tym zyska. Odgrzewaj powoli, pod przykryciem, na małym ogniu.",
+  "pairing": "Lekkie czerwone wino, na przykład pinot noir albo beaujolais.",
+  "inspired_by": "francuskie bistra i kuchnia Burgundii"
+ },
+ "ingredients": [
+  {"en": "For the marinade", "pl": "Marynata", "items": [
+   [750, "ml", "dry red wine", "1 bottle, such as Pinot Noir", "wytrawne czerwone wino", "1 butelka, np. pinot noir"],
+   [1, "", "onion", "roughly chopped", "cebula", "grubo pokrojona"],
+   [2, "", "carrots", "thickly sliced", "marchewki", "pokrojone w grube plasterki"],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "rozgniecione"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [2, "", "sprigs of thyme", "", "gałązki tymianku", ""]
+  ]},
+  {"en": "For the braise", "pl": "Kurczak i sos", "items": [
+   [1, "", "whole chicken", "about 1400 g, cut into 8 pieces", "kurczak", "ok. 1400 g, podzielony na 8 kawałków"],
+   [100, "g", "smoked lardons", "or thick bacon, cut into strips", "wędzony boczek", "pokrojony w słupki"],
+   [1, "tbsp", "neutral oil", "", "olej rzepakowy", ""],
+   [3, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [250, "ml", "chicken stock", "hot", "bulion drobiowy", "gorący"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "For the garnish", "pl": "Dodatki", "items": [
+   [250, "g", "pearl onions", "peeled; or small shallots", "małe cebulki", "obrane; mogą być drobne szalotki, ale nie marynowane"],
+   [250, "g", "chestnut mushrooms", "quartered", "pieczarki brązowe", "pokrojone w ćwiartki"],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [2, "tbsp", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "baguette", "to serve, or mashed potatoes", "bagietka", "do podania; może być też purée ziemniaczane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 480,
+   "en": ["Marinate the chicken", "Put the chicken in a large glass or ceramic bowl with the wine, onion, carrots, garlic, bay leaves and thyme. Cover and chill for at least 8 hours, ideally overnight, turning the pieces once."],
+   "pl": ["Zamarynuj kurczaka", "Włóż kurczaka do dużej szklanej lub ceramicznej miski. Dodaj cebulę, marchewki, czosnek, liście laurowe i tymianek, zalej winem. Przykryj i wstaw do lodówki na co najmniej 8 godzin, a najlepiej na całą noc. Raz obróć kawałki."]},
+  {"timer": 20,
+   "en": ["Brown the bacon and chicken", "Drain the chicken, keeping the wine and the vegetables separately, and pat it very dry. Season with salt and pepper. Fry the bacon in the oil in a large ovenproof casserole over medium heat for 5 minutes, then lift it out. Brown the chicken in the fat in two batches, skin side down first, for about 15 minutes in all."],
+   "pl": ["Zrumień boczek i kurczaka", "Wyjmij kurczaka z marynaty, wino i warzywa odłóż osobno. Mięso bardzo dokładnie osusz i oprósz solą oraz pieprzem. W dużym garnku, który można wstawić do piekarnika, smaż boczek na oleju 5 minut na średnim ogniu i wyjmij. Na tym samym tłuszczu obsmaż kurczaka w dwóch partiach, najpierw od strony skóry, w sumie około 15 minut."]},
+  {"timer": 5,
+   "en": ["Make the base of the sauce", "Take out the chicken and pour off all but about 2 tbsp of the fat. Fry the vegetables and herbs from the marinade for 3 minutes. Stir in the tomato purée and flour and cook for 2 minutes more."],
+   "pl": ["Zrób bazę sosu", "Wyjmij kurczaka i odlej tłuszcz, zostawiając w garnku około 2 łyżek. Wrzuć warzywa i zioła z marynaty, smaż 3 minuty. Dodaj koncentrat i mąkę i smaż jeszcze 2 minuty, mieszając."]},
+  {"timer": 5,
+   "en": ["Add the wine and stock", "Pour in the wine, scrape the bottom of the pot clean and let it bubble for 5 minutes. Add the stock, then return the chicken, skin side up, with the bacon."],
+   "pl": ["Wlej wino i bulion", "Wlej wino, zeskrob wszystko, co przywarło do dna, i gotuj 5 minut. Dolej bulion, po czym włóż z powrotem kurczaka, skórą do góry, i boczek."]},
+  {"timer": 60,
+   "en": ["Braise in the oven", "Cover and cook at 170°C fan for 45 minutes. Remove the lid and cook for 15 minutes more, so the sauce reduces. The meat should come away from the bone easily and reach at least 74°C."],
+   "pl": ["Duś w piekarniku", "Przykryj i wstaw na 45 minut do piekarnika nagrzanego do 170°C z termoobiegiem. Zdejmij pokrywkę i piecz jeszcze 15 minut, żeby sos odparował. Mięso powinno łatwo odchodzić od kości i mieć w środku co najmniej 74°C."]},
+  {"timer": 15,
+   "en": ["Fry the onions and mushrooms", "Meanwhile, melt half the butter in a frying pan and cook the pearl onions, covered, over medium heat for about 15 minutes, shaking the pan, until golden and tender. In a second pan, fry the mushrooms in the rest of the butter over a high heat for 6–8 minutes. Salt both lightly."],
+   "pl": ["Usmaż cebulki i pieczarki", "Tymczasem rozpuść na patelni połowę masła i smaż cebulki pod przykryciem na średnim ogniu około 15 minut, potrząsając patelnią, aż będą złote i miękkie. Na drugiej patelni, na dużym ogniu, smaż pieczarki na reszcie masła 6–8 minut. Jedno i drugie lekko posól."]},
+  {"timer": 10,
+   "en": ["Finish and serve", "Remove the bay leaves and thyme and stir in the onions and mushrooms. Taste and season the sauce, then let the dish stand for 10 minutes. Scatter with parsley and serve with baguette or mashed potatoes."],
+   "pl": ["Połącz i podaj", "Wyjmij liście laurowe i tymianek, dodaj cebulki i pieczarki. Spróbuj sosu, dopraw go i odstaw danie na 10 minut. Posyp natką i podaj z bagietką albo purée ziemniaczanym."]}
+ ]
+}

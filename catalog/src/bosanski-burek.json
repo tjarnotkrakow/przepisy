@@ -1,0 +1,74 @@
+{
+ "slug": "bosanski-burek",
+ "category": "Starter",
+ "country": "Bosnia and Herzegovina",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 45, "rest": 70},
+ "serves": 8,
+ "kcal_est": 510,
+ "en": {
+  "title": "Bosanski burek",
+  "subtitle": "Coiled pie of hand-stretched dough filled with beef, onion and plenty of pepper",
+  "cuisine": "Bosnian",
+  "tags": ["pie", "beef", "street food", "sharing"],
+  "intro": "Ask for a cheese burek in Bosnia and you will be corrected: only the meat one is called burek, and the others are pite, each with its own name. The raw beef and onion cook inside the dough, so the thin sheets turn crisp on top and stay juicy underneath. Bosnians eat it at any hour, from breakfast to the way home from a party.",
+  "chef_tip": "No time to stretch dough? Use 400 g filo: brush two sheets at a time with the oil and butter, fill, roll and coil them in the same way, and take 10 minutes off the baking time. The pie will be crisper and less chewy.",
+  "make_ahead": "Best on the day it is baked. Reheat slices for 10 minutes at 170°C fan, never in the microwave, which makes the dough rubbery. The coiled raw pie can also be frozen in its tin and baked from frozen for 15 minutes longer.",
+  "pairing": "A glass of cold drinking yoghurt, just as in a Bosnian buregdžinica.",
+  "inspired_by": "Bosnian buregdžinica bakeries"
+ },
+ "pl": {
+  "title": "Burek bośniacki",
+  "subtitle": "Zwijany w ślimaka placek z ręcznie rozciąganego ciasta z wołowiną, cebulą i dużą ilością pieprzu",
+  "cuisine": "bośniacka",
+  "tags": ["tarta i pieróg", "wołowina", "street food", "do dzielenia się"],
+  "intro": "Kto poprosi w Bośni o burek z serem, usłyszy sprostowanie: burek jest tylko z mięsem, a reszta to pity i każda ma swoją nazwę. Wołowina i cebula trafiają do ciasta na surowo i pieką się razem z nim, dlatego góra wychodzi chrupiąca, a spód soczysty. Je się go o każdej porze, od śniadania po powrót z nocnej imprezy.",
+  "chef_tip": "Nie masz czasu na rozciąganie ciasta? Weź 400 g ciasta filo. Smaruj po dwa arkusze olejem z masłem, nadziewaj i zwijaj tak samo, a pieczenie skróć o 10 minut. Taki burek wyjdzie bardziej chrupiący, ale mniej sprężysty.",
+  "make_ahead": "Najlepszy jest w dniu pieczenia. Kawałki odgrzewaj 10 minut w 170°C z termoobiegiem, nigdy w mikrofalówce, bo ciasto zrobi się gumowate. Surowy burek możesz zamrozić razem z formą i piec bez rozmrażania, o 15 minut dłużej.",
+  "pairing": "Szklanka zimnego jogurtu pitnego, jak w bośniackiej buregdžinicy.",
+  "inspired_by": "bośniackie piekarnie buregdžinice"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [400, "g", "strong white flour", "plus a little for the cloth", "mąka pszenna chlebowa", "i trochę do oprószenia obrusa"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [240, "ml", "warm water", "", "ciepła woda", ""],
+   [90, "ml", "sunflower oil", "", "olej słonecznikowy", ""]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [600, "g", "beef mince", "coarse, not too lean, or chuck chopped by hand", "mielona wołowina", "grubo mielona, nie za chuda, albo łopatka posiekana nożem"],
+   [2, "", "onions", "about 150 g each, finely chopped", "cebule", "po ok. 150 g, drobno posiekane"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tsp", "black pepper", "coarsely ground", "czarny pieprz mielony", "grubo zmielony"]
+  ]},
+  {"en": "To finish and serve", "pl": "Do pieczenia i podania", "items": [
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [50, "ml", "boiling water", "", "wrzątek", ""],
+   [800, "g", "plain yoghurt", "drinking yoghurt or yoghurt thinned with a little water", "jogurt naturalny", "pitny albo rozrzedzony odrobiną wody"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Knead the dough", "Mix the flour with 1 teaspoon of salt, the warm water and 2 tablespoons of the sunflower oil. Knead for 10 minutes, until the dough is soft, smooth and no longer sticky. Stretching depends on this, so do not cut the kneading short."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z 1 łyżeczką soli, ciepłą wodą i 2 łyżkami oleju słonecznikowego. Wyrabiaj 10 minut, aż ciasto będzie miękkie, gładkie i przestanie się kleić. Nie skracaj wyrabiania, bo od niego zależy, czy ciasto da się rozciągnąć."]},
+  {"timer": 60,
+   "en": ["Rest it under oil", "Divide the dough into 2 balls, flatten each into a disc and put them on a plate. Brush generously with 1 tablespoon of the oil, cover with cling film and leave at room temperature for 60 minutes."],
+   "pl": ["Odstaw ciasto", "Podziel ciasto na 2 kule, spłaszcz je i połóż na talerzu. Posmaruj 1 łyżką oleju, przykryj folią spożywczą i zostaw na 60 minut w temperaturze pokojowej."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Mix the beef with the onions, 1.5 teaspoons of salt and the pepper. Do not fry it. The raw onion gives off juice in the oven and keeps the filling moist. Melt the butter and stir in the remaining oil."],
+   "pl": ["Wymieszaj farsz", "Wymieszaj wołowinę z cebulą, 1,5 łyżeczki soli i pieprzem. Niczego nie podsmażaj: surowa cebula puści w piekarniku sok i mięso nie wyschnie. Roztop masło i połącz je z resztą oleju."]},
+  {"timer": null,
+   "en": ["Stretch the first sheet", "Spread a cloth over a table and dust it with flour. Roll one disc out as far as it will go, then slide the backs of your hands underneath and pull gently from the middle outwards, walking around the table, until the sheet is about 80 cm across and you can see the cloth through it. Trim off the thick edge."],
+   "pl": ["Rozciągnij pierwszy płat", "Rozłóż na stole obrus i oprósz go mąką. Rozwałkuj jeden placek, jak najcieniej się da, a potem wsuń pod niego dłonie grzbietem do góry i delikatnie rozciągaj od środka na zewnątrz, obchodząc stół dookoła. Płat ma mieć około 80 cm średnicy i prześwitywać. Gruby brzeg odetnij."]},
+  {"timer": null,
+   "en": ["Fill and coil", "Heat the oven to 200°C fan. Brush the sheet with a quarter of the butter and oil. Lay a quarter of the filling in a thin line along each of two opposite edges. Lift the cloth to roll each side to the middle, then cut between the rolls. Do the same with the second disc and the rest of the filling. Coil the 4 rolls from the centre outwards in a 32 cm round tin brushed with a little of the butter and oil, joining end to end."],
+   "pl": ["Nadziej i zwiń", "Rozgrzej piekarnik do 200°C z termoobiegiem. Posmaruj płat jedną czwartą masła z olejem. Wzdłuż dwóch przeciwległych brzegów ułóż po cienkim wałku farszu, każdy z jednej czwartej całości. Unosząc obrus, zwiń oba boki do środka i przetnij ciasto między rulonami. To samo zrób z drugim plackiem i resztą farszu. Okrągłą formę o średnicy 32 cm posmaruj odrobiną masła z olejem i ułóż w niej 4 rulony w ślimaka, od środka na zewnątrz, jeden za drugim."]},
+  {"timer": 45,
+   "en": ["Bake until deep golden", "Brush the top with butter and oil, leaving about 2 tablespoons for later. Bake at 200°C fan for 40–45 minutes, until the coil is deep golden and crisp and the meat inside has reached at least 74°C."],
+   "pl": ["Upiecz na złoto", "Posmaruj wierzch masłem z olejem, ale zostaw około 2 łyżek na później. Piecz 40–45 minut w 200°C z termoobiegiem, aż burek mocno się zezłoci i będzie chrupiący, a mięso w środku osiągnie co najmniej 74°C."]},
+  {"timer": 10,
+   "en": ["Steam and serve", "Mix the last of the butter and oil with the boiling water and sprinkle it over the hot pie. Cover with a clean cloth for 10 minutes: the crust softens just enough to cut without shattering. Slice into 8 and serve with cold yoghurt."],
+   "pl": ["Skrop i podaj", "Resztę masła z olejem wymieszaj z wrzątkiem i skrop gorący burek. Przykryj go czystą ściereczką na 10 minut. Skórka trochę zmięknie i nie będzie się rozsypywać pod nożem. Pokrój na 8 porcji i podawaj z zimnym jogurtem."]}
+ ]
+}

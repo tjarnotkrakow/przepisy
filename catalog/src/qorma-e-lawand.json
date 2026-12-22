@@ -1,0 +1,78 @@
+{
+ "slug": "qorma-e-lawand",
+ "category": "Main",
+ "country": "Afghanistan",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 55, "rest": 0},
+ "serves": 4,
+ "kcal_est": 760,
+ "en": {
+  "title": "Qorma-e Lawand",
+  "subtitle": "Chicken braised in yoghurt with onion, ginger, turmeric and green chilli, with rice",
+  "cuisine": "Afghan",
+  "tags": ["chicken", "stew", "rice", "weeknight"],
+  "intro": "Among Afghan qormas, which usually rely on tomato, lawand is the pale one: the sauce is yoghurt and slowly cooked onion, coloured gold by turmeric. It tastes gently sour, with a little heat from green chilli and a lot of coriander. Chicken thighs are ready in half an hour, so it works on an ordinary weekday.",
+  "chef_tip": "Yoghurt curdles when it is cold, low in fat or boiled hard. Take it out of the fridge an hour ahead, choose 10% fat and keep the pan at a bare simmer. If it splits anyway, the taste does not suffer.",
+  "make_ahead": "It keeps for 3 days in the fridge. Reheat slowly with a splash of water and add fresh coriander at the end.",
+  "pairing": "Sliced tomato and cucumber salad, and green tea with cardamom.",
+  "inspired_by": "Afghan family dinners"
+ },
+ "pl": {
+  "title": "Qorma-e lawand",
+  "subtitle": "Kurczak duszony w jogurcie z cebulą, imbirem i kurkumą, podany z ryżem basmati",
+  "cuisine": "afgańska",
+  "tags": ["kurczak", "gulasz", "ryż", "na co dzień"],
+  "intro": "Afgańskie kormy najczęściej są pomidorowe i czerwone, a lawand jest jasny, złocisty od kurkumy. Cały sos to jogurt i cebula, smażona powoli do miękkości. Jest lekko kwaśny, trochę ostry i mocno pachnie kolendrą. Mięso z udek dochodzi w pół godziny, więc to także obiad na zwykły dzień.",
+  "chef_tip": "Zimny i chudy jogurt łatwo się warzy, a każdy zwarzy się, gdy sos mocno zawrze. Wyjmij go z lodówki godzinę wcześniej, wybierz taki z 10% tłuszczu i pilnuj, żeby na patelni tylko pyrkało. Zważony sos wygląda gorzej, ale smakuje tak samo.",
+  "make_ahead": "W lodówce wytrzyma 3 dni. Odgrzewaj powoli, z odrobiną wody, i dopiero na koniec dodaj świeżą kolendrę.",
+  "pairing": "Sałatka z pomidorów i ogórków, do picia zielona herbata z kardamonem.",
+  "inspired_by": "afgańskie obiady rodzinne"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [700, "g", "boneless chicken thighs", "cut into 4 cm pieces", "filety z udek kurczaka", "pokrojone na kawałki wielkości 4 cm"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [4, "tbsp", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"],
+   [2, "", "onions", "about 300 g in total, finely chopped", "cebule", "łącznie ok. 300 g, drobno posiekane"],
+   [4, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [1, "tbsp", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [2, "", "green chillies", "slit lengthways", "zielone papryczki chili", "nacięte wzdłuż"],
+   [2, "tsp", "coriander seeds", "coarsely crushed", "kolendra w ziarnach", "grubo utłuczona"],
+   [1, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [100, "ml", "water", "hot", "woda", "gorąca"],
+   [350, "g", "Greek yoghurt", "10% fat, at room temperature", "jogurt grecki", "10% tłuszczu, w temperaturze pokojowej"],
+   [1, "tsp", "cornflour", "keeps the yoghurt from splitting", "skrobia kukurydziana", "dzięki niej jogurt się nie zwarzy"],
+   [20, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"]
+  ]},
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [300, "g", "basmati rice", "", "ryż basmati", ""],
+   [450, "ml", "water", "", "woda", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Brown the chicken", "Season the chicken with 1 tsp of the salt. Heat the oil in a wide, heavy pan and brown the pieces for 4–5 minutes over a medium-high heat, only until lightly golden. Lift them out and leave the fat in the pan."],
+   "pl": ["Obsmaż kurczaka", "Posól mięso 1 łyżeczką soli. W szerokim rondlu z grubym dnem rozgrzej olej i smaż kurczaka 4–5 minut na dość dużym ogniu, tylko do lekkiego zezłocenia. Wyjmij, a tłuszcz zostaw."]},
+  {"timer": 15,
+   "en": ["Cook the onions down", "Add the onions with 0.5 tsp of salt and cook over a medium heat for 12–15 minutes, stirring often. They should be soft and pale gold; dark onions would spoil the colour of the sauce."],
+   "pl": ["Podsmaż cebulę", "Wrzuć cebulę, dodaj 0,5 łyżeczki soli i smaż 12–15 minut na średnim ogniu, często mieszając. Ma być miękka i jasnozłota. Mocno zrumieniona zepsułaby kolor sosu."]},
+  {"timer": 2,
+   "en": ["Add the spices", "Stir in the garlic, ginger, chillies, crushed coriander seeds, turmeric and pepper. Fry for 1–2 minutes, until the smell of raw garlic has gone."],
+   "pl": ["Dodaj przyprawy", "Dorzuć czosnek, imbir, papryczki, utłuczoną kolendrę, kurkumę i pieprz. Smaż 1–2 minuty, aż czosnek przestanie pachnieć surowizną."]},
+  {"timer": null,
+   "en": ["Stir in the yoghurt", "Whisk the yoghurt with the cornflour until smooth. Pour the hot water into the pan and turn the heat to its lowest. Add the yoghurt a spoonful at a time, stirring after each one."],
+   "pl": ["Wmieszaj jogurt", "Roztrzep jogurt ze skrobią na gładko. Wlej do rondla gorącą wodę i zmniejsz ogień do minimum. Dodawaj jogurt po jednej łyżce i za każdym razem mieszaj."]},
+  {"timer": 25,
+   "en": ["Braise the chicken", "Return the chicken with its juices, cover loosely and cook for 20–25 minutes at a bare simmer. It is done when the meat is tender and has reached 74°C and drops of oil appear on the surface of the sauce."],
+   "pl": ["Uduś mięso", "Włóż z powrotem kurczaka razem z sokiem, przykryj, zostawiając szparę, i duś 20–25 minut. Sos ma ledwie pyrkać. Danie jest gotowe, gdy mięso zmięknie i osiągnie w środku 74°C, a na wierzchu pokażą się kropelki oleju."]},
+  {"timer": 12,
+   "en": ["Cook the rice", "Meanwhile, rinse the rice until the water runs clear. Bring it to the boil with 450 ml of water and 0.5 tsp of salt, cover and cook over the lowest heat for 12 minutes. Take off the heat and leave covered for 10 minutes, then fluff up."],
+   "pl": ["Ugotuj ryż", "Gdy mięso się dusi, wypłucz ryż, aż woda będzie przejrzysta. Zagotuj go w 450 ml wody z 0,5 łyżeczki soli, przykryj i gotuj 12 minut na najmniejszym ogniu. Zdejmij z palnika, zostaw pod przykryciem na 10 minut i spulchnij widelcem."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Stir most of the fresh coriander into the sauce and taste for salt. Serve the chicken next to the rice, with the rest of the coriander on top. Fish out the chillies for those who do not like heat."],
+   "pl": ["Dopraw i podaj", "Wmieszaj do sosu większość świeżej kolendry i spróbuj, czy nie trzeba dosolić. Podawaj obok ryżu, posypane resztą kolendry. Jeśli ktoś nie lubi ostrego, wyłów papryczki."]}
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "slug": "kottbullar",
+ "category": "Main",
+ "country": "Sweden",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 45, "rest": 20},
+ "serves": 4,
+ "kcal_est": 740,
+ "en": {
+  "title": "Köttbullar",
+  "subtitle": "Swedish meatballs in cream gravy with mashed potatoes and lingonberries",
+  "cuisine": "Swedish",
+  "tags": ["comfort food", "family dinner", "beef", "potatoes"],
+  "intro": "Most of us first ate them in a furniture shop, but homemade ones are far better: small, soft, scented with allspice. Bread soaked in milk keeps them tender. Lingonberries and pickled cucumber belong on the plate, because something sour is needed next to the cream gravy.",
+  "chef_tip": "Wet your hands in cold water while shaping the meatballs and do not press the mixture together: tightly packed meat turns tough. Swedes add a little soy sauce to the gravy, for colour and a stronger flavour.",
+  "make_ahead": "Fried meatballs keep for 2 days in the fridge and 3 months in the freezer. Make the gravy and the mash fresh.",
+  "pairing": "A light lager, dry cider or lingonberry juice with sparkling water.",
+  "inspired_by": "Traditional Swedish home cooking"
+ },
+ "pl": {
+  "title": "Köttbullar",
+  "subtitle": "Szwedzkie klopsiki w sosie śmietanowym z purée ziemniaczanym i borówkami",
+  "cuisine": "szwedzka",
+  "tags": ["comfort food", "rodzinny obiad", "wołowina", "ziemniaki"],
+  "intro": "Większość z nas poznała je w sklepie meblowym, ale domowe są o niebo lepsze: małe, miękkie, pachnące zielem angielskim. Delikatne są dzięki bułce namoczonej w mleku. Na talerzu nie może zabraknąć borówek i ogórka, bo do śmietanowego sosu trzeba czegoś kwaśnego.",
+  "chef_tip": "Formuj klopsiki dłońmi zmoczonymi w zimnej wodzie i nie ugniataj masy, bo zbite mięso robi się twarde. Do sosu Szwedzi dodają trochę sosu sojowego – dla koloru i mocniejszego smaku.",
+  "make_ahead": "Usmażone klopsiki wytrzymają 2 dni w lodówce i 3 miesiące w zamrażarce. Sos i purée zrób na świeżo.",
+  "pairing": "Lekki lager, wytrawny cydr albo sok z borówek z wodą gazowaną.",
+  "inspired_by": "tradycyjna szwedzka kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the meatballs", "pl": "Klopsiki", "items": [
+   [50, "g", "white bread", "crusts removed", "białe pieczywo", "bez skórki, np. czerstwa bułka"],
+   [80, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [200, "g", "beef mince", "", "mielona wołowina", ""],
+   [200, "g", "pork mince", "", "mielona wieprzowina", ""],
+   [1, "", "small onion", "finely grated", "mała cebula", "starta na drobnych oczkach"],
+   [1, "", "egg", "", "jajko", ""],
+   [0.5, "tsp", "ground allspice", "", "ziele angielskie mielone", ""],
+   [1, "tsp", "fine sea salt", "plus more for the potatoes", "drobna sól morska", "plus trochę do ziemniaków"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"],
+   [2, "tbsp", "butter", "for frying", "masło", "do smażenia"]
+  ]},
+  {"en": "For the gravy", "pl": "Sos", "items": [
+   [30, "g", "butter", "", "masło", ""],
+   [2, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [400, "ml", "beef stock", "", "bulion wołowy", ""],
+   [120, "ml", "double cream", "", "śmietanka 36%", ""],
+   [2, "tsp", "soy sauce", "", "sos sojowy", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [800, "g", "potatoes", "floury, peeled and quartered", "ziemniaki", "mączyste, obrane, pokrojone w ćwiartki"],
+   [40, "g", "butter", "", "masło", ""],
+   [80, "ml", "whole milk", "hot", "mleko 3,2%", "gorące"],
+   [120, "g", "lingonberries", "from a jar, or lingonberry jam", "borówki (brusznice)", "ze słoika, np. „do mięs”, lub konfitura"],
+   [2, "", "pickled cucumber", "sweet-sour, sliced", "ogórki konserwowe", "pokrojone w plasterki"],
+   [1, "tbsp", "fresh dill", "chopped", "koperek", "posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Soak the bread", "Tear the bread into a large bowl and pour over the 80 ml of cold milk. Leave for 10 minutes, then mash with a fork to a smooth paste."],
+   "pl": ["Namocz bułkę", "Porwij pieczywo do dużej miski i zalej 80 ml zimnego mleka. Po 10 minutach rozgnieć widelcem na gładką papkę."]},
+  {"timer": 20,
+   "en": ["Mix the meat", "Add the beef, pork, onion, egg, allspice, 1 tsp of salt and plenty of pepper. Mix by hand just until everything comes together. Chill for 20 minutes, so the mixture is easier to shape."],
+   "pl": ["Wymieszaj mięso", "Dodaj wołowinę, wieprzowinę, cebulę, jajko, ziele angielskie, 1 łyżeczkę soli i sporo pieprzu. Wymieszaj ręką, tylko do połączenia składników. Wstaw na 20 minut do lodówki – masę będzie łatwiej formować."]},
+  {"timer": null,
+   "en": ["Shape and brown", "With wet hands, roll the mixture into about 32 walnut-sized balls. Melt the butter for frying in a large pan over medium heat and brown the meatballs in two batches, 5–6 minutes each, shaking the pan so they stay round. Set aside."],
+   "pl": ["Uformuj i obsmaż", "Mokrymi dłońmi uformuj około 32 kulek wielkości orzecha włoskiego. Na dużej patelni rozpuść na średnim ogniu masło do smażenia i obsmaż klopsiki w dwóch partiach, po 5–6 minut. Potrząsaj patelnią, żeby zachowały okrągły kształt. Przełóż na talerz."]},
+  {"timer": 20,
+   "en": ["Cook the potatoes", "Put the potatoes in a pan of cold salted water, bring to the boil and cook for 18–20 minutes, until a knife slides in easily. Make the gravy while they cook."],
+   "pl": ["Ugotuj ziemniaki", "Włóż ziemniaki do garnka, zalej zimną, osoloną wodą, zagotuj i gotuj 18–20 minut, aż nóż będzie wchodził bez oporu. W tym czasie zrób sos."]},
+  {"timer": 8,
+   "en": ["Make the gravy", "Melt the 30 g of butter in the frying pan without washing it. Stir in the flour and cook for 1 minute. Pour in the stock a little at a time, whisking and scraping up the browned bits, then simmer for about 8 minutes, until it lightly coats a spoon."],
+   "pl": ["Zrób sos", "Na tej samej, niemytej patelni rozpuść 30 g masła. Wsyp mąkę i smaż 1 minutę. Wlewaj bulion po trochu, mieszając trzepaczką i zeskrobując to, co przywarło do dna. Gotuj około 8 minut na małym ogniu, aż sos będzie lekko oblepiał łyżkę."]},
+  {"timer": 8,
+   "en": ["Finish the meatballs", "Stir in the cream and soy sauce and return the meatballs to the pan. Simmer gently for about 8 minutes, until the gravy is thick and the meatballs are cooked through, 74°C in the middle."],
+   "pl": ["Dogotuj klopsiki", "Wlej śmietankę i sos sojowy, potem włóż klopsiki z powrotem na patelnię. Gotuj na małym ogniu około 8 minut, aż sos zgęstnieje, a mięso będzie gotowe w środku (74°C)."]},
+  {"timer": null,
+   "en": ["Mash and serve", "Drain the potatoes, let them steam dry for a moment and mash with the 40 g of butter and the hot milk. Season with salt. Serve with the meatballs, gravy, lingonberries and pickled cucumber, sprinkled with dill."],
+   "pl": ["Utłucz ziemniaki i podaj", "Odcedź ziemniaki, chwilę odparuj, dodaj 40 g masła i gorące mleko i utłucz. Dosól do smaku. Podaj z klopsikami w sosie, borówkami i ogórkami, a całość posyp koperkiem."]}
+ ]
+}

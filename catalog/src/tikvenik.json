@@ -1,0 +1,67 @@
+{
+ "slug": "tikvenik",
+ "category": "Dessert",
+ "country": "Bulgaria",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 35, "cook": 55, "rest": 45},
+ "serves": 8,
+ "kcal_est": 450,
+ "en": {
+  "title": "Tikvenik",
+  "subtitle": "Crisp filo rolls with grated pumpkin, walnuts and cinnamon under icing sugar",
+  "cuisine": "Bulgarian",
+  "tags": ["pastry", "vegan", "christmas", "nuts"],
+  "intro": "Bulgarians set tikvenik on the table on Christmas Eve, when supper is meatless and made without eggs or dairy, which is why the filo is brushed with oil rather than butter. The rest of the winter it is simply what you bake when there is a pumpkin in the pantry. Thin and crisp outside, moist inside, it is far less sweet than baklava.",
+  "chef_tip": "Cook the pumpkin until the pan is dry. A wet filling soaks the bottom sheets, and tikvenik without crisp pastry is not worth the effort.",
+  "make_ahead": "The filling can be cooked 2 days ahead. Baked rolls stay good for 2 days at room temperature under a cloth; crisp them up for 5 minutes in a hot oven.",
+  "pairing": "Black coffee, linden tea or a glass of apple juice.",
+  "inspired_by": "Bulgarian Christmas Eve table"
+ },
+ "pl": {
+  "title": "Tikwenik",
+  "subtitle": "Cienkie ruloniki z ciasta filo z dynią, orzechami włoskimi i cynamonem",
+  "cuisine": "bułgarska",
+  "tags": ["wypieki", "wegańskie", "Boże Narodzenie", "orzechy"],
+  "intro": "Bułgarzy stawiają tikwenik na stole w Wigilię, a że kolacja jest u nich postna, bez jajek i nabiału, ciasto smaruje się olejem zamiast masłem. Przez resztę zimy piecze się go po prostu wtedy, gdy w spiżarni leży dynia. Z wierzchu chrupie, w środku jest wilgotny, a do tego dużo mniej słodki od baklawy.",
+  "chef_tip": "Dynię smaż tak długo, aż na patelni nie zostanie płyn. Mokry farsz rozmoczy spód, a w tikweniku cała przyjemność to chrupiące ciasto.",
+  "make_ahead": "Farsz możesz usmażyć 2 dni wcześniej. Upieczone ruloniki poleżą 2 dni pod ściereczką w temperaturze pokojowej. Przed podaniem wstaw je na 5 minut do gorącego piekarnika, żeby znowu były chrupiące.",
+  "pairing": "Czarna kawa, napar z lipy albo szklanka soku jabłkowego.",
+  "inspired_by": "bułgarska Wigilia"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [900, "g", "pumpkin", "peeled weight, or butternut squash, coarsely grated", "dynia", "waga po obraniu, może być piżmowa, starta na grubych oczkach"],
+   [120, "g", "granulated sugar", "", "cukier", ""],
+   [120, "g", "walnuts", "finely chopped", "orzechy włoskie", "drobno posiekane"],
+   [2, "tsp", "ground cinnamon", "", "cynamon mielony", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""]
+  ]},
+  {"en": "For the pastry", "pl": "Ciasto", "items": [
+   [400, "g", "filo pastry", "about 12 large sheets, thawed", "ciasto filo", "około 12 dużych płatów, rozmrożone"],
+   [80, "ml", "sunflower oil", "", "olej słonecznikowy", ""],
+   [2, "tbsp", "icing sugar", "", "cukier puder", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Cook the pumpkin", "Heat 2 tablespoons of sunflower oil in a wide pan. Add the pumpkin, sugar and salt and cook over a medium heat for 15–20 minutes, stirring, until the pumpkin is soft and all the juice has boiled away."],
+   "pl": ["Usmaż dynię", "Na szerokiej patelni rozgrzej 2 łyżki oleju. Dodaj dynię, cukier i sól, smaż na średnim ogniu 15–20 minut. Mieszaj, aż dynia zmięknie, a cały sok odparuje."]},
+  {"timer": 30,
+   "en": ["Add walnuts and cool", "Stir in the walnuts and cinnamon and spread the filling out on a tray to cool for about 30 minutes. It should be no more than lukewarm when it touches the filo, or the sheets will turn soggy."],
+   "pl": ["Dodaj orzechy i wystudź", "Wsyp orzechy i cynamon, wymieszaj i rozłóż farsz na tacy i studź około 30 minut. Zanim trafi na ciasto, powinien być najwyżej letni, bo inaczej filo rozmięknie."]},
+  {"timer": null,
+   "en": ["Oil the filo", "Heat the oven to 180°C fan and line a large baking tray with baking paper. Keep the filo under a damp cloth. Lay one sheet with the long side towards you, brush it thinly with some of the 80 ml of oil, lay a second one on top and brush again."],
+   "pl": ["Posmaruj filo olejem", "Rozgrzej piekarnik do 180°C z termoobiegiem, a dużą blachę wyłóż papierem do pieczenia. Ciasto trzymaj pod wilgotną ściereczką. Połóż jeden płat dłuższym bokiem do siebie, posmaruj cienko olejem (z odmierzonych 80 ml), przykryj drugim i też posmaruj."]},
+  {"timer": null,
+   "en": ["Roll thinly", "Scatter one sixth of the pumpkin over the pastry and roll it up from the long side into a slim roll. Lay it seam side down on the tray. Make 6 rolls in all and set them close together, then brush the tops with the remaining oil. Mark each roll into 4 pieces with a sharp knife, without cutting right through."],
+   "pl": ["Zwiń cienkie rulony", "Rozsyp na cieście jedną szóstą dyni i zwiń od dłuższego boku w cienki rulon. Połóż go na blasze złączeniem do dołu. Zrób tak 6 rulonów, ułóż je blisko siebie i posmaruj z wierzchu resztą oleju. Każdy natnij ostrym nożem na 4 kawałki, ale nie do samego spodu."]},
+  {"timer": 33,
+   "en": ["Bake until crisp", "Bake for 30–33 minutes, until the rolls are golden brown and sound hollow and dry when you tap them."],
+   "pl": ["Upiecz na chrupko", "Piecz 30–33 minuty, aż rulony będą złotobrązowe, a stuknięte palcem wydadzą suchy, pusty odgłos."]},
+  {"timer": 15,
+   "en": ["Cool, cut and dust", "Leave the tikvenik on the tray for 15 minutes. Cut right through the marks, which gives 24 pieces, 3 per person, and dust with the icing sugar just before serving."],
+   "pl": ["Pokrój i oprósz", "Zostaw tikwenik na blasze na 15 minut. Przekrój do końca w nacięciach – wyjdą 24 kawałki, po 3 na osobę. Cukrem pudrem oprósz tuż przed podaniem."]}
+ ]
+}

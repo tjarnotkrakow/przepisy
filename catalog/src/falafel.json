@@ -1,0 +1,84 @@
+{
+ "slug": "falafel",
+ "category": "Starter",
+ "country": "Israel",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 20, "rest": 750},
+ "serves": 6,
+ "kcal_est": 590,
+ "en": {
+  "title": "Falafel with Tahini",
+  "subtitle": "Fried chickpea and herb balls in pita with tahini sauce and quick-pickled onion",
+  "cuisine": "Israeli",
+  "tags": ["vegan", "street food", "beans", "fried"],
+  "intro": "Falafel is eaten all over the Middle East, and in Israel it is sold on almost every street corner, stuffed into pita with salad and pickles. Plenty of fresh herbs make the inside green, while the outside fries to a crisp brown crust. The chickpeas are only soaked, never boiled, and that is what keeps the balls light and in one piece.",
+  "chef_tip": "Do not use tinned or cooked chickpeas: they are too wet and the falafel falls apart in the oil. If the raw mixture will not hold together, stir in 1–2 tbsp of flour.",
+  "make_ahead": "The mixture keeps for a day in the fridge; add the baking soda just before frying. The tahini sauce lasts 3 days and the pickled onion a week.",
+  "pairing": "Cold lager, or lemonade with mint.",
+  "inspired_by": "Tel Aviv street stalls"
+ },
+ "pl": {
+  "title": "Falafel z sosem tahini",
+  "subtitle": "Smażone kulki z ciecierzycy i ziół, podane w picie z sosem tahini i marynowaną cebulą",
+  "cuisine": "izraelska",
+  "tags": ["wegańskie", "street food", "strączki", "smażone"],
+  "intro": "Falafel je się na całym Bliskim Wschodzie, a w Izraelu sprzedają go niemal na każdym rogu, w picie z sałatą i piklami. Od dużej ilości świeżych ziół środek jest zielony, a z wierzchu kulki są brązowe i chrupiące. Ciecierzycę tylko się moczy, nigdy nie gotuje – dzięki temu falafel jest lekki i nie rozpada się w oleju.",
+  "chef_tip": "Nie używaj ciecierzycy z puszki ani ugotowanej: jest zbyt mokra i kulki rozpadną się podczas smażenia. Jeśli masa z surowej ciecierzycy nie chce się kleić, dodaj 1–2 łyżki mąki.",
+  "make_ahead": "Masa wytrzyma w lodówce jeden dzień, ale sodę dodaj dopiero przed smażeniem. Sos tahini możesz przechowywać 3 dni, a marynowaną cebulę tydzień.",
+  "pairing": "Zimny lager albo lemoniada z miętą.",
+  "inspired_by": "uliczne budki w Tel Awiwie"
+ },
+ "ingredients": [
+  {"en": "For the falafel", "pl": "Falafel", "items": [
+   [250, "g", "dried chickpeas", "", "sucha ciecierzyca", ""],
+   [1, "", "medium onion", "roughly chopped", "średnia cebula", "grubo posiekana"],
+   [4, "", "garlic cloves", "peeled", "ząbki czosnku", "obrane"],
+   [30, "g", "flat-leaf parsley", "leaves and thin stalks", "natka pietruszki", "liście i cienkie łodyżki"],
+   [30, "g", "coriander", "leaves and thin stalks", "świeża kolendra", "liście i cienkie łodyżki"],
+   [1, "tsp", "ground cumin", "", "mielony kumin (kmin rzymski)", ""],
+   [0.5, "tsp", "ground coriander", "", "mielona kolendra", ""],
+   [0.5, "tsp", "black peppercorns", "crushed", "ziarna czarnego pieprzu", "roztarte"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "baking soda", "", "soda oczyszczona", ""],
+   [1000, "ml", "sunflower oil", "for deep frying", "olej słonecznikowy", "do głębokiego smażenia"]
+  ]},
+  {"en": "For the tahini sauce", "pl": "Sos tahini", "items": [
+   [100, "g", "tahini paste", "well stirred", "tahini", "dobrze wymieszane"],
+   [1, "", "lemon", "juice only, about 3 tbsp", "cytryna", "sam sok, około 3 łyżek"],
+   [2, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [80, "ml", "cold water", "", "zimna woda", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "", "red onion", "thinly sliced", "czerwona cebula", "pokrojona w cienkie piórka"],
+   [4, "tbsp", "red wine vinegar", "", "ocet z czerwonego wina", ""],
+   [6, "", "pita breads", "", "chlebki pita", ""],
+   [null, "", "mixed salad leaves", "to serve", "mieszanka sałat", "do podania"],
+   [null, "", "tomatoes", "sliced, to serve", "pomidory", "pokrojone w plastry, do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the chickpeas", "Rinse the chickpeas, put them in a large bowl and cover with cold water to at least 5 cm above the chickpeas. Leave for 12 hours, or overnight. They will double in size and should break easily when you press them with a fingernail."],
+   "pl": ["Namocz ciecierzycę", "Opłucz ciecierzycę, wsyp do dużej miski i zalej zimną wodą tak, żeby sięgała co najmniej 5 cm ponad ziarna. Odstaw na 12 godzin, najlepiej na noc. Ziarna podwoją objętość i powinny łatwo pękać pod naciskiem paznokcia."]},
+  {"timer": 20,
+   "en": ["Pickle the onion", "Put the red onion in a small bowl with a pinch of salt. Bring the vinegar to the boil, pour it over and press the onion down. Leave for at least 20 minutes, stirring once or twice, until pink and soft."],
+   "pl": ["Zamarynuj cebulę", "Włóż czerwoną cebulę do małej miski i posyp szczyptą soli. Zagotuj ocet, zalej nim cebulę i dociśnij ją łyżką. Odstaw na co najmniej 20 minut, raz czy dwa przemieszaj. Ma zmięknąć i się zaróżowić."]},
+  {"timer": 30,
+   "en": ["Blend the mixture", "Drain the chickpeas and dry them well in a tea towel. Pulse in a food processor with the onion, whole garlic cloves, parsley, coriander, cumin, ground coriander, crushed pepper and 1 tsp of salt, until the mixture looks like coarse couscous and holds together when squeezed. Chill for 30 minutes."],
+   "pl": ["Zmiksuj masę", "Odcedź ciecierzycę i dobrze osusz w ściereczce. Zmiel ją krótkimi impulsami w malakserze z cebulą, czosnkiem, natką, świeżą kolendrą, kuminem, mieloną kolendrą, pieprzem i 1 łyżeczką soli. Masa ma przypominać gruby kuskus i kleić się po ściśnięciu w dłoni. Wstaw ją na 30 minut do lodówki."]},
+  {"timer": null,
+   "en": ["Make the tahini sauce", "Whisk the tahini with the lemon juice and grated garlic; it will thicken at first. Add the cold water a spoonful at a time, whisking, until the sauce is smooth and pourable. Season with salt."],
+   "pl": ["Zrób sos tahini", "Wymieszaj trzepaczką tahini z sokiem z cytryny i startym czosnkiem. Pasta na początku zgęstnieje. Dodawaj po łyżce zimną wodę i mieszaj, aż sos będzie gładki i lejący. Dopraw solą."]},
+  {"timer": null,
+   "en": ["Shape the falafel", "Stir the baking soda into the chilled mixture. With wet hands shape it into 24 small balls of 25–30 g each, pressing them firmly together and flattening them slightly."],
+   "pl": ["Uformuj kulki", "Wmieszaj sodę do schłodzonej masy. Mokrymi dłońmi uformuj z niej 24 małe kulki, po 25–30 g. Każdą mocno ściśnij i lekko spłaszcz."]},
+  {"timer": null,
+   "en": ["Fry in batches", "Heat the sunflower oil to 175°C in a deep, narrow pan; a crumb of the mixture should sizzle at once and float. Fry 5–6 falafel at a time for 3–4 minutes, turning them, until deep brown. Drain on kitchen paper and let the oil heat up again before the next batch."],
+   "pl": ["Smaż partiami", "W głębokim, wąskim garnku rozgrzej olej słonecznikowy do 175°C – okruch masy powinien od razu zaskwierczeć i wypłynąć. Smaż po 5–6 sztuk przez 3–4 minuty, obracając, aż mocno się zrumienią. Osącz na ręczniku papierowym. Przed każdą kolejną partią poczekaj, aż olej znów się rozgrzeje."]},
+  {"timer": null,
+   "en": ["Warm the pita and serve", "Warm the pita breads in a dry frying pan for 30 seconds on each side and cut them open. Fill with salad leaves, tomatoes, 4 falafel each and some pickled onion, and pour over the tahini sauce."],
+   "pl": ["Podgrzej pity i podaj", "Podgrzej pity na suchej patelni, po 30 sekund z każdej strony, i rozetnij z jednego boku. Do każdej włóż sałatę, pomidory, 4 falafele i trochę marynowanej cebuli. Polej sosem tahini."]}
+ ]
+}

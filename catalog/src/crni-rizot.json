@@ -1,0 +1,65 @@
+{
+ "slug": "crni-rizot",
+ "category": "Main",
+ "country": "Croatia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 65, "rest": 0},
+ "serves": 4,
+ "kcal_est": 620,
+ "en": {
+  "title": "Crni rižot",
+  "subtitle": "Black Dalmatian risotto with cuttlefish, its ink, white wine and parsley",
+  "cuisine": "Croatian",
+  "tags": ["rice", "seafood", "for guests", "one pot"],
+  "intro": "Every harbour restaurant in Dalmatia has black risotto on the menu, and everyone who orders it leaves with black teeth. The cuttlefish is stewed until tender before the rice goes into the pot, so its juices season every grain. Ink gives more than colour: it tastes of the sea, faintly sweet and faintly of iron.",
+  "chef_tip": "Fishmongers sell ink in 4 g sachets, and many online shops stock them too. If your cuttlefish still has its ink sac, cut it out carefully and dissolve the ink in a spoonful of wine. Wear an apron, because the stains are hard to wash out.",
+  "make_ahead": "The cuttlefish base, without the rice, keeps for 2 days in the fridge or 2 months in the freezer. Reheat it, add the rice and carry on from there.",
+  "pairing": "A dry Dalmatian white such as Pošip or Grk.",
+  "inspired_by": "harbour konobas on the Dalmatian islands"
+ },
+ "pl": {
+  "title": "Crni rižot",
+  "subtitle": "Czarne dalmatyńskie risotto z mątwą, jej atramentem, białym winem i natką",
+  "cuisine": "chorwacka",
+  "tags": ["ryż", "owoce morza", "dla gości", "z jednego garnka"],
+  "intro": "Po tym risotto wszyscy przy stole mają czarne zęby i nikt się tym nie przejmuje. W Dalmacji podaje je niemal każda konoba, czyli miejscowa tawerna. Mątwę dusi się do miękkości, zanim do garnka trafi ryż, więc ziarna przechodzą jej smakiem. Atrament nie jest tylko barwnikiem: smakuje morzem, trochę słodko, trochę metalicznie.",
+  "chef_tip": "Atrament kupisz w saszetkach po 4 g w sklepach rybnych i w internecie. Jeśli mątwa ma jeszcze woreczek z atramentem, wytnij go ostrożnie i rozpuść zawartość w łyżce wina. I załóż fartuch, bo plamy trudno sprać.",
+  "make_ahead": "Uduszoną mątwę, jeszcze bez ryżu, możesz trzymać 2 dni w lodówce albo 2 miesiące w zamrażarce. Potem ją podgrzej, wsyp ryż i gotuj dalej według przepisu.",
+  "pairing": "Białe wytrawne wino z Dalmacji: pošip albo grk.",
+  "inspired_by": "portowe konoby na dalmatyńskich wyspach"
+ },
+ "ingredients": [
+  {"en": "For the risotto", "pl": "Risotto", "items": [
+   [600, "g", "cuttlefish", "cleaned weight; squid works too", "mątwa", "waga po oczyszczeniu; mogą być kalmary"],
+   [5, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "onion", "about 150 g, finely chopped", "cebula", "ok. 150 g, drobno posiekana"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [200, "ml", "dry white wine", "", "białe wino wytrawne", ""],
+   [1200, "ml", "fish stock", "hot", "bulion rybny", "gorący"],
+   [12, "g", "squid ink", "3 sachets of 4 g, or the ink from the cuttlefish", "atrament z kałamarnicy", "3 saszetki po 4 g albo atrament z mątwy"],
+   [320, "g", "risotto rice", "such as arborio or carnaroli", "ryż do risotto", "np. arborio lub carnaroli"],
+   [20, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Cut and soften", "Cut the cuttlefish bodies and tentacles into 1 cm pieces and pat them dry. Heat 4 tablespoons of the olive oil in a wide, heavy pot over medium heat and soften the onion for about 10 minutes, adding the garlic for the last minute."],
+   "pl": ["Pokrój mątwę, zeszklij cebulę", "Mątwę razem z mackami pokrój w kawałki po 1 cm i osusz. W szerokim garnku z grubym dnem rozgrzej 4 łyżki oliwy i na średnim ogniu szklij cebulę około 10 minut. Czosnek dodaj na ostatnią minutę."]},
+  {"timer": 8,
+   "en": ["Fry the cuttlefish", "Turn up the heat and add the cuttlefish. It will release a lot of liquid; fry for about 8 minutes, stirring, until that has boiled away and the pieces start to catch. Stir in the tomato purée."],
+   "pl": ["Podsmaż mątwę", "Zwiększ ogień i wrzuć mątwę. Puści sporo soku. Smaż, mieszając, około 8 minut, aż płyn odparuje, a kawałki zaczną lekko przywierać. Wmieszaj koncentrat."]},
+  {"timer": 25,
+   "en": ["Stew until tender", "Pour in the wine and let it bubble for 2 minutes. Add 200 ml of the hot stock, cover and simmer over low heat for 25 minutes, until a knife goes into the cuttlefish easily. Squid may need only 15 minutes. Stir in the ink and the pepper."],
+   "pl": ["Uduś do miękkości", "Wlej wino i gotuj 2 minuty na dużym ogniu. Dolej 200 ml gorącego bulionu, przykryj i duś na małym ogniu 25 minut, aż nóż będzie łatwo wchodził w mątwę. Kalmarom może wystarczyć 15 minut. Dodaj atrament i pieprz, wymieszaj."]},
+  {"timer": 18,
+   "en": ["Cook the rice", "Tip in the rice and stir for a minute, until every grain is black. Add the remaining stock one ladle at a time, waiting until each is almost absorbed, and stir often. After about 18 minutes the rice should be tender with a slight bite. You may not need all the stock."],
+   "pl": ["Ugotuj ryż", "Wsyp ryż i mieszaj minutę, aż wszystkie ziarna sczernieją. Dolewaj resztę bulionu po chochli, zawsze dopiero wtedy, gdy poprzednia prawie się wchłonie, i często mieszaj. Po około 18 minutach ryż powinien być miękki, ale jeszcze lekko sprężysty. Bulionu może trochę zostać."]},
+  {"timer": 2,
+   "en": ["Finish and serve", "Take the pot off the heat, stir in the last tablespoon of olive oil and most of the parsley and leave covered for 2 minutes. Taste before salting, since both the ink and the stock are salty. The risotto should spread slowly on the plate. Scatter with the rest of the parsley."],
+   "pl": ["Dokończ i podaj", "Zdejmij garnek z ognia, wmieszaj ostatnią łyżkę oliwy i większość natki, przykryj na 2 minuty. Spróbuj, zanim posolisz, bo atrament i bulion są już słone. Risotto powinno powoli rozlewać się po talerzu. Posyp resztą natki."]}
+ ]
+}

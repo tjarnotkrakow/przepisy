@@ -1,0 +1,77 @@
+{
+ "slug": "goi-ga-bap-cai",
+ "category": "Starter",
+ "country": "Vietnam",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 15, "rest": 15},
+ "serves": 4,
+ "kcal_est": 330,
+ "en": {
+  "title": "Gỏi Gà Bắp Cải",
+  "subtitle": "Crunchy cabbage salad with poached chicken, herbs, peanuts and a lime and fish sauce dressing",
+  "cuisine": "Vietnamese",
+  "tags": ["salad", "chicken", "light", "high protein"],
+  "intro": "Plain white cabbage, but a long way from coleslaw with mayonnaise. It is finely shredded, mixed with hand-torn chicken and dressed with lime, fish sauce, sugar and chilli, with a peppery herb called rau răm. In Vietnam it opens a family party or arrives with chicken rice porridge, and it is scooped up with prawn crackers.",
+  "chef_tip": "Shred the cabbage as finely as you can; if you rinse it, dry it thoroughly, or the dressing turns watery. Tear the chicken along the grain by hand: rough threads hold more dressing than neat slices.",
+  "make_ahead": "Poach the chicken and mix the dressing up to 1 day ahead. Shredded cabbage stays crisp for a day in a bag in the fridge. Toss it all together no more than 10 minutes before serving.",
+  "pairing": "A dry riesling, or lime soda.",
+  "inspired_by": "Vietnamese family gatherings"
+ },
+ "pl": {
+  "title": "Gỏi gà bắp cải",
+  "subtitle": "Chrupiąca surówka z białej kapusty z gotowanym kurczakiem, ziołami, orzeszkami i limonką",
+  "cuisine": "wietnamska",
+  "tags": ["sałatka", "kurczak", "lekkie", "dużo białka"],
+  "intro": "Zwykła biała kapusta, a smak zupełnie inny niż w naszych surówkach. Cieniutko poszatkowaną miesza się z rwanym kurczakiem, sosem z limonki, sosu rybnego, cukru i chili oraz pieprzną wietnamską kolendrą. W Wietnamie tę sałatkę podaje się na początek rodzinnych przyjęć albo do kleiku ryżowego z kurczakiem. Nabiera się ją chipsami krewetkowymi.",
+  "chef_tip": "Kapustę szatkuj najcieniej, jak się da, a jeśli ją płuczesz, dobrze osusz, bo sos się rozwodni. Kurczaka porwij palcami wzdłuż włókien. Do postrzępionych kawałków sos przylega lepiej niż do równych plasterków.",
+  "make_ahead": "Mięso i sos przygotujesz 1 dzień wcześniej. Poszatkowana kapusta przeleży dobę w woreczku w lodówce i nadal będzie chrupać. Wymieszaj wszystko najwyżej 10 minut przed podaniem.",
+  "pairing": "Wytrawny riesling albo woda gazowana z limonką.",
+  "inspired_by": "wietnamskie przyjęcia rodzinne"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [350, "g", "chicken breast", "", "filet z piersi kurczaka", ""],
+   [1000, "ml", "water", "", "woda", ""],
+   [10, "g", "fresh ginger", "sliced", "świeży imbir", "w plasterkach"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the dressing", "pl": "Sos", "items": [
+   [3, "tbsp", "lime juice", "from about 2 limes", "sok z limonki", "z ok. 2 limonek"],
+   [3, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [2, "tbsp", "granulated sugar", "", "cukier", ""],
+   [2, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [2, "", "bird's eye chillies", "finely chopped", "papryczki chili bird's eye", "drobno posiekane"]
+  ]},
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [1, "", "red onion", "about 80 g, thinly sliced", "czerwona cebula", "ok. 80 g, w cienkich piórkach"],
+   [1, "tbsp", "rice vinegar", "", "ocet ryżowy", ""],
+   [400, "g", "white cabbage", "very finely shredded", "biała kapusta", "bardzo cienko poszatkowana"],
+   [1, "", "carrot", "about 100 g, cut into fine matchsticks", "marchewka", "ok. 100 g, pokrojona w cienkie słupki"],
+   [25, "g", "Vietnamese coriander", "or mint, roughly chopped", "kolendra wietnamska (rau răm)", "albo mięta, grubo posiekana"],
+   [50, "g", "peanuts", "unsalted, roasted, roughly crushed", "orzeszki ziemne niesolone", "uprażone, grubo potłuczone"],
+   [20, "g", "fried shallots", "", "prażona szalotka", ""],
+   [40, "g", "prawn crackers", "to serve", "chipsy krewetkowe (krupuk)", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Poach the chicken", "Bring the water to the boil with the ginger and salt. Lower in the chicken breast, turn the heat down and cook for 10 minutes with the water barely moving. Take off the heat, cover and leave for 15 minutes, until the thickest part reaches 74°C."],
+   "pl": ["Ugotuj kurczaka", "Zagotuj wodę z imbirem i solą. Włóż filet, zmniejsz ogień i gotuj 10 minut, tak żeby woda ledwo się ruszała. Zdejmij garnek z ognia, przykryj i odstaw na 15 minut, aż mięso w najgrubszym miejscu osiągnie 74°C."]},
+  {"timer": 10,
+   "en": ["Soften the onion", "While the chicken stands, mix the red onion with the rice vinegar and leave for 10 minutes. It turns pink and loses its raw bite. Drain."],
+   "pl": ["Zamarynuj cebulę", "Gdy kurczak dochodzi, wymieszaj cebulę z octem ryżowym i odstaw na 10 minut. Zróżowieje i nie będzie już tak ostra. Odcedź."]},
+  {"timer": null,
+   "en": ["Mix the dressing", "Stir the sugar into the lime juice and fish sauce until it dissolves completely. Add the garlic and chillies. Added last, they float on the surface and spread evenly through the salad."],
+   "pl": ["Wymieszaj sos", "Rozpuść cukier w soku z limonki i sosie rybnym; mieszaj, aż nie będzie czuć kryształków. Dopiero wtedy dodaj czosnek i chili. Wypłyną na wierzch i równo się rozłożą."]},
+  {"timer": null,
+   "en": ["Shred the chicken", "Lift the chicken out of the broth and let it cool until you can handle it. Tear it along the grain into thin strips. Keep the broth for soup or for cooking rice."],
+   "pl": ["Porwij mięso", "Wyjmij kurczaka z wywaru. Gdy przestanie parzyć w palce, porwij go wzdłuż włókien na cienkie paski. Wywaru nie wylewaj, przyda się do zupy albo do gotowania ryżu."]},
+  {"timer": 5,
+   "en": ["Toss the salad", "Put the cabbage, carrot, onion and chicken in a large bowl. Pour over the dressing and toss with your hands, squeezing lightly. Leave for 5 minutes, so the cabbage softens a little, then mix in the Vietnamese coriander and half the peanuts."],
+   "pl": ["Wymieszaj sałatkę", "Włóż do dużej miski kapustę, marchewkę, cebulę i kurczaka. Polej sosem i wymieszaj dłońmi, lekko ugniatając. Odstaw na 5 minut, żeby kapusta trochę zmiękła, a potem dodaj kolendrę wietnamską i połowę orzeszków."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Heap the salad on a plate, leaving any excess liquid in the bowl. Scatter with the rest of the peanuts and the fried shallots, and serve at once with prawn crackers for scooping."],
+   "pl": ["Posyp i podaj", "Przełóż sałatkę na półmisek, a nadmiar płynu zostaw w misce. Posyp resztą orzeszków i prażoną szalotką. Podaj od razu, z chipsami krewetkowymi do nabierania."]}
+ ]
+}

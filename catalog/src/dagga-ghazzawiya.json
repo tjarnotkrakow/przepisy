@@ -1,0 +1,64 @@
+{
+ "slug": "dagga-ghazzawiya",
+ "category": "Starter",
+ "country": "Palestine",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 0, "rest": 10},
+ "serves": 4,
+ "kcal_est": 365,
+ "en": {
+  "title": "Dagga ghazzawiya",
+  "subtitle": "Hot tomato salad from Gaza, pounded with green chilli, garlic and dill",
+  "cuisine": "Palestinian",
+  "tags": ["salad", "spicy", "vegan", "quick"],
+  "intro": "Dagga comes from the Arabic verb for pounding, and the thud of the pestle is an everyday sound in Gaza. Green chillies, garlic and dill seed are crushed first in a rough clay bowl, then the tomatoes are worked in until they give up their juice. Dill and heat together are typical of Gaza and set its food apart from the milder cooking further north.",
+  "chef_tip": "No mortar? Chop the chillies and garlic with the salt on a board and rub them to a paste with the flat of the knife, then crush the tomatoes in a bowl with a fork. Do not use a blender, which makes a pink foam.",
+  "make_ahead": "Pound the chilli, garlic and dill seed up to a day ahead and keep the paste in the fridge under a little oil. Add the tomatoes no more than an hour before the meal.",
+  "pairing": "Cold water with lemon and mint, or sweet tea with sage.",
+  "inspired_by": "home cooking in Gaza"
+ },
+ "pl": {
+  "title": "Dagga ghazzawiya",
+  "subtitle": "Ostra sałatka pomidorowa z Gazy, ucierana w moździerzu z papryczką, czosnkiem i koprem",
+  "cuisine": "palestyńska",
+  "tags": ["sałatka", "ostre", "wegańskie", "szybkie"],
+  "intro": "„Dagga” pochodzi od arabskiego słowa oznaczającego tłuczenie, a stukot tłuczka to w Gazie codzienny odgłos z kuchni. Zielone papryczki, czosnek i nasiona kopru rozciera się w glinianej misce, dopiero potem trafiają tam pomidory. Koper z ostrą papryczką to znak rozpoznawczy tamtejszej kuchni. U nas też się sprawdza: pomidory z koperkiem zna każdy, tylko że te porządnie pieką.",
+  "chef_tip": "Nie masz moździerza? Posiekaj papryczki i czosnek z solą na desce, rozetrzyj płazem noża na pastę, a pomidory rozgnieć widelcem w misce. Blender odpada, bo zrobi z nich różową pianę.",
+  "make_ahead": "Pastę z papryczek, czosnku i nasion kopru utrzyj nawet dzień wcześniej i trzymaj w lodówce pod odrobiną oliwy. Pomidory dodaj najwyżej godzinę przed jedzeniem.",
+  "pairing": "Zimna woda z cytryną i miętą albo słodka herbata z szałwią.",
+  "inspired_by": "kuchnia domowa Gazy"
+ },
+ "ingredients": [
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [600, "g", "tomatoes", "very ripe", "pomidory", "bardzo dojrzałe"],
+   [3, "", "green chillies", "", "zielone papryczki chili", ""],
+   [3, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [1, "tsp", "dill seeds", "", "nasiona kopru", ""],
+   [1, "tsp", "coarse sea salt", "", "gruba sól morska", ""],
+   [25, "g", "fresh dill", "chopped", "koperek", "posiekany"],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [4, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "", "flatbreads", "about 70 g each, warmed", "podpłomyki (płaskie chlebki)", "po ok. 70 g, podgrzane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Cut the vegetables", "Core the tomatoes and cut them into small cubes, saving the juice. Slice the chillies; take out the seeds of one or two of them if you want less heat. Peel the garlic."],
+   "pl": ["Pokrój warzywa", "Wytnij z pomidorów twarde środki, a resztę pokrój w drobną kostkę. Sok zachowaj. Papryczki potnij w plasterki; jeśli wolisz łagodniej, z jednej lub dwóch usuń pestki. Obierz czosnek."]},
+  {"timer": null,
+   "en": ["Pound the spice paste", "Put the dill seeds and salt into a large mortar and crush them until they smell strong. Add the garlic and chillies and pound to a rough, wet paste. The coarse salt helps to grind it."],
+   "pl": ["Utrzyj ostrą pastę", "Wsyp nasiona kopru i sól do dużego moździerza i rozcieraj, aż mocno zapachną. Dorzuć czosnek i papryczki i utłucz wszystko na grubą, wilgotną pastę. Gruba sól działa tu jak papier ścierny."]},
+  {"timer": null,
+   "en": ["Crush the tomatoes", "Add the tomatoes a handful at a time and press them against the sides of the mortar. Stop when about half has broken down into sauce and the rest is still in soft pieces."],
+   "pl": ["Rozgnieć pomidory", "Dodawaj pomidory po garści i dociskaj je tłuczkiem do ścianek. Przestań, gdy mniej więcej połowa zmieni się w sos, a reszta zostanie w miękkich kawałkach."]},
+  {"timer": 10,
+   "en": ["Season and rest", "Stir in the chopped dill, lemon juice and 3 tbsp of the olive oil. Leave for 10 minutes at room temperature, then taste: the salad should be hot, sour and quite salty, because it is eaten with plain bread."],
+   "pl": ["Dopraw i odstaw", "Wmieszaj koperek, sok z cytryny i 3 łyżki oliwy. Odstaw na 10 minut w temperaturze pokojowej i spróbuj. Sałatka powinna być ostra, kwaśna i dość słona, bo je się ją ze zwykłym chlebem."]},
+  {"timer": null,
+   "en": ["Serve in the mortar", "Pour over the last tablespoon of olive oil and put the mortar on the table. Tear the warm flatbreads and use the pieces to scoop up the salad with its juice."],
+   "pl": ["Podaj w moździerzu", "Polej pozostałą łyżką oliwy i postaw moździerz na stole. Rwij ciepłe chlebki i nabieraj nimi sałatkę razem z sokiem."]}
+ ]
+}

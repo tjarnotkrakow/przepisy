@@ -1,0 +1,69 @@
+{
+ "slug": "clafoutis",
+ "category": "Dessert",
+ "country": "France",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 45, "rest": 35},
+ "serves": 6,
+ "kcal_est": 320,
+ "en": {
+  "title": "Clafoutis aux Cerises",
+  "subtitle": "Cherries baked in a soft vanilla batter",
+  "cuisine": "French",
+  "tags": ["fruit", "summer", "oven"],
+  "intro": "Clafoutis comes from Limousin in central France, where it appears as soon as the cherries ripen. A thin batter, much like the one for pancakes, is poured over the fruit and baked until the edges puff up and the middle sets like custard. It is best lukewarm, straight from the dish, with nothing but icing sugar.",
+  "chef_tip": "Out of season, use frozen pitted cherries: thaw and drain them well first, or the batter turns watery. Sour cherries work too, with 2 extra tbsp of sugar.",
+  "make_ahead": "The batter keeps for 24 hours in the fridge; whisk it again before using. Once baked, clafoutis is best on the same day.",
+  "pairing": "A lightly chilled Crémant de Loire, or an off-dry Riesling.",
+  "inspired_by": "Home baking in Limousin"
+ },
+ "pl": {
+  "title": "Clafoutis z czereśniami",
+  "subtitle": "Czereśnie zapieczone w delikatnym waniliowym cieście",
+  "cuisine": "francuska",
+  "tags": ["owoce", "lato", "z piekarnika"],
+  "intro": "W Limousin, w środkowej Francji, clafoutis piecze się, gdy tylko dojrzeją czereśnie. Owoce zalewa się rzadkim ciastem, podobnym do naleśnikowego, i piecze, aż brzegi urosną, a środek zetnie się jak budyń. Najlepsze jest letnie, nakładane łyżką prosto z formy i oprószone cukrem pudrem.",
+  "chef_tip": "Poza sezonem weź mrożone czereśnie bez pestek, tylko dobrze je rozmroź i odsącz, bo inaczej ciasto będzie wodniste. Możesz też użyć wiśni, wtedy dodaj 2 łyżki cukru więcej.",
+  "make_ahead": "Surowe ciasto może stać w lodówce do 24 godzin, przed użyciem wymieszaj je trzepaczką. Upieczone clafoutis zjedz tego samego dnia.",
+  "pairing": "Lekko schłodzony crémant de Loire albo półwytrawny riesling.",
+  "inspired_by": "domowe wypieki z Limousin"
+ },
+ "ingredients": [
+  {"en": "For the cherries", "pl": "Owoce", "items": [
+   [700, "g", "fresh cherries", "pitted", "czereśnie", "wydrylowane"],
+   [1, "tbsp", "kirschwasser", "or cherry vodka; optional", "kirsch", "lub wiśniówka; można pominąć"],
+   [1, "tbsp", "cornflour", "", "skrobia kukurydziana", ""]
+  ]},
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [100, "g", "plain flour", "sifted", "mąka pszenna typ 450", "przesiana"],
+   [2, "tbsp", "ground almonds", "", "mielone migdały", ""],
+   [100, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [3, "", "large eggs", "at room temperature", "duże jajka", "w temperaturze pokojowej"],
+   [300, "ml", "whole milk", "at room temperature", "mleko 3,2%", "w temperaturze pokojowej"],
+   [1, "tsp", "pure vanilla extract", "", "naturalny ekstrakt waniliowy", ""],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To finish", "pl": "Do podania", "items": [
+   [1, "tbsp", "icing sugar", "for dusting", "cukier puder", "do oprószenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Make the batter", "Melt 20 g of the butter and let it cool a little. Whisk the flour, ground almonds, salt and all but 1 tbsp of the caster sugar in a bowl. Whisk in the eggs one at a time, then the milk in a slow stream, the vanilla and the melted butter. The batter should be as thin as single cream. Leave it to rest for 15 minutes."],
+   "pl": ["Zrób ciasto", "Rozpuść 20 g masła i lekko je przestudź. W misce wymieszaj mąkę, migdały, sól i cukier, odkładając 1 łyżkę cukru do formy. Wbijaj po jednym jajku i mieszaj trzepaczką na gładko, potem cienkim strumieniem wlej mleko, a na koniec ekstrakt waniliowy i rozpuszczone masło. Ciasto ma być rzadkie jak płynna śmietanka. Odstaw je na 15 minut."]},
+  {"timer": null,
+   "en": ["Prepare the oven and dish", "Heat the oven to 170°C fan. Grease an ovenproof dish of about 28 × 22 cm with the remaining butter and sprinkle it with the reserved spoonful of sugar."],
+   "pl": ["Przygotuj piekarnik i formę", "Nagrzej piekarnik do 170°C z termoobiegiem. Naczynie do zapiekania o wymiarach około 28 × 22 cm wysmaruj resztą masła i wysyp odłożoną łyżką cukru."]},
+  {"timer": null,
+   "en": ["Toss the cherries", "Toss the cherries with the kirsch, if using, then with the cornflour, which will thicken their juice in the oven. Spread them over the dish in a single layer."],
+   "pl": ["Przygotuj czereśnie", "Skrop czereśnie kirschem, jeśli go używasz, i obtocz je w skrobi, która w piekarniku zagęści sok. Rozłóż owoce w formie w jednej warstwie."]},
+  {"timer": 45,
+   "en": ["Pour over the batter and bake", "Whisk the batter once more and pour it gently over the cherries. Bake for 40–45 minutes, until the edges are puffed and golden and the centre is just set but still wobbles slightly. A knife pushed in near the edge should come out clean."],
+   "pl": ["Zalej ciastem i upiecz", "Jeszcze raz wymieszaj ciasto i ostrożnie zalej nim owoce. Piecz 40–45 minut, aż brzegi urosną i się zezłocą, a środek się zetnie, ale przy poruszeniu będzie jeszcze lekko drżał. Nóż wbity blisko brzegu powinien wyjść czysty."]},
+  {"timer": 20,
+   "en": ["Cool and serve", "Leave the dish on a wire rack for 20 minutes. The clafoutis will sink, which is as it should be, and the centre will firm up. Dust with icing sugar and serve lukewarm."],
+   "pl": ["Przestudź i podaj", "Zostaw formę na kratce na 20 minut. Clafoutis opadnie i tak ma być, a środek w tym czasie stężeje. Oprósz cukrem pudrem i podawaj letnie."]}
+ ]
+}

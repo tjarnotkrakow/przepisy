@@ -1,0 +1,68 @@
+{
+ "slug": "hembesha",
+ "category": "Starter",
+ "country": "Eritrea",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 28, "rest": 120},
+ "serves": 10,
+ "kcal_est": 290,
+ "en": {
+  "title": "Hembesha",
+  "subtitle": "Round celebration bread with cardamom, coriander seed and raisins, scored like a wheel",
+  "cuisine": "Eritrean",
+  "tags": ["bread", "vegan", "festive", "sharing"],
+  "intro": "You can tell hembesha by its pattern: a wheel of spokes and small notches cut into the dough before it goes on the griddle. The bread is soft, only slightly sweet and smells of cardamom, with raisins here and there. In Eritrea it comes out for holidays and birthdays, and with coffee when guests call.",
+  "chef_tip": "No oven needed: cook it the old way in a heavy 28 cm frying pan with a lid, over the lowest heat, for about 15 minutes on each side. Start with the plain side down so that the pattern stays sharp.",
+  "make_ahead": "It is best on the day it is baked. Wrapped in a cloth it stays soft until the next day; after that, toast the slices or freeze them for up to 2 months.",
+  "pairing": "Strong coffee with ginger, or tea with cardamom.",
+  "inspired_by": "Eritrean holiday baking"
+ },
+ "pl": {
+  "title": "Hembesha",
+  "subtitle": "Okrągły świąteczny chleb z kardamonem, kolendrą i rodzynkami, nacinany we wzór koła",
+  "cuisine": "erytrejska",
+  "tags": ["pieczywo", "wegańskie", "na święta", "do dzielenia się"],
+  "intro": "Hembeshę poznaje się po wzorze: przed pieczeniem nacina się na cieście koło ze szprychami, a między nimi drobne kreski. To miękki, ledwo słodki chleb z rodzynkami, który pachnie kardamonem trochę jak skandynawskie bułeczki. W Erytrei piecze się go na święta i urodziny, a także do kawy, kiedy przychodzą goście.",
+  "chef_tip": "Piekarnik nie jest konieczny. Weź ciężką patelnię 28 cm z pokrywką i piecz chleb na najmniejszym ogniu, po około 15 minut z każdej strony. Zacznij od gładkiego spodu, wtedy wzór zostanie wyraźny.",
+  "make_ahead": "Hembesha najlepsza jest w dniu pieczenia. Owinięta w ściereczkę zostanie miękka do następnego dnia, później kawałki lepiej podpiec w tosterze. Możesz ją też zamrozić na 2 miesiące.",
+  "pairing": "Mocna kawa z imbirem albo herbata z kardamonem.",
+  "inspired_by": "świąteczne wypieki z Erytrei"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "typ 550, plus trochę do podsypania"],
+   [7, "g", "instant dried yeast", "", "drożdże instant", ""],
+   [50, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1.5, "tsp", "ground cardamom", "", "kardamon mielony", ""],
+   [2, "tsp", "coriander seeds", "lightly toasted and coarsely crushed", "kolendra w ziarnach", "lekko uprażona i grubo utłuczona"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [280, "ml", "warm water", "about 35°C", "ciepła woda", "ok. 35°C"],
+   [60, "ml", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [80, "g", "raisins", "", "rodzynki", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [1, "tbsp", "neutral oil", "for the tin and for brushing", "olej o neutralnym smaku", "do formy i do posmarowania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Knead the dough", "Mix the flour, yeast, sugar, cardamom, coriander seeds and salt in a large bowl. Add the warm water and 60 ml of oil and knead for 10 minutes, until the dough is smooth and elastic. It should be soft but not sticky."],
+   "pl": ["Zagnieć ciasto", "W dużej misce wymieszaj mąkę, drożdże, cukier, kardamon, kolendrę i sól. Wlej ciepłą wodę i 60 ml oleju. Wyrabiaj 10 minut, aż ciasto będzie gładkie i sprężyste, miękkie, ale nieklejące."]},
+  {"timer": 90,
+   "en": ["Add the raisins and prove", "Work in the raisins with a few folds. Shape the dough into a ball, cover and leave in a warm place for 90 minutes, until doubled in size."],
+   "pl": ["Dodaj rodzynki i odstaw", "Wgnieć rodzynki, składając ciasto kilka razy. Uformuj kulę, przykryj ją i odstaw w ciepłe miejsce na 90 minut, aż podwoi objętość."]},
+  {"timer": 30,
+   "en": ["Shape a flat round", "Grease a round tin or baking tray with half the finishing oil. Knock the dough back and press it out with your hands into an even disc 28 cm across. Push any raisins on the surface into the dough, because they burn. Cover and rest for 30 minutes."],
+   "pl": ["Uformuj placek", "Okrągłą formę albo blachę posmaruj połową oleju przeznaczonego na wierzch. Odgazuj ciasto i rozpłaszcz je dłońmi w równy krąg o średnicy 28 cm. Rodzynki, które wystają, wciśnij w głąb, bo się przypalą. Przykryj i odstaw na 30 minut."]},
+  {"timer": null,
+   "en": ["Cut the wheel pattern", "Heat the oven to 180°C fan. With a sharp knife or a pastry wheel cut a small circle in the centre of the dough and 10 spokes running out to the edge, about 5 mm deep. Fill the wedges with short parallel notches."],
+   "pl": ["Natnij wzór", "Rozgrzej piekarnik do 180°C z termoobiegiem. Ostrym nożem albo radełkiem natnij na środku małe kółko, a od niego poprowadź do brzegu 10 szprych, na głębokość około 5 mm. Pola między nimi wypełnij krótkimi, równoległymi nacięciami."]},
+  {"timer": 28,
+   "en": ["Bake until golden", "Bake for 25–28 minutes, until golden brown. The bread should sound hollow when you tap the base. If the top colours too fast, cover it with foil for the last 10 minutes."],
+   "pl": ["Upiecz na złoto", "Piecz 25–28 minut, aż chleb się zezłoci, a postukany od spodu wyda głuchy odgłos. Jeśli wierzch zbyt szybko ciemnieje, na ostatnie 10 minut przykryj go folią."]},
+  {"timer": null,
+   "en": ["Brush and wrap", "Brush the hot bread with the rest of the oil and wrap it in a clean cloth, so that the crust stays soft. Let it cool until just warm, then cut or break it along the spokes into 10 wedges."],
+   "pl": ["Posmaruj i zawiń", "Gorący chleb posmaruj resztą oleju i zawiń w czystą ściereczkę, żeby skórka została miękka. Gdy będzie już tylko ciepły, pokrój go albo połam wzdłuż szprych na 10 kawałków."]}
+ ]
+}

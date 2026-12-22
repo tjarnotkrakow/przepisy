@@ -1,0 +1,74 @@
+{
+ "slug": "khorovats",
+ "category": "Main",
+ "country": "Armenia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 50, "rest": 480},
+ "serves": 6,
+ "kcal_est": 660,
+ "en": {
+  "title": "Khorovats",
+  "subtitle": "Charcoal-grilled pork with onion and basil, whole charred vegetables and lavash",
+  "cuisine": "Armenian",
+  "tags": ["pork", "grill", "summer", "sharing"],
+  "intro": "An Armenian barbecue takes all afternoon, and the vegetables go on before the meat. Aubergines, peppers and tomatoes are burned whole over the first flames, peeled and dressed with onion and herbs. Then large pieces of pork, seasoned with little more than onion, salt and pepper, cook over calm embers and are pulled off the skewer with a sheet of lavash.",
+  "chef_tip": "Buy well-marbled neck and cut it big; small cubes dry out before they brown. Bone-in loin chops, called chalaghach, are just as traditional: take 1800 g and grill them for about the same time. Scrape off the onion first, because it burns and turns bitter.",
+  "make_ahead": "The pork can marinate for up to 24 hours. Leftover grilled vegetables are excellent cold the next day.",
+  "pairing": "A dry red Areni, cold lager or tan, the salted yoghurt drink.",
+  "inspired_by": "Armenian weekend barbecues"
+ },
+ "pl": {
+  "title": "Chorowac",
+  "subtitle": "Karkówka z grilla węglowego z cebulą i bazylią, do tego warzywa opalane w całości i lawasz",
+  "cuisine": "ormiańska",
+  "tags": ["wieprzowina", "z grilla", "lato", "do dzielenia się"],
+  "intro": "Ormiański grill zaczyna się od warzyw. Całe bakłażany, papryki i pomidory opala się nad pierwszym ogniem, obiera i miesza z cebulą i ziołami. Mięso czeka na spokojny żar. Kawałki są duże, a w marynacie poza cebulą, solą i pieprzem prawie nic nie ma. Gotowe ściąga się ze szpadki, chwytając je przez płat lawasza.",
+  "chef_tip": "Wybierz karkówkę dobrze przerośniętą tłuszczem i nie krój jej drobno, bo wyschnie, zanim się zrumieni. Równie tradycyjny jest schab z kością, po ormiańsku czalaghadż: weź 1800 g i grilluj mniej więcej tyle samo. Przed grillowaniem zgarnij z mięsa cebulę, spalona jest gorzka.",
+  "make_ahead": "Mięso może leżeć w marynacie do 24 godzin. Warzywa, które zostaną, są świetne na zimno następnego dnia.",
+  "pairing": "Czerwone wytrawne areni, zimne jasne piwo albo tan, słony napój jogurtowy.",
+  "inspired_by": "weekendowe grillowanie po ormiańsku"
+ },
+ "ingredients": [
+  {"en": "For the pork", "pl": "Mięso", "items": [
+   [1200, "g", "pork neck", "boneless, in 5 cm chunks", "karkówka wieprzowa", "bez kości, w kawałkach ok. 5 cm"],
+   [2, "", "onions", "about 300 g in total, sliced into rings", "cebule", "ok. 300 g łącznie, w krążkach"],
+   [2.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "coarsely ground", "czarny pieprz mielony", "grubo mielony"],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [10, "g", "basil", "purple if you can find it, torn", "świeża bazylia", "najlepiej fioletowa, porwana"]
+  ]},
+  {"en": "For the vegetables", "pl": "Warzywa", "items": [
+   [3, "", "aubergines", "about 900 g in total", "bakłażany", "ok. 900 g łącznie"],
+   [4, "", "red peppers", "about 700 g in total", "czerwone papryki", "ok. 700 g łącznie"],
+   [6, "", "tomatoes", "firm, about 700 g in total", "pomidorów", "twardych, ok. 700 g łącznie"],
+   [1, "", "red onion", "about 120 g, thinly sliced", "czerwona cebula", "ok. 120 g, w cienkich piórkach"],
+   [15, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [10, "g", "basil", "torn", "świeża bazylia", "porwana"],
+   [0.75, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [6, "", "lavash", "about 60 g each", "lawaszy", "po ok. 60 g"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 480,
+   "en": ["Marinate the pork", "Rub the sliced onions with 2½ tsp of salt until they release their juice. Mix with the pork, pepper, paprika and 10 g of basil. Press down, cover and chill for 8 hours or overnight."],
+   "pl": ["Zamarynuj mięso", "Krążki cebuli ugnieć z 2½ łyżeczki soli, aż puszczą sok. Dodaj karkówkę, pieprz, paprykę i 10 g bazylii i dobrze wymieszaj. Dociśnij, przykryj i wstaw do lodówki na 8 godzin albo na całą noc."]},
+  {"timer": null,
+   "en": ["Light the fire", "Take the meat out of the fridge and light a generous amount of charcoal or wood. Brush the onion off the pork and thread the chunks on to wide metal skewers, with a small gap between the pieces."],
+   "pl": ["Rozpal ogień", "Wyjmij mięso z lodówki i rozpal sporo węgla drzewnego albo drewna. Zgarnij z karkówki cebulę i nabij kawałki na szerokie metalowe szpadki, zostawiając między nimi małe odstępy."]},
+  {"timer": 25,
+   "en": ["Char the vegetables", "While the flames are still lively, grill the whole aubergines and peppers for about 25 minutes, turning them, until black outside and collapsing. Prick the aubergines first so that they do not burst. Add the tomatoes for the last 10 minutes."],
+   "pl": ["Opal warzywa", "Póki ogień jest jeszcze żywy, połóż na ruszcie całe papryki i bakłażany, nakłute wcześniej, żeby nie pękły. Opalaj około 25 minut, obracając, aż będą czarne z wierzchu i zupełnie miękkie. Pomidory dołóż na ostatnie 10 minut."]},
+  {"timer": 10,
+   "en": ["Peel and dress", "Cover the vegetables with a bowl for 10 minutes, then pull off the skins and remove the pepper seeds. Tear the flesh into large pieces and toss with the red onion, coriander, 10 g of basil and ¾ tsp of salt."],
+   "pl": ["Obierz i dopraw", "Przykryj warzywa miską na 10 minut, potem ściągnij z nich skórkę, a z papryk usuń nasiona. Miąższ porwij na duże kawałki i wymieszaj z czerwoną cebulą, kolendrą, 10 g bazylii i ¾ łyżeczki soli."]},
+  {"timer": 20,
+   "en": ["Grill the pork", "By now there should be glowing embers and no flames. Grill the pork about 10 cm above them for 18–20 minutes, turning every few minutes, until well browned and at least 65°C inside. If dripping fat flares up, move the skewers aside for a moment."],
+   "pl": ["Zgrilluj karkówkę", "Teraz pod rusztem powinien być już sam żar, bez płomieni. Grilluj mięso około 10 cm nad nim przez 18–20 minut, co kilka minut obracając, aż mocno się zrumieni i będzie miało w środku co najmniej 65°C. Gdy od kapiącego tłuszczu buchnie ogień, odsuń na chwilę szpadki."]},
+  {"timer": 5,
+   "en": ["Rest on lavash", "Line a large dish with half the lavash. Use another sheet to grip the meat and pull it off the skewers on to the bread. Cover and rest for 5 minutes, then serve with the vegetables and the remaining lavash."],
+   "pl": ["Podaj na lawaszu", "Wyłóż duży półmisek połową lawaszy. Kolejnym płatem chwyć mięso i ściągnij je ze szpadek prosto na chleb. Przykryj, daj odpocząć 5 minut i podaj z warzywami oraz resztą lawaszy."]}
+ ]
+}

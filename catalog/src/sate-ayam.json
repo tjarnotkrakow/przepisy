@@ -1,0 +1,83 @@
+{
+ "slug": "sate-ayam",
+ "category": "Starter",
+ "country": "Indonesia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 25, "rest": 120},
+ "serves": 4,
+ "kcal_est": 600,
+ "en": {
+  "title": "Sate Ayam",
+  "subtitle": "Grilled chicken skewers in sweet soy marinade with peanut sauce",
+  "cuisine": "Indonesian",
+  "tags": ["skewers", "grill", "chicken", "street food"],
+  "intro": "You can find a sate stall in Indonesia by its smoke: small skewers grilled over coconut-shell charcoal, with the vendor waving a fan to keep the coals hot. The chicken is brushed with kecap manis, which caramelises and burns a little at the edges. Peanut sauce, raw shallot and rice come with it.",
+  "chef_tip": "Cut the chicken small and thread it tightly, so the pieces protect each other from drying out. On a gas hob, use a ridged griddle pan heated until it smokes. If you have no kecap manis, mix 3 tbsp soy sauce with 2 tbsp brown sugar.",
+  "make_ahead": "The chicken can marinate overnight. The peanut sauce keeps for 4 days in the fridge; reheat it with a splash of water.",
+  "pairing": "Iced tea with lime, or a cold lager.",
+  "inspired_by": "street stalls of Java"
+ },
+ "pl": {
+  "title": "Sate ayam",
+  "subtitle": "Grillowane szaszłyki z kurczaka w słodkiej marynacie sojowej, z sosem orzechowym",
+  "cuisine": "indonezyjska",
+  "tags": ["szaszłyki", "z grilla", "kurczak", "street food"],
+  "intro": "W Indonezji stoisko z sate poznaje się po dymie: małe szaszłyki pieką się nad węglem z łupin kokosa, a sprzedawca macha wachlarzem, żeby żar nie przygasł. Mięso smaruje się kecap manis, który się karmelizuje i lekko przypala na brzegach. Do tego sos orzechowy, surowa szalotka i ryż.",
+  "chef_tip": "Pokrój mięso drobno i nadziej ciasno, wtedy nie wyschnie. Na kuchence użyj żeliwnej patelni grillowej rozgrzanej tak, że zaczyna dymić. Jeśli nie masz kecap manis, wymieszaj 3 łyżki sosu sojowego z 2 łyżkami brązowego cukru.",
+  "make_ahead": "Kurczak może leżeć w marynacie całą noc. Sos orzechowy postoi w lodówce 4 dni, podgrzej go z odrobiną wody.",
+  "pairing": "Mrożona herbata z limonką albo zimny lager.",
+  "inspired_by": "uliczne stragany Jawy"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak w marynacie", "items": [
+   [500, "g", "boneless chicken thighs", "skinless, cut into 2 cm pieces", "filety z udek kurczaka", "bez skóry, pokrojone na 2-centymetrowe kawałki"],
+   [4, "tbsp", "kecap manis", "2 tbsp for the marinade, 1 for brushing, 1 for the sauce", "kecap manis", "słodki sos sojowy: 2 łyżki do marynaty, 1 do smarowania, 1 do sosu"],
+   [1, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [0.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [1, "", "lemongrass stalk", "white part only, very finely chopped", "łodyga trawy cytrynowej", "tylko biała część, bardzo drobno posiekana"],
+   [0.5, "tsp", "fine sea salt", "plus a pinch for the sauce", "drobna sól morska", "i szczypta do sosu"],
+   [12, "", "bamboo skewers", "soaked in water for 30 minutes", "patyczków do szaszłyków", "namoczonych przez 30 minut w wodzie"]
+  ]},
+  {"en": "For the peanut sauce", "pl": "Sos orzechowy", "items": [
+   [100, "g", "peanuts", "roasted", "orzeszki ziemne niesolone", "prażone"],
+   [3, "", "shallots", "about 75 g in total, roughly chopped", "szalotki", "łącznie ok. 75 g, grubo posiekane"],
+   [2, "", "garlic cloves", "peeled", "ząbki czosnku", "obrane"],
+   [2, "", "bird's eye chillies", "deseeded for less heat", "papryczki chili bird's eye", "bez pestek, jeśli wolisz łagodniej"],
+   [1, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [150, "ml", "coconut milk", "", "mleczko kokosowe", ""],
+   [100, "ml", "water", "", "woda", ""],
+   [1, "tbsp", "tamarind paste", "or lime juice", "pasta z tamaryndowca", "albo sok z limonki"],
+   [1, "tbsp", "palm sugar", "or brown sugar", "cukier palmowy", "albo brązowy"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "cooked rice", "or lontong (compressed rice cakes)", "ugotowany ryż", "albo lontong, czyli prasowany ryż"],
+   [1, "", "cucumber", "about 200 g, sliced", "ogórek szklarniowy", "ok. 200 g, pokrojony w plasterki"],
+   [1, "", "shallot", "thinly sliced", "szalotka", "pokrojona w cienkie plasterki"],
+   [1, "", "lime", "cut into wedges", "limonka", "pokrojona w ćwiartki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Marinate the chicken", "Mix the chicken with 2 tablespoons of the kecap manis, the ground coriander, turmeric, lemongrass and salt. Cover and chill for at least 2 hours."],
+   "pl": ["Zamarynuj kurczaka", "Wymieszaj kurczaka z 2 łyżkami kecap manis, mieloną kolendrą, kurkumą, trawą cytrynową i solą. Przykryj i wstaw do lodówki na co najmniej 2 godziny."]},
+  {"timer": null,
+   "en": ["Grind the peanuts and paste", "Grind the peanuts to a coarse powder in a blender and tip into a bowl. In the same blender, blend the chopped shallots, garlic and chillies to a paste with a spoonful of the water."],
+   "pl": ["Zmiel orzeszki i zrób pastę", "Zmiel orzeszki w blenderze na grubą mączkę i przesyp do miski. W tym samym blenderze zmiksuj na pastę posiekane szalotki, czosnek i papryczki z łyżką odmierzonej wody."]},
+  {"timer": 4,
+   "en": ["Fry the paste", "Heat the oil in a saucepan over medium heat and fry the paste for 3–4 minutes, stirring, until fragrant and no longer raw."],
+   "pl": ["Usmaż pastę", "Rozgrzej olej w rondlu na średnim ogniu. Smaż pastę 3–4 minuty, mieszając, aż zapachnie i straci smak surowej szalotki."]},
+  {"timer": 8,
+   "en": ["Cook the peanut sauce", "Add the ground peanuts, coconut milk, remaining water, tamarind paste and palm sugar. Simmer over low heat for about 8 minutes, stirring often, until thick enough to coat a spoon. Stir in 1 tablespoon of kecap manis and a pinch of salt and keep warm."],
+   "pl": ["Ugotuj sos orzechowy", "Dodaj zmielone orzeszki, mleczko kokosowe, resztę wody, pastę z tamaryndowca i cukier palmowy. Gotuj na małym ogniu około 8 minut, często mieszając, aż sos zacznie oblepiać łyżkę. Wlej 1 łyżkę kecap manis, dodaj szczyptę soli i trzymaj w cieple."]},
+  {"timer": null,
+   "en": ["Thread the skewers", "Thread the chicken tightly onto the soaked bamboo skewers, 5–6 pieces on each, and flatten them slightly with your hand so they cook evenly."],
+   "pl": ["Nadziej mięso na patyczki", "Nabijaj kawałki ciasno na namoczone patyczki, po 5–6 na każdy. Lekko spłaszcz je dłonią, żeby równo się upiekły."]},
+  {"timer": 8,
+   "en": ["Grill the skewers", "Heat a charcoal grill, griddle pan or oven grill until very hot. Grill the skewers for 3–4 minutes on each side, brushing them with 1 tablespoon of kecap manis for the last minute, until charred at the edges and 74°C inside."],
+   "pl": ["Upiecz szaszłyki", "Mocno rozgrzej grill węglowy, patelnię grillową albo grill w piekarniku. Piecz szaszłyki po 3–4 minuty z każdej strony, w ostatniej minucie smarując je 1 łyżką kecap manis. Mają być przypieczone na brzegach i mieć w środku 74°C."]},
+  {"timer": null,
+   "en": ["Serve", "Lay the skewers on a platter and spoon over some of the peanut sauce. Serve with the rice, cucumber, sliced shallot, lime wedges and the rest of the sauce."],
+   "pl": ["Podaj", "Ułóż szaszłyki na półmisku i polej częścią sosu orzechowego. Podawaj z ryżem, ogórkiem, plasterkami szalotki, ćwiartkami limonki i resztą sosu."]}
+ ]
+}

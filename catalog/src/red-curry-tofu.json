@@ -1,0 +1,89 @@
+{
+ "slug": "red-curry-tofu",
+ "category": "Main",
+ "country": "Thailand",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 30, "rest": 15},
+ "serves": 4,
+ "kcal_est": 510,
+ "en": {
+  "title": "Red Curry with Tofu and Vegetables",
+  "subtitle": "Coconut curry with a home-made vegan paste, green beans, courgette and pepper",
+  "cuisine": "Thai",
+  "tags": ["curry", "tofu", "vegan", "weeknight"],
+  "intro": "Most red curry pastes contain shrimp, so this one is made from scratch with fermented soya bean paste instead. The rest is what a red curry needs: dried chillies, lemongrass, galangal, lime leaves and coconut milk. It is hot and creamy, smells of lime leaves, and has plenty of sauce for the rice.",
+  "chef_tip": "If you buy a ready-made paste, check the label for shrimp and fish sauce. You will need about 3 tbsp for this amount of coconut milk.",
+  "make_ahead": "The paste keeps for a week in the fridge and freezes well. The curry itself keeps for 2 days; the tofu softens in the sauce, so fry a fresh batch if you want it crisp.",
+  "pairing": "A cold lager or iced jasmine tea.",
+  "inspired_by": "Thai home cooking"
+ },
+ "pl": {
+  "title": "Czerwone curry z tofu i warzywami",
+  "subtitle": "Na mleczku kokosowym i domowej paście, z fasolką szparagową, cukinią i papryką",
+  "cuisine": "tajska",
+  "tags": ["curry", "tofu", "wegańskie", "na co dzień"],
+  "intro": "W większości past do czerwonego curry są krewetki, dlatego tę robimy sami, z pastą ze sfermentowanej soi. Poza tym jest tu wszystko, co w klasycznym czerwonym curry: suszone chili, trawa cytrynowa, galangal, liście limonki i mleczko kokosowe. Danie jest ostre i kremowe, pachnie liśćmi limonki, a sosu wystarczy do polania ryżu.",
+  "chef_tip": "Jeśli kupujesz gotową pastę, sprawdź w składzie, czy nie ma w niej krewetek ani sosu rybnego. Na tę ilość mleczka kokosowego potrzebujesz około 3 łyżek pasty.",
+  "make_ahead": "Pasta postoi w lodówce tydzień, można ją też zamrozić. Gotowe curry zjedz w ciągu 2 dni. Tofu zmięknie w sosie, więc jeśli ma być chrupiące, usmaż świeże.",
+  "pairing": "Zimne jasne piwo albo mrożona herbata jaśminowa.",
+  "inspired_by": "tajska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the curry paste", "pl": "Pasta curry", "items": [
+   [6, "", "dried red chillies", "large, mild ones, deseeded", "suszonych czerwonych papryczek chili", "dużych, łagodnych, bez pestek"],
+   [3, "", "shallots", "quartered", "szalotki", "pokrojone w ćwiartki"],
+   [4, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [1, "tbsp", "lemongrass", "pale part only, finely sliced", "trawa cytrynowa", "tylko jasna część, drobno posiekana"],
+   [1, "tbsp", "galangal", "peeled and chopped", "galangal", "obrany i posiekany"],
+   [1, "tsp", "yellow bean sauce", "or white miso", "żółta pasta sojowa (tao jiao)", "albo białe miso"],
+   [1, "tsp", "coriander seeds", "toasted in a dry pan", "kolendra w ziarnach", "uprażona na suchej patelni"],
+   [1, "tsp", "red chilli flakes", "or to taste", "płatki chili", "albo do smaku"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the curry", "pl": "Curry", "items": [
+   [400, "g", "firm tofu", "", "tofu twarde", ""],
+   [2, "tbsp", "vegetable oil", "", "olej roślinny", ""],
+   [400, "ml", "coconut milk", "full-fat", "mleczko kokosowe", "pełnotłuste"],
+   [200, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [3, "", "kaffir lime leaves", "torn", "liście limonki kaffir", "porwane"],
+   [100, "g", "green beans", "trimmed, cut into 4 cm lengths", "fasolka szparagowa", "bez końcówek, pokrojona na odcinki po 4 cm"],
+   [1, "", "red bell pepper", "cut into strips", "czerwona papryka", "pokrojona w paski"],
+   [1, "", "courgette", "sliced into half-moons", "cukinia", "pokrojona w półplasterki"],
+   [1, "tbsp", "vegetarian fish sauce substitute", "or extra light soy sauce", "wegański sos „rybny”", "albo więcej jasnego sosu sojowego"],
+   [1, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [1, "tsp", "palm sugar", "", "cukier palmowy", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [20, "g", "Thai basil leaves", "picked", "bazylia tajska", "same listki"],
+   [1, "", "red chilli", "thinly sliced", "czerwona papryczka chili", "cienko pokrojona"],
+   [null, "", "jasmine rice", "freshly cooked", "ryż jaśminowy", "świeżo ugotowany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Press the tofu", "Wrap the tofu in a clean tea towel, put a heavy pan on top and leave for 15 minutes to press out the water. Meanwhile, soak the dried chillies in warm water. Cut the pressed tofu into 2 cm cubes."],
+   "pl": ["Odciśnij tofu", "Zawiń tofu w czystą ściereczkę, obciąż ciężką patelnią i zostaw na 15 minut, żeby puściło wodę. W tym czasie namocz suszone papryczki w ciepłej wodzie. Odciśnięte tofu pokrój w kostkę o boku 2 cm."]},
+  {"timer": null,
+   "en": ["Make the paste", "Drain the chillies. Pound the coriander seeds and salt in a mortar, then add the chillies, chilli flakes, lemongrass and galangal, and finally the garlic, shallots and yellow bean sauce. Work until you have a fairly smooth paste. A small food processor does the job too; add a spoonful of the stock if it sticks."],
+   "pl": ["Zrób pastę curry", "Odcedź papryczki. Utłucz w moździerzu kolendrę z solą, dodaj papryczki, płatki chili, trawę cytrynową i galangal, a na końcu czosnek, szalotki i pastę sojową. Ucieraj, aż masa będzie w miarę gładka. Możesz też użyć małego blendera; jeśli składniki nie chcą się zmiksować, dolej łyżkę bulionu."]},
+  {"timer": 8,
+   "en": ["Crisp the tofu", "Heat 1 tbsp of the oil in a wok or deep pan over medium-high heat. Add the tofu in one layer and leave it alone for 3 minutes, until the underside is golden. Turn and fry the other sides for about 5 minutes more. Lift it out onto a plate."],
+   "pl": ["Usmaż tofu", "Rozgrzej 1 łyżkę oleju w woku albo głębokiej patelni na dość dużym ogniu. Ułóż tofu w jednej warstwie i nie ruszaj go przez 3 minuty, aż zrumieni się od spodu. Obróć i smaż jeszcze około 5 minut, żeby było złote także z pozostałych stron. Przełóż na talerz."]},
+  {"timer": 4,
+   "en": ["Fry the paste", "Lower the heat to medium and add the remaining 1 tbsp of oil and the curry paste. Fry for 3–4 minutes, stirring all the time, until it smells strongly and the oil turns red. If it starts to catch, add a splash of the stock."],
+   "pl": ["Podsmaż pastę", "Zmniejsz ogień do średniego, wlej pozostałą 1 łyżkę oleju i dodaj pastę curry. Smaż 3–4 minuty, cały czas mieszając, aż mocno zapachnie, a olej zrobi się czerwony. Gdy zacznie przywierać, podlej ją odrobiną bulionu."]},
+  {"timer": 5,
+   "en": ["Add the coconut milk", "Pour in the coconut milk and the rest of the stock and stir until the paste has dissolved. Add the lime leaves, bring to a gentle simmer and cook for 5 minutes."],
+   "pl": ["Wlej mleczko kokosowe", "Wlej mleczko kokosowe i resztę bulionu, mieszaj, aż pasta się rozpuści. Dorzuć liście limonki i gotuj na małym ogniu 5 minut."]},
+  {"timer": 9,
+   "en": ["Cook the vegetables", "Add the green beans and simmer for 5 minutes. Add the pepper and courgette and cook for another 4 minutes, until the beans are tender and the other vegetables still have some bite."],
+   "pl": ["Ugotuj warzywa", "Wrzuć fasolkę i gotuj 5 minut. Dodaj paprykę i cukinię, gotuj jeszcze 4 minuty. Fasolka ma być miękka, a pozostałe warzywa lekko jędrne."]},
+  {"timer": null,
+   "en": ["Season", "Stir in the vegetarian fish sauce, soy sauce and palm sugar. Taste: the sauce should be salty and hot with a little sweetness behind it. Adjust with more soy sauce or sugar."],
+   "pl": ["Dopraw", "Dodaj wegański sos „rybny”, sos sojowy i cukier palmowy. Spróbuj: sos ma być słony i ostry, tylko trochę słodki. W razie potrzeby dolej sosu sojowego albo dosyp cukru."]},
+  {"timer": null,
+   "en": ["Serve", "Add the tofu to the pan at the last moment so it stays crisp. Scatter with the Thai basil and sliced chilli and serve with jasmine rice. The lime leaves are there for aroma only; push them to the side of the plate."],
+   "pl": ["Podaj", "Włóż tofu do sosu w ostatniej chwili, żeby nie zmiękło. Posyp curry bazylią tajską i plasterkami chili, podaj z ryżem jaśminowym. Liście limonki są tylko dla aromatu, odsuń je na brzeg talerza."]}
+ ]
+}

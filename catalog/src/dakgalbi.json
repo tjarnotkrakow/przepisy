@@ -1,0 +1,80 @@
+{
+ "slug": "dakgalbi",
+ "category": "Main",
+ "country": "South Korea",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 25, "rest": 30},
+ "serves": 4,
+ "kcal_est": 620,
+ "en": {
+  "title": "Dakgalbi",
+  "subtitle": "Spicy stir-fried chicken with cabbage, sweet potato and chewy rice cakes",
+  "cuisine": "Korean",
+  "tags": ["chicken", "spicy", "one pot", "sharing"],
+  "intro": "Dakgalbi comes from Chuncheon, a lake town north-east of Seoul, where it became known as a cheap and filling dish for students. It is cooked at the table in one wide iron pan: chicken in a gochujang sauce with cabbage, sweet potato and chewy rice cakes. Keep a little sauce back and fry rice in it at the end – that is how Chuncheon finishes the meal.",
+  "chef_tip": "Cut the sweet potato no thicker than 5 mm and the chicken into even pieces, so that both are done at the same time. Look for the rice cakes in the fridge or freezer of an Asian grocer; thaw frozen ones first.",
+  "make_ahead": "The chicken can sit in its marinade in the fridge for up to 12 hours; cut the vegetables a few hours ahead and keep them covered.",
+  "pairing": "Ice-cold lager or chilled soju.",
+  "inspired_by": "the dakgalbi restaurants of Chuncheon"
+ },
+ "pl": {
+  "title": "Dakgalbi",
+  "subtitle": "Pikantny kurczak z patelni z kapustą, batatem i kluskami ryżowymi",
+  "cuisine": "koreańska",
+  "tags": ["kurczak", "ostre", "z jednego garnka", "do dzielenia się"],
+  "intro": "Dakgalbi pochodzi z Chuncheon, miasta wśród jezior na północny wschód od Seulu, gdzie zasłynęło jako tanie i sycące danie studentów. Smaży się je na środku stołu, na szerokiej żeliwnej patelni, na którą trafia wszystko naraz: kurczak w sosie z gochujang, kapusta, batat i sprężyste kluski ryżowe. Zostaw trochę sosu, bo w Chuncheon na koniec smaży się w nim ryż.",
+  "chef_tip": "Batata pokrój na plastry nie grubsze niż 5 mm, a kurczaka na równe kawałki – wtedy będą gotowe w tym samym czasie. Kluski ryżowe (tteok) kupisz w sklepie azjatyckim, zwykle w lodówce lub zamrażarce; mrożone najpierw rozmroź.",
+  "make_ahead": "Kurczak może się marynować w lodówce do 12 godzin. Warzywa pokrój kilka godzin wcześniej i trzymaj pod przykryciem.",
+  "pairing": "Mocno schłodzony lager albo zimne soju.",
+  "inspired_by": "restauracje z dakgalbi w Chuncheon"
+ },
+ "ingredients": [
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [3, "tbsp", "gochujang", "Korean chilli paste", "gochujang", "koreańska pasta chili"],
+   [2, "tbsp", "gochugaru", "Korean chilli flakes", "gochugaru", "koreańskie płatki chili"],
+   [2, "tbsp", "soy sauce", "", "sos sojowy", ""],
+   [1, "tbsp", "caster sugar", "", "drobny cukier", ""],
+   [1, "tbsp", "honey", "or Korean rice syrup", "miód", "lub koreański syrop ryżowy"],
+   [4, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [1, "tsp", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [1, "tbsp", "toasted sesame oil", "", "prażony olej sezamowy", ""],
+   [0.5, "tsp", "curry powder", "optional, but common in Chuncheon", "curry w proszku", "opcjonalnie, w Chuncheon często się je dodaje"]
+  ]},
+  {"en": "For the stir-fry", "pl": "Kurczak i warzywa", "items": [
+   [700, "g", "boneless chicken thighs", "skin off, cut into 4 cm pieces", "filety z udek kurczaka", "bez skóry, pokrojone na kawałki 4 cm"],
+   [300, "g", "white cabbage", "cut into 4 cm squares", "biała kapusta", "pokrojona w kwadraty 4 cm"],
+   [1, "", "sweet potato", "about 250 g, peeled, halved lengthways and sliced 5 mm thick", "batat", "około 250 g, obrany, przekrojony wzdłuż i pokrojony w plastry 5 mm"],
+   [1, "", "onion", "thickly sliced", "cebula", "pokrojona w grube piórka"],
+   [200, "g", "cylinder rice cakes (garae-tteok)", "soaked in warm water for 20 minutes if hard", "kluski ryżowe w wałeczkach (garae-tteok)", "jeśli są twarde, namoczone 20 minut w ciepłej wodzie"],
+   [4, "", "spring onions", "cut into 5 cm lengths", "dymki", "pokrojone na odcinki 5 cm"],
+   [10, "", "perilla leaves", "sliced, optional", "liści perilli", "pokrojonych w paski, opcjonalnie"],
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [50, "ml", "water", "only if the sauce sticks", "woda", "tylko jeśli sos przywiera"]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [1, "tbsp", "toasted sesame seeds", "", "prażony sezam", ""],
+   [300, "g", "cooked short-grain rice", "optional, for frying at the end", "ugotowany ryż krótkoziarnisty", "opcjonalnie, do usmażenia na koniec"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the sauce", "Stir the gochujang, gochugaru, soy sauce, sugar, honey, garlic, ginger, sesame oil and curry powder until smooth and glossy. Set aside 2 tbsp of the sauce for the fried rice."],
+   "pl": ["Wymieszaj sos", "Gochujang, gochugaru, sos sojowy, cukier, miód, czosnek, imbir, olej sezamowy i curry wymieszaj na gładki, lśniący sos. Odłóż 2 łyżki do smażenia ryżu."]},
+  {"timer": 30,
+   "en": ["Marinate the chicken", "Toss the chicken in the rest of the sauce until every piece is coated. Cover and leave in the fridge for at least 30 minutes, or up to 12 hours. If the rice cakes are hard, soak them in warm water for the last 20 minutes, then drain."],
+   "pl": ["Zamarynuj kurczaka", "Wymieszaj kurczaka z resztą sosu, tak żeby każdy kawałek był nim pokryty. Przykryj i wstaw do lodówki co najmniej na 30 minut, najdłużej na 12 godzin. Jeśli kluski ryżowe są twarde, na ostatnie 20 minut zalej je ciepłą wodą, a potem odcedź."]},
+  {"timer": 3,
+   "en": ["Start the vegetables", "Heat the oil in your widest frying pan or a shallow casserole over medium-high heat. Spread out the cabbage, sweet potato and onion and cook for 3 minutes, turning once, until the cabbage starts to wilt at the edges."],
+   "pl": ["Podsmaż warzywa", "Rozgrzej olej na największej patelni albo w szerokim, niskim garnku na dość dużym ogniu. Wrzuć kapustę, batata i cebulę i smaż 3 minuty, raz przewracając, aż brzegi kapusty zaczną mięknąć."]},
+  {"timer": 15,
+   "en": ["Add the chicken", "Lay the chicken and all its marinade over the vegetables, together with the rice cakes. Cook for 12–15 minutes over medium heat, turning everything every couple of minutes so that the sauce browns but does not burn; if it sticks, add the water. The chicken is done when the largest piece is no longer pink inside and has reached 74°C."],
+   "pl": ["Dodaj kurczaka", "Na warzywach rozłóż kurczaka z całą marynatą i kluski ryżowe. Smaż 12–15 minut na średnim ogniu, co parę minut przewracając wszystko łopatką, żeby sos się przypiekał, ale nie palił. Jeśli przywiera, wlej wodę. Kurczak jest gotowy, gdy największy kawałek nie jest już różowy w środku i ma 74°C."]},
+  {"timer": 1,
+   "en": ["Finish with greens", "When the sweet potato is tender to the tip of a knife, add the spring onions and perilla leaves and toss for 1 minute until just wilted. Scatter over the sesame seeds and bring the pan straight to the table."],
+   "pl": ["Dorzuć zieleninę", "Kiedy batat da się łatwo przekłuć nożem, dodaj dymki i liście perilli. Mieszaj 1 minutę, aż lekko zwiędną. Posyp sezamem i od razu postaw patelnię na stole."]},
+  {"timer": 4,
+   "en": ["Fry the rice", "When only a little sauce and a few scraps are left in the pan, add the rice and the reserved 2 tbsp of sauce and mix. Press the rice flat and fry over medium heat for 3–4 minutes without stirring, until crisp underneath, then scrape it up and share."],
+   "pl": ["Usmaż ryż", "Kiedy na patelni zostanie już tylko trochę sosu i resztki, dodaj ryż i odłożone 2 łyżki sosu i wymieszaj. Rozpłaszcz ryż łopatką i smaż na średnim ogniu 3–4 minuty bez mieszania, aż od spodu będzie chrupiący. Zeskrob go z patelni i rozdziel między wszystkich."]}
+ ]
+}

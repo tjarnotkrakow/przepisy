@@ -1,0 +1,72 @@
+{
+ "slug": "tomato-soup-grilled-cheese",
+ "category": "Soup",
+ "country": "United States",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 60, "rest": 0},
+ "serves": 4,
+ "kcal_est": 830,
+ "en": {
+  "title": "Tomato Soup with Grilled Cheese",
+  "subtitle": "Roasted tomato soup with Cheddar sandwiches fried in butter",
+  "cuisine": "American",
+  "tags": ["comfort food", "creamy soup", "sandwich", "cheese"],
+  "intro": "Half the pleasure is in the dipping: a corner of crisp, buttery bread full of melted Cheddar goes straight into the soup. Roasting the tomatoes with onion and garlic drives off water and makes them sweeter, so there is no need for sugar. Together it is a full meal, not a starter.",
+  "chef_tip": "In winter, when fresh tomatoes taste of nothing, use two 400 g tins of whole plum tomatoes. Drain them, roast them in the same way and add the juice when you blend the soup.",
+  "make_ahead": "The soup keeps for 2 days in the fridge; reheat it gently without boiling. Fry the sandwiches just before you eat.",
+  "pairing": "A light Grenache or cold apple juice.",
+  "inspired_by": "American diners and school lunches"
+ },
+ "pl": {
+  "title": "Zupa pomidorowa z tostami z serem",
+  "subtitle": "Krem z pieczonych pomidorów i kanapki z cheddarem smażone na maśle",
+  "cuisine": "amerykańska",
+  "tags": ["comfort food", "zupa krem", "kanapka", "ser"],
+  "intro": "W Ameryce tost z serem macza się w pomidorowej i o to w całym daniu chodzi. Pomidory pieką się z cebulą i czosnkiem, aż odparują i zrobią się słodkie, więc cukier nie jest potrzebny. Z chrupiącą kanapką to już pełny obiad, a nie pierwsze danie.",
+  "chef_tip": "Zimą, kiedy świeże pomidory nie mają smaku, weź dwie puszki całych pomidorów po 400 g. Odsącz je i upiecz tak samo, a sok dolej przy miksowaniu.",
+  "make_ahead": "Zupa postoi w lodówce 2 dni. Podgrzewaj ją powoli i nie gotuj. Tosty usmaż tuż przed jedzeniem.",
+  "pairing": "Lekkie grenache albo zimny sok jabłkowy.",
+  "inspired_by": "amerykańskie bary i szkolne stołówki"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1000, "g", "ripe tomatoes", "plum if possible, quartered", "dojrzałe pomidory", "najlepiej podłużne, pokrojone w ćwiartki"],
+   [1, "", "yellow onion", "quartered", "cebula", "pokrojona w ćwiartki"],
+   [4, "", "garlic cloves", "peeled", "ząbki czosnku", "obrane"],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "tsp", "dried thyme", "", "suszony tymianek", ""],
+   [750, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [2, "tbsp", "tomato paste", "", "koncentrat pomidorowy", ""],
+   [120, "ml", "double cream", "", "śmietanka 36%", ""],
+   [null, "", "flaky sea salt", "to taste", "sól morska w płatkach", "do smaku"],
+   [null, "", "cracked black pepper", "to taste", "grubo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "For the grilled cheese", "pl": "Tosty z serem", "items": [
+   [8, "", "slices of sourdough bread", "white, about 1 cm thick", "kromek chleba na zakwasie", "pszennego, grubości ok. 1 cm"],
+   [200, "g", "sharp cheddar", "coarsely grated", "cheddar", "dojrzały, starty na grubych oczkach"],
+   [60, "g", "unsalted butter", "softened", "masło", "miękkie"],
+   [1, "tsp", "wholegrain mustard", "optional", "musztarda z całymi ziarnami", "opcjonalnie"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 35,
+   "en": ["Roast the tomatoes", "Heat the oven to 200°C fan. On a large baking tray, toss the tomatoes, onion and garlic with the olive oil, thyme, a good pinch of salt and some pepper. Roast for 30–35 minutes, until the tomatoes collapse and their edges begin to char."],
+   "pl": ["Upiecz pomidory", "Rozgrzej piekarnik do 200°C z termoobiegiem. Na dużej blasze wymieszaj pomidory, cebulę i czosnek z oliwą, tymiankiem, sporą szczyptą soli i pieprzem. Piecz 30–35 minut, aż pomidory się zapadną, a ich brzegi zaczną ciemnieć."]},
+  {"timer": null,
+   "en": ["Blend the soup", "Scrape everything from the tray into a saucepan, juices included. Add the stock and tomato paste and blend until smooth. If the skins bother you, press the soup through a sieve."],
+   "pl": ["Zmiksuj zupę", "Przełóż wszystko z blachy do garnka, razem z sokiem. Dodaj bulion i koncentrat, potem zmiksuj na gładko. Jeśli przeszkadzają ci kawałki skórek, przetrzyj zupę przez sito."]},
+  {"timer": 10,
+   "en": ["Simmer and season", "Simmer the soup over a low heat for 10 minutes. Stir in about 100 ml of the cream, keeping the rest for serving, and season with salt and pepper. From now on keep it hot but do not let it boil."],
+   "pl": ["Podgrzej i dopraw", "Gotuj zupę 10 minut na małym ogniu. Wlej ok. 100 ml śmietanki, resztę zostaw do podania. Dopraw solą i pieprzem. Od tej chwili trzymaj zupę na małym ogniu, ale już jej nie gotuj."]},
+  {"timer": null,
+   "en": ["Fill the sandwiches", "Butter one side of each slice of bread. Turn 4 slices butter side down, spread them with mustard if you like, and divide the cheddar between them. Cover with the other 4 slices, butter side up."],
+   "pl": ["Złóż kanapki", "Posmaruj każdą kromkę masłem z jednej strony. Połóż 4 kromki masłem do dołu i rozłóż na nich cheddar. Jeśli lubisz, najpierw posmaruj je cienko musztardą. Przykryj pozostałymi 4 kromkami, masłem do góry."]},
+  {"timer": 10,
+   "en": ["Fry the sandwiches", "Heat a large frying pan over a medium-low heat; no extra fat is needed. Fry the sandwiches 2 at a time for 4–5 minutes on each side, pressing lightly with a spatula, until the bread is deep golden and the cheese has melted. If the bread browns too fast, lower the heat."],
+   "pl": ["Usmaż tosty", "Rozgrzej dużą patelnię na średnio małym ogniu, już bez tłuszczu. Smaż po 2 kanapki, 4–5 minut z każdej strony, lekko dociskając łopatką, aż chleb będzie złoty, a ser się stopi. Jeśli chleb rumieni się za szybko, zmniejsz ogień."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle the soup into bowls and swirl in the remaining cream. Cut each sandwich diagonally and serve 2 triangles per person while the cheese is still runny."],
+   "pl": ["Podaj", "Rozlej zupę do misek i polej resztą śmietanki. Przekrój każdą kanapkę po przekątnej i podaj po 2 trójkąty na osobę, póki ser się ciągnie."]}
+ ]
+}

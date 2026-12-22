@@ -1,0 +1,70 @@
+{
+ "slug": "sago-gula-melaka",
+ "category": "Dessert",
+ "country": "Malaysia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 35, "rest": 180},
+ "serves": 6,
+ "kcal_est": 340,
+ "en": {
+  "title": "Sago Gula Melaka",
+  "subtitle": "Chilled pearl puddings with dark palm sugar syrup and lightly salted coconut cream",
+  "cuisine": "Malaysian",
+  "tags": ["pudding", "coconut", "vegan", "make ahead"],
+  "intro": "After a big curry lunch Malaysians want something cold and slippery, and this is it. The pudding itself has almost no taste: it is there for its bounce and its chill. Flavour comes from the two jugs beside it. One holds gula melaka, a palm sugar that smells of smoke and toffee; the other holds coconut milk with enough salt to notice.",
+  "chef_tip": "Stop cooking while the pearls still have a white dot in the middle; they clear on their own under the lid. Rinse off the starch well, or the puddings turn gluey. If your palm sugar is pale, replace a third of it with dark brown sugar.",
+  "make_ahead": "The puddings keep for a day in the fridge; after that they harden. The syrup keeps for a month in a jar in the fridge, and the coconut cream for 2 days.",
+  "pairing": "Hot ginger tea without sugar, or black coffee.",
+  "inspired_by": "Peranakan family lunches in Malacca"
+ },
+ "pl": {
+  "title": "Sago gula melaka",
+  "subtitle": "Zimny pudding z perełek tapioki z ciemnym syropem palmowym i lekko słonym sosem kokosowym",
+  "cuisine": "malezyjska",
+  "tags": ["pudding", "kokos", "wegańskie", "do zrobienia wcześniej"],
+  "intro": "Po obfitym obiedzie z curry dobrze zjeść coś zimnego i lekkiego. Sam pudding prawie nie ma smaku, ma być po prostu sprężysty i dobrze schłodzony. Smak dają dopiero dwa dzbanuszki, które stoją obok. W jednym syrop z gula melaka, cukru palmowego, który pachnie dymem i toffi, w drugim mleczko kokosowe posolone na tyle, że naprawdę to czuć.",
+  "chef_tip": "Zdejmij garnek z ognia, kiedy w perełkach widać jeszcze białą kropkę, dojdą same pod przykryciem. Potem porządnie spłucz z nich skrobię, bo inaczej wyjdzie klej. Jeśli masz jasny cukier palmowy, jedną trzecią zastąp ciemnym brązowym.",
+  "make_ahead": "Pudding możesz zrobić dzień wcześniej, później twardnieje. W lodówce syrop postoi w słoiku miesiąc, a sos kokosowy 2 dni.",
+  "pairing": "Gorący napar z imbiru bez cukru albo czarna kawa.",
+  "inspired_by": "rodzinne obiady Peranakanów w Malakce"
+ },
+ "ingredients": [
+  {"en": "For the pudding", "pl": "Pudding", "items": [
+   [180, "g", "tapioca pearls", "small, 2 mm, or sago pearls", "perełki tapioki", "małe, 2 mm, albo sago"],
+   [2000, "ml", "water", "", "woda", ""],
+   [50, "ml", "coconut milk", "full-fat", "mleczko kokosowe", "pełnotłuste"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the syrup", "pl": "Syrop", "items": [
+   [150, "g", "palm sugar", "dark, ideally gula melaka, chopped", "cukier palmowy", "ciemny, najlepiej gula melaka, posiekany"],
+   [100, "ml", "water", "", "woda", ""],
+   [2, "", "pandan leaves", "tied in a knot", "liście pandanu", "związane w supeł"]
+  ]},
+  {"en": "For the coconut cream", "pl": "Sos kokosowy", "items": [
+   [300, "ml", "coconut milk", "full-fat", "mleczko kokosowe", "pełnotłuste"],
+   [1, "", "pandan leaf", "tied in a knot", "liść pandanu", "związany w supeł"],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Boil the pearls", "Bring the 2000 ml of water to a rolling boil in a large pot. Pour in the tapioca pearls in a thin stream, stirring all the time; never rinse or soak them first, or they dissolve. Boil for 10–12 minutes, stirring often, until they are clear except for a small white dot."],
+   "pl": ["Ugotuj perełki", "W dużym garnku zagotuj 2000 ml wody, ma mocno bulgotać. Wsypuj tapiokę cienkim strumieniem, cały czas mieszając. Nie płucz jej ani nie mocz wcześniej, bo się rozpuści. Gotuj 10–12 minut, często mieszając, aż perełki zrobią się przezroczyste i zostanie w nich tylko mała biała kropka."]},
+  {"timer": 10,
+   "en": ["Let them clear and rinse", "Cover the pot, take it off the heat and leave for 10 minutes, until the white dots have gone. Pour into a fine sieve and rinse under cold running water, stirring with a spoon, until the pearls feel separate. Drain for a few minutes, shaking the sieve."],
+   "pl": ["Odstaw i przepłucz", "Przykryj garnek, zdejmij z ognia i odstaw na 10 minut, aż białe kropki znikną. Przelej na gęste sito i płucz zimną wodą, mieszając łyżką, dopóki perełki nie zaczną się rozdzielać. Zostaw na kilka minut do odcieknięcia i co jakiś czas potrząśnij sitem."]},
+  {"timer": 180,
+   "en": ["Mould and chill", "Stir 50 ml of coconut milk and a pinch of salt into the pearls. Rinse 6 small moulds or cups of about 120 ml with water, fill them and press lightly with a wet spoon. Cover and chill for 3 hours, until firm."],
+   "pl": ["Przełóż do foremek", "Wmieszaj do perełek 50 ml mleczka kokosowego i szczyptę soli. Wypłucz wodą 6 foremek albo filiżanek po około 120 ml, napełnij je i lekko ugnieć mokrą łyżką. Przykryj i wstaw do lodówki na 3 godziny, aż stężeją."]},
+  {"timer": 8,
+   "en": ["Cook the syrup", "Put the palm sugar, 100 ml of water and 2 pandan leaves in a small pan. Simmer over low heat for 6–8 minutes, until the sugar has melted and the syrup lightly coats a spoon. Strain and cool; it thickens as it stands."],
+   "pl": ["Ugotuj syrop", "Włóż do rondelka cukier palmowy i 2 liście pandanu, wlej 100 ml wody. Gotuj 6–8 minut na małym ogniu, aż cukier się rozpuści, a syrop cienko oblepi łyżkę. Przecedź i ostudź, wtedy jeszcze zgęstnieje."]},
+  {"timer": 4,
+   "en": ["Warm the coconut milk", "Heat 300 ml of coconut milk with the remaining pandan leaf and ¼ teaspoon of salt for 3–4 minutes, until it steams. Do not let it boil, or it will split. Cool, remove the leaf and chill."],
+   "pl": ["Podgrzej mleczko kokosowe", "Podgrzewaj 300 ml mleczka kokosowego z ostatnim liściem pandanu i ¼ łyżeczki soli przez 3–4 minuty, aż zacznie parować. Nie gotuj, bo się zwarzy. Ostudź, wyjmij liść i wstaw do lodówki."]},
+  {"timer": null,
+   "en": ["Turn out and serve", "Loosen the puddings with a wet knife and turn them out into 6 bowls. Pour the syrup over first and then the coconut cream, so that the two run into each other. Serve cold."],
+   "pl": ["Wyłóż i podaj", "Oddziel puddingi od ścianek mokrym nożem i wyłóż do 6 miseczek. Najpierw polej je syropem, potem sosem kokosowym, tak żeby zaczęły się mieszać. Podawaj zimne."]}
+ ]
+}

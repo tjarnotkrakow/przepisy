@@ -1,0 +1,88 @@
+{
+ "slug": "tonkotsu-ramen",
+ "category": "Main",
+ "country": "Japan",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 750, "rest": 0},
+ "serves": 4,
+ "kcal_est": 1200,
+ "en": {
+  "title": "Tonkotsu Ramen",
+  "subtitle": "Milky 12-hour pork bone broth with rolled belly, marinated egg and thin noodles",
+  "cuisine": "Japanese",
+  "tags": ["pork", "noodles", "slow-cooked", "winter"],
+  "intro": "Tonkotsu comes from Fukuoka on the island of Kyushu and gets its white, almost creamy broth from nothing but pork bones and a long, hard boil that breaks fat and collagen into an emulsion. The rolled belly (chashu) and the soy eggs (ajitama) are made while the pot bubbles away. It takes a whole day at home, but most of that is only topping up the water.",
+  "chef_tip": "Ask the butcher to saw the bones, because the marrow has to be exposed. If you cannot get femurs, use split pig's trotters instead: they have plenty of collagen and turn the broth white just as well.",
+  "make_ahead": "The broth keeps for 3 days in the fridge and 3 months in the freezer. The chashu and eggs are best made the day before; keep both in their sauce in the fridge and use them within 3 days.",
+  "pairing": "A cold Japanese lager or a crisp pilsner. Without alcohol, cold barley or oolong tea.",
+  "inspired_by": "the ramen stalls of Hakata, Fukuoka"
+ },
+ "pl": {
+  "title": "Ramen tonkotsu",
+  "subtitle": "Mleczny wywar z kości gotowany 12 godzin, z cienkim makaronem, rolowanym boczkiem i marynowanym jajkiem",
+  "cuisine": "japońska",
+  "tags": ["wieprzowina", "kluski i nudle", "długo gotowane", "zima"],
+  "intro": "Tonkotsu pochodzi z Fukuoki na wyspie Kiusiu. Biały, prawie kremowy wywar robi się tu z samych kości wieprzowych: gotują się tak długo i tak mocno, aż tłuszcz i kolagen połączą się z wodą w emulsję. W tym czasie przygotujesz rolowany boczek chashu i jajka ajitama w sosie sojowym. Zajmuje to cały dzień, ale przez większość czasu wystarczy dolewać wody.",
+  "chef_tip": "Poproś rzeźnika o przecięcie kości piłą, bo szpik musi być odsłonięty. Jeśli nie dostaniesz kości udowych, weź przepołowione nóżki wieprzowe: mają dużo kolagenu i wywar też wyjdzie biały. I nie myl tonkotsu z tonkatsu, czyli japońskim schabowym.",
+  "make_ahead": "Wywar postoi 3 dni w lodówce i 3 miesiące w zamrażarce. Boczek i jajka najlepiej zrobić dzień wcześniej. Trzymaj je w lodówce, w sosie, i zużyj w ciągu 3 dni.",
+  "pairing": "Zimny japoński lager albo pilzner. Bez alkoholu – zimna herbata jęczmienna lub oolong.",
+  "inspired_by": "budki z ramenem w dzielnicy Hakata w Fukuoce"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [2000, "g", "pork femur bones", "sawn into pieces by the butcher", "wieprzowe kości udowe", "pocięte przez rzeźnika"],
+   [500, "g", "pork neck bones", "", "kości karkowe wieprzowe", ""],
+   [150, "g", "pork back fat", "cut into chunks", "słonina", "pokrojona w duże kawałki"],
+   [2, "", "white onions", "halved", "białe cebule", "przekrojone na pół"],
+   [1, "", "large head of garlic", "halved horizontally", "duża główka czosnku", "przekrojona w poprzek"],
+   [40, "g", "fresh ginger", "sliced", "świeży imbir", "pokrojony w plastry"],
+   [null, "", "cold water", "to cover the bones", "zimna woda", "tyle, żeby przykryła kości"]
+  ]},
+  {"en": "For the chashu and eggs", "pl": "Chashu i jajka", "items": [
+   [400, "g", "pork belly", "skinless, in one flat piece", "surowy boczek", "bez skóry, w jednym płaskim kawałku"],
+   [120, "ml", "soy sauce", "", "sos sojowy", ""],
+   [100, "ml", "sake", "", "sake", ""],
+   [100, "ml", "mirin", "", "mirin", ""],
+   [40, "g", "light brown sugar", "", "jasny brązowy cukier", ""],
+   [300, "ml", "water", "", "woda", ""],
+   [20, "g", "fresh ginger", "sliced", "świeży imbir", "pokrojony w plastry"],
+   [4, "", "eggs", "large, straight from the fridge", "jajka", "duże, prosto z lodówki"]
+  ]},
+  {"en": "For the tare", "pl": "Tare (baza smakowa)", "items": [
+   [1, "tbsp", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "tbsp", "mirin", "", "mirin", ""],
+   [2, "tbsp", "sake", "", "sake", ""],
+   [3, "tbsp", "soy sauce", "", "sos sojowy", ""]
+  ]},
+  {"en": "To assemble", "pl": "Do podania", "items": [
+   [500, "g", "ramen noodles", "fresh, thin and straight", "makaron ramen", "świeży, cienki i prosty"],
+   [4, "", "spring onions", "finely sliced; white ends go to the chashu", "dymki", "drobno pokrojone, białe końcówki do chashu"],
+   [1, "tbsp", "sesame seeds", "toasted", "sezam", "uprażony"],
+   [null, "", "shichimi togarashi", "to serve", "shichimi togarashi", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Blanch the bones", "Put all the bones in a very large pot, cover with cold water and bring to a hard boil. Boil for 15 minutes, until a lot of grey scum has risen. Drain, then scrub the bones under cold running water, removing any dark clots, and wash the pot. This is what keeps the broth white and clean-tasting."],
+   "pl": ["Obgotuj kości", "Włóż wszystkie kości do bardzo dużego garnka, zalej zimną wodą i doprowadź do mocnego wrzenia. Gotuj 15 minut, aż zbierze się dużo szarych szumowin. Odcedź, wyszoruj kości pod zimną bieżącą wodą, usuwając ciemne skrzepy, i umyj garnek. Dzięki temu wywar będzie biały i czysty w smaku."]},
+  {"timer": 720,
+   "en": ["Boil the broth", "Return the bones to the pot with the back fat, onions, garlic and ginger and pour in cold water to come 5 cm above them. Bring to the boil and keep it boiling hard, partly covered, for 12 hours; at a gentle simmer the broth will stay clear. Top up with boiling water whenever the bones start to show and stir the bottom now and then so nothing catches."],
+   "pl": ["Ugotuj wywar", "Kości włóż z powrotem do garnka, dodaj słoninę, cebule, czosnek i imbir i wlej tyle zimnej wody, żeby sięgała 5 cm ponad kości. Zagotuj i gotuj 12 godzin pod uchyloną pokrywką, tak żeby woda cały czas mocno wrzała – na małym ogniu wywar zostanie przejrzysty. Gdy kości zaczną wystawać, dolewaj wrzątku. Co jakiś czas zamieszaj przy dnie, żeby nic nie przywarło."]},
+  {"timer": 90,
+   "en": ["Cook the chashu", "Meanwhile, roll the belly up tightly and tie it with kitchen string. Brown it all over in a dry ovenproof pan, about 8 minutes. Add the soy sauce, sake, mirin, sugar, water, ginger and the white ends of the spring onions, bring to the boil and cover tightly. Braise in the oven at 150°C fan for 90 minutes, turning once, until a skewer slides in easily. Cool in the sauce."],
+   "pl": ["Zrób chashu", "W tym czasie zwiń boczek w ciasną roladę i zwiąż sznurkiem kuchennym. Na suchej patelni, którą można wstawić do piekarnika, obsmażaj go około 8 minut, aż zrumieni się ze wszystkich stron. Dodaj sos sojowy, sake, mirin, cukier, wodę, imbir i białe końcówki dymki, zagotuj i szczelnie przykryj. Duś w piekarniku w 150°C z termoobiegiem przez 90 minut, raz obracając, aż patyczek wejdzie bez oporu. Ostudź w sosie."]},
+  {"timer": 7,
+   "en": ["Marinate the eggs", "Lower the cold eggs into boiling water and cook for 6 and a half minutes, then cool them in iced water and peel. Strain the cold chashu sauce into a small container, add the eggs so that they are covered and refrigerate for at least 4 hours, turning them once. Chill the chashu too, wrapped, so that it slices neatly."],
+   "pl": ["Zamarynuj jajka", "Zimne jajka włóż do wrzątku i gotuj 6 i pół minuty, a potem schłodź w wodzie z lodem i obierz. Zimny sos spod chashu przecedź do małego pojemnika i włóż do niego jajka tak, żeby były przykryte. Wstaw do lodówki na co najmniej 4 godziny, raz je obracając. Boczek też zawiń i schłodź – wtedy da się równo pokroić."]},
+  {"timer": 3,
+   "en": ["Make the tare", "Warm the salt, mirin, sake and soy sauce in a small pan over low heat for about 3 minutes, stirring, until the salt has dissolved. This is the seasoning for the whole dish: it goes into the bowls, not into the pot, because the broth itself is unsalted."],
+   "pl": ["Przygotuj tare", "W małym rondelku podgrzewaj na małym ogniu sól, mirin, sake i sos sojowy przez około 3 minuty, mieszając, aż sól się rozpuści. Tare doprawia całą zupę i trafia prosto do misek, a nie do garnka, bo sam wywar jest niesolony."]},
+  {"timer": null,
+   "en": ["Strain the broth", "Strain the broth through a fine sieve, pressing the bones and vegetables. You need 1.4 litres of white, slightly sticky broth; if there is more, boil it down or freeze the rest, and if there is less, add boiling water. Keep it hot and whisk just before serving."],
+   "pl": ["Przecedź wywar", "Przecedź wywar przez gęste sito, dociskając kości i warzywa. Potrzebujesz 1,4 litra białego, lekko klejącego wywaru. Jeśli jest go więcej, odparuj go albo zamroź resztę, a jeśli mniej, dolej wrzątku. Trzymaj na ogniu, żeby był gorący, i tuż przed podaniem przemieszaj trzepaczką."]},
+  {"timer": 2,
+   "en": ["Assemble the ramen", "Slice the chashu 5 mm thick and brown it briefly in a dry pan; halve the eggs. Put 2 tablespoons of tare and 350 ml of hot broth in each of four warm bowls. Cook the noodles in plenty of unsalted water for 1–2 minutes, or as the packet says, shake them dry and divide between the bowls. Top each with chashu, one halved egg, spring onions, sesame and shichimi and serve at once."],
+   "pl": ["Podaj ramen", "Chashu pokrój w plastry o grubości 5 mm i krótko podsmaż na suchej patelni, a jajka przekrój na pół. Do czterech podgrzanych misek nalej po 2 łyżki tare i po 350 ml gorącego wywaru. Makaron gotuj w dużej ilości nieosolonej wody 1–2 minuty albo tak, jak podano na opakowaniu, dobrze odsącz i rozłóż do misek. Na wierzchu ułóż chashu i po jednym jajku, posyp dymką, sezamem i shichimi. Podawaj od razu."]}
+ ]
+}

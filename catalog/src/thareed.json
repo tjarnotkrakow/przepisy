@@ -1,0 +1,86 @@
+{
+ "slug": "thareed",
+ "category": "Main",
+ "country": "United Arab Emirates",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 125, "rest": 0},
+ "serves": 6,
+ "kcal_est": 680,
+ "en": {
+  "title": "Thareed",
+  "subtitle": "Brothy lamb and vegetable stew with bezar spices, ladled over crisp regag bread",
+  "cuisine": "Emirati",
+  "tags": ["lamb", "stew", "ramadan", "family dinner"],
+  "intro": "During Ramadan many Emirati families break the fast with thareed. Sheets of thin, crisp regag bread go into a deep dish, and a loose lamb stew is ladled over them until they drink up the broth and turn soft, almost like wide noodles. Dried black limes and the spice mix called bezar set it apart from the lamb stews of the Levant: it is sour, warm and a little peppery.",
+  "chef_tip": "Keep the stew runnier than seems right, because the bread takes up a lot of liquid. Regag is hard to find in Poland, but thin lavash, dried for 5 minutes at 160°C until it snaps, does the same job.",
+  "make_ahead": "The stew is even better the next day and keeps for 3 days in the fridge. Layer it with the bread only at the table.",
+  "pairing": "Laban or cold buttermilk with a pinch of salt; mint tea afterwards.",
+  "inspired_by": "Ramadan cooking in Emirati homes"
+ },
+ "pl": {
+  "title": "Thareed",
+  "subtitle": "Rzadki gulasz jagnięcy z warzywami i suszoną limonką, podany na cienkim, chrupiącym chlebie regag",
+  "cuisine": "emiracka",
+  "tags": ["jagnięcina", "gulasz", "ramadan", "rodzinny obiad"],
+  "intro": "W ramadanie, po zachodzie słońca, w wielu emirackich domach na stół wjeżdża głęboki półmisek thareed. Na dnie leżą cienkie jak papier płaty chleba regag, zalane rzadkim gulaszem z jagnięciny. Chleb nasiąka sosem i po chwili przypomina szeroki, miękki makaron. Czarne suszone limonki dają kwaśność, a mieszanka przypraw zwana bezar rozgrzewa, choć prawie nie piecze.",
+  "chef_tip": "Gulasz ma być rzadszy, niż podpowiada rozsądek, bo chleb wchłonie mnóstwo sosu. Regag trudno w Polsce kupić, ale cienki lawasz suszony 5 minut w 160°C, aż zacznie się łamać, sprawdzi się równie dobrze.",
+  "make_ahead": "Gulasz następnego dnia jest jeszcze lepszy, a w lodówce wytrzyma 3 dni. Z chlebem łącz go dopiero przy stole.",
+  "pairing": "Laban albo zimna maślanka ze szczyptą soli, a po jedzeniu herbata z miętą.",
+  "inspired_by": "ramadanowa kuchnia emirackich domów"
+ },
+ "ingredients": [
+  {"en": "For the bezar spice mix", "pl": "Przyprawa bezar", "items": [
+   [2, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [2, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1, "tsp", "fennel seeds", "crushed in a mortar", "nasiona kopru włoskiego", "roztarte w moździerzu"],
+   [1, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [0.5, "tsp", "ground cinnamon", "", "cynamon mielony", ""],
+   [0.5, "tsp", "chilli powder", "", "chili mielone", ""]
+  ]},
+  {"en": "For the stew", "pl": "Gulasz", "items": [
+   [900, "g", "lamb shoulder", "boneless, in 4 cm pieces", "łopatka jagnięca", "bez kości, w kawałkach po 4 cm"],
+   [3, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [2, "", "onions", "about 150 g each, chopped", "cebule", "po ok. 150 g, posiekane"],
+   [5, "", "garlic cloves", "chopped", "ząbków czosnku", "posiekanych"],
+   [15, "g", "fresh ginger", "grated", "świeży imbir", "starty"],
+   [400, "g", "tomatoes", "chopped", "pomidory", "pokrojone w kostkę"],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [3, "", "dried limes", "black ones, pierced a few times", "suszone limonki", "czarne, nakłute w kilku miejscach"],
+   [1500, "ml", "water", "", "woda", ""],
+   [3, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [500, "g", "waxy potatoes", "peeled and quartered", "ziemniaki sałatkowe", "obrane, w ćwiartkach"],
+   [3, "", "carrots", "about 80 g each, in thick slices", "marchewki", "po ok. 80 g, w grubych plastrach"],
+   [400, "g", "pumpkin", "peeled, in 4 cm chunks", "dynia", "obrana, w kostce 4 cm"],
+   [1, "", "courgette", "about 250 g, in thick slices", "cukinia", "ok. 250 g, w grubych plastrach"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [200, "g", "regag bread", "or thin lavash, dried in the oven until crisp", "chleb regag", "albo cienki lawasz, wysuszony w piekarniku na chrupko"],
+   [15, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the bezar", "Stir together the ground coriander, cumin, crushed fennel seeds, turmeric, pepper, cinnamon and chilli powder. Toss the lamb with half of this mixture."],
+   "pl": ["Wymieszaj bezar", "Połącz mieloną kolendrę, kumin, roztarty koper włoski, kurkumę, pieprz, cynamon i chili. Połową tej mieszanki obtocz kawałki jagnięciny."]},
+  {"timer": 12,
+   "en": ["Brown the lamb", "Heat 2 tablespoons of sunflower oil in a large, heavy pot. Brown the meat in two batches over fairly high heat, about 6 minutes each, and take it out. Lower the heat if the spices start to darken."],
+   "pl": ["Obsmaż jagnięcinę", "Rozgrzej 2 łyżki oleju w dużym garnku z grubym dnem. Mięso obsmaż w dwóch partiach na dość dużym ogniu, po mniej więcej 6 minut, i wyjmij. Jeśli przyprawy zaczną ciemnieć, zmniejsz ogień."]},
+  {"timer": 12,
+   "en": ["Build the base", "Add the last tablespoon of oil and the onions and fry for 8 minutes, scraping up the brown bits. Stir in the garlic, ginger and the rest of the bezar for 1 minute, then the tomato purée and tomatoes. Cook for 3 minutes, until the tomatoes start to fall apart."],
+   "pl": ["Podsmaż cebulę i pomidory", "Wlej ostatnią łyżkę oleju, wrzuć cebulę i smaż 8 minut, zeskrobując z dna to, co przywarło. Dodaj czosnek, imbir oraz resztę bezaru i mieszaj 1 minutę. Dołóż koncentrat i pomidory, po 3 minutach zaczną się rozpadać."]},
+  {"timer": 60,
+   "en": ["Simmer the meat", "Return the lamb to the pot with its juices, add the dried limes and salt and pour in the 1500 ml of water. Bring to the boil, cover and simmer over low heat for 60 minutes."],
+   "pl": ["Duś mięso", "Włóż jagnięcinę z powrotem razem z sokiem, dorzuć suszone limonki i sól, wlej 1500 ml wody. Zagotuj, przykryj i gotuj na małym ogniu 60 minut."]},
+  {"timer": 20,
+   "en": ["Add the firm vegetables", "Put in the potatoes and carrots and cook, covered, for 20 minutes. Press the limes against the side of the pot now and then to squeeze out their sour juice."],
+   "pl": ["Dorzuć ziemniaki i marchew", "Włóż ziemniaki i marchewki, gotuj pod przykryciem 20 minut. Od czasu do czasu przyciśnij limonki do ścianki garnka, żeby puściły kwaśny sok."]},
+  {"timer": 15,
+   "en": ["Finish with the soft ones", "Add the pumpkin and courgette and simmer for 15 minutes more, until all the vegetables are tender and the lamb gives way to a fork. The stew should be as thin as a hearty soup; add a little boiling water if it is not. Taste for salt."],
+   "pl": ["Dodaj dynię i cukinię", "Dołóż dynię oraz cukinię i gotuj jeszcze 15 minut, aż warzywa będą miękkie, a mięso da się bez oporu rozdzielić widelcem. Gulasz powinien być rzadki jak treściwa zupa. Jeśli za bardzo zgęstniał, dolej trochę wrzątku. Sprawdź, czy nie brakuje soli."]},
+  {"timer": 5,
+   "en": ["Layer with the bread", "Break the regag into large pieces. Put a third in a deep serving dish and ladle over some broth; repeat twice. Arrange the lamb and vegetables on top, pour over the rest of the broth and leave for 5 minutes, so that the bread softens. Scatter with the coriander and serve."],
+   "pl": ["Przełóż chlebem", "Połam regag na duże kawałki. Jedną trzecią ułóż w głębokim półmisku i polej wywarem z gulaszu, powtórz jeszcze dwa razy. Na wierzchu rozłóż mięso z warzywami, wlej resztę sosu i odczekaj 5 minut, aż chleb zmięknie. Posyp kolendrą i podawaj."]}
+ ]
+}

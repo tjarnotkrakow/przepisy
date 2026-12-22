@@ -1,0 +1,79 @@
+{
+ "slug": "rechta",
+ "category": "Main",
+ "country": "Algeria",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 65, "cook": 90, "rest": 30},
+ "serves": 6,
+ "kcal_est": 950,
+ "en": {
+  "title": "Rechta",
+  "subtitle": "Steamed flat noodles with chicken, turnips and chickpeas in a white cinnamon sauce",
+  "cuisine": "Algerian",
+  "tags": ["chicken", "noodles", "steamed", "festive"],
+  "intro": "Families in Algiers cook rechta for the Prophet's birthday, for Ashura and for weddings. The noodles are cut fine and never boiled: they are steamed twice over the pot, like couscous, moistened with broth in between and buttered at the end, so each strand stays separate. The sauce is called white because it has no tomato, only onion, cinnamon and chicken, with turnips that turn sweet as they cook.",
+  "chef_tip": "Ready-made rechta is sold in North African shops. You can also use 700 g of fresh thin egg tagliatelle, steamed in the same way. Smen, aged Maghrebi butter, gives a stronger flavour than clarified butter; two tablespoons are enough.",
+  "make_ahead": "Cut noodles dry well on a floured cloth and keep for a day. The sauce without courgettes can be cooked the day before.",
+  "pairing": "Cold leben or buttermilk, or lemonade with a little orange blossom water.",
+  "inspired_by": "Festive cooking in Algiers"
+ },
+ "pl": {
+  "title": "Rechta",
+  "subtitle": "Cienki makaron na parze z kurczakiem, białą rzepą i ciecierzycą w jasnym sosie z cynamonem",
+  "cuisine": "algierska",
+  "tags": ["kurczak", "kluski i nudle", "na parze", "na święta"],
+  "intro": "W Algierze rechtę gotuje się na urodziny Proroka, na Aszurę i na wesela. Cienko pokrojonego makaronu nie wrzuca się do wody, tylko dwa razy gotuje na parze, tak jak kuskus. W połowie skrapia się go wywarem, a na koniec miesza z masłem, żeby się nie sklejał. Sos nazywa się białym, bo nie ma w nim pomidorów. Jest cebula, cynamon, kurczak i rzepa, która po ugotowaniu robi się słodka.",
+  "chef_tip": "Gotową rechtę można dostać w sklepach z żywnością z Maghrebu. Zastąpi ją też 700 g świeżego, cienkiego tagliatelle, ugotowanego na parze tak samo. Smen, czyli dojrzewające masło z Maghrebu, ma ostrzejszy smak niż klarowane i wystarczą 2 łyżki.",
+  "make_ahead": "Pokrojony makaron może schnąć cały dzień na ściereczce podsypanej mąką. Sos bez cukinii ugotuj dzień wcześniej.",
+  "pairing": "Zimny leben lub maślanka albo lemoniada z odrobiną wody z kwiatu pomarańczy.",
+  "inspired_by": "odświętna kuchnia Algieru"
+ },
+ "ingredients": [
+  {"en": "For the noodles", "pl": "Makaron", "items": [
+   [500, "g", "plain flour", "ordinary white", "mąka pszenna", "typ 500 lub 550"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [230, "ml", "warm water", "", "ciepła woda", ""],
+   [40, "g", "cornflour", "for dusting", "skrobia kukurydziana", "do podsypywania"],
+   [2, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [60, "g", "clarified butter", "", "masło klarowane", ""]
+  ]},
+  {"en": "For the chicken and sauce", "pl": "Kurczak i sos", "items": [
+   [1500, "g", "bone-in chicken thighs", "6 large ones", "udka kurczaka z kością i skórą", "6 dużych"],
+   [1, "tbsp", "clarified butter", "or smen", "masło klarowane", "albo smen"],
+   [2, "", "onions", "about 180 g each, grated", "cebule", "po ok. 180 g, starte"],
+   [2, "", "garlic cloves", "grated", "ząbki czosnku", "starte"],
+   [2, "", "cinnamon sticks", "", "laski cynamonu", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1500, "ml", "water", "", "woda", ""],
+   [600, "g", "turnips", "peeled, cut into wedges", "rzepa biała", "obrana, w ósemkach"],
+   [2, "", "courgettes", "about 200 g each, cut into 6 cm batons", "cukinie", "po ok. 200 g, w słupkach długości 6 cm"],
+   [240, "g", "tinned chickpeas", "drained weight", "ciecierzyca z puszki", "waga po odsączeniu"],
+   [0.5, "tsp", "ground cinnamon", "", "cynamon mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the dough", "Mix the flour with 1 teaspoon of salt, pour in the warm water and knead for 10 minutes into a firm, smooth dough. Divide into 4 pieces, wrap in cling film and rest for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z 1 łyżeczką soli, wlej ciepłą wodę i zagniataj 10 minut, aż ciasto będzie twarde i gładkie. Podziel na 4 części, zawiń w folię i daj mu odpocząć 30 minut."]},
+  {"timer": null,
+   "en": ["Roll and cut the noodles", "Roll each piece out about 1 mm thick, by hand or with a pasta machine, dusting with cornflour. Leave the sheets on a cloth for 10 minutes to dry a little, then roll them up loosely and cut into strips 2–3 mm wide. Shake the noodles loose and dust them again."],
+   "pl": ["Rozwałkuj i pokrój makaron", "Każdą część rozwałkuj na grubość około 1 mm, ręcznie albo maszynką, podsypując skrobią. Zostaw płaty na 10 minut na ściereczce, żeby lekko przeschły, a potem luźno zwiń i pokrój w paski szerokości 2–3 mm. Rozrzuć makaron palcami i znów oprósz skrobią."]},
+  {"timer": 40,
+   "en": ["Start the chicken", "In a large pot that fits under your steamer melt 1 tablespoon of clarified butter. Colour the chicken lightly for 4 minutes on each side, then add the onions, garlic, cinnamon sticks, pepper and 2 teaspoons of salt and stir for 2 minutes. Pour in the 1500 ml of water, bring to the boil, cover and simmer for 30 minutes."],
+   "pl": ["Nastaw kurczaka", "W dużym garnku, na którym zmieści się wkład do gotowania na parze, rozpuść 1 łyżkę masła klarowanego. Lekko obsmaż udka, po 4 minuty z każdej strony, dodaj cebulę, czosnek, laski cynamonu, pieprz i 2 łyżeczki soli, mieszaj 2 minuty. Wlej 1500 ml wody, zagotuj, przykryj i gotuj na małym ogniu 30 minut."]},
+  {"timer": 15,
+   "en": ["Steam the noodles once", "Shake the cornflour off the noodles, toss them with the sunflower oil and pile them loosely in the oiled steamer basket. Add the turnips to the pot, set the basket on top and steam uncovered for 15 minutes, counting from the moment steam comes through the noodles."],
+   "pl": ["Ugotuj makaron na parze", "Strząśnij z makaronu nadmiar skrobi, wymieszaj go z olejem słonecznikowym i luźno ułóż w natłuszczonym wkładzie. Do garnka wrzuć rzepę, na wierzchu ustaw wkład i gotuj na parze bez przykrycia 15 minut, licząc od chwili, gdy para zacznie przechodzić przez makaron."]},
+  {"timer": 20,
+   "en": ["Moisten and steam again", "Tip the noodles into a wide bowl. Sprinkle with 150 ml of broth from the pot, separate the strands with a fork and wait 5 minutes while they drink it up. Put the courgettes and chickpeas in the pot, set the noodles over it again and steam for 15–20 minutes, until they are tender."],
+   "pl": ["Skrop i gotuj drugi raz", "Przełóż makaron do szerokiej miski. Skrop go 150 ml wywaru z garnka, rozdziel widelcem i poczekaj 5 minut, aż wchłonie płyn. Do garnka włóż cukinię i ciecierzycę, ustaw nad nim z powrotem makaron i gotuj na parze 15–20 minut, aż będzie miękki."]},
+  {"timer": 5,
+   "en": ["Butter the noodles", "Return the noodles to the bowl, add the 60 g of clarified butter and the ground cinnamon and toss until every strand shines. Check that the chicken comes away from the bone (at least 74°C) and boil the sauce uncovered for 5 minutes if it is thin. Taste for salt."],
+   "pl": ["Wymieszaj makaron z masłem", "Przełóż makaron znów do miski, dodaj 60 g masła klarowanego i mielony cynamon i mieszaj, aż wszystkie nitki będą błyszczeć. Sprawdź, czy mięso odchodzi od kości (co najmniej 74°C). Jeśli sos jest wodnisty, odparuj go bez przykrycia przez 5 minut. W razie potrzeby dosól."]},
+  {"timer": null,
+   "en": ["Arrange and serve", "Heap the noodles on a large warm platter and ladle over some of the sauce. Put the chicken in the middle, with the turnips, courgettes and chickpeas around it. Serve the rest of the sauce in a bowl, since the noodles go on soaking it up."],
+   "pl": ["Ułóż na półmisku", "Makaron usyp na dużym, podgrzanym półmisku i polej częścią sosu. Na środku połóż kurczaka, dookoła rzepę, cukinię i ciecierzycę. Resztę sosu podaj osobno, bo makaron cały czas go wchłania."]}
+ ]
+}

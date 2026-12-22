@@ -1,0 +1,71 @@
+{
+ "slug": "patishapta",
+ "category": "Dessert",
+ "country": "Bangladesh",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 45, "rest": 30},
+ "serves": 6,
+ "kcal_est": 500,
+ "en": {
+  "title": "Patishapta Pitha",
+  "subtitle": "Thin rice-flour crepes rolled around a sticky coconut and palm sugar filling",
+  "cuisine": "Bangladeshi",
+  "tags": ["pancakes", "coconut", "winter", "rolls"],
+  "intro": "January in Bengal is pitha season: the new rice has been milled, date palm sap has been boiled into dark, smoky sugar, and every family makes its own sweet cakes. Patishapta is the quickest of them, a soft pancake with a slightly sandy bite from the rice flour, wrapped round coconut cooked in caramel.",
+  "chef_tip": "The best sugar here is nolen gur, date palm jaggery, sold in winter in Bengali shops; it tastes of smoke and toffee. Ordinary palm sugar or dark muscovado comes close.",
+  "make_ahead": "The filling keeps for 4 days in the fridge. Rolled crepes are good at room temperature for a day; warm them for a minute in a dry pan.",
+  "pairing": "Hot milky tea with ginger.",
+  "inspired_by": "Bengali winter pitha making"
+ },
+ "pl": {
+  "title": "Patishapta pitha",
+  "subtitle": "Cienkie naleśniki z mąki ryżowej zwinięte z kokosem i cukrem palmowym",
+  "cuisine": "bangladeska",
+  "tags": ["naleśniki", "kokos", "zima", "zawijane"],
+  "intro": "Styczeń to w Bengalu pora na pithy, czyli domowe słodkości z ryżu z nowych zbiorów. Wtedy też z soku palmy daktylowej warzy się ciemny cukier, który pachnie dymem. Patishaptę robi się najszybciej ze wszystkich. To miękki naleśnik, dzięki mące ryżowej lekko ziarnisty, a w środku ma kokos usmażony w karmelu.",
+  "chef_tip": "Najlepszy będzie nolen gur, zimowy cukier z palmy daktylowej ze sklepów z żywnością z Bangladeszu i Indii. Smakuje dymem i toffi. W zastępstwie weź zwykły cukier palmowy albo ciemne muscovado.",
+  "make_ahead": "Farsz postoi w lodówce 4 dni. Zwinięte naleśniki są dobre przez cały dzień w temperaturze pokojowej, a na suchej patelni odgrzeją się w minutę.",
+  "pairing": "Gorąca herbata z mlekiem i imbirem.",
+  "inspired_by": "zimowe pithy z bengalskich domów"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [150, "g", "rice flour", "", "mąka ryżowa", ""],
+   [75, "g", "plain flour", "", "mąka pszenna", ""],
+   [50, "g", "semolina", "", "kasza manna", ""],
+   [30, "g", "granulated sugar", "", "cukier", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [500, "ml", "whole milk", "at room temperature", "mleko 3,2%", "w temperaturze pokojowej"]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [200, "g", "fresh grated coconut", "or frozen, thawed", "świeży tarty kokos", "albo mrożony, rozmrożony"],
+   [150, "g", "palm sugar", "date palm jaggery if possible, chopped", "cukier palmowy", "najlepiej z palmy daktylowej, posiekany"],
+   [100, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [0.5, "tsp", "ground cardamom", "", "kardamon mielony", ""]
+  ]},
+  {"en": "For frying", "pl": "Smażenie", "items": [
+   [2, "tbsp", "ghee", "or clarified butter", "ghee", "albo masło klarowane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Mix the batter", "Whisk the rice flour, plain flour, semolina, sugar and salt in a bowl. Pour in the 500 ml of milk gradually, whisking until there are no lumps. Leave for 30 minutes, so that the semolina and rice flour swell."],
+   "pl": ["Wymieszaj ciasto", "W misce wymieszaj mąkę ryżową, mąkę pszenną, kaszę mannę, cukier i sól. Stopniowo wlewaj 500 ml mleka i mieszaj trzepaczką, aż znikną grudki. Odstaw na 30 minut, żeby kasza i mąka ryżowa napęczniały."]},
+  {"timer": 12,
+   "en": ["Cook the filling", "Melt the palm sugar with the 100 ml of milk in a wide pan over a low heat. Add the coconut and cook over a medium heat for 10–12 minutes, stirring, until the mixture is sticky, leaves the sides of the pan and holds together when pressed. Stir in the cardamom and cool."],
+   "pl": ["Usmaż farsz", "Na szerokiej patelni rozpuść cukier palmowy w 100 ml mleka na małym ogniu. Dodaj kokos i smaż na średnim ogniu 10–12 minut, mieszając, aż masa będzie klejąca, zacznie odchodzić od ścianek i nie rozpadnie się po ściśnięciu. Wmieszaj kardamon i ostudź."]},
+  {"timer": null,
+   "en": ["Shape the filling", "Divide the coconut mixture into 12 portions and squeeze each into a finger about 10 cm long. This makes rolling much faster, because the crepe has to be filled while it is still in the pan."],
+   "pl": ["Uformuj wałeczki", "Podziel masę kokosową na 12 części i z każdej uformuj w dłoni wałeczek długości około 10 cm. Dzięki temu zwijanie pójdzie sprawnie, a naleśnik trzeba napełnić, póki leży jeszcze na patelni."]},
+  {"timer": 2,
+   "en": ["Fry the first crepe", "Stir the batter from the bottom, as the flour sinks. Heat a 20 cm non-stick pan over a medium-low heat and wipe it with a little ghee. Pour in about 55 ml of batter, tilt to spread it thinly and cook for about 2 minutes, until the top is dry and the edges lift. Do not turn it over."],
+   "pl": ["Usmaż pierwszy naleśnik", "Zamieszaj ciasto od dna, bo mąka opada. Patelnię z powłoką nieprzywierającą o średnicy 20 cm rozgrzej na niezbyt dużym ogniu i posmaruj odrobiną ghee. Wlej około 55 ml ciasta, rozprowadź je cienko, przechylając patelnię, i smaż mniej więcej 2 minuty, aż wierzch przeschnie, a brzegi zaczną odstawać. Nie przewracaj."]},
+  {"timer": null,
+   "en": ["Fill and roll", "Lay a finger of filling near one edge, fold the crepe over it and roll it up in the pan. Press lightly with the spatula and leave for 30 seconds, seam side down, until faintly golden. Move to a plate."],
+   "pl": ["Nałóż farsz i zwiń", "Połóż wałeczek kokosa blisko brzegu, przykryj go ciastem i zwiń naleśnik w rulon, nie zdejmując z patelni. Lekko dociśnij łopatką i zostaw na 30 sekund złączeniem do dołu, żeby się delikatnie zezłocił. Przełóż na talerz."]},
+  {"timer": null,
+   "en": ["Cook the rest and serve", "Make the remaining 11 in the same way, stirring the batter and wiping the pan with ghee each time. If the batter thickens, loosen it with a spoonful of water or milk. Serve 2 per person, warm or at room temperature."],
+   "pl": ["Usmaż resztę i podaj", "Tak samo przygotuj pozostałe 11 sztuk. Za każdym razem zamieszaj ciasto i natłuść patelnię, a gdyby ciasto zgęstniało, dolej łyżkę wody lub mleka. Podawaj po 2 na osobę, ciepłe albo w temperaturze pokojowej."]}
+ ]
+}

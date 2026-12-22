@@ -1,0 +1,67 @@
+{
+ "slug": "quindim",
+ "category": "Dessert",
+ "country": "Brazil",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 40, "rest": 140},
+ "serves": 8,
+ "kcal_est": 370,
+ "en": {
+  "title": "Quindim",
+  "subtitle": "Glossy yellow egg-yolk and coconut custards baked in small moulds",
+  "cuisine": "Brazilian",
+  "tags": ["coconut", "eggs", "for guests", "make ahead"],
+  "intro": "Quindim comes from Bahia, where Portuguese egg-yolk sweets met local coconut. In the oven the coconut rises and browns, and the yolks and sugar set underneath; turned out, the dessert has a chewy coconut base and a glassy yellow top. It is very sweet and rich, so a small portion is enough.",
+  "chef_tip": "Pass the egg yolks through a sieve and do not whisk them, only stir. That way the top stays smooth, without foam, and does not smell of egg. The colour depends on the yolks, so buy good free-range eggs.",
+  "make_ahead": "Quindins keep for 3 days in the fridge, best left in their moulds. Freeze the leftover egg whites and use them for a pavlova.",
+  "pairing": "Black coffee without sugar, which balances the sweetness best.",
+  "inspired_by": "sweets of Bahia"
+ },
+ "pl": {
+  "title": "Quindim",
+  "subtitle": "Lśniące kokosowe babeczki z żółtek i cukru, pieczone w małych foremkach",
+  "cuisine": "brazylijska",
+  "tags": ["kokos", "jajka", "dla gości", "do zrobienia wcześniej"],
+  "intro": "Quindim pochodzi z Bahii, gdzie do portugalskich słodyczy z żółtek zaczęto dodawać miejscowy kokos. W piekarniku wiórki wypływają na wierzch i się rumienią, a pod spodem ścinają się żółtka z cukrem. Po odwróceniu deser ma lekko ciągnący się kokosowy spód i szklisty żółty wierzch. Jest bardzo słodki, dlatego porcje są małe.",
+  "chef_tip": "Żółtka przetrzyj przez sito i tylko mieszaj, nie ubijaj. Dzięki temu wierzch będzie gładki, bez piany, a deser nie będzie pachniał jajkiem. Kolor zależy od żółtek, więc kup dobre jajka z wolnego wybiegu.",
+  "make_ahead": "Quindim wytrzyma w lodówce 3 dni, najlepiej w foremkach. Białka, które zostaną, zamroź i wykorzystaj na bezę, np. pavlovą.",
+  "pairing": "Czarna kawa bez cukru, najlepsza do tak słodkiego deseru.",
+  "inspired_by": "słodycze z Bahii"
+ },
+ "ingredients": [
+  {"en": "For the moulds", "pl": "Foremki", "items": [
+   [15, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [2, "tbsp", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [null, "", "hot water", "for the water bath", "gorąca woda", "do kąpieli wodnej"]
+  ]},
+  {"en": "For the custard", "pl": "Masa", "items": [
+   [100, "g", "desiccated coconut", "unsweetened", "wiórki kokosowe", "niesłodzone"],
+   [200, "ml", "coconut milk", "full-fat", "mleczko kokosowe", "pełnotłuste"],
+   [10, "", "egg yolks", "from large eggs", "żółtek", "z dużych jajek"],
+   [200, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [50, "g", "unsalted butter", "melted and cooled", "masło", "roztopione i przestudzone"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Soak the coconut", "Mix the desiccated coconut with the coconut milk and leave for 20 minutes, so that it softens and swells."],
+   "pl": ["Namocz wiórki", "Wymieszaj wiórki z mleczkiem kokosowym i odstaw na 20 minut, żeby zmiękły i napęczniały."]},
+  {"timer": null,
+   "en": ["Prepare the moulds", "Heat the oven to 160°C fan. Grease 8 small moulds or ramekins (about 100 ml each) thickly with the soft butter and coat them with the 2 tablespoons of sugar. This gives the glossy top."],
+   "pl": ["Przygotuj foremki", "Nagrzej piekarnik do 160°C z termoobiegiem. Wysmaruj grubo miękkim masłem 8 foremek lub kokilek (po około 100 ml) i wysyp je 2 łyżkami cukru. To dzięki temu wierzch będzie błyszczał."]},
+  {"timer": null,
+   "en": ["Mix the custard", "Press the egg yolks through a sieve into a bowl. Stir in 200 g of sugar and the salt with a spatula, then the melted butter and the soaked coconut. Do not whisk, or the custard will be full of bubbles."],
+   "pl": ["Wymieszaj masę", "Przetrzyj żółtka przez sito do miski. Mieszając szpatułką, dodaj 200 g cukru i sól, potem roztopione masło i namoczone wiórki. Nie używaj miksera ani trzepaczki, żeby nie napowietrzyć masy."]},
+  {"timer": 40,
+   "en": ["Bake in a water bath", "Divide the mixture between the moulds and stand them in a deep tray. Pour in hot water to halfway up the moulds and bake for 35–40 minutes, until the coconut is golden and the custard has set."],
+   "pl": ["Piecz w kąpieli wodnej", "Rozlej masę do foremek i ustaw je w głębokiej blasze. Wlej do niej gorącą wodę, do połowy wysokości foremek, i piecz 35–40 minut, aż kokos się zezłoci, a masa się zetnie."]},
+  {"timer": 120,
+   "en": ["Chill", "Take the moulds out of the water, leave to cool and then chill for at least 2 hours. Warm quindim falls apart when turned out."],
+   "pl": ["Schłodź", "Wyjmij foremki z wody, ostudź, a potem wstaw do lodówki na co najmniej 2 godziny. Ciepły quindim rozpada się przy wyjmowaniu."]},
+  {"timer": null,
+   "en": ["Turn out", "Dip each mould in hot water for a few seconds, run a thin knife around the edge and turn out onto a plate, glossy side up. Serve cold."],
+   "pl": ["Wyjmij z foremek", "Zanurz każdą foremkę na kilka sekund w gorącej wodzie, obkrój brzeg cienkim nożem i odwróć na talerzyk, błyszczącą stroną do góry. Podawaj na zimno."]}
+ ]
+}

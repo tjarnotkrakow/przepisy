@@ -1,0 +1,85 @@
+{
+ "slug": "birria-de-res",
+ "category": "Main",
+ "country": "Mexico",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 220, "rest": 0},
+ "serves": 6,
+ "kcal_est": 590,
+ "en": {
+  "title": "Birria de res",
+  "subtitle": "Beef shin and chuck braised in a brick-red broth of guajillo and ancho chillies",
+  "cuisine": "Mexican",
+  "tags": ["beef", "stew", "slow-cooked", "for guests"],
+  "intro": "Birria began in Jalisco as a goat dish for weddings and feast days; the beef version comes from the taco stands of Tijuana. Mild dried chillies colour the broth and make it taste of raisins and smoke rather than fire, with vinegar, cinnamon and cloves in the background. Eat it as a stew, with a tortilla in one hand and lime squeezed over the bowl.",
+  "chef_tip": "Shin brings the gelatine that makes the broth sticky, chuck brings the meat; use both if you can. To make quesabirria, dip the tortillas in the red fat from the top of the pot, fill them with cheese and shredded meat and fry until crisp.",
+  "make_ahead": "Cook it a day ahead: the flavour improves and the fat is easy to lift off when cold. It keeps for 3 days in the fridge and 3 months in the freezer.",
+  "pairing": "A Mexican lager with lime, or tamarind agua fresca.",
+  "inspired_by": "birrierías of Jalisco and Tijuana"
+ },
+ "pl": {
+  "title": "Birria de res",
+  "subtitle": "Pręga i łopatka wołowa duszone w ceglastym bulionie z papryczek guajillo i ancho",
+  "cuisine": "meksykańska",
+  "tags": ["wołowina", "gulasz", "długo gotowane", "dla gości"],
+  "intro": "W stanie Jalisco birrię gotuje się z koźliny, na wesela i większe święta. Wołowa rozsławiła stoiska z tacos w Tijuanie. Suszone papryczki, których tu nie brakuje, są łagodne: barwią bulion na czerwono i smakują trochę jak rodzynki, trochę jak dym. Do tego ocet, cynamon i goździki. Je się łyżką, z tortillą w drugiej ręce i limonką wyciśniętą prosto do miski.",
+  "chef_tip": "Pręga ma dużo kolagenu i to od niej bulion zrobi się lepki, a łopatka daje porządny kawałek mięsa, dlatego warto wziąć obie. Z reszty zrób quesabirrię: tortillę zamocz w czerwonym tłuszczu z wierzchu garnka, włóż ser i poszarpane mięso, złóż i usmaż na chrupko.",
+  "make_ahead": "Ugotuj dzień wcześniej. Smak będzie lepszy, a zastygły tłuszcz łatwo zdejmiesz z wierzchu. W lodówce wytrzyma 3 dni, w zamrażarce 3 miesiące.",
+  "pairing": "Meksykański lager z limonką albo woda z tamaryndowcem i lodem.",
+  "inspired_by": "birrierías z Jalisco i Tijuany"
+ },
+ "ingredients": [
+  {"en": "For the chilli paste", "pl": "Pasta z chili", "items": [
+   [8, "", "guajillo chillies", "about 50 g in total", "suszonych papryczek guajillo", "razem około 50 g"],
+   [3, "", "ancho chillies", "about 40 g in total", "suszone papryczki ancho", "razem około 40 g"],
+   [500, "ml", "boiling water", "for soaking the chillies", "wrzątek", "do namoczenia papryczek"],
+   [400, "g", "tomatoes", "", "pomidory", ""],
+   [1, "", "white onion", "about 120 g, quartered", "biała cebula", "około 120 g, w ćwiartkach"],
+   [6, "", "garlic cloves", "unpeeled", "ząbków czosnku", "w łupinach"],
+   [60, "ml", "apple cider vinegar", "", "ocet jabłkowy", ""],
+   [1, "tsp", "cumin seeds", "", "kmin rzymski (kumin)", ""],
+   [4, "", "cloves", "", "goździki", ""],
+   [1, "tsp", "black peppercorns", "", "ziarna czarnego pieprzu", ""],
+   [2, "tsp", "Mexican oregano", "or ordinary dried oregano", "oregano meksykańskie", "albo zwykłe suszone oregano"]
+  ]},
+  {"en": "For the stew", "pl": "Mięso i bulion", "items": [
+   [700, "g", "beef shin", "boneless, in 6 cm chunks", "pręga wołowa", "bez kości, w kawałkach 6 cm"],
+   [500, "g", "beef chuck", "in 6 cm chunks", "łopatka wołowa", "w kawałkach 6 cm"],
+   [3, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tbsp", "neutral oil", "for browning", "olej o neutralnym smaku", "do obsmażenia mięsa"],
+   [1500, "ml", "water", "", "woda", ""],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [3, "", "bay leaves", "", "liście laurowe", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [18, "", "corn tortillas", "12–15 cm across", "tortilli kukurydzianych", "o średnicy 12–15 cm"],
+   [1, "", "white onion", "finely chopped", "biała cebula", "drobno posiekana"],
+   [30, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [3, "", "limes", "cut into wedges", "limonki", "pokrojone w ćwiartki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Toast and soak the chillies", "Wipe the guajillo and ancho chillies, pull off the stalks and shake out the seeds. Press them flat in a dry pan over medium heat for 10–15 seconds on each side, until they smell toasted but have not blackened. Cover with the boiling water and leave for 20 minutes."],
+   "pl": ["Upraż i namocz papryczki", "Przetrzyj papryczki guajillo i ancho, oderwij ogonki i wytrząśnij pestki. Dociskaj je łopatką do suchej patelni na średnim ogniu, po 10–15 sekund z każdej strony. Mają pachnieć, ale nie mogą sczernieć, bo zgorzknieją. Zalej wrzątkiem i odstaw na 20 minut."]},
+  {"timer": 10,
+   "en": ["Char the vegetables", "In the same pan, dry-roast the whole tomatoes, onion quarters and unpeeled garlic for about 10 minutes, turning them, until they are blistered and marked with black spots. Peel the garlic. Toast the cumin, cloves and peppercorns for 30 seconds."],
+   "pl": ["Przypiecz warzywa", "Na tej samej suchej patelni opiekaj całe pomidory, ćwiartki cebuli i czosnek w łupinach około 10 minut. Obracaj je, aż skórka popęka i pojawią się czarne plamki. Czosnek obierz. Na koniec praż kumin, goździki i pieprz przez 30 sekund."]},
+  {"timer": null,
+   "en": ["Blend the paste", "Drain the chillies and throw away the water, which is bitter. Blend them with the tomatoes, onion, garlic, vinegar, toasted spices, oregano and 200 ml of the 1500 ml of water until completely smooth. If your blender leaves bits of skin, push the paste through a sieve."],
+   "pl": ["Zmiksuj pastę", "Odcedź papryczki, a wodę wylej, bo jest gorzka. Zmiksuj je z pomidorami, cebulą, czosnkiem, octem, prażonymi przyprawami, oregano i 200 ml z przygotowanych 1500 ml wody. Pasta ma być zupełnie gładka. Jeśli zostały w niej kawałki skórek, przetrzyj ją przez sito."]},
+  {"timer": 15,
+   "en": ["Brown the beef", "Season the shin and chuck with 2 teaspoons of the salt. Heat the oil in a large heavy pot and brown the beef in two batches, 6–7 minutes each, until it has a dark crust. Take it out."],
+   "pl": ["Obsmaż wołowinę", "Posól pręgę i łopatkę 2 łyżeczkami soli. W dużym garnku z grubym dnem rozgrzej olej i obsmaż mięso w dwóch partiach, po 6–7 minut, aż mocno się zrumieni. Wyjmij je na talerz."]},
+  {"timer": 5,
+   "en": ["Fry the paste", "Pour the chilli paste into the hot fat; stand back, it spits. Stir for 5 minutes over medium heat, scraping up the brown bits, until it darkens and thickens."],
+   "pl": ["Podsmaż pastę", "Wlej pastę z chili na gorący tłuszcz, ale ostrożnie, bo pryska. Smaż 5 minut na średnim ogniu, mieszając i zeskrobując z dna to, co przywarło, aż pasta ściemnieje i zgęstnieje."]},
+  {"timer": 165,
+   "en": ["Braise the meat", "Return the beef, add the remaining 1300 ml of water, the last teaspoon of salt, the cinnamon stick and bay leaves. Bring to the boil, cover and simmer very gently for 2 hours 45 minutes, until the shin can be pulled apart with a spoon."],
+   "pl": ["Duś do miękkości", "Włóż mięso z powrotem, wlej pozostałe 1300 ml wody, wsyp ostatnią łyżeczkę soli, dorzuć laskę cynamonu i liście laurowe. Zagotuj, przykryj i duś na bardzo małym ogniu 2 godziny 45 minut, aż pręga da się rozdzielić łyżką."]},
+  {"timer": null,
+   "en": ["Shred and serve", "Remove the cinnamon and bay leaves and skim off some of the red fat. Pull the beef into large pieces, divide between bowls and ladle over the hot broth. Top with chopped onion and coriander. Serve with lime wedges and 3 warm tortillas per person."],
+   "pl": ["Podziel mięso i podaj", "Wyjmij cynamon i liście laurowe, zbierz z wierzchu część czerwonego tłuszczu. Porozrywaj mięso na duże kawałki, rozłóż do misek i zalej gorącym bulionem. Posyp cebulą i kolendrą. Podaj z ćwiartkami limonki i ciepłymi tortillami, po 3 na osobę."]}
+ ]
+}

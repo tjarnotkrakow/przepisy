@@ -1,0 +1,80 @@
+{
+ "slug": "poulet-dg",
+ "category": "Main",
+ "country": "Cameroon",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 80, "rest": 30},
+ "serves": 6,
+ "kcal_est": 860,
+ "en": {
+  "title": "Poulet DG",
+  "subtitle": "Browned chicken with fried ripe plantains, green beans, carrots and peppers",
+  "cuisine": "Cameroonian",
+  "tags": ["chicken", "for guests", "family dinner", "party"],
+  "intro": "DG stands for directeur général, the managing director, because chicken with this many trimmings was once a dish for the boss. Today Cameroonians cook it for guests, birthdays and Sundays. Sweet fried plantain soaks up a sauce of tomato, ginger and white pepper, and the vegetables stay a little firm. No rice or bread is needed; the plantain is the starch.",
+  "chef_tip": "Choose plantains that are yellow with black spots. Green ones stay dry and floury, and fully black ones fall apart when you toss everything together.",
+  "make_ahead": "Cook the chicken in its sauce a day ahead. Fry the plantains and add the vegetables on the day, because both go soft on standing.",
+  "pairing": "A light, fruity red such as Beaujolais. In Cameroon it would be a cold beer.",
+  "inspired_by": "Sunday cooking in Douala and Yaoundé"
+ },
+ "pl": {
+  "title": "Poulet DG",
+  "subtitle": "Kurczak ze smażonymi plantanami, fasolką szparagową, marchewką i papryką w sosie pomidorowym",
+  "cuisine": "kameruńska",
+  "tags": ["kurczak", "dla gości", "rodzinny obiad", "na imprezę"],
+  "intro": "DG to skrót od „directeur général”, czyli dyrektor generalny. Kurczak z tyloma dodatkami był kiedyś daniem dla szefa, dziś gotuje się go dla gości, na urodziny i w niedzielę. Słodkie smażone plantany wciągają sos z pomidorów, imbiru i białego pieprzu, a warzywa zostają lekko jędrne. Ryżu ani chleba już się nie podaje, wystarczą plantany.",
+  "chef_tip": "Kup plantany żółte w czarne plamy. Zielone po usmażeniu są suche i mączyste, a całkiem czarne rozpadną się przy mieszaniu.",
+  "make_ahead": "Kurczaka w sosie ugotuj dzień wcześniej. Plantany usmaż, a warzywa dodaj w dniu podania, bo jedno i drugie z czasem mięknie.",
+  "pairing": "Lekkie, owocowe czerwone wino, choćby beaujolais. Kameruńczycy wybraliby zimne piwo.",
+  "inspired_by": "niedzielne obiady w Duali i Jaunde"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [1500, "g", "bone-in chicken thighs", "about 12 small pieces", "udka kurczaka z kością i skórą", "ok. 12 małych kawałków"],
+   [5, "", "garlic cloves", "crushed", "ząbków czosnku", "roztartych"],
+   [25, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [1.5, "tsp", "ground white pepper", "", "biały pieprz mielony", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tbsp", "groundnut oil", "", "olej arachidowy", ""]
+  ]},
+  {"en": "For the plantains", "pl": "Plantany", "items": [
+   [4, "", "plantains", "yellow with black spots, about 280 g each with skin", "plantany", "żółte w czarne plamy, po ok. 280 g ze skórką"],
+   [300, "ml", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"]
+  ]},
+  {"en": "For the sauce and vegetables", "pl": "Sos i warzywa", "items": [
+   [1, "", "onion", "sliced", "cebula", "w piórkach"],
+   [1, "", "leek", "white and pale green part, sliced", "por", "biała i jasnozielona część, w plasterkach"],
+   [400, "g", "tomatoes", "grated or finely chopped", "pomidory", "starte albo drobno posiekane"],
+   [300, "ml", "chicken stock", "", "bulion drobiowy", ""],
+   [3, "", "carrots", "about 80 g each, in 5 mm slices", "marchewki", "po ok. 80 g, w plasterkach po 5 mm"],
+   [250, "g", "green beans", "cut into 4 cm lengths", "fasolka szparagowa", "w kawałkach po 4 cm"],
+   [1, "", "red pepper", "in 2 cm squares", "czerwona papryka", "w kwadratach 2 cm"],
+   [1, "", "green pepper", "in 2 cm squares", "zielona papryka", "w kwadratach 2 cm"],
+   [20, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Season the chicken", "Rub the chicken thighs with the garlic, ginger, white pepper and 1½ teaspoons of the salt. Leave for 30 minutes while you cut the vegetables."],
+   "pl": ["Przypraw kurczaka", "Natrzyj udka czosnkiem, imbirem, białym pieprzem i 1½ łyżeczki soli. Zostaw na 30 minut, a w tym czasie pokrój warzywa."]},
+  {"timer": 15,
+   "en": ["Fry the plantains", "Peel the plantains and cut them on the slant into slices 1.5 cm thick. Heat the neutral oil in a deep frying pan to 170°C and fry them in three batches, about 5 minutes each, turning once, until golden brown. Drain on kitchen paper."],
+   "pl": ["Usmaż plantany", "Obierz plantany i pokrój je ukośnie na plastry grubości 1,5 cm. Na głębokiej patelni rozgrzej olej do smażenia do 170°C. Smaż w trzech partiach, każdą około 5 minut, z obu stron na złotobrązowo. Odsącz na ręczniku papierowym."]},
+  {"timer": 14,
+   "en": ["Brown the chicken", "Heat the groundnut oil in a wide, heavy pot. Scrape the ginger and garlic off the chicken and keep them. Brown the thighs in two batches, skin side down first, about 7 minutes per batch, until deep golden. Lift out and pour off all but 2 tablespoons of the fat."],
+   "pl": ["Zrumień kurczaka", "W szerokim garnku z grubym dnem rozgrzej olej arachidowy. Zgarnij z mięsa imbir i czosnek, ale ich nie wyrzucaj. Obsmaż udka w dwóch partiach, zaczynając od skóry, po około 7 minut każdą, aż mocno się zezłocą. Wyjmij je i odlej tłuszcz, zostawiając 2 łyżki."]},
+  {"timer": 12,
+   "en": ["Cook down the sauce", "Soften the onion and leek in the same pot for 5 minutes. Add the reserved ginger and garlic and stir for a minute, then add the tomatoes. Cook for 6 minutes, until the liquid has gone and the sauce darkens."],
+   "pl": ["Podsmaż bazę sosu", "W tym samym garnku przez 5 minut szklij cebulę z porem. Dodaj odłożony imbir i czosnek, po minucie pomidory. Smaż 6 minut, aż sok odparuje, a sos ściemnieje."]},
+  {"timer": 20,
+   "en": ["Simmer the chicken", "Return the chicken to the pot, pour in the stock and add the remaining ½ teaspoon of salt. Cover and simmer for 20 minutes over a low heat, turning the pieces once."],
+   "pl": ["Duś kurczaka", "Włóż udka z powrotem do garnka, wlej bulion i dodaj ostatnie ½ łyżeczki soli. Duś pod przykryciem na małym ogniu 20 minut, raz odwracając mięso."]},
+  {"timer": 12,
+   "en": ["Add the vegetables", "Stir in the carrots and green beans, cover and cook for 7 minutes. Add the red and green peppers and cook for 5 minutes with the lid off, until the vegetables are just tender and the chicken is done (74°C at the bone)."],
+   "pl": ["Dodaj warzywa", "Wrzuć marchewki i fasolkę szparagową, przykryj i gotuj 7 minut. Dołóż czerwoną i zieloną paprykę i trzymaj na ogniu jeszcze 5 minut, już bez pokrywki. Warzywa mają być lekko jędrne, a mięso przy kości mieć 74°C."]},
+  {"timer": 4,
+   "en": ["Fold in the plantains", "Add the fried plantains and turn everything over gently with two spoons for 3–4 minutes, so that they heat through and soak up some sauce without breaking. Scatter with the parsley and bring the pot to the table."],
+   "pl": ["Wmieszaj plantany", "Dodaj usmażone plantany i przez 3–4 minuty delikatnie przekładaj wszystko dwiema łyżkami. Mają się zagrzać i napić sosu, ale nie rozpaść. Posyp natką i postaw garnek na stole."]}
+ ]
+}

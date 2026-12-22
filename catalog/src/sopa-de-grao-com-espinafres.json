@@ -1,0 +1,75 @@
+{
+ "slug": "sopa-de-grao-com-espinafres",
+ "category": "Soup",
+ "country": "Portugal",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 110, "rest": 720},
+ "serves": 6,
+ "kcal_est": 340,
+ "en": {
+  "title": "Sopa de Grão com Espinafres",
+  "subtitle": "Portuguese chickpea soup, partly blended, with spinach and olive oil",
+  "cuisine": "Portuguese",
+  "tags": ["vegan", "beans", "budget", "family dinner"],
+  "intro": "Many Portuguese meals still begin with soup, and this one is thick enough to be supper by itself. The chickpeas are cooked from dried and their water becomes the stock, which is why it tastes full without any meat. Part of the pot is blended with potato and carrot, the rest stays whole, and the spinach goes in for the last few minutes.",
+  "chef_tip": "Tinned chickpeas work on a weekday: use 3 tins (about 720 g drained), 1500 ml vegetable stock instead of the cooking water, and skip the first two steps. Whichever you use, season at the end, because the soup needs more salt than you expect.",
+  "make_ahead": "The blended soup without spinach keeps for 3 days in the fridge and 3 months in the freezer. It thickens a lot, so add water when you reheat it, then stir in fresh spinach.",
+  "pairing": "Broa, the Portuguese corn bread, and a light red from the Dão.",
+  "inspired_by": "Portuguese home cooking"
+ },
+ "pl": {
+  "title": "Sopa de grão com espinafres",
+  "subtitle": "Portugalska zupa z ciecierzycy i szpinaku, częściowo zmiksowana, z oliwą",
+  "cuisine": "portugalska",
+  "tags": ["wegańskie", "strączki", "tanie", "rodzinny obiad"],
+  "intro": "Portugalczycy jedzą zupę prawie codziennie, a ta z powodzeniem zastąpi cały obiad. Sucha ciecierzyca gotuje się długo, więc wywar powstaje przy okazji i nie potrzeba żadnej kostki. Część ziaren miksuje się z ziemniakami i marchewką na gęsty krem, a reszta zostaje w całości. Szpinak wrzuca się na ostatnie minuty, żeby zachował kolor.",
+  "chef_tip": "W tygodniu weź 3 puszki ciecierzycy (ok. 720 g po odsączeniu), a zamiast wody z gotowania 1500 ml bulionu warzywnego i pomiń dwa pierwsze kroki. W obu wersjach doprawiaj na końcu: ta zupa lubi więcej soli, niż się wydaje.",
+  "make_ahead": "Bazę bez szpinaku możesz trzymać 3 dni w lodówce albo 3 miesiące w zamrażarce. Mocno gęstnieje, więc przy podgrzewaniu dolej wody i dopiero wtedy wrzuć świeży szpinak.",
+  "pairing": "Chleb kukurydziany broa albo zwykły wiejski i lekkie czerwone wino z regionu Dão.",
+  "inspired_by": "portugalska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the chickpeas", "pl": "Ciecierzyca", "items": [
+   [300, "g", "dried chickpeas", "", "sucha ciecierzyca", ""],
+   [1500, "ml", "cold water", "for soaking", "zimna woda", "do moczenia"],
+   [1, "tsp", "bicarbonate of soda", "", "soda oczyszczona", ""],
+   [2000, "ml", "water", "for cooking", "woda", "do gotowania"],
+   [1, "", "bay leaf", "", "liść laurowy", ""]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [4, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "onion", "large, about 180 g, chopped", "cebula", "duża, ok. 180 g, posiekana"],
+   [3, "", "garlic cloves", "sliced", "ząbki czosnku", "w plasterkach"],
+   [2, "", "carrots", "about 200 g in total, sliced", "marchewki", "ok. 200 g razem, w plasterkach"],
+   [300, "g", "floury potatoes", "peeled, cut into 2 cm cubes", "ziemniaki mączyste", "obrane, w kostce 2 cm"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [250, "g", "spinach", "washed, thick stalks removed", "szpinak", "umyty, bez grubych łodyg"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"],
+   [1, "tbsp", "extra virgin olive oil", "to serve", "oliwa z oliwek extra virgin", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the chickpeas", "Put the chickpeas in a large bowl with the cold water and the bicarbonate of soda and leave for 12 hours. They will swell to more than twice their size. Drain and rinse them very well."],
+   "pl": ["Namocz ciecierzycę", "Wsyp ciecierzycę do dużej miski, zalej zimną wodą, dodaj sodę i zostaw na 12 godzin. Napęcznieje ponad dwukrotnie. Odcedź ją i bardzo dokładnie wypłucz."]},
+  {"timer": 75,
+   "en": ["Cook them until soft", "Cover the chickpeas with 2000 ml fresh water, add the bay leaf and bring to the boil. Skim off the foam and simmer half-covered for 60–90 minutes, until a chickpea squashes easily between two fingers. Drain over a bowl and keep the liquid; you need about 1500 ml, so top it up with water if necessary."],
+   "pl": ["Ugotuj do miękkości", "Zalej ciecierzycę 2000 ml świeżej wody, dodaj liść laurowy i zagotuj. Zbierz pianę i gotuj na małym ogniu pod uchyloną pokrywką 60–90 minut, aż ziarno łatwo rozgnieciesz w palcach. Odcedź i zachowaj wywar. Potrzebujesz go około 1500 ml, w razie czego uzupełnij wodą."]},
+  {"timer": 8,
+   "en": ["Soften the vegetables", "Warm 4 tablespoons of olive oil in a large pot over medium heat. Cook the onion for 6 minutes until translucent, then add the garlic and carrots and cook for 2 minutes more."],
+   "pl": ["Podsmaż warzywa", "W dużym garnku rozgrzej na średnim ogniu 4 łyżki oliwy. Szklij cebulę 6 minut, potem dorzuć czosnek i marchewki i smaż jeszcze 2 minuty."]},
+  {"timer": 20,
+   "en": ["Simmer with the potatoes", "Add the potatoes, half the chickpeas, the 1500 ml of cooking liquid and the salt. Simmer for about 20 minutes, until the potatoes and carrots are completely soft."],
+   "pl": ["Dodaj ziemniaki i wywar", "Włóż ziemniaki i połowę ciecierzycy, wlej 1500 ml wywaru i dodaj sól. Gotuj na małym ogniu około 20 minut, aż ziemniaki i marchewki będą zupełnie miękkie."]},
+  {"timer": null,
+   "en": ["Blend the base", "Take out the bay leaf if it has slipped in and blend the soup until smooth. It should run off the spoon like single cream; thin it with a little hot water if you need to."],
+   "pl": ["Zmiksuj bazę", "Sprawdź, czy w garnku nie został liść laurowy, i zmiksuj zupę na gładko. Powinna spływać z łyżki jak rzadka śmietana. Za gęstą rozcieńcz odrobiną gorącej wody."]},
+  {"timer": 4,
+   "en": ["Add chickpeas and spinach", "Stir in the remaining whole chickpeas and bring back to a simmer. Add the spinach by the handful and cook for 3–4 minutes, until wilted but still bright green."],
+   "pl": ["Dodaj ciecierzycę i szpinak", "Wsyp odłożoną ciecierzycę i znów zagotuj. Dorzucaj szpinak garściami i gotuj 3–4 minuty, aż zmięknie, ale będzie nadal żywo zielony."]},
+  {"timer": null,
+   "en": ["Season and serve", "Taste, add pepper and more salt if the soup seems flat, and ladle into bowls. Finish with the extra virgin olive oil, about ½ teaspoon per person."],
+   "pl": ["Dopraw i podaj", "Spróbuj, dodaj pieprz, a jeśli zupa wydaje się mdła, także trochę soli. Rozlej do misek i skrop oliwą extra virgin, mniej więcej po ½ łyżeczki na porcję."]}
+ ]
+}

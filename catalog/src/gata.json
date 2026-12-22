@@ -1,0 +1,75 @@
+{
+ "slug": "gata",
+ "category": "Dessert",
+ "country": "Armenia",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 35, "rest": 110},
+ "serves": 12,
+ "kcal_est": 480,
+ "en": {
+  "title": "Gata",
+  "subtitle": "Round, layered butter pastry with a sweet vanilla crumb and a scored top",
+  "cuisine": "Armenian",
+  "tags": ["pastry", "festive", "make ahead", "sharing"],
+  "intro": "Outside the monastery of Geghard, women sell gata as big as plates, brushed with yolk and marked with patterns. Inside the short, layered dough is khoriz, a filling of nothing but flour, butter, sugar and vanilla, which bakes into a sandy, half-melted crumb. It is only mildly sweet and made for tearing up over coffee.",
+  "chef_tip": "The khoriz should look like damp sand and hold together when squeezed. If it is greasy, add a spoonful of flour; if it is dusty, rub it a little longer. Prick the loaves well, or steam will lift the top away from the filling.",
+  "make_ahead": "Gata keeps for 4 days in a tin and freezes well once baked. The dough can also spend the night in the fridge before you add the butter layer.",
+  "pairing": "Armenian coffee from a jazzve, or tea with thyme.",
+  "inspired_by": "roadside bakers of Garni and Geghard"
+ },
+ "pl": {
+  "title": "Gata",
+  "subtitle": "Okrągłe, listkujące się ciasto maślane ze słodką waniliową kruszonką w środku",
+  "cuisine": "ormiańska",
+  "tags": ["wypieki", "na święta", "do zrobienia wcześniej", "do dzielenia się"],
+  "intro": "Pod klasztorem Geghard kobiety sprzedają gatę wielką jak talerz, błyszczącą od żółtka i ozdobioną wzorami. Kruszonka jest tu w środku, nie na wierzchu. Nazywa się choriz i składa się tylko z mąki, masła, cukru i wanilii. Ciasto nie jest bardzo słodkie, najlepiej łamać je rękami i jeść do kawy.",
+  "chef_tip": "Choriz ma przypominać mokry piasek i trzymać się w całości po ściśnięciu w dłoni. Jeśli jest tłusty, dosyp łyżkę mąki, jeśli sypki, rozcieraj go chwilę dłużej. Porządnie nakłuj placki, bo inaczej para oddzieli wierzch od nadzienia.",
+  "make_ahead": "W puszce wytrzyma 4 dni, upieczona dobrze znosi też mrożenie. Zagniecione ciasto może przeleżeć noc w lodówce, zanim przełożysz je masłem.",
+  "pairing": "Kawa po ormiańsku, z tygielka, albo herbata z tymiankiem.",
+  "inspired_by": "przydrożne piekarki z Garni i Geghardu"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "typ 450 lub 500, i trochę do wałkowania"],
+   [7, "g", "instant dried yeast", "", "drożdże instant", ""],
+   [50, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [0.75, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [200, "g", "unsalted butter", "very soft", "masło", "bardzo miękkie"],
+   [200, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [60, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [1, "", "egg", "", "jajko", ""]
+  ]},
+  {"en": "For the khoriz filling", "pl": "Nadzienie choriz", "items": [
+   [100, "g", "unsalted butter", "cold, diced", "masło", "zimne, w kostce"],
+   [150, "g", "plain flour", "", "mąka pszenna", ""],
+   [130, "g", "icing sugar", "", "cukier puder", ""],
+   [2, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the glaze", "pl": "Do posmarowania", "items": [
+   [2, "", "egg yolks", "", "żółtka", ""],
+   [1, "tbsp", "whole milk", "", "mleko 3,2%", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Make the dough", "Mix 500 g of flour with the yeast, sugar and ¾ tsp of salt. Rub in 100 g of the soft butter, then add the sour cream, 60 ml of milk and the egg. Knead for 6–8 minutes, until smooth and no longer sticky. Cover and leave in a warm place for 60 minutes; it will rise only slightly."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj 500 g mąki z drożdżami, cukrem i ¾ łyżeczki soli. Rozetrzyj z nią 100 g miękkiego masła, potem dodaj śmietanę, 60 ml mleka i jajko. Zagniataj 6–8 minut, aż ciasto będzie gładkie i przestanie się kleić. Przykryj i odstaw w ciepłe miejsce na 60 minut. Urośnie tylko trochę."]},
+  {"timer": 30,
+   "en": ["Fold in the butter", "Roll the dough out on a floured surface into a rectangle about 50 × 35 cm. Spread it with the other 100 g of soft butter, roll it up tightly from the long side and coil the roll like a snail. Cut the coil in half, press each half into a ball, wrap and chill for 30 minutes."],
+   "pl": ["Przełóż ciasto masłem", "Rozwałkuj ciasto na oprószonym mąką blacie na prostokąt około 50 × 35 cm. Posmaruj go drugą porcją miękkiego masła, czyli 100 g. Zwiń ciasno od dłuższego boku i zakręć rulon w ślimaka. Przekrój go na pół, z każdej części uformuj kulę, zawiń i wstaw do lodówki na 30 minut."]},
+  {"timer": null,
+   "en": ["Rub the khoriz", "Rub the cold butter into 150 g of flour with your fingertips. Add the icing sugar, vanilla and a pinch of salt and keep rubbing until you have an even, damp crumb. Keep it cool."],
+   "pl": ["Zrób choriz", "Zimne masło rozetrzyj palcami ze 150 g mąki. Dodaj cukier puder, wanilię i szczyptę soli i rozcieraj dalej, aż powstanie równa, wilgotna kruszonka. Trzymaj ją w chłodzie."]},
+  {"timer": null,
+   "en": ["Fill the loaves", "Roll one ball into a circle about 25 cm across. Pile half the khoriz in the middle and press it down lightly, leaving 6 cm free all round. Gather the edge over the filling, pinch it shut and turn the loaf over. Roll it gently into a flat round, 22 cm across and 2–3 cm thick. Repeat with the other ball."],
+   "pl": ["Nadziej placki", "Jedną kulę rozwałkuj na krążek o średnicy około 25 cm. Na środek wysyp połowę kruszonki i lekko ją dociśnij, zostawiając dookoła 6 cm wolnego ciasta. Zbierz brzegi nad nadzieniem, dobrze zlep i odwróć placek. Delikatnie rozwałkuj go na okrągły, płaski bochenek o średnicy 22 cm i grubości 2–3 cm. To samo zrób z drugą kulą."]},
+  {"timer": 20,
+   "en": ["Glaze and score", "Set each loaf on its own lined baking tray. Beat the yolks with 1 tbsp of milk and brush them over the tops. Draw a lattice or a sun with the tines of a fork, prick right through in a dozen places and leave for 20 minutes. Heat the oven to 170°C fan."],
+   "pl": ["Posmaruj i zrób wzór", "Połóż każdy placek na osobnej blasze z papierem do pieczenia. Żółtka roztrzep z 1 łyżką mleka i posmaruj nimi wierzch. Zębami widelca narysuj kratkę albo słońce, nakłuj ciasto na wylot w kilkunastu miejscach i zostaw na 20 minut. Rozgrzej piekarnik do 170°C z termoobiegiem."]},
+  {"timer": 35,
+   "en": ["Bake until deep golden", "Bake both trays for 30–35 minutes, swapping them over after 20 minutes, until the tops are a shiny dark gold and the bases are brown. Cool on a rack until just warm, then cut each loaf into 6 wedges."],
+   "pl": ["Upiecz na ciemnozłoto", "Piecz oba placki 30–35 minut, a po 20 minutach zamień blachy miejscami. Wierzch ma być ciemnozłoty i błyszczący, a spód rumiany. Studź na kratce, aż gata będzie ledwo ciepła, i pokrój każdą na 6 kawałków."]}
+ ]
+}

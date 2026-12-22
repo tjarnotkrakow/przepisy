@@ -1,0 +1,73 @@
+{
+ "slug": "brik-a-l-oeuf",
+ "category": "Starter",
+ "country": "Tunisia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 380,
+ "en": {
+  "title": "Brik à l'Œuf",
+  "subtitle": "Crisp fried pastry triangle with tuna, potato, capers and a runny egg",
+  "cuisine": "Tunisian",
+  "tags": ["fried", "eggs", "fish", "ramadan"],
+  "intro": "You eat a brik with your hands, holding it by the corners, and the test of good manners is to finish without yolk on your chin. The wrapper is malsouka, a sheet as thin as paper, which fries to a brittle shell before the egg inside has time to set. In Tunisia it opens the evening meal all through Ramadan, and restaurants serve it all year.",
+  "chef_tip": "Break each egg into a cup first and have the hot oil ready before you fill the pastry. A filled brik cannot wait: within a minute the sheet gets damp and tears.",
+  "make_ahead": "The potato and tuna filling keeps for 2 days in the fridge; take it out half an hour before frying. The briks themselves have to be folded and fried just before eating.",
+  "pairing": "Fresh lemonade with mint, or orange juice.",
+  "inspired_by": "the Tunisian table during Ramadan"
+ },
+ "pl": {
+  "title": "Brik à l'œuf",
+  "subtitle": "Smażony trójkąt z cieniutkiego ciasta z jajkiem, tuńczykiem, ziemniakami i kaparami",
+  "cuisine": "tunezyjska",
+  "tags": ["smażone", "jajka", "ryby", "ramadan"],
+  "intro": "Brik trzyma się w palcach za rogi i cała sztuka polega na tym, żeby nie skończyć z żółtkiem na brodzie. Ciasto, czyli malsouka, jest cienkie jak papier i robi się chrupiące, zanim jajko w środku zdąży się ściąć. W Tunezji od brika zaczyna się kolację przez cały ramadan, a w restauracjach dostaniesz go o każdej porze roku.",
+  "chef_tip": "Każde jajko wbij najpierw do filiżanki, a olej rozgrzej, zanim zaczniesz nakładać farsz. Złożony brik nie może czekać, bo ciasto po minucie wilgotnieje i pęka.",
+  "make_ahead": "Farsz z ziemniaków i tuńczyka postoi w lodówce 2 dni; wyjmij go pół godziny przed smażeniem. Same briki trzeba składać i smażyć tuż przed jedzeniem.",
+  "pairing": "Domowa lemoniada z miętą albo sok ze świeżych pomarańczy.",
+  "inspired_by": "tunezyjska kolacja w ramadanie"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [250, "g", "floury potatoes", "peeled, in 3 cm chunks", "ziemniaki mączyste", "obrane, w kawałkach po 3 cm"],
+   [120, "g", "tinned tuna", "in olive oil, drained weight", "tuńczyk w oliwie", "waga po odsączeniu"],
+   [2, "tbsp", "capers", "rinsed and chopped", "kapary", "opłukane i posiekane"],
+   [15, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [0.5, "", "onion", "very finely chopped, about 50 g", "cebula", "bardzo drobno posiekana, ok. 50 g"],
+   [0.5, "tsp", "fine sea salt", "plus more for the potatoes", "drobna sól morska", "i trochę do gotowania ziemniaków"],
+   [0.25, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the briks", "pl": "Briki", "items": [
+   [4, "", "spring roll wrappers", "wheat, 25 cm square, thawed; or malsouka (feuilles de brick)", "płaty na sajgonki (pszenne)", "25 × 25 cm, rozmrożone; albo malsouka (feuilles de brick)"],
+   [4, "", "eggs", "small or medium, very fresh", "jajka", "małe lub średnie, bardzo świeże"],
+   [1, "", "egg white", "lightly beaten, for sealing", "białko jaja", "roztrzepane, do sklejania"],
+   [400, "ml", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "", "lemon", "cut into 4 wedges", "cytryna", "w 4 cząstkach"],
+   [4, "tsp", "harissa", "", "harissa", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Boil the potatoes", "Cover the potatoes with cold salted water, bring to the boil and cook for 15–20 minutes, until a knife slides in easily. Drain, let them steam dry for a few minutes and mash with a fork."],
+   "pl": ["Ugotuj ziemniaki", "Zalej ziemniaki zimną, osoloną wodą i gotuj 15–20 minut, aż nóż będzie wchodził w nie bez oporu. Odcedź, zostaw na kilka minut, żeby odparowały, i rozgnieć widelcem."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Stir the tuna, capers, parsley, onion, ½ teaspoon of salt and the pepper into the potato. The filling should be well seasoned but not wet. Divide it into 4 portions and let it cool."],
+   "pl": ["Wymieszaj farsz", "Dodaj do ziemniaków tuńczyka, kapary, natkę, cebulę, ½ łyżeczki soli i pieprz. Farsz ma być wyrazisty w smaku i niezbyt mokry. Podziel go na 4 porcje i odstaw, żeby przestygł."]},
+  {"timer": null,
+   "en": ["Heat the oil", "Pour the sunflower oil into a frying pan about 28 cm wide; it should be 6–7 mm deep. Heat it to 180°C, or until a scrap of pastry sizzles at once and colours in a few seconds. Break the eggs into separate cups."],
+   "pl": ["Rozgrzej olej", "Wlej olej na patelnię o średnicy około 28 cm, na głębokość 6–7 mm. Rozgrzej go do 180°C: wrzucony skrawek ciasta ma od razu zaskwierczeć i zrumienić się w kilka sekund. Każde jajko wbij do osobnej filiżanki."]},
+  {"timer": null,
+   "en": ["Fill and fold", "Lay one wrapper on a flat plate and fold in each side by about 3 cm to make a square of about 19 cm; round malsouka is folded the same way. Turn a corner towards you and brush the edges with egg white. Spread a portion of filling on the lower half, make a well in the middle and slide in an egg. Fold the top corner down to make a triangle and press the edges together."],
+   "pl": ["Nałóż farsz i złóż", "Połóż jeden płat na płaskim talerzu i zagnij każdy bok na około 3 cm do środka, żeby powstał kwadrat o boku około 19 cm. Okrągłą malsoukę składa się tak samo. Obróć kwadrat rogiem do siebie i posmaruj brzegi białkiem. Na dolnej połowie rozłóż porcję farszu, zrób w środku wgłębienie i wsuń w nie jajko. Górny róg złóż na dolny, tak żeby wyszedł trójkąt, i dociśnij brzegi."]},
+  {"timer": 3,
+   "en": ["Fry", "Slide the brik straight from the plate into the oil. Fry for 1–1½ minutes, spooning hot oil over the top, then turn it carefully with two spatulas and fry for another minute. It should be deep gold, with the white set and the yolk still runny."],
+   "pl": ["Usmaż", "Zsuń brik z talerza prosto do oleju. Smaż 1–1½ minuty, polewając wierzch gorącym olejem, ostrożnie odwróć dwiema łopatkami i smaż jeszcze minutę. Ma być mocno złoty, ze ściętym białkiem i płynnym żółtkiem."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Drain on a rack and fold, fill and fry the other 3 in the same way, one at a time, letting the oil heat up again in between. Eat each brik as soon as it is ready, with a squeeze of lemon and a teaspoon of harissa."],
+   "pl": ["Usmaż resztę i podaj", "Odsącz brik na kratce. Pozostałe 3 składaj i smaż tak samo, pojedynczo, i za każdym razem poczekaj, aż olej znów się rozgrzeje. Jedz od razu, z sokiem z cytryny i łyżeczką harissy."]}
+ ]
+}

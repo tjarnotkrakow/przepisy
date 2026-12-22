@@ -1,0 +1,73 @@
+{
+ "slug": "tufahije",
+ "category": "Dessert",
+ "country": "Bosnia and Herzegovina",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 35, "cook": 45, "rest": 120},
+ "serves": 6,
+ "kcal_est": 550,
+ "en": {
+  "title": "Tufahije",
+  "subtitle": "Whole poached apples stuffed with walnuts, served cold in syrup with whipped cream",
+  "cuisine": "Bosnian",
+  "tags": ["fruit", "nuts", "make ahead", "for guests"],
+  "intro": "Sarajevo's pastry shops keep a tray of these in the window: whole apples in a glass dish, with cream on top and syrup underneath. The name goes back to the Arabic word for apple. They are served well chilled, usually with a small coffee, and are far lighter than baklava at the end of a big meal.",
+  "chef_tip": "The apple decides everything. Take a firm, sharp variety that keeps its shape, such as Granny Smith, Szara Reneta picked slightly underripe, or Idared. Soft eating apples collapse in the syrup.",
+  "make_ahead": "Poached and filled apples keep in their syrup in the fridge for 2 days. Whip the cream and add it just before serving.",
+  "pairing": "Bosnian coffee, boiled in a džezva and best without sugar here, as the apples are sweet.",
+  "inspired_by": "Sarajevo pastry shops"
+ },
+ "pl": {
+  "title": "Tufahije",
+  "subtitle": "Całe jabłka gotowane w syropie, nadziewane orzechami, podawane na zimno z bitą śmietaną",
+  "cuisine": "bośniacka",
+  "tags": ["owoce", "orzechy", "do zrobienia wcześniej", "dla gości"],
+  "intro": "Stoją w witrynach sarajewskich cukierni: całe jabłka w szklanych pucharkach, na wierzchu bita śmietana, pod spodem syrop. Nazwa wywodzi się od arabskiego słowa oznaczającego jabłko. Podaje się je mocno schłodzone, najczęściej do małej kawy, a po dużym obiedzie są znacznie lżejsze niż baklawa.",
+  "chef_tip": "Wszystko zależy od jabłek. Mają być twarde, kwaśne i trzymać kształt: dobry jest Granny Smith, Idared albo niezbyt dojrzała szara reneta. Miękkie odmiany rozpadną się w syropie.",
+  "make_ahead": "Ugotowane i nadziane jabłka przechowasz w syropie w lodówce przez 2 dni. Śmietanę ubij i nałóż tuż przed podaniem.",
+  "pairing": "Kawa po bośniacku, gotowana w dżezwie. Do tak słodkiego deseru najlepiej bez cukru.",
+  "inspired_by": "cukiernie Sarajewa"
+ },
+ "ingredients": [
+  {"en": "For the apples and syrup", "pl": "Jabłka i syrop", "items": [
+   [6, "", "tart apples", "firm, about 180 g each", "kwaśnych jabłek", "twardych, po ok. 180 g"],
+   [1000, "ml", "water", "", "woda", ""],
+   [250, "g", "granulated sugar", "", "cukier", ""],
+   [1, "", "lemon", "unwaxed; 3 strips of zest and all the juice", "cytryna", "niewoskowana; 3 paski skórki i cały sok"]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [120, "g", "walnuts", "", "orzechy włoskie", ""],
+   [40, "g", "granulated sugar", "", "cukier", ""],
+   [0.5, "tsp", "ground cinnamon", "", "cynamon mielony", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [3, "tbsp", "double cream", "hot", "śmietanka 36%", "gorąca"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [200, "ml", "double cream", "well chilled", "śmietanka 36%", "mocno schłodzona"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Make the syrup", "In a wide pot that holds all the apples in one layer, heat the water with 250 g sugar, the strips of lemon zest and the lemon juice. Simmer for 5 minutes, until the sugar has dissolved, then take the pot off the heat."],
+   "pl": ["Ugotuj syrop", "Weź szeroki garnek, w którym jabłka zmieszczą się w jednej warstwie. Zagotuj w nim wodę z 250 g cukru, paskami skórki i sokiem z cytryny. Gotuj 5 minut, aż cukier się rozpuści, i zdejmij z ognia."]},
+  {"timer": null,
+   "en": ["Core the apples", "Peel the apples and take out the cores with a small spoon or corer, making a hole about 3 cm wide. Leave the base whole so that the filling stays in. Drop each apple into the syrup as soon as it is ready, so it does not brown."],
+   "pl": ["Wydrąż jabłka", "Obierz jabłka i wydrąż gniazda nasienne małą łyżeczką albo drążarką, tak żeby powstał otwór szerokości około 3 cm. Nie przebijaj dna, bo nadzienie wypadnie. Każde gotowe jabłko od razu wkładaj do syropu, żeby nie ściemniało."]},
+  {"timer": 14,
+   "en": ["Poach them gently", "Cover and simmer over a low heat for 10–14 minutes, turning the apples once with two spoons. They are ready when a skewer goes in easily but the flesh still resists a little. Check often: one minute too long and they split."],
+   "pl": ["Gotuj ostrożnie", "Gotuj pod przykryciem na małym ogniu 10–14 minut, raz obracając jabłka dwiema łyżkami. Są gotowe, gdy patyczek wchodzi łatwo, ale miąższ stawia jeszcze lekki opór. Zaglądaj do nich często, bo rozgotowane pękają."]},
+  {"timer": 20,
+   "en": ["Reduce the syrup", "Lift the apples into a deep dish. Boil the syrup hard without a lid for 15–20 minutes, until reduced by half and lightly syrupy; it thickens a little more as it cools. Take out the zest and leave the syrup to cool."],
+   "pl": ["Odparuj syrop", "Przełóż jabłka do głębokiego naczynia. Syrop gotuj bez przykrycia na dużym ogniu 15–20 minut, aż odparuje mniej więcej połowa i zrobi się lekko gęsty. Gdy ostygnie, zgęstnieje jeszcze trochę. Wyjmij skórkę i odstaw syrop do ostygnięcia."]},
+  {"timer": null,
+   "en": ["Fill the apples", "Set aside 6 good walnut halves and grind the rest finely. Mix the ground walnuts with 40 g sugar, the cinnamon, the vanilla and 3 tablespoons of hot cream to make a soft paste. Spoon it into the apples and heap it up slightly."],
+   "pl": ["Nadziej jabłka", "Odłóż 6 ładnych połówek orzechów, a resztę drobno zmiel. Wymieszaj z 40 g cukru, cynamonem, wanilią i 3 łyżkami gorącej śmietanki na miękką masę. Napełnij nią jabłka, z lekką górką."]},
+  {"timer": 120,
+   "en": ["Chill", "Pour the cooled syrup around the apples, cover and chill for at least 2 hours. Spoon the syrup over them once or twice during that time."],
+   "pl": ["Schłodź", "Wlej ostudzony syrop dookoła jabłek, przykryj i wstaw do lodówki co najmniej na 2 godziny. Raz czy dwa polej je w tym czasie syropem."]},
+  {"timer": null,
+   "en": ["Top with cream", "Whip 200 ml cold cream to soft peaks, without sugar, because the syrup is sweet enough. Put each apple in a small bowl with a few spoonfuls of syrup and top with cream and a walnut half."],
+   "pl": ["Podaj z bitą śmietaną", "Ubij 200 ml zimnej śmietanki na miękką pianę. Nie słodź jej, syrop jest wystarczająco słodki. Każde jabłko włóż do pucharka, podlej kilkoma łyżkami syropu, a na wierzch nałóż bitą śmietanę i połówkę orzecha."]}
+ ]
+}

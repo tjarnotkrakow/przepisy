@@ -1,0 +1,69 @@
+{
+ "slug": "frtalja",
+ "category": "Starter",
+ "country": "Slovenia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 12, "rest": 0},
+ "serves": 4,
+ "kcal_est": 290,
+ "en": {
+  "title": "Frtalja",
+  "subtitle": "Thick omelette packed with fennel fronds, chives, mint and lemon balm",
+  "cuisine": "Slovenian",
+  "tags": ["eggs", "spring", "quick", "vegetables"],
+  "intro": "In the Vipava valley and the hills of Goriška Brda, frtalja is what happens when the first herbs come up and the hens start laying again. There are so many greens that the eggs only hold them together, and feathery fennel gives a light aniseed taste. It is eaten warm or cold, cut into wedges, with bread and a glass of wine.",
+  "chef_tip": "Change the mix with the season, but keep fennel fronds as the base and go easy on mint and lemon balm, which can taste of toothpaste. Shops often trim the fronds off fennel bulbs, so ask for them; dill is the closest substitute.",
+  "make_ahead": "Frtalja keeps for a day in the fridge and is good cold in a sandwich. Chop the herbs just before cooking, as they darken.",
+  "pairing": "Zelen or Pinela, light white wines from the Vipava valley, or elderflower cordial with sparkling water.",
+  "inspired_by": "spring cooking in the Vipava valley"
+ },
+ "pl": {
+  "title": "Frtalja",
+  "subtitle": "Gruby omlet pełen ziół: kopru włoskiego, szczypiorku, mięty i melisy",
+  "cuisine": "słoweńska",
+  "tags": ["jajka", "wiosna", "szybkie", "warzywa"],
+  "intro": "Ziół jest tu tyle, że jajka służą głównie do ich sklejenia. Frtalję smaży się wiosną w dolinie Vipavy i na wzgórzach Goriška Brda, z tego, co akurat wyrosło pod domem. Pierzasta natka kopru włoskiego daje lekko anyżowy smak, mięta i melisa odświeżają. Je się ją na ciepło albo na zimno, pokrojoną w trójkąty, z chlebem.",
+  "chef_tip": "Zestaw ziół możesz zmieniać, byle podstawą została natka kopru włoskiego. Z miętą i melisą uważaj, bo omlet zacznie smakować jak pasta do zębów. W sklepach bulwy kopru często mają już obciętą natkę, więc poproś o nią sprzedawcę, a w ostateczności weź zwykły koperek.",
+  "make_ahead": "Frtalja postoi w lodówce jeden dzień i na zimno świetnie nadaje się do kanapki. Zioła siekaj tuż przed smażeniem, bo ciemnieją.",
+  "pairing": "Zelen albo pinela, lekkie białe wina z doliny Vipavy. Bez alkoholu: syrop z kwiatów bzu z wodą gazowaną.",
+  "inspired_by": "wiosenna kuchnia doliny Vipavy"
+ },
+ "ingredients": [
+  {"en": "For the omelette", "pl": "Omlet", "items": [
+   [8, "", "eggs", "at room temperature", "jajek", "w temperaturze pokojowej"],
+   [2, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [3, "tbsp", "whole milk", "", "mleko 3,2%", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [null, "", "black pepper", "freshly ground, to taste", "czarny pieprz mielony", "świeżo zmielony, do smaku"],
+   [3, "tbsp", "olive oil", "for frying", "oliwa z oliwek", "do smażenia"]
+  ]},
+  {"en": "For the herbs", "pl": "Zioła", "items": [
+   [40, "g", "fennel fronds", "or dill", "natka kopru włoskiego", "albo koperek"],
+   [30, "g", "chives", "", "szczypiorek", ""],
+   [30, "g", "flat-leaf parsley", "", "natka pietruszki", ""],
+   [5, "g", "fresh mint", "leaves only", "świeża mięta", "same listki"],
+   [5, "g", "lemon balm", "leaves only", "świeża melisa", "same listki"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [200, "g", "country bread", "sliced", "chleb wiejski", "pokrojony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Chop the herbs", "Wash the fennel fronds, chives, parsley, mint and lemon balm and dry them completely, as wet herbs thin the eggs. Discard the thick stalks and chop everything finely. It will look like far too much for 8 eggs, and that is right."],
+   "pl": ["Posiekaj zioła", "Umyj wszystkie zioła i dobrze je osusz, bo mokre rozwodnią masę. Odrzuć grube łodygi, resztę drobno posiekaj. Będzie się wydawało, że to o wiele za dużo na 8 jajek. Tak ma być."]},
+  {"timer": null,
+   "en": ["Mix the batter", "Whisk the flour with the milk until smooth. Add the eggs, salt and plenty of pepper and beat with a fork just until the whites and yolks are blended. Stir in the herbs."],
+   "pl": ["Wymieszaj masę", "Rozprowadź mąkę mlekiem, żeby nie było grudek. Wbij jajka, dodaj sól i sporo pieprzu, rozbełtaj widelcem tylko do połączenia białek z żółtkami. Wsyp zioła i wymieszaj."]},
+  {"timer": 7,
+   "en": ["Cook the first side", "Heat 2 tablespoons of olive oil in a 24 cm non-stick pan over medium heat. Pour in the mixture and pull the edges towards the middle for the first minute. Turn the heat to low, cover and cook for 6 minutes, until the base is golden and only the top is still wet."],
+   "pl": ["Usmaż jedną stronę", "Na patelni z nieprzywierającą powłoką o średnicy 24 cm rozgrzej 2 łyżki oliwy na średnim ogniu. Wlej masę i przez pierwszą minutę zgarniaj ją łopatką od brzegów do środka. Zmniejsz ogień, przykryj i smaż 6 minut, aż spód będzie złoty, a mokry zostanie tylko wierzch."]},
+  {"timer": 4,
+   "en": ["Turn it over", "Put a large plate over the pan, hold it tight and turn the omelette out. Heat the last tablespoon of oil, slide the omelette back in, wet side down, and cook uncovered for 3–4 minutes, until set but still moist inside."],
+   "pl": ["Odwróć omlet", "Przykryj patelnię dużym talerzem, przytrzymaj i odwróć. Rozgrzej ostatnią łyżkę oliwy, zsuń omlet z powrotem mokrą stroną do dołu i smaż bez przykrycia 3–4 minuty. W środku ma się ściąć, ale nie wyschnąć."]},
+  {"timer": null,
+   "en": ["Cut and serve", "Slide the frtalja onto a board, leave it for 5 minutes and cut into 8 wedges, 2 per person. Serve warm or at room temperature with the bread."],
+   "pl": ["Pokrój i podaj", "Zsuń frtalję na deskę, odczekaj 5 minut i pokrój na 8 trójkątów, po 2 na osobę. Podaj z chlebem, ciepłą albo w temperaturze pokojowej."]}
+ ]
+}

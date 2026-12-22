@@ -1,0 +1,71 @@
+{
+ "slug": "brownies",
+ "category": "Dessert",
+ "country": "United States",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 35, "rest": 95},
+ "serves": 12,
+ "kcal_est": 370,
+ "en": {
+  "title": "Fudgy Brownies",
+  "subtitle": "Dark chocolate and browned butter, with a crackly top and flaky salt",
+  "cuisine": "American",
+  "tags": ["chocolate", "cake", "make ahead"],
+  "intro": "These brownies are on the fudgy side: moist and dense in the middle, with a paper-thin crust that cracks when you cut it. The butter is browned first, which gives it a smell of toasted hazelnuts, and there is just enough flour to hold everything together. A little flaky salt on top stops them from being too sweet.",
+  "chef_tip": "The shiny, crackly top comes from sugar that has dissolved in the batter. Stir it into the butter while it is still hot, and whisk well after adding the eggs.",
+  "make_ahead": "They keep for 4 days in an airtight tin and are even better on the second day. They also freeze well, for up to 2 months.",
+  "pairing": "Strong coffee, a glass of cold milk or a small glass of tawny port.",
+  "inspired_by": "American home baking"
+ },
+ "pl": {
+  "title": "Brownie z palonym masłem",
+  "subtitle": "Wilgotne ciasto z gorzkiej czekolady, z cienką skorupką i płatkami soli",
+  "cuisine": "amerykańska",
+  "tags": ["czekolada", "ciasto", "do zrobienia wcześniej"],
+  "intro": "To brownie z gatunku tych wilgotnych: w środku zwarte i lekko ciągnące, z wierzchu przykryte cieniutką skorupką, która pęka przy krojeniu. Masło najpierw rumienimy, więc pachnie prażonymi orzechami laskowymi, a mąki jest tylko tyle, żeby ciasto się trzymało. Odrobina soli na wierzchu sprawia, że nie jest za słodkie.",
+  "chef_tip": "Błyszcząca, popękana skorupka powstaje z cukru, który rozpuścił się w masie. Wsyp go do jeszcze gorącego masła, a po dodaniu jajek porządnie ubij wszystko trzepaczką.",
+  "make_ahead": "W szczelnym pojemniku wytrzyma 4 dni, a drugiego dnia jest jeszcze lepsze. Możesz je też zamrozić, nawet na 2 miesiące.",
+  "pairing": "Mocna kawa, szklanka zimnego mleka albo mały kieliszek porto tawny.",
+  "inspired_by": "amerykańskie domowe wypieki"
+ },
+ "ingredients": [
+  {"en": "For the brownies", "pl": "Brownie", "items": [
+   [200, "g", "unsalted butter", "", "masło", ""],
+   [200, "g", "light brown sugar", "", "jasny brązowy cukier", ""],
+   [100, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [200, "g", "dark chocolate", "70% cocoa, chopped", "gorzka czekolada", "70% kakao, posiekana"],
+   [3, "", "eggs", "large, at room temperature", "jajka", "duże, w temperaturze pokojowej"],
+   [2, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [100, "g", "plain flour", "", "mąka pszenna", ""],
+   [30, "g", "unsweetened cocoa powder", "", "kakao", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [0.5, "tsp", "flaky sea salt", "", "sól morska w płatkach", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Line the tin", "Heat the oven to 160°C fan. Line a 20 × 20 cm square tin with baking paper, leaving some overhang on two sides so that you can lift the brownies out."],
+   "pl": ["Przygotuj blaszkę", "Nagrzej piekarnik do 160°C z termoobiegiem. Kwadratową blaszkę 20 × 20 cm wyłóż papierem do pieczenia. Z dwóch stron zostaw dłuższe brzegi, za które potem wyjmiesz ciasto."]},
+  {"timer": 6,
+   "en": ["Brown the butter", "Melt the butter in a light-coloured saucepan over medium heat, then cook for 5–6 minutes, swirling the pan, until it foams, smells nutty and the specks at the bottom turn hazel brown. Pour into a large bowl at once so that it does not burn."],
+   "pl": ["Zrumień masło", "Masło rozpuść na średnim ogniu w rondlu z jasnym dnem, a potem podgrzewaj 5–6 minut, co chwilę poruszając rondlem. Zacznie się pienić i pachnieć orzechami, a drobinki na dnie zbrązowieją. Od razu przelej masło do dużej miski, żeby się nie spaliło."]},
+  {"timer": 5,
+   "en": ["Add the sugar and chocolate", "Stir both sugars into the hot butter, then add the chocolate and stir until it has melted. Leave for 5 minutes, so that the mixture is warm but not hot."],
+   "pl": ["Dodaj cukier i czekoladę", "Do gorącego masła wsyp oba cukry i wymieszaj. Dodaj czekoladę i mieszaj, aż się rozpuści. Odstaw na 5 minut, żeby masa była ciepła, ale nie gorąca."]},
+  {"timer": null,
+   "en": ["Whisk in the eggs", "Add the eggs one at a time, whisking hard after each one. Add the vanilla and whisk for another 2 minutes, until the batter is thick and glossy."],
+   "pl": ["Wbij jajka", "Wbijaj jajka po jednym i za każdym razem energicznie mieszaj trzepaczką. Dodaj wanilię i ubijaj jeszcze 2 minuty, aż masa będzie gęsta i błyszcząca."]},
+  {"timer": null,
+   "en": ["Fold in the flour", "Sift in the flour, cocoa and fine salt. Fold with a spatula just until no dry streaks remain; too much mixing makes the brownies tough."],
+   "pl": ["Wmieszaj mąkę", "Przesiej do miski mąkę, kakao i drobną sól. Mieszaj szpatułką tylko do chwili, gdy znikną suche smugi. Zbyt długo mieszane ciasto będzie twarde."]},
+  {"timer": 28,
+   "en": ["Bake", "Spread the batter in the tin and bake for 25–28 minutes. The edges should be set and the top crackled; a skewer pushed into the middle should come out with moist crumbs, not clean."],
+   "pl": ["Upiecz", "Rozprowadź ciasto w blaszce i piecz 25–28 minut. Brzegi powinny być ścięte, a wierzch popękany. Patyczek wbity w środek ma wyjść oblepiony wilgotnymi okruszkami, a nie suchy."]},
+  {"timer": 90,
+   "en": ["Cool and cut", "Scatter with the flaky salt and leave to cool in the tin for at least 90 minutes, as the brownies firm up while they cool. Lift out by the paper and cut into 12 pieces, wiping the knife after each cut."],
+   "pl": ["Ostudź i pokrój", "Posyp płatkami soli i studź w blaszce co najmniej 90 minut, bo ciasto tężeje dopiero podczas stygnięcia. Wyjmij je za papier i pokrój na 12 kawałków, po każdym cięciu wycierając nóż."]}
+ ]
+}

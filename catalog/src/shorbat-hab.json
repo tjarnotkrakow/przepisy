@@ -1,0 +1,73 @@
+{
+ "slug": "shorbat-hab",
+ "category": "Soup",
+ "country": "Saudi Arabia",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 105, "rest": 0},
+ "serves": 6,
+ "kcal_est": 350,
+ "en": {
+  "title": "Shorbat Hab",
+  "subtitle": "Cracked wheat soup with lamb, tomatoes, cinnamon and fresh coriander",
+  "cuisine": "Saudi",
+  "tags": ["lamb", "ramadan", "one pot", "family dinner"],
+  "intro": "In Jeddah and Mecca, Ramadan evenings open with dates, water and a bowl of this soup, usually with fried sambusak on the side. Hab simply means “grain”. The wheat is cooked until it bursts and thickens the lamb broth by itself, so there is no flour and no cream. Cinnamon and black pepper give it warmth, and lemon goes in at the table.",
+  "chef_tip": "Cracked wheat has to be the raw kind, not bulgur, which is precooked and stays separate. In Poland it is sold as kasza pszenna. Pearl barley also works and needs about 15 minutes longer.",
+  "make_ahead": "The soup keeps for 3 days in the fridge and sets almost solid. Loosen it with 300–400 ml of hot water when you reheat it, then check the salt.",
+  "pairing": "Dates and cold laban, or sambusak filled with cheese.",
+  "inspired_by": "Hejazi iftar tables"
+ },
+ "pl": {
+  "title": "Shorbat hab",
+  "subtitle": "Zupa na jagnięcinie z kaszą pszenną, pomidorami, cynamonem i świeżą kolendrą",
+  "cuisine": "saudyjska",
+  "tags": ["jagnięcina", "ramadan", "z jednego garnka", "rodzinny obiad"],
+  "intro": "Krupnik, tylko że z Dżuddy: zamiast jęczmienia pszenica, zamiast majeranku cynamon i pieprz. W zachodniej Arabii Saudyjskiej ramadanowy wieczór zaczyna się od daktyli, wody i miski tej zupy, a obok leżą smażone pierożki sambusak. Kasza gotuje się tak długo, aż sama zagęści wywar. Cytrynę każdy wyciska sobie już przy stole.",
+  "chef_tip": "Kup zwykłą kaszę pszenną, a nie bulgur, który jest podgotowany i zupy nie zagęści. Dobra będzie też jęczmienna perłowa, tylko gotuj ją o jakieś 15 minut dłużej.",
+  "make_ahead": "Zupa postoi w lodówce 3 dni, ale bardzo zgęstnieje. Przy odgrzewaniu dolej 300–400 ml gorącej wody i sprawdź, czy nie brakuje soli.",
+  "pairing": "Daktyle i zimny laban (może być kefir) albo sambusak z serem.",
+  "inspired_by": "iftar w domach Hidżazu"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [450, "g", "lamb shoulder", "boneless, in 1.5 cm cubes", "łopatka jagnięca", "bez kości, w kostce 1,5 cm"],
+   [2, "tbsp", "ghee", "", "ghee", ""],
+   [1, "", "onion", "about 200 g, finely chopped", "cebula", "ok. 200 g, drobno posiekana"],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [350, "g", "tomatoes", "grated, skins discarded", "pomidory", "starte, bez skórki"],
+   [2200, "ml", "water", "", "woda", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the grain", "pl": "Kasza", "items": [
+   [170, "g", "cracked wheat", "raw, not bulgur", "kasza pszenna", "nie bulgur"]
+  ]},
+  {"en": "To finish", "pl": "Do podania", "items": [
+   [20, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [1, "", "lemon", "in 6 wedges", "cytryna", "w 6 cząstkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Brown the lamb", "Pat the lamb dry. Melt the ghee in a heavy pot over medium-high heat and brown the cubes in two batches, about 5 minutes each. Set them aside on a plate."],
+   "pl": ["Obsmaż mięso", "Osusz jagnięcinę papierowym ręcznikiem. W garnku z grubym dnem rozgrzej ghee i obsmaż mięso na dość dużym ogniu w dwóch partiach, po około 5 minut. Odłóż na talerz."]},
+  {"timer": 12,
+   "en": ["Build the base", "Fry the onion in the same fat for 7 minutes, until golden. Add the garlic, cinnamon stick, pepper and tomato purée and stir for 1 minute. Tip in the grated tomatoes and cook for 4 minutes, until they darken and most of the juice has gone."],
+   "pl": ["Podsmaż cebulę z pomidorami", "Na tym samym tłuszczu smaż cebulę 7 minut, aż się zezłoci. Dodaj czosnek, cynamon, pieprz i koncentrat i mieszaj 1 minutę. Dorzuć starte pomidory i smaż jeszcze 4 minuty, aż ściemnieją i prawie cały sok odparuje."]},
+  {"timer": 35,
+   "en": ["Simmer the meat", "Return the lamb with its juices, pour in the water and add the salt. Bring to the boil, skim, then cover and simmer gently for 35 minutes."],
+   "pl": ["Ugotuj mięso", "Włóż jagnięcinę razem z sokiem, który puściła, wlej wodę i posól. Zagotuj, zbierz szumowiny, przykryj i gotuj 35 minut na małym ogniu."]},
+  {"timer": 45,
+   "en": ["Add the wheat", "Rinse the cracked wheat in a sieve until the water is almost clear and stir it into the pot. Half cover and simmer for 45 minutes. Stir often towards the end and scrape the bottom, because the grain likes to stick."],
+   "pl": ["Wsyp kaszę", "Przepłucz kaszę na sicie, aż woda będzie prawie czysta, i wsyp ją do garnka. Gotuj 45 minut pod uchyloną pokrywką. Pod koniec często mieszaj i sięgaj łyżką do dna, bo kasza lubi przywierać."]},
+  {"timer": null,
+   "en": ["Check the thickness", "The grains should have burst and the lamb should be soft enough to cut with a spoon. The soup ought to be like thin porridge: let it down with hot water or simmer it a few minutes longer. Fish out the cinnamon and taste for salt."],
+   "pl": ["Sprawdź gęstość", "Ziarna mają być rozgotowane, a mięso tak miękkie, żeby dało się je podzielić łyżką. Zupa powinna być gęsta jak porządny krupnik. Jeśli trzeba, rozrzedź ją gorącą wodą albo jeszcze chwilę odparuj. Wyjmij cynamon i dopraw solą."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Stir in most of the coriander and ladle the soup into bowls. Scatter over the rest and give everyone a lemon wedge to squeeze in."],
+   "pl": ["Dodaj kolendrę i podaj", "Wsyp do garnka większość kolendry i rozlej zupę do misek. Posyp resztą, a do każdej porcji dołóż cząstkę cytryny do wyciśnięcia."]}
+ ]
+}

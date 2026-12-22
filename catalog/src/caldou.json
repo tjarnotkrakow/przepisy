@@ -1,0 +1,70 @@
+{
+ "slug": "caldou",
+ "category": "Soup",
+ "country": "Senegal",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 45, "rest": 0},
+ "serves": 4,
+ "kcal_est": 460,
+ "en": {
+  "title": "Caldou",
+  "subtitle": "Sour, clear fish broth with okra, tomato and lemon, served with rice",
+  "cuisine": "Senegalese",
+  "tags": ["fish", "clear soup", "light"],
+  "intro": "No frying, no tomato purée and hardly any fat: caldou is the plain one among Senegal's fish dishes. It belongs to the rivers and mangroves of Casamance, where the catch goes into water with onion, okra and a good deal of lemon. The broth is thin and sharp, and the rice comes in a separate bowl so that you can wet it as you like.",
+  "chef_tip": "The fish has to be very fresh, as there is nothing here to hide behind. In Casamance caldou often comes with a sour purée of hibiscus leaves; sorrel, wilted for a minute and mashed with a little chilli, is a good stand-in.",
+  "make_ahead": "The broth can be made in the morning, up to the point where the okra goes in. Cook the okra and fish just before serving; the fish turns dry when reheated.",
+  "pairing": "Water with lime and ice, or a light lager.",
+  "inspired_by": "Riverside cooking in Casamance"
+ },
+ "pl": {
+  "title": "Caldou",
+  "subtitle": "Kwaśny, przejrzysty wywar z rybą, okrą, pomidorem i cytryną, podawany z ryżem",
+  "cuisine": "senegalska",
+  "tags": ["ryby", "zupa czysta", "lekkie"],
+  "intro": "Bez smażenia, bez koncentratu i prawie bez tłuszczu – caldou to jedna z najprostszych senegalskich potraw z ryby. Gotuje się je nad rzekami Casamance, na południu kraju: świeży połów, woda, cebula, okra i sporo cytryny. Wywar jest lekki i mocno kwaśny, a ryż stoi obok w osobnej misce i każdy polewa go po swojemu.",
+  "chef_tip": "Ryba musi być naprawdę świeża, bo w tak prostym wywarze nic się nie ukryje. W Casamance do caldou podaje się często kwaśne puree z liści hibiskusa. U nas zastąpi je szczaw: podduś go minutę i rozgnieć z odrobiną chili.",
+  "make_ahead": "Wywar możesz ugotować rano, do momentu dodania okry. Okrę i rybę wrzuć dopiero przed podaniem, bo odgrzewana ryba robi się sucha.",
+  "pairing": "Woda z limonką i lodem albo lekkie jasne piwo.",
+  "inspired_by": "kuchnia znad rzek Casamance"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [2, "", "whole sea bream", "about 500 g each, scaled and gutted, heads removed and kept, bodies cut into 4 steaks each; or 600 g thick cod fillet in 8 pieces", "dorady (całe)", "po ok. 500 g, oskrobane i wypatroszone; głowy odcięte i zachowane, reszta pokrojona na 4 dzwonka z każdej; albo 600 g grubego filetu z dorsza w 8 kawałkach"],
+   [1.5, "tsp", "fine sea salt", "1/2 tsp for the fish, the rest for the broth", "drobna sól morska", "1/2 łyżeczki do ryby, reszta do wywaru"],
+   [1500, "ml", "water", "", "woda", ""],
+   [2, "", "onions", "about 250 g in total, thinly sliced", "cebule", "razem ok. 250 g, w cienkich piórkach"],
+   [300, "g", "tomatoes", "cut into wedges", "pomidory", "w cząstkach"],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "zmiażdżone"],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [200, "g", "okra", "stalks trimmed, pods left whole", "okra", "bez ogonków, strąki w całości"],
+   [1, "", "Scotch bonnet chilli", "left whole", "papryczka scotch bonnet", "w całości; może być habanero"],
+   [80, "ml", "lemon juice", "from about 2 lemons", "sok z cytryny", "z ok. 2 cytryn"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "broken rice", "rinsed; or jasmine rice", "ryż łamany", "opłukany; może być jaśminowy"],
+   [450, "ml", "water", "for the rice", "woda", "do ryżu"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Salt the fish", "Rinse the sea bream heads and cut out the gills, which make broth bitter. Pat the steaks dry, rub them with 1/2 teaspoon of the salt and keep them in the fridge until the broth is ready."],
+   "pl": ["Posól rybę", "Głowy dorad opłucz i wytnij skrzela, bo od nich wywar gorzknieje. Dzwonka osusz, natrzyj 1/2 łyżeczki soli i trzymaj w lodówce, aż wywar będzie gotowy."]},
+  {"timer": 20,
+   "en": ["Simmer the broth", "Put the heads, 1500 ml water, onions, tomatoes, garlic, pepper and the remaining teaspoon of salt into a wide pot. Bring slowly to the boil, skim, and simmer gently for 20 minutes; a hard boil would cloud it. Lift out the heads. If you are using cod fillet, make the broth without them."],
+   "pl": ["Ugotuj wywar", "Do szerokiego garnka włóż głowy, cebulę, pomidory, czosnek, pieprz i pozostałą łyżeczkę soli, wlej 1500 ml wody. Powoli doprowadź do wrzenia, zbierz pianę i gotuj 20 minut na małym ogniu, bo gwałtownie gotowany wywar zmętnieje. Na koniec wyjmij głowy. Jeśli używasz filetu z dorsza, ugotuj wywar bez nich."]},
+  {"timer": 15,
+   "en": ["Cook the rice", "Bring the rice to the boil with 450 ml water in a small pot. Cover and cook over the lowest heat for 15 minutes, then leave to steam under the lid."],
+   "pl": ["Ugotuj ryż", "W małym garnku zagotuj ryż w 450 ml wody. Przykryj, gotuj 15 minut na najmniejszym ogniu i zostaw pod pokrywką, żeby doszedł w parze."]},
+  {"timer": 8,
+   "en": ["Add okra and chilli", "Add the whole okra and the whole chilli to the broth and simmer for 8 minutes, until the okra is almost tender. Uncut pods keep the broth from turning slimy."],
+   "pl": ["Wrzuć okrę i papryczkę", "Do wywaru dodaj okrę i całą papryczkę, gotuj 8 minut, aż okra będzie prawie miękka. Nie krój jej, bo z pociętych strąków wypływa śluz i zupa robi się ciągnąca."]},
+  {"timer": 8,
+   "en": ["Poach the fish", "Slide the fish steaks in side by side and simmer very gently for 6–8 minutes without stirring, until the flesh is opaque and comes away from the bone."],
+   "pl": ["Dogotuj rybę", "Ułóż dzwonka jedno obok drugiego i trzymaj w wywarze 6–8 minut, na bardzo małym ogniu i bez mieszania. Mięso ma zmatowieć i zacząć odchodzić od ości."]},
+  {"timer": null,
+   "en": ["Sharpen with lemon", "Take the pot off the heat, pour in the lemon juice and shake gently to mix. Taste: it should be clearly sour. Serve in deep plates, two fish steaks each, with the vegetables and broth, and put the rice in a separate bowl. Leave the chilli for whoever wants it."],
+   "pl": ["Zakwaś cytryną", "Zdejmij garnek z ognia, wlej sok z cytryny i potrząśnij, żeby się rozszedł. Spróbuj: zupa ma być wyraźnie kwaśna. Podaj w głębokich talerzach, po dwa dzwonka ryby na osobę, z warzywami i wywarem, a ryż w osobnej misce. Papryczka jest dla chętnych."]}
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "slug": "loukoumades",
+ "category": "Dessert",
+ "country": "Greece",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 40, "rest": 60},
+ "serves": 6,
+ "kcal_est": 470,
+ "en": {
+  "title": "Loukoumades",
+  "subtitle": "Small yeast doughnuts with warm honey, walnuts and cinnamon",
+  "cuisine": "Greek",
+  "tags": ["fritters", "honey", "nuts", "street food"],
+  "intro": "At Greek fairs loukoumades are eaten from a paper tray, still too hot to hold: small, uneven doughnuts, crisp outside and almost hollow inside, dripping with honey and dusted with cinnamon. The dough is a loose batter that needs no kneading or rolling. You stir it with a spoon and drop it straight into the oil.",
+  "chef_tip": "The batter should be thick but runny enough to fall slowly from the spoon. If you can roll it into a ball there is too little water, and the doughnuts will come out heavy.",
+  "make_ahead": "The batter can wait overnight in the fridge, covered; take it out 30 minutes before frying. Once fried, loukoumades should be eaten straight away.",
+  "pairing": "Greek mountain tea or strong coffee; in the evening, a small glass of chilled tsipouro.",
+  "inspired_by": "Greek fairs and street stalls"
+ },
+ "pl": {
+  "title": "Loukoumades",
+  "subtitle": "Małe greckie pączki drożdżowe z ciepłym miodem, orzechami włoskimi i cynamonem",
+  "cuisine": "grecka",
+  "tags": ["kotleciki i racuchy", "miód", "orzechy", "street food"],
+  "intro": "Na greckich festynach loukoumades je się z papierowej tacki, zanim zdążą ostygnąć: małe, nierówne pączki, chrupiące z wierzchu, w środku prawie puste, polane miodem i posypane cynamonem. Ciasto jest luźne, więc nie trzeba go wyrabiać ani wałkować. Miesza się je łyżką i łyżką wrzuca prosto do gorącego oleju.",
+  "chef_tip": "Ciasto ma być gęste, ale lejące, i powoli spływać z łyżki. Jeśli da się z niego ulepić kulkę, jest w nim za mało wody i pączki wyjdą ciężkie.",
+  "make_ahead": "Ciasto może przeczekać noc w lodówce, pod przykryciem; wyjmij je 30 minut przed smażeniem. Usmażone pączki trzeba zjeść od razu.",
+  "pairing": "Gojnik, czyli grecka herbata górska, albo mocna kawa. Wieczorem mały kieliszek schłodzonego tsipouro.",
+  "inspired_by": "greckie festyny i uliczne stragany"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [250, "g", "strong white flour", "bread flour", "mąka pszenna chlebowa", "typ 650 lub 750"],
+   [7, "g", "instant dried yeast", "one sachet", "drożdże instant", "jedna saszetka"],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [240, "ml", "lukewarm water", "", "letnia woda", ""],
+   [1, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""]
+  ]},
+  {"en": "For frying", "pl": "Do smażenia", "items": [
+   [750, "ml", "sunflower oil", "", "olej słonecznikowy", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [200, "g", "thyme honey", "or lime blossom or light wildflower honey", "miód tymiankowy", "albo lipowy lub jasny wielokwiatowy"],
+   [3, "tbsp", "water", "", "woda", ""],
+   [1, "tsp", "lemon juice", "", "sok z cytryny", ""],
+   [60, "g", "walnut halves", "chopped", "orzechy włoskie", "posiekane"],
+   [1, "tsp", "ground cinnamon", "", "mielony cynamon", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the batter", "Mix the flour, yeast, sugar and salt in a large bowl. Pour in the lukewarm water and olive oil and beat with a wooden spoon for 2–3 minutes, until you have a thick, sticky, lump-free batter."],
+   "pl": ["Wymieszaj ciasto", "Wymieszaj w dużej misce mąkę, drożdże, cukier i sól. Wlej letnią wodę i oliwę i energicznie mieszaj drewnianą łyżką 2–3 minuty, aż ciasto będzie gęste, klejące i bez grudek."]},
+  {"timer": 60,
+   "en": ["Let it rise", "Cover the bowl and leave in a warm place for about 1 hour, until the batter has doubled and is full of bubbles. Do not stir it again."],
+   "pl": ["Odstaw do wyrośnięcia", "Przykryj miskę i postaw w ciepłym miejscu na około 1 godzinę. Ciasto ma podwoić objętość i być pełne pęcherzyków. Potem już go nie mieszaj, żeby nie opadło."]},
+  {"timer": 3,
+   "en": ["Warm the honey", "Put the honey, water and lemon juice in a small pan over a low heat and warm for about 3 minutes, until runny. Do not let it boil. Keep it warm."],
+   "pl": ["Podgrzej miód", "Wlej do rondelka miód, wodę i sok z cytryny. Podgrzewaj na małym ogniu około 3 minut, aż miód zrobi się rzadki, ale go nie gotuj. Trzymaj w cieple."]},
+  {"timer": 10,
+   "en": ["Heat the oil", "Pour the sunflower oil into a narrow, deep pan, to a depth of at least 4 cm, and heat to 175°C. Without a thermometer, test with a drop of batter: it should sizzle at once and float to the surface within a few seconds."],
+   "pl": ["Rozgrzej olej", "Wlej olej do wąskiego, głębokiego garnka – warstwa powinna mieć co najmniej 4 cm – i rozgrzej do 175°C. Nie masz termometru? Wrzuć kroplę ciasta: ma od razu zaskwierczeć i po paru sekundach wypłynąć."]},
+  {"timer": 4,
+   "en": ["Fry the doughnuts", "Dip a teaspoon in the hot oil, scoop up a walnut-sized piece of batter and push it into the pan with a second spoon. Fry 6–8 at a time for 3–4 minutes, turning them often, until golden brown all over. Drain on kitchen paper. You should get 30–35."],
+   "pl": ["Smaż partiami", "Zanurz łyżeczkę w gorącym oleju, nabierz porcję ciasta wielkości orzecha włoskiego i drugą łyżeczką zsuń ją do garnka. Smaż po 6–8 sztuk przez 3–4 minuty, często obracając, aż równo się zrumienią. Odsącz na ręczniku papierowym. Wyjdzie 30–35 pączków."]},
+  {"timer": null,
+   "en": ["Pour over the honey", "Pile the hot loukoumades on a plate, pour over the warm honey and scatter with the walnuts and cinnamon. Serve at once."],
+   "pl": ["Polej miodem", "Przełóż gorące pączki na talerz, polej ciepłym miodem, posyp orzechami i cynamonem. Od razu podaj."]}
+ ]
+}

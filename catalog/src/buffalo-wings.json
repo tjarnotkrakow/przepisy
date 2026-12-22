@@ -1,0 +1,73 @@
+{
+ "slug": "buffalo-wings",
+ "category": "Starter",
+ "country": "United States",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 45, "rest": 45},
+ "serves": 4,
+ "kcal_est": 1000,
+ "en": {
+  "title": "Buffalo Wings",
+  "subtitle": "Fried chicken wings in hot sauce and butter, with blue cheese dip and celery",
+  "cuisine": "American",
+  "tags": ["party", "spicy", "chicken", "fried"],
+  "intro": "The Anchor Bar in Buffalo, New York, began serving them in 1964, and the recipe has hardly changed since: plain fried wings, no breadcrumbs, tossed in cayenne sauce and butter. The sauce is sharp with vinegar first and hot second. Cold blue cheese dip and celery are there to put out the fire.",
+  "chef_tip": "No deep-frying? Toss the dried wings with 1 tablespoon of baking powder and bake them on a rack at 220°C fan for about 45 minutes, turning once. The skin blisters almost as well as in oil.",
+  "make_ahead": "The salted wings can dry in the fridge for up to 24 hours, and the skin only gets better. The dip keeps for 3 days in a closed container.",
+  "pairing": "A cold lager or dry cider.",
+  "inspired_by": "Anchor Bar in Buffalo, New York"
+ },
+ "pl": {
+  "title": "Skrzydełka buffalo",
+  "subtitle": "Smażone skrzydełka w ostrym sosie z masłem, z dipem serowym i selerem naciowym",
+  "cuisine": "amerykańska",
+  "tags": ["na imprezę", "ostre", "kurczak", "smażone"],
+  "intro": "Podaje się je od 1964 roku, kiedy trafiły do menu Anchor Bar w Buffalo w stanie Nowy Jork. Skrzydełka smaży się bez żadnej panierki i dopiero potem miesza z masłem i sosem z pieprzu cayenne: najpierw czuć w nim ocet, potem ostrość. Zimny dip z sera pleśniowego i seler naciowy gaszą pożar.",
+  "chef_tip": "Nie chcesz smażyć w głębokim tłuszczu? Obtocz osuszone skrzydełka w 1 łyżce proszku do pieczenia i piecz na kratce w 220°C z termoobiegiem ok. 45 minut, raz obracając. Skórka będzie prawie tak chrupiąca jak po smażeniu.",
+  "make_ahead": "Posolone skrzydełka mogą schnąć w lodówce do 24 godzin, skórka tylko na tym zyska. Dip wytrzyma 3 dni w zamkniętym pojemniku.",
+  "pairing": "Zimny lager albo wytrawny cydr.",
+  "inspired_by": "Anchor Bar w Buffalo"
+ },
+ "ingredients": [
+  {"en": "For the wings", "pl": "Skrzydełka", "items": [
+   [1200, "g", "chicken wings", "about 12, split at the joint, tips removed", "skrzydełka kurczaka", "ok. 12 sztuk, przecięte w stawie, bez końcówek"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "ground black pepper", "", "mielony czarny pieprz", ""],
+   [1, "tsp", "garlic powder", "", "czosnek granulowany", ""],
+   [1, "tsp", "onion powder", "", "cebula w proszku", ""],
+   [1500, "ml", "neutral frying oil", "such as rapeseed", "olej do smażenia", "np. rzepakowy"]
+  ]},
+  {"en": "For the buffalo sauce", "pl": "Sos buffalo", "items": [
+   [80, "g", "unsalted butter", "", "masło", ""],
+   [90, "ml", "hot sauce", "cayenne and vinegar based, such as Frank's RedHot", "ostry sos paprykowy", "na occie, z pieprzu cayenne, np. Frank's RedHot"],
+   [0.25, "tsp", "cayenne pepper", "or to taste", "pieprz cayenne", "albo do smaku"]
+  ]},
+  {"en": "For the dip and to serve", "pl": "Dip i dodatki", "items": [
+   [100, "g", "blue cheese", "crumbled", "ser pleśniowy niebieski", "pokruszony"],
+   [150, "ml", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [2, "tbsp", "buttermilk", "", "maślanka", ""],
+   [4, "", "celery sticks", "cut into batons", "łodygi selera naciowego", "pokrojone w słupki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 45,
+   "en": ["Season and dry the wings", "Pat the wings thoroughly dry and toss them with the salt, black pepper, garlic powder and onion powder. Spread them out on a rack set over a tray and leave them uncovered in the fridge for at least 45 minutes. The drier the skin, the crisper it fries."],
+   "pl": ["Dopraw i osusz skrzydełka", "Dokładnie osusz skrzydełka ręcznikiem papierowym i obtocz w soli, czarnym pieprzu, czosnku i cebuli w proszku. Rozłóż na kratce nad blachą i wstaw bez przykrycia do lodówki na co najmniej 45 minut. Im suchsza skórka, tym bardziej będzie chrupać."]},
+  {"timer": null,
+   "en": ["Make the dip", "Mash the blue cheese with the sour cream and buttermilk, leaving some small lumps. Chill until needed, and keep the celery batons in the fridge too."],
+   "pl": ["Zrób dip", "Rozgnieć ser widelcem ze śmietaną i maślanką, ale zostaw trochę grudek. Wstaw dip do lodówki razem ze słupkami selera naciowego."]},
+  {"timer": 10,
+   "en": ["Heat the oil", "Pour the frying oil into a deep, heavy pot; it should be at least 4 cm deep and fill no more than half the pot. Heat it to 180°C, which takes about 10 minutes. Set the oven to 100°C to keep the finished wings warm."],
+   "pl": ["Rozgrzej olej", "Wlej olej do wysokiego garnka z grubym dnem. Warstwa oleju powinna mieć co najmniej 4 cm i sięgać najwyżej do połowy garnka. Rozgrzej olej do 180°C, zajmie to ok. 10 minut. Piekarnik nastaw na 100°C, żeby trzymać w nim gotowe skrzydełka."]},
+  {"timer": 12,
+   "en": ["Fry the wings", "Lower in 8 pieces at a time and fry for 10–12 minutes, turning once, until deep golden and crisp and at least 74°C at the bone. Drain on a rack, not on paper, where the skin would go soft. Keep warm in the oven and let the oil return to 180°C before the next batch."],
+   "pl": ["Usmaż skrzydełka", "Wkładaj po 8 kawałków i smaż 10–12 minut, raz obracając, aż będą mocno złote i chrupiące, a przy kości osiągną co najmniej 74°C. Odsącz je na kratce, bo na papierze skórka zmięknie. Trzymaj w ciepłym piekarniku. Przed kolejną partią olej musi znów mieć 180°C."]},
+  {"timer": null,
+   "en": ["Make the sauce", "While the last batch fries, melt the butter in a small pan over a low heat. Take it off the heat and whisk in the hot sauce and cayenne until smooth."],
+   "pl": ["Zrób sos", "Kiedy smaży się ostatnia partia, rozpuść masło w małym rondelku na małym ogniu. Zdejmij je z ognia i wymieszaj trzepaczką z ostrym sosem i pieprzem cayenne, aż sos będzie gładki."]},
+  {"timer": null,
+   "en": ["Toss and serve", "Put the hot wings in a large bowl, pour over the sauce and toss until every piece is coated. Serve at once with the dip and celery."],
+   "pl": ["Wymieszaj z sosem i podaj", "Przełóż gorące skrzydełka do dużej miski, polej sosem i mieszaj, aż każdy kawałek będzie nim pokryty. Podaj od razu z dipem i selerem naciowym."]}
+ ]
+}

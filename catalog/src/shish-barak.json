@@ -1,0 +1,82 @@
+{
+ "slug": "shish-barak",
+ "category": "Soup",
+ "country": "Syria",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 70, "cook": 45, "rest": 30},
+ "serves": 6,
+ "kcal_est": 510,
+ "en": {
+  "title": "Shish barak",
+  "subtitle": "Tiny lamb dumplings in hot yoghurt broth with garlic, mint and coriander",
+  "cuisine": "Syrian",
+  "tags": ["dumplings", "lamb", "family dinner", "comfort food"],
+  "intro": "These dumplings look like small hats and go into yoghurt that is cooked until it thickens. The broth is hot, white and pleasantly sour, and garlic fried with coriander is stirred in at the end. Shaping takes time, so in Syrian homes it is a job for several pairs of hands around one table.",
+  "chef_tip": "Yoghurt splits when it is heated without help. Starch and egg keep it smooth, but only if you stir all the way to the boil and never put a lid on the pan.",
+  "make_ahead": "Shape and bake the dumplings, let them cool and freeze them for up to 2 months. Drop them frozen into the simmering yoghurt and cook for 5 minutes longer.",
+  "pairing": "Sharp pickles and radishes on the side, and a glass of ayran or lemon water.",
+  "inspired_by": "Syrian family cooking"
+ },
+ "pl": {
+  "title": "Shish barak",
+  "subtitle": "Małe pierożki z jagnięciną w gorącej zupie jogurtowej z czosnkiem, miętą i kolendrą",
+  "cuisine": "syryjska",
+  "tags": ["pierożki", "jagnięcina", "rodzinny obiad", "comfort food"],
+  "intro": "Wyglądają jak nasze uszka, ale zamiast w barszczu pływają w gorącym jogurcie. Zupa jest biała, przyjemnie kwaśna i gęsta jak śmietanka, a na koniec dostaje porcję czosnku podsmażonego z kolendrą. Lepienia jest sporo, dlatego w syryjskich domach siada się do niego w kilka osób, tak jak u nas przed Wigilią.",
+  "chef_tip": "Sam jogurt na ogniu się zwarzy. Skrobia i jajko temu zapobiegają, ale trzeba mieszać bez przerwy, aż zupa się zagotuje, i nie wolno przykrywać garnka.",
+  "make_ahead": "Ulepione i podpieczone pierożki ostudź i zamroź, wytrzymają 2 miesiące. Wrzucaj je zamrożone do gorącej zupy i gotuj o 5 minut dłużej.",
+  "pairing": "Kwaśne pikle i rzodkiewki, do picia ajran albo woda z cytryną.",
+  "inspired_by": "syryjska kuchnia rodzinna"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [250, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "plus trochę do podsypania"],
+   [130, "ml", "warm water", "", "ciepła woda", ""],
+   [1, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [1, "", "onion", "about 100 g, very finely chopped", "cebula", "ok. 100 g, bardzo drobno posiekana"],
+   [250, "g", "lamb mince", "", "mielona jagnięcina", ""],
+   [0.5, "tsp", "ground allspice", "", "ziele angielskie mielone", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the yoghurt broth", "pl": "Zupa jogurtowa", "items": [
+   [1000, "g", "plain yoghurt", "full-fat and sour", "jogurt naturalny", "pełnotłusty, kwaśny"],
+   [600, "ml", "cold water", "", "zimna woda", ""],
+   [1, "", "egg", "", "jajko", ""],
+   [2, "tbsp", "cornflour", "", "skrobia kukurydziana", ""],
+   [2.5, "tsp", "fine sea salt", "for the whole recipe", "drobna sól morska", "na cały przepis"]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [2, "tbsp", "ghee", "", "ghee", ""],
+   [30, "g", "pine nuts", "", "orzeszki piniowe", ""],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "roztarte"],
+   [25, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [1, "tsp", "dried mint", "", "suszona mięta", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the dough", "Mix the flour with half a teaspoon of the salt, add the warm water and olive oil and knead for 6–8 minutes until smooth and elastic. Cover and rest for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z połową łyżeczki soli, wlej ciepłą wodę i oliwę. Wyrabiaj 6–8 minut, aż ciasto będzie gładkie i elastyczne. Przykryj i odstaw na 30 minut."]},
+  {"timer": 10,
+   "en": ["Cook the filling", "Put the onion and lamb in a dry frying pan and cook over a medium heat for about 10 minutes, breaking up the meat, until no liquid is left. Season with the allspice, pepper and half a teaspoon of the salt. Leave to cool."],
+   "pl": ["Podsmaż farsz", "Wrzuć cebulę i mięso na suchą patelnię i smaż na średnim ogniu ok. 10 minut. Rozdrabniaj grudki, aż cały płyn odparuje. Dopraw zielem angielskim, pieprzem i połową łyżeczki soli, a potem ostudź."]},
+  {"timer": null,
+   "en": ["Shape the dumplings", "Roll out half of the dough at a time, about 2 mm thick, and cut out 5 cm circles; you should get about 60. Put a level teaspoon of filling on each, fold into a half-moon and seal. Bring the two corners together around your finger and pinch them."],
+   "pl": ["Ulep pierożki", "Wałkuj ciasto w dwóch partiach na grubość ok. 2 mm i wykrawaj krążki o średnicy 5 cm. Wyjdzie ich ok. 60. Na każdy nałóż płaską łyżeczkę farszu, złóż na pół i zlep. Potem owiń pierożek wokół palca i sklej rogi, tak jak przy uszkach."]},
+  {"timer": 10,
+   "en": ["Dry them in the oven", "Heat the oven to 180°C fan. Arrange the dumplings on a lined, lightly floured tray and bake for about 10 minutes, until the dough is dry and only just coloured. This keeps them whole in the broth."],
+   "pl": ["Podsusz w piekarniku", "Rozgrzej piekarnik do 180°C z termoobiegiem. Ułóż pierożki na blasze z papierem lekko oprószonym mąką i piecz ok. 10 minut. Ciasto ma obeschnąć i ledwie się zarumienić, wtedy nie rozpadnie się w zupie."]},
+  {"timer": 12,
+   "en": ["Heat the yoghurt", "Whisk the yoghurt, cold water, egg and cornflour in a large cold pan until there are no lumps. Set over a medium heat and stir without stopping for about 12 minutes, until it comes to a gentle boil and coats the spoon. Add the remaining salt."],
+   "pl": ["Podgrzej jogurt", "W dużym zimnym garnku rozmieszaj trzepaczką jogurt, zimną wodę, jajko i skrobię, aż znikną grudki. Postaw na średnim ogniu i mieszaj bez przerwy ok. 12 minut, aż zupa lekko zabulgocze i oblepi łyżkę. Dodaj resztę soli."]},
+  {"timer": 10,
+   "en": ["Simmer the dumplings", "Slide the dumplings into the yoghurt and simmer uncovered over a low heat for about 10 minutes, stirring gently, until the dough is tender. If the broth gets too thick, add a splash of hot water."],
+   "pl": ["Ugotuj pierożki", "Włóż pierożki do zupy i gotuj bez przykrycia na małym ogniu ok. 10 minut, aż ciasto zmięknie. Mieszaj ostrożnie. Jeśli zupa za bardzo zgęstnieje, wlej trochę gorącej wody."]},
+  {"timer": 3,
+   "en": ["Add the garlic and coriander", "Melt the ghee in a small pan, brown the pine nuts for about 2 minutes and lift them out. Fry the garlic and coriander in the same ghee for 1 minute and stir them into the soup with the mint. Ladle into bowls and top with the pine nuts."],
+   "pl": ["Dodaj czosnek i kolendrę", "Rozpuść ghee na małej patelni, zrumień orzeszki przez ok. 2 minuty i wyjmij je. Na tym samym tłuszczu przez 1 minutę smaż czosnek z kolendrą. Wmieszaj je do zupy razem z miętą. Rozlej do misek i posyp orzeszkami."]}
+ ]
+}

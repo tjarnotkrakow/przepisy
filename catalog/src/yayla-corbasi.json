@@ -1,0 +1,70 @@
+{
+ "slug": "yayla-corbasi",
+ "category": "Soup",
+ "country": "Turkey",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 270,
+ "en": {
+  "title": "Yayla Çorbası",
+  "subtitle": "Warm yoghurt and rice soup with dried-mint butter",
+  "cuisine": "Turkish",
+  "tags": ["comfort food", "budget", "rice", "weeknight"],
+  "intro": "The name means “soup of the high pastures”, after the summer grazing lands where yoghurt was always to hand. Rice cooked until very soft gives it body, yoghurt makes it pleasantly tart, and butter sizzled with dried mint goes on at the end. In Turkey it is everyday home food, often made for someone with a cold.",
+  "chef_tip": "Flour and egg keep the yoghurt from splitting, but only if you stir all the time and warm the soup slowly. Add the salt at the very end, as salted yoghurt curdles more easily.",
+  "make_ahead": "The soup keeps for 2 days in the fridge. Reheat it slowly, stirring, without letting it boil hard, and make the mint butter just before serving.",
+  "pairing": "Warm pide or other flatbread, and a glass of ayran or black tea.",
+  "inspired_by": "Turkish home cooking"
+ },
+ "pl": {
+  "title": "Yayla çorbası",
+  "subtitle": "Turecka zupa jogurtowa z ryżem i masłem miętowym",
+  "cuisine": "turecka",
+  "tags": ["comfort food", "tanie", "ryż", "na co dzień"],
+  "intro": "Po turecku „yayla” to letnie pastwisko w górach, a tam jogurtu nigdy nie brakowało. Bardzo miękki ryż zagęszcza zupę, jogurt lekko ją zakwasza, a na koniec polewa się ją gorącym masłem z suszoną miętą. W Turcji to zwykłe domowe jedzenie, często gotowane dla przeziębionych.",
+  "chef_tip": "Mąka i jajko chronią jogurt przed zważeniem, ale tylko wtedy, gdy podgrzewasz zupę powoli i cały czas mieszasz. Sól dodaj na samym końcu, bo posolony jogurt łatwiej się warzy.",
+  "make_ahead": "Zupa postoi w lodówce 2 dni. Podgrzewaj ją powoli, mieszając, i nie pozwól jej mocno się zagotować. Masło z miętą zrób tuż przed podaniem.",
+  "pairing": "Ciepła pide albo inny płaski chlebek, do picia ajran lub czarna herbata.",
+  "inspired_by": "turecka kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1200, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [80, "g", "short-grain rice", "rinsed", "ryż krótkoziarnisty", "opłukany"],
+   [500, "g", "plain yoghurt", "full-fat, at room temperature", "jogurt naturalny", "pełnotłusty, w temperaturze pokojowej"],
+   [1, "", "egg", "", "jajko", ""],
+   [2, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [1, "tbsp", "dried mint", "", "suszona mięta", ""],
+   [0.5, "tsp", "Aleppo pepper", "or a pinch of chilli flakes", "papryka Aleppo (pul biber)", "albo szczypta płatków chili"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Cook the rice", "Bring the stock to the boil in a large saucepan and add the rice. Cook over low heat for about 20 minutes, stirring now and then, until the grains are very soft and just starting to break up."],
+   "pl": ["Ugotuj ryż", "W dużym garnku zagotuj bulion i wsyp ryż. Gotuj na małym ogniu około 20 minut, od czasu do czasu mieszając, aż ziarenka będą bardzo miękkie i zaczną się rozpadać."]},
+  {"timer": null,
+   "en": ["Whisk the yoghurt", "While the rice cooks, whisk the yoghurt, egg and flour in a large bowl until completely smooth, with no lumps of flour."],
+   "pl": ["Wymieszaj jogurt", "Kiedy ryż się gotuje, wymieszaj trzepaczką w dużej misce jogurt, jajko i mąkę. Masa ma być zupełnie gładka, bez grudek mąki."]},
+  {"timer": null,
+   "en": ["Temper the yoghurt", "Take the pan off the heat. Add about 300 ml of the hot stock to the yoghurt, one ladleful at a time, whisking constantly. This warms the yoghurt gradually, so it will not split in the pan."],
+   "pl": ["Zahartuj jogurt", "Zdejmij garnek z ognia. Do jogurtu wlewaj po jednej chochli gorący wywar, w sumie około 300 ml, cały czas mieszając trzepaczką. Jogurt ogrzeje się stopniowo i nie zważy się w garnku."]},
+  {"timer": 8,
+   "en": ["Thicken the soup", "Pour the yoghurt mixture into the pan in a thin stream, stirring. Put it back over low heat and stir constantly for about 8 minutes, until the soup thickens slightly and the first bubbles appear. Turn off the heat at once."],
+   "pl": ["Zagęść zupę", "Wlej jogurt cienkim strumieniem do garnka, ciągle mieszając. Postaw z powrotem na małym ogniu i mieszaj około 8 minut, aż zupa lekko zgęstnieje i pokażą się pierwsze bąbelki. Od razu wyłącz ogień."]},
+  {"timer": null,
+   "en": ["Season", "Only now season with salt. The soup should be as thick as single cream; it will thicken a little more as it stands."],
+   "pl": ["Dopraw solą", "Dopiero teraz posól zupę do smaku. Powinna być gęsta jak płynna śmietanka, a kiedy postoi, jeszcze trochę zgęstnieje."]},
+  {"timer": null,
+   "en": ["Make the mint butter", "Melt the butter in a small pan over medium heat. When it foams, stir in the dried mint and Aleppo pepper, count to 10 and take the pan off the heat. Burnt mint turns bitter."],
+   "pl": ["Zrób masło miętowe", "Na małej patelni rozpuść masło na średnim ogniu. Gdy się spieni, wsyp miętę i paprykę, zamieszaj, policz do 10 i zdejmij z ognia. Przypalona mięta jest gorzka."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle the soup into bowls and spoon the hot mint butter over each one. Serve straight away."],
+   "pl": ["Podaj", "Rozlej zupę do misek i polej każdą porcję gorącym masłem z miętą. Podawaj od razu."]}
+ ]
+}

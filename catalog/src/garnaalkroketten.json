@@ -1,0 +1,80 @@
+{
+ "slug": "garnaalkroketten",
+ "category": "Starter",
+ "country": "Belgium",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 50, "cook": 45, "rest": 240},
+ "serves": 6,
+ "kcal_est": 540,
+ "en": {
+  "title": "Garnaalkroketten",
+  "subtitle": "Deep-fried croquettes of tiny North Sea shrimps in a thick shellfish béchamel",
+  "cuisine": "Belgian",
+  "tags": ["fried", "seafood", "for guests", "make ahead"],
+  "intro": "On the Belgian coast almost every café has these on the menu, two to a plate with a wedge of lemon and a tuft of fried parsley. The crust is thin and crisp, and the inside should run slowly when you cut it. All the flavour comes from grey shrimps, no longer than a finger joint, sweet and salty at once.",
+  "chef_tip": "If you find shrimps in their shells, simmer the heads and shells in the stock for 20 minutes and strain it: the sauce will taste far more of the sea. In Poland, small cooked cold-water prawns from the freezer are the closest substitute; thaw them, dry them well and chop them roughly.",
+  "make_ahead": "The filling can wait in the fridge for up to 24 hours. Breaded croquettes freeze well for 2 months; fry them from frozen at 170°C for 6–7 minutes.",
+  "pairing": "A dry Belgian blonde ale or a glass of Muscadet.",
+  "inspired_by": "the seaside cafés of Ostend"
+ },
+ "pl": {
+  "title": "Garnaalkroketten",
+  "subtitle": "Belgijskie krokiety z szarymi krewetkami w gęstym beszamelu, smażone w głębokim tłuszczu",
+  "cuisine": "belgijska",
+  "tags": ["smażone", "owoce morza", "dla gości", "do zrobienia wcześniej"],
+  "intro": "Na belgijskim wybrzeżu podaje je prawie każda kawiarnia, po dwa na talerzu, z cytryną i smażoną natką. Z naszym krokietem łączy je tylko nazwa: nie ma tu naleśnika, jest gęsty beszamel z krewetkami, który po przekrojeniu powinien leniwie wypływać z cienkiej, chrupiącej panierki. Cały smak robią szare krewetki z Morza Północnego, malutkie, słodkie i słone naraz.",
+  "chef_tip": "Jeśli trafisz na krewetki w pancerzykach, gotuj główki i skorupki w bulionie przez 20 minut, a potem go przecedź. Sos będzie dużo mocniej smakował morzem. Szare krewetki trudno u nas kupić, więc sięgnij po małe gotowane krewetki koktajlowe z zamrażarki: rozmroź je, dobrze osusz i grubo posiekaj.",
+  "make_ahead": "Masa może czekać w lodówce do 24 godzin. Opanierowane krokiety można zamrozić na 2 miesiące. Smaż je bez rozmrażania, 6–7 minut w 170°C.",
+  "pairing": "Belgijskie piwo blond albo kieliszek muscadeta.",
+  "inspired_by": "nadmorskie kawiarnie Ostendy"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Masa", "items": [
+   [80, "g", "unsalted butter", "", "masło", ""],
+   [110, "g", "plain flour", "", "mąka pszenna", ""],
+   [350, "ml", "fish stock", "or shellfish stock, warm", "bulion rybny", "albo wywar ze skorupek, ciepły"],
+   [150, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [1, "tsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [2, "", "egg yolks", "keep the whites for the coating", "żółtka", "białka zostaw do panierki"],
+   [50, "g", "Gruyère", "finely grated", "gruyère", "drobno starty"],
+   [250, "g", "peeled brown shrimps", "cooked, well dried", "obrane szare krewetki", "gotowane, dobrze osuszone"],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [0.25, "tsp", "cayenne pepper", "", "pieprz cayenne", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the coating", "pl": "Panierka", "items": [
+   [50, "g", "plain flour", "", "mąka pszenna", ""],
+   [3, "", "egg whites", "2 of them left from the filling", "białka jaj", "w tym 2 zostawione z masy"],
+   [150, "g", "breadcrumbs", "fine and dry", "bułka tarta", "drobna"]
+  ]},
+  {"en": "For frying and serving", "pl": "Smażenie i podanie", "items": [
+   [1000, "ml", "sunflower oil", "for deep-frying", "olej słonecznikowy", "do smażenia w głębokim tłuszczu"],
+   [30, "g", "flat-leaf parsley", "small sprigs, washed and completely dry", "natka pietruszki", "małe gałązki, umyte i zupełnie suche"],
+   [1, "", "lemon", "cut into 6 wedges", "cytryna", "pokrojona na 6 cząstek"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 3,
+   "en": ["Cook the roux", "Melt the butter in a heavy saucepan over medium heat. Stir in the 110 g of flour and cook for 3 minutes, stirring, until it smells of biscuits but has not coloured."],
+   "pl": ["Zrób zasmażkę", "Rozpuść masło w garnku z grubym dnem na średnim ogniu. Wsyp 110 g mąki i smaż 3 minuty, cały czas mieszając. Zasmażka ma pachnieć herbatnikami, ale zostać jasna."]},
+  {"timer": 8,
+   "en": ["Make a thick béchamel", "Whisk in the warm stock a ladleful at a time, then the milk and tomato purée. Cook over low heat for 8 minutes, stirring right to the bottom of the pan, until the sauce is very thick and comes away from the sides."],
+   "pl": ["Ugotuj gęsty beszamel", "Wlewaj ciepły bulion po chochelce, energicznie mieszając trzepaczką, a potem dodaj mleko i koncentrat. Gotuj 8 minut na małym ogniu i mieszaj do samego dna, aż sos będzie bardzo gęsty i zacznie odchodzić od ścianek."]},
+  {"timer": null,
+   "en": ["Add the shrimps", "Take the pan off the heat and beat in the 2 egg yolks, one after the other, then the Gruyère. Fold in the shrimps, lemon juice, cayenne and salt. Taste before adding more salt, because the shrimps and stock are salty already."],
+   "pl": ["Dodaj krewetki", "Zdejmij garnek z ognia i wmieszaj po kolei 2 żółtka, a potem gruyère. Dodaj krewetki, sok z cytryny, cayenne i sól. Spróbuj, zanim dosypiesz więcej soli, bo krewetki i bulion już są słone."]},
+  {"timer": 240,
+   "en": ["Chill until firm", "Spread the mixture 3 cm deep in a dish lined with cling film and press more film onto the surface. Leave to cool, then chill for at least 4 hours, until you can cut it with a knife."],
+   "pl": ["Schłodź masę", "Rozłóż masę na grubość 3 cm w naczyniu wyłożonym folią spożywczą i przykryj folią tak, żeby dotykała powierzchni. Gdy wystygnie, wstaw ją do lodówki na co najmniej 4 godziny. Ma być tak twarda, żeby dała się kroić nożem."]},
+  {"timer": null,
+   "en": ["Shape and bread", "Cut the mixture into 12 pieces of about 75 g and roll them into short cylinders with floured hands. Coat them in the remaining 50 g of flour, then in the lightly beaten egg whites, then in the breadcrumbs. Leave no bare spots, or the filling will leak out in the oil."],
+   "pl": ["Uformuj i opanieruj", "Podziel masę na 12 porcji po około 75 g i oprószonymi mąką dłońmi uformuj krótkie wałeczki. Obtaczaj je w pozostałych 50 g mąki, potem w lekko roztrzepanych białkach i w bułce tartej. Panierka musi pokryć krokiet w całości, inaczej masa wypłynie do oleju."]},
+  {"timer": 4,
+   "en": ["Fry the croquettes", "Heat the sunflower oil to 180°C in a deep pan, filling it no more than halfway. Fry 3–4 croquettes at a time for about 4 minutes, until deep golden and hot in the middle. Drain on kitchen paper and keep warm in the oven at 100°C while you fry the rest."],
+   "pl": ["Usmaż krokiety", "W głębokim garnku rozgrzej olej do 180°C; powinien sięgać najwyżej do połowy wysokości. Smaż po 3–4 krokiety przez około 4 minuty, aż będą złotobrązowe i gorące w środku. Osącz je na papierze i trzymaj w piekarniku nagrzanym do 100°C, dopóki nie usmażysz reszty."]},
+  {"timer": null,
+   "en": ["Fry the parsley and serve", "Drop the dry parsley into the hot oil and stand back, as it spits. Lift it out after 10 seconds, crisp and still green. Serve 2 croquettes per person with the parsley and a wedge of lemon."],
+   "pl": ["Usmaż natkę i podaj", "Wrzuć suchą natkę do gorącego oleju i odsuń się, bo pryska. Po 10 sekundach, gdy jest chrupiąca i wciąż zielona, wyjmij ją łyżką cedzakową. Podawaj po 2 krokiety na osobę, z natką i cząstką cytryny."]}
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "slug": "fakes",
+ "category": "Soup",
+ "country": "Greece",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 55, "rest": 0},
+ "serves": 4,
+ "kcal_est": 460,
+ "en": {
+  "title": "Fakes",
+  "subtitle": "Greek brown lentil soup with tomatoes, bay and red wine vinegar",
+  "cuisine": "Greek",
+  "tags": ["lentils", "one pot", "budget", "winter"],
+  "intro": "Fakes (say fah-KESS) simply means lentils, and it is the everyday soup of Greek homes, cooked from what is always in the cupboard. Onion, carrot, celery, bay and tomatoes go into the pot, the lentils thicken it by themselves, and red wine vinegar and raw olive oil go in at the end. Bread and a few olives on the side make it dinner.",
+  "chef_tip": "Put the bottle of vinegar on the table. Greeks season each bowl separately, and a spoonful more or less changes the soup completely.",
+  "make_ahead": "It keeps in the fridge for 3 days and tastes better on the second. Reheat with a splash of water and add the vinegar fresh.",
+  "pairing": "A dry rosé or a light red; for a weekday, water with lemon.",
+  "inspired_by": "Greek home cooking"
+ },
+ "pl": {
+  "title": "Fakes",
+  "subtitle": "Grecka zupa z brązowej soczewicy z pomidorami, liściem laurowym i czerwonym octem winnym",
+  "cuisine": "grecka",
+  "tags": ["soczewica", "z jednego garnka", "tanie", "zima"],
+  "intro": "Fakes (czytaj: fakés) to po grecku po prostu soczewica, a zarazem najzwyklejsza domowa zupa, którą gotuje się z tego, co zawsze jest w szafce. Do garnka idą cebula, marchewka, seler naciowy, liść laurowy i pomidory, a soczewica sama zagęszcza zupę. Ocet winny i surową oliwę dodaje się na końcu.",
+  "chef_tip": "Postaw butelkę z octem na stole. Grecy doprawiają nim każdy talerz osobno, a jedna łyżeczka mniej lub więcej naprawdę robi różnicę.",
+  "make_ahead": "W lodówce postoi 3 dni, a drugiego dnia jest lepsza niż pierwszego. Odgrzewaj z odrobiną wody i na świeżo dopraw octem.",
+  "pairing": "Wytrawne różowe wino albo lekkie czerwone, a na co dzień woda z cytryną.",
+  "inspired_by": "grecka kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [2, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [1, "", "onion", "finely diced", "cebula", "drobno posiekana"],
+   [2, "", "carrots", "finely diced", "marchewki", "pokrojone w drobną kostkę"],
+   [2, "", "celery sticks", "finely diced", "łodygi selera naciowego", "pokrojone w drobną kostkę"],
+   [3, "", "garlic cloves", "thinly sliced", "ząbki czosnku", "pokrojone w cienkie plasterki"],
+   [300, "g", "brown lentils", "picked over and rinsed", "brązowa soczewica", "przebrana i opłukana"],
+   [1200, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [400, "g", "tinned chopped tomatoes", "", "pomidory krojone z puszki", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To finish", "pl": "Do podania", "items": [
+   [3, "tbsp", "red wine vinegar", "or to taste", "czerwony ocet winny", "albo do smaku"],
+   [2, "tbsp", "extra virgin olive oil", "for drizzling", "oliwa z oliwek extra virgin", "do polania"],
+   [null, "", "feta", "crumbled, optional", "feta", "pokruszona, opcjonalnie"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Soften the vegetables", "Heat 2 tbsp of olive oil in a heavy-based pot. Add the onion, carrots and celery with a pinch of salt and cook over a medium heat for 8–10 minutes, until soft but not browned. Add the garlic for the last minute."],
+   "pl": ["Zeszklij warzywa", "Rozgrzej 2 łyżki oliwy w garnku z grubym dnem. Dodaj cebulę, marchewkę i seler ze szczyptą soli i smaż na średnim ogniu 8–10 minut, aż warzywa zmiękną, ale się nie zrumienią. Na ostatnią minutę wrzuć czosnek."]},
+  {"timer": 20,
+   "en": ["Cook the lentils", "Add the lentils, stock and bay leaves. Bring to the boil, then lower the heat and simmer with the lid ajar for 20 minutes, until the lentils are almost soft."],
+   "pl": ["Ugotuj soczewicę", "Dodaj soczewicę, bulion i liście laurowe. Zagotuj, zmniejsz ogień i gotuj pod uchyloną pokrywką 20 minut, aż soczewica będzie prawie miękka."]},
+  {"timer": 20,
+   "en": ["Add the tomatoes", "Stir in the tomatoes and simmer for another 20 minutes, until the lentils are completely soft and the soup is thick. The tomatoes go in only now because acid slows the lentils down. If it gets too thick, add a little hot water."],
+   "pl": ["Dodaj pomidory", "Wlej pomidory i gotuj jeszcze 20 minut, aż soczewica całkiem zmięknie, a zupa zrobi się gęsta. Pomidory dodaje się dopiero teraz, bo w kwaśnym wywarze soczewica mięknie wolniej. Jeśli zupa jest za gęsta, dolej trochę gorącej wody."]},
+  {"timer": null,
+   "en": ["Season with vinegar", "Remove the bay leaves. Stir in 2 tbsp of the vinegar, taste, and add more if the soup needs it. Season with salt and pepper."],
+   "pl": ["Dopraw octem", "Wyjmij liście laurowe. Wlej 2 łyżki octu, spróbuj i w razie potrzeby dodaj więcej. Dopraw solą i pieprzem."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle into bowls, drizzle each one with olive oil and scatter with feta if you like. Any leftover vinegar goes on the table."],
+   "pl": ["Podaj", "Rozlej zupę do misek, każdą porcję polej oliwą i, jeśli chcesz, posyp fetą. Resztę octu postaw na stole."]}
+ ]
+}

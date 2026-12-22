@@ -1,0 +1,73 @@
+{
+ "slug": "pasteis-de-nata",
+ "category": "Dessert",
+ "country": "Portugal",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 30, "rest": 55},
+ "serves": 20,
+ "kcal_est": 220,
+ "en": {
+  "title": "Pastéis de Nata",
+  "subtitle": "Portuguese custard tarts in puff pastry with a scorched top",
+  "cuisine": "Portuguese",
+  "tags": ["pastry", "custard", "for guests"],
+  "intro": "A good nata has pastry that shatters, a custard that barely holds and black spots on top. The custard is made the Portuguese way, thickened with a little flour and sweetened with hot cinnamon and lemon syrup; the flour keeps it smooth even in a very hot oven. The best-known recipe comes from the Jerónimos monastery in Belém, Lisbon; this version uses shop-bought puff pastry.",
+  "chef_tip": "Set the oven as high as it goes and preheat it for at least 30 minutes with the tray inside. If the tops stay pale, switch on the grill for the last minute.",
+  "make_ahead": "Line the tins with pastry and freeze them for up to a month; fill and bake from frozen, adding 2 minutes. Baked tarts are best the same day, but 5 minutes in a hot oven brings the pastry back.",
+  "pairing": "An espresso, as in every Portuguese café, or a glass of Madeira.",
+  "inspired_by": "Belém and the pastry shops of Lisbon"
+ },
+ "pl": {
+  "title": "Pastéis de nata",
+  "subtitle": "Portugalskie babeczki z ciasta francuskiego z kremem z żółtek",
+  "cuisine": "portugalska",
+  "tags": ["wypieki", "krem", "dla gości"],
+  "intro": "Dobra nata ma listkujące się ciasto, ledwo ścięty krem i czarne plamki na wierzchu. Krem robimy po portugalsku, na gorącym syropie z cynamonem i cytryną. Jest w nim trochę mąki, dlatego nie waży się nawet w bardzo gorącym piekarniku. Najsłynniejszy przepis pochodzi z klasztoru Hieronimitów w lizbońskim Belém. My idziemy na skróty tylko w jednym: ciasto jest ze sklepu.",
+  "chef_tip": "Ustaw piekarnik na najwyższą temperaturę i nagrzewaj go co najmniej 30 minut razem z blachą. Jeśli wierzch nadal jest blady, na ostatnią minutę włącz grill.",
+  "make_ahead": "Foremki wylepione ciastem możesz zamrozić nawet na miesiąc. Napełnij je bez rozmrażania i piecz 2 minuty dłużej. Upieczone babeczki są najlepsze tego samego dnia, a później wystarczy 5 minut w gorącym piekarniku, żeby ciasto znów było chrupiące.",
+  "pairing": "Espresso, jak w każdej portugalskiej kawiarni, albo kieliszek madery.",
+  "inspired_by": "Belém i lizbońskie cukiernie"
+ },
+ "ingredients": [
+  {"en": "For the pastry", "pl": "Ciasto", "items": [
+   [500, "g", "all-butter puff pastry", "chilled", "ciasto francuskie na maśle", "schłodzone"]
+  ]},
+  {"en": "For the custard", "pl": "Krem", "items": [
+   [220, "g", "granulated sugar", "", "cukier", ""],
+   [100, "ml", "water", "plus a little for your thumbs", "woda", "i trochę do zwilżania palców"],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [3, "", "strips of lemon peel", "without the white pith", "paski skórki z cytryny", "bez białej części"],
+   [500, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [45, "g", "plain flour", "", "mąka pszenna", ""],
+   [7, "", "egg yolks", "", "żółtek", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "ground cinnamon", "to serve", "cynamon mielony", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Roll and chill the pastry", "Unroll the puff pastry, or roll it into a rectangle about 3 mm thick. Roll it up tightly from the long side into a log about 40 cm long; if you have two sheets, make two shorter logs. Chill for 30 minutes."],
+   "pl": ["Zwiń i schłodź ciasto", "Rozwiń ciasto francuskie albo rozwałkuj je na prostokąt grubości około 3 mm. Zwiń je ciasno wzdłuż dłuższego boku w rulon długości około 40 cm. Z dwóch arkuszy zrób dwa krótsze rulony. Włóż na 30 minut do lodówki."]},
+  {"timer": 3,
+   "en": ["Boil the syrup", "Put the sugar, 100 ml water, cinnamon stick and lemon peel in a small pan. Bring to the boil and cook for 3 minutes without stirring. Take off the heat and leave the spices in."],
+   "pl": ["Ugotuj syrop", "Do rondelka wsyp cukier, wlej 100 ml wody, dodaj laskę cynamonu i skórkę z cytryny. Zagotuj i gotuj 3 minuty bez mieszania. Zdejmij z ognia i zostaw w syropie cynamon i skórkę."]},
+  {"timer": 5,
+   "en": ["Make the custard", "Whisk the flour with a little of the cold milk until smooth, then add the rest of the milk. Heat in a heavy-based pan, whisking all the time, for about 5 minutes, until it bubbles and thickens like a thin béchamel. Off the heat, whisk in the syrup in a thin stream, through a sieve."],
+   "pl": ["Zrób bazę kremu", "W garnku z grubym dnem rozmieszaj mąkę z odrobiną zimnego mleka na gładką papkę i dolej resztę mleka. Podgrzewaj około 5 minut, cały czas mieszając trzepaczką, aż masa zabulgocze i zgęstnieje jak rzadki beszamel. Zdejmij z ognia i cienkim strumieniem, przez sitko, wlej syrop. Ciągle mieszaj."]},
+  {"timer": 15,
+   "en": ["Add the yolks", "Leave the mixture to cool for 15 minutes, then whisk in the yolks and vanilla extract. Strain into a jug. The custard will be thin, like pouring cream; it sets in the oven."],
+   "pl": ["Dodaj żółtka", "Odstaw masę na 15 minut, żeby przestygła, po czym wmieszaj żółtka i ekstrakt waniliowy. Przecedź do dzbanka. Krem ma być rzadki jak śmietanka, zetnie się dopiero w piekarniku."]},
+  {"timer": null,
+   "en": ["Line the tins", "Heat the oven to 250°C fan, or as high as it will go, with a baking tray inside. Cut the log into 20 slices of about 2 cm. Put each cut side up in a nata or muffin tin about 7 cm wide, wet your thumbs and press the pastry from the centre outwards and up the sides, until it is about 2 mm thick."],
+   "pl": ["Wylep foremki", "Nagrzej piekarnik razem z blachą do 250°C z termoobiegiem albo do najwyższej temperatury, jaką ma. Pokrój rulon na 20 plastrów grubości 2 cm. Każdy połóż przekrojoną stroną do góry w foremce o średnicy około 7 cm (może być forma do muffinek). Mokrymi kciukami rozciągaj ciasto od środka ku brzegom i w górę, aż będzie miało mniej więcej 2 mm grubości."]},
+  {"timer": 15,
+   "en": ["Fill and bake", "Pour in the custard to about 5 mm below the rim. Bake on the hot tray in the upper part of the oven for 12–15 minutes, until the pastry is deep golden and the custard has dark spots. If you have fewer tins, bake in two batches."],
+   "pl": ["Napełnij i upiecz", "Wlej krem do foremek, około 5 mm poniżej brzegu. Piecz na rozgrzanej blasze w górnej części piekarnika 12–15 minut, aż ciasto mocno się zrumieni, a na kremie pojawią się ciemne plamki. Jeśli masz mniej foremek, piecz w dwóch turach."]},
+  {"timer": 10,
+   "en": ["Cool and serve", "Leave the tarts in the tins for 10 minutes; the puffed-up custard will sink and settle. Move to a wire rack and serve slightly warm, dusted with cinnamon."],
+   "pl": ["Ostudź i podaj", "Zostaw babeczki w foremkach na 10 minut. Krem, który w piekarniku urósł, opadnie, tak ma być. Przełóż na kratkę i podawaj lekko ciepłe, oprószone cynamonem."]}
+ ]
+}

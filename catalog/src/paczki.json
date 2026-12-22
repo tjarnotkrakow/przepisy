@@ -1,0 +1,77 @@
+{
+ "slug": "paczki",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 45, "cook": 30, "rest": 130},
+ "serves": 18,
+ "kcal_est": 300,
+ "en": {
+  "title": "Pączki",
+  "subtitle": "Yeast doughnuts filled with rose petal jam and finished with an orange glaze",
+  "cuisine": "Polish",
+  "tags": ["carnival", "fried", "fruit"],
+  "intro": "On Fat Thursday, the last Thursday before Lent, Poles queue for pączki before work. This is the classic version: a soft yeast dough rich in egg yolks, rose petal jam inside and a thin glaze with orange zest on top. The pale ring around the middle shows that the dough proved properly.",
+  "chef_tip": "Do not leave out the vodka: it boils off in the hot fat, so the doughnuts soak up less of it. And use a thermometer, because oil that is too cool makes them greasy, while oil that is too hot leaves them raw in the middle.",
+  "make_ahead": "The dough can have its first rise overnight in the fridge; let it stand at room temperature for an hour before shaping. Once fried, pączki are at their best the same day.",
+  "pairing": "Black coffee or plain strong tea without sugar.",
+  "inspired_by": "Polish Fat Thursday baking"
+ },
+ "pl": {
+  "title": "Pączki z konfiturą różaną",
+  "subtitle": "Smażone pączki drożdżowe na żółtkach, z lukrem i skórką pomarańczową",
+  "cuisine": "polska",
+  "tags": ["karnawał", "smażone", "owoce"],
+  "intro": "W tłusty czwartek kolejki po pączki ustawiają się od rana. Ten przepis jest klasyczny: miękkie ciasto drożdżowe na żółtkach, w środku konfitura z róży, na wierzchu cienki lukier ze skórką pomarańczową. Jasna obwódka pośrodku to znak, że ciasto dobrze wyrosło.",
+  "chef_tip": "Nie pomijaj wódki: odparowuje w gorącym tłuszczu i dzięki temu pączki mniej nim nasiąkają. Pilnuj też temperatury oleju termometrem – w zbyt chłodnym pączki piją tłuszcz, w zbyt gorącym zostają surowe w środku.",
+  "make_ahead": "Ciasto może wyrastać przez noc w lodówce; przed formowaniem potrzymaj je godzinę w temperaturze pokojowej. Usmażone pączki najlepiej zjeść tego samego dnia.",
+  "pairing": "Czarna kawa albo mocna herbata, koniecznie bez cukru.",
+  "inspired_by": "domowe wypieki na tłusty czwartek"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "strong white flour", "or plain flour with a high protein content", "mąka pszenna chlebowa", "lub typ 550"],
+   [10, "g", "instant dried yeast", "or 30 g fresh", "drożdże instant", "lub 30 g świeżych"],
+   [60, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [180, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [5, "", "egg yolks", "at room temperature", "żółtek", "w temperaturze pokojowej"],
+   [80, "g", "unsalted butter", "softened", "masło", "miękkie"],
+   [2, "tbsp", "vodka", "or 1 tbsp rectified spirit", "wódka", "lub 1 łyżka spirytusu"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "orange zest", "from an unwaxed orange", "skórka otarta z pomarańczy", "z niewoskowanego, sparzonego owocu"]
+  ]},
+  {"en": "For frying", "pl": "Smażenie", "items": [
+   [1000, "ml", "rapeseed oil", "for deep frying", "olej rzepakowy", "do głębokiego smażenia"]
+  ]},
+  {"en": "For the filling and glaze", "pl": "Nadzienie i lukier", "items": [
+   [200, "g", "rose petal jam", "or thick plum jam", "konfitura z róży", "lub gęste powidła śliwkowe"],
+   [200, "g", "icing sugar", "", "cukier puder", ""],
+   [3, "tbsp", "water", "hot", "woda", "gorąca"],
+   [1, "tsp", "orange zest", "for the glaze", "skórka otarta z pomarańczy", "do lukru"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Knead the dough", "Mix the flour, yeast, sugar and salt in the bowl of a stand mixer fitted with a dough hook. Add the milk, egg yolks, vodka and orange zest and knead on low speed for 2 minutes. Add the soft butter a little at a time and knead on medium speed for about 8 minutes, until the dough is smooth and elastic and comes away from the bowl. It should stay slightly sticky."],
+   "pl": ["Wyrób ciasto", "W misie miksera z hakiem wymieszaj mąkę, drożdże, cukier i sól. Dodaj mleko, żółtka, wódkę i skórkę pomarańczową i wyrabiaj 2 minuty na wolnych obrotach. Dokładaj po trochu miękkie masło i wyrabiaj na średnich obrotach jeszcze około 8 minut, aż ciasto będzie gładkie, elastyczne i zacznie odchodzić od ścianek. Ma się lekko kleić."]},
+  {"timer": 75,
+   "en": ["Let the dough rise", "Shape the dough into a ball, put it in a lightly oiled bowl, cover and leave in a warm place without draughts for 60–75 minutes, until doubled in size."],
+   "pl": ["Odstaw do wyrośnięcia", "Uformuj z ciasta kulę, włóż do miski lekko posmarowanej olejem i przykryj. Odstaw w ciepłe miejsce bez przeciągów na 60–75 minut, aż podwoi objętość."]},
+  {"timer": 45,
+   "en": ["Shape and prove", "Divide the dough into 18 pieces of about 50 g each. Roll them into smooth balls, flatten slightly and place well apart on small squares of baking paper. Cover with a cloth and leave for 40–45 minutes, until light and puffy: a gentle press should leave a dent that fills in slowly."],
+   "pl": ["Uformuj pączki", "Podziel ciasto na 18 części, po około 50 g. Z każdej utocz gładką kulkę, lekko ją spłaszcz i połóż na kwadraciku papieru do pieczenia; zostaw między nimi spore odstępy. Przykryj ściereczką i odstaw na 40–45 minut. Pączki mają wyraźnie urosnąć, a wgłębienie po lekkim naciśnięciu palcem powinno powoli się wyrównywać."]},
+  {"timer": null,
+   "en": ["Heat the oil", "Pour the oil into a wide, heavy pan and heat it to 175°C. Without a thermometer, drop in a scrap of dough: it should rise to the surface almost at once and bubble steadily. Keep the oil at 170–175°C all the time you are frying."],
+   "pl": ["Rozgrzej olej", "Wlej olej do szerokiego garnka z grubym dnem i rozgrzej do 175°C. Jeśli nie masz termometru, wrzuć okruszek ciasta: powinien prawie od razu wypłynąć i równo skwierczeć. Przez całe smażenie trzymaj temperaturę 170–175°C."]},
+  {"timer": null,
+   "en": ["Fry the pączki", "Lower 4–5 doughnuts into the oil, top side down, and peel off the paper. Fry for 2–3 minutes on each side, until deep golden with a pale ring around the middle. Lift out with a slotted spoon and drain on kitchen paper. Let the oil come back to temperature before the next batch."],
+   "pl": ["Usmaż pączki", "Włóż do oleju 4–5 pączków wierzchem do dołu i zdejmij papier. Smaż po 2–3 minuty z każdej strony, aż będą złotobrązowe, z jasną obwódką pośrodku. Wyjmij łyżką cedzakową i osącz na ręczniku papierowym. Zanim włożysz następną partię, poczekaj, aż olej znów się rozgrzeje."]},
+  {"timer": null,
+   "en": ["Fill with jam", "Spoon the jam into a piping bag fitted with a long, narrow nozzle. While the doughnuts are still slightly warm, push the nozzle into the side of each one and pipe in a heaped teaspoon of jam."],
+   "pl": ["Nadziej konfiturą", "Przełóż konfiturę do rękawa cukierniczego z długą, wąską końcówką. Jeszcze lekko ciepłe pączki nakłuj z boku i do każdego wciśnij czubatą łyżeczkę konfitury."]},
+  {"timer": 10,
+   "en": ["Glaze", "Sift the icing sugar into a bowl and stir in the hot water one tablespoon at a time, stopping when the glaze is thick but still runs off the spoon. Add the orange zest. Dip the tops of the doughnuts in the glaze and leave on a rack for 10 minutes to set."],
+   "pl": ["Polukruj", "Przesiej cukier puder do miski i wlewaj po łyżce gorącą wodę. Przestań, gdy lukier będzie gęsty, ale nadal będzie spływał z łyżki. Dodaj skórkę pomarańczową. Zanurzaj w lukrze wierzch pączków i odkładaj na kratkę na 10 minut, żeby zastygł."]}
+ ]
+}

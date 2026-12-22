@@ -1,0 +1,67 @@
+{
+ "slug": "solterito-arequipeno",
+ "category": "Starter",
+ "country": "Peru",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 20, "rest": 10},
+ "serves": 6,
+ "kcal_est": 290,
+ "en": {
+  "title": "Solterito arequipeño",
+  "subtitle": "Diced salad of broad beans, corn, fresh cheese, tomato and olives",
+  "cuisine": "Peruvian",
+  "tags": ["salad", "beans", "cheese", "summer"],
+  "intro": "Everything in this Arequipa salad is cut to the size of a broad bean, so each forkful has some of it all: mealy beans, chewy corn, salty cheese, olives and a little rocoto heat. The name means “little bachelor”. It is eaten cool on hot days, before the meat or with a plate of boiled potatoes.",
+  "chef_tip": "Rocoto is a round, juicy and very hot Andean chilli; an ordinary red chilli does the job here. Outside the June bean season, frozen broad beans are perfectly good.",
+  "make_ahead": "Boil the beans and corn a day ahead. Mix the salad no more than an hour before the meal, because the tomatoes release juice and the cheese softens.",
+  "pairing": "Boiled new potatoes on the side and a cold lager, or water with lemon.",
+  "inspired_by": "the picanterías of Arequipa"
+ },
+ "pl": {
+  "title": "Solterito arequipeño",
+  "subtitle": "Drobno krojona sałatka z bobu, kukurydzy, świeżego sera, pomidorów i oliwek",
+  "cuisine": "peruwiańska",
+  "tags": ["sałatka", "strączki", "ser", "lato"],
+  "intro": "W Arequipie wszystkie składniki tej sałatki kroi się na wielkość ziarna bobu, żeby na widelec trafiało wszystkiego po trochu: bób, sprężysta kukurydza, słony ser, oliwki i odrobina ostrego rocoto. Solterito to po hiszpańsku „mały kawaler”. W upał je się ją na chłodno, przed mięsem albo z miską gotowanych ziemniaków.",
+  "chef_tip": "Rocoto to okrągła, mięsista i bardzo ostra papryczka z Andów. Zwykłe czerwone chili w zupełności ją zastąpi. Poza sezonem weź bób mrożony.",
+  "make_ahead": "Bób i kukurydzę możesz ugotować dzień wcześniej. Sałatkę wymieszaj najwyżej godzinę przed podaniem, bo pomidory puszczają sok, a ser mięknie.",
+  "pairing": "Młode ziemniaki z wody i zimny lager albo woda z cytryną.",
+  "inspired_by": "picanterías, tradycyjne jadłodajnie w Arequipie"
+ },
+ "ingredients": [
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [400, "g", "fresh broad beans", "podded weight; frozen are fine", "świeży bób", "waga bez strąków; może być mrożony"],
+   [200, "g", "giant white corn", "choclo, frozen kernels; or tinned sweetcorn, drained", "biała kukurydza choclo", "mrożone ziarna; albo zwykła kukurydza z puszki, odsączona"],
+   [200, "g", "queso fresco", "in 1 cm cubes; or feta", "queso fresco", "w kostce 1 cm; albo feta"],
+   [250, "g", "tomatoes", "firm, deseeded, in 1 cm cubes", "pomidory", "jędrne, bez gniazd nasiennych, w kostce 1 cm"],
+   [1, "", "red onion", "about 120 g, finely chopped", "czerwona cebula", "około 120 g, drobno posiekana"],
+   [60, "g", "black olives", "pitted, quartered", "czarne oliwki", "bez pestek, pokrojone w ćwiartki"],
+   [1, "", "red chilli", "or half a rocoto, deseeded, finely chopped", "czerwona papryczka chili", "albo pół rocoto, bez pestek, drobno posiekana"],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]},
+  {"en": "For the dressing", "pl": "Sos", "items": [
+   [3, "tbsp", "red wine vinegar", "", "ocet z czerwonego wina", ""],
+   [3, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1.5, "tsp", "fine sea salt", "1 for the cooking water, 0.5 for the dressing", "drobna sól morska", "1 do gotowania, 0,5 do sosu"],
+   [0.25, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Boil the corn", "Bring a pan of water with 1 tsp of salt to the boil. Cook the frozen corn for about 12 minutes, until tender but still firm to the bite. Lift out with a slotted spoon and spread on a plate to cool. Tinned corn needs no cooking."],
+   "pl": ["Ugotuj kukurydzę", "Zagotuj wodę z 1 łyżeczką soli. Wrzuć mrożoną kukurydzę i gotuj około 12 minut: ma być miękka, ale sprężysta. Wyjmij łyżką cedzakową i rozłóż na talerzu, żeby wystygła. Kukurydzy z puszki nie gotuj."]},
+  {"timer": 5,
+   "en": ["Cook the broad beans", "Boil the beans in the same water for 4–5 minutes, until just tender. Drain, cool under cold running water so that they stay green, and slip off the thick skins."],
+   "pl": ["Ugotuj bób", "W tej samej wodzie gotuj bób 4–5 minut, tylko do miękkości. Odcedź i przelej zimną wodą, wtedy zachowa kolor. Obierz ziarna z grubych skórek."]},
+  {"timer": 10,
+   "en": ["Soften the onion", "In a large bowl, mix the red onion and chilli with the vinegar and 0.5 tsp of salt. Leave for 10 minutes, until the onion turns pink and loses its harshness."],
+   "pl": ["Zmiękcz cebulę", "W dużej misce wymieszaj cebulę i chili z octem oraz 0,5 łyżeczki soli. Odstaw na 10 minut. Cebula się zaróżowi i przestanie być gryząca."]},
+  {"timer": null,
+   "en": ["Mix the vegetables", "Whisk the olive oil and pepper into the onion. Add the broad beans, corn, tomatoes, olives and parsley and turn everything over gently with a spoon."],
+   "pl": ["Wymieszaj warzywa", "Do cebuli wlej oliwę, dodaj pieprz i rozmieszaj. Wsyp bób, kukurydzę, pomidory, oliwki i natkę. Delikatnie przemieszaj dużą łyżką."]},
+  {"timer": null,
+   "en": ["Add the cheese and serve", "Fold in the queso fresco last, so that the cubes stay whole. Taste before adding more salt, since the cheese and olives are salty. Serve cool, but not ice-cold."],
+   "pl": ["Dodaj ser i podaj", "Na samym końcu dorzuć queso fresco, żeby kostki się nie rozpadły. Spróbuj, zanim dosolisz, bo ser i oliwki są słone. Podawaj sałatkę chłodną, ale nie prosto z lodówki."]}
+ ]
+}

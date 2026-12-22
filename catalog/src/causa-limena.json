@@ -1,0 +1,75 @@
+{
+ "slug": "causa-limena",
+ "category": "Starter",
+ "country": "Peru",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 35, "rest": 150},
+ "serves": 8,
+ "kcal_est": 420,
+ "en": {
+  "title": "Causa limeña",
+  "subtitle": "Chilled layers of chilli-lime potato, tuna mayonnaise and avocado",
+  "cuisine": "Peruvian",
+  "tags": ["potatoes", "fish", "make ahead", "for guests"],
+  "intro": "Cold mashed potato sounds unpromising until you season it with lime juice, oil and fruity ají amarillo; then it is tangy, slightly hot and firm enough to slice. Causa is a summer starter in Lima, layered with tuna or chicken in mayonnaise and with avocado. It waits happily in the fridge until the guests arrive.",
+  "chef_tip": "Press the potatoes while they are hot, but add the lime juice and chilli paste only when they are lukewarm; the flavour stays fresher. If you cannot find ají amarillo paste, blend 1 roasted yellow pepper with 1 yellow chilli.",
+  "make_ahead": "Causa can be made a day ahead and kept in its tin, tightly wrapped. Add the egg and olives just before serving.",
+  "pairing": "A pisco sour or a dry, citrusy white wine; without alcohol, iced lemongrass tea.",
+  "inspired_by": "summer lunches in Lima"
+ },
+ "pl": {
+  "title": "Causa limeña",
+  "subtitle": "Warstwowa przekąska na zimno z ziemniaków z limonką i chili, tuńczyka w majonezie i awokado",
+  "cuisine": "peruwiańska",
+  "tags": ["ziemniaki", "ryby", "do zrobienia wcześniej", "dla gości"],
+  "intro": "Purée ziemniaczane na zimno? Z sokiem z limonki, olejem i owocową pastą ají amarillo – jak najbardziej. Robi się kwaskowate, lekko ostre i tak zwarte, że da się je kroić jak pasztet. W Limie przekłada się je tuńczykiem albo kurczakiem w majonezie oraz awokado i podaje latem na początek obiadu.",
+  "chef_tip": "Ziemniaki przeciśnij, póki są gorące, ale sok z limonki i pastę chili dodaj dopiero do letnich, wtedy smak będzie świeższy. Nie masz pasty ají amarillo? Zmiksuj 1 pieczoną żółtą paprykę z 1 żółtą papryczką chili.",
+  "make_ahead": "Causę możesz zrobić dzień wcześniej i trzymać w foremce, szczelnie owiniętą. Jajka i oliwki ułóż tuż przed podaniem.",
+  "pairing": "Pisco sour albo wytrawne białe wino o cytrusowym aromacie. Bez alkoholu: mrożona herbata z trawą cytrynową.",
+  "inspired_by": "letnie obiady w Limie"
+ },
+ "ingredients": [
+  {"en": "For the potato layers", "pl": "Warstwy ziemniaczane", "items": [
+   [1000, "g", "floury potatoes", "with yellow flesh, similar in size, unpeeled", "ziemniaki mączyste", "o żółtym miąższu, podobnej wielkości, w skórkach"],
+   [3, "tbsp", "ají amarillo paste", "", "pasta ají amarillo", ""],
+   [4, "tbsp", "lime juice", "3 for the potatoes, 1 for the filling", "sok z limonki", "3 łyżki do ziemniaków, 1 do nadzienia"],
+   [4, "tbsp", "sunflower oil", "plus a few drops for the tin", "olej słonecznikowy", "plus kilka kropli do foremki"],
+   [2, "tsp", "fine sea salt", "1 for the potato water, 1 for the mash", "drobna sól morska", "1 łyżeczka do gotowania, 1 do masy"]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [240, "g", "tinned tuna", "drained weight", "tuńczyk w oliwie", "waga po odsączeniu"],
+   [100, "g", "mayonnaise", "", "majonez", ""],
+   [1, "", "red onion", "small, about 80 g, very finely chopped", "czerwona cebula", "mała, około 80 g, bardzo drobno posiekana"],
+   [2, "", "avocados", "ripe but firm, about 200 g each", "awokado", "dojrzałe, ale jędrne, po około 200 g"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [3, "", "eggs", "", "jajka", ""],
+   [40, "g", "black olives", "pitted, halved", "czarne oliwki", "bez pestek, przekrojone na pół"],
+   [1, "tbsp", "flat-leaf parsley", "leaves", "natka pietruszki", "same listki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Boil the potatoes", "Put the potatoes in a pot of cold water with 1 tsp of the salt. Bring to the boil and cook for about 25 minutes, until a knife goes in easily. Drain, peel while hot and push through a ricer. Do not use a blender, which makes the mash gluey."],
+   "pl": ["Ugotuj ziemniaki", "Włóż ziemniaki do zimnej wody z 1 łyżeczką soli, zagotuj i gotuj około 25 minut, aż nóż wejdzie bez oporu. Odcedź, obierz jeszcze gorące i przeciśnij przez praskę. Blender się nie nadaje, bo zrobi z nich klej."]},
+  {"timer": 9,
+   "en": ["Boil the eggs", "Lower the eggs into boiling water and cook for 9 minutes. Cool them in cold water, peel and slice."],
+   "pl": ["Ugotuj jajka", "Włóż jajka do wrzącej wody i gotuj 9 minut. Ostudź je w zimnej wodzie, obierz i pokrój w plasterki."]},
+  {"timer": 30,
+   "en": ["Season the mash", "Leave the mash for 30 minutes, until just warm. Add the ají amarillo paste, 3 tbsp of lime juice, the sunflower oil and 1 tsp of salt. Knead with your hand until you have a smooth yellow dough that no longer sticks to the bowl."],
+   "pl": ["Dopraw masę", "Zostaw ziemniaki na 30 minut, aż będą ledwo ciepłe. Dodaj pastę ají amarillo, 3 łyżki soku z limonki, olej i 1 łyżeczkę soli. Wyrabiaj ręką, aż powstanie gładka żółta masa, która nie klei się do miski."]},
+  {"timer": null,
+   "en": ["Mix the tuna", "Flake the tuna with a fork and mix it with the mayonnaise and red onion. Slice the avocados and sprinkle them with the last tablespoon of lime juice so that they stay green."],
+   "pl": ["Wymieszaj tuńczyka", "Rozdrobnij tuńczyka widelcem i wymieszaj z majonezem i czerwoną cebulą. Awokado pokrój w plasterki i skrop ostatnią łyżką soku z limonki, żeby nie ściemniało."]},
+  {"timer": null,
+   "en": ["Build the layers", "Line a 2-litre loaf tin, about 30 cm long, with cling film and oil it lightly. Press in one third of the potato in an even layer and spread with the tuna. Cover with another third of the potato, then the avocado, and finish with the rest of the potato. Smooth the top."],
+   "pl": ["Ułóż warstwy", "Wyłóż keksówkę o długości około 30 cm i pojemności 2 litrów folią spożywczą i lekko natłuść. Wciśnij na dno jedną trzecią ziemniaków i rozsmaruj na nich tuńczyka. Przykryj drugą częścią ziemniaków, ułóż awokado, a na wierzch daj resztę masy. Wyrównaj."]},
+  {"timer": 120,
+   "en": ["Chill until firm", "Fold the film over the top, press down gently and chill for at least 2 hours, so that the layers hold together when you cut them."],
+   "pl": ["Schłodź", "Zawiń brzegi folii na wierzch, lekko dociśnij i wstaw do lodówki na co najmniej 2 godziny. Bez tego warstwy rozjadą się przy krojeniu."]},
+  {"timer": null,
+   "en": ["Turn out and slice", "Turn the causa out onto a board and peel off the film. Arrange the egg slices, olives and parsley on top. Cut into 8 thick slices with a knife dipped in hot water."],
+   "pl": ["Wyjmij z formy i pokrój", "Odwróć causę na deskę i zdejmij folię. Na wierzchu ułóż plasterki jajek, oliwki i natkę. Pokrój na 8 grubych plastrów nożem zanurzanym w gorącej wodzie."]}
+ ]
+}

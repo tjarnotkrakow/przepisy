@@ -1,0 +1,74 @@
+{
+ "slug": "fasole-batuta",
+ "category": "Starter",
+ "country": "Romania",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 90, "rest": 720},
+ "serves": 6,
+ "kcal_est": 490,
+ "en": {
+  "title": "Fasole bătută",
+  "subtitle": "White beans beaten smooth with garlic and oil, under onions fried with paprika",
+  "cuisine": "Romanian",
+  "tags": ["dip", "beans", "vegan", "budget"],
+  "intro": "Romanians cook this all year, but it comes into its own during the fasts before Christmas and Easter, when meat and dairy are off the table. The purée is mild and garlicky; the onions on top, fried slowly with tomato and paprika, bring the sweetness and colour. It is eaten at room temperature, scooped up with bread.",
+  "chef_tip": "Blend the beans while they are still hot: they turn smoother and take up the oil better. The dip thickens as it cools, so stop when it is slightly looser than you want it.",
+  "make_ahead": "The purée keeps for 4 days in the fridge in a closed box. Store the onions separately and warm them briefly before serving.",
+  "pairing": "Pickled cucumbers or gogonele (pickled green tomatoes) on the side, and a glass of cold lager.",
+  "inspired_by": "Romanian Lenten cooking"
+ },
+ "pl": {
+  "title": "Fasole bătută",
+  "subtitle": "Gładka pasta z białej fasoli i czosnku, na wierzchu cebula smażona z papryką",
+  "cuisine": "rumuńska",
+  "tags": ["pasta i dip", "strączki", "wegańskie", "tanie"],
+  "intro": "W Rumunii pasta z fasoli pojawia się na stole przez cały rok, ale najczęściej w poście, kiedy nie je się mięsa ani nabiału. Sama pasta jest łagodna i czosnkowa, a słodycz i kolor daje jej cebula, powoli smażona z koncentratem i papryką. Podaje się ją w temperaturze pokojowej i nabiera chlebem.",
+  "chef_tip": "Miksuj fasolę, póki jest gorąca – wyjdzie gładsza i lepiej połączy się z olejem. Stygnąc, pasta gęstnieje, więc przerwij, kiedy jest odrobinę za rzadka.",
+  "make_ahead": "Pasta wytrzyma w lodówce 4 dni w zamkniętym pojemniku. Cebulę trzymaj osobno i krótko podgrzej przed podaniem.",
+  "pairing": "Ogórki kiszone albo kiszone zielone pomidory, a do picia zimne jasne piwo.",
+  "inspired_by": "rumuńska kuchnia postna"
+ },
+ "ingredients": [
+  {"en": "For the bean purée", "pl": "Pasta z fasoli", "items": [
+   [300, "g", "dried white beans", "", "biała fasola sucha", ""],
+   [2500, "ml", "water", "for soaking and cooking", "woda", "do moczenia i gotowania"],
+   [1, "", "carrot", "peeled", "marchewka", "obrana"],
+   [1, "", "onion", "small, peeled", "cebula", "mała, obrana"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [80, "ml", "sunflower oil", "", "olej słonecznikowy", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [null, "", "black pepper", "freshly ground, to taste", "czarny pieprz mielony", "świeżo zmielony, do smaku"]
+  ]},
+  {"en": "For the onions", "pl": "Cebula na wierzch", "items": [
+   [3, "", "onions", "about 400 g in total, thinly sliced", "cebule", "razem około 400 g, w cienkich piórkach"],
+   [3, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [2, "tsp", "sweet paprika", "", "papryka słodka mielona", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [240, "g", "country bread", "sliced", "chleb wiejski", "pokrojony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the beans", "Cover the beans with 1 litre of the water and leave overnight, about 12 hours, at cool room temperature. Drain and rinse them."],
+   "pl": ["Namocz fasolę", "Zalej fasolę 1 litrem wody i zostaw na noc, na około 12 godzin, w chłodnym miejscu. Rano odcedź ją i opłucz."]},
+  {"timer": 80,
+   "en": ["Cook until very soft", "Put the beans in a pot with the remaining 1.5 litres of water, the whole carrot, the small onion and the bay leaves. Bring to the boil, skim off the foam and simmer, half covered, for 75–90 minutes. The beans are ready when they collapse between your fingers. Do not salt them yet: most of the salt would go down the sink with the water."],
+   "pl": ["Ugotuj do miękkości", "Przełóż fasolę do garnka, wlej pozostałe 1,5 litra wody, dodaj całą marchewkę, małą cebulę i liście laurowe. Zagotuj, zbierz pianę i gotuj na małym ogniu, pod uchyloną pokrywką, 75–90 minut. Fasola ma się rozpadać w palcach. Na razie jej nie sól, bo większość soli zostałaby w wodzie."]},
+  {"timer": 20,
+   "en": ["Fry the onions", "Meanwhile, warm 3 tablespoons of sunflower oil in a wide pan. Add the sliced onions and ½ teaspoon of the salt and fry over a low heat for about 20 minutes, stirring now and then, until soft and golden but not brown at the edges."],
+   "pl": ["Usmaż cebulę", "W tym czasie rozgrzej na szerokiej patelni 3 łyżki oleju. Wrzuć cebulę pokrojoną w piórka, dodaj ½ łyżeczki soli i smaż około 20 minut na małym ogniu, mieszając co jakiś czas. Ma być miękka i złota, bez ciemnych brzegów."]},
+  {"timer": null,
+   "en": ["Add tomato and paprika", "Stir the tomato purée into the onions and fry for 2 minutes, until it darkens. Take the pan off the heat, add the paprika and 3 tablespoons of the bean cooking water and stir. Paprika burns fast, so keep it away from the flame."],
+   "pl": ["Dodaj koncentrat i paprykę", "Do cebuli dołóż koncentrat i smaż 2 minuty, aż ściemnieje. Zdejmij patelnię z ognia, wsyp paprykę, wlej 3 łyżki wody spod fasoli i wymieszaj. Papryka łatwo się przypala i gorzknieje, dlatego nie dodawaj jej na ogniu."]},
+  {"timer": null,
+   "en": ["Blend the purée", "Drain the beans and save the cooking water. Throw out the onion and bay leaves; the carrot can go in with the beans if you like a warmer colour. Blend the hot beans with the garlic, the remaining 1 teaspoon of salt and 100 ml of the cooking water, then pour in the 80 ml of oil in a thin stream. Add more cooking water until the purée is light and drops easily from a spoon. Season with pepper."],
+   "pl": ["Zmiksuj pastę", "Odcedź fasolę, ale zachowaj wodę z gotowania. Cebulę i liście laurowe wyrzuć, a marchewkę możesz zmiksować razem z fasolą – pasta będzie miała cieplejszy kolor. Gorącą fasolę zmiksuj z czosnkiem, pozostałą 1 łyżeczką soli i 100 ml wody z gotowania, potem cienkim strumieniem wlej 80 ml oleju. Dolewaj wody, aż pasta zrobi się puszysta i będzie łatwo spadać z łyżki. Dopraw pieprzem."]},
+  {"timer": null,
+   "en": ["Top and serve", "Spread the purée in a shallow bowl and let it cool to room temperature. Spoon the onions over it with all their red oil and serve with the bread."],
+   "pl": ["Podaj z cebulą", "Rozsmaruj pastę w płytkiej misce i poczekaj, aż ostygnie do temperatury pokojowej. Na wierzch wyłóż cebulę razem z czerwonym olejem z patelni. Podaj z chlebem."]}
+ ]
+}

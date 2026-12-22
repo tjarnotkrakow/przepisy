@@ -1,0 +1,65 @@
+{
+ "slug": "smacked-cucumber-salad",
+ "category": "Starter",
+ "country": "China",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 0, "rest": 30},
+ "serves": 4,
+ "kcal_est": 90,
+ "en": {
+  "title": "Smacked Cucumber Salad",
+  "subtitle": "Crushed cucumbers with garlic, black vinegar and chilli oil",
+  "cuisine": "Chinese",
+  "tags": ["salad", "quick", "spicy", "vegan"],
+  "intro": "In China cucumbers for this salad are not sliced but hit with the side of a cleaver until they crack. The rough, broken edges hold the garlicky vinegar dressing far better than smooth slices do. It is cold, crunchy and a little hot, a good starter on a warm day and a good side for fatty meat or fried dishes.",
+  "chef_tip": "Choose small, firm cucumbers with few seeds. If you only have a big watery one, cut it lengthways and scoop out the seeds before salting.",
+  "make_ahead": "Crush and salt the cucumbers up to 3 hours ahead and mix the dressing separately. Combine them no more than half an hour before serving, or the salad will go watery.",
+  "pairing": "A cold light lager or unsweetened iced tea.",
+  "inspired_by": "Chinese home cooking"
+ },
+ "pl": {
+  "title": "Tłuczone ogórki po chińsku",
+  "subtitle": "Zimna sałatka z rozgniecionych ogórków z czosnkiem, czarnym octem i olejem chili",
+  "cuisine": "chińska",
+  "tags": ["sałatka", "szybkie", "ostre", "wegańskie"],
+  "intro": "W Chinach ogórków do tej sałatki się nie kroi, tylko rozbija płazem tasaka, aż popękają. Nierówne, poszarpane kawałki dużo lepiej łapią czosnkowy sos z octem niż gładkie plasterki. Sałatka jest zimna, chrupiąca i lekko ostra: dobra na przystawkę w upał, ale też jako dodatek do tłustego mięsa i smażonych dań.",
+  "chef_tip": "Wybierz małe, jędrne ogórki, w których jest niewiele pestek. Jeśli masz tylko dużego, wodnistego, przekrój go wzdłuż i przed soleniem wydrąż środek.",
+  "make_ahead": "Ogórki możesz rozbić i posolić do 3 godzin wcześniej, a sos wymieszać osobno. Połącz je najwyżej pół godziny przed podaniem, inaczej sałatka zrobi się wodnista.",
+  "pairing": "Zimny jasny lager albo mrożona herbata bez cukru.",
+  "inspired_by": "chińska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the cucumbers", "pl": "Ogórki", "items": [
+   [800, "g", "small cucumbers", "firm, or 2 long ones", "ogórki gruntowe", "jędrne, albo 2 długie szklarniowe"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the dressing", "pl": "Sos", "items": [
+   [2, "tbsp", "Chinese black vinegar", "or plain rice vinegar", "czarny ocet ryżowy (Chinkiang)", "albo zwykły ryżowy"],
+   [1, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [1, "tsp", "toasted sesame oil", "", "prażony olej sezamowy", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [3, "", "garlic cloves", "very finely chopped", "ząbki czosnku", "bardzo drobno posiekane"],
+   [1, "tbsp", "chilli oil", "with its flakes", "olej chili", "razem z płatkami chili"],
+   [1, "", "spring onion", "thinly sliced", "dymka", "cienko pokrojona"],
+   [1, "tsp", "sesame seeds", "toasted", "sezam", "uprażony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Smack the cucumbers", "Wash the cucumbers and trim the ends. Lay the flat of a large knife on a cucumber, blade facing away from you, and hit it with the heel of your hand until the cucumber cracks along its length. Do not overdo it: it should split, not turn to mush."],
+   "pl": ["Rozbij ogórki", "Umyj ogórki i odetnij końce. Połóż na ogórku duży nóż na płask, ostrzem od siebie, i uderz w niego nasadą dłoni, aż ogórek pęknie wzdłuż. Nie przesadzaj z siłą: ma popękać, a nie zamienić się w papkę."]},
+  {"timer": 15,
+   "en": ["Tear and salt", "Tear or cut the cucumbers into pieces of about 3 cm. Toss them with the salt in a colander and leave for 15 minutes, so they lose their extra water. Do not rinse, just shake them dry."],
+   "pl": ["Podziel i posól", "Porwij albo pokrój ogórki na kawałki wielkości około 3 cm. Wymieszaj je z solą na durszlaku i zostaw na 15 minut, żeby puściły wodę. Nie płucz, tylko dobrze odsącz."]},
+  {"timer": null,
+   "en": ["Mix the dressing", "In a large bowl stir together the vinegar, soy sauce, sesame oil, sugar and garlic until the sugar dissolves. The dressing should taste sharp, because the cucumbers will dilute it."],
+   "pl": ["Wymieszaj sos", "W dużej misce połącz ocet, sos sojowy, olej sezamowy, cukier i czosnek. Mieszaj, aż cukier się rozpuści. Sos ma być wyrazisty, bo ogórki i tak go rozcieńczą."]},
+  {"timer": 15,
+   "en": ["Toss and chill", "Add the cucumbers to the dressing, mix well and chill for 15 minutes. Do not leave them much longer, or they will lose their crunch."],
+   "pl": ["Połącz i schłodź", "Wrzuć ogórki do sosu, dobrze wymieszaj i wstaw na 15 minut do lodówki. Nie trzymaj ich tam dużo dłużej, bo przestaną chrupać."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Just before serving drizzle over the chilli oil and scatter with the spring onion and sesame seeds. Serve cold, in one shared bowl."],
+   "pl": ["Posyp i podaj", "Tuż przed podaniem polej ogórki olejem chili, posyp dymką i sezamem. Podawaj na zimno, w jednej misce dla wszystkich."]}
+ ]
+}

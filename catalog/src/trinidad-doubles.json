@@ -1,0 +1,91 @@
+{
+ "slug": "trinidad-doubles",
+ "category": "Starter",
+ "country": "Trinidad and Tobago",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 55, "rest": 100},
+ "serves": 6,
+ "kcal_est": 570,
+ "en": {
+  "title": "Doubles",
+  "subtitle": "Two soft fried turmeric flatbreads with curried chickpeas, tamarind and cucumber",
+  "cuisine": "Trinidadian",
+  "tags": ["street food", "vegan", "curry", "flatbread"],
+  "intro": "In Trinidad breakfast is often eaten standing at a doubles cart, from a square of paper, leaning forward so that the sauce misses your shirt. A ladle of loose curried chickpeas goes onto thin, soft breads called bara, always two of them, hence the name. You tell the vendor how much pepper sauce you want: none, slight or plenty.",
+  "chef_tip": "The dough should be much stickier than bread dough; oil your hands and the worktop instead of adding flour. If the bara turn crisp, the oil is too cool or they stayed in it too long.",
+  "make_ahead": "The chickpeas and the tamarind sauce keep for 3 days in the fridge. Fry the bara on the day, wrap them in a cloth, and rewarm them for a few seconds over steam.",
+  "pairing": "A cold ginger beer, a red fizzy drink as in Port of Spain, or a light lager.",
+  "inspired_by": "street carts of Port of Spain"
+ },
+ "pl": {
+  "title": "Doubles",
+  "subtitle": "Dwa miękkie smażone placki z kurkumą, a na nich ciecierzyca curry, tamaryndowiec i ogórek",
+  "cuisine": "trynidadzka",
+  "tags": ["street food", "wegańskie", "curry", "placki"],
+  "intro": "Trynidadzkie śniadanie je się na stojąco przy wózku, z kawałka papieru i w lekkim pochyleniu, żeby nie zachlapać koszuli. Na dwa cienkie, mięciutkie placki bara sprzedawca nakłada chochlę rzadkiej ciecierzycy w curry i pyta o ostry sos: bez, trochę czy dużo. Zawsze bierze się dwa placki, stąd nazwa.",
+  "chef_tip": "Ciasto ma się kleić dużo bardziej niż chlebowe. Nie dosypuj mąki, tylko natłuść ręce i blat. Jeśli placki wychodzą chrupiące, olej jest za chłodny albo smażysz je za długo.",
+  "make_ahead": "Ciecierzyca i sos z tamaryndowca postoją w lodówce 3 dni. Placki usmaż tego samego dnia, zawiń w ściereczkę, a przed podaniem potrzymaj kilka sekund nad parą.",
+  "pairing": "Zimne piwo imbirowe, lekki lager albo czerwona oranżada, jak w Port of Spain.",
+  "inspired_by": "uliczne wózki w Port of Spain"
+ },
+ "ingredients": [
+  {"en": "For the bara", "pl": "Placki bara", "items": [
+   [400, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "tsp", "instant dried yeast", "", "drożdże instant", ""],
+   [1, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [0.5, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [290, "ml", "warm water", "", "ciepła woda", ""],
+   [500, "ml", "sunflower oil", "for frying, plus a little for your hands", "olej słonecznikowy", "do smażenia, plus trochę do natłuszczenia rąk"]
+  ]},
+  {"en": "For the channa", "pl": "Ciecierzyca channa", "items": [
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "", "onion", "about 120 g, finely chopped", "cebula", "ok. 120 g, drobno posiekana"],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "zmiażdżone"],
+   [1.5, "tbsp", "curry powder", "mild, Trinidadian if possible", "curry w proszku", "łagodne, najlepiej trynidadzkie"],
+   [450, "ml", "water", "", "woda", ""],
+   [480, "g", "tinned chickpeas", "drained weight, 2 tins", "ciecierzyca z puszki", "waga po odsączeniu, 2 puszki"],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [10, "g", "culantro", "chopped, or fresh coriander", "kolendra długolistna (culantro)", "posiekana, albo zwykła świeża kolendra"]
+  ]},
+  {"en": "For the tamarind sauce", "pl": "Sos z tamaryndowca", "items": [
+   [60, "g", "tamarind paste", "seedless; less if it is a strong concentrate", "pasta z tamaryndowca", "bez pestek; mocnego koncentratu daj mniej"],
+   [50, "g", "light brown sugar", "", "jasny brązowy cukier", ""],
+   [120, "ml", "water", "", "woda", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the cucumber chutney and to serve", "pl": "Ogórek i dodatki", "items": [
+   [1, "", "cucumber", "about 300 g, coarsely grated", "ogórek szklarniowy", "ok. 300 g, starty na grubych oczkach"],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "", "garlic clove", "finely grated", "ząbek czosnku", "drobno starty"],
+   [10, "g", "culantro", "chopped, or fresh coriander", "kolendra długolistna (culantro)", "posiekana, albo zwykła świeża kolendra"],
+   [2, "tbsp", "hot pepper sauce", "ideally Scotch bonnet", "ostry sos paprykowy", "najlepiej ze scotch bonnet"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 90,
+   "en": ["Mix the bara dough", "Stir the flour, yeast, turmeric, 0.5 tsp of cumin, the sugar and 1 tsp of salt in a bowl. Pour in the warm water and work it for 3–4 minutes into a soft, sticky dough. Smooth the top with an oiled hand, cover and leave for 90 minutes, until doubled."],
+   "pl": ["Zarób ciasto na bara", "Wymieszaj w misce mąkę, drożdże, kurkumę, 0,5 łyżeczki kuminu, cukier i 1 łyżeczkę soli. Wlej ciepłą wodę i wyrabiaj 3–4 minuty na miękkie, klejące ciasto. Wygładź wierzch naoliwioną dłonią, przykryj i odstaw na 90 minut, aż podwoi objętość."]},
+  {"timer": 7,
+   "en": ["Cook the curry base", "Stir the curry powder with 50 ml of the water. Fry the onion in 2 tablespoons of oil over medium heat for 5 minutes, add the garlic and the curry paste and cook for 2 minutes, until it thickens and smells strong."],
+   "pl": ["Podsmaż curry", "Rozmieszaj curry z 50 ml wody. Na 2 łyżkach oleju szklij cebulę 5 minut na średnim ogniu, dodaj czosnek i rozrobione curry. Smaż 2 minuty, aż pasta zgęstnieje i zacznie mocno pachnieć."]},
+  {"timer": 25,
+   "en": ["Simmer the chickpeas", "Add the chickpeas, 1 tsp of cumin, 0.5 tsp of salt and the remaining 400 ml of water. Simmer for 25 minutes over low heat. Crush about a quarter of the chickpeas with a spoon and stir in 10 g of culantro; the channa should be loose, like thick soup."],
+   "pl": ["Ugotuj ciecierzycę", "Dodaj ciecierzycę, 1 łyżeczkę kuminu, 0,5 łyżeczki soli i pozostałe 400 ml wody. Gotuj 25 minut na małym ogniu. Rozgnieć łyżką mniej więcej jedną czwartą ziaren i wmieszaj 10 g kolendry. Całość ma mieć konsystencję gęstej zupy."]},
+  {"timer": 5,
+   "en": ["Make the sauce and chutney", "Simmer the tamarind paste, brown sugar, 120 ml of water and a pinch of salt for 5 minutes, until lightly syrupy. Mix the cucumber with 0.25 tsp of salt, squeeze out the juice, then stir in the garlic and the other 10 g of culantro."],
+   "pl": ["Zrób sos i przygotuj ogórek", "Pastę z tamaryndowca gotuj 5 minut z brązowym cukrem, 120 ml wody i szczyptą soli, aż lekko zgęstnieje. Ogórek wymieszaj z 0,25 łyżeczki soli, odciśnij z soku, a potem dodaj czosnek i drugie 10 g kolendry."]},
+  {"timer": 10,
+   "en": ["Shape the dough", "With oiled hands divide the dough into 24 balls of about 29 g. Leave them on an oiled tray for 10 minutes. Pat each one out on an oiled worktop into a thin round about 10 cm across."],
+   "pl": ["Uformuj placki", "Naoliwionymi rękami podziel ciasto na 24 kulki po około 29 g i zostaw na natłuszczonej tacy na 10 minut. Potem rozpłaszcz każdą palcami na naoliwionym blacie na cienki placek o średnicy około 10 cm."]},
+  {"timer": 15,
+   "en": ["Fry the bara", "Heat the sunflower oil to 180°C in a deep pan. Fry the rounds one or two at a time for 15–20 seconds on each side: they should puff up but stay soft and pale yellow. Drain and stack them in a clean cloth so that the steam keeps them tender."],
+   "pl": ["Usmaż placki", "W głębokim rondlu rozgrzej olej słonecznikowy do 180°C. Smaż po jednym lub dwa placki, 15–20 sekund z każdej strony. Mają napęcznieć, ale zostać miękkie i jasnożółte. Osącz i układaj jeden na drugim w czystej ściereczce, żeby od pary nie stwardniały."]},
+  {"timer": null,
+   "en": ["Assemble and eat", "For each serving overlap two bara on a square of paper and add 3–4 tablespoons of warm channa. Top with tamarind sauce, cucumber and as much pepper sauce as you dare. Count on 2 doubles per person."],
+   "pl": ["Złóż i jedz od razu", "Na kawałku papieru ułóż dwa placki na zakładkę i nałóż 3–4 łyżki ciepłej ciecierzycy. Dodaj sos z tamaryndowca, ogórek i tyle ostrego sosu, ile zniesiesz. Licz po 2 porcje doubles na osobę."]}
+ ]
+}

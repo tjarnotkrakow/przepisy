@@ -1,0 +1,70 @@
+{
+ "slug": "azifa",
+ "category": "Starter",
+ "country": "Ethiopia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 25, "rest": 130},
+ "serves": 4,
+ "kcal_est": 260,
+ "en": {
+  "title": "Azifa",
+  "subtitle": "Chilled green lentil salad with mustard, lime, red onion and green chilli",
+  "cuisine": "Ethiopian",
+  "tags": ["vegan", "lentils", "salad", "make ahead"],
+  "intro": "Azifa is the cold dish on an Ethiopian table, a sharp contrast to hot, slow-cooked stews. Freshly ground mustard gives the lentils a horseradish-like kick, and lime and green chilli keep them fresh. Some of the lentils are crushed, so the salad holds together and can be scooped up with injera.",
+  "chef_tip": "Mustard only becomes hot once the ground seeds meet cold water, and acid stops the process, so wait the full 10 minutes before adding the lime juice. In a hurry, use 1 tbsp of ready-made hot mustard instead of the seeds and water.",
+  "make_ahead": "Keeps for 2 days in the fridge and is best on the second. Add the parsley just before serving so it stays green.",
+  "pairing": "A light lager, or cold water with lime and mint.",
+  "inspired_by": "Ethiopian fasting-day cooking"
+ },
+ "pl": {
+  "title": "Azifa",
+  "subtitle": "Zimna sałatka z zielonej soczewicy z gorczycą, limonką, czerwoną cebulą i chili",
+  "cuisine": "etiopska",
+  "tags": ["wegańskie", "soczewica", "sałatka", "do zrobienia wcześniej"],
+  "intro": "Azifę podaje się w Etiopii na zimno, obok gorących, długo duszonych gulaszów. Świeżo zmielona gorczyca szczypie w język trochę jak chrzan, a limonka i zielone chili odświeżają całość. Część soczewicy trzeba rozgnieść, wtedy sałatka się nie rozsypuje i łatwo ją nabrać kawałkiem injery.",
+  "chef_tip": "Zmielona gorczyca robi się ostra dopiero po zalaniu zimną wodą, a kwas to zatrzymuje, dlatego odczekaj pełne 10 minut, zanim wlejesz sok z limonki. Kiedy się spieszysz, zamiast gorczycy z wodą daj 1 łyżkę gotowej ostrej musztardy, na przykład sarepskiej.",
+  "make_ahead": "W lodówce postoi 2 dni, a drugiego dnia jest najlepsza. Natkę dodaj tuż przed podaniem, żeby nie straciła koloru.",
+  "pairing": "Jasny lager albo zimna woda z limonką i miętą.",
+  "inspired_by": "etiopska kuchnia postna"
+ },
+ "ingredients": [
+  {"en": "For the lentils", "pl": "Soczewica", "items": [
+   [200, "g", "green lentils", "whole, rinsed", "zielona soczewica", "cała, przepłukana"],
+   [700, "ml", "water", "", "woda", ""],
+   [1, "", "bay leaf", "", "liść laurowy", ""]
+  ]},
+  {"en": "For the dressing", "pl": "Sos", "items": [
+   [1, "tbsp", "mustard seeds", "brown if possible", "gorczyca", "w ziarnach, najlepiej brązowa"],
+   [1, "tbsp", "water", "cold", "woda", "zimna"],
+   [3, "tbsp", "fresh lime juice", "from about 2 limes", "świeży sok z limonki", "z ok. 2 limonek"],
+   [2, "tbsp", "olive oil", "", "oliwa", ""],
+   [0.5, "tsp", "fine sea salt", "plus more to taste", "drobna sól morska", "i więcej do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To finish", "pl": "Dodatki", "items": [
+   [1, "", "red onion", "small, very finely diced", "czerwona cebula", "mała, bardzo drobno posiekana"],
+   [2, "", "green chillies", "finely chopped, deseeded for less heat", "zielone papryczki chili", "drobno posiekane, bez pestek będą łagodniejsze"],
+   [2, "tbsp", "flat-leaf parsley", "roughly chopped", "natka pietruszki", "grubo posiekana"],
+   [null, "", "injera", "to serve; flatbread or crusty bread also works", "injera", "do podania; może być też inny płaski chlebek albo chrupiące pieczywo"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Cook the lentils", "Put the lentils in a saucepan with the 700 ml water and the bay leaf. Bring to the boil, then simmer over a low heat for 20–25 minutes, until tender but still whole. Drain well, discard the bay leaf and spread the lentils on a large plate to cool."],
+   "pl": ["Ugotuj soczewicę", "Soczewicę zalej w garnku 700 ml wody i dodaj liść laurowy. Zagotuj, a potem gotuj na małym ogniu 20–25 minut, aż będzie miękka, ale jeszcze w całości. Dobrze odcedź, wyjmij liść i rozłóż soczewicę na dużym talerzu, żeby ostygła."]},
+  {"timer": 10,
+   "en": ["Grind and soak the mustard", "While the lentils cook, grind the mustard seeds coarsely in a mortar or spice grinder. Mix with 1 tbsp cold water in a large bowl and leave for 10 minutes to develop its heat."],
+   "pl": ["Zmiel i namocz gorczycę", "Gdy soczewica się gotuje, zmiel gorczycę na grubo w młynku do przypraw albo rozetrzyj ją w moździerzu. W dużej misce wymieszaj ją z 1 łyżką zimnej wody i odstaw na 10 minut, żeby nabrała ostrości."]},
+  {"timer": null,
+   "en": ["Make the dressing", "Whisk the lime juice, olive oil, ½ tsp salt and a few grinds of pepper into the mustard. The dressing should taste too sharp on its own; the lentils will soften it."],
+   "pl": ["Przygotuj sos", "Do gorczycy wlej sok z limonki i oliwę, dodaj ½ łyżeczki soli oraz trochę pieprzu i wymieszaj trzepaczką. Sam sos powinien wydawać się za kwaśny i za ostry, bo soczewica go złagodzi."]},
+  {"timer": null,
+   "en": ["Mix the salad", "Add the cooled lentils to the bowl and crush about a third of them with a fork. Stir in the onion and chilli, then taste and add more salt if needed."],
+   "pl": ["Wymieszaj sałatkę", "Przełóż wystudzoną soczewicę do miski z sosem i mniej więcej jedną trzecią rozgnieć widelcem. Dodaj cebulę i chili, wymieszaj, spróbuj i w razie potrzeby dosól."]},
+  {"timer": 120,
+   "en": ["Chill and serve", "Cover and chill for at least 2 hours, or overnight. Stir in the parsley just before serving and bring to the table cold, with injera."],
+   "pl": ["Schłodź i podaj", "Przykryj i wstaw do lodówki na co najmniej 2 godziny, a najlepiej na całą noc. Tuż przed podaniem wmieszaj natkę. Podawaj na zimno, z injerą."]}
+ ]
+}

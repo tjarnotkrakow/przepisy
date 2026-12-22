@@ -1,0 +1,76 @@
+{
+ "slug": "salade-nicoise",
+ "category": "Starter",
+ "country": "France",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 25, "rest": 0},
+ "serves": 4,
+ "kcal_est": 430,
+ "en": {
+  "title": "Salade Niçoise",
+  "subtitle": "Seared tuna, anchovies, eggs, potatoes and green beans with a lemon dressing",
+  "cuisine": "French",
+  "tags": ["salad", "fish", "eggs", "summer"],
+  "intro": "In Nice they still argue about it: purists allow only raw vegetables and frown at potatoes and green beans. The version known around the world has both, and it works, because the warm potatoes soak up the lemony dressing while olives and anchovies take care of the salt. Everything is laid out in groups, not tossed.",
+  "chef_tip": "Good tinned or jarred tuna in olive oil is just as traditional as fresh: use about 200 g, drained, and leave out the searing. If Niçoise olives are hard to find, take small Taggiasca olives or Kalamata.",
+  "make_ahead": "Potatoes, beans and eggs can be cooked the day before and kept in the fridge; dress the potatoes while they are still hot, as they soak up little once cold. Take everything out half an hour before serving and sear the tuna at the last minute.",
+  "pairing": "A dry Provençal rosé, for example from Bandol.",
+  "inspired_by": "the home cooking of Nice"
+ },
+ "pl": {
+  "title": "Sałatka nicejska",
+  "subtitle": "Obsmażony tuńczyk, anchois, jajka, ziemniaki i fasolka z sosem cytrynowym",
+  "cuisine": "francuska",
+  "tags": ["sałatka", "ryby", "jajka", "lato"],
+  "intro": "W Nicei wciąż się o nią kłócą: puryści uznają tylko surowe warzywa, a na ziemniaki i fasolkę kręcą nosem. Wersja znana na całym świecie ma jedno i drugie, i dobrze, bo ciepłe ziemniaki chłoną cytrynowy sos, a oliwki i anchois dodają soli. Składników się nie miesza, tylko układa obok siebie na półmisku.",
+  "chef_tip": "Dobry tuńczyk w oliwie ze słoika lub z puszki jest równie tradycyjny jak świeży: weź około 200 g po odsączeniu, a krok ze smażeniem pomiń. Zamiast oliwek niçoise możesz dać małe taggiasche albo kalamaty.",
+  "make_ahead": "Ziemniaki, fasolkę i jajka ugotuj dzień wcześniej i trzymaj w lodówce. Ziemniaki od razu po ugotowaniu wymieszaj z częścią sosu, bo chłoną go tylko na ciepło. Wyjmij wszystko pół godziny przed podaniem, a tuńczyka obsmaż w ostatniej chwili.",
+  "pairing": "Wytrawne różowe wino z Prowansji, na przykład z Bandol.",
+  "inspired_by": "domowa kuchnia Nicei"
+ },
+ "ingredients": [
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [300, "g", "new potatoes", "scrubbed", "młode ziemniaki", "wyszorowane"],
+   [200, "g", "green beans", "trimmed", "fasolka szparagowa", "bez końcówek"],
+   [4, "", "eggs", "", "jajka", ""],
+   [2, "", "little gem lettuces", "leaves separated", "sałaty little gem", "podzielone na liście"],
+   [4, "", "tomatoes", "about 100 g each, ripe, quartered", "pomidory", "po około 100 g, dojrzałe, pokrojone w ćwiartki"],
+   [4, "tbsp", "Niçoise olives", "", "oliwki niçoise", ""],
+   [8, "", "anchovy fillets", "in oil, drained", "filetów anchois", "z oleju, odsączonych"],
+   [8, "", "fresh basil leaves", "torn", "listków świeżej bazylii", "porwanych"],
+   [null, "", "fine sea salt", "for the cooking water", "drobna sól morska", "do gotowania warzyw"]
+  ]},
+  {"en": "For the tuna", "pl": "Tuńczyk", "items": [
+   [2, "", "steaks of fresh yellowfin tuna", "about 150 g each, 2–3 cm thick", "steki ze świeżego tuńczyka", "po około 150 g, grubości 2–3 cm"],
+   [1, "tbsp", "olive oil", "for searing", "oliwa z oliwek", "do smażenia"],
+   [null, "", "flaky sea salt", "to taste", "płatki soli morskiej", "do smaku"]
+  ]},
+  {"en": "For the dressing", "pl": "Sos", "items": [
+   [4, "tbsp", "extra-virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [1.5, "tbsp", "lemon juice", "freshly squeezed", "sok z cytryny", "świeżo wyciśnięty"],
+   [1, "tsp", "Dijon mustard", "", "musztarda dijon", ""],
+   [null, "", "ground black pepper", "to taste", "mielony czarny pieprz", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the dressing", "Whisk the lemon juice with the mustard and a pinch of flaky salt, then add the extra-virgin olive oil in a thin stream until the dressing thickens. Season with black pepper."],
+   "pl": ["Zrób sos", "Wymieszaj trzepaczką sok z cytryny z musztardą i szczyptą płatków soli, a potem cienkim strumieniem wlewaj oliwę extra virgin, aż sos zgęstnieje. Dopraw pieprzem."]},
+  {"timer": 15,
+   "en": ["Cook the potatoes", "Cover the potatoes with cold water, add salt and bring to the boil. Cook for 12–15 minutes, until a knife goes in easily. Drain, halve them while hot and toss with 2 tablespoons of the dressing, which they will soak up as they cool."],
+   "pl": ["Ugotuj ziemniaki", "Zalej ziemniaki zimną wodą, posól i zagotuj. Gotuj 12–15 minut, aż nóż będzie wchodził bez oporu. Odcedź, gorące przekrój na pół i wymieszaj z 2 łyżkami sosu – stygnąc, dobrze go wchłoną."]},
+  {"timer": 7,
+   "en": ["Boil the eggs", "Lower the eggs into boiling water and cook for 7 minutes, so the white is set and the yolk still soft in the middle. Cool them in cold water, peel and halve."],
+   "pl": ["Ugotuj jajka", "Włóż jajka do wrzątku i gotuj 7 minut: białko się zetnie, a żółtko w środku zostanie miękkie. Ostudź w zimnej wodzie, obierz i przekrój na pół."]},
+  {"timer": 4,
+   "en": ["Blanch the beans", "Cook the beans in plenty of salted boiling water for 4 minutes, until tender with a slight crunch. Drain, rinse with very cold water to keep them green, and dry well."],
+   "pl": ["Ugotuj fasolkę", "Wrzuć fasolkę do dużej ilości osolonego wrzątku i gotuj 4 minuty, aż będzie miękka, ale jeszcze lekko chrupiąca. Odcedź, przelej bardzo zimną wodą, żeby została zielona, i dobrze osusz."]},
+  {"timer": 3,
+   "en": ["Sear the tuna", "Pat the tuna dry and season with flaky salt. Heat the olive oil in a heavy pan until very hot and sear the steaks for 60–90 seconds on each side; they should stay pink inside. Rest for a minute, then cut into 1 cm slices."],
+   "pl": ["Obsmaż tuńczyka", "Osusz tuńczyka i posól. Na patelni z grubym dnem mocno rozgrzej oliwę i smaż steki 60–90 sekund z każdej strony; w środku mają zostać różowe. Odczekaj minutę i pokrój w plastry grubości 1 cm."]},
+  {"timer": null,
+   "en": ["Arrange the salad", "Spread the lettuce over a large platter. Arrange the potatoes, beans, tomatoes, eggs and tuna in groups, then add the olives, anchovies and basil. Spoon over the remaining dressing and serve straight away."],
+   "pl": ["Ułóż sałatkę", "Na dużym półmisku rozłóż liście sałaty. Ułóż na nich obok siebie ziemniaki, fasolkę, pomidory, jajka i tuńczyka, a potem dodaj oliwki, anchois i bazylię. Polej resztą sosu i od razu podaj."]}
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "slug": "mouskoutchou",
+ "category": "Dessert",
+ "country": "Algeria",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 45, "rest": 60},
+ "serves": 12,
+ "kcal_est": 260,
+ "en": {
+  "title": "Mouskoutchou",
+  "subtitle": "Tall, light orange ring cake made with oil and whisked egg whites",
+  "cuisine": "Algerian",
+  "tags": ["cake", "citrus", "snack", "budget"],
+  "intro": "In Algeria this is the plain everyday cake that goes with afternoon coffee and with the children's snack after school. It uses oil instead of butter and gets its height from whisked egg whites, so a slice is springy, moist and faintly orange. No icing, no cream: a dusting of sugar at most.",
+  "chef_tip": "Use a tin with a central tube. The batter is airy and rises a lot, and without the tube the middle stays wet while the edges dry out.",
+  "make_ahead": "Under a cake cover or well wrapped it stays moist for 3–4 days. You can also freeze it in slices for up to 2 months.",
+  "pairing": "Milky coffee, as in Algeria, or a glass of cold milk for dunking.",
+  "inspired_by": "Algerian afternoon coffee at home"
+ },
+ "pl": {
+  "title": "Mouskoutchou",
+  "subtitle": "Wysoka, puszysta babka pomarańczowa na oleju i ubitych białkach",
+  "cuisine": "algierska",
+  "tags": ["ciasto", "cytrusy", "przekąska", "tanie"],
+  "intro": "To zwykłe, codzienne ciasto, które w Algierii kroi się do popołudniowej kawy i daje dzieciom po szkole. Robi się je na oleju, a rośnie dzięki ubitym białkom, więc jest sprężyste, wilgotne i lekko pachnie pomarańczą. Żadnych kremów ani lukru, najwyżej trochę cukru pudru.",
+  "chef_tip": "Piecz w formie z kominkiem. Ciasto jest napowietrzone i mocno rośnie, a w zwykłej tortownicy środek zostałby mokry, zanim brzegi się dopieką.",
+  "make_ahead": "Pod kloszem albo szczelnie zawinięte jest wilgotne przez 3–4 dni. Pokrojone na porcje możesz zamrozić na 2 miesiące.",
+  "pairing": "Kawa z mlekiem, jak w Algierii, albo szklanka zimnego mleka do maczania.",
+  "inspired_by": "algierska popołudniowa kawa"
+ },
+ "ingredients": [
+  {"en": "For the tin", "pl": "Forma", "items": [
+   [10, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [1, "tbsp", "plain flour", "", "mąka pszenna", ""]
+  ]},
+  {"en": "For the cake", "pl": "Ciasto", "items": [
+   [5, "", "eggs", "large, at room temperature", "jajek", "dużych, w temperaturze pokojowej"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [200, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [100, "ml", "sunflower oil", "", "olej słonecznikowy", ""],
+   [120, "ml", "orange juice", "freshly squeezed, from about 2 oranges", "sok pomarańczowy", "świeżo wyciśnięty, z ok. 2 pomarańczy"],
+   [2, "tsp", "orange zest", "finely grated, from the same unwaxed oranges", "skórka otarta z pomarańczy", "drobno starta z tych samych, niewoskowanych owoców"],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [250, "g", "plain flour", "", "mąka pszenna", ""],
+   [2.5, "tsp", "baking powder", "about 10 g", "proszek do pieczenia", "ok. 10 g"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [1, "tbsp", "icing sugar", "", "cukier puder", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the tin", "Heat the oven to 160°C fan. Brush a ring tin with a central tube (24 cm across, about 2.5 litres) with the soft butter, paying attention to the grooves and the tube. Dust with 1 tablespoon of flour and tap out the excess."],
+   "pl": ["Przygotuj formę", "Rozgrzej piekarnik do 160°C z termoobiegiem. Formę z kominkiem o średnicy 24 cm i pojemności około 2,5 litra wysmaruj miękkim masłem, razem z rowkami i kominkiem. Oprósz 1 łyżką mąki, a nadmiar wytrzep."]},
+  {"timer": 5,
+   "en": ["Beat the yolks", "Separate the eggs. Beat the yolks with 150 g of the caster sugar for 5 minutes, until thick and very pale. Keep beating while you pour in the sunflower oil in a thin stream, then add the orange juice, zest and vanilla."],
+   "pl": ["Utrzyj żółtka", "Oddziel białka od żółtek. Żółtka ubijaj ze 150 g drobnego cukru przez 5 minut, aż masa będzie gęsta i prawie biała. Nie przerywając ubijania, wlej cienkim strumieniem olej, a potem dodaj sok, skórkę z pomarańczy i wanilię."]},
+  {"timer": null,
+   "en": ["Add the flour", "Mix the 250 g of flour with the baking powder and sift it over the yolk mixture in two goes. Stir with a whisk only until you see no dry flour."],
+   "pl": ["Dodaj mąkę", "Wymieszaj 250 g mąki z proszkiem do pieczenia i przesiej ją do masy żółtkowej w dwóch turach. Mieszaj rózgą tylko do chwili, gdy zniknie sucha mąka."]},
+  {"timer": null,
+   "en": ["Whisk and fold in the whites", "With clean beaters, whisk the egg whites with the salt to soft peaks, then add the remaining 50 g of sugar and whisk until glossy and firm. Stir a third into the batter to loosen it, and fold in the rest with a spatula, turning the bowl."],
+   "pl": ["Ubij i wmieszaj białka", "Czystymi końcówkami ubij białka ze szczyptą soli na miękką pianę, wsyp pozostałe 50 g cukru i ubijaj, aż będzie sztywna i lśniąca. Trzecią część wmieszaj w ciasto, żeby je rozluźnić. Resztę dodaj szpatułką, delikatnie, od dna do góry."]},
+  {"timer": 45,
+   "en": ["Bake", "Pour the batter into the tin; it should be no more than three quarters full. Bake for 40–45 minutes without opening the oven for the first 30. A skewer pushed in halfway between the edge and the tube should come out dry."],
+   "pl": ["Upiecz", "Przelej ciasto do formy, najwyżej do trzech czwartych wysokości. Piecz 40–45 minut i przez pierwsze 30 nie otwieraj piekarnika. Patyczek wbity w połowie drogi między brzegiem a kominkiem powinien wyjść suchy."]},
+  {"timer": 60,
+   "en": ["Cool and serve", "Leave the cake in the tin for 10 minutes, then loosen it around the tube and turn it out onto a rack. Let it cool for another 50 minutes, dust with the icing sugar and cut into 12 thick slices with a serrated knife."],
+   "pl": ["Ostudź i podaj", "Po 10 minutach oddziel ciasto od kominka i odwróć formę nad kratką. Studź jeszcze 50 minut, oprósz cukrem pudrem i pokrój nożem z ząbkami na 12 grubych kawałków."]}
+ ]
+}

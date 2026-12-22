@@ -1,0 +1,64 @@
+{
+ "slug": "pelamushi",
+ "category": "Dessert",
+ "country": "Georgia",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 15, "cook": 40, "rest": 240},
+ "serves": 6,
+ "kcal_est": 280,
+ "en": {
+  "title": "Pelamushi",
+  "subtitle": "Georgian grape juice pudding with toasted walnuts",
+  "cuisine": "Georgian",
+  "tags": ["pudding", "fruit", "nuts", "autumn"],
+  "intro": "Grape juice, flour and patience: that is the whole recipe, and in Georgia it belongs to the weeks of the grape harvest. The juice is boiled down, thickened and left to set into a dark purple pudding, firm enough to cut. Strings of walnuts dipped into the same thickened juice and hung up to dry become churchkhela.",
+  "chef_tip": "Use pure pressed grape juice, not nectar or a drink from concentrate with added sugar. Taste it after reducing: if it is already very sweet, leave the sugar out and add a squeeze of lemon instead.",
+  "make_ahead": "Keeps for 3 days in the fridge, covered. Add the walnuts just before serving so they stay crisp.",
+  "pairing": "Black tea, or a small glass of semi-sweet Kindzmarauli.",
+  "inspired_by": "Georgian harvest-time home cooking"
+ },
+ "pl": {
+  "title": "Pelamuszi",
+  "subtitle": "Gruziński budyń z soku winogronowego z prażonymi orzechami włoskimi",
+  "cuisine": "gruzińska",
+  "tags": ["pudding", "owoce", "orzechy", "jesień"],
+  "intro": "Sok z winogron, mąka i trochę cierpliwości – to cały przepis. W Gruzji pelamuszi robi się w czasie winobrania. Sok się odparowuje, zagęszcza i zostawia, aż stężeje w ciemnofioletowy budyń, który da się kroić. W takiej samej masie macza się orzechy nawleczone na sznurek, a gdy obeschną, powstaje czurczchela.",
+  "chef_tip": "Kup sok tłoczony, 100%, a nie nektar czy napój z dodatkiem cukru. Spróbuj go po odparowaniu: jeśli jest już bardzo słodki, pomiń cukier i dodaj trochę soku z cytryny.",
+  "make_ahead": "Pod przykryciem postoi w lodówce 3 dni. Orzechy dodaj tuż przed podaniem, żeby nie zmiękły.",
+  "pairing": "Czarna herbata albo mały kieliszek półsłodkiego kindzmarauli.",
+  "inspired_by": "gruzińska kuchnia domowa z pory winobrania"
+ },
+ "ingredients": [
+  {"en": "For the grape pudding", "pl": "Budyń winogronowy", "items": [
+   [1000, "ml", "dark grape juice", "pure pressed juice, no added sugar", "sok z ciemnych winogron", "tłoczony, bez dodatku cukru"],
+   [50, "g", "plain flour", "", "mąka pszenna", ""],
+   [50, "g", "fine cornmeal", "or the same weight of plain flour", "mąka kukurydziana", "lub tyle samo pszennej"],
+   [30, "g", "granulated sugar", "to taste", "cukier", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [80, "g", "walnut halves", "", "orzechy włoskie", ""],
+   [null, "", "icing sugar", "optional, for dusting", "cukier puder", "do oprószenia, można pominąć"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Toast the walnuts", "Spread the walnuts on a tray and toast at 160°C fan for about 8 minutes, until they smell nutty. Leave to cool, then chop roughly."],
+   "pl": ["Upraż orzechy", "Rozłóż orzechy na blasze i praż w piekarniku w 160°C z termoobiegiem około 8 minut, aż zaczną pachnieć. Ostudź i grubo posiekaj."]},
+  {"timer": null,
+   "en": ["Mix the flour", "Pour 250 ml of the cold grape juice into a bowl, add the plain flour and cornmeal and whisk until there are no lumps left. If in doubt, pass the mixture through a sieve."],
+   "pl": ["Rozmieszaj mąkę", "Do miski wlej 250 ml zimnego soku, wsyp obie mąki i wymieszaj trzepaczką, aż nie będzie grudek. W razie potrzeby przelej wszystko przez sitko."]},
+  {"timer": 15,
+   "en": ["Reduce the juice", "Pour the remaining 750 ml of juice into a wide heavy-based pan. Simmer uncovered for about 15 minutes, until roughly a fifth has boiled away and the flavour is stronger. Dissolve the sugar in it."],
+   "pl": ["Odparuj sok", "Pozostałe 750 ml soku wlej do szerokiego garnka z grubym dnem. Gotuj bez przykrycia około 15 minut, aż ubędzie mniej więcej jedna piąta, a sok nabierze mocniejszego smaku. Rozpuść w nim cukier."]},
+  {"timer": 12,
+   "en": ["Thicken the pudding", "Whisk the flour mixture again and pour it slowly into the simmering juice, stirring all the time. Cook over low heat for 10–12 minutes, still stirring, until the pudding is thick and glossy and no longer tastes of raw flour."],
+   "pl": ["Zagęść masę", "Jeszcze raz zamieszaj sok z mąką i powoli wlewaj do gotującego się soku, cały czas mieszając. Gotuj na małym ogniu 10–12 minut, nie przestając mieszać, aż masa będzie gęsta i lśniąca, a smak surowej mąki zniknie."]},
+  {"timer": 240,
+   "en": ["Pour and chill", "Pour the hot pudding into six small bowls or one shallow dish rinsed with cold water. Leave until no longer hot, then chill for at least 4 hours, until firm."],
+   "pl": ["Rozlej i schłodź", "Gorącą masę rozlej do sześciu miseczek albo do jednego płaskiego naczynia, wypłukanego wcześniej zimną wodą. Gdy przestygnie, wstaw do lodówki co najmniej na 4 godziny, aż stężeje."]},
+  {"timer": null,
+   "en": ["Serve", "Serve the pudding in its bowls, or turn it out and cut it into pieces. Scatter with the walnuts and, if you like, dust lightly with icing sugar."],
+   "pl": ["Podaj", "Podaj budyń w miseczkach albo wyłóż go na talerz i pokrój. Posyp orzechami i, jeśli chcesz, oprósz odrobiną cukru pudru."]}
+ ]
+}

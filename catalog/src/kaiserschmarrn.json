@@ -1,0 +1,72 @@
+{
+ "slug": "kaiserschmarrn",
+ "category": "Dessert",
+ "country": "Austria",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 35, "rest": 15},
+ "serves": 4,
+ "kcal_est": 640,
+ "en": {
+  "title": "Kaiserschmarrn",
+  "subtitle": "Thick, fluffy pancake torn into pieces, with rum raisins and stewed plums",
+  "cuisine": "Austrian",
+  "tags": ["pancakes", "fruit", "comfort food", "winter"],
+  "intro": "A thick pancake made light with whisked egg whites, torn up in the pan and caramelised with butter and sugar. The name means roughly “the emperor's mess” and is said to refer to Franz Joseph I. In Austrian mountain huts a big pan of it often replaces lunch; at home it works just as well as a generous dessert.",
+  "chef_tip": "Fold in the egg whites gently and stop while you can still see a few white streaks. Keep the heat low: the pancake is thick and has to cook through before the bottom burns.",
+  "make_ahead": "The plums keep for 4 days in the fridge and taste just as good cold. The batter cannot wait, so whisk the egg whites right before frying.",
+  "pairing": "Coffee with milk, hot chocolate or tea with rum after a day in the snow. A sweet Riesling also works.",
+  "inspired_by": "Alpine mountain huts"
+ },
+ "pl": {
+  "title": "Kaiserschmarrn, czyli omlet cesarski",
+  "subtitle": "Gruby, puszysty omlet porwany na kawałki, z rodzynkami w rumie i smażonymi śliwkami",
+  "cuisine": "austriacka",
+  "tags": ["naleśniki", "owoce", "comfort food", "zima"],
+  "intro": "Gruby omlet na pianie z białek rwie się na kawałki prosto na patelni, a potem karmelizuje z masłem i cukrem. Nazwa znaczy mniej więcej „cesarski bałagan” i nawiązuje podobno do Franciszka Józefa. W austriackich schroniskach górskich często zjada się go zamiast obiadu, a w domu to po prostu porządny, sycący deser.",
+  "chef_tip": "Pianę z białek mieszaj z ciastem krótko i delikatnie; nie szkodzi, jeśli zostanie kilka białych smug. Smaż na małym ogniu: omlet jest gruby i musi się ściąć w środku, zanim spód się przypali.",
+  "make_ahead": "Śliwki wytrzymają 4 dni w lodówce i na zimno też są dobre. Ciasto nie może czekać, dlatego białka ubij tuż przed smażeniem.",
+  "pairing": "Kawa z mlekiem, gorąca czekolada albo, po dniu na nartach, herbata z rumem. Pasuje też słodki riesling.",
+  "inspired_by": "kuchnia alpejskich schronisk"
+ },
+ "ingredients": [
+  {"en": "For the plums", "pl": "Śliwki", "items": [
+   [500, "g", "plums", "halved and stoned", "śliwki węgierki", "przekrojone na pół, bez pestek; mogą być mrożone"],
+   [60, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [50, "ml", "water", "", "woda", ""],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""]
+  ]},
+  {"en": "For the pancake", "pl": "Omlet", "items": [
+   [60, "g", "raisins", "", "rodzynki", ""],
+   [2, "tbsp", "dark rum", "or apple juice", "ciemny rum", "albo sok jabłkowy"],
+   [180, "g", "plain flour", "", "mąka pszenna", ""],
+   [300, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [4, "", "eggs", "separated", "jajka", "osobno żółtka i białka"],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [60, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [60, "g", "unsalted butter", "", "masło", ""],
+   [1, "tbsp", "icing sugar", "for dusting", "cukier puder", "do oprószenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Soak the raisins", "Put the raisins in a small bowl, pour over the rum and leave for at least 15 minutes."],
+   "pl": ["Namocz rodzynki", "Wsyp rodzynki do miseczki, zalej rumem i zostaw na co najmniej 15 minut, żeby napęczniały."]},
+  {"timer": 20,
+   "en": ["Stew the plums", "Put the plums, 60 g of sugar, the water and the cinnamon in a saucepan. Cook over a low heat for 15–20 minutes, stirring now and then, until the plums are soft and the juice has thickened. Take out the cinnamon."],
+   "pl": ["Usmaż śliwki", "Śliwki włóż do rondla z 60 g cukru, wodą i cynamonem. Smaż na małym ogniu 15–20 minut, mieszając od czasu do czasu, aż zmiękną, a sok zgęstnieje. Wyjmij cynamon."]},
+  {"timer": null,
+   "en": ["Make the batter", "Whisk the flour with the milk until smooth, then whisk in the egg yolks and vanilla. In a separate bowl whisk the egg whites with the salt until almost stiff, add 30 g of sugar and whisk until glossy. Fold the whites into the batter in two batches."],
+   "pl": ["Zrób ciasto", "Wymieszaj trzepaczką mąkę z mlekiem na gładkie ciasto, a potem dodaj żółtka i wanilię. W osobnej misce ubij białka z solą prawie na sztywno, wsyp 30 g cukru i ubijaj, aż piana zacznie lśnić. Wmieszaj ją delikatnie do ciasta w dwóch porcjach."]},
+  {"timer": 8,
+   "en": ["Fry the pancake", "Melt half the butter in a 28 cm non-stick frying pan. Pour in the batter, scatter over the drained raisins, cover and cook over a low heat for 6–8 minutes, until the bottom is golden and the top is almost set. Cut into quarters, turn them over and fry for another 3 minutes."],
+   "pl": ["Usmaż omlet", "Na patelni nieprzywierającej o średnicy 28 cm roztop połowę masła. Wlej ciasto, posyp odsączonymi rodzynkami i smaż pod przykryciem na małym ogniu 6–8 minut, aż spód się zrumieni, a wierzch prawie się zetnie. Podziel omlet na ćwiartki, odwróć je i smaż jeszcze 3 minuty."]},
+  {"timer": 3,
+   "en": ["Tear and caramelise", "Tear the pancake into bite-sized pieces with two spatulas or forks. Turn up the heat, add the rest of the butter and the remaining 30 g of sugar and toss for 2–3 minutes, until the pieces are lightly caramelised."],
+   "pl": ["Porwij i skarmelizuj", "Porwij omlet dwiema łopatkami lub widelcami na nieduże kawałki. Zwiększ ogień, dodaj resztę masła i pozostałe 30 g cukru i smaż 2–3 minuty, mieszając, aż kawałki lekko się skarmelizują."]},
+  {"timer": null,
+   "en": ["Serve", "Divide between plates, dust with icing sugar and serve straight away with the warm or cold plums."],
+   "pl": ["Podaj od razu", "Rozłóż na talerze, oprósz cukrem pudrem i podawaj od razu, z ciepłymi albo zimnymi śliwkami."]}
+ ]
+}

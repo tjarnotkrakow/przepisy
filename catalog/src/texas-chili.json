@@ -1,0 +1,79 @@
+{
+ "slug": "texas-chili",
+ "category": "Main",
+ "country": "United States",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 180, "rest": 20},
+ "serves": 6,
+ "kcal_est": 420,
+ "en": {
+  "title": "Texas Chili con Carne",
+  "subtitle": "Beef braised in a sauce of dried ancho and guajillo chillies, without beans",
+  "cuisine": "American",
+  "tags": ["beef", "stew", "slow-cooked", "high protein"],
+  "intro": "Texans call it a bowl of red, and they are firm about two things: the beef is cut, not minced, and there are no beans in the pot. Tomatoes are left out too. The colour and most of the taste come from dried chillies, which are fruity and slightly bitter like raisins and cocoa, and much milder than they look.",
+  "chef_tip": "Specialist Mexican shops sell ancho and guajillo online. Without them use 4 tablespoons of sweet paprika, 1 teaspoon of smoked paprika and 1–2 teaspoons of chilli powder, fried for a few seconds in the fat, and 200 ml of extra stock in place of the soaking water. The result is simpler but still good.",
+  "make_ahead": "Better on the second day, once the sauce has settled into the meat. It keeps for 4 days in the fridge and 3 months in the freezer; loosen with a little stock when reheating.",
+  "pairing": "A cold Mexican-style lager and cornbread.",
+  "inspired_by": "San Antonio chili stands and Texas cook-offs"
+ },
+ "pl": {
+  "title": "Chili con carne po teksańsku",
+  "subtitle": "Wołowina duszona w sosie z suszonych papryczek ancho i guajillo, bez fasoli",
+  "cuisine": "amerykańska",
+  "tags": ["wołowina", "gulasz", "długo gotowane", "dużo białka"],
+  "intro": "W Teksasie do chili nie wkłada się ani fasoli, ani pomidorów, a mięso kroi się w kostkę, nie mieli. Ceglasty kolor i prawie cały smak pochodzą z suszonych papryczek: owocowych, lekko gorzkich, trochę jak rodzynki z kakao, i o wiele łagodniejszych, niż można by się spodziewać. Miejscowi mówią na to „a bowl of red”, miska czerwonego.",
+  "chef_tip": "Ancho i guajillo kupisz online w sklepach z żywnością meksykańską. Zamiast nich możesz przez kilka sekund podsmażyć na tłuszczu 4 łyżki słodkiej papryki, 1 łyżeczkę wędzonej i 1–2 łyżeczki mielonego chili, a potem dolać 200 ml bulionu więcej. Smak będzie prostszy, ale wciąż dobry.",
+  "make_ahead": "Drugiego dnia jest lepsze niż pierwszego. W lodówce wytrzyma 4 dni, w zamrażarce 3 miesiące. Przy odgrzewaniu dolej trochę bulionu.",
+  "pairing": "Zimny lager w meksykańskim stylu i chleb kukurydziany.",
+  "inspired_by": "dawne uliczne stoiska w San Antonio i teksańskie konkursy chili"
+ },
+ "ingredients": [
+  {"en": "For the chilli paste", "pl": "Pasta z papryczek", "items": [
+   [6, "", "ancho chillies", "about 70 g in total", "suszonych papryczek ancho", "razem około 70 g"],
+   [5, "", "guajillo chillies", "about 30 g in total", "suszonych papryczek guajillo", "razem około 30 g"],
+   [500, "ml", "boiling water", "", "wrzątek", ""]
+  ]},
+  {"en": "For the stew", "pl": "Gulasz", "items": [
+   [1200, "g", "beef chuck", "cut into 2.5 cm cubes, patted dry", "łopatka wołowa", "pokrojona w kostkę 2,5 cm, osuszona"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tbsp", "lard", "or rapeseed oil", "smalec", "albo olej rzepakowy"],
+   [1, "", "onion", "large, about 200 g, finely chopped", "cebula", "duża, około 200 g, drobno posiekana"],
+   [6, "", "garlic cloves", "finely chopped", "ząbków czosnku", "drobno posiekanych"],
+   [1, "tbsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [2, "tsp", "Mexican oregano", "or ordinary dried oregano", "oregano meksykańskie", "albo zwykłe suszone"],
+   [700, "ml", "beef stock", "low in salt", "bulion wołowy", "mało słony"],
+   [1, "tbsp", "dark brown sugar", "", "ciemny brązowy cukier", ""],
+   [2, "tbsp", "masa harina", "or fine cornmeal", "masa harina", "albo drobna mąka kukurydziana"],
+   [4, "tbsp", "cold water", "", "zimna woda", ""],
+   [1, "tbsp", "apple cider vinegar", "", "ocet jabłkowy", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "", "white onion", "small, about 80 g, finely diced", "biała cebula", "mała, około 80 g, w drobnej kostce"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Toast and soak the chillies", "Pull off the stalks and shake out the seeds of the ancho and guajillo chillies. Toast the flattened pods in a dry heavy pot over a medium heat for about 30 seconds a side, until they smell strong but do not blacken. Cover with the boiling water and leave to soak for 20 minutes."],
+   "pl": ["Upraż i namocz papryczki", "Usuń ogonki i wytrząśnij pestki z papryczek ancho i guajillo. Rozłóż strąki na płasko i praż w suchym ciężkim garnku na średnim ogniu, po około 30 sekund z każdej strony. Mają mocno pachnieć, ale nie sczernieć, bo zgorzknieją. Zalej je wrzątkiem i odstaw na 20 minut."]},
+  {"timer": 15,
+   "en": ["Brown the beef", "Season the beef with the salt. Melt the lard in the same pot over a high heat and brown the cubes in three batches, about 5 minutes each, turning them only once or twice so that they get a real crust. Lift out onto a plate."],
+   "pl": ["Obsmaż wołowinę", "Posól mięso. W tym samym garnku rozgrzej smalec na dużym ogniu i obsmaż kostkę w trzech partiach, każdą około 5 minut. Przewracaj ją tylko raz czy dwa, żeby porządnie się zrumieniła. Przełóż na talerz."]},
+  {"timer": null,
+   "en": ["Blend the paste", "Lift the soft chillies into a blender with 200 ml of their soaking water and blend for a full 2 minutes, to a smooth paste. Rub it through a sieve if you can still see bits of skin. Throw away the rest of the water, which is usually bitter."],
+   "pl": ["Zmiksuj pastę", "Przełóż miękkie papryczki do blendera, dodaj 200 ml wody z moczenia i miksuj pełne 2 minuty na gładką pastę. Jeśli widać w niej skórki, przetrzyj ją przez sito. Resztę wody wylej, bo zwykle jest gorzkawa."]},
+  {"timer": 8,
+   "en": ["Soften the onion", "Turn the heat down to medium and cook the chopped onion in the fat left in the pot for 6 minutes, scraping up the brown bits. Add the garlic, cumin and oregano and stir for 1 minute, then fry the chilli paste for another minute, until it darkens."],
+   "pl": ["Podsmaż cebulę", "Zmniejsz ogień do średniego. Na tłuszczu, który został w garnku, smaż posiekaną cebulę 6 minut, zeskrobując przypieczone resztki z dna. Dodaj czosnek, kumin i oregano, mieszaj 1 minutę, a potem wlej pastę z papryczek i smaż ją jeszcze minutę, aż ściemnieje."]},
+  {"timer": 135,
+   "en": ["Braise slowly", "Return the beef and its juices, pour in the stock and stir in the sugar. Bring to a simmer, half cover and cook over a very low heat for about 2 hours 15 minutes, stirring now and then. The cubes should give way when pressed with a spoon but still hold their shape."],
+   "pl": ["Duś na małym ogniu", "Włóż z powrotem mięso razem z sokiem, wlej bulion i wsyp cukier. Doprowadź do wrzenia, przykryj garnek, zostawiając szparę, i duś na najmniejszym ogniu około 2 godzin i 15 minut, od czasu do czasu mieszając. Mięso ma dać się rozgnieść łyżką, ale nie rozpadać się w garnku."]},
+  {"timer": 15,
+   "en": ["Thicken with masa", "Stir the masa harina into the cold water until smooth and mix into the pot. Simmer uncovered for 15 minutes, until the sauce is thick, glossy and coats the meat. Add the vinegar and check the salt."],
+   "pl": ["Zagęść sos", "Rozmieszaj mąkę masa harina w zimnej wodzie, żeby nie było grudek, i wlej do garnka. Gotuj 15 minut bez przykrycia, aż sos zgęstnieje i oblepi mięso. Dodaj ocet i spróbuj, czy nie brakuje soli."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle the chili into deep bowls and scatter over the raw white onion. Put cornbread, saltines or warm tortillas on the table; if someone insists on beans, serve them in a separate bowl."],
+   "pl": ["Podaj", "Nałóż chili do głębokich misek i posyp surową białą cebulą. Postaw na stole chleb kukurydziany, krakersy albo ciepłe tortille. Jeśli ktoś upiera się przy fasoli, podaj ją w osobnej misce."]}
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "slug": "gulab-jamun",
+ "category": "Dessert",
+ "country": "India",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 45, "rest": 130},
+ "serves": 6,
+ "kcal_est": 380,
+ "en": {
+  "title": "Gulab Jamun",
+  "subtitle": "Soft fried milk dumplings soaked in warm syrup with cardamom and rose water",
+  "cuisine": "Indian",
+  "tags": ["fried", "festive", "for guests"],
+  "intro": "In India these dark golden balls in syrup are served at weddings and at Diwali. Their dough is mostly milk powder, which gives a flavour of caramelised milk, and they are fried slowly so that they stay soft right to the centre. After two hours in the syrup they are as moist as a sponge.",
+  "chef_tip": "Fry over a low heat. In oil that is too hot the balls brown within a minute and stay raw inside, and a hard, uncooked centre will not take up any syrup.",
+  "make_ahead": "In their syrup the dumplings keep for 5 days in the fridge. Warm them for a few seconds in the microwave or gently in a pan before serving.",
+  "pairing": "Unsweetened black tea or masala chai without sugar.",
+  "inspired_by": "Indian festive cooking"
+ },
+ "pl": {
+  "title": "Gulab jamun",
+  "subtitle": "Miękkie smażone kulki z mleka w proszku w ciepłym syropie z kardamonem i wodą różaną",
+  "cuisine": "indyjska",
+  "tags": ["smażone", "na święta", "dla gości"],
+  "intro": "W Indiach te ciemnozłote kulki w syropie podaje się na weselach i w święto Diwali. Ciasto składa się głównie z mleka w proszku, stąd smak karmelizowanego mleka. Kulki smaży się powoli, żeby zostały miękkie aż do środka, a po dwóch godzinach w syropie są nasączone jak baba ponczowa.",
+  "chef_tip": "Smaż na małym ogniu. W zbyt gorącym oleju kulki zbrązowieją w minutę, a w środku będą surowe i twarde, więc nie wchłoną syropu.",
+  "make_ahead": "W syropie kulki postoją w lodówce 5 dni. Przed podaniem podgrzej je krótko w mikrofalówce albo na małym ogniu.",
+  "pairing": "Czarna herbata bez cukru albo niesłodzona masala chai.",
+  "inspired_by": "indyjska kuchnia świąteczna"
+ },
+ "ingredients": [
+  {"en": "For the syrup", "pl": "Syrop", "items": [
+   [300, "g", "caster sugar", "", "drobny cukier", ""],
+   [350, "ml", "water", "", "woda", ""],
+   [4, "", "green cardamom pods", "lightly crushed", "strąki zielonego kardamonu", "lekko rozgniecione"],
+   [1, "tsp", "lemon juice", "", "sok z cytryny", ""],
+   [2, "tsp", "rose water", "", "woda różana", ""]
+  ]},
+  {"en": "For the dumplings", "pl": "Kulki", "items": [
+   [100, "g", "full-cream milk powder", "", "mleko pełne w proszku", ""],
+   [30, "g", "plain flour", "", "mąka pszenna", ""],
+   [0.25, "tsp", "baking soda", "", "soda oczyszczona", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [30, "g", "ghee", "melted, plus a little for your hands", "ghee", "roztopione, i trochę do natłuszczenia dłoni"],
+   [60, "ml", "whole milk", "lukewarm", "mleko pełne", "letnie"]
+  ]},
+  {"en": "For frying", "pl": "Do smażenia", "items": [
+   [500, "ml", "neutral oil", "such as sunflower", "olej o neutralnym smaku", "np. słonecznikowy"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Make the syrup", "Put the sugar, water and cardamom pods in a wide pan. Heat, stirring, until the sugar dissolves, then simmer for 6–8 minutes, until a cooled drop of syrup feels sticky between your fingers. Take off the heat, add the lemon juice and rose water, and keep warm."],
+   "pl": ["Ugotuj syrop", "Do szerokiego garnka wsyp cukier, wlej wodę i dodaj kardamon. Podgrzewaj, mieszając, aż cukier się rozpuści, a potem gotuj na małym ogniu 6–8 minut, aż ostudzona kropla syropu będzie się lepić między palcami. Zdejmij z ognia, dodaj sok z cytryny i wodę różaną. Trzymaj w cieple."]},
+  {"timer": 10,
+   "en": ["Mix the dough", "Mix the milk powder, flour, baking soda and salt in a bowl and rub in the melted ghee. Add the milk a little at a time and bring everything together lightly with your fingers into a soft, sticky dough. Do not knead it. Cover and leave for 10 minutes; it will firm up."],
+   "pl": ["Połącz składniki ciasta", "W misce wymieszaj mleko w proszku, mąkę, sodę i sól, a potem rozetrzyj z roztopionym ghee. Dolewaj po trochu mleko i palcami lekko połącz wszystko w miękkie, klejące ciasto. Nie wyrabiaj go. Przykryj i odstaw na 10 minut, żeby stężało."]},
+  {"timer": null,
+   "en": ["Shape the balls", "Grease your hands with ghee and roll the dough into 18 balls of about 12 g, the size of a small walnut. They must be perfectly smooth, because any crack will open in the oil. Keep them covered."],
+   "pl": ["Uformuj kulki", "Natłuść dłonie ghee i utocz 18 kulek po około 12 g, wielkości małego orzecha włoskiego. Muszą być zupełnie gładkie, bo każde pęknięcie otworzy się w oleju. Trzymaj je pod przykryciem."]},
+  {"timer": null,
+   "en": ["Heat the oil", "Pour the oil into a small, deep pan and heat it to 130–140°C. A scrap of dough should sink, then rise slowly with only a few small bubbles."],
+   "pl": ["Rozgrzej olej", "Wlej olej do małego, głębokiego garnka i rozgrzej do 130–140°C. Wrzucony kawałek ciasta powinien opaść, a po chwili powoli wypłynąć, otoczony kilkoma małymi bąbelkami."]},
+  {"timer": 7,
+   "en": ["Fry slowly", "Fry 6 balls at a time over a low heat for 6–7 minutes, rolling them gently with a slotted spoon so that they colour evenly to a deep golden brown. They will grow, so give them room."],
+   "pl": ["Smaż powoli", "Smaż po 6 kulek na małym ogniu przez 6–7 minut. Cały czas delikatnie obracaj je łyżką cedzakową, żeby równo zbrązowiały. Kulki urosną, więc zostaw im miejsce."]},
+  {"timer": 120,
+   "en": ["Soak in the syrup", "Drain each batch briefly on kitchen paper and put it straight into the warm syrup. When all the balls are in, cover and leave for at least 2 hours, turning them once. They will swell and become soft all the way through."],
+   "pl": ["Nasącz syropem", "Każdą partię odsącz krótko na ręczniku papierowym i od razu włóż do ciepłego syropu. Gdy wszystkie kulki będą w garnku, przykryj go i odstaw na co najmniej 2 godziny; w połowie czasu odwróć kulki. Napęcznieją i zmiękną aż do środka."]},
+  {"timer": null,
+   "en": ["Serve", "Serve 3 balls per person, warm or at room temperature, with a spoonful or two of syrup."],
+   "pl": ["Podaj", "Podawaj po 3 kulki na osobę, ciepłe albo w temperaturze pokojowej, polane łyżką lub dwiema syropu."]}
+ ]
+}

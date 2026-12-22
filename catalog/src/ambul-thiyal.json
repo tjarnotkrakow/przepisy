@@ -1,0 +1,76 @@
+{
+ "slug": "ambul-thiyal",
+ "category": "Main",
+ "country": "Sri Lanka",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 40, "rest": 50},
+ "serves": 4,
+ "kcal_est": 440,
+ "en": {
+  "title": "Ambul Thiyal",
+  "subtitle": "Dry, sour tuna curry with black pepper and goraka, served with rice",
+  "cuisine": "Sri Lankan",
+  "tags": ["curry", "fish", "spicy", "high protein"],
+  "intro": "There is no sauce in this curry from the south coast of Sri Lanka, and that is the point. Cubes of tuna cook slowly in a paste of goraka, a sour dried fruit, and plenty of black pepper until the liquid is gone and each piece has a dark, sharp crust. The acid and the dry cooking were once a way to keep the catch edible for days without a fridge.",
+  "chef_tip": "Do not stir, because the cubes break easily; hold the pot by its handles with a cloth and shake it. The tuna is meant to be cooked right through and firm, so there is no need to buy sashimi-grade fish.",
+  "make_ahead": "It tastes even better the next day. Keep it covered in the fridge for up to 3 days and eat it cold or gently warmed.",
+  "pairing": "A mild coconut dal and plain iced tea with lime.",
+  "inspired_by": "Home cooking of Sri Lanka's south coast"
+ },
+ "pl": {
+  "title": "Ambul thiyal",
+  "subtitle": "Kwaśne, ostre curry z tuńczyka bez sosu, z czarnym pieprzem i goraką, podane z ryżem",
+  "cuisine": "lankijska",
+  "tags": ["curry", "ryby", "ostre", "dużo białka"],
+  "intro": "Curry, ale bez sosu. Na południowym wybrzeżu Sri Lanki kostki tuńczyka dusi się powoli w paście z dużej ilości pieprzu i goraki, kwaśnego suszonego owocu, aż cały płyn odparuje, a rybę oblepi ciemna, kwaśno-ostra skorupka. Dawniej był to sposób, żeby połów przetrwał kilka dni bez lodówki.",
+  "chef_tip": "Nie mieszaj łyżką, bo kostki się rozpadną. Złap garnek przez ścierkę za uszy i potrząśnij. Tuńczyk ma tu być zwarty i całkiem ścięty, więc nie trzeba kupować ryby klasy sashimi.",
+  "make_ahead": "Następnego dnia smakuje jeszcze lepiej. Trzymaj pod przykryciem w lodówce do 3 dni, jedz na zimno albo lekko podgrzane.",
+  "pairing": "Łagodny dal na mleczku kokosowym i mrożona herbata z limonką.",
+  "inspired_by": "kuchnia domowa południowego wybrzeża Sri Lanki"
+ },
+ "ingredients": [
+  {"en": "For the fish", "pl": "Ryba", "items": [
+   [25, "g", "dried goraka", "sold as goraka or Malabar tamarind; or use 3 tbsp tamarind paste and skip the soaking", "suszona goraka (garcynia)", "do kupienia online; albo 3 łyżki pasty z tamaryndowca, wtedy bez moczenia"],
+   [100, "ml", "boiling water", "for soaking", "wrzątek", "do namoczenia"],
+   [1, "tbsp", "black peppercorns", "", "ziarna czarnego pieprzu", ""],
+   [1, "tsp", "chilli powder", "", "chili mielone", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [4, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [15, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [600, "g", "yellowfin tuna", "cut into 3–4 cm cubes", "świeży tuńczyk", "pokrojony w kostkę 3–4 cm"],
+   [15, "", "curry leaves", "fresh or frozen", "liści curry", "świeżych lub mrożonych"],
+   [1, "", "pandan leaf", "cut into 4 pieces; leave out if you cannot find it", "liść pandanu", "pocięty na 4 kawałki; można pominąć"],
+   [1, "", "cinnamon stick", "broken in half", "laska cynamonu", "przełamana na pół"],
+   [3, "", "cloves", "", "goździki", ""],
+   [150, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [280, "g", "long-grain rice", "white, or Sri Lankan red rice cooked as the packet says", "ryż długoziarnisty", "biały albo czerwony lankijski, gotowany według opakowania"],
+   [560, "ml", "water", "for the rice", "woda", "do ryżu"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the goraka", "Pour the boiling water over the goraka and leave for 30 minutes, until it softens. Blend or pound it with its soaking water to a thick, dark paste."],
+   "pl": ["Namocz gorakę", "Zalej gorakę wrzątkiem i odstaw na 30 minut, żeby zmiękła. Zmiksuj ją albo utrzyj w moździerzu razem z wodą z moczenia na gęstą, ciemną pastę."]},
+  {"timer": 20,
+   "en": ["Coat the tuna", "Crush the peppercorns coarsely and mix with the goraka paste, chilli powder, salt, garlic and ginger. Pat the tuna dry, turn it in the paste until every side is covered, and leave for 20 minutes in the fridge."],
+   "pl": ["Obtocz rybę w paście", "Pieprz utłucz niezbyt drobno i wymieszaj z pastą z goraki, chili, solą, czosnkiem i imbirem. Osuszonego tuńczyka obtocz w paście z każdej strony i wstaw na 20 minut do lodówki."]},
+  {"timer": null,
+   "en": ["Layer the pot", "Spread the curry leaves, pandan, cinnamon and cloves over the bottom of a clay pot or a wide heavy pan. Set the tuna on top in a single layer. Rinse out the bowl with the 150 ml of water and pour that round the fish."],
+   "pl": ["Ułóż wszystko w garnku", "Na dnie glinianego garnka albo szerokiego rondla z grubym dnem rozłóż liście curry, pandan, cynamon i goździki. Na nich ułóż kostki tuńczyka w jednej warstwie. Do miski po rybie wlej 150 ml wody, opłucz ją z resztek pasty i wlej płyn do garnka."]},
+  {"timer": 15,
+   "en": ["Cook covered", "Bring to a gentle simmer over medium heat, cover and cook on the lowest heat for 15 minutes. Shake the pot once or twice so that nothing sticks."],
+   "pl": ["Duś pod przykryciem", "Doprowadź do lekkiego wrzenia na średnim ogniu, przykryj i duś 15 minut na najmniejszym. Raz czy dwa potrząśnij garnkiem, żeby nic nie przywarło."]},
+  {"timer": 20,
+   "en": ["Let it dry out", "Turn the cubes over carefully, leave the lid off and cook for another 15–20 minutes over a low heat, until all the liquid has gone and the dark paste clings to the fish. The cubes should be firm and dry on the outside."],
+   "pl": ["Odparuj płyn", "Ostrożnie odwróć kostki, zdejmij pokrywkę i duś na małym ogniu jeszcze 15–20 minut, aż cały płyn odparuje, a ciemna pasta oblepi rybę. Kawałki powinny być zwarte i suche z wierzchu."]},
+  {"timer": 25,
+   "en": ["Cook the rice", "While the fish dries out, rinse the rice, add the 560 ml of water and bring to the boil. Cover and cook over the lowest heat for 15 minutes, then leave off the heat for 10 minutes with the lid on."],
+   "pl": ["Ugotuj ryż", "Gdy ryba się dusi, opłucz ryż, zalej 560 ml wody i zagotuj. Przykryj, gotuj 15 minut na najmniejszym ogniu, a potem zdejmij z palnika i zostaw pod pokrywką na 10 minut."]},
+  {"timer": null,
+   "en": ["Serve", "Take out the cinnamon, pandan and cloves. Serve the tuna warm or at room temperature with the hot rice; the flavour is strong, so a few cubes per person are enough."],
+   "pl": ["Podaj", "Wyjmij cynamon, pandan i goździki. Podaj tuńczyka na ciepło albo w temperaturze pokojowej, z gorącym ryżem. Smak jest mocny, więc na osobę wystarczy kilka kostek."]}
+ ]
+}

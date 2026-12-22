@@ -1,0 +1,65 @@
+{
+ "slug": "quesadillas-flor-de-calabaza",
+ "category": "Starter",
+ "country": "Mexico",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 25, "rest": 0},
+ "serves": 4,
+ "kcal_est": 420,
+ "en": {
+  "title": "Quesadillas de Flor de Calabaza",
+  "subtitle": "Corn tortillas filled with squash blossoms and melted Oaxaca cheese",
+  "cuisine": "Mexican",
+  "tags": ["cheese", "street food", "summer", "quick"],
+  "intro": "At markets in central Mexico, quesadillas with squash blossoms come straight off the griddle. The flowers have a delicate, slightly vegetal taste, a little like courgette, so they need only onion, a herb and a mild cheese that melts into strings. This is a summer dish, for when the plants are in flower.",
+  "chef_tip": "In Poland, look for courgette flowers at farmers' markets from June to September, or pick them from the garden. Use them the same day. Without flowers, make the filling with 1 courgette, coarsely grated and fried until dry.",
+  "make_ahead": "The filling can be cooked a few hours ahead and kept in the fridge. Assemble and fry the quesadillas just before serving.",
+  "pairing": "A light lager or water with lime and mint.",
+  "inspired_by": "market stalls of central Mexico"
+ },
+ "pl": {
+  "title": "Quesadillas z kwiatami cukinii",
+  "subtitle": "Tortille kukurydziane z kwiatami cukinii i ciągnącym się serem",
+  "cuisine": "meksykańska",
+  "tags": ["ser", "street food", "lato", "szybkie"],
+  "intro": "Na targach w środkowym Meksyku quesadillas z kwiatami dyni lub cukinii podaje się prosto z gorącej płyty. Kwiaty są delikatne, w smaku trochę podobne do młodej cukinii, dlatego wystarczy im cebula, odrobina ziół i łagodny, ciągnący się ser. To danie na lato, kiedy cukinia kwitnie.",
+  "chef_tip": "Kwiatów cukinii szukaj na targu od czerwca do września albo we własnym ogródku. Zużyj je tego samego dnia. Jeśli ich nie dostaniesz, zrób farsz z 1 cukinii: zetrzyj ją na grubych oczkach i smaż, aż odparuje woda.",
+  "make_ahead": "Farsz możesz usmażyć kilka godzin wcześniej i schować do lodówki. Quesadillas złóż i usmaż tuż przed podaniem.",
+  "pairing": "Lekki lager albo woda z limonką i miętą.",
+  "inspired_by": "stragany z jedzeniem w środkowym Meksyku"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [16, "", "squash blossoms", "or courgette flowers", "kwiatów cukinii", "lub dyni"],
+   [1, "tbsp", "unsalted butter", "", "masło", ""],
+   [0.5, "", "white onion", "finely chopped", "białej cebuli", "drobno posiekanej"],
+   [1, "", "epazote sprig", "chopped, or 1 tsp dried epazote or oregano", "gałązka epazote", "posiekana; można zastąpić 1 łyżeczką suszonego epazote lub oregano"],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "pinch", "freshly ground black pepper", "", "świeżo mielony czarny pieprz", ""],
+   [250, "g", "Oaxaca cheese", "or low-moisture mozzarella, coarsely grated", "ser oaxaca", "lub mozzarella w bloku, grubo starta"]
+  ]},
+  {"en": "To assemble", "pl": "Do złożenia", "items": [
+   [8, "", "corn tortillas", "12–15 cm across", "tortilli kukurydzianych", "o średnicy 12–15 cm"],
+   [30, "g", "unsalted butter", "for frying", "masło", "do smażenia"],
+   [1, "", "lime", "cut into wedges", "limonka", "pokrojona w cząstki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Clean the flowers", "Open the flowers, check for insects and pull out the stamens or pistil from the centre. Trim the stalks. Rinse the flowers quickly, dry them on kitchen paper and cut into wide strips."],
+   "pl": ["Oczyść kwiaty", "Rozchyl kwiaty, sprawdź, czy w środku nie ma owadów, i wyłam pręciki lub słupek. Odetnij łodyżki. Kwiaty szybko opłucz, osusz na ręczniku papierowym i pokrój w szerokie paski."]},
+  {"timer": 6,
+   "en": ["Fry the filling", "Melt 1 tbsp butter in a frying pan and soften the onion over medium heat for 4 minutes. Add the flowers, epazote, salt and pepper and fry for 2 minutes, until the flowers wilt and the liquid evaporates. Take off the heat."],
+   "pl": ["Usmaż farsz", "Na patelni roztop 1 łyżkę masła i szklij cebulę na średnim ogniu przez 4 minuty. Dodaj kwiaty, epazote, sól i pieprz. Smaż 2 minuty, aż kwiaty zwiędną, a sok odparuje. Zdejmij z ognia."]},
+  {"timer": 5,
+   "en": ["Warm the tortillas", "Heat the tortillas in a dry pan for about 20 seconds on each side, until flexible. Stack them under a tea towel. Cold corn tortillas crack when you fold them."],
+   "pl": ["Podgrzej tortille", "Tortille podgrzewaj na suchej patelni po około 20 sekund z każdej strony, aż będą elastyczne. Układaj jedną na drugiej pod ściereczką. Zimne tortille kukurydziane pękają przy składaniu."]},
+  {"timer": null,
+   "en": ["Fill the quesadillas", "Put some cheese on one half of each tortilla, then a spoonful of the flower filling and a little more cheese to hold everything together. Fold in half and press lightly."],
+   "pl": ["Złóż quesadillas", "Na połowie każdej tortilli rozłóż trochę sera, na nim łyżkę farszu i jeszcze odrobinę sera, który wszystko sklei. Złóż na pół i lekko dociśnij."]},
+  {"timer": 12,
+   "en": ["Fry until crisp", "Melt a little of the remaining butter in a large pan over medium heat. Fry the quesadillas in batches for 2–3 minutes on each side, adding butter each time, until the tortillas are crisp and the cheese has melted. Serve at once with lime."],
+   "pl": ["Usmaż na chrupko", "Na dużej patelni roztop na średnim ogniu trochę pozostałego masła. Smaż quesadillas partiami po 2–3 minuty z każdej strony, za każdym razem dodając masła, aż tortille będą chrupiące, a ser się roztopi. Podaj od razu z limonką."]}
+ ]
+}

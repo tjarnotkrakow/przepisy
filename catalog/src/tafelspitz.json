@@ -1,0 +1,92 @@
+{
+ "slug": "tafelspitz",
+ "category": "Main",
+ "country": "Austria",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 195, "rest": 0},
+ "serves": 6,
+ "kcal_est": 650,
+ "en": {
+  "title": "Tafelspitz",
+  "subtitle": "Viennese boiled beef with apple horseradish, chive sauce and crisp potato rösti",
+  "cuisine": "Austrian",
+  "tags": ["beef", "slow-cooked", "family dinner", "for guests"],
+  "intro": "Vienna's most famous boiled beef, said to have been a daily habit of Emperor Franz Joseph. A single piece of rump simmers for about three hours with root vegetables and spices, so you get tender meat and a clear, strong broth. The sauces bring the contrast: sharp horseradish with apple and a creamy chive sauce.",
+  "chef_tip": "The broth must never boil hard, or the meat turns dry and the liquid cloudy. Keep it at 85–90°C, with a bubble breaking the surface now and then, and leave the layer of fat on the meat until you carve it.",
+  "make_ahead": "The beef keeps for 2 days in the fridge, covered by its broth. Slice it cold and warm the slices gently in the broth. Serve the rest of the broth as soup on another day.",
+  "pairing": "A dry Grüner Veltliner or a light lager.",
+  "inspired_by": "Viennese home and restaurant cooking"
+ },
+ "pl": {
+  "title": "Tafelspitz",
+  "subtitle": "Wołowina gotowana po wiedeńsku, z chrzanem i jabłkiem, sosem szczypiorkowym i plackami rösti",
+  "cuisine": "austriacka",
+  "tags": ["wołowina", "długo gotowane", "rodzinny obiad", "dla gości"],
+  "intro": "Najsłynniejsza wiedeńska sztuka mięsa, którą podobno codziennie jadał cesarz Franciszek Józef. Jeden duży kawałek wołowiny gotuje się około trzech godzin z włoszczyzną i przyprawami, więc przy okazji powstaje klarowny, mocny rosół. Do łagodnego mięsa podaje się ostry chrzan z jabłkiem i śmietanowy sos ze szczypiorkiem.",
+  "chef_tip": "Rosół nie może mocno wrzeć, bo mięso zrobi się suche, a wywar mętny. Pilnuj, żeby miał 85–90°C i tylko pyrkał, a warstwę tłuszczu zostaw na mięsie aż do krojenia.",
+  "make_ahead": "Ugotowane mięso może stać w lodówce 2 dni, zalane rosołem. Pokrój je na zimno, a plastry podgrzej w rosole na małym ogniu. Reszta rosołu przyda się na zupę.",
+  "pairing": "Wytrawny grüner veltliner albo jasny lager.",
+  "inspired_by": "kuchnia wiedeńskich domów i restauracji"
+ },
+ "ingredients": [
+  {"en": "For the beef and broth", "pl": "Wołowina i rosół", "items": [
+   [1200, "g", "beef rump cap", "in one piece, with its layer of fat; or silverside or top blade", "picanha wołowa", "w jednym kawałku, z warstwą tłuszczu; może być też zrazowa dolna albo łopatka"],
+   [3000, "ml", "water", "", "woda", ""],
+   [1, "", "onion", "unpeeled, halved", "cebula", "w łupinie, przekrojona na pół"],
+   [2, "", "carrots", "in large pieces", "marchewki", "w dużych kawałkach"],
+   [200, "g", "celeriac", "in large pieces", "seler korzeniowy", "w dużych kawałkach"],
+   [10, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""],
+   [4, "", "juniper berries", "lightly crushed", "jagody jałowca", "lekko rozgniecione"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [1, "tbsp", "coarse sea salt", "", "gruba sól morska", ""]
+  ]},
+  {"en": "For the apple horseradish", "pl": "Chrzan z jabłkiem", "items": [
+   [40, "g", "grated horseradish", "fresh, or from a jar", "chrzan tarty", "świeży albo ze słoika"],
+   [300, "g", "tart apples", "peeled", "kwaśne jabłka", "obrane"],
+   [1, "tbsp", "white wine vinegar", "", "ocet z białego wina", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the chive sauce", "pl": "Sos szczypiorkowy", "items": [
+   [3, "tbsp", "unsalted butter", "", "masło", ""],
+   [4, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [100, "ml", "double cream", "", "śmietanka 36%", ""],
+   [4, "tbsp", "chives", "finely snipped", "szczypiorek", "drobno posiekany"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground white pepper", "to taste", "świeżo mielony biały pieprz", "do smaku"]
+  ]},
+  {"en": "For the rösti", "pl": "Placki rösti", "items": [
+   [800, "g", "floury potatoes", "such as Maris Piper", "ziemniaki mączyste", "np. irga lub bryza"],
+   [1, "", "onion", "", "cebula", ""],
+   [3, "tbsp", "clarified butter", "", "masło klarowane", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Start the beef", "Brown the cut sides of the onion in a dry pan until almost black. Bring the water to the boil in a large pot, lower in the beef and turn the heat right down. Skim off the foam for the first 20 minutes."],
+   "pl": ["Nastaw wołowinę", "Opal połówki cebuli na suchej patelni, przecięciem do dołu, aż mocno ściemnieją. W dużym garnku zagotuj wodę, włóż mięso i od razu zmniejsz ogień do minimum. Przez pierwsze 20 minut zbieraj szumowiny."]},
+  {"timer": 90,
+   "en": ["Add the spices", "Add the onion, peppercorns, juniper, bay leaves and coarse salt. Cook half covered for 90 minutes at 85–90°C. The surface should tremble, not boil. The meat must be under the liquid all the time."],
+   "pl": ["Dodaj przyprawy", "Dodaj cebulę, ziarna pieprzu, jałowiec, liście laurowe i grubą sól. Gotuj pod uchyloną pokrywką 90 minut w temperaturze 85–90°C: rosół ma tylko pyrkać. Mięso musi być cały czas zanurzone."]},
+  {"timer": 60,
+   "en": ["Add the vegetables", "Add the carrots and celeriac and cook for another 60–75 minutes, until a thin knife slides into the meat without resistance. Leave the beef in the hot broth, off the heat, while you prepare the rest."],
+   "pl": ["Dodaj warzywa", "Dodaj marchewki i seler i gotuj jeszcze 60–75 minut, aż cienki nóż wejdzie w mięso bez oporu. Zdejmij garnek z ognia i zostaw wołowinę w gorącym rosole, dopóki nie zrobisz dodatków."]},
+  {"timer": null,
+   "en": ["Mix the apple horseradish", "Grate the apples and mix them at once with the vinegar so that they do not brown. Stir in the horseradish, sugar and a pinch of salt. It should be sharp and only slightly sweet."],
+   "pl": ["Wymieszaj chrzan z jabłkiem", "Zetrzyj jabłka i od razu wymieszaj je z octem, żeby nie ściemniały. Dodaj chrzan, cukier i szczyptę soli. Chrzan ma być ostry i tylko lekko słodki."]},
+  {"timer": 8,
+   "en": ["Cook the chive sauce", "Ladle 400 ml of broth from the pot and skim off the fat. Melt the butter in a saucepan, stir in the flour and cook for 2 minutes without browning. Whisk in the broth and simmer for 6–8 minutes, until thick. Add the cream, season with salt and white pepper and stir in the chives just before serving."],
+   "pl": ["Ugotuj sos szczypiorkowy", "Odlej z garnka 400 ml rosołu i zbierz z niego tłuszcz. Roztop masło w rondelku, wsyp mąkę i smaż 2 minuty, nie rumieniąc. Wlewaj rosół, mieszając trzepaczką, i gotuj 6–8 minut, aż sos zgęstnieje. Dodaj śmietankę, dopraw solą i białym pieprzem, a szczypiorek wsyp tuż przed podaniem."]},
+  {"timer": null,
+   "en": ["Grate the potatoes", "Peel the potatoes and the second onion and grate them on the coarse side of the grater. Squeeze out as much liquid as you can in a clean tea towel and mix with the fine salt."],
+   "pl": ["Zetrzyj ziemniaki", "Obierz ziemniaki i drugą cebulę i zetrzyj na tarce o grubych oczkach. Mocno odciśnij w czystej ściereczce i wymieszaj z drobną solą."]},
+  {"timer": 18,
+   "en": ["Fry the rösti", "Heat half the clarified butter in a large frying pan, press in half the potatoes to make a cake 1 cm thick and fry over a medium heat for 7–9 minutes on each side, until brown and crisp. Turn it with the help of a plate. Fry the second one the same way, or use two pans at once."],
+   "pl": ["Usmaż placki rösti", "Na dużej patelni rozgrzej połowę masła klarowanego, wyłóż połowę ziemniaków i dociśnij, żeby powstał placek grubości 1 cm. Smaż na średnim ogniu po 7–9 minut z każdej strony, aż będzie rumiany i chrupiący. Odwracaj go za pomocą talerza. Tak samo usmaż drugi, najlepiej od razu na dwóch patelniach."]},
+  {"timer": null,
+   "en": ["Carve and serve", "Lift out the beef and slice it 1 cm thick across the grain. Spoon over a little hot broth and serve with the vegetables from the pot, wedges of rösti, the apple horseradish and the chive sauce."],
+   "pl": ["Pokrój i podaj", "Wyjmij mięso i pokrój w poprzek włókien na plastry grubości 1 cm. Polej odrobiną gorącego rosołu i podawaj z warzywami z garnka, kawałkami rösti, chrzanem z jabłkiem i sosem szczypiorkowym."]}
+ ]
+}

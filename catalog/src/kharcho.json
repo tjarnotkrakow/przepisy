@@ -1,0 +1,77 @@
+{
+ "slug": "kharcho",
+ "category": "Soup",
+ "country": "Georgia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 135, "rest": 0},
+ "serves": 6,
+ "kcal_est": 420,
+ "en": {
+  "title": "Kharcho",
+  "subtitle": "Georgian beef and rice soup with walnuts and sour plum sauce",
+  "cuisine": "Georgian",
+  "tags": ["beef", "rice", "chowder", "winter"],
+  "intro": "Beef simmered until it falls apart, a little rice, ground walnuts and enough tkemali to make the soup properly sour. Khmeli suneli and garlic give it its smell, chilli its warmth. It is closer to a meal than to a starter, and on a cold day a bowl of it with bread is all you need.",
+  "chef_tip": "Tkemali is sold in Georgian shops and online. Failing that, cook 5 sour plums to a pulp with a little water and lemon juice, or use 2 tablespoons of pomegranate molasses.",
+  "make_ahead": "Cook the soup up to the point where the rice goes in and keep it for up to 3 days in the fridge. Add the rice, walnuts and tkemali when you reheat it, because rice left in the soup swells and drinks up the stock.",
+  "pairing": "A dry Georgian red such as Saperavi, or cold mineral water.",
+  "inspired_by": "Georgian home cooking"
+ },
+ "pl": {
+  "title": "Charczo",
+  "subtitle": "Gruzińska zupa z wołowiną, ryżem, orzechami włoskimi i kwaśnym sosem śliwkowym",
+  "cuisine": "gruzińska",
+  "tags": ["wołowina", "ryż", "gęsta zupa", "zima"],
+  "intro": "Wołowina gotowana, aż się rozpada, trochę ryżu, mielone orzechy włoskie i tyle tkemali, żeby zupa była naprawdę kwaśna. Pachnie chmeli-suneli i czosnkiem, a chili dodaje jej ostrości. To właściwie całe danie: w zimny dzień miska charczo i kawałek chleba wystarczą za obiad.",
+  "chef_tip": "Tkemali kupisz w gruzińskich sklepach i w internecie. W ostateczności rozgotuj 5 kwaśnych śliwek z odrobiną wody i soku z cytryny albo użyj 2 łyżek melasy z granatów.",
+  "make_ahead": "Ugotuj zupę do momentu, w którym dodaje się ryż, i trzymaj w lodówce do 3 dni. Ryż, orzechy i tkemali dodaj dopiero przy odgrzewaniu, bo ryż zostawiony w zupie pęcznieje i wypija wywar.",
+  "pairing": "Wytrawne czerwone wino gruzińskie, na przykład saperavi, albo zimna woda mineralna.",
+  "inspired_by": "gruzińska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [600, "g", "beef chuck steak", "cut into 2 cm cubes", "łopatka wołowa", "pokrojona w kostkę 2 cm"],
+   [2, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [2, "", "onions", "finely chopped", "cebule", "drobno posiekane"],
+   [2, "tbsp", "tomato paste", "", "koncentrat pomidorowy", ""],
+   [2000, "ml", "beef stock", "", "bulion wołowy", ""],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [100, "g", "round-grain rice", "rinsed", "ryż krótkoziarnisty", "przepłukany"],
+   [100, "g", "walnut halves", "", "orzechy włoskie", ""],
+   [4, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [2, "tsp", "khmeli suneli", "", "chmeli-suneli", ""],
+   [1, "tsp", "ground coriander", "", "mielona kolendra", ""],
+   [0.5, "tsp", "chilli flakes", "", "płatki chili", ""],
+   [5, "tbsp", "tkemali plum sauce", "", "sos śliwkowy tkemali", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "ground black pepper", "to taste", "mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [30, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Brown the beef", "Pat the beef dry and season with salt and pepper. Heat the sunflower oil in a large heavy pot and brown the meat in two batches, about 5 minutes each, then lift it onto a plate."],
+   "pl": ["Obsmaż wołowinę", "Osusz mięso, posól i popieprz. W dużym garnku z grubym dnem rozgrzej olej i obsmaż wołowinę w dwóch partiach, każdą około 5 minut, aż się zrumieni. Przełóż na talerz."]},
+  {"timer": 8,
+   "en": ["Cook the onions", "Lower the heat, add the onions to the same pot and fry for 6 minutes, until soft. Stir in the tomato paste and cook for 2 minutes, until it darkens."],
+   "pl": ["Podsmaż cebulę", "Zmniejsz ogień, wrzuć cebulę do tego samego garnka i smaż 6 minut, aż zmięknie. Dodaj koncentrat pomidorowy i smaż jeszcze 2 minuty, aż ściemnieje."]},
+  {"timer": 90,
+   "en": ["Simmer the soup", "Return the beef to the pot with the stock and bay leaf. Bring to the boil, skim off the foam, then simmer half covered over low heat for 90 minutes, until the meat breaks up under a fork."],
+   "pl": ["Ugotuj zupę", "Włóż mięso z powrotem do garnka, wlej bulion i dodaj liść laurowy. Zagotuj, zbierz pianę i gotuj na małym ogniu, pod uchyloną pokrywką, 90 minut, aż wołowina będzie się rozpadać pod widelcem."]},
+  {"timer": null,
+   "en": ["Grind the walnuts", "Meanwhile pound or blend the walnuts, garlic, khmeli suneli, ground coriander and chilli to a coarse paste."],
+   "pl": ["Zmiel orzechy", "Tymczasem utłucz w moździerzu albo zmiksuj na grubą pastę orzechy, czosnek, chmeli-suneli, mieloną kolendrę i płatki chili."]},
+  {"timer": 15,
+   "en": ["Add the rice", "Tip the rice into the soup and cook over medium heat for 15 minutes, until just tender. Stir from time to time, because it likes to stick to the bottom."],
+   "pl": ["Dodaj ryż", "Wsyp ryż do zupy i gotuj na średnim ogniu 15 minut, aż będzie miękki. Co jakiś czas zamieszaj, bo lubi przywierać do dna."]},
+  {"timer": 5,
+   "en": ["Finish with walnuts and tkemali", "Loosen the walnut paste with a ladle of hot soup and stir it in with the tkemali. Simmer for 5 minutes and remove the bay leaf. Taste and season: the soup should be distinctly sour and slightly hot."],
+   "pl": ["Dodaj orzechy i tkemali", "Rozprowadź pastę orzechową chochlą gorącej zupy i wlej do garnka razem z tkemali. Gotuj 5 minut i wyjmij liść laurowy. Spróbuj i dopraw – zupa ma być wyraźnie kwaśna i lekko ostra."]},
+  {"timer": null,
+   "en": ["Serve", "Leave the soup to stand for a few minutes, then ladle it into deep bowls and scatter generously with fresh coriander."],
+   "pl": ["Podaj", "Odczekaj kilka minut, rozlej charczo do głębokich misek i obficie posyp świeżą kolendrą."]}
+ ]
+}

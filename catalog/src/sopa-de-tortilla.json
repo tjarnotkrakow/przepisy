@@ -1,0 +1,77 @@
+{
+ "slug": "sopa-de-tortilla",
+ "category": "Soup",
+ "country": "Mexico",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 45, "rest": 0},
+ "serves": 4,
+ "kcal_est": 510,
+ "en": {
+  "title": "Sopa de Tortilla",
+  "subtitle": "Tomato and pasilla chilli broth with fried tortilla strips, avocado and cheese",
+  "cuisine": "Mexican",
+  "tags": ["smoky", "comfort food", "weeknight"],
+  "intro": "Tomatoes, onion and dried pasilla chillies are charred, blended and fried in a little oil before the stock goes in. The broth is slightly smoky and only gently hot. Fried strips of tortilla go in at the last moment, so some stay crisp while others soften like noodles.",
+  "chef_tip": "Do not skip frying the blended tomatoes: in those few minutes the water evaporates and the sauce loses its raw, sharp taste. Dried pasilla is sold online; ancho is a good substitute.",
+  "make_ahead": "The broth keeps for 2 days in the fridge. Fry the tortilla strips and cut the avocado just before serving.",
+  "pairing": "A light lager or cold hibiscus water.",
+  "inspired_by": "home cooking of Mexico City"
+ },
+ "pl": {
+  "title": "Sopa de tortilla",
+  "subtitle": "Zupa z pomidorów i chili pasilla ze smażonymi paskami tortilli, awokado i serem",
+  "cuisine": "meksykańska",
+  "tags": ["z nutą dymu", "comfort food", "na co dzień"],
+  "intro": "Pomidory, cebulę i suszone chili pasilla przypieka się na suchej patelni, miksuje i przesmaża na oleju, a dopiero potem zalewa bulionem. Zupa ma lekko dymny smak i jest tylko trochę ostra. Smażone paski tortilli dorzuca się na sam koniec: część zostaje chrupiąca, a część mięknie jak makaron.",
+  "chef_tip": "Nie pomijaj przesmażania zmiksowanych pomidorów. Przez tych kilka minut odparowuje woda i znika surowy, kwaśny posmak. Suszone chili pasilla kupisz w internecie, a w razie czego dobrze zastąpi je ancho.",
+  "make_ahead": "Sam wywar postoi w lodówce 2 dni. Paski tortilli usmaż, a awokado pokrój tuż przed podaniem.",
+  "pairing": "Lekki lager albo zimny napar z hibiskusa.",
+  "inspired_by": "kuchnia domowa miasta Meksyk"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [4, "", "pasilla chillies", "", "suszone papryczki pasilla", ""],
+   [6, "", "Roma tomatoes", "about 500 g in total", "podłużnych pomidorów", "np. lima, łącznie ok. 500 g"],
+   [1, "", "small onion", "quartered", "mała cebula", "pokrojona w ćwiartki"],
+   [2, "", "garlic cloves", "unpeeled", "ząbki czosnku", "nieobrane"],
+   [1, "tbsp", "vegetable oil", "", "olej roślinny", ""],
+   [1200, "ml", "chicken stock", "", "bulion drobiowy", ""],
+   [0.5, "tsp", "dried oregano", "preferably Mexican", "suszone oregano", "najlepiej meksykańskie"],
+   [0.5, "tsp", "fine sea salt", "or to taste", "drobna sól morska", "lub do smaku"]
+  ]},
+  {"en": "For the tortilla strips", "pl": "Paski tortilli", "items": [
+   [8, "", "corn tortillas", "preferably a day old", "tortilli kukurydzianych", "najlepiej z poprzedniego dnia"],
+   [250, "ml", "neutral oil", "for frying", "olej rzepakowy", "do smażenia"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "", "avocado", "sliced", "awokado", "pokrojone w plasterki"],
+   [80, "g", "queso fresco", "or feta, crumbled", "queso fresco", "lub feta, pokruszony"],
+   [15, "g", "coriander leaves", "", "listki kolendry", ""],
+   [1, "", "lime", "cut into wedges", "limonka", "pokrojona w cząstki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Toast the chillies", "Remove the stalks and seeds from the pasilla chillies. Toast them in a dry pan over medium heat for about 20 seconds on each side, until fragrant. Put them in a bowl, pour over 400 ml of hot stock and leave to soften while you deal with the vegetables."],
+   "pl": ["Upraż chili", "Z papryczek usuń ogonki i pestki. Praż na suchej patelni na średnim ogniu po około 20 sekund z każdej strony, aż zaczną pachnieć. Włóż do miski, zalej 400 ml gorącego bulionu i zostaw, żeby zmiękły. W tym czasie zajmij się warzywami."]},
+  {"timer": 10,
+   "en": ["Char the vegetables", "In the same dry pan, over medium-high heat, brown the tomatoes, onion and garlic for about 10 minutes, turning now and then, until the skins have black spots and the tomatoes are soft. Peel the garlic."],
+   "pl": ["Przypiecz warzywa", "Na tej samej suchej patelni, na dość dużym ogniu, przypiekaj pomidory, cebulę i czosnek około 10 minut. Od czasu do czasu obracaj, aż skórka złapie czarne plamki, a pomidory zmiękną. Czosnek obierz."]},
+  {"timer": null,
+   "en": ["Blend the base", "Put the vegetables in a blender with the chillies and the stock they soaked in. Blend until smooth and press through a sieve to remove the skins and seeds."],
+   "pl": ["Zmiksuj bazę", "Przełóż warzywa do blendera, dodaj papryczki razem z bulionem, w którym się moczyły, i zmiksuj na gładko. Przetrzyj przez sito, żeby usunąć skórki i pestki."]},
+  {"timer": 8,
+   "en": ["Fry the base", "Heat the vegetable oil in a large pot over medium heat and pour in the blended tomatoes; they will spit. Cook for about 8 minutes, stirring, until the base is thicker and darker."],
+   "pl": ["Przesmaż bazę", "W dużym garnku rozgrzej na średnim ogniu olej roślinny i wlej zmiksowane pomidory. Uważaj, bo będą pryskać. Smaż około 8 minut, mieszając, aż masa zgęstnieje i ściemnieje."]},
+  {"timer": 15,
+   "en": ["Simmer the soup", "Pour in the remaining 800 ml stock, add the oregano and salt and bring to the boil. Simmer over low heat for 15 minutes, then taste and adjust the salt."],
+   "pl": ["Ugotuj zupę", "Wlej pozostałe 800 ml bulionu, dodaj oregano i sól. Zagotuj, a potem gotuj na małym ogniu 15 minut. Spróbuj i w razie potrzeby dosól."]},
+  {"timer": 10,
+   "en": ["Fry the tortilla strips", "Cut the tortillas into strips about 1 cm wide. Heat the neutral oil in a small saucepan to 180°C and fry the strips in batches for 1–2 minutes, until golden and crisp. Drain on kitchen paper and salt lightly."],
+   "pl": ["Usmaż paski tortilli", "Tortille pokrój w paski szerokości około 1 cm. W małym rondlu rozgrzej olej rzepakowy do 180°C i smaż paski partiami przez 1–2 minuty, aż będą złote i chrupiące. Odsącz na ręczniku papierowym i lekko posól."]},
+  {"timer": null,
+   "en": ["Assemble and serve", "Put a handful of tortilla strips in each bowl and pour over the hot soup. Top with avocado, crumbled cheese, coriander and the rest of the strips. Serve immediately, with lime wedges."],
+   "pl": ["Nalej zupę i podaj", "Do każdej miski włóż garść pasków tortilli i zalej gorącą zupą. Na wierzchu ułóż awokado, pokruszony ser, kolendrę i resztę pasków. Podaj od razu, z cząstkami limonki."]}
+ ]
+}

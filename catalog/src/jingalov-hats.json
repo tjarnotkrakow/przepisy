@@ -1,0 +1,75 @@
+{
+ "slug": "jingalov-hats",
+ "category": "Starter",
+ "country": "Armenia",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 40, "rest": 30},
+ "serves": 4,
+ "kcal_est": 390,
+ "en": {
+  "title": "Jingalov Hats",
+  "subtitle": "Thin flatbreads sealed around a thick layer of chopped herbs and greens",
+  "cuisine": "Armenian",
+  "tags": ["flatbread", "vegan", "spring", "street food"],
+  "intro": "Jingalov hats comes from the Armenian kitchens of Artsakh (Nagorno-Karabakh), where a dozen or more wild herbs went into the filling each spring. There is no cheese and no yeast: just thin dough and an unlikely amount of greenery, which steams inside while the bread cooks on a dry griddle. It tastes fresh, slightly sour and very green.",
+  "chef_tip": "Use as many herbs as you can find; nettle tops, wild garlic, chervil and beetroot leaves all belong. Something sour is essential, so if you have no sorrel, take more spinach and 1 tbsp lemon juice. The greens must be bone dry before you chop them.",
+  "make_ahead": "They are best straight from the pan, but keep for a day wrapped in a cloth; warm them in a dry frying pan. The dough can rest overnight in the fridge.",
+  "pairing": "Tan, the Armenian yoghurt drink, or a glass of dry red Areni.",
+  "inspired_by": "Armenian home cooking of Artsakh"
+ },
+ "pl": {
+  "title": "Żengialow hac",
+  "subtitle": "Cienkie placki z suchej patelni, wypchane siekanymi ziołami, szpinakiem i szczawiem",
+  "cuisine": "ormiańska",
+  "tags": ["placki", "wegańskie", "wiosna", "street food"],
+  "intro": "Pół kilo zieleniny na cztery placki to nie pomyłka. Przepis wywodzi się z ormiańskich domów Arcachu, czyli Górskiego Karabachu, gdzie wiosną do farszu trafiało kilkanaście dzikich ziół. Nie ma tu drożdży ani sera. Cienkie placki smaży się na suchej patelni, a zioła duszą się w środku we własnym soku i są lekko kwaskowate.",
+  "chef_tip": "Im więcej gatunków, tym lepiej: pasują młoda pokrzywa, czosnek niedźwiedzi, trybula i botwinka. Coś kwaśnego musi być, więc jeśli nie masz szczawiu, daj więcej szpinaku i 1 łyżkę soku z cytryny. Zieleninę dokładnie osusz przed krojeniem.",
+  "make_ahead": "Najlepsze są prosto z patelni. Zawinięte w ściereczkę wytrzymają do następnego dnia, wystarczy podgrzać je na sucho. Ciasto może spędzić noc w lodówce.",
+  "pairing": "Tan, czyli ormiański napój jogurtowy podobny do ajranu, albo kieliszek czerwonego wytrawnego areni.",
+  "inspired_by": "ormiańska kuchnia domowa Arcachu"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [300, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "i trochę do wałkowania"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [170, "ml", "warm water", "", "ciepła woda", ""]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [150, "g", "spinach", "", "szpinak", ""],
+   [100, "g", "Swiss chard", "leaves only, or young beetroot leaves", "boćwina", "same liście, może być też botwinka"],
+   [60, "g", "sorrel", "", "szczaw", ""],
+   [6, "", "spring onions", "about 90 g in total", "dymek", "ok. 90 g łącznie"],
+   [40, "g", "fresh coriander", "", "świeża kolendra", ""],
+   [30, "g", "fresh dill", "", "koperek", ""],
+   [40, "g", "flat-leaf parsley", "", "natka pietruszki", ""],
+   [3, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [0.5, "tsp", "chilli flakes", "", "płatki chili", ""],
+   [0.75, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the dough", "Mix the flour and 1 tsp of salt, pour in the warm water and knead for 6–8 minutes to a smooth, fairly soft dough. Cover and rest for 30 minutes, so that it can be rolled thin without springing back."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z 1 łyżeczką soli, wlej ciepłą wodę i zagniataj 6–8 minut, aż ciasto będzie gładkie i dość miękkie. Przykryj i odstaw na 30 minut. Po odpoczynku da się cienko rozwałkować i nie będzie się kurczyć."]},
+  {"timer": null,
+   "en": ["Chop the greens", "Wash the spinach, chard, sorrel, coriander, dill and parsley and dry them thoroughly in a salad spinner and a cloth. Remove thick stalks. Chop everything finely with a knife, along with the spring onions; a food processor turns it to mush."],
+   "pl": ["Posiekaj zieleninę", "Umyj szpinak, boćwinę, szczaw, kolendrę, koperek i natkę. Dokładnie osusz, najpierw w wirówce do sałaty, potem w ściereczce. Odetnij grube łodygi. Całość razem z dymką drobno posiekaj nożem, bo malakser zrobi z tego papkę."]},
+  {"timer": null,
+   "en": ["Roll four rounds", "Divide the dough into 4 balls of about 115 g. On a lightly floured surface roll each one into a circle about 24 cm across and no more than 2 mm thick."],
+   "pl": ["Rozwałkuj cztery krążki", "Podziel ciasto na 4 kulki po około 115 g. Na lekko oprószonym mąką blacie rozwałkuj każdą na krążek o średnicy około 24 cm, grubości najwyżej 2 mm."]},
+  {"timer": null,
+   "en": ["Season the filling", "Just before filling, toss the greens with the sunflower oil, paprika, chilli flakes and ¾ tsp of salt. Do not do it earlier: salted greens give off water within minutes and soak the dough."],
+   "pl": ["Dopraw farsz", "Tuż przed nakładaniem wymieszaj zieleninę z olejem słonecznikowym, papryką, płatkami chili i ¾ łyżeczki soli. Nie rób tego wcześniej, bo posolone zioła w kilka minut puszczą wodę i ciasto rozmoknie."]},
+  {"timer": null,
+   "en": ["Fill and seal", "Heap a quarter of the greens along the middle of each circle, leaving a 2 cm border. Bring the two long sides together over the filling and pinch them into a firm seam from end to end. Turn seam side down and flatten with your palms into an oval about 25 × 13 cm."],
+   "pl": ["Nałóż farsz i zlep", "Wzdłuż środka każdego krążka ułóż jedną czwartą zieleniny, zostawiając 2 cm wolnego brzegu. Unieś dwa przeciwległe boki, złącz je nad farszem i mocno zlep na całej długości, jak wielki pieróg. Odwróć łączeniem do dołu i spłaszcz dłońmi na owal około 25 × 13 cm."]},
+  {"timer": 10,
+   "en": ["Cook on a dry pan", "Heat a large, heavy frying pan over a medium heat, without any oil. Lay in one bread seam side down and cook for about 5 minutes, then turn and give it 4–5 minutes more. It should have brown spots and no raw, grey dough along the seam."],
+   "pl": ["Usmaż na suchej patelni", "Rozgrzej na średnim ogniu dużą, ciężką patelnię, bez tłuszczu. Połóż jeden placek łączeniem do dołu, smaż około 5 minut, odwróć i smaż jeszcze 4–5 minut. Ma mieć brązowe cętki, a wzdłuż łączenia nie powinno być widać surowego, szarego ciasta."]},
+  {"timer": null,
+   "en": ["Cook the rest and serve", "Wrap the finished bread in a cloth to keep it soft and cook the others the same way. Cut each one across in half and eat warm, with your hands."],
+   "pl": ["Usmaż resztę i podaj", "Gotowy placek zawiń w ściereczkę, żeby pozostał miękki, i tak samo usmaż kolejne. Każdy przekrój w poprzek na pół. Jedz na ciepło, rękami."]}
+ ]
+}

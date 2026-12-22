@@ -1,0 +1,76 @@
+{
+ "slug": "marmitako",
+ "category": "Soup",
+ "country": "Spain",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 50, "rest": 35},
+ "serves": 4,
+ "kcal_est": 520,
+ "en": {
+  "title": "Marmitako",
+  "subtitle": "Basque fishermen's tuna and potato stew with green peppers and dried red pepper",
+  "cuisine": "Spanish",
+  "tags": ["fish", "potatoes", "one pot", "summer"],
+  "intro": "The name comes from marmita, the lidded pot in which Basque fishermen cooked at sea. Marmitako belongs to summer, when white tuna swims into the Bay of Biscay, and it sits halfway between soup and stew: a brick-red broth thickened by the potatoes themselves. The tuna goes in last, off the heat, so it stays pink and tender.",
+  "chef_tip": "Do not slice the potatoes cleanly. Push the knife in and twist until a piece snaps off; the rough edges release starch and thicken the broth. If you cannot find ñora or choricero peppers, use 1 tablespoon of Turkish pepper paste.",
+  "make_ahead": "The potato base can be cooked a day ahead and is better for it. Reheat it to a simmer and only then add the tuna, which turns dry when reheated.",
+  "pairing": "Txakoli, the lightly sparkling Basque white, or a dry cider poured from a height.",
+  "inspired_by": "Harbour kitchens of the Basque coast"
+ },
+ "pl": {
+  "title": "Marmitako",
+  "subtitle": "Baskijska zupa rybaków z tuńczykiem, ziemniakami i zieloną papryką",
+  "cuisine": "hiszpańska",
+  "tags": ["ryby", "ziemniaki", "z jednego garnka", "lato"],
+  "intro": "Marmita to po hiszpańsku garnek z pokrywką, w którym baskijscy rybacy gotowali na kutrach. Stąd nazwa tej zupy, gęstej jak gulasz i ceglastej od suszonej papryki. Robi się ją latem, kiedy do Zatoki Biskajskiej wpływają ławice białego tuńczyka. Ryba trafia do garnka na samym końcu, już po zdjęciu z ognia, i dzięki temu zostaje różowa i soczysta.",
+  "chef_tip": "Ziemniaków nie krój do końca. Wbij nóż, przekręć i odłam kawałek: z poszarpanych brzegów wychodzi więcej skrobi, która zagęszcza wywar. Zamiast papryk ñora albo choricero możesz dać 1 łyżkę tureckiej pasty paprykowej.",
+  "make_ahead": "Bazę z ziemniakami możesz ugotować dzień wcześniej, nawet na tym zyska. Przed podaniem doprowadź ją do wrzenia i dopiero wtedy dodaj tuńczyka, bo odgrzewany robi się suchy.",
+  "pairing": "Txakoli, czyli lekko musujące białe wino z Kraju Basków, albo wytrawny cydr.",
+  "inspired_by": "portowa kuchnia baskijskiego wybrzeża"
+ },
+ "ingredients": [
+  {"en": "For the stew", "pl": "Zupa", "items": [
+   [4, "", "ñora peppers", "or choricero peppers, about 5 g each", "suszone papryki ñora (choricero)", "po ok. 5 g"],
+   [200, "ml", "boiling water", "for soaking the peppers", "wrzątek", "do namoczenia papryk"],
+   [4, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "onion", "large, about 180 g, finely chopped", "cebula", "duża, ok. 180 g, drobno posiekana"],
+   [2, "", "green peppers", "about 300 g in total, cut into strips", "zielone papryki", "ok. 300 g razem, pokrojone w paski"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [200, "g", "tomatoes", "ripe, grated, skins discarded", "pomidory", "dojrzałe, starte na tarce, bez skórki"],
+   [100, "ml", "dry white wine", "", "białe wino wytrawne", ""],
+   [800, "g", "floury potatoes", "peeled", "ziemniaki mączyste", "obrane"],
+   [1000, "ml", "fish stock", "hot", "bulion rybny", "gorący"],
+   [1, "", "bay leaf", "", "liść laurowy", ""]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [600, "g", "yellowfin tuna", "or albacore, the Basque choice; skinless, in 3 cm cubes", "świeży tuńczyk", "albo biały (albakora), jak u Basków; bez skóry, w kostce 3 cm"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [null, "", "country bread", "to serve", "chleb wiejski", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the dried peppers", "Remove the stalks and seeds from the ñoras, cover the peppers with the boiling water and leave for 30 minutes. Drain, open them out and scrape the soft red pulp from the skins with a knife. Throw the skins away."],
+   "pl": ["Namocz suszone papryki", "Usuń z papryk ñora ogonki i pestki, zalej je wrzątkiem i zostaw na 30 minut. Odcedź, rozłóż na desce i zeskrob nożem miękki czerwony miąższ. Skórki wyrzuć."]},
+  {"timer": null,
+   "en": ["Salt the tuna and snap the potatoes", "Toss the tuna with ½ teaspoon of the salt and put it back in the fridge. Cut into each potato and twist the knife so that the piece breaks off with a crack; aim for chunks of about 3 cm."],
+   "pl": ["Posól rybę, połam ziemniaki", "Tuńczyka wymieszaj z ½ łyżeczki soli i wstaw z powrotem do lodówki. Ziemniaki nacinaj i przekręcaj nóż, tak żeby kawałki odłamywały się z trzaskiem. Powinny mieć około 3 cm."]},
+  {"timer": 15,
+   "en": ["Cook the onion and peppers", "Heat the olive oil in a heavy pot over medium heat. Add the onion and green peppers and cook for about 15 minutes, stirring now and then, until soft and sweet. Stir in the garlic for the last minute."],
+   "pl": ["Zeszklij cebulę z papryką", "Rozgrzej oliwę w garnku z grubym dnem na średnim ogniu. Wrzuć cebulę i zieloną paprykę i duś około 15 minut, mieszając od czasu do czasu, aż będą miękkie i słodkie. Na ostatnią minutę dodaj czosnek."]},
+  {"timer": 7,
+   "en": ["Reduce the tomato", "Add the grated tomatoes and the pepper pulp and cook for 5 minutes, until thick. Pour in the wine and let it bubble for 2 minutes, until it no longer smells of alcohol."],
+   "pl": ["Odparuj pomidory", "Dodaj starte pomidory i miąższ z suszonych papryk. Smaż 5 minut, aż masa zgęstnieje. Wlej wino i gotuj jeszcze 2 minuty, aż alkohol odparuje."]},
+  {"timer": 25,
+   "en": ["Simmer the potatoes", "Stir in the potatoes, then add the hot stock, the bay leaf and the remaining 1 teaspoon of salt. Simmer half-covered for about 25 minutes, until the potatoes are tender. Shake the pot from time to time, and crush two or three pieces against the side if the broth looks thin."],
+   "pl": ["Ugotuj ziemniaki", "Wymieszaj ziemniaki z warzywami, wlej gorący bulion, dodaj liść laurowy i pozostałą 1 łyżeczkę soli. Gotuj pod uchyloną pokrywką około 25 minut, aż ziemniaki będą miękkie. Co jakiś czas potrząśnij garnkiem. Jeśli wywar jest rzadki, rozgnieć o ściankę dwa, trzy kawałki."]},
+  {"timer": 5,
+   "en": ["Add the tuna off the heat", "Bring the stew to a full simmer and take the pot off the heat. Push the tuna under the surface, cover and leave for 5 minutes. The cubes should be opaque outside, still slightly pink in the middle and just beginning to flake."],
+   "pl": ["Dodaj tuńczyka", "Doprowadź zupę do wyraźnego wrzenia i zdejmij garnek z ognia. Zanurz w niej kostki tuńczyka, przykryj i odczekaj 5 minut. Ryba ma się ściąć z wierzchu, w środku zostać lekko różowa i ledwo zaczynać się rozwarstwiać."]},
+  {"timer": null,
+   "en": ["Serve", "Take out the bay leaf, taste for salt and scatter with the parsley. Ladle into deep plates straight away, before the tuna cooks any further, with bread for the broth."],
+   "pl": ["Podaj", "Wyjmij liść laurowy, spróbuj, czy nie brakuje soli, i posyp natką. Rozlej do głębokich talerzy od razu, zanim ryba się przegotuje. Przyda się chleb do wycierania talerza."]}
+ ]
+}

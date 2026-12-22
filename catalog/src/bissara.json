@@ -1,0 +1,67 @@
+{
+ "slug": "bissara",
+ "category": "Soup",
+ "country": "Morocco",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 50, "rest": 0},
+ "serves": 4,
+ "kcal_est": 420,
+ "en": {
+  "title": "Bissara",
+  "subtitle": "Thick dried fava bean soup with garlic, cumin and plenty of olive oil",
+  "cuisine": "Moroccan",
+  "tags": ["vegan", "budget", "beans", "winter"],
+  "intro": "On cold mornings Moroccan street stalls ladle this out for breakfast: dried fava beans cooked until they collapse, blended with garlic and cumin, then flooded with olive oil. It is cheap, filling and almost entirely hands-off, because skinned split beans need no soaking.",
+  "chef_tip": "Look for skinned, split beans. If you can only find whole dried fava beans in their skins, soak them overnight and slip the skins off before cooking, as they are tough and slightly bitter.",
+  "make_ahead": "The soup keeps for 3 days in the fridge. It sets firm when cold, so loosen it with hot water as you reheat it and add the finishing oil and spices only in the bowl.",
+  "pairing": "Hot mint tea, the way it is served in Morocco, and warm flatbread for wiping the bowl.",
+  "inspired_by": "Moroccan street breakfasts"
+ },
+ "pl": {
+  "title": "Bissara",
+  "subtitle": "Gęsta zupa z suszonego bobu z czosnkiem, kminem rzymskim i oliwą",
+  "cuisine": "marokańska",
+  "tags": ["wegańskie", "tanie", "strączki", "zima"],
+  "intro": "W chłodne poranki Marokańczycy jedzą bissarę na śniadanie, często przy ulicznym stoisku. Suszony bób gotuje się do miękkości, miksuje z czosnkiem i kminem rzymskim, a potem hojnie polewa oliwą. Zupa jest tania i sycąca, a łuskanego bobu nie trzeba nawet moczyć.",
+  "chef_tip": "Szukaj bobu łuskanego, w połówkach: mają go sklepy arabskie i internetowe, czasem pod nazwą „fava”. Jeśli trafisz tylko na suszony bób w skórkach, namocz go przez noc i obierz, bo skórki są twarde i gorzkawe.",
+  "make_ahead": "Zupa postoi w lodówce 3 dni. Na zimno mocno tężeje, więc przy odgrzewaniu dolej gorącej wody. Polej ją oliwą i oprósz przyprawami dopiero w misce.",
+  "pairing": "Gorąca herbata z miętą, jak w Maroku, i ciepły płaski chlebek do wytarcia miski.",
+  "inspired_by": "uliczne śniadania w Maroku"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [250, "g", "dried split fava beans", "skinned", "suszony bób łuskany", "w połówkach"],
+   [1300, "ml", "water", "", "woda", ""],
+   [1, "", "onion", "coarsely chopped", "cebula", "grubo posiekana"],
+   [4, "", "garlic cloves", "peeled", "ząbki czosnku", "obrane"],
+   [2, "tsp", "ground cumin", "", "mielony kmin rzymski", ""],
+   [1.5, "tsp", "sweet paprika", "", "słodka papryka w proszku", ""],
+   [0.25, "tsp", "ground cayenne pepper", "or more, to taste", "mielona papryka cayenne", "albo więcej, do smaku"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "To finish", "pl": "Do podania", "items": [
+   [80, "ml", "good-quality extra virgin olive oil", "", "dobra oliwa z oliwek extra virgin", ""],
+   [1, "", "lemon", "cut into wedges", "cytryna", "pokrojona w cząstki"],
+   [40, "g", "green olives", "", "zielone oliwki", ""],
+   [null, "", "crusty bread", "to serve", "chrupiące pieczywo", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Rinse the beans", "Tip the beans into a sieve and rinse under cold running water until it runs clear. Pick out any stones and dark or shrivelled beans. There is no need to soak them."],
+   "pl": ["Opłucz bób", "Wsyp bób na sito i płucz pod zimną wodą, aż będzie spływała czysta. Wybierz kamyki oraz ciemne i pomarszczone ziarna. Moczyć nie trzeba."]},
+  {"timer": 45,
+   "en": ["Simmer the beans", "Put the beans, water, onion and garlic in a large pot and bring to the boil. Skim off the foam, lower the heat and simmer with the lid ajar for 40–45 minutes, stirring now and then, until the beans are falling apart. Top up with a little hot water if they start to stick."],
+   "pl": ["Ugotuj bób", "Do dużego garnka włóż bób, cebulę i czosnek, wlej wodę i zagotuj. Zbierz pianę, zmniejsz ogień i gotuj pod uchyloną przykrywką 40–45 minut, aż bób zacznie się rozpadać. Co jakiś czas zamieszaj, a gdyby przywierał, dolej trochę gorącej wody."]},
+  {"timer": null,
+   "en": ["Blend", "Take the pot off the heat and blend everything, onion and garlic included, until completely smooth. The soup should be as thick as double cream; add hot water if it is stiffer than that."],
+   "pl": ["Zmiksuj", "Zdejmij garnek z ognia i zmiksuj wszystko razem z cebulą i czosnkiem na gładki krem. Zupa ma być gęsta jak śmietana. Jeśli wyszła gęstsza, dolej gorącej wody."]},
+  {"timer": 5,
+   "en": ["Season", "Set aside ½ tsp each of the cumin and paprika for serving. Stir the rest into the soup with the cayenne and about 1 tsp salt, and cook over a low heat for 5 minutes, stirring, as thick bissara catches and spits. Taste and add more salt if it needs it."],
+   "pl": ["Dopraw", "Odłóż po ½ łyżeczki kminu i papryki do posypania. Resztę wsyp do zupy razem z cayenne i mniej więcej 1 łyżeczką soli. Podgrzewaj 5 minut na małym ogniu i mieszaj, bo gęsta bissara lubi przywierać i pryskać. Spróbuj i w razie potrzeby dosól."]},
+  {"timer": null,
+   "en": ["Serve with olive oil", "Ladle the soup into shallow bowls, make a hollow in the middle of each with the back of a spoon and pour in about 20 ml olive oil. Dust with the reserved cumin and paprika and serve with lemon, olives and bread."],
+   "pl": ["Polej oliwą i podaj", "Rozlej zupę do płytkich misek, w każdej zrób łyżką wgłębienie i wlej w nie około 20 ml oliwy. Oprósz odłożonym kminem i papryką. Podaj z cytryną, oliwkami i pieczywem."]}
+ ]
+}

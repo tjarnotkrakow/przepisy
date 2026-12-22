@@ -1,0 +1,79 @@
+{
+ "slug": "begova-corba",
+ "category": "Soup",
+ "country": "Bosnia and Herzegovina",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 95, "rest": 0},
+ "serves": 6,
+ "kcal_est": 340,
+ "en": {
+  "title": "Begova čorba",
+  "subtitle": "Thick chicken soup with okra and root vegetables, bound with egg yolk and sour cream",
+  "cuisine": "Bosnian",
+  "tags": ["chicken", "chowder", "festive", "for guests"],
+  "intro": "The bey's soup opens festive meals in Bosnia, from Bajram lunches to weddings. It is pale, thick and gently sour, with chicken pulled into fine shreds and small pieces of okra. Bosnian cooks use tiny dried okra pods sold threaded on a string, but fresh or frozen okra works well if it is cooked separately with lemon.",
+  "chef_tip": "Dried okra is sold in Balkan and Turkish shops. Use 25 g, rub it with a little flour to remove the fuzz, and boil it with the lemon juice for 25 minutes. Frozen okra can go straight into the pan.",
+  "make_ahead": "Cook the soup up to the point where the cream goes in and keep it in the fridge for 2 days. Add the yolks and cream only after reheating.",
+  "pairing": "Warm somun or other soft white bread, and a glass of water with lemon.",
+  "inspired_by": "festive tables in Sarajevo"
+ },
+ "pl": {
+  "title": "Begova čorba",
+  "subtitle": "Gęsta zupa z kurczaka z okrą i warzywami korzeniowymi, zaciągnięta żółtkami i śmietaną",
+  "cuisine": "bośniacka",
+  "tags": ["kurczak", "gęsta zupa", "na święta", "dla gości"],
+  "intro": "Od zupy beja zaczyna się w Bośni obiad bajramowy, podaje się ją też na weselach. Jest jasna, gęsta i lekko kwaśna, z drobno poszarpanym mięsem i kawałkami okry. Tradycyjnie bierze się maleńkie suszone strączki, sprzedawane nawleczone na nitkę. Świeża albo mrożona okra też się sprawdzi, tylko trzeba ją ugotować osobno, z cytryną.",
+  "chef_tip": "Suszoną okrę kupisz w sklepach bałkańskich i tureckich. Weź jej 25 g, przetrzyj odrobiną mąki, żeby pozbyć się meszku, i gotuj z sokiem z cytryny 25 minut. Mrożoną wrzuć do garnka bez rozmrażania.",
+  "make_ahead": "Ugotowaną zupę, jeszcze bez żółtek i śmietany, możesz trzymać w lodówce 2 dni. Zaciągnij ją dopiero po odgrzaniu.",
+  "pairing": "Ciepły somun albo inne miękkie białe pieczywo i woda z cytryną.",
+  "inspired_by": "świąteczny stół w Sarajewie"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [1000, "g", "chicken legs", "about 4 pieces", "ćwiartki z kurczaka", "ok. 4 sztuk"],
+   [2000, "ml", "cold water", "", "zimna woda", ""],
+   [2, "", "carrots", "about 100 g each, peeled", "marchewki", "po ok. 100 g, obrane"],
+   [150, "g", "celeriac", "peeled, in one piece", "seler korzeniowy", "obrany, w jednym kawałku"],
+   [1, "", "onion", "about 100 g, peeled", "cebula", "ok. 100 g, obrana"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [6, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""]
+  ]},
+  {"en": "For the okra", "pl": "Okra", "items": [
+   [200, "g", "okra", "small pods, fresh or frozen", "okra", "małe strączki, świeże lub mrożone"],
+   [500, "ml", "water", "", "woda", ""],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""]
+  ]},
+  {"en": "To thicken and serve", "pl": "Do zagęszczenia i podania", "items": [
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [2, "", "egg yolks", "", "żółtka", ""],
+   [150, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [1, "tbsp", "lemon juice", "plus a little extra for the table", "sok z cytryny", "i trochę do podania"],
+   [10, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Cook the broth", "Put the chicken in a pot with the cold water, salt and peppercorns. Bring slowly to the boil, skim, and simmer over a low heat for 30 minutes. Add the whole carrots, celeriac and onion and cook for another 30 minutes, until the meat comes away from the bone."],
+   "pl": ["Ugotuj wywar", "Włóż kurczaka do garnka, zalej zimną wodą, dodaj sól i ziarna pieprzu. Powoli zagotuj, zbierz szumowiny i gotuj 30 minut na małym ogniu. Dorzuć całe marchewki, seler i cebulę i gotuj kolejne 30 minut, aż mięso będzie odchodzić od kości."]},
+  {"timer": null,
+   "en": ["Shred the chicken", "Lift out the chicken and vegetables and strain the broth; you need about 1500 ml, so top up with water if necessary. Discard the skin, bones and onion. Pull the meat into thin shreds and cut the carrots and celeriac into 5 mm cubes."],
+   "pl": ["Rozdrobnij mięso", "Wyjmij kurczaka i warzywa, a wywar przecedź. Powinno go być około 1500 ml; jeśli jest mniej, dolej wody. Wyrzuć skórę, kości i cebulę. Mięso poszarp na cienkie włókna, marchewki i seler pokrój w kostkę 5 mm."]},
+  {"timer": 10,
+   "en": ["Cook the okra separately", "Trim the okra caps without cutting into the pods, or the juice will turn slimy. Boil the 500 ml water with 2 tablespoons of lemon juice, add the okra and cook for 8–10 minutes, until tender. Drain, rinse with cold water and cut into 1 cm pieces."],
+   "pl": ["Ugotuj osobno okrę", "Obetnij okrze ogonki, ale nie nacinaj strączków, bo puszczą śluz. Zagotuj 500 ml wody z 2 łyżkami soku z cytryny, wrzuć okrę i gotuj 8–10 minut do miękkości. Odcedź, przelej zimną wodą i pokrój na kawałki długości 1 cm."]},
+  {"timer": 10,
+   "en": ["Thicken the soup", "Melt the butter in a clean pot, add the flour and stir for 2 minutes over a medium heat without letting it brown. Pour in the warm broth a ladle at a time, whisking until smooth. Simmer for 10 minutes to cook out the raw flour."],
+   "pl": ["Zrób zasmażkę", "W czystym garnku roztop masło, wsyp mąkę i mieszaj 2 minuty na średnim ogniu, żeby się nie zrumieniła. Wlewaj ciepły wywar po chochli i mieszaj trzepaczką, aż znikną grudki. Gotuj 10 minut, żeby zupa nie smakowała mąką."]},
+  {"timer": 5,
+   "en": ["Return the meat and vegetables", "Add the chicken, carrots, celeriac and okra and simmer for 5 minutes. The soup should be as thick as pouring cream."],
+   "pl": ["Dodaj mięso i warzywa", "Włóż do garnka kurczaka, marchewki, seler i okrę, gotuj 5 minut na małym ogniu. Zupa ma być gęsta jak śmietanka."]},
+  {"timer": null,
+   "en": ["Bind with yolks and cream", "Whisk the yolks with the sour cream, then stir in 2 ladles of hot soup, a little at a time. Take the pot off the heat and pour the mixture in while stirring. Season with 1 tablespoon of lemon juice. Do not let the soup boil again, or the yolks will curdle."],
+   "pl": ["Zaciągnij żółtkami", "Wymieszaj żółtka ze śmietaną i zahartuj je, dolewając po trochu 2 chochle gorącej zupy. Zdejmij garnek z ognia i wlej mieszankę, cały czas mieszając. Dopraw 1 łyżką soku z cytryny. Nie zagotowuj już zupy, bo żółtka się zetną."]},
+  {"timer": null,
+   "en": ["Serve at once", "Ladle the soup into warm bowls and sprinkle with the parsley. Put a little extra lemon juice on the table for those who like it sharper."],
+   "pl": ["Podaj od razu", "Rozlej zupę do podgrzanych talerzy i posyp natką pietruszki. Postaw na stole trochę soku z cytryny dla tych, którzy lubią kwaśniejszą."]}
+ ]
+}

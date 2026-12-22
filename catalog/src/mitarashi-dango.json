@@ -1,0 +1,71 @@
+{
+ "slug": "mitarashi-dango",
+ "category": "Dessert",
+ "country": "Japan",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 25, "rest": 0},
+ "serves": 4,
+ "kcal_est": 270,
+ "en": {
+  "title": "Mitarashi Dango",
+  "subtitle": "Chewy rice dumplings on skewers, lightly charred, in a sweet soy glaze",
+  "cuisine": "Japanese",
+  "tags": ["skewers", "street food", "vegan", "snack"],
+  "intro": "Soy sauce in a dessert makes sense after the first bite: with sugar and mirin it tastes like salted caramel. The dumplings are made from two rice flours, one for chew and one for body, boiled and then scorched in a dry pan so that they pick up a toasty edge. They come from Kyoto and are sold at temple fairs, in sweet shops and in every convenience store.",
+  "chef_tip": "Glutinous rice flour (in Asian shops, usually in a green Thai packet) cannot be replaced with ordinary rice flour: it is what makes the dango stretchy. The dough is right when it feels like an earlobe, as Japanese cooks say.",
+  "make_ahead": "Eat them the same day, because rice dough hardens in the fridge. The boiled balls can be frozen for a month: drop them frozen into boiling water for 2 minutes, then char and glaze.",
+  "pairing": "Hot green tea, preferably a slightly bitter sencha.",
+  "inspired_by": "Kyoto's traditional sweet shops"
+ },
+ "pl": {
+  "title": "Mitarashi dango",
+  "subtitle": "Sprężyste kluseczki ryżowe na patyku, lekko przypieczone, w słodkim sosie sojowym",
+  "cuisine": "japońska",
+  "tags": ["szaszłyki", "street food", "wegańskie", "przekąska"],
+  "intro": "Sos sojowy w deserze? Z cukrem i mirinem smakuje jak słony karmel. Kluseczki robi się z dwóch mąk ryżowych: kleista daje ciągliwość, zwykła sprawia, że kulki trzymają kształt. Po ugotowaniu trafiają na suchą patelnię, żeby się przypiekły. Mitarashi dango pochodzą z Kioto, a dziś w Japonii kupuje się je na jarmarkach przy świątyniach i w każdym sklepie na rogu.",
+  "chef_tip": "Mąki z ryżu kleistego (w sklepach azjatyckich zwykle zielona paczka z Tajlandii) nie zastąpisz zwykłą ryżową, bo kulki nie będą się ciągnąć. Japończycy mówią, że dobre ciasto jest w dotyku jak płatek ucha.",
+  "make_ahead": "Zjedz je tego samego dnia, w lodówce twardnieją. Ugotowane kulki można mrozić przez miesiąc: wrzuć je prosto z zamrażarki na 2 minuty do wrzątku, a potem przypiecz i polej sosem.",
+  "pairing": "Gorąca zielona herbata, najlepiej lekko gorzka sencha.",
+  "inspired_by": "tradycyjne cukiernie Kioto"
+ },
+ "ingredients": [
+  {"en": "For the dumplings", "pl": "Kluseczki", "items": [
+   [100, "g", "glutinous rice flour", "", "mąka z ryżu kleistego", ""],
+   [100, "g", "rice flour", "", "mąka ryżowa", ""],
+   [180, "ml", "warm water", "about 50°C", "ciepła woda", "około 50°C"],
+   [8, "", "bamboo skewers", "short", "patyczki do szaszłyków", "krótkie"],
+   [2000, "ml", "water", "for boiling", "woda", "do gotowania"]
+  ]},
+  {"en": "For the glaze", "pl": "Sos", "items": [
+   [100, "ml", "water", "", "woda", ""],
+   [60, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [2, "tbsp", "soy sauce", "", "sos sojowy", ""],
+   [2, "tbsp", "mirin", "", "mirin", ""],
+   [1, "tbsp", "potato starch", "", "skrobia ziemniaczana", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Knead the dough", "Mix the glutinous rice flour and the ordinary rice flour in a bowl. Pour in the warm water a little at a time, stirring with chopsticks, then knead by hand for 3–4 minutes, until smooth. Different flours drink different amounts, so hold back the last 2 tablespoons of water until you see whether the dough needs them. It should be soft but not sticky."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj w misce mąkę z ryżu kleistego ze zwykłą ryżową. Wlewaj po trochu ciepłą wodę, mieszając pałeczkami, a potem wyrabiaj ręką 3–4 minuty, aż ciasto będzie gładkie. Mąki różnie chłoną wodę, dlatego ostatnie 2 łyżki dolej tylko wtedy, gdy ciasto się kruszy. Ma być miękkie, ale nie może się kleić."]},
+  {"timer": null,
+   "en": ["Roll the balls", "Divide the dough into 24 pieces of about 15 g and roll them into smooth balls between your palms. Keep them under a damp cloth, because they crack as they dry. Soak the bamboo skewers in water."],
+   "pl": ["Ulep kulki", "Podziel ciasto na 24 kawałki, każdy po około 15 g, i utocz w dłoniach gładkie kulki. Trzymaj je pod wilgotną ściereczką, bo wysychając, pękają. Patyczki do szaszłyków włóż do wody."]},
+  {"timer": 6,
+   "en": ["Boil", "Bring the 2000 ml water to the boil in a large pan. Drop in the balls in two batches and nudge them so that they do not stick to the bottom. When they float, after 3–4 minutes, cook for 2 minutes more."],
+   "pl": ["Ugotuj kluseczki", "Zagotuj 2000 ml wody w dużym garnku. Wrzuć kulki w dwóch partiach i porusz nimi, żeby nie przywarły do dna. Wypłyną po 3–4 minutach; od tej chwili gotuj je jeszcze 2 minuty."]},
+  {"timer": null,
+   "en": ["Cool and skewer", "Lift the dumplings into cold water and leave for a minute, until they firm up. Drain, pat dry and thread 3 onto each of the wet skewers."],
+   "pl": ["Ostudź i nadziej", "Przełóż kluseczki na minutę do zimnej wody, żeby stężały. Odcedź, osusz i nadziej po 3 na każdy mokry patyczek."]},
+  {"timer": 6,
+   "en": ["Char", "Heat a dry non-stick pan over medium-high heat. Lay the skewers in it and leave for about 3 minutes on each side, until brown patches appear. A kitchen blowtorch or a hot grill does the job too."],
+   "pl": ["Przypiecz szaszłyki", "Rozgrzej na dość dużym ogniu suchą patelnię z nieprzywierającą powłoką. Ułóż na niej szaszłyki i przypiekaj około 3 minut z każdej strony, aż pojawią się brązowe plamy. Można też użyć palnika kuchennego albo grilla w piekarniku."]},
+  {"timer": 3,
+   "en": ["Cook the glaze", "Whisk the water, sugar, soy sauce, mirin and potato starch in a small cold pan until no starch is left on the bottom. Heat, stirring all the time; after 2–3 minutes the sauce turns from cloudy to clear and thick. Let it bubble for a few seconds and take it off the heat."],
+   "pl": ["Ugotuj sos", "W małym rondlu, jeszcze na zimno, rozmieszaj wodę, cukier, sos sojowy, mirin i skrobię, tak żeby nic nie zostało na dnie. Podgrzewaj, ciągle mieszając. Po 2–3 minutach mętny sos zrobi się przejrzysty i gęsty. Niech pobulgocze kilka sekund i zdejmij go z ognia."]},
+  {"timer": null,
+   "en": ["Glaze and serve", "Put the skewers on plates, 2 per person, and spoon over the warm glaze so that it runs down the sides. Eat while the dumplings are still soft and warm."],
+   "pl": ["Polej i podaj", "Ułóż na talerzach po 2 szaszłyki na osobę i polej je ciepłym sosem, tak żeby spływał po bokach. Jedz, póki kluseczki są ciepłe i miękkie."]}
+ ]
+}

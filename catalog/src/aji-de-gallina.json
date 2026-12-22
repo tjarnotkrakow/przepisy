@@ -1,0 +1,82 @@
+{
+ "slug": "aji-de-gallina",
+ "category": "Main",
+ "country": "Peru",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 50, "rest": 0},
+ "serves": 4,
+ "kcal_est": 790,
+ "en": {
+  "title": "Ají de Gallina",
+  "subtitle": "Shredded chicken in a creamy yellow chilli sauce with walnuts, potatoes and rice",
+  "cuisine": "Peruvian",
+  "tags": ["chicken", "comfort food", "family dinner", "potatoes"],
+  "intro": "The bright yellow sauce comes from ají amarillo, a fruity Peruvian chilli that is hot but not fierce. Soaked bread and ground nuts thicken it, evaporated milk makes it mild and creamy. Peruvians serve it at home and in simple lunch restaurants, always with both potatoes and rice.",
+  "chef_tip": "Ají amarillo paste is sold in jars online. If you cannot get it, blend 1 roasted yellow pepper with 1–2 yellow or orange chillies: the colour will be right, though the fruity flavour will be weaker.",
+  "make_ahead": "The finished dish keeps for 2 days in the fridge. Reheat it gently with a few spoonfuls of stock or milk. Cook the rice and potatoes fresh.",
+  "pairing": "Cold lager or a pisco sour; without alcohol, a tart passion fruit drink.",
+  "inspired_by": "Peruvian home cooking"
+ },
+ "pl": {
+  "title": "Ají de gallina",
+  "subtitle": "Szarpany kurczak w kremowym sosie z żółtego chili i orzechów, z ziemniakami i ryżem",
+  "cuisine": "peruwiańska",
+  "tags": ["kurczak", "comfort food", "rodzinny obiad", "ziemniaki"],
+  "intro": "Żółty kolor i owocowy smak daje sosowi ají amarillo, peruwiańskie chili, ostre, ale nie piekące do łez. Sos zagęszcza się namoczonym chlebem i mielonymi orzechami, a łagodzi niesłodzonym mlekiem skondensowanym. W Peru danie to gotuje się w domach i w małych barach, zawsze i z ziemniakami, i z ryżem.",
+  "chef_tip": "Pastę ají amarillo w słoiku kupisz przez internet. Gdy jej nie masz, zmiksuj 1 pieczoną żółtą paprykę z 1–2 żółtymi lub pomarańczowymi papryczkami chili. Kolor będzie się zgadzał, tylko owocowy smak wyjdzie słabszy.",
+  "make_ahead": "Gotowe danie postoi w lodówce 2 dni. Podgrzewaj je powoli z kilkoma łyżkami bulionu lub mleka. Ryż i ziemniaki ugotuj na świeżo.",
+  "pairing": "Zimny lager albo pisco sour, a bez alkoholu – kwaskowaty napój z marakui.",
+  "inspired_by": "peruwiańska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [2, "", "chicken breasts", "about 500 g in total", "piersi z kurczaka", "razem około 500 g"],
+   [1, "", "onion", "halved", "cebula", "przekrojona na pół"],
+   [1, "", "carrot", "in chunks", "marchewka", "w kawałkach"],
+   [1, "", "celery stick", "in chunks", "łodyga selera naciowego", "w kawałkach"],
+   [1000, "ml", "cold water", "", "zimna woda", ""],
+   [1, "tsp", "fine sea salt", "plus extra for the potatoes and to taste", "drobna sól morska", "i trochę do ziemniaków i do smaku"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [3, "", "slices of white sandwich bread", "crusts removed", "kromki białego chleba tostowego", "bez skórki"],
+   [2, "tbsp", "vegetable oil", "", "olej roślinny", ""],
+   [1, "", "white onion", "finely diced", "biała cebula", "drobno posiekana"],
+   [4, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [4, "tbsp", "ají amarillo paste", "", "pasta ají amarillo", ""],
+   [250, "ml", "evaporated milk", "", "mleko skondensowane niesłodzone", ""],
+   [40, "g", "walnuts", "", "orzechy włoskie", ""],
+   [40, "g", "Parmesan", "finely grated", "parmezan", "drobno starty"],
+   [0.5, "tsp", "ground black pepper", "", "mielony czarny pieprz", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [400, "g", "waxy potatoes", "peeled", "ziemniaki sałatkowe", "obrane"],
+   [180, "g", "white rice", "", "biały ryż", ""],
+   [2, "", "eggs", "", "jajka", ""],
+   [8, "", "black olives", "", "czarne oliwki", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Poach the chicken", "Put the chicken, halved onion, carrot and celery in a pot, add the cold water and 1 tsp salt and bring to the boil. Simmer very gently for 15–20 minutes, until the thickest part reaches 74°C. Lift out the chicken, strain the stock and keep 300 ml of it."],
+   "pl": ["Ugotuj kurczaka", "Do garnka włóż piersi, przekrojoną cebulę, marchewkę i seler, wlej zimną wodę, dodaj 1 łyżeczkę soli i zagotuj. Gotuj 15–20 minut na małym ogniu, tak żeby tylko pyrkało, aż w najgrubszym miejscu mięso osiągnie 74°C. Wyjmij kurczaka, wywar przecedź i odlej z niego 300 ml."]},
+  {"timer": 20,
+   "en": ["Cook the potatoes, rice and eggs", "Boil the potatoes in salted water for about 20 minutes, until tender. In a second pan, cook the rice according to the packet. Boil the eggs for 9 minutes, cool them in cold water and peel."],
+   "pl": ["Ugotuj ziemniaki, ryż i jajka", "Ziemniaki gotuj w osolonej wodzie około 20 minut, do miękkości. W drugim garnku ugotuj ryż według przepisu na opakowaniu. Jajka gotuj 9 minut, ostudź w zimnej wodzie i obierz."]},
+  {"timer": null,
+   "en": ["Shred the chicken and soak the bread", "Pull the chicken into thin strips by hand. Tear the bread into a bowl, pour over 150 ml of the warm stock and leave for 5 minutes, until completely soft."],
+   "pl": ["Poszarp mięso i namocz chleb", "Porozrywaj kurczaka palcami na cienkie włókna. Chleb porwij do miski, zalej 150 ml ciepłego wywaru i zostaw na 5 minut, aż całkiem zmięknie."]},
+  {"timer": 10,
+   "en": ["Fry the onion and chilli paste", "Heat the vegetable oil in a wide, heavy pan over a medium heat and cook the diced white onion for 7 minutes, until soft but not brown. Add the garlic and cook for 1 minute, then add the ají amarillo paste and fry for 2 minutes, stirring."],
+   "pl": ["Podsmaż cebulę z pastą chili", "W szerokim garnku z grubym dnem rozgrzej olej i na średnim ogniu smaż posiekaną białą cebulę 7 minut, aż zmięknie, ale się nie zrumieni. Dodaj czosnek, a po 1 minucie pastę ají amarillo i smaż jeszcze 2 minuty, cały czas mieszając."]},
+  {"timer": null,
+   "en": ["Blend the sauce", "Put the onion mixture in a blender with the soaked bread, evaporated milk and walnuts. Blend for about 2 minutes, until completely smooth."],
+   "pl": ["Zmiksuj sos", "Przełóż zawartość garnka do blendera, dodaj namoczony chleb, mleko skondensowane i orzechy. Miksuj około 2 minut na zupełnie gładki sos."]},
+  {"timer": 10,
+   "en": ["Simmer the sauce", "Pour the sauce back into the pan and cook over a low heat for 5 minutes, stirring, as it catches easily. Add the chicken, Parmesan and pepper and cook for 5 minutes more. Thin with the remaining stock: the sauce should be thick but still flow off the spoon. Taste for salt."],
+   "pl": ["Połącz sos z kurczakiem", "Wlej sos z powrotem do garnka i gotuj 5 minut na małym ogniu. Mieszaj, bo łatwo przywiera. Dodaj kurczaka, parmezan i pieprz i podgrzewaj jeszcze 5 minut. Rozrzedź resztą wywaru: sos ma być gęsty, ale spływać z łyżki. Spróbuj i w razie potrzeby dosól."]},
+  {"timer": null,
+   "en": ["Serve", "Slice the potatoes and halve the eggs. Lay the potatoes on four plates, spoon over the chicken and sauce, and add half an egg, 2 olives and a mound of rice to each."],
+   "pl": ["Podaj", "Pokrój ziemniaki w plastry, a jajka na połówki. Rozłóż ziemniaki na czterech talerzach i polej kurczakiem w sosie. Do każdej porcji dodaj pół jajka, 2 oliwki i porcję ryżu."]}
+ ]
+}

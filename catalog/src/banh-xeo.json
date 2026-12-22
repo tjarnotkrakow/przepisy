@@ -1,0 +1,86 @@
+{
+ "slug": "banh-xeo",
+ "category": "Main",
+ "country": "Vietnam",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 50, "rest": 20},
+ "serves": 4,
+ "kcal_est": 770,
+ "en": {
+  "title": "Bánh Xèo",
+  "subtitle": "Crisp turmeric rice pancakes with pork, prawns and bean sprouts, eaten with herbs",
+  "cuisine": "Vietnamese",
+  "tags": ["pancakes", "pork", "seafood", "sharing"],
+  "intro": "\"Xèo\" is the hiss the batter makes when it hits the hot pan. The pancakes are thin and brittle, yellow with turmeric, folded over pork, prawns and bean sprouts. At the table everyone breaks off a piece, wraps it in lettuce or rice paper with a handful of herbs and dips it in nước chấm.",
+  "chef_tip": "The batter should be no thicker than single cream and the pan really hot: if it does not hiss, wait. The first pancake is often a failure; after it you will know how much batter and heat you need.",
+  "make_ahead": "The batter can be made a day ahead and kept in the fridge; stir it well, because the flour sinks. The sauce keeps for 3 days in the fridge.",
+  "pairing": "Cold light lager or iced green tea.",
+  "inspired_by": "Home cooking of southern Vietnam"
+ },
+ "pl": {
+  "title": "Bánh xèo",
+  "subtitle": "Chrupiące naleśniki ryżowe z kurkumą, wieprzowiną, krewetkami i kiełkami",
+  "cuisine": "wietnamska",
+  "tags": ["naleśniki", "wieprzowina", "owoce morza", "do dzielenia się"],
+  "intro": "„Xèo” to syk, z jakim ciasto ląduje na gorącej patelni. Naleśniki są cienkie, kruche i żółte od kurkumy, w środku mają wieprzowinę, krewetki i kiełki. Przy stole każdy odłamuje kawałek, zawija go z garścią ziół w sałatę albo papier ryżowy i macza w sosie nước chấm.",
+  "chef_tip": "Ciasto ma być rzadkie jak śmietanka, a patelnia naprawdę gorąca: jeśli nie syczy, poczekaj. Pierwszy naleśnik często się nie udaje, ale po nim już wiadomo, ile wlewać ciasta i jaki ustawić ogień.",
+  "make_ahead": "Ciasto możesz zrobić dzień wcześniej i trzymać w lodówce. Przed smażeniem dobrze je wymieszaj, bo mąka opada na dno. Sos wytrzyma w lodówce 3 dni.",
+  "pairing": "Zimny jasny lager albo mrożona zielona herbata.",
+  "inspired_by": "kuchnia domowa południowego Wietnamu"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [160, "g", "rice flour", "not glutinous", "mąka ryżowa", "zwykła, nie z ryżu kleistego"],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "tsp", "turmeric powder", "", "kurkuma", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [400, "ml", "cold water", "", "zimna woda", ""],
+   [100, "ml", "coconut milk", "", "mleczko kokosowe", ""]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [200, "g", "pork belly", "skinless, very thinly sliced, or pork shoulder", "surowy boczek", "bez skóry, w bardzo cienkich plasterkach, może być też łopatka"],
+   [1, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [0.5, "tsp", "ground black pepper", "", "mielony czarny pieprz", ""],
+   [2, "", "shallots", "thinly sliced", "szalotki", "cienko pokrojone"],
+   [150, "g", "raw prawns", "peeled, deveined, halved lengthways", "surowe krewetki", "obrane i oczyszczone, przekrojone wzdłuż na pół"],
+   [200, "g", "bean sprouts", "", "kiełki fasoli mung", ""],
+   [5, "tbsp", "cooking oil", "", "olej do smażenia", ""]
+  ]},
+  {"en": "For the nước chấm", "pl": "Sos nước chấm", "items": [
+   [120, "ml", "warm water", "", "ciepła woda", ""],
+   [2, "tbsp", "sugar", "", "cukier", ""],
+   [2, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [2, "tbsp", "lime juice", "", "sok z limonki", ""],
+   [1, "", "garlic clove", "finely chopped", "ząbek czosnku", "drobno posiekany"],
+   [1, "", "bird's eye chilli", "finely sliced", "papryczka chili bird's eye", "drobno pokrojona"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [150, "g", "lettuce", "soft leaves, separated", "sałata masłowa", "podzielona na liście"],
+   [30, "g", "fresh mint leaves", "", "listki mięty", ""],
+   [30, "g", "fresh coriander", "", "świeża kolendra", ""],
+   [30, "g", "Thai basil", "or ordinary basil", "bazylia tajska", "albo zwykła"],
+   [80, "g", "rice paper", "about 8 sheets", "papier ryżowy", "ok. 8 arkuszy"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Mix the batter", "Whisk the rice flour, plain flour, turmeric and salt in a bowl. Gradually whisk in the cold water and then the coconut milk until smooth. Leave the batter to rest for at least 20 minutes."],
+   "pl": ["Wymieszaj ciasto", "W misce wymieszaj mąkę ryżową, mąkę pszenną, kurkumę i sól. Mieszając trzepaczką, wlewaj po trochu zimną wodę, a potem mleczko kokosowe, aż ciasto będzie gładkie. Odstaw na co najmniej 20 minut."]},
+  {"timer": null,
+   "en": ["Make the sauce and prepare the greens", "Dissolve the sugar in the warm water, then add 2 tablespoons of fish sauce, the lime juice, garlic and chilli. Wash and dry the lettuce, mint, coriander and basil and arrange them on a large plate."],
+   "pl": ["Zrób sos i przygotuj zieleninę", "Rozpuść cukier w ciepłej wodzie, dodaj 2 łyżki sosu rybnego, sok z limonki, czosnek i chili. Umyj i osusz sałatę, miętę, kolendrę i bazylię. Ułóż wszystko na dużym talerzu."]},
+  {"timer": 8,
+   "en": ["Fry the filling", "Toss the pork with 1 tablespoon of fish sauce and the pepper. Heat 1 tablespoon of cooking oil in a frying pan over a medium-high heat and fry the pork for 5–6 minutes, until golden at the edges. Add the shallots and prawns and fry for 1–2 minutes, until the prawns turn pink. Tip on to a plate."],
+   "pl": ["Usmaż nadzienie", "Wymieszaj wieprzowinę z 1 łyżką sosu rybnego i pieprzem. Rozgrzej na patelni 1 łyżkę oleju na średnio dużym ogniu i smaż mięso 5–6 minut, aż zrumieni się na brzegach. Dodaj szalotki i krewetki, smaż 1–2 minuty, aż krewetki się zaróżowią. Przełóż na talerz."]},
+  {"timer": 5,
+   "en": ["Fry the first pancake", "Heat 1½ teaspoons of oil in a 24 cm non-stick pan over a medium-high heat. Stir the batter, pour in a ladleful, about 80 ml, and quickly tilt the pan to coat it thinly. Scatter a handful of bean sprouts over one half, cover and cook for 1 minute. Uncover and fry for another 3–4 minutes, until the edges lift and the bottom is crisp."],
+   "pl": ["Usmaż pierwszy naleśnik", "Rozgrzej 1½ łyżeczki oleju na średnio dużym ogniu, na nieprzywierającej patelni o średnicy 24 cm. Zamieszaj ciasto, wlej chochelkę, ok. 80 ml, i szybko przechyl patelnię, żeby rozlało się cienko. Na jedną połowę rzuć garść kiełków, przykryj i smaż 1 minutę. Zdejmij pokrywkę i smaż jeszcze 3–4 minuty, aż brzegi odejdą od patelni, a spód będzie chrupiący."]},
+  {"timer": null,
+   "en": ["Fill, fold and repeat", "Spread an eighth of the pork and prawns over the sprouts, fold the pancake in half and slide it on to a plate. Fry 7 more in the same way. They are best straight from the pan, so eat in turns or use two pans."],
+   "pl": ["Nałóż nadzienie i złóż", "Na kiełki połóż jedną ósmą mięsa z krewetkami, złóż naleśnik na pół i zsuń na talerz. Tak samo usmaż pozostałe 7. Najlepsze są prosto z patelni, więc jedzcie na zmianę albo smaż na dwóch patelniach naraz."]},
+  {"timer": null,
+   "en": ["Wrap and dip", "Moisten the rice paper with water, just enough to soften it. Break off a piece of pancake, wrap it with herbs in a lettuce leaf or in the rice paper, and dip it in the sauce."],
+   "pl": ["Zawijaj i maczaj", "Zwilż papier ryżowy wodą, tylko tyle, żeby zmiękł. Odłam kawałek naleśnika, zawiń go z ziołami w liść sałaty albo w papier ryżowy i zanurz w sosie."]}
+ ]
+}

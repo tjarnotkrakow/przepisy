@@ -1,0 +1,85 @@
+{
+ "slug": "pupusas",
+ "category": "Main",
+ "country": "El Salvador",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 45, "rest": 120},
+ "serves": 4,
+ "kcal_est": 800,
+ "en": {
+  "title": "Pupusas de frijol con queso",
+  "subtitle": "Thick corn cakes stuffed with red beans and cheese, with cabbage slaw and tomato salsa",
+  "cuisine": "Salvadoran",
+  "tags": ["flatbread", "cheese", "beans", "street food"],
+  "intro": "In El Salvador an evening out often ends at a pupusería, where women pat corn dough into thick discs around beans and cheese and bake them on a hot griddle. The cheese leaks out a little and browns at the edges, and those crisp bits are the best part. Curtido, a sharp cabbage slaw, and thin tomato salsa always go on top, and you eat with your fingers.",
+  "chef_tip": "The filling must be as thick as peanut butter and completely cold, or it will burst through the dough. Oil and water on your hands stop the masa from sticking. Buy masa harina, not ordinary cornmeal, as cornmeal will not hold together.",
+  "make_ahead": "Curtido is better the next day and keeps for a week in the fridge. Raw shaped pupusas can wait 12 hours in the fridge, with baking paper between them.",
+  "pairing": "Hot chocolate, the usual pupusería order, or a cold lager.",
+  "inspired_by": "Salvadoran pupuserías"
+ },
+ "pl": {
+  "title": "Pupusas de frijol con queso",
+  "subtitle": "Grube placki kukurydziane z czerwoną fasolą i serem, z surówką curtido i salsą pomidorową",
+  "cuisine": "salwadorska",
+  "tags": ["placki", "ser", "strączki", "street food"],
+  "intro": "Wieczorne wyjście na miasto często kończy się w Salwadorze w pupuserii. Kucharki klepią tam w dłoniach placki z kukurydzianego ciasta, zamykają w nich fasolę z serem i pieką na gorącej płycie. Trochę sera zawsze wypływa i przypieka się na brzegach, a te chrupiące kawałki są najlepsze. Na wierzch idzie kwaśna surówka curtido i rzadka salsa, a całość je się palcami.",
+  "chef_tip": "Nadzienie ma być gęste jak masło orzechowe i zupełnie zimne, inaczej przebije ciasto. Dłonie smaruj wodą z olejem, wtedy ciasto się nie klei. Kup masa harinę, bo ze zwykłej mąki kukurydzianej placki się rozpadną.",
+  "make_ahead": "Curtido najlepsze jest na drugi dzień, a w lodówce wytrzyma tydzień. Ulepione, surowe pupusas mogą leżeć w lodówce 12 godzin, przełożone papierem do pieczenia.",
+  "pairing": "Gorąca czekolada, jak w każdej pupuserii, albo zimny lager.",
+  "inspired_by": "salwadorskie pupuserie"
+ },
+ "ingredients": [
+  {"en": "For the curtido", "pl": "Surówka curtido", "items": [
+   [400, "g", "white cabbage", "finely shredded", "biała kapusta", "drobno poszatkowana"],
+   [1, "", "carrot", "about 100 g, coarsely grated", "marchewka", "ok. 100 g, starta na grubych oczkach"],
+   [1, "", "white onion", "small, about 80 g, thinly sliced", "biała cebula", "mała, ok. 80 g, w cienkich piórkach"],
+   [1000, "ml", "boiling water", "", "wrzątek", ""],
+   [120, "ml", "apple cider vinegar", "", "ocet jabłkowy", ""],
+   [1, "tsp", "dried oregano", "", "suszone oregano", ""],
+   [0.5, "tsp", "chilli flakes", "", "płatki chili", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the salsa", "pl": "Salsa", "items": [
+   [400, "g", "tinned chopped tomatoes", "", "pomidory krojone z puszki", ""],
+   [2, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [240, "g", "tinned kidney beans", "1 tin, drained weight", "czerwona fasola z puszki", "1 puszka, waga po odsączeniu"],
+   [1, "", "onion", "small, about 80 g, finely chopped", "cebula", "mała, ok. 80 g, drobno posiekana"],
+   [1, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [250, "g", "low-moisture mozzarella", "grated", "mozzarella w bloku", "starta"],
+   [3, "tbsp", "water", "", "woda", ""]
+  ]},
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [400, "g", "masa harina", "", "masa harina", ""],
+   [600, "ml", "warm water", "", "ciepła woda", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tbsp", "neutral oil", "for your hands and the pan", "olej o neutralnym smaku", "do rąk i na patelnię"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Make the curtido", "Pour the boiling water over the cabbage, carrot and white onion, count to 60 and drain well. Mix with the vinegar, oregano, chilli flakes and 1 teaspoon of salt, press down in a jar and chill for at least 2 hours."],
+   "pl": ["Zrób curtido", "Kapustę, marchewkę i białą cebulę zalej wrzątkiem, policz do 60 i dobrze odcedź. Wymieszaj z octem, oregano, płatkami chili i 1 łyżeczką soli. Upchnij w słoiku i wstaw do lodówki na co najmniej 2 godziny."]},
+  {"timer": 10,
+   "en": ["Cook the salsa", "Blend the tomatoes with the garlic and 0.5 teaspoon of salt until smooth. Simmer for 10 minutes in an open pan, stirring now and then. The salsa should stay thin enough to pour."],
+   "pl": ["Ugotuj salsę", "Pomidory zmiksuj na gładko z czosnkiem i 0,5 łyżeczki soli. Gotuj 10 minut w odkrytym rondlu, od czasu do czasu mieszając. Salsa ma być rzadka, taka do polewania."]},
+  {"timer": 8,
+   "en": ["Prepare the filling", "Blend the beans to a paste with 3 tablespoons of water. Soften the chopped onion in 1 tablespoon of oil for about 4 minutes, add the beans and stir for another 4 minutes, until they are thick and come away from the pan. Cool completely, then knead in the mozzarella. Roll into 8 balls."],
+   "pl": ["Przygotuj nadzienie", "Fasolę zmiksuj na pastę z 3 łyżkami wody. Posiekaną cebulę smaż około 4 minut na 1 łyżce oleju, dodaj fasolę i mieszaj kolejne 4 minuty, aż zgęstnieje i zacznie odchodzić od patelni. Całkiem ostudź, zagnieć z mozzarellą i uformuj 8 kulek."]},
+  {"timer": 10,
+   "en": ["Mix the dough", "Mix the masa harina with 1 teaspoon of salt, pour in the warm water and knead for 2 minutes. Cover and leave for 10 minutes. The dough should feel like soft modelling clay: if the edge cracks when you press it, add a little water. Divide into 8 pieces of about 125 g."],
+   "pl": ["Zagnieć ciasto", "Masa harinę wymieszaj z 1 łyżeczką soli, wlej ciepłą wodę i wyrabiaj 2 minuty. Przykryj i odstaw na 10 minut. Ciasto powinno być miękkie jak plastelina. Jeśli przy naciskaniu pęka na brzegach, dodaj trochę wody. Podziel je na 8 części, po około 125 g."]},
+  {"timer": null,
+   "en": ["Fill and flatten", "Mix 1 tablespoon of oil with a splash of water in a small bowl and wet your hands with it. Press a piece of dough into a cup in your palm, put in a ball of filling and pinch the dough shut over it. Pat it out gently from hand to hand into a disc 1.5 cm thick and about 12 cm across."],
+   "pl": ["Nadziej i spłaszcz", "W miseczce wymieszaj 1 łyżkę oleju z odrobiną wody i zwilżaj tym dłonie. Porcję ciasta spłaszcz w dłoni, zrób w niej wgłębienie, włóż kulkę nadzienia i zlep nad nią brzegi. Delikatnie klep, przekładając z ręki do ręki, aż powstanie placek o grubości 1,5 cm i średnicy około 12 cm."]},
+  {"timer": 10,
+   "en": ["Brown on the griddle", "Heat a heavy pan over medium-high heat and wipe it with some of the remaining oil. Bake the pupusas 3 or 4 at a time for 4–5 minutes on each side, until they have dark brown spots and the cheese starts to leak out. Keep them warm in a cloth."],
+   "pl": ["Upiecz na patelni", "Ciężką patelnię rozgrzej na średnio dużym ogniu i przetrzyj odrobiną pozostałego oleju. Piecz po 3–4 pupusas naraz, 4–5 minut z każdej strony, aż pokryją się ciemnymi plamkami, a ser zacznie wypływać. Gotowe trzymaj w ściereczce, żeby nie wystygły."]},
+  {"timer": null,
+   "en": ["Serve", "Put two pupusas on each plate, pile on the drained curtido and spoon the salsa over. Tear off pieces with your fingers and scoop up the slaw with them."],
+   "pl": ["Podaj", "Połóż na każdym talerzu po dwie pupusas, nałóż na nie sporo odciśniętego curtido i polej salsą. Odrywaj kawałki palcami i nabieraj nimi surówkę."]}
+ ]
+}

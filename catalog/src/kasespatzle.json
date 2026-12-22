@@ -1,0 +1,71 @@
+{
+ "slug": "kasespatzle",
+ "category": "Main",
+ "country": "Germany",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 40, "rest": 30},
+ "serves": 4,
+ "kcal_est": 780,
+ "en": {
+  "title": "Käsespätzle",
+  "subtitle": "Swabian egg dumplings layered with mountain cheese and fried onions",
+  "cuisine": "German",
+  "tags": ["comfort food", "cheese", "noodles", "family dinner"],
+  "intro": "Spätzle are small, uneven dumplings made from a thick egg batter that you scrape or press straight into boiling water. Layered hot with grated cheese and topped with onions fried until brown, they turn into a dish you find in inns all over Swabia and in the mountain huts of the Allgäu. It is heavy food in the best sense, so all it needs beside it is a sharp green salad.",
+  "chef_tip": "No spätzle maker? Push the batter through a colander with large holes using a dough scraper. Use cheeses with character: a mild sandwich cheese melts nicely but tastes of very little.",
+  "make_ahead": "The spätzle can be cooked a day ahead, rinsed with cold water and tossed with a little oil. Fry them in butter before layering with the cheese. The onions keep for 2 days in a closed container.",
+  "pairing": "A dry Silvaner or Grauburgunder, or a wheat beer.",
+  "inspired_by": "Swabian inns and the mountain huts of the Allgäu"
+ },
+ "pl": {
+  "title": "Käsespätzle",
+  "subtitle": "Szwabskie kluski jajeczne zapiekane z górskim serem, ze smażoną cebulą",
+  "cuisine": "niemiecka",
+  "tags": ["comfort food", "ser", "kluski i nudle", "rodzinny obiad"],
+  "intro": "Spätzle to małe, nieregularne kluski z gęstego jajecznego ciasta, które przeciera się prosto do wrzątku. Gorące przekłada się tartym serem i posypuje zrumienioną cebulą – i gotowe jest danie, które podają gospody w całej Szwabii i górskie schroniska w Allgäu. Jest ciężkie i bardzo syte, więc obok wystarczy zielona sałata z kwaśnym winegretem.",
+  "chef_tip": "Nie masz praski do spätzle? Przeciśnij ciasto skrobką przez durszlak z dużymi otworami. Weź sery o mocnym smaku: łagodny ser kanapkowy ładnie się stopi, ale prawie nie będzie go czuć.",
+  "make_ahead": "Spätzle możesz ugotować dzień wcześniej, przelać zimną wodą i wymieszać z odrobiną oleju. Przed przełożeniem serem podsmaż je na maśle. Cebula postoi 2 dni w zamkniętym pojemniku.",
+  "pairing": "Wytrawny silvaner lub pinot gris (po niemiecku grauburgunder) albo piwo pszeniczne.",
+  "inspired_by": "szwabskie gospody i górskie schroniska w Allgäu"
+ },
+ "ingredients": [
+  {"en": "For the spätzle", "pl": "Spätzle", "items": [
+   [300, "g", "plain flour", "", "mąka pszenna typ 550", ""],
+   [3, "", "eggs", "", "jajka", ""],
+   [120, "ml", "water", "", "woda", ""],
+   [1, "tsp", "salt", "plus more for the cooking water", "sól", "i więcej do gotowania"],
+   [1, "pinch", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"]
+  ]},
+  {"en": "For the cheese layers", "pl": "Ser", "items": [
+   [150, "g", "Emmental", "coarsely grated", "ementaler", "starty na grubych oczkach"],
+   [100, "g", "Appenzeller", "or Bergkäse or Gruyère, coarsely grated", "appenzeller", "lub bergkäse albo gruyère, starty na grubych oczkach"],
+   [30, "g", "unsalted butter", "", "masło niesolone", ""]
+  ]},
+  {"en": "For the onions", "pl": "Cebula", "items": [
+   [3, "", "onions", "cut into thin rings", "cebule", "pokrojone w cienkie krążki"],
+   [3, "tbsp", "neutral oil", "", "olej rzepakowy", ""],
+   [1, "tbsp", "unsalted butter", "", "masło niesolone", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Beat the batter", "Beat the flour, eggs, water, salt and nutmeg with a wooden spoon for a few minutes, until bubbles appear and the batter falls from the spoon in long, slow strands. Cover and leave to rest for 30 minutes."],
+   "pl": ["Wyrób ciasto", "Mąkę, jajka, wodę, sól i gałkę muszkatołową wyrabiaj drewnianą łyżką przez kilka minut, aż pojawią się pęcherzyki, a ciasto będzie powoli spływać z łyżki długimi pasmami. Przykryj i odstaw na 30 minut."]},
+  {"timer": 20,
+   "en": ["Fry the onions", "Heat the oil with the tablespoon of butter in a wide pan. Fry the onions over medium heat for about 20 minutes, stirring often, until evenly brown and crisp at the edges. Lift onto kitchen paper and salt lightly."],
+   "pl": ["Usmaż cebulę", "Na szerokiej patelni rozgrzej olej z łyżką masła. Smaż cebulę na średnim ogniu około 20 minut, często mieszając, aż równo zbrązowieje i zrobi się chrupiąca na brzegach. Odsącz na ręczniku papierowym i lekko posól."]},
+  {"timer": null,
+   "en": ["Get the dish ready", "Heat the oven to 150°C fan and put an ovenproof dish inside to warm. Mix the Emmental with the Appenzeller. Bring a wide pot of well-salted water to the boil."],
+   "pl": ["Przygotuj naczynie i ser", "Nagrzej piekarnik do 150°C z termoobiegiem i wstaw do środka naczynie żaroodporne, żeby się ogrzało. Wymieszaj ementaler z appenzellerem. W szerokim garnku zagotuj dobrze osoloną wodę."]},
+  {"timer": null,
+   "en": ["Cook and layer", "Press about a third of the batter through a spätzle maker into the simmering water. When the spätzle float, give them 1 minute more, lift them out with a slotted spoon and let them drain. Tip them into the hot dish and cover with a third of the cheese. Repeat twice with the rest."],
+   "pl": ["Gotuj i przekładaj serem", "Przeciśnij mniej więcej jedną trzecią ciasta przez praskę do spätzle prosto do lekko wrzącej wody. Gdy kluski wypłyną, gotuj je jeszcze 1 minutę, wyjmij łyżką cedzakową i dobrze odsącz. Przełóż do gorącego naczynia i posyp jedną trzecią sera. Powtórz jeszcze dwa razy."]},
+  {"timer": 5,
+   "en": ["Melt the cheese", "Dot with the 30 g of butter and put in the oven for 5 minutes, until the cheese has melted and pulls into strings when you lift a spoonful."],
+   "pl": ["Zapiecz", "Rozłóż na wierzchu kawałki masła, razem 30 g, i wstaw do piekarnika na 5 minut, aż ser się stopi i zacznie się ciągnąć."]},
+  {"timer": null,
+   "en": ["Serve", "Pile the fried onions on top and bring the dish straight to the table. Cheese sets as it cools, so do not keep it waiting."],
+   "pl": ["Podaj", "Na wierzch wyłóż smażoną cebulę i od razu postaw naczynie na stole. Nie zwlekaj z jedzeniem, bo stygnący ser twardnieje."]}
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "khaman-dhokla",
+ "category": "Starter",
+ "country": "India",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 25, "rest": 25},
+ "serves": 6,
+ "kcal_est": 230,
+ "en": {
+  "title": "Khaman Dhokla",
+  "subtitle": "Steamed Gujarati chickpea sponge with mustard seeds, curry leaves and coconut",
+  "cuisine": "Indian",
+  "tags": ["steamed", "snack", "street food", "budget"],
+  "intro": "Farsan is the Gujarati word for savoury snacks, and this yellow sponge is one of the best known. Gram flour, yoghurt and fruit salt make a batter that doubles in height in the steamer in a quarter of an hour. Hot oil with crackling mustard seeds goes over the top, followed by a little sweet and sour water that keeps every square moist.",
+  "chef_tip": "Fruit salt, sold as Eno in Indian shops, starts working at once, so have the steamer boiling before you add it. Go easy on the turmeric: in contact with the alkaline fruit salt too much of it turns the sponge reddish.",
+  "make_ahead": "Khaman is good for a day in the fridge, tightly covered. Warm it in the steamer for 3 minutes and pour over the tempering just before serving.",
+  "pairing": "Masala chai, or salted lassi with cumin.",
+  "inspired_by": "the snack shops of Gujarat"
+ },
+ "pl": {
+  "title": "Khaman dhokla",
+  "subtitle": "Puszyste ciasto z mąki z ciecierzycy gotowane na parze, z gorczycą, liśćmi curry i kokosem",
+  "cuisine": "indyjska",
+  "tags": ["na parze", "przekąska", "street food", "tanie"],
+  "intro": "W Gudźaracie słone przekąski mają własną nazwę, farsan, a to żółte ciasto należy do najbardziej znanych. Robi się je z mąki z ciecierzycy, jogurtu i soli owocowej, a na parze w kwadrans podwaja objętość. Potem polewa się je gorącym olejem ze strzelającą gorczycą i słodko-kwaśną wodą, dzięki której kawałki nie są suche.",
+  "chef_tip": "Sól owocowa, w sklepach indyjskich sprzedawana jako Eno, zaczyna działać natychmiast. Dodaj ją więc dopiero wtedy, gdy woda w garnku już wrze. Z kurkumą nie przesadzaj, bo w połączeniu z solą owocową jej nadmiar barwi ciasto na czerwonawo.",
+  "make_ahead": "Szczelnie przykryte ciasto wytrzyma w lodówce jeden dzień. Podgrzej je 3 minuty na parze, a olejem z przyprawami polej tuż przed podaniem.",
+  "pairing": "Masala chai albo słone lassi z kuminem.",
+  "inspired_by": "gudźarackie sklepiki z przekąskami"
+ },
+ "ingredients": [
+  {"en": "For the sponge", "pl": "Ciasto", "items": [
+   [200, "g", "gram flour", "", "mąka z ciecierzycy", ""],
+   [100, "g", "plain yoghurt", "", "jogurt naturalny", ""],
+   [160, "ml", "water", "lukewarm", "woda", "letnia"],
+   [15, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [1, "", "green chilli", "crushed to a paste", "zielona papryczka chili", "roztarta na pastę"],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.25, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [1, "tbsp", "rapeseed oil", "plus a little for the tin", "olej rzepakowy", "i trochę do formy"],
+   [1.5, "tsp", "fruit salt", "Eno, unflavoured; or 0.75 tsp bicarbonate of soda and 0.5 tsp citric acid", "sól owocowa", "Eno, bezsmakowa; albo 0,75 łyżeczki sody i 0,5 łyżeczki kwasku cytrynowego"]
+  ]},
+  {"en": "For the tempering", "pl": "Olej z przyprawami", "items": [
+   [2, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [1, "tsp", "black mustard seeds", "", "gorczyca czarna", ""],
+   [12, "", "curry leaves", "fresh; dried ones are much weaker", "liście curry", "świeże; suszone są dużo słabsze"],
+   [2, "", "green chillies", "slit lengthways", "zielone papryczki chili", "nacięte wzdłuż"],
+   [100, "ml", "water", "", "woda", ""],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [30, "g", "fresh grated coconut", "or 20 g desiccated", "świeży tarty kokos", "albo 20 g wiórków"],
+   [10, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Mix the batter", "Sift the gram flour into a bowl. Whisk in the yoghurt, 160 ml water, ginger, crushed chilli, 1 tbsp lemon juice, 1 tbsp sugar, salt, turmeric and 1 tbsp oil until there are no lumps. It should fall from the whisk in a thick ribbon. Leave to stand for 15 minutes."],
+   "pl": ["Wymieszaj ciasto", "Przesiej mąkę z ciecierzycy do miski. Dodaj jogurt, 160 ml wody, imbir, roztartą papryczkę, 1 łyżkę soku z cytryny, 1 łyżkę cukru, sól, kurkumę i 1 łyżkę oleju. Mieszaj trzepaczką, aż znikną grudki, a ciasto będzie spływać grubą wstęgą. Odstaw na 15 minut."]},
+  {"timer": null,
+   "en": ["Prepare the steamer", "Oil a 20 cm round or square tin with sides at least 5 cm high. Pour 3 cm of water into a wide pot, put in a rack that stands above the water and bring to a rolling boil. Wrap the lid in a tea towel so that condensation does not drip onto the sponge."],
+   "pl": ["Przygotuj garnek do gotowania na parze", "Natłuść formę o średnicy (albo boku) 20 cm i wysokości co najmniej 5 cm. Do szerokiego garnka wlej wodę na wysokość 3 cm, wstaw stojak wystający ponad wodę i mocno zagotuj. Pokrywkę owiń ściereczką, żeby skroplona para nie kapała na ciasto."]},
+  {"timer": 18,
+   "en": ["Add the fruit salt and steam", "Sprinkle the fruit salt over the batter and stir quickly in one direction for about 20 seconds, until frothy. Pour into the tin at once and set it on the rack. Cover and steam over a medium-high heat for 15–18 minutes, until a skewer comes out clean."],
+   "pl": ["Dodaj sól owocową i gotuj na parze", "Posyp ciasto solą owocową i szybko mieszaj w jedną stronę przez jakieś 20 sekund, aż się spieni. Od razu przelej do formy i postaw na stojaku. Przykryj i gotuj na parze 15–18 minut na średnio dużym ogniu, aż patyczek wyjdzie suchy."]},
+  {"timer": 10,
+   "en": ["Cool and cut", "Lift out the tin and leave to cool for 10 minutes. Run a knife around the edge, turn the sponge out and cut into 24 squares or diamonds. Set them close together on a plate with a rim."],
+   "pl": ["Przestudź i pokrój", "Wyjmij formę i zostaw na 10 minut. Obkrój brzegi nożem, wyłóż ciasto z formy i podziel na 24 kwadraty lub romby. Ułóż je blisko siebie na talerzu z rantem."]},
+  {"timer": 3,
+   "en": ["Make the tempering", "Heat 2 tbsp rapeseed oil in a small pan. Add the mustard seeds and wait until they pop, then throw in the curry leaves and slit chillies for 20 seconds. Take off the heat, stand back and pour in 100 ml water with 1 tbsp sugar and 1 tbsp lemon juice. Return to the heat and boil for 1 minute."],
+   "pl": ["Przygotuj olej z przyprawami", "W małym rondelku rozgrzej 2 łyżki oleju. Wsyp gorczycę, a gdy zacznie strzelać, wrzuć na 20 sekund liście curry i nacięte papryczki. Zdejmij z ognia, odsuń się i wlej 100 ml wody z 1 łyżką cukru i 1 łyżką soku z cytryny. Postaw z powrotem na ogniu i gotuj 1 minutę."]},
+  {"timer": null,
+   "en": ["Pour over and serve", "Spoon the hot liquid evenly over the squares and give them a few minutes to drink it up. Scatter with the coconut and coriander and serve warm or at room temperature."],
+   "pl": ["Polej i podaj", "Równomiernie polej kawałki gorącym płynem i daj im parę minut, żeby nasiąkły. Posyp kokosem i kolendrą. Podawaj na ciepło albo w temperaturze pokojowej."]}
+ ]
+}

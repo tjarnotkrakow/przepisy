@@ -1,0 +1,72 @@
+{
+ "slug": "treacle-tart",
+ "category": "Dessert",
+ "country": "United Kingdom",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 55, "rest": 90},
+ "serves": 8,
+ "kcal_est": 460,
+ "en": {
+  "title": "Treacle Tart",
+  "subtitle": "Shortcrust tart filled with golden syrup, breadcrumbs and lemon",
+  "cuisine": "British",
+  "tags": ["pie", "pastry", "family dinner", "make ahead"],
+  "intro": "Despite the name there is usually no black treacle in it, only golden syrup, thickened with crumbs from yesterday's bread. In the oven it turns into a soft, sticky filling, and lemon stops it being cloying. This is an old-fashioned British school-dinner pudding, and Harry Potter's favourite.",
+  "chef_tip": "If you cannot get golden syrup, use light honey and glucose syrup, half and half. Do not replace the bread with dry breadcrumbs from a packet: they soak up all the syrup and make the filling hard.",
+  "make_ahead": "The tart keeps for 3 days, covered, at room temperature. The pastry can wait in the fridge for 2 days or in the freezer for 1 month.",
+  "pairing": "Strong tea with milk, or black coffee.",
+  "inspired_by": "British home baking"
+ },
+ "pl": {
+  "title": "Treacle tart",
+  "subtitle": "Krucha tarta z golden syrupem, okruchami chleba i cytryną",
+  "cuisine": "brytyjska",
+  "tags": ["tarta i pieróg", "wypieki", "rodzinny obiad", "do zrobienia wcześniej"],
+  "intro": "„Treacle” to melasa, ale do tarty daje się zwykle golden syrup, czyli jasny syrop z cukru trzcinowego, i zagęszcza go okruchami wczorajszego pieczywa. W piekarniku robi się z tego miękkie, ciągnące nadzienie, a dzięki cytrynie nie jest za słodkie. To staroświecki deser z brytyjskich szkolnych stołówek i ulubiony przysmak Harry'ego Pottera.",
+  "chef_tip": "Golden syrup znajdziesz w internecie i na półkach z żywnością brytyjską. Możesz go zastąpić jasnym miodem i syropem glukozowym, pół na pół. Nie zastępuj chleba bułką tartą, bo wchłonie cały syrop i nadzienie będzie twarde.",
+  "make_ahead": "Tarta postoi 3 dni pod przykryciem w temperaturze pokojowej. Samo ciasto możesz trzymać 2 dni w lodówce albo 1 miesiąc w zamrażarce.",
+  "pairing": "Mocna herbata z mlekiem albo czarna kawa.",
+  "inspired_by": "brytyjskie wypieki domowe"
+ },
+ "ingredients": [
+  {"en": "For the pastry", "pl": "Ciasto", "items": [
+   [200, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "i trochę do podsypania"],
+   [100, "g", "unsalted butter", "cold, cubed", "masło", "zimne, w kostce"],
+   [2, "tbsp", "icing sugar", "", "cukier puder", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "tbsp", "cold water", "", "zimna woda", ""]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [400, "g", "golden syrup", "", "golden syrup", ""],
+   [120, "g", "white bread", "a day old, without crusts", "chleb pszenny", "wczorajszy, bez skórki"],
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [2, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [1, "tsp", "lemon zest", "", "skórka otarta z cytryny", ""],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "crème fraîche", "or lightly whipped cream", "crème fraîche", "albo lekko ubita śmietanka"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the pastry", "Rub the cold butter into the flour, icing sugar and salt until it looks like coarse crumbs. Add the cold water and bring together quickly. Flatten into a disc, wrap and chill for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Rozetrzyj palcami zimne masło z mąką, cukrem pudrem i solą, aż powstaną grube okruchy. Dodaj zimną wodę i szybko zagnieć. Spłaszcz ciasto w krążek, zawiń w folię i włóż na 30 minut do lodówki."]},
+  {"timer": null,
+   "en": ["Line the tin", "Heat the oven to 180°C fan. Roll the pastry out to about 3 mm and line a 23 cm loose-bottomed tart tin. Trim the edges, prick the base with a fork and put the tin in the freezer while the oven heats."],
+   "pl": ["Wyłóż formę", "Rozgrzej piekarnik do 180°C z termoobiegiem. Rozwałkuj ciasto na grubość około 3 mm i wyłóż nim formę do tarty o średnicy 23 cm, najlepiej z wyjmowanym dnem. Wyrównaj brzegi, nakłuj spód widelcem i włóż formę do zamrażarki na czas nagrzewania piekarnika."]},
+  {"timer": 22,
+   "en": ["Bake the case blind", "Line the pastry with baking paper, fill with baking beans or dry rice and bake for 15 minutes. Remove the paper and beans and bake for another 7 minutes, until the base is dry and pale gold."],
+   "pl": ["Podpiecz spód", "Połóż na cieście papier do pieczenia, wsyp suchą fasolę lub ryż i piecz 15 minut. Zdejmij papier z obciążeniem i piecz jeszcze 7 minut, aż spód będzie suchy i lekko złoty."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Blitz the bread to fine crumbs in a food processor. Warm the golden syrup with the 50 g of butter over low heat, just until the butter melts. Take off the heat, stir in the crumbs, lemon zest and juice and let it cool for a few minutes, then beat in the eggs."],
+   "pl": ["Zrób nadzienie", "Zmiel chleb w malakserze na drobne okruchy. Golden syrup podgrzej z 50 g masła na małym ogniu, tylko do rozpuszczenia masła. Zdejmij z ognia, wmieszaj okruchy, skórkę i sok z cytryny. Odczekaj kilka minut, żeby masa przestygła, i dopiero wtedy wbij jajka i wymieszaj."]},
+  {"timer": 33,
+   "en": ["Bake the tart", "Lower the oven to 160°C fan. Pour the filling into the case and bake for 30–35 minutes, until golden and set at the edge but with a slight wobble in the middle."],
+   "pl": ["Upiecz tartę", "Zmniejsz temperaturę piekarnika do 160°C z termoobiegiem. Wlej nadzienie na spód i piecz 30–35 minut, aż tarta się zezłoci i zetnie przy brzegach, a środek będzie jeszcze lekko drżał."]},
+  {"timer": 60,
+   "en": ["Cool and serve", "Leave the tart in the tin for about 60 minutes; the filling will set as it cools. Serve barely warm, with a spoonful of crème fraîche to balance the sweetness."],
+   "pl": ["Ostudź i podaj", "Zostaw tartę w formie na około 60 minut, nadzienie stężeje przy stygnięciu. Podawaj ledwo ciepłą, z łyżką crème fraîche, która zrównoważy słodycz."]}
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "slug": "sutlac",
+ "category": "Dessert",
+ "country": "Turkey",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 55, "rest": 140},
+ "serves": 6,
+ "kcal_est": 320,
+ "en": {
+  "title": "Fırın Sütlaç",
+  "subtitle": "Turkish rice pudding, baked until the top is spotted with brown and served cold",
+  "cuisine": "Turkish",
+  "tags": ["pudding", "rice", "oven", "make ahead"],
+  "intro": "Turkish milk-pudding shops line these little clay bowls up in the window, their tops scorched dark brown. The rice is cooked slowly in milk, thickened with a little rice flour and put under fierce heat for a few minutes. Under the slightly bitter skin the pudding is cool, milky and not very sweet.",
+  "chef_tip": "Stand the bowls in cold water while they bake. The top can then turn properly dark while the pudding underneath stays creamy and does not boil over.",
+  "make_ahead": "Best made the day before. The bowls keep for 3 days in the fridge; cover them once they are completely cold, so that no steam softens the top.",
+  "pairing": "Turkish coffee or black tea.",
+  "inspired_by": "Turkish milk-pudding shops (muhallebici)"
+ },
+ "pl": {
+  "title": "Fırın sütlaç",
+  "subtitle": "Turecki ryż na mleku, zapieczony na brązowo i podawany na zimno",
+  "cuisine": "turecka",
+  "tags": ["pudding", "ryż", "z piekarnika", "do zrobienia wcześniej"],
+  "intro": "W witrynach tureckich cukierni stoją całe rzędy takich glinianych miseczek z mocno przypieczonym wierzchem. Ryż gotuje się powoli w mleku, zagęszcza odrobiną mąki ryżowej i na kilka minut wstawia do bardzo gorącego piekarnika. Pod lekko gorzkawą skórką deser jest chłodny, mleczny i niezbyt słodki.",
+  "chef_tip": "Na czas pieczenia wstaw miseczki do zimnej wody. Wierzch zdąży wtedy porządnie ściemnieć, a ryż pod spodem pozostanie kremowy i nie wykipi.",
+  "make_ahead": "Najlepiej zrobić deser dzień wcześniej. W lodówce postoi 3 dni. Przykryj miseczki dopiero wtedy, gdy zupełnie wystygną, bo inaczej para rozmiękczy skórkę.",
+  "pairing": "Kawa po turecku albo czarna herbata.",
+  "inspired_by": "tureckie cukiernie z deserami mlecznymi (muhallebici)"
+ },
+ "ingredients": [
+  {"en": "For the pudding", "pl": "Ryż na mleku", "items": [
+   [1200, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [100, "g", "round-grain rice", "rinsed", "ryż okrągłoziarnisty", "przepłukany"],
+   [1, "", "vanilla pod", "split lengthways, seeds scraped out", "laska wanilii", "przecięta wzdłuż, z wyskrobanymi ziarenkami"],
+   [120, "g", "caster sugar", "or ordinary white sugar", "cukier drobny do wypieków", "albo zwykły"],
+   [2, "tbsp", "rice flour", "", "mąka ryżowa", ""],
+   [1, "tbsp", "cornflour", "", "skrobia kukurydziana", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [40, "g", "hazelnuts", "toasted and chopped", "orzechy laskowe", "uprażone i posiekane"],
+   [null, "", "ground cinnamon", "optional, for dusting", "cynamon mielony", "do oprószenia, można pominąć"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 35,
+   "en": ["Cook the rice in milk", "Set aside 100 ml of the milk. Put the rest in a heavy-based saucepan with the rice, vanilla seeds and pod and bring slowly to the boil. Simmer over low heat for 30–35 minutes, stirring often so that nothing catches on the bottom, until the rice is completely soft."],
+   "pl": ["Ugotuj ryż w mleku", "Odlej 100 ml mleka i odstaw. Resztę wlej do garnka z grubym dnem, dodaj ryż oraz ziarenka i laskę wanilii, powoli zagotuj. Gotuj na małym ogniu 30–35 minut, często mieszając, żeby nic nie przywarło do dna, aż ryż będzie zupełnie miękki."]},
+  {"timer": 5,
+   "en": ["Sweeten and thicken", "Stir the rice flour and cornflour into the reserved cold milk until smooth. Add the sugar to the rice, then pour in the flour mixture in a thin stream, stirring. Cook gently for 5 minutes, still stirring, until the pudding is as thick as double cream; it will set as it cools."],
+   "pl": ["Posłodź i zagęść", "Rozmieszaj mąkę ryżową i skrobię w odlanym zimnym mleku, żeby nie było grudek. Do ryżu wsyp cukier, potem wlej zawiesinę cienkim strumieniem, cały czas mieszając. Gotuj na małym ogniu 5 minut, nie przerywając mieszania, aż masa zgęstnieje jak śmietana. Stygnąc, jeszcze stężeje."]},
+  {"timer": null,
+   "en": ["Fill the bowls", "Heat the oven to 250°C, or as high as it goes, with the top heat or grill on if you have it. Take out the vanilla pod and ladle the pudding into 6 ovenproof bowls of about 250 ml each. Stand them in a deep baking tray and pour in cold water to halfway up their sides."],
+   "pl": ["Napełnij miseczki", "Rozgrzej piekarnik do 250°C albo do najwyższej temperatury, jaką ma, najlepiej z włączoną górną grzałką lub grillem. Wyjmij laskę wanilii i rozlej masę do 6 żaroodpornych miseczek o pojemności około 250 ml. Ustaw je w głębokiej blasze i wlej zimną wodę do połowy ich wysokości."]},
+  {"timer": 12,
+   "en": ["Bake until spotted", "Bake on the top shelf for 10–12 minutes, until the surface is covered with dark brown patches. Watch closely towards the end, because it goes from brown to burnt quickly."],
+   "pl": ["Zapiecz wierzch", "Piecz na najwyższej półce 10–12 minut, aż wierzch pokryje się ciemnobrązowymi plamami. Pod koniec nie odchodź od piekarnika, bo skórka szybko się przypala."]},
+  {"timer": 140,
+   "en": ["Cool and chill", "Lift the bowls out of the water and leave at room temperature for 20 minutes. Then chill for at least 2 hours, until cold and set."],
+   "pl": ["Ostudź i schłodź", "Wyjmij miseczki z wody i zostaw w temperaturze pokojowej na 20 minut. Potem wstaw do lodówki na co najmniej 2 godziny, aż deser będzie zimny i stężeje."]},
+  {"timer": null,
+   "en": ["Serve", "Serve cold, straight from the bowls, scattered with the chopped hazelnuts and, if you like, a pinch of cinnamon."],
+   "pl": ["Podaj", "Podaj zimny, w miseczkach, posypany orzechami laskowymi i, jeśli lubisz, szczyptą cynamonu."]}
+ ]
+}

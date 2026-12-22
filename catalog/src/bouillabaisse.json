@@ -1,0 +1,87 @@
+{
+ "slug": "bouillabaisse",
+ "category": "Soup",
+ "country": "France",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 45, "cook": 75, "rest": 0},
+ "serves": 4,
+ "kcal_est": 740,
+ "en": {
+  "title": "Bouillabaisse",
+  "subtitle": "Provençal fish soup with saffron, fennel, mussels and garlicky rouille",
+  "cuisine": "French",
+  "tags": ["fish", "seafood", "for guests"],
+  "intro": "In Marseille, fishermen made bouillabaisse from whatever was left in the nets. What makes it recognisable is the broth: fennel, tomatoes, orange peel and saffron, cooked down and strained. The fish goes in for the last few minutes only, and the bowl comes with toast spread with rouille, a garlic and saffron mayonnaise.",
+  "chef_tip": "Marseille uses small rockfish such as scorpion fish, but two easier kinds will do: a firm one such as cod and a delicate one such as sea bass or bream. If you buy whole fish, simmer the bones and heads (without the gills) for 25 minutes to make your own stock.",
+  "make_ahead": "The strained broth keeps for 24 hours in the fridge, as does the rouille. Cook the potatoes, fish and mussels just before serving.",
+  "pairing": "A dry rosé from Provence, ideally from Bandol.",
+  "inspired_by": "The fishing-port cooking of Marseille"
+ },
+ "pl": {
+  "title": "Bouillabaisse",
+  "subtitle": "Prowansalska zupa rybna z szafranem, koprem włoskim, mulami i sosem rouille",
+  "cuisine": "francuska",
+  "tags": ["ryby", "owoce morza", "dla gości"],
+  "intro": "Marsylscy rybacy gotowali bouillabaisse z tego, co zostało w sieciach. Rozpoznaje się ją po wywarze: koper włoski, pomidory, skórka pomarańczowa i szafran, wszystko dobrze wygotowane i przecedzone. Ryba wchodzi do garnka dopiero na ostatnie minuty, a do miski podaje się grzanki z rouille, czosnkowym majonezem z szafranem.",
+  "chef_tip": "W Marsylii używa się skorpeny i innych drobnych ryb skalnych, ale w Polsce spokojnie wystarczą dwie: zwarta, na przykład dorsz, i delikatniejsza, na przykład labraks albo dorada. Jeśli kupujesz ryby w całości, ugotuj na ościach i głowach (bez skrzeli) własny bulion, wystarczy 25 minut.",
+  "make_ahead": "Przecedzony wywar i rouille możesz trzymać w lodówce 24 godziny. Ziemniaki, ryby i mule gotuj tuż przed podaniem.",
+  "pairing": "Wytrawne różowe wino z Prowansji, najlepiej z Bandol.",
+  "inspired_by": "kuchnia portowa Marsylii"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [2, "tbsp", "olive oil", "", "oliwa", ""],
+   [1, "", "onion", "roughly chopped", "cebula", "grubo pokrojona"],
+   [1, "", "fennel bulb", "roughly chopped", "koper włoski", "bulwa, grubo pokrojona"],
+   [3, "", "ripe tomatoes", "roughly chopped", "dojrzałe pomidory", "grubo pokrojone"],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "rozgniecione"],
+   [1, "tsp", "fennel seeds", "lightly crushed", "nasiona kopru włoskiego", "lekko rozgniecione"],
+   [1, "", "orange", "unwaxed; only a wide strip of peel", "pomarańcza", "niewoskowana; tylko szeroki pasek skórki"],
+   [2, "pinch", "saffron threads", "", "nitki szafranu", ""],
+   [150, "ml", "dry white wine", "", "wytrawne białe wino", ""],
+   [1400, "ml", "fish stock", "hot", "bulion rybny", "gorący"],
+   [20, "g", "flat-leaf parsley", "a small bunch, with stalks", "natka pietruszki", "mały pęczek, z łodygami"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [400, "g", "waxy potatoes", "peeled, in 1 cm slices", "ziemniaki sałatkowe", "obrane, w plastrach 1 cm"],
+   [350, "g", "firm white fish fillets", "such as monkfish or cod, in 5 cm pieces", "filety z białej ryby", "zwartej, np. żabnicy lub dorsza, w kawałkach 5 cm"],
+   [250, "g", "sea bass fillet", "or sea bream, skin on, in large pieces", "filet z labraksa", "lub dorady, ze skórą, w dużych kawałkach"],
+   [500, "g", "mussels", "cleaned; discard any that stay open when tapped", "mule", "oczyszczone; wyrzuć te, które nie zamykają się po stuknięciu"]
+  ]},
+  {"en": "For the rouille and toast", "pl": "Rouille i grzanki", "items": [
+   [1, "", "egg yolk", "very fresh, at room temperature", "żółtko", "z bardzo świeżego, sparzonego jajka, w temperaturze pokojowej"],
+   [2, "", "garlic cloves", "crushed to a paste", "ząbki czosnku", "roztarte na pastę"],
+   [1, "tsp", "Dijon mustard", "", "musztarda dijon", ""],
+   [1, "pinch", "saffron threads", "soaked in 1 tsp of the hot broth", "nitki szafranu", "namoczone w 1 łyżeczce gorącego wywaru"],
+   [1, "pinch", "cayenne pepper", "", "pieprz cayenne", ""],
+   [100, "ml", "neutral oil", "such as sunflower", "olej słonecznikowy", "lub inny o neutralnym smaku"],
+   [1, "tsp", "lemon juice", "", "sok z cytryny", ""],
+   [150, "g", "baguette", "in 12 slices", "bagietka", "pokrojona na 12 kromek"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Start the broth", "Heat the olive oil in a large, wide pot over medium heat. Cook the onion, fennel and tomatoes for about 12 minutes, until soft but not browned. Add the 4 garlic cloves, fennel seeds, a wide strip of orange peel and 2 pinches of saffron, and stir for 1 minute."],
+   "pl": ["Podsmaż warzywa na wywar", "W dużym, szerokim garnku rozgrzej oliwę na średnim ogniu. Smaż cebulę, koper włoski i pomidory około 12 minut, aż zmiękną, ale się nie zrumienią. Dodaj 4 ząbki czosnku, nasiona kopru włoskiego, szeroki pasek skórki z pomarańczy oraz 2 szczypty szafranu i mieszaj 1 minutę."]},
+  {"timer": 25,
+   "en": ["Simmer and strain", "Pour in the wine and boil for 3 minutes. Add the stock and parsley and simmer for 25 minutes. Strain through a sieve into a clean pot, pressing hard on the vegetables to get all the juice out. Season with salt, carefully if the stock is already salty."],
+   "pl": ["Ugotuj i przecedź wywar", "Wlej wino i gotuj 3 minuty. Dodaj bulion oraz natkę i gotuj na małym ogniu 25 minut. Przecedź przez sito do czystego garnka, mocno dociskając warzywa, żeby oddały cały sok. Posól ostrożnie, bo bulion bywa już słony."]},
+  {"timer": null,
+   "en": ["Make the rouille", "Whisk the egg yolk with the crushed garlic, mustard, soaked saffron and cayenne. Add the oil drop by drop at first, then in a thin stream, whisking all the time, until thick like mayonnaise. Season with the lemon juice and a little salt."],
+   "pl": ["Zrób rouille", "Wymieszaj trzepaczką żółtko, roztarty czosnek, musztardę, namoczony szafran i cayenne. Dodawaj olej najpierw po kropli, potem cienką strużką, cały czas ubijając, aż sos będzie gęsty jak majonez. Dopraw sokiem z cytryny i szczyptą soli."]},
+  {"timer": 8,
+   "en": ["Toast the bread", "Spread the baguette slices on a baking tray and toast at 180°C fan for about 8 minutes, until dry and golden."],
+   "pl": ["Zrób grzanki", "Rozłóż kromki bagietki na blasze i piecz około 8 minut w 180°C z termoobiegiem, aż będą suche i złote."]},
+  {"timer": 12,
+   "en": ["Cook the potatoes", "Bring the strained broth back to the boil, add the potatoes and cook over medium heat for 10–12 minutes, until almost tender."],
+   "pl": ["Ugotuj ziemniaki", "Zagotuj przecedzony wywar, wrzuć ziemniaki i gotuj na średnim ogniu 10–12 minut, aż będą prawie miękkie."]},
+  {"timer": 7,
+   "en": ["Add the fish and mussels", "Lower the firm white fish into the simmering broth and cook for 2 minutes. Add the sea bass and mussels, cover and cook for 4–5 minutes, until the shells have opened and the fish flakes. Do not stir, just shake the pot. Discard any mussels that stay closed."],
+   "pl": ["Dodaj ryby i mule", "Do lekko wrzącego wywaru włóż zwartą białą rybę i gotuj 2 minuty. Dodaj labraksa i mule, przykryj i gotuj 4–5 minut, aż muszle się otworzą, a ryba zacznie się rozdzielać na płatki. Nie mieszaj, tylko potrząśnij garnkiem. Zamknięte mule wyrzuć."]},
+  {"timer": null,
+   "en": ["Serve", "Divide the fish, potatoes and mussels between four warm deep bowls and ladle over the broth. Spread the toast with rouille and float it on the soup, with the rest of the sauce on the side."],
+   "pl": ["Podaj", "Rozłóż ryby, ziemniaki i mule do czterech ogrzanych, głębokich misek i zalej wywarem. Grzanki posmaruj rouille i połóż na zupie, a resztę sosu podaj osobno."]}
+ ]
+}

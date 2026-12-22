@@ -1,0 +1,81 @@
+{
+ "slug": "malva-pudding",
+ "category": "Dessert",
+ "country": "South Africa",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 50, "rest": 15},
+ "serves": 8,
+ "kcal_est": 505,
+ "en": {
+  "title": "Malva Pudding",
+  "subtitle": "Dark, sticky apricot sponge soaked in hot butter and cream sauce, with vanilla custard",
+  "cuisine": "South African",
+  "tags": ["pudding", "oven", "comfort food", "family dinner"],
+  "intro": "Sunday lunch in South Africa often ends with this pudding. Bicarbonate of soda, vinegar and apricot jam give a springy sponge that bakes to a deep toffee brown. The moment it leaves the oven it is drenched in hot butter and cream sauce and drinks up every drop. Cold custard on top is the usual finish.",
+  "chef_tip": "The sauce looks like far too much, but it is not. Both the sponge and the sauce must be hot, otherwise the liquid stays on the surface instead of soaking in.",
+  "make_ahead": "Bake and soak the pudding a day ahead and keep it in the fridge. Warm it, covered with foil, for 15 minutes at 150°C fan. The custard keeps for 2 days, chilled.",
+  "pairing": "Strong coffee or rooibos tea; for a celebration, a small glass of sweet Cape muscat.",
+  "inspired_by": "South African Sunday lunches"
+ },
+ "pl": {
+  "title": "Malva pudding",
+  "subtitle": "Ciemne, lepkie ciasto z dżemem morelowym, nasączone gorącym sosem maślano-śmietankowym",
+  "cuisine": "południowoafrykańska",
+  "tags": ["pudding", "z piekarnika", "comfort food", "rodzinny obiad"],
+  "intro": "Tym deserem często kończy się w Republice Południowej Afryki niedzielny obiad. Dzięki sodzie, octowi i dżemowi morelowemu ciasto jest sprężyste i rumieni się na kolor ciemnego karmelu. Zaraz po wyjęciu z piekarnika polewa się je gorącym sosem z masła i śmietanki, a ono wchłania wszystko do ostatniej kropli. Na wierzch idzie zimny sos waniliowy.",
+  "chef_tip": "Sosu wydaje się o wiele za dużo, ale tyle właśnie potrzeba. Ważne, żeby i ciasto, i sos były gorące. Inaczej płyn zostanie na wierzchu, zamiast wsiąknąć.",
+  "make_ahead": "Pudding możesz upiec i nasączyć dzień wcześniej. Trzymaj go w lodówce, a przed podaniem podgrzewaj pod folią przez 15 minut w 150°C z termoobiegiem. Sos waniliowy wytrzyma w lodówce 2 dni.",
+  "pairing": "Mocna kawa albo rooibos, a od święta kieliszek słodkiego muskata z RPA.",
+  "inspired_by": "niedzielne obiady w Republice Południowej Afryki"
+ },
+ "ingredients": [
+  {"en": "For the sponge", "pl": "Ciasto", "items": [
+   [30, "g", "unsalted butter", "10 g of it for the dish", "masło", "z tego 10 g do formy"],
+   [1, "tbsp", "white wine vinegar", "or cider vinegar", "ocet z białego wina", "albo jabłkowy"],
+   [2, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [150, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [3, "tbsp", "apricot jam", "smooth", "dżem morelowy", "bez kawałków owoców"],
+   [150, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "tsp", "bicarbonate of soda", "", "soda oczyszczona", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [120, "ml", "whole milk", "", "mleko 3,2%", ""]
+  ]},
+  {"en": "For the butter and cream sauce", "pl": "Sos maślano-śmietankowy", "items": [
+   [200, "ml", "whipping cream", "", "śmietanka 30%", ""],
+   [90, "g", "unsalted butter", "", "masło", ""],
+   [90, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [80, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "For the custard", "pl": "Sos waniliowy", "items": [
+   [4, "", "egg yolks", "", "żółtka", ""],
+   [40, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [2, "tsp", "cornflour", "", "skrobia kukurydziana", ""],
+   [400, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the custard", "Whisk the yolks with 40 g sugar and the cornflour until smooth. Heat the 400 ml milk until it steams and pour it over the yolks in a thin stream, whisking. Return to the pan and stir over a low heat for 5–6 minutes, until it coats the back of a spoon. Stir in the vanilla, press baking paper on the surface and chill."],
+   "pl": ["Ugotuj sos waniliowy", "Utrzyj żółtka z 40 g cukru i skrobią na gładką masę. Podgrzej 400 ml mleka, aż zacznie parować, i cały czas mieszając, wlewaj je cienkim strumieniem do żółtek. Przelej z powrotem do rondla i mieszaj na małym ogniu 5–6 minut, aż sos oblepi łyżkę. Dodaj wanilię, połóż papier do pieczenia na samej powierzchni i wstaw do lodówki."]},
+  {"timer": null,
+   "en": ["Prepare the dish", "Heat the oven to 170°C fan. Butter a deep 20 x 20 cm baking dish with 10 g of the butter. Melt the other 20 g, take it off the heat and stir in the vinegar."],
+   "pl": ["Przygotuj formę", "Rozgrzej piekarnik do 170°C z termoobiegiem. Głębokie naczynie żaroodporne 20 x 20 cm wysmaruj 10 g masła. Pozostałe 20 g roztop, zdejmij z ognia i wymieszaj z octem."]},
+  {"timer": 4,
+   "en": ["Beat the eggs", "Beat the eggs with 150 g sugar for 4 minutes with an electric whisk, until pale and thick. Beat in the apricot jam."],
+   "pl": ["Ubij jajka z cukrem", "Jajka ubijaj mikserem ze 150 g cukru przez 4 minuty, aż masa zrobi się jasna i gęsta. Dodaj dżem morelowy i krótko zmiksuj."]},
+  {"timer": null,
+   "en": ["Finish the batter", "Sift the flour, bicarbonate of soda and salt together. Fold them into the eggs in three goes, alternating with the 120 ml milk. Stir in the butter and vinegar last. The batter will be thin and bubbly; that is how it should be."],
+   "pl": ["Dokończ ciasto", "Przesiej razem mąkę, sodę i sól. Dodawaj je do jajek w trzech porcjach, na zmianę ze 120 ml mleka, i mieszaj delikatnie. Na koniec wlej masło z octem. Ciasto wyjdzie rzadkie i pełne bąbelków, i takie ma być."]},
+  {"timer": 40,
+   "en": ["Bake the pudding", "Pour the batter into the dish and bake for 35–40 minutes, until deep brown and springy in the middle; a skewer should come out clean. A pale sponge will turn soggy under the sauce, so give it the full time."],
+   "pl": ["Upiecz pudding", "Wlej ciasto do formy i piecz 35–40 minut, aż mocno zbrązowieje, a środek będzie sprężysty i patyczek wyjdzie suchy. Nie wyjmuj go za wcześnie, bo niedopieczone po polaniu sosem zrobi się kluchowate."]},
+  {"timer": 5,
+   "en": ["Heat the sauce", "About 10 minutes before the sponge is ready, put the cream, 90 g butter, 90 g sugar and the water in a pan. Heat gently, stirring, for about 5 minutes, until the butter has melted and the sugar has dissolved. Keep it hot but do not let it boil down."],
+   "pl": ["Podgrzej sos", "Jakieś 10 minut przed końcem pieczenia włóż do rondla śmietankę, 90 g masła, 90 g cukru i wlej wodę. Podgrzewaj na małym ogniu około 5 minut, mieszając, aż masło i cukier się rozpuszczą. Trzymaj sos w cieple, ale nie gotuj go dłużej, żeby nie odparował."]},
+  {"timer": 15,
+   "en": ["Soak and serve", "Prick the hot sponge all over with a skewer and pour the hot sauce over it slowly, a third at a time. Leave for 15 minutes, until everything has soaked in. Serve warm, cut into 8 squares, with the cold custard."],
+   "pl": ["Nasącz i podaj", "Gorące ciasto gęsto nakłuj patyczkiem i powoli polewaj gorącym sosem, w trzech porcjach. Odczekaj 15 minut, aż wszystko wsiąknie. Podziel na 8 kawałków i podawaj na ciepło z zimnym sosem waniliowym."]}
+ ]
+}

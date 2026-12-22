@@ -1,0 +1,77 @@
+{
+ "slug": "scotch-eggs",
+ "category": "Starter",
+ "country": "United Kingdom",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 25, "rest": 25},
+ "serves": 4,
+ "kcal_est": 750,
+ "en": {
+  "title": "Scotch Eggs",
+  "subtitle": "Soft-centred eggs wrapped in sausage meat, crumbed and fried until crisp",
+  "cuisine": "British",
+  "tags": ["eggs", "pork", "picnic", "fried"],
+  "intro": "The Scotch egg is picnic and pub food: a boiled egg in a coat of seasoned sausage meat, rolled in crumbs and fried. Shop versions tend to be cold and rubbery, which is a good reason to make your own. Boil the eggs briefly, chill them fast and the yolk will still be soft when you cut the hot, crisp shell open.",
+  "chef_tip": "Wet your hands before you handle the sausage meat and press it out thinly and evenly: any gap or thick seam will split in the hot oil. Older eggs are easier to peel than very fresh ones.",
+  "make_ahead": "The coated raw eggs keep in the fridge for up to 24 hours. Fried ones keep for 2 days; warm them through for 10 minutes at 160°C fan, although the yolk will set.",
+  "pairing": "A pint of bitter or a dry cider; without alcohol, a sharp apple juice.",
+  "inspired_by": "British pub food"
+ },
+ "pl": {
+  "title": "Jajka po szkocku",
+  "subtitle": "Jajka z miękkim żółtkiem w mięsnej otoczce i chrupiącej panierce",
+  "cuisine": "brytyjska",
+  "tags": ["jajka", "wieprzowina", "na piknik", "smażone"],
+  "intro": "Brytyjczycy zabierają je na piknik i zamawiają w pubie do piwa: to ugotowane jajka owinięte mięsem z surowej kiełbasy, opanierowane i usmażone. Sklepowe bywają zimne i gumowate, dlatego warto zrobić własne. Jajka gotuje się krótko i szybko studzi, żeby po przekrojeniu gorącej, chrupiącej skorupki żółtko było jeszcze miękkie.",
+  "chef_tip": "Zwilż dłonie i rozpłaszcz mięso cienko i równo. W gorącym oleju otoczka pęka tam, gdzie jest szpara albo grube łączenie. Najłatwiej obierają się jajka, które mają już kilka dni.",
+  "make_ahead": "Opanierowane, jeszcze surowe jajka mogą czekać w lodówce do 24 godzin. Usmażone wytrzymają 2 dni. Odgrzewaj je 10 minut w 160°C z termoobiegiem, choć żółtko już się wtedy zetnie.",
+  "pairing": "Kufel angielskiego bittera albo wytrawny cydr, a bez alkoholu kwaśny sok jabłkowy.",
+  "inspired_by": "brytyjska kuchnia pubowa"
+ },
+ "ingredients": [
+  {"en": "For the eggs", "pl": "Jajka", "items": [
+   [4, "", "eggs", "medium, straight from the fridge", "jajka", "średnie, prosto z lodówki"]
+  ]},
+  {"en": "For the sausage coating", "pl": "Mięsna otoczka", "items": [
+   [400, "g", "pork sausage meat", "from good raw sausages, skins removed", "surowa kiełbasa wieprzowa", "bez osłonki, najlepiej biała"],
+   [1, "tbsp", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [1, "", "shallot", "finely grated", "szalotka", "drobno starta"],
+   [1, "tsp", "wholegrain mustard", "", "musztarda z całymi ziarnami", ""],
+   [0.25, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [null, "", "black pepper", "freshly ground, to taste", "czarny pieprz", "świeżo mielony, do smaku"]
+  ]},
+  {"en": "For coating and frying", "pl": "Panierka i smażenie", "items": [
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "", "egg", "beaten", "jajko", "roztrzepane"],
+   [80, "g", "panko breadcrumbs", "", "panierka panko", ""],
+   [1000, "ml", "groundnut oil", "for deep frying; rapeseed oil works too", "olej arachidowy", "do smażenia, może być też rzepakowy"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "tbsp", "English mustard", "or another hot mustard", "musztarda angielska", "albo inna ostra"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 7,
+   "en": ["Boil the eggs", "Bring a pan of water to the boil. Lower in the 4 eggs with a spoon and boil for 6 and a half minutes. Move them straight into a bowl of iced water and leave until completely cold."],
+   "pl": ["Ugotuj jajka", "Zagotuj wodę w rondlu. Łyżką włóż do niej 4 jajka i gotuj 6 i pół minuty. Od razu przełóż je do miski z wodą i lodem i zostaw, aż całkiem ostygną."]},
+  {"timer": null,
+   "en": ["Peel the eggs", "Crack the shells all over and peel the eggs carefully under running water, as the whites are still soft. Pat dry with kitchen paper."],
+   "pl": ["Obierz jajka", "Skorupki obtłucz ze wszystkich stron i ostrożnie obierz jajka pod bieżącą wodą, bo białka są jeszcze delikatne. Osusz je papierowym ręcznikiem."]},
+  {"timer": null,
+   "en": ["Season the sausage meat", "Mix the sausage meat with the parsley, shallot, wholegrain mustard, nutmeg and plenty of black pepper. The sausages are already salted, so there is no need to add more."],
+   "pl": ["Dopraw mięso", "Mięso z kiełbasy wymieszaj z natką, szalotką, musztardą z całymi ziarnami, gałką i sporą ilością pieprzu. Nie dosalaj, bo kiełbasa jest już słona."]},
+  {"timer": 20,
+   "en": ["Wrap and chill", "Divide the meat into 4 portions. With wet hands, flatten one into a thin round, put an egg in the middle and close the meat around it, smoothing over the seams. Repeat with the rest, then chill for 20 minutes."],
+   "pl": ["Owiń jajka i schłodź", "Podziel mięso na 4 porcje. Mokrymi dłońmi rozpłaszcz jedną na cienki placek, połóż na środku jajko, zawiń je w mięso i wygładź łączenia. Tak samo zrób z pozostałymi i wstaw wszystkie na 20 minut do lodówki."]},
+  {"timer": null,
+   "en": ["Coat in panko", "Put the flour, the beaten egg and the panko in three shallow dishes. Roll each wrapped egg in the flour, then in the egg, then in the panko, pressing the crumbs on lightly."],
+   "pl": ["Opanieruj", "Do trzech płytkich talerzy wsyp mąkę, wlej roztrzepane jajko i wsyp panko. Obtaczaj każde jajko kolejno w mące, jajku i panko, lekko dociskając panierkę."]},
+  {"timer": 16,
+   "en": ["Fry until crisp", "Pour the oil into a small, deep pan, no more than half full, and heat it to 170°C. Fry two Scotch eggs at a time for 7–8 minutes, turning them often, until deep golden and the meat has reached 74°C. Drain on a wire rack."],
+   "pl": ["Usmaż na chrupko", "Wlej olej do wąskiego, głębokiego rondla, najwyżej do połowy wysokości, i rozgrzej do 170°C. Smaż po dwa jajka przez 7–8 minut, często obracając, aż będą ciemnozłote, a mięso osiągnie 74°C. Odsącz na kratce."]},
+  {"timer": 5,
+   "en": ["Rest and serve", "Leave to rest for 5 minutes, then cut in half and serve warm with the English mustard."],
+   "pl": ["Odczekaj i podaj", "Odstaw na 5 minut, potem przekrój na połówki i podaj ciepłe, z musztardą angielską."]}
+ ]
+}

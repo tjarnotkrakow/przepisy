@@ -1,0 +1,73 @@
+{
+ "slug": "basbousa",
+ "category": "Dessert",
+ "country": "Egypt",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 45, "rest": 130},
+ "serves": 12,
+ "kcal_est": 365,
+ "en": {
+  "title": "Basbousa",
+  "subtitle": "Semolina and coconut tray cake, cut into diamonds and soaked in lemon syrup",
+  "cuisine": "Egyptian",
+  "tags": ["cake", "coconut", "make ahead", "festive"],
+  "intro": "There are no eggs in basbousa and no flour either, just semolina, butter and yoghurt. It bakes into a low, grainy cake that drinks syrup like a sponge and still keeps its shape. Egyptian pastry shops sell it by the kilo from huge round trays, and at home it is baked for Eid and for guests. The lemon in the syrup keeps the sweetness in check.",
+  "chef_tip": "Cold syrup on a hot cake is the rule: it sinks in evenly and the top stays firm. Greasing the tin with tahini is an old Egyptian habit; it stops the cake sticking and leaves a faint sesame taste on the base.",
+  "make_ahead": "Bake it the day before; the syrup spreads through the cake overnight. Covered, at room temperature, it keeps for 4 days.",
+  "pairing": "Strong black tea, or small cups of cardamom coffee.",
+  "inspired_by": "Egyptian pastry shops"
+ },
+ "pl": {
+  "title": "Basbousa",
+  "subtitle": "Ciasto z kaszy manny i kokosa, krojone w romby i nasączone syropem cytrynowym",
+  "cuisine": "egipska",
+  "tags": ["ciasto", "kokos", "do zrobienia wcześniej", "na święta"],
+  "intro": "Zwykła kasza manna, masło i jogurt, ani jednego jajka. Z piekarnika wychodzi niskie, lekko ziarniste ciasto, które wciąga syrop jak gąbka, a mimo to trzyma kształt. W egipskich cukierniach sprzedaje się je na wagę z wielkich okrągłych blach, a w domach piecze na święto kończące ramadan i dla gości. Dzięki cytrynie w syropie nie jest przesadnie słodkie.",
+  "chef_tip": "Gorące ciasto polewaj zawsze zimnym syropem: wsiąknie równo, a wierzch nie rozmięknie. Smarowanie formy tahini to stary egipski zwyczaj. Ciasto nie przywiera, a spód ma lekki smak sezamu.",
+  "make_ahead": "Najlepiej upiec dzień wcześniej, bo przez noc syrop rozejdzie się po całym cieście. Pod przykryciem, w temperaturze pokojowej, postoi 4 dni.",
+  "pairing": "Mocna czarna herbata albo mała kawa z kardamonem.",
+  "inspired_by": "egipskie cukiernie"
+ },
+ "ingredients": [
+  {"en": "For the syrup", "pl": "Syrop", "items": [
+   [250, "g", "granulated sugar", "", "cukier", ""],
+   [200, "ml", "water", "", "woda", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""]
+  ]},
+  {"en": "For the cake", "pl": "Ciasto", "items": [
+   [350, "g", "semolina", "coarse, not instant", "kasza manna", "jak najgrubsza, nie błyskawiczna"],
+   [120, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [50, "g", "desiccated coconut", "", "wiórki kokosowe", ""],
+   [1.5, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [130, "g", "unsalted butter", "melted", "masło", "roztopione"],
+   [250, "g", "plain yoghurt", "at room temperature", "jogurt naturalny", "w temperaturze pokojowej"],
+   [1, "tbsp", "tahini", "for greasing the tin", "tahini", "do posmarowania formy"],
+   [24, "", "blanched almonds", "about 30 g in total", "migdały blanszowane", "ok. 30 g"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 6,
+   "en": ["Boil the syrup", "Bring the granulated sugar and water to the boil, stirring until the sugar dissolves. Add the lemon juice and simmer for 6 minutes without stirring, until lightly syrupy. Take off the heat and leave to go cold while you make the cake."],
+   "pl": ["Ugotuj syrop", "Zagotuj wodę ze zwykłym cukrem i mieszaj, aż się rozpuści. Wlej sok z cytryny i gotuj na małym ogniu 6 minut, już bez mieszania, aż syrop trochę zgęstnieje. Odstaw, niech wystygnie, zanim ciasto się upiecze."]},
+  {"timer": null,
+   "en": ["Coat the semolina", "Heat the oven to 180°C fan and brush a 20 × 30 cm tin with the tahini. Mix the semolina, caster sugar, coconut, baking powder and salt. Pour in the melted butter and rub it through with your fingertips until every grain is greasy, like wet sand."],
+   "pl": ["Natłuść kaszę", "Rozgrzej piekarnik do 180°C z termoobiegiem, a formę 20 × 30 cm posmaruj tahini. Wymieszaj kaszę mannę, drobny cukier, wiórki, proszek do pieczenia i sól. Wlej roztopione masło i rozcieraj wszystko palcami, aż masa będzie jak mokry piasek, a każde ziarenko się natłuści."]},
+  {"timer": 10,
+   "en": ["Add the yoghurt", "Stir in the yoghurt with a spoon, just until no dry patches are left; long mixing makes the cake heavy. Spread the thick batter in the tin, smooth the top with a wet hand and leave for 10 minutes so that the semolina swells a little."],
+   "pl": ["Dodaj jogurt", "Dołóż jogurt i wymieszaj łyżką tylko do połączenia, bo długo mieszane ciasto wyjdzie ciężkie. Gęstą masę rozprowadź w formie i wygładź mokrą dłonią. Zostaw na 10 minut, żeby kasza lekko napęczniała."]},
+  {"timer": null,
+   "en": ["Mark the diamonds", "With an oiled or wet knife, cut the batter lengthways into strips and then diagonally, to make about 24 diamonds. Press an almond into the middle of each."],
+   "pl": ["Zaznacz romby", "Zwilżonym nożem potnij surową masę wzdłuż na paski, a potem na skos, tak żeby wyszły mniej więcej 24 romby. W środek każdego wciśnij migdał."]},
+  {"timer": 35,
+   "en": ["Bake until deep golden", "Bake for 33–35 minutes, until the top is an even golden brown and the edges have come away from the tin. If the middle is still pale, give it 2–3 minutes under the grill, but do not walk away."],
+   "pl": ["Upiecz na złoto", "Piecz 33–35 minut, aż wierzch równo się zrumieni, a brzegi odejdą od formy. Jeśli środek jest jeszcze blady, włącz grill na 2–3 minuty i nie odchodź od piekarnika."]},
+  {"timer": null,
+   "en": ["Pour on the syrup", "As soon as the cake comes out, run a knife along the marked lines again and spoon the cold syrup over it, a little at a time. It will hiss and pool on top at first, then sink in within a few minutes."],
+   "pl": ["Polej syropem", "Zaraz po wyjęciu przejedź nożem jeszcze raz po nacięciach i polewaj gorące ciasto zimnym syropem, łyżka po łyżce. Najpierw zasyczy i zbierze się na wierzchu, a po kilku minutach wsiąknie."]},
+  {"timer": 120,
+   "en": ["Let it soak", "Leave the basbousa in the tin for at least 2 hours, until completely cool. Lift out the diamonds with a small spatula and serve two per person."],
+   "pl": ["Odstaw do nasiąknięcia", "Zostaw basbousę w formie na co najmniej 2 godziny, aż zupełnie ostygnie. Romby wyjmuj małą łopatką i podawaj po dwa na osobę."]}
+ ]
+}

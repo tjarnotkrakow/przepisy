@@ -1,0 +1,81 @@
+{
+ "slug": "asopao-de-pollo",
+ "category": "Soup",
+ "country": "Puerto Rico",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 75, "rest": 0},
+ "serves": 6,
+ "kcal_est": 560,
+ "en": {
+  "title": "Asopao de Pollo",
+  "subtitle": "Soupy rice with chicken, ham, olives and peas, topped with roasted pepper",
+  "cuisine": "Puerto Rican",
+  "tags": ["chowder", "chicken", "rice", "one pot"],
+  "intro": "Asopao sits halfway between a soup and a risotto: loose enough for a spoon, thick enough to fill you up. Puerto Ricans cook it on rainy days, when there are guests to feed from one chicken, and late at night around Christmas. The flavour comes from sofrito, a green paste of pepper, onion, garlic and coriander, with olives and ham for salt.",
+  "chef_tip": "Serve it the minute the rice is done. The grains go on soaking up the broth, and after half an hour the soup is a porridge. That is why the rice goes in last, when everyone is already in the kitchen.",
+  "make_ahead": "Cook the soup up to the rice and keep it in the fridge for 2 days. Bring it to the boil and add the rice 25 minutes before you want to eat. Leftover asopao needs a good splash of stock.",
+  "pairing": "Slices of avocado, tostones and a cold lager or malt drink.",
+  "inspired_by": "Puerto Rican home cooking"
+ },
+ "pl": {
+  "title": "Asopao de pollo",
+  "subtitle": "Gęsta zupa ryżowa z kurczakiem, szynką, oliwkami i groszkiem, z pieczoną papryką",
+  "cuisine": "portorykańska",
+  "tags": ["gęsta zupa", "kurczak", "ryż", "z jednego garnka"],
+  "intro": "Coś pomiędzy zupą a risotto: na tyle rzadkie, że je się łyżką, i na tyle gęste, że starcza za cały obiad. W Portoryko gotuje się asopao w deszczowe dni, dla niespodziewanych gości i późno w nocy w okolicach Bożego Narodzenia. Smak robi sofrito, czyli zielona pasta z papryki, cebuli, czosnku i kolendry, a soli dodają szynka i oliwki.",
+  "chef_tip": "Podawaj, gdy tylko ryż zmięknie. Ziarna cały czas chłoną wywar i po pół godzinie z zupy robi się papka. Dlatego wsyp ryż dopiero wtedy, kiedy wszyscy już są w domu.",
+  "make_ahead": "Zupę bez ryżu możesz ugotować i trzymać w lodówce 2 dni. Potem ją zagotuj i wsyp ryż 25 minut przed jedzeniem. Do odgrzewanego asopao dolej sporo bulionu.",
+  "pairing": "Plasterki awokado, tostones, czyli smażone zielone plantany, i zimne jasne piwo albo napój słodowy.",
+  "inspired_by": "portorykańska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [1200, "g", "bone-in chicken thighs", "6 pieces, skin removed", "udka kurczaka z kością i skórą", "6 sztuk, skóra do zdjęcia"],
+   [1, "tsp", "dried oregano", "", "suszone oregano", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the sofrito", "pl": "Sofrito", "items": [
+   [1, "", "green pepper", "about 200 g, in chunks", "zielona papryka", "ok. 200 g, w kawałkach"],
+   [1, "", "onion", "about 150 g, in chunks", "cebula", "ok. 150 g, w kawałkach"],
+   [5, "", "garlic cloves", "peeled", "ząbków czosnku", "obranych"],
+   [25, "g", "fresh coriander", "with stalks; or half coriander, half culantro", "świeża kolendra", "z łodyżkami; albo pół na pół z culantro"]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [3, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "tsp", "annatto seeds", "or 1 tsp sweet paprika, added with the sofrito", "nasiona annato", "albo 1 łyżeczka słodkiej papryki, dodana razem z sofrito"],
+   [100, "g", "cooked ham", "in 1 cm cubes", "szynka gotowana", "w kostce o boku 1 cm"],
+   [250, "g", "passata", "", "passata pomidorowa", ""],
+   [2000, "ml", "chicken stock", "lightly salted", "bulion drobiowy", "lekko solony"],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [250, "g", "short-grain rice", "", "ryż krótkoziarnisty", ""],
+   [80, "g", "green olives", "pitted", "zielone oliwki", "bez pestek"],
+   [150, "g", "frozen peas", "", "groszek mrożony", ""],
+   [120, "g", "roasted red peppers in a jar", "drained, cut into strips", "pieczona papryka ze słoika", "odsączona, w paskach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Season the chicken", "Pull the skin off the chicken thighs and rub the meat with the oregano, salt and pepper. Leave it at room temperature while you prepare the rest."],
+   "pl": ["Przypraw kurczaka", "Z udek zdejmij skórę, a mięso natrzyj oregano, solą i pieprzem. Zostaw na blacie na czas przygotowania reszty."]},
+  {"timer": null,
+   "en": ["Blend the sofrito", "Set aside a few coriander leaves for the top. Put the rest with the green pepper, onion and garlic in a blender and chop to a coarse, wet paste."],
+   "pl": ["Zrób sofrito", "Odłóż kilka listków kolendry do posypania. Resztę wrzuć do blendera z zieloną papryką, cebulą i czosnkiem i zmiksuj na wilgotną, niezbyt gładką pastę."]},
+  {"timer": 8,
+   "en": ["Colour the oil and brown the meat", "Warm the olive oil and annatto seeds in a large pot over low heat for 2–3 minutes, until the oil turns orange, then remove the seeds with a spoon. Raise the heat to medium-high and brown the chicken for 4 minutes on each side. Lift it out."],
+   "pl": ["Zabarw oliwę i obsmaż mięso", "W dużym garnku podgrzewaj oliwę z nasionami annato 2–3 minuty na małym ogniu, aż zrobi się pomarańczowa, po czym wyłów nasiona łyżką. Zwiększ ogień i obsmaż kurczaka po 4 minuty z każdej strony. Wyjmij go z garnka."]},
+  {"timer": 6,
+   "en": ["Fry the sofrito", "Put the ham and the sofrito into the same pot and cook over medium heat for 6 minutes, scraping the bottom, until the liquid has gone and the paste smells sweet rather than sharp."],
+   "pl": ["Podsmaż sofrito", "Do tego samego garnka włóż szynkę i sofrito. Smaż 6 minut na średnim ogniu, zeskrobując z dna to, co przywarło. Płyn ma odparować, a pasta stracić ostry zapach surowej cebuli."]},
+  {"timer": 25,
+   "en": ["Simmer the chicken", "Add the passata, stock and bay leaf and return the chicken to the pot. Bring to the boil, cover and simmer for 25 minutes, until the meat is tender and comes off the bone (at least 74°C inside)."],
+   "pl": ["Ugotuj kurczaka", "Wlej passatę i bulion, dodaj liść laurowy i włóż z powrotem kurczaka. Zagotuj, przykryj i gotuj 25 minut na małym ogniu, aż mięso będzie miękkie i zacznie odchodzić od kości (w środku co najmniej 74°C)."]},
+  {"timer": 18,
+   "en": ["Cook the rice", "Lift out the chicken and stir the rice into the boiling broth. Simmer for 15–18 minutes over medium-low heat, uncovered, stirring every few minutes so that it does not stick. Meanwhile pull the meat off the bones in large pieces."],
+   "pl": ["Wsyp ryż", "Wyjmij kurczaka, a do wrzącego wywaru wsyp ryż. Gotuj 15–18 minut bez przykrycia na dość małym ogniu i co kilka minut mieszaj, żeby nie przywarł. Przez ten czas oddziel mięso od kości, w dużych kawałkach."]},
+  {"timer": 4,
+   "en": ["Finish and serve", "Add the peas, olives and chicken and cook for 3–4 minutes. The asopao should flow on the plate; if it stands still, add some hot water. Remove the bay leaf, check the salt and ladle into bowls. Top with the roasted pepper and the coriander leaves and serve immediately."],
+   "pl": ["Dokończ i podaj", "Dodaj groszek, oliwki i mięso i gotuj 3–4 minuty. Asopao powinno się rozlewać na talerzu. Jeśli stoi, dolej gorącej wody. Wyjmij liść laurowy, sprawdź, czy zupa jest dość słona, i nalej do misek. Na wierzch połóż paski pieczonej papryki i listki kolendry. Podawaj natychmiast."]}
+ ]
+}

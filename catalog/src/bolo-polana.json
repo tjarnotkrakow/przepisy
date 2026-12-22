@@ -1,0 +1,69 @@
+{
+ "slug": "bolo-polana",
+ "category": "Dessert",
+ "country": "Mozambique",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 75, "rest": 60},
+ "serves": 12,
+ "kcal_est": 400,
+ "en": {
+  "title": "Bolo Polana",
+  "subtitle": "Moist cashew and potato cake with lemon and orange zest",
+  "cuisine": "Mozambican",
+  "tags": ["cake", "nuts", "citrus", "for guests"],
+  "intro": "Polana is a district of Maputo, and the cake that carries its name is built on ground cashews, long one of Mozambique's main crops, and mashed potato. You will not taste the potato, but it keeps the crumb moist for days, while the ground nuts make it dense and buttery, a little like marzipan. Lemon and orange zest stop it from being heavy.",
+  "chef_tip": "Press the potatoes through a ricer or sieve while hot. A food processor makes them gluey, and lumps will show up in the baked cake.",
+  "make_ahead": "Bake it the day before: overnight the cake settles and slices cleanly. Wrapped, it keeps for 4 days at cool room temperature.",
+  "pairing": "Strong black coffee, or a small glass of Madeira.",
+  "inspired_by": "the cakes of Maputo's Polana district"
+ },
+ "pl": {
+  "title": "Bolo Polana",
+  "subtitle": "Wilgotne ciasto z nerkowców i ziemniaków, ze skórką z cytryny i pomarańczy",
+  "cuisine": "mozambicka",
+  "tags": ["ciasto", "orzechy", "cytrusy", "dla gości"],
+  "intro": "Ziemniaki w cieście? W Maputo nikogo to nie dziwi. Nie czuć ich wcale, za to dzięki nim bolo Polana przez kilka dni pozostaje wilgotne. Reszta to głównie mielone nerkowce i masło, więc ciasto jest zwarte i maślane, trochę jak marcepan, a skórka z cytryny i pomarańczy dodaje mu świeżości. Nazwę ma po tamtejszej dzielnicy Polana.",
+  "chef_tip": "Gorące ziemniaki przeciśnij przez praskę albo sito. W malakserze zrobią się kleiste, a grudki będzie widać w upieczonym cieście.",
+  "make_ahead": "Upiecz ciasto dzień wcześniej, bo po nocy lepiej się kroi. Zawinięte postoi 4 dni w chłodnym miejscu.",
+  "pairing": "Mocna czarna kawa albo kieliszek madery.",
+  "inspired_by": "domowe wypieki z Maputo"
+ },
+ "ingredients": [
+  {"en": "For the cake", "pl": "Ciasto", "items": [
+   [300, "g", "floury potatoes", "peeled weight, cut into chunks", "ziemniaki mączyste", "waga po obraniu, pokrojone w kawałki"],
+   [250, "g", "cashews", "unsalted, unroasted", "orzechy nerkowca", "niesolone, nieprażone"],
+   [60, "g", "plain flour", "", "mąka pszenna", ""],
+   [200, "g", "unsalted butter", "soft, plus a little for the tin", "masło", "miękkie, plus trochę do formy"],
+   [220, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [5, "", "eggs", "medium, separated", "jajek", "rozmiar M, osobno białka i żółtka"],
+   [2, "tsp", "lemon zest", "", "skórka otarta z cytryny", ""],
+   [2, "tsp", "orange zest", "", "skórka otarta z pomarańczy", ""],
+   [2, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the top", "pl": "Na wierzch", "items": [
+   [50, "g", "cashews", "whole", "orzechy nerkowca", "całe"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Boil and mash the potatoes", "Boil the potatoes in unsalted water for 15–20 minutes, until tender. Drain, return to the hot pot for 1 minute to dry, then press through a ricer or sieve. Spread the mash out and let it cool until just warm."],
+   "pl": ["Ugotuj ziemniaki", "Gotuj ziemniaki w nieosolonej wodzie 15–20 minut, aż będą miękkie. Odcedź, wstaw jeszcze na 1 minutę do gorącego garnka, żeby odparowały, i przeciśnij przez praskę lub sito. Rozłóż na talerzu i poczekaj, aż będą ledwie ciepłe."]},
+  {"timer": null,
+   "en": ["Grind the cashews", "Heat the oven to 160°C fan. Butter a 23 cm springform tin and line the base with baking paper. Grind the 250 g cashews with the flour in a food processor until fine; the flour keeps them from turning oily."],
+   "pl": ["Zmiel nerkowce", "Rozgrzej piekarnik do 160°C z termoobiegiem. Posmaruj masłem tortownicę o średnicy 23 cm i wyłóż dno papierem do pieczenia. Zmiel 250 g nerkowców razem z mąką w malakserze. Dzięki mące orzechy nie puszczą tłuszczu."]},
+  {"timer": null,
+   "en": ["Cream butter, sugar and yolks", "Separate the eggs. Beat the butter with 170 g of the sugar for 4 minutes, until pale and fluffy. Beat in the egg yolks one at a time, then the lemon and orange zest and the vanilla. Mix in the potato until there are no streaks left."],
+   "pl": ["Utrzyj masło z żółtkami", "Oddziel białka od żółtek. Ucieraj masło ze 170 g cukru przez 4 minuty, aż będzie jasne i puszyste. Dodawaj po jednym żółtku, potem skórkę z cytryny i pomarańczy oraz wanilię. Na koniec dodaj ziemniaki i miksuj, aż masa będzie jednolita."]},
+  {"timer": null,
+   "en": ["Whisk and fold", "In a clean bowl whisk the egg whites with the salt to soft peaks. Rain in the remaining 50 g sugar and whisk until glossy. Stir the ground cashews into the butter mixture, loosen it with a third of the whites, then fold in the rest with a spatula."],
+   "pl": ["Dodaj pianę z białek", "W czystej misce ubij białka ze szczyptą soli na miękką pianę. Wsyp stopniowo pozostałe 50 g cukru i ubijaj, aż zacznie błyszczeć. Do masy maślanej wmieszaj zmielone nerkowce, potem jedną trzecią piany, żeby ją rozluźnić, a resztę połącz delikatnie szpatułką."]},
+  {"timer": 55,
+   "en": ["Bake", "Scrape the batter into the tin, level it and arrange the 50 g whole cashews on top. Bake for 50–55 minutes, until deep golden and a skewer comes out clean or with a few moist crumbs. Cover with foil after 35 minutes if it browns too fast."],
+   "pl": ["Upiecz ciasto", "Przełóż masę do formy, wyrównaj i ułóż na wierzchu 50 g całych nerkowców. Piecz 50–55 minut na mocno złoty kolor. Wbity patyczek ma być suchy albo oblepiony tylko kilkoma wilgotnymi okruszkami. Jeśli wierzch za szybko ciemnieje, po 35 minutach przykryj go folią aluminiową."]},
+  {"timer": 60,
+   "en": ["Cool and slice", "Leave the cake in the tin for 15 minutes; it will sink slightly, which is normal. Run a knife around the edge, remove the ring and cool for another 45 minutes. Cut into 12 thin slices."],
+   "pl": ["Wystudź i pokrój", "Zostaw ciasto w formie na 15 minut. Trochę opadnie i tak ma być. Obkrój brzeg nożem, zdejmij obręcz i studź jeszcze 45 minut. Pokrój na 12 niedużych kawałków."]}
+ ]
+}

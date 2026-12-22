@@ -1,0 +1,89 @@
+{
+ "slug": "mohinga",
+ "category": "Soup",
+ "country": "Myanmar",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 50, "cook": 95, "rest": 240},
+ "serves": 6,
+ "kcal_est": 680,
+ "en": {
+  "title": "Mohinga",
+  "subtitle": "Catfish and lemongrass soup thickened with toasted chickpea flour, over rice vermicelli",
+  "cuisine": "Burmese",
+  "tags": ["fish", "noodles", "breakfast", "chowder"],
+  "intro": "Street sellers in Yangon ladle out mohinga from dawn, and by mid-morning many of them have sold the lot. The fish is cooked with lemongrass, ginger and turmeric until it falls apart, then goes back into its own stock, which toasted chickpea flour turns into something between a soup and a sauce. What you put on top matters as much: boiled egg, lime, chilli and a crisp split-pea fritter.",
+  "chef_tip": "Burmese cooks also add slices of banana stem, which is almost impossible to find in Poland; the small whole onions, just as traditional, are enough. If the catfish has a muddy smell, rub it with salt and a little lime, leave for 10 minutes and rinse.",
+  "make_ahead": "The soup is better on the second day. Keep it for up to 2 days in the fridge and thin it with water when reheating, because the flour goes on thickening. Fry the fritters on the day.",
+  "pairing": "Strong tea with sweetened condensed milk, as in a Burmese tea shop.",
+  "inspired_by": "breakfast stalls in Yangon"
+ },
+ "pl": {
+  "title": "Mohinga",
+  "subtitle": "Gęsta zupa z suma z trawą cytrynową i prażoną mąką z ciecierzycy, z makaronem ryżowym",
+  "cuisine": "birmańska",
+  "tags": ["ryby", "kluski i nudle", "na śniadanie", "gęsta zupa"],
+  "intro": "W Rangunie mohingę sprzedaje się na ulicy od świtu, a przed południem wiele garnków jest już pustych. Sum gotuje się z trawą cytrynową, imbirem i kurkumą, aż się rozpadnie, i wraca do własnego wywaru, zagęszczonego prażoną mąką z ciecierzycy. Równie ważne jest to, co trafia na wierzch: jajko, limonka, chili i chrupiący placuszek z łuskanego grochu.",
+  "chef_tip": "W Birmie do zupy trafiają też plasterki łodygi bananowca, w Polsce prawie nie do zdobycia; wystarczą małe cebulki, równie tradycyjne. Jeśli sum pachnie mułem, natrzyj go solą z odrobiną limonki, po 10 minutach opłucz i osusz.",
+  "make_ahead": "Drugiego dnia zupa jest jeszcze lepsza. W lodówce postoi 2 dni, ale przy odgrzewaniu dolej wody, bo mąka wciąż ją zagęszcza. Placuszki usmaż w dniu podania.",
+  "pairing": "Mocna herbata ze słodzonym mlekiem skondensowanym, jak w birmańskiej herbaciarni.",
+  "inspired_by": "śniadaniowe stragany Rangunu"
+ },
+ "ingredients": [
+  {"en": "For the fish soup", "pl": "Zupa", "items": [
+   [700, "g", "catfish fillet", "or tilapia, or another white fish", "filet z suma", "albo tilapia lub inna biała ryba"],
+   [2200, "ml", "water", "200 ml of it cold, for the flour", "woda", "w tym 200 ml zimnej do rozmieszania mąki"],
+   [3, "", "lemongrass stalks", "", "łodygi trawy cytrynowej", ""],
+   [40, "g", "fresh ginger", "peeled", "świeży imbir", "obrany"],
+   [1.25, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [2, "", "onions", "about 150 g each, roughly chopped", "cebule", "po ok. 150 g, grubo pokrojone"],
+   [6, "", "garlic cloves", "", "ząbków czosnku", ""],
+   [5, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [2, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [70, "g", "gram flour", "", "mąka z ciecierzycy", ""],
+   [90, "g", "rice flour", "30 g for the soup, 60 g for the fritters", "mąka ryżowa", "30 g do zupy, 60 g do placuszków"],
+   [200, "g", "pearl onions", "peeled, or very small shallots", "małe cebulki (perłowe)", "obrane, albo bardzo małe szalotki"],
+   [4, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [1, "tsp", "black pepper", "freshly ground", "czarny pieprz", "świeżo zmielony"]
+  ]},
+  {"en": "Split-pea fritters", "pl": "Placuszki z grochu", "items": [
+   [120, "g", "yellow split peas", "", "żółty groch łuskany", ""],
+   [90, "ml", "water", "cold, plus more for soaking", "woda", "zimna; dodatkowa do namoczenia"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [350, "ml", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [420, "g", "rice vermicelli", "dry weight", "cienki makaron ryżowy (vermicelli)", "waga suchego"],
+   [6, "", "eggs", "", "jajek", ""],
+   [20, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [2, "", "limes", "cut into wedges", "limonki", "pokrojone w cząstki"],
+   [2, "tsp", "chilli flakes", "", "płatki chili", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 240,
+   "en": ["Soak the peas", "Cover the split peas with plenty of cold water and leave for 4 hours, or overnight. They are ready when you can split one with a fingernail. Drain them well."],
+   "pl": ["Namocz groch", "Zalej groch dużą ilością zimnej wody i zostaw na 4 godziny albo na całą noc. Jest gotowy, gdy ziarno da się przełamać paznokciem. Dobrze go odcedź."]},
+  {"timer": 15,
+   "en": ["Poach the fish", "Bruise 1 lemongrass stalk and slice 15 g of the ginger. Bring 2000 ml of the water to a simmer with both and 0.5 teaspoon of the turmeric. Slip in the catfish and cook very gently for 12–15 minutes, until it flakes. Lift it out, break it into flakes and check for bones; strain the stock and keep it."],
+   "pl": ["Ugotuj rybę", "Zgnieć 1 łodygę trawy cytrynowej i pokrój w plasterki 15 g imbiru. Włóż je do garnka z 2000 ml wody i 0,5 łyżeczki kurkumy i podgrzewaj, aż woda zacznie pyrkać. Włóż rybę i gotuj na bardzo małym ogniu 12–15 minut, aż będzie się rozpadać. Wyjmij ją, podziel na płatki i sprawdź, czy nie ma ości. Wywar przecedź i zachowaj."]},
+  {"timer": 8,
+   "en": ["Toast the flours", "Tip the gram flour and 30 g of the rice flour into a dry pan and stir over medium heat for 6–8 minutes, until the mixture is sand-coloured and smells of roasted nuts. Leave to cool, then whisk with the 200 ml cold water until smooth."],
+   "pl": ["Upraż mąkę", "Wsyp na suchą patelnię mąkę z ciecierzycy i 30 g mąki ryżowej. Praż na średnim ogniu, mieszając, 6–8 minut, aż nabierze koloru piasku i zapachnie orzechami. Przestudź i rozmieszaj z 200 ml zimnej wody, żeby nie było grudek."]},
+  {"timer": 15,
+   "en": ["Fry the paste", "Slice the tender part of the other 2 lemongrass stalks and blend with the onions, garlic and remaining 25 g of ginger. Fry in the 5 tablespoons of oil over medium heat for 10–12 minutes, until the water has gone and the oil separates. Add the paprika, 0.5 teaspoon of turmeric and the fish and fry for 3 minutes more."],
+   "pl": ["Podsmaż pastę", "Miękką część pozostałych 2 łodyg trawy cytrynowej pokrój i zmiksuj z cebulą, czosnkiem i resztą imbiru (25 g). Smaż na 5 łyżkach oleju na średnim ogniu 10–12 minut, aż woda odparuje, a olej się oddzieli. Dodaj paprykę, 0,5 łyżeczki kurkumy i rybę i smaż jeszcze 3 minuty."]},
+  {"timer": 30,
+   "en": ["Simmer the soup", "Pour the stock over the fish and bring to the boil. Whisk in the flour mixture in a thin stream, add the pearl onions, fish sauce and pepper, and simmer for 30 minutes. Stir along the bottom often, because the flour catches. The soup should coat a spoon but still pour easily."],
+   "pl": ["Ugotuj zupę", "Zalej rybę wywarem i zagotuj. Cienkim strumieniem wlej rozmieszaną mąkę, cały czas mieszając trzepaczką. Dodaj małe cebulki, sos rybny i pieprz i gotuj 30 minut na małym ogniu. Często mieszaj po dnie, bo mąka łatwo przywiera. Zupa powinna oblepiać łyżkę, ale swobodnie się lać."]},
+  {"timer": null,
+   "en": ["Fry the fritters", "Mix the remaining 60 g of rice flour with the 90 ml water, the salt and the last 0.25 teaspoon of turmeric, then stir in the peas. Heat the frying oil to 175°C in a small deep pan. Slide in tablespoons of batter, flatten them and fry for about 4 minutes, turning once, until deep golden and hard to the touch. Drain on paper."],
+   "pl": ["Usmaż placuszki", "Wymieszaj pozostałe 60 g mąki ryżowej z 90 ml wody, solą i resztą kurkumy (0,25 łyżeczki), a potem dodaj groch. W małym głębokim rondlu rozgrzej olej do smażenia do 175°C. Kładź po łyżce masy, spłaszczaj i smaż około 4 minut, raz odwracając, aż placuszki będą ciemnozłote i twarde. Odsącz na papierze."]},
+  {"timer": 9,
+   "en": ["Cook the eggs and noodles", "Boil the eggs for 9 minutes, cool under cold water, peel and quarter. Cook the vermicelli in boiling water for as long as the packet says, usually 2–4 minutes, then rinse in cold water and drain well."],
+   "pl": ["Ugotuj jajka i makaron", "Jajka gotuj 9 minut, ostudź w zimnej wodzie, obierz i pokrój w ćwiartki. Makaron gotuj we wrzątku tak długo, jak podano na opakowaniu, zwykle 2–4 minuty. Przepłucz zimną wodą i dobrze odsącz."]},
+  {"timer": null,
+   "en": ["Assemble the bowls", "Divide the noodles between six bowls and pour over the very hot soup. Top each with a boiled egg, coriander and crumbled fritters. Pass round the lime wedges and chilli flakes, so that everyone can sharpen their own bowl."],
+   "pl": ["Złóż miski", "Rozłóż makaron do sześciu misek i zalej bardzo gorącą zupą. Na każdą porcję daj jajko, kolendrę i pokruszone placuszki. Limonkę i płatki chili podaj osobno, żeby każdy doprawił zupę po swojemu."]}
+ ]
+}

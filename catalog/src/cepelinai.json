@@ -1,0 +1,84 @@
+{
+ "slug": "cepelinai",
+ "category": "Main",
+ "country": "Lithuania",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 75, "cook": 90, "rest": 0},
+ "serves": 5,
+ "kcal_est": 890,
+ "en": {
+  "title": "Cepelinai",
+  "subtitle": "Large potato dumplings stuffed with pork, with bacon, onion and soured cream sauce",
+  "cuisine": "Lithuanian",
+  "tags": ["dumplings", "potatoes", "pork", "comfort food"],
+  "intro": "The shape gave them the name: these dumplings look like Zeppelin airships, and two of them ground most people for the afternoon. The dough is almost pure potato, raw and cooked, held together by the starch that settles in the squeezed-out liquid. It turns greyish and springy when boiled, which is exactly right.",
+  "chef_tip": "Dry potatoes make good cepelinai, so squeeze the raw ones until your hands ache. Boil one small test dumpling first; if it goes ragged in the water, work another tablespoon of starch into the dough.",
+  "make_ahead": "Raw dumplings discolour, so boil them all at once. Halve the leftovers lengthwise the next day and fry them in butter until crisp; many people like them better that way.",
+  "pairing": "A light Lithuanian beer, or cold kefir.",
+  "inspired_by": "Lithuanian Sunday lunches"
+ },
+ "pl": {
+  "title": "Cepeliny",
+  "subtitle": "Wielkie kluski ziemniaczane z mięsem, polane skwarkami z cebulą i śmietaną",
+  "cuisine": "litewska",
+  "tags": ["pierożki", "ziemniaki", "wieprzowina", "comfort food"],
+  "intro": "Kształtem przypominają sterowce Zeppelina i stąd ich nazwa. Dwie sztuki to porcja, po której nikt nie pyta o deser. Z naszymi kartaczami są blisko spokrewnione: ciasto jest z surowych i gotowanych ziemniaków, a trzyma je skrobia, która osiada w wyciśniętym soku. Po ugotowaniu robi się szarawe i sprężyste, i takie ma być.",
+  "chef_tip": "Surowe ziemniaki odciskaj, aż rozbolą cię ręce, bo mokre ciasto rozpłynie się w garnku. Najpierw ugotuj małą kluskę na próbę. Jeśli się strzępi, dodaj do ciasta jeszcze łyżkę skrobi.",
+  "make_ahead": "Surowe cepeliny szybko ciemnieją, więc ugotuj od razu wszystkie. Te, które zostaną, przekrój następnego dnia wzdłuż i odsmaż na maśle na chrupko.",
+  "pairing": "Lekkie jasne piwo albo zimny kefir.",
+  "inspired_by": "litewskie niedzielne obiady"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [400, "g", "pork mince", "from the shoulder", "mielona wieprzowina", "z łopatki"],
+   [1, "", "onion", "about 100 g, very finely chopped", "cebula", "ok. 100 g, bardzo drobno posiekana"],
+   [1, "", "garlic clove", "finely grated", "ząbek czosnku", "drobno starty"],
+   [2, "tsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [400, "g", "floury potatoes", "for boiling, peeled", "ziemniaki mączyste", "do ugotowania, obrane"],
+   [2000, "g", "floury potatoes", "for grating, peeled", "ziemniaki mączyste", "do starcia, obrane"],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [3, "tbsp", "potato starch", "", "skrobia ziemniaczana", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For boiling", "pl": "Do gotowania", "items": [
+   [5000, "ml", "water", "", "woda", ""],
+   [1.5, "tbsp", "coarse sea salt", "", "gruba sól morska", ""]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [200, "g", "smoked bacon", "finely diced", "wędzony boczek", "pokrojony w drobną kostkę"],
+   [1, "", "onion", "about 150 g, diced", "cebula", "ok. 150 g, pokrojona w kostkę"],
+   [250, "g", "sour cream", "", "kwaśna śmietana 18%", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Boil the first potatoes", "Boil the 400 g of potatoes in some of the water for 20–25 minutes, until soft. Drain them, put them through a ricer while hot and leave to cool."],
+   "pl": ["Ugotuj część ziemniaków", "400 g ziemniaków ugotuj w części wody do miękkości, przez 20–25 minut. Odcedź, gorące przeciśnij przez praskę i ostudź."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Knead the pork with the finely chopped onion, garlic, marjoram, 1 teaspoon of fine salt and the pepper, adding 2 tablespoons of cold water so that it stays juicy. Shape into 10 small ovals and put them in the fridge."],
+   "pl": ["Wyrób farsz", "Wyrób mięso z drobno posiekaną cebulą, czosnkiem, majerankiem, 1 łyżeczką drobnej soli i pieprzem. Dodaj 2 łyżki zimnej wody, żeby farsz był soczysty. Uformuj 10 małych, podłużnych wałeczków i włóż do lodówki."]},
+  {"timer": 10,
+   "en": ["Grate and squeeze", "Grate the 2000 g of raw potatoes on the finest holes, stirring in the lemon juice as you go. Squeeze them in portions through a cloth, as dry as you can, over a bowl. Leave the liquid to stand for 10 minutes, then pour it off carefully and keep the white starch at the bottom."],
+   "pl": ["Zetrzyj i odciśnij", "Surowe ziemniaki, całe 2000 g, zetrzyj na najdrobniejszych oczkach, od razu mieszając z sokiem z cytryny. Partiami odciskaj je mocno przez ściereczkę nad miską. Odstaw płyn na 10 minut, potem ostrożnie go odlej, a białą skrobię z dna zostaw."]},
+  {"timer": null,
+   "en": ["Knead the dough", "Put the rest of the water on to boil in your widest, deepest pot, because the dough should not wait. Add the riced potatoes, the settled starch, 2 tablespoons of the potato starch and 1.5 teaspoons of fine salt to the squeezed potatoes. Knead until the dough is even and can be moulded like clay."],
+   "pl": ["Zagnieć ciasto", "Wstaw resztę wody w najszerszym i najgłębszym garnku, jaki masz, bo ciasto nie powinno czekać. Do odciśniętych ziemniaków dodaj gotowane, skrobię z dna miski, 2 łyżki skrobi ziemniaczanej i 1,5 łyżeczki drobnej soli. Wyrabiaj, aż ciasto będzie jednolite i da się lepić jak plastelina."]},
+  {"timer": null,
+   "en": ["Shape the zeppelins", "Divide the dough into 10 pieces. With wet hands, flatten each one to about 1 cm thick, put a piece of filling in the middle and close the dough around it. Shape into a smooth oval with no cracks, because water gets in through every gap."],
+   "pl": ["Ulep cepeliny", "Podziel ciasto na 10 części. Mokrymi dłońmi spłaszcz każdą na placek gruby na około 1 cm, na środku połóż farsz i oblep go ciastem. Wygładź na podłużną kluskę bez żadnych pęknięć, bo każdą szparą wejdzie woda."]},
+  {"timer": 30,
+   "en": ["Boil gently", "Add the coarse salt to the boiling water, then stir in the last tablespoon of starch mixed with a little cold water; it protects the dumplings. Lower in 5 cepelinai and simmer very gently for 30 minutes, turning them once with a spoon, until the filling is at 74°C. Keep warm and cook the rest."],
+   "pl": ["Gotuj na małym ogniu", "Do wrzątku wsyp grubą sól i wlej ostatnią łyżkę skrobi rozmieszaną w odrobinie zimnej wody, to ochroni kluski przed rozpadnięciem. Włóż 5 cepelinów i gotuj 30 minut na małym ogniu, tak żeby woda ledwie się ruszała. Raz obróć je łyżką. Farsz ma mieć 74°C. Odłóż w ciepłe miejsce i ugotuj resztę."]},
+  {"timer": 15,
+   "en": ["Make the bacon sauce", "While the second batch cooks, start the bacon in a cold pan and fry over medium heat until crisp and most of the fat has run out. Add the diced onion and cook for another 7–8 minutes, until golden. Take off the heat."],
+   "pl": ["Usmaż skwarki", "Gdy gotuje się druga partia, wrzuć boczek na zimną patelnię i wytapiaj na średnim ogniu, aż skwarki będą chrupiące. Dodaj cebulę pokrojoną w kostkę i smaż jeszcze 7–8 minut na złoto. Zdejmij z ognia."]},
+  {"timer": null,
+   "en": ["Serve", "Put 2 cepelinai on each warm plate, spoon over the bacon, onion and fat, and finish with soured cream. Some cooks stir the cream into the bacon first; both ways are right."],
+   "pl": ["Podaj", "Na każdy podgrzany talerz połóż po 2 cepeliny, polej skwarkami z cebulą i tłuszczem, a na koniec dodaj śmietanę. Możesz też od razu wymieszać ją ze skwarkami, na Litwie robi się i tak, i tak."]}
+ ]
+}

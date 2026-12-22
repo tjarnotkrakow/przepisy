@@ -1,0 +1,80 @@
+{
+ "slug": "flaki-po-warszawsku",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 140, "rest": 0},
+ "serves": 6,
+ "kcal_est": 430,
+ "en": {
+  "title": "Flaki po Warszawsku",
+  "subtitle": "Tripe soup on beef stock with marjoram, ginger, nutmeg and paprika",
+  "cuisine": "Polish",
+  "tags": ["offal", "beef", "slow-cooked", "winter"],
+  "intro": "A bowl of flaki is what Polish wedding guests get late in the night, when the dancing has made everyone hungry again. Slowly cooked tripe is soft and slightly springy, and takes on the taste of whatever surrounds it: here beef stock, a lot of marjoram and the ginger and nutmeg that mark the Warsaw style. It should be hot in both senses.",
+  "chef_tip": "Polish shops sell tripe cleaned, parboiled and cut into strips. Boil it once more in fresh water and pour that water away, and nobody will complain about the smell. For the full Warsaw version add small suet dumplings (pulpety) and grated cheese.",
+  "make_ahead": "Very good reheated: keep it for 3 days in the fridge or 3 months in the freezer. Add the marjoram and ginger fresh when you warm it up.",
+  "pairing": "A cold lager, or a small glass of chilled vodka at a wedding.",
+  "inspired_by": "old Warsaw eating houses and wedding suppers"
+ },
+ "pl": {
+  "title": "Flaki po warszawsku",
+  "subtitle": "Na wołowym bulionie, z imbirem, gałką, majerankiem i papryką",
+  "cuisine": "polska",
+  "tags": ["podroby", "wołowina", "długo gotowane", "zima"],
+  "intro": "Na weselach wjeżdżają po północy, kiedy trzeba nabrać sił do dalszych tańców. Flaki same mają delikatny smak, więc wszystko zależy od wywaru i przypraw. W wersji warszawskiej oprócz majeranku muszą być imbir i gałka, a całość powinna porządnie rozgrzewać. Do tego kajzerka, najlepiej od razu dwie.",
+  "chef_tip": "Kupuj flaki oczyszczone, podgotowane i pokrojone. W domu obgotuj je jeszcze raz i wylej tę wodę, a zapach nikomu nie będzie przeszkadzał. W dawnej wersji warszawskiej do talerza trafiały też małe pulpety z łojem wołowym i tarty ser.",
+  "make_ahead": "Odgrzewane są nawet lepsze: 3 dni w lodówce, 3 miesiące w zamrażarce. Przy podgrzewaniu dosyp świeżą porcję majeranku i imbiru.",
+  "pairing": "Zimne jasne piwo, a na weselu kieliszek zmrożonej wódki.",
+  "inspired_by": "dawne warszawskie jadłodajnie i weselne stoły"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1000, "g", "beef tripe", "cleaned, parboiled, cut into thin strips", "flaki wołowe (krojone)", "oczyszczone i podgotowane, w cienkich paskach"],
+   [2000, "ml", "beef stock", "", "bulion wołowy", ""],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [5, "", "allspice berries", "", "ziaren ziela angielskiego", ""],
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [2, "", "carrots", "about 100 g each, cut into matchsticks", "marchewki", "po ok. 100 g, pokrojone w słupki"],
+   [150, "g", "celeriac", "cut into matchsticks", "seler korzeniowy", "pokrojony w słupki"],
+   [1, "", "leek", "about 150 g, white part, thinly sliced", "por", "ok. 150 g, biała część, w cienkich półplasterkach"],
+   [30, "g", "plain flour", "", "mąka pszenna", ""]
+  ]},
+  {"en": "For seasoning", "pl": "Przyprawy", "items": [
+   [1, "tbsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [0.5, "tsp", "hot paprika", "", "papryka ostra mielona", ""],
+   [2, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1, "tsp", "ground ginger", "", "imbir mielony", ""],
+   [0.5, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1, "tsp", "fine sea salt", "less if the stock is salty", "drobna sól morska", "mniej, jeśli bulion jest słony"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [6, "", "white rolls", "about 50 g each", "kajzerek", "po ok. 50 g"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Blanch the tripe", "Rinse the tripe under cold running water. Put it in a large pan, cover with fresh cold water, bring to the boil and cook for 10 minutes. Drain, throw the water away and rinse the tripe again with hot water."],
+   "pl": ["Obgotuj flaki", "Opłucz flaki pod zimną bieżącą wodą, włóż do dużego garnka i zalej świeżą zimną wodą. Zagotuj i gotuj 10 minut. Odcedź, wodę wylej, a flaki przelej jeszcze gorącą wodą."]},
+  {"timer": 90,
+   "en": ["Simmer until tender", "Return the tripe to the clean pan, pour in the stock and add the bay leaves and allspice. Bring to the boil, cover and simmer over a low heat for about 1.5 hours. Start tasting after an hour: it should be soft, with only a little spring left."],
+   "pl": ["Ugotuj do miękkości", "Przełóż flaki do czystego garnka, wlej bulion, dodaj liście laurowe i ziele angielskie. Zagotuj, przykryj i gotuj na małym ogniu około 1,5 godziny. Po godzinie zacznij próbować: flaki mają być miękkie, tylko odrobinę sprężyste."]},
+  {"timer": 8,
+   "en": ["Soften the vegetables", "Near the end of that time melt 20 g of the butter in a frying pan. Cook the carrots, celeriac and leek over a medium heat for 8 minutes, until they start to soften."],
+   "pl": ["Podduś warzywa", "Pod koniec gotowania roztop na patelni 20 g masła. Wrzuć marchewki, seler i por i duś na średnim ogniu 8 minut, aż zaczną mięknąć."]},
+  {"timer": 20,
+   "en": ["Add them to the soup", "Tip the vegetables into the pan with the tripe and simmer for 20 minutes, until the carrots are tender but keep their shape."],
+   "pl": ["Dodaj warzywa do zupy", "Przełóż warzywa do garnka z flakami i gotuj 20 minut. Marchewka powinna być miękka, ale nie rozgotowana."]},
+  {"timer": 3,
+   "en": ["Make the paprika roux", "In the same frying pan melt the remaining 30 g of butter, stir in the flour and cook for 2–3 minutes, until pale gold. Take off the heat, add both kinds of paprika and dilute with a ladleful of hot soup, whisking until smooth."],
+   "pl": ["Zrób zasmażkę z papryką", "Na tej samej patelni roztop pozostałe 30 g masła, wsyp mąkę i smaż 2–3 minuty na jasnozłoty kolor. Zdejmij z ognia, dodaj obie papryki, wlej chochlę gorącej zupy i rozetrzyj na gładko."]},
+  {"timer": 5,
+   "en": ["Thicken and season", "Stir the roux into the soup. Rub the marjoram between your palms over the pan, add the ginger, nutmeg, pepper and salt, and simmer for 5 minutes. The soup should be lightly thickened and clearly peppery."],
+   "pl": ["Zagęść i dopraw", "Wmieszaj zasmażkę do zupy. Majeranek rozetrzyj w dłoniach nad garnkiem, dodaj imbir, gałkę, pieprz i sól. Gotuj 5 minut. Zupa ma być lekko zawiesista i wyraźnie pieprzna."]},
+  {"timer": null,
+   "en": ["Serve with rolls", "Take out the bay leaves and allspice, ladle the soup into hot bowls and serve with a fresh roll each. Put extra marjoram, pepper and hot paprika on the table."],
+   "pl": ["Podaj z kajzerką", "Wyjmij liście laurowe i ziele angielskie, a potem rozlej flaki do podgrzanych talerzy. Podawaj ze świeżymi kajzerkami, a na stole postaw majeranek, pieprz i ostrą paprykę, żeby każdy mógł sobie doprawić."]}
+ ]
+}

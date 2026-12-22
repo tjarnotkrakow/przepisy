@@ -1,0 +1,76 @@
+{
+ "slug": "sopa-de-mani",
+ "category": "Soup",
+ "country": "Bolivia",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 65, "rest": 30},
+ "serves": 6,
+ "kcal_est": 490,
+ "en": {
+  "title": "Sopa de Maní",
+  "subtitle": "Creamy peanut soup with vegetables and pasta, topped with thin crisp fries",
+  "cuisine": "Bolivian",
+  "tags": ["creamy soup", "nuts", "vegan", "family dinner"],
+  "intro": "Forget peanut butter: this soup starts with raw peanuts, which taste closer to beans than to anything roasted. Ground and simmered for the best part of an hour, they thicken the broth and turn it pale and creamy without a drop of milk. It is everyday lunch food in Bolivia, most of all in Cochabamba, and it always comes with chips on top.",
+  "chef_tip": "Stir often during the first 10 minutes, because ground peanuts sink and catch on the bottom, and they foam up like milk when they come to the boil. Raw blanched peanuts are sold in health food shops and online; roasted ones give a brown soup with a different taste.",
+  "make_ahead": "The soup keeps for 3 days in the fridge, but cook the pasta in it only on the day. Thin it with water when reheating and fry the potatoes at the last minute.",
+  "pairing": "Llajua, the Bolivian tomato and chilli salsa, on the side, and a glass of lemonade.",
+  "inspired_by": "home cooking in Cochabamba"
+ },
+ "pl": {
+  "title": "Sopa de maní",
+  "subtitle": "Kremowa zupa z orzeszków ziemnych z warzywami, makaronem i cienkimi frytkami",
+  "cuisine": "boliwijska",
+  "tags": ["zupa krem", "orzechy", "wegańskie", "rodzinny obiad"],
+  "intro": "Ta zupa nie ma nic wspólnego z masłem orzechowym. Robi się ją z surowych orzeszków, które w smaku przypominają raczej fasolę niż orzeszki prażone. Zmielone i długo gotowane zagęszczają wywar, tak że zupa jest jasna i kremowa, choć nie ma w niej ani kropli mleka. W Boliwii, zwłaszcza w Cochabambie, to zwykły obiad, koniecznie z garstką frytek na wierzchu.",
+  "chef_tip": "Przez pierwsze 10 minut często mieszaj, bo zmielone orzeszki opadają na dno i lubią się przypalić, a przy zagotowaniu kipią jak mleko. Surowe orzeszki bez skórki znajdziesz w sklepach ze zdrową żywnością i w internecie. Z prażonych wyjdzie zupa brązowa, o zupełnie innym smaku.",
+  "make_ahead": "Zupa wytrzyma w lodówce 3 dni, ale makaron ugotuj w niej dopiero w dniu podania. Przy odgrzewaniu dolej trochę wody, a frytki usmaż na ostatnią chwilę.",
+  "pairing": "Miseczka llajuy, czyli ostrej salsy z pomidorów i chili, a do picia lemoniada.",
+  "inspired_by": "kuchnia domowa Cochabamby"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [200, "g", "peanuts", "raw, blanched and unsalted", "orzeszki ziemne niesolone", "surowe, bez skórki"],
+   [2000, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "", "onion", "about 150 g, finely chopped", "cebula", "ok. 150 g, drobno posiekana"],
+   [2, "", "carrots", "about 200 g in total, finely diced", "marchewki", "razem ok. 200 g, w drobnej kostce"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1, "tsp", "dried oregano", "plus a pinch to serve", "suszone oregano", "plus szczypta do podania"],
+   [1.5, "tsp", "fine sea salt", "less if the stock is salty, plus a pinch for the fries", "drobna sól morska", "mniej, jeśli bulion jest słony; plus szczypta do frytek"],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [300, "g", "potatoes", "peeled, in 2 cm chunks", "ziemniaki", "obrane, w kostce 2 cm"],
+   [100, "g", "macaroni", "or penne", "makaron kolanka", "albo penne"],
+   [120, "g", "frozen peas", "", "groszek mrożony", ""]
+  ]},
+  {"en": "For the fries", "pl": "Frytki", "items": [
+   [350, "g", "floury potatoes", "peeled", "ziemniaki mączyste", "obrane"],
+   [400, "ml", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak and grind the peanuts", "Cover the peanuts with cold water, leave for 30 minutes and drain. Blend them with 400 ml of the stock for 2–3 minutes, until you have a thick, smooth cream with no crunchy pieces left in it."],
+   "pl": ["Namocz i zmiel orzeszki", "Zalej orzeszki zimną wodą na 30 minut, a potem odcedź. Miksuj je z 400 ml bulionu przez 2–3 minuty na gęsty, gładki krem, w którym nie czuć już żadnych kawałków."]},
+  {"timer": 10,
+   "en": ["Fry the vegetables", "Heat the neutral oil in a large pot over medium heat. Fry the onion and carrots for 8 minutes without browning them. Add the garlic, cumin, oregano, salt and pepper and cook for another 2 minutes."],
+   "pl": ["Podsmaż warzywa", "W dużym garnku rozgrzej olej o neutralnym smaku. Na średnim ogniu smaż cebulę z marchewką 8 minut, tak żeby się nie zrumieniły. Dorzuć czosnek, kumin, oregano, sól i pieprz i smaż jeszcze 2 minuty."]},
+  {"timer": 30,
+   "en": ["Simmer the peanuts", "Pour in the peanut cream and the remaining 1600 ml of stock. Bring slowly to the boil, stirring along the bottom, then simmer over low heat for 30 minutes with the lid ajar. The raw, grassy taste should be gone."],
+   "pl": ["Gotuj zupę", "Wlej krem z orzeszków i pozostałe 1600 ml bulionu. Zagotuj powoli, mieszając po dnie, i zostaw na małym ogniu na 30 minut pod uchyloną pokrywką. Spróbuj: surowy, trawiasty posmak powinien zniknąć."]},
+  {"timer": 18,
+   "en": ["Add potatoes and pasta", "Add the potato chunks and cook for 10 minutes. Add the macaroni and simmer for another 8 minutes, stirring now and then and adding the peas for the last 2 minutes. If the soup is thicker than single cream, loosen it with a little hot water."],
+   "pl": ["Dodaj ziemniaki i makaron", "Wrzuć ziemniaki pokrojone w kostkę i gotuj 10 minut. Dosyp makaron i gotuj kolejne 8 minut, od czasu do czasu mieszając. Groszek dodaj na ostatnie 2 minuty. Gdyby zupa była gęstsza niż śmietanka, rozrzedź ją gorącą wodą."]},
+  {"timer": 6,
+   "en": ["Fry the potatoes", "Meanwhile, cut the floury potatoes into matchsticks 4–5 mm thick, rinse and dry them very well. Heat the sunflower oil to 175°C in a small, deep pan and fry them in two batches for about 3 minutes each, until golden and crisp. Drain on kitchen paper and salt lightly."],
+   "pl": ["Usmaż frytki", "Gdy zupa się gotuje, pokrój mączyste ziemniaki w słupki grubości 4–5 mm, opłucz i bardzo dokładnie osusz. W małym, głębokim garnku rozgrzej olej słonecznikowy do 175°C. Smaż w dwóch partiach, po około 3 minuty, aż będą złote i chrupiące. Odsącz na papierowym ręczniku i lekko posól."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle the soup into bowls. Put a handful of fries on each just before it goes to the table and finish with parsley and a pinch of oregano."],
+   "pl": ["Podaj", "Rozlej zupę do misek. Frytki połóż na wierzchu tuż przed podaniem, żeby nie zmiękły. Posyp natką i odrobiną oregano."]}
+ ]
+}

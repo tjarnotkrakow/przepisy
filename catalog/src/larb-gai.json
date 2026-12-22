@@ -1,0 +1,75 @@
+{
+ "slug": "larb-gai",
+ "category": "Main",
+ "country": "Laos",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 35, "cook": 40, "rest": 240},
+ "serves": 4,
+ "kcal_est": 570,
+ "en": {
+  "title": "Larb Gai",
+  "subtitle": "Warm salad of hand-chopped chicken with lime, herbs and toasted rice powder",
+  "cuisine": "Lao",
+  "tags": ["salad", "chicken", "spicy", "high protein"],
+  "intro": "In Laos, larb turns up at weddings, at New Year and on ordinary weeknights, always with a basket of sticky rice. The meat is chopped by hand, cooked for a few minutes in very little water and dressed off the heat with lime and fish sauce. Toasted ground rice thickens the juices and gives the salad its nutty smell and slight crunch.",
+  "chef_tip": "Chop the chicken yourself: shop-bought mince is too fine and turns to paste. Add the lime juice only when the pan is off the heat, because it goes flat and slightly bitter when it boils.",
+  "make_ahead": "The toasted rice powder keeps for a month in a closed jar, though it smells best in the first week. The sticky rice can soak overnight; the salad itself should be eaten straight away.",
+  "pairing": "A cold, light lager such as Beerlao, or iced green tea without sugar.",
+  "inspired_by": "home cooking in Vientiane and along the Mekong"
+ },
+ "pl": {
+  "title": "Larb gai",
+  "subtitle": "Ciepła sałatka z siekanego kurczaka z limonką, ziołami i prażonym ryżem",
+  "cuisine": "laotańska",
+  "tags": ["sałatka", "kurczak", "ostre", "dużo białka"],
+  "intro": "Larb je się w Laosie na weselach, w Nowy Rok i w zwykłe dni, zawsze z koszyczkiem kleistego ryżu. Mięso sieka się nożem, krótko gotuje w odrobinie wody i dopiero po zdjęciu z ognia doprawia limonką i sosem rybnym. Zmielony prażony ryż wiąże sok, pachnie orzechami i lekko chrupie.",
+  "chef_tip": "Posiekaj mięso nożem, bo gotowe mielone jest za drobne i zbija się w papkę. Sok z limonki wlej dopiero po zdjęciu patelni z ognia – zagotowany traci świeżość i gorzknieje.",
+  "make_ahead": "Prażony ryż postoi w zamkniętym słoiku miesiąc, choć najmocniej pachnie w pierwszym tygodniu. Ryż kleisty możesz namoczyć na noc, ale samą sałatkę zjedz od razu.",
+  "pairing": "Zimny, lekki lager, na przykład laotański Beerlao, albo mrożona zielona herbata bez cukru.",
+  "inspired_by": "kuchnia domowa Wientianu i okolic Mekongu"
+ },
+ "ingredients": [
+  {"en": "Sticky rice", "pl": "Ryż", "items": [
+   [350, "g", "glutinous rice", "300 g to steam, 50 g to toast", "ryż kleisty", "300 g do ugotowania, 50 g do uprażenia"],
+   [null, "", "water", "for soaking and steaming", "woda", "do namoczenia i gotowania na parze"]
+  ]},
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [600, "g", "chicken breast", "", "filet z piersi kurczaka", ""],
+   [100, "ml", "water", "", "woda", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [4, "tbsp", "lime juice", "from about 2 limes", "sok z limonki", "z ok. 2 limonek"],
+   [2, "tsp", "chilli flakes", "coarse; use 1 tsp for a milder salad", "płatki chili", "grube; do łagodnej sałatki 1 łyżeczka"],
+   [4, "", "shallots", "about 25 g each, thinly sliced", "szalotki", "po ok. 25 g, w cienkich plasterkach"],
+   [4, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone"],
+   [20, "g", "fresh mint", "leaves only", "świeża mięta", "same listki"],
+   [20, "g", "fresh coriander", "leaves and thin stalks, roughly chopped", "świeża kolendra", "liście i cienkie łodyżki, grubo posiekane"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "", "little gem lettuces", "separated into leaves", "sałaty little gem", "podzielone na liście"],
+   [200, "g", "long beans", "or fine green beans, cut into 8 cm lengths", "fasolka chińska długa", "albo cienka fasolka szparagowa, w kawałkach po 8 cm"],
+   [1, "", "cucumber", "about 300 g, sliced", "ogórek szklarniowy", "ok. 300 g, w plastrach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 240,
+   "en": ["Soak the sticky rice", "Rinse 300 g of the glutinous rice in several changes of water, cover with plenty of cold water and leave for 4 hours or overnight. It has to swell now, because in the steamer it will not touch the water at all."],
+   "pl": ["Namocz ryż", "Opłucz 300 g ryżu kleistego w kilku wodach, zalej dużą ilością zimnej wody i odstaw na 4 godziny albo na noc. Musi napęcznieć teraz, bo potem gotuje się tylko w parze i wody już nie dotyka."]},
+  {"timer": 25,
+   "en": ["Steam the rice", "Drain the rice and spread it in a steamer lined with damp muslin. Steam over boiling water for 25 minutes, turning the whole lump over after 15 minutes, until the grains are soft and glossy. Keep covered so the surface does not dry out."],
+   "pl": ["Ugotuj ryż na parze", "Odcedź ryż i rozłóż go w parowarze albo na sicie wyłożonym wilgotną gazą. Gotuj nad wrzątkiem 25 minut; po 15 minutach odwróć całą porcję na drugą stronę. Ziarna mają być miękkie i błyszczące. Do podania trzymaj ryż pod przykryciem, żeby nie obsechł."]},
+  {"timer": 10,
+   "en": ["Toast and grind the rice", "Meanwhile stir the remaining 50 g of dry rice in a dry pan over medium-low heat for about 10 minutes, until it is evenly deep golden and smells like popcorn. Cool, then pound in a mortar or grind in a spice mill to a coarse powder, like fine semolina."],
+   "pl": ["Upraż i zmiel ryż", "Tymczasem wsyp pozostałe 50 g suchego ryżu na suchą patelnię i praż, mieszając, około 10 minut na umiarkowanym ogniu. Powinien mieć równy, ciemnozłoty kolor i pachnieć popcornem. Gdy ostygnie, utrzyj go w moździerzu albo zmiel w młynku na gruby proszek, podobny do kaszy manny."]},
+  {"timer": null,
+   "en": ["Chop the chicken", "Slice the chicken thinly, cut the slices into strips and then chop with a heavy knife until the pieces are the size of small peas. Scrape the heap together and turn it over a few times as you go, so it is even but not a paste."],
+   "pl": ["Posiekaj kurczaka", "Pokrój mięso w cienkie plastry, potem w paski, a na koniec siekaj ciężkim nożem, aż kawałki będą wielkości drobnego groszku. Co jakiś czas zgarnij mięso i przełóż je na drugą stronę. Kawałki mają być równe, ale nie rób z nich papki."]},
+  {"timer": 5,
+   "en": ["Cook the chicken", "Bring the 100 ml water and the salt to a simmer in a wide pan. Add the chicken and stir constantly for 4–5 minutes, breaking up lumps, until no pink is left and it has reached 74°C. Do not drain: the juices are the dressing."],
+   "pl": ["Ugotuj mięso", "Na szerokiej patelni zagotuj 100 ml wody z solą. Wrzuć kurczaka i mieszaj bez przerwy 4–5 minut, rozbijając grudki, aż mięso nigdzie nie będzie różowe i osiągnie 74°C. Nie odlewaj soku, bo to on będzie sosem."]},
+  {"timer": null,
+   "en": ["Dress and serve", "Take the pan off the heat and wait 2 minutes. Stir in the fish sauce, lime juice, chilli flakes and 3 tablespoons of the rice powder, then fold in the shallots, spring onions, mint and coriander. It should taste sour, salty and hot. Dust with the rest of the rice powder and serve warm with the sticky rice, lettuce, long beans and cucumber."],
+   "pl": ["Dopraw i podaj", "Zdejmij patelnię z ognia i odczekaj 2 minuty. Wmieszaj sos rybny, sok z limonki, płatki chili i 3 łyżki prażonego ryżu, a potem szalotki, dymkę, miętę i kolendrę. Sałatka ma być kwaśna, słona i ostra. Posyp ją resztą prażonego ryżu i podaj ciepłą z ryżem kleistym, sałatą, fasolką i ogórkiem."]}
+ ]
+}

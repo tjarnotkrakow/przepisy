@@ -1,0 +1,84 @@
+{
+ "slug": "hunkar-begendi",
+ "category": "Main",
+ "country": "Turkey",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 115, "rest": 0},
+ "serves": 4,
+ "kcal_est": 860,
+ "en": {
+  "title": "Hünkâr Beğendi",
+  "subtitle": "Slow-cooked lamb in tomato sauce on a smoky aubergine and cheese purée",
+  "cuisine": "Turkish",
+  "tags": ["lamb", "stew", "smoky", "for guests"],
+  "intro": "The name means ‘the sultan liked it’, and this really is one of the dishes of Ottoman Istanbul that restaurants there still cook. Aubergines are burned over a flame until they collapse, then beaten into a white sauce with cheese. The lamb on top is a plain tomato stew; all the smoke is in the purée.",
+  "chef_tip": "Char the aubergines until the skin is black and papery and a knife meets no resistance at the stalk. A gas flame or barbecue gives the most smoke. Under an electric grill the flavour is milder, but the texture is just as good.",
+  "make_ahead": "Cook the lamb a day ahead; it reheats well. The purée is best fresh, though it can wait an hour and be loosened with a little hot milk.",
+  "pairing": "Plain rice pilaf and a Turkish red such as Öküzgözü, or ayran.",
+  "inspired_by": "old Istanbul restaurants"
+ },
+ "pl": {
+  "title": "Hünkâr beğendi",
+  "subtitle": "Jagnięcina duszona w pomidorach na dymnym purée z bakłażanów i sera",
+  "cuisine": "turecka",
+  "tags": ["jagnięcina", "gulasz", "z nutą dymu", "dla gości"],
+  "intro": "Po polsku: „sułtanowi smakowało”. To danie z osmańskiego Stambułu, które tamtejsze restauracje gotują do dziś. Bakłażany opala się nad ogniem, aż się zapadną, i miesza z beszamelem oraz serem. Sama jagnięcina to prosty gulasz w pomidorach, a dym czuć tylko w purée.",
+  "chef_tip": "Bakłażany opalaj tak długo, aż skórka będzie czarna i krucha jak papier, a nóż wejdzie bez oporu nawet przy ogonku. Najwięcej dymu daje palnik gazowy albo grill. Pod grillem w piekarniku smak wyjdzie łagodniejszy, ale purée będzie równie kremowe.",
+  "make_ahead": "Mięso możesz udusić dzień wcześniej, po odgrzaniu nic nie traci. Purée najlepiej zrobić na świeżo, ale godzinę spokojnie poczeka. Przed podaniem rozrzedź je odrobiną gorącego mleka.",
+  "pairing": "Pilaw z białego ryżu i tureckie czerwone wino, na przykład öküzgözü, albo ajran.",
+  "inspired_by": "stare restauracje Stambułu"
+ },
+ "ingredients": [
+  {"en": "For the lamb", "pl": "Jagnięcina", "items": [
+   [700, "g", "lamb shoulder", "boneless, in 3 cm cubes", "łopatka jagnięca", "bez kości, w kostce 3 cm"],
+   [1, "tbsp", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"],
+   [25, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "about 200 g, finely chopped", "cebula", "ok. 200 g, drobno posiekana"],
+   [2, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [300, "g", "tinned chopped tomatoes", "", "pomidory krojone z puszki", ""],
+   [300, "ml", "boiling water", "", "wrzątek", ""],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [0.5, "tsp", "dried thyme", "", "suszony tymianek", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the aubergine purée", "pl": "Purée z bakłażanów", "items": [
+   [3, "", "aubergines", "about 1000 g in total", "bakłażany", "ok. 1000 g łącznie"],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [400, "ml", "whole milk", "warm", "mleko 3,2%", "ciepłe"],
+   [80, "g", "kashar", "grated; mild Gouda is close", "ser kaşar", "starty, zastąpi go łagodna gouda"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "pinch", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Brown the lamb", "Dry the lamb with kitchen paper. Heat the oil in a heavy casserole over a high heat and brown the meat in two batches, about 5 minutes each. Lift it out on to a plate."],
+   "pl": ["Obsmaż mięso", "Osusz jagnięcinę papierowym ręcznikiem. W garnku z grubym dnem mocno rozgrzej olej i obsmaż mięso w dwóch partiach, po około 5 minut, aż się zrumieni. Przełóż na talerz."]},
+  {"timer": 10,
+   "en": ["Start the sauce", "Lower the heat to medium, add 25 g of butter and the onion and cook for 8 minutes, scraping up the brown bits. Add the garlic and tomato purée and fry for 2 minutes more."],
+   "pl": ["Zrób podstawę sosu", "Zmniejsz ogień do średniego, dodaj 25 g masła i cebulę. Smaż 8 minut, zeskrobując z dna to, co przywarło. Dorzuć czosnek i koncentrat, smaż jeszcze 2 minuty."]},
+  {"timer": 90,
+   "en": ["Braise the lamb", "Return the lamb with its juices. Add the tomatoes, boiling water, bay leaf, thyme, 1 tsp of salt and the pepper. Cover and simmer gently for 90 minutes, until the meat gives way to a spoon. Take the lid off for the last 20 minutes so that the sauce thickens."],
+   "pl": ["Uduś jagnięcinę", "Włóż mięso z powrotem razem z sokiem, który puściło. Dodaj pomidory, wrzątek, liść laurowy, tymianek, 1 łyżeczkę soli i pieprz. Duś pod przykryciem na małym ogniu 90 minut, aż mięso da się rozdzielić łyżką. Na ostatnie 20 minut zdejmij pokrywkę, żeby sos zgęstniał."]},
+  {"timer": 25,
+   "en": ["Char the aubergines", "Meanwhile, prick the aubergines a few times and char them directly over a gas flame, on a barbecue or right under a hot grill for about 25 minutes. Turn them often, until the skin is black all over and the inside completely soft."],
+   "pl": ["Opal bakłażany", "Gdy mięso się dusi, nakłuj bakłażany w kilku miejscach i opalaj je około 25 minut bezpośrednio nad palnikiem gazowym, na grillu albo tuż pod grillem w piekarniku. Często obracaj. Skórka ma być cała czarna, a środek zupełnie miękki."]},
+  {"timer": 10,
+   "en": ["Drain and chop the flesh", "Let the aubergines cool for a few minutes, then peel them; do not rinse, or the smoke goes down the sink. Leave the flesh in a colander for 10 minutes, then chop it finely and mix with the lemon juice, which keeps it pale."],
+   "pl": ["Odsącz i posiekaj miąższ", "Daj bakłażanom chwilę przestygnąć i obierz je ze skórki. Nie płucz, bo razem z wodą spłynie dymny smak. Zostaw miąższ na 10 minut na durszlaku, potem drobno posiekaj i wymieszaj z sokiem z cytryny, żeby nie ściemniał."]},
+  {"timer": 7,
+   "en": ["Make the purée", "Melt 50 g of butter in a saucepan, stir in the flour and cook for 2 minutes without colouring. Whisk in the warm milk gradually and simmer for 5 minutes, until thick. Beat in the aubergine, then, off the heat, the kashar, nutmeg and ½ tsp of salt."],
+   "pl": ["Zrób purée", "Roztop w rondlu 50 g masła, wsyp mąkę i smaż 2 minuty, nie rumieniąc. Stopniowo wlewaj ciepłe mleko, cały czas mieszając trzepaczką, i gotuj 5 minut, aż sos zgęstnieje. Wmieszaj bakłażany. Zdejmij z ognia i dodaj ser, gałkę oraz ½ łyżeczki soli."]},
+  {"timer": null,
+   "en": ["Serve", "Remove the bay leaf from the stew. Spread the hot purée over four plates, make a hollow in the middle with the back of a spoon and fill it with lamb and sauce. Sprinkle with parsley."],
+   "pl": ["Podaj", "Wyjmij z sosu liść laurowy. Gorące purée rozłóż na cztery talerze, grzbietem łyżki zrób w środku wgłębienie i nałóż w nie mięso z sosem. Posyp natką."]}
+ ]
+}

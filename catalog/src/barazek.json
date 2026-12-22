@@ -1,0 +1,66 @@
+{
+ "slug": "barazek",
+ "category": "Dessert",
+ "country": "Syria",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 45, "rest": 45},
+ "serves": 12,
+ "kcal_est": 310,
+ "en": {
+  "title": "Barazek",
+  "subtitle": "Thin crisp biscuits with honeyed sesame on one side and pistachio on the other",
+  "cuisine": "Syrian",
+  "tags": ["biscuits", "nuts", "honey", "make ahead"],
+  "intro": "People leave Damascus with boxes of these, bought by weight from the sweet shops. Each biscuit is only a few millimetres thick, coated all over with sesame on one side and dotted with pistachio on the other. They snap when you break them and taste of toasted seeds, honey and mahleb, a spice ground from cherry stones with a hint of almond.",
+  "chef_tip": "Mahleb is sold online and in Middle Eastern or Greek shops as mahlep. Without it, add 2 drops of almond extract; the taste is different but close in character.",
+  "make_ahead": "In a tin with a tight lid the biscuits stay crisp for 2 weeks. The raw dough keeps for 2 days in the fridge or 2 months in the freezer.",
+  "pairing": "Black tea with mint, or small cups of coffee with cardamom.",
+  "inspired_by": "the sweet shops of Damascus"
+ },
+ "pl": {
+  "title": "Barazek",
+  "subtitle": "Cienkie, kruche ciasteczka: z jednej strony sezam z miodem, z drugiej pistacje",
+  "cuisine": "syryjska",
+  "tags": ["ciasteczka", "orzechy", "miód", "do zrobienia wcześniej"],
+  "intro": "Z Damaszku przywozi się je pudełkami, bo tamtejsze cukiernie sprzedają barazek na wagę. Są cienkie i głośno chrupią, z jednej strony całe w sezamie, z drugiej z kawałkami pistacji. Pachną miodem i mahlepem, przyprawą z mielonych pestek wiśni, która trochę przypomina migdały.",
+  "chef_tip": "Mahlep kupisz w internecie i w sklepach z żywnością bliskowschodnią albo grecką. Jeśli go nie masz, dodaj 2 krople aromatu migdałowego – smak będzie trochę inny, ale zbliżony.",
+  "make_ahead": "W szczelnej puszce ciasteczka są chrupiące przez 2 tygodnie. Surowe ciasto wytrzyma 2 dni w lodówce albo 2 miesiące w zamrażarce.",
+  "pairing": "Czarna herbata z miętą albo mała kawa z kardamonem.",
+  "inspired_by": "cukiernie Damaszku"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [150, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [100, "g", "icing sugar", "", "cukier puder", ""],
+   [1, "", "egg", "at room temperature", "jajko", "w temperaturze pokojowej"],
+   [300, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "tsp", "mahleb", "ground", "mahlep", "mielony"],
+   [0.5, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the coating", "pl": "Posypka", "items": [
+   [130, "g", "sesame seeds", "", "sezam", ""],
+   [2, "tbsp", "honey", "", "miód", ""],
+   [1, "tbsp", "warm water", "", "ciepła woda", ""],
+   [50, "g", "pistachios", "coarsely chopped", "pistacje niesolone", "grubo posiekane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 45,
+   "en": ["Mix the dough", "Beat the butter with the icing sugar for 2 minutes, then beat in the egg. Add the flour, mahleb, baking powder and salt and mix only until you have a soft, even dough. Wrap and chill for 45 minutes."],
+   "pl": ["Przygotuj ciasto", "Utrzyj masło z cukrem pudrem przez 2 minuty i wmieszaj jajko. Dodaj mąkę, mahlep, proszek do pieczenia i sól. Połącz krótko, tylko do uzyskania miękkiego, jednolitego ciasta. Zawiń i wstaw na 45 minut do lodówki."]},
+  {"timer": 5,
+   "en": ["Prepare the sesame", "Toast the sesame in a dry frying pan over a medium heat for about 5 minutes, stirring, until pale gold. It will colour more in the oven. Tip it onto a plate, let it cool, then stir in the honey mixed with the warm water until every seed is sticky."],
+   "pl": ["Przygotuj sezam", "Praż sezam na suchej patelni, na średnim ogniu, ok. 5 minut. Mieszaj i zdejmij go, gdy będzie jasnozłoty, bo w piekarniku jeszcze ściemnieje. Ostudź na talerzu, a potem wymieszaj z miodem rozpuszczonym w ciepłej wodzie, tak żeby kleiło się każde ziarenko."]},
+  {"timer": null,
+   "en": ["Shape and press", "Heat the oven to 170°C fan and line three trays. Divide the dough into 36 balls of about 17 g. Press one side of each ball into the pistachios, then turn it over and flatten the other side in the sesame until you have a disc about 7 cm across and 4 mm thick."],
+   "pl": ["Uformuj ciasteczka", "Rozgrzej piekarnik do 170°C z termoobiegiem i wyłóż papierem trzy blachy. Podziel ciasto na 36 kulek po ok. 17 g. Każdą dociśnij jedną stroną do pistacji, obróć i rozpłaszcz w sezamie na krążek o średnicy ok. 7 cm i grubości 4 mm."]},
+  {"timer": 13,
+   "en": ["Bake in batches", "Lay the biscuits on the trays sesame side up, 2 cm apart. Bake one tray at a time for 12–14 minutes, until the sesame is golden and the edges are light brown. Keep the waiting trays in the fridge."],
+   "pl": ["Piecz partiami", "Ułóż ciasteczka na blachach sezamem do góry, w odstępach 2 cm. Piecz blachy pojedynczo, każdą 12–14 minut, aż sezam będzie złoty, a brzegi jasnobrązowe. Pozostałe blachy trzymaj w tym czasie w lodówce."]},
+  {"timer": null,
+   "en": ["Cool until crisp", "Leave the biscuits on the tray for 5 minutes, because they are soft while hot, then move them to a wire rack. They turn crisp as they cool. If the middles still bend when cold, return them to the oven for 3 minutes."],
+   "pl": ["Wystudź ciasteczka", "Zostaw je na 5 minut na blasze, bo gorące są miękkie, a potem przełóż na kratkę. Chrupiące zrobią się dopiero, gdy ostygną. Jeśli po wystudzeniu środek nadal się ugina, włóż je do piekarnika jeszcze na 3 minuty."]}
+ ]
+}

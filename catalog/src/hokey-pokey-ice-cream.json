@@ -1,0 +1,65 @@
+{
+ "slug": "hokey-pokey-ice-cream",
+ "category": "Dessert",
+ "country": "New Zealand",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 10, "rest": 390},
+ "serves": 8,
+ "kcal_est": 420,
+ "en": {
+  "title": "Hokey Pokey Ice Cream",
+  "subtitle": "No-churn vanilla ice cream with crunchy pieces of golden honeycomb toffee",
+  "cuisine": "New Zealand",
+  "tags": ["frozen", "caramel", "summer", "make ahead"],
+  "intro": "Hokey pokey is what New Zealanders call honeycomb toffee, and mixed into vanilla ice cream it is the flavour every child there knows from the dairy, as the corner shop is called. The toffee takes a few minutes: soda makes the hot caramel foam up and set full of bubbles. Whipped cream and condensed milk freeze soft enough to scoop, so you do not need a machine.",
+  "chef_tip": "Honeycomb absorbs moisture and turns sticky within an hour, so shut it in a dry box as soon as it is cold. Golden syrup can be bought online or in British food shops; honey also works, but it burns sooner, so stop at 145°C.",
+  "make_ahead": "The ice cream keeps for 2 weeks, but the toffee slowly melts into golden ripples. For the best crunch, eat it within 3 days.",
+  "pairing": "A cone, and an espresso for the adults.",
+  "inspired_by": "New Zealand's corner dairies"
+ },
+ "pl": {
+  "title": "Lody hokey pokey",
+  "subtitle": "Lody waniliowe z chrupiącymi kawałkami napowietrzonego karmelu, bez maszynki",
+  "cuisine": "nowozelandzka",
+  "tags": ["mrożone", "karmel", "lato", "do zrobienia wcześniej"],
+  "intro": "Hokey pokey to nowozelandzka nazwa kruchego, napowietrzonego karmelu, który wygląda jak plaster miodu. Wystarczy dosypać sody do gorącego syropu, a masa sama się spieni i zastygnie pełna bąbelków. Połamana trafia do lodów waniliowych, a ten smak zna tam każde dziecko. Bazę robi się z bitej śmietanki i mleka skondensowanego, więc maszynka nie jest potrzebna.",
+  "chef_tip": "Karmel chłonie wilgoć i po godzinie zaczyna się kleić, dlatego zimny od razu zamknij w suchym pudełku. Golden syrup kupisz w internecie lub w sklepie z brytyjską żywnością. Miód też się nada, ale szybciej się przypala, więc zdejmij go z ognia już przy 145°C.",
+  "make_ahead": "Lody możesz trzymać w zamrażarce 2 tygodnie, tylko karmel powoli rozpływa się w złote smugi. Jeśli ma chrupać, zjedz je w ciągu 3 dni.",
+  "pairing": "Wafelek, a dla dorosłych espresso.",
+  "inspired_by": "nowozelandzkie sklepiki osiedlowe"
+ },
+ "ingredients": [
+  {"en": "Hokey pokey", "pl": "Karmel hokey pokey", "items": [
+   [100, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [50, "g", "golden syrup", "about 2½ tbsp, or honey", "golden syrup", "ok. 2½ łyżki, albo miód"],
+   [1, "tsp", "bicarbonate of soda", "sifted", "soda oczyszczona", "przesiana"]
+  ]},
+  {"en": "Ice cream", "pl": "Lody", "items": [
+   [500, "ml", "double cream", "very cold", "śmietanka 36%", "mocno schłodzona"],
+   [320, "g", "sweetened condensed milk", "cold", "słodzone mleko skondensowane", "zimne"],
+   [2, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Cook the syrup", "Line a tray with baking paper. Put the sugar and golden syrup in a deep, heavy saucepan over a low heat and stir until the sugar has melted. Then stop stirring and let it bubble for 3–4 minutes, until it is amber and reads 150°C. The whole thing takes about 8 minutes."],
+   "pl": ["Ugotuj karmel", "Wyłóż blachę papierem do pieczenia. W głębokim rondlu z grubym dnem podgrzewaj cukier i golden syrup na małym ogniu, mieszając, aż cukier się rozpuści. Potem już nie mieszaj. Gotuj 3–4 minuty, aż karmel będzie bursztynowy i osiągnie 150°C. Całość zajmuje około 8 minut."]},
+  {"timer": null,
+   "en": ["Add the soda", "Take the pan off the heat, tip in the bicarbonate of soda all at once and whisk for 3 seconds only. The caramel swells up several times and is dangerously hot, so keep your hands clear. Pour it onto the paper straight away and do not spread it, or the bubbles collapse."],
+   "pl": ["Wsyp sodę", "Zdejmij rondel z ognia, wsyp całą sodę naraz i mieszaj trzepaczką tylko 3 sekundy. Karmel gwałtownie urośnie i jest bardzo gorący, więc uważaj na ręce. Od razu wylej go na papier i nie rozsmarowuj, bo bąbelki opadną."]},
+  {"timer": 30,
+   "en": ["Cool and break", "Leave for 30 minutes, until cold and brittle. Break into pieces the size of a pea to a hazelnut. Keep a handful of the larger ones in a dry, closed box for serving."],
+   "pl": ["Wystudź i połam", "Zostaw karmel na 30 minut, aż będzie zimny i kruchy. Połam go na kawałki wielkości od ziarna grochu do orzecha laskowego. Garść większych schowaj do suchego, zamkniętego pudełka, przydadzą się do podania."]},
+  {"timer": null,
+   "en": ["Whip the cream", "Whip the cold cream with the salt until it holds soft peaks. In another bowl, stir the condensed milk with the vanilla. Fold a third of the cream into the milk to loosen it, then gently fold in the rest."],
+   "pl": ["Ubij śmietankę", "Ubij zimną śmietankę ze szczyptą soli, ale nie na sztywno: ma tworzyć miękkie czubki. W drugiej misce połącz mleko skondensowane z wanilią. Najpierw wmieszaj do niego jedną trzecią śmietanki, a potem delikatnie dodaj resztę."]},
+  {"timer": 360,
+   "en": ["Add the toffee and freeze", "Fold in the hokey pokey pieces with a few strokes. Scrape into a 1.5-litre loaf tin or box, press baking paper onto the surface and freeze for at least 6 hours, or overnight."],
+   "pl": ["Dodaj karmel i zamroź", "Kilkoma ruchami wmieszaj kawałki karmelu. Przełóż masę do keksówki lub pudełka o pojemności 1,5 litra, przykryj powierzchnię papierem do pieczenia i zamrażaj co najmniej 6 godzin, a najlepiej całą noc."]},
+  {"timer": 5,
+   "en": ["Scoop and serve", "Take the ice cream out 5 minutes before serving. Scoop into bowls or cones and scatter over the pieces you kept back."],
+   "pl": ["Podaj", "Wyjmij lody z zamrażarki 5 minut przed podaniem. Nakładaj gałki do miseczek albo wafelków i posyp odłożonymi kawałkami karmelu."]}
+ ]
+}

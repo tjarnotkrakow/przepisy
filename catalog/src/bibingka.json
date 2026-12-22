@@ -1,0 +1,72 @@
+{
+ "slug": "bibingka",
+ "category": "Dessert",
+ "country": "Philippines",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 32, "rest": 20},
+ "serves": 8,
+ "kcal_est": 425,
+ "en": {
+  "title": "Bibingka",
+  "subtitle": "Rice and coconut milk cake baked on banana leaf, with salted egg, cheese and coconut",
+  "cuisine": "Filipino",
+  "tags": ["cake", "christmas", "coconut", "oven"],
+  "intro": "In the nine days before Christmas, Filipinos go to mass before dawn and find bibingka waiting outside the church. Traditionally it bakes in a clay dish with hot coals above and below. The crumb is moist and springy, the edges smell of singed banana leaf, and salted egg and cheese on a sweet cake make perfect sense after the first slice.",
+  "chef_tip": "Frozen banana leaves are sold in Asian shops. Hold them for a few seconds over a flame or a hot pan until they turn glossy; otherwise they split when folded. Baking paper works, but you lose the smell. Leave out the salted egg if you cannot find it.",
+  "make_ahead": "Bibingka is at its best within an hour of baking. The next day, wrap slices in foil and warm them for 8 minutes at 150°C, because rice cakes turn firm when cold.",
+  "pairing": "Ginger tea, which is what is sold outside the churches, or hot chocolate.",
+  "inspired_by": "Christmas street stalls in the Philippines"
+ },
+ "pl": {
+  "title": "Bibingka",
+  "subtitle": "Ciasto z mąki ryżowej i mleczka kokosowego pieczone na liściu bananowca, z solonym jajkiem i serem",
+  "cuisine": "filipińska",
+  "tags": ["ciasto", "Boże Narodzenie", "kokos", "z piekarnika"],
+  "intro": "Przez dziewięć dni przed Bożym Narodzeniem Filipińczycy chodzą na mszę jeszcze przed świtem, trochę jak my na roraty, a pod kościołem czeka na nich gorąca bibingka. Dawniej piekło się ją w glinianym naczyniu, z żarem pod spodem i na pokrywie. Ciasto jest wilgotne i sprężyste, a słone jajko z serem pasuje do niego lepiej, niż się wydaje.",
+  "chef_tip": "Mrożone liście bananowca kupisz w sklepie azjatyckim. Potrzymaj je kilka sekund nad płomieniem albo na gorącej patelni, aż zaczną błyszczeć, inaczej popękają przy zginaniu. Papier do pieczenia też się nada, tylko nie da zapachu. Solone jajko w ostateczności pomiń.",
+  "make_ahead": "Najlepsza jest w ciągu godziny od upieczenia. Na drugi dzień zawiń kawałki w folię aluminiową i podgrzej 8 minut w 150°C, bo zimne ciasto ryżowe twardnieje.",
+  "pairing": "Herbata imbirowa, taka jak na straganach pod kościołem, albo gorąca czekolada.",
+  "inspired_by": "świąteczne stragany na Filipinach"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [200, "g", "rice flour", "", "mąka ryżowa", ""],
+   [50, "g", "glutinous rice flour", "", "mąka z ryżu kleistego", ""],
+   [2, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [130, "g", "granulated sugar", "", "cukier", ""],
+   [300, "ml", "coconut milk", "full fat", "mleczko kokosowe", "pełnotłuste"],
+   [60, "g", "unsalted butter", "melted and cooled", "masło", "roztopione i przestudzone"]
+  ]},
+  {"en": "For the tin and topping", "pl": "Forma i wierzch", "items": [
+   [2, "", "banana leaves", "large pieces, thawed; or baking paper", "liście bananowca", "duże kawałki, rozmrożone; albo papier do pieczenia"],
+   [1, "", "salted duck egg", "cooked, sliced", "solone jajko kacze", "ugotowane, w plasterkach"],
+   [60, "g", "Gouda", "or Edam, thinly sliced", "gouda", "albo edam, w cienkich plasterkach"],
+   [15, "g", "unsalted butter", "melted, for brushing", "masło", "roztopione, do posmarowania"],
+   [1, "tbsp", "granulated sugar", "for sprinkling", "cukier", "do posypania"],
+   [50, "g", "fresh grated coconut", "or 30 g desiccated coconut soaked in hot water and drained", "świeży tarty kokos", "albo 30 g wiórków namoczonych w gorącej wodzie i odcedzonych"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Line the tin", "Wipe the banana leaves and pass them briefly over a flame or hot pan until glossy and pliable. Line a round 23 cm tin with them, overlapping the pieces and letting them stand a little above the rim. Trim the longest ends."],
+   "pl": ["Wyłóż formę", "Przetrzyj liście bananowca i przeciągnij je krótko nad płomieniem albo po gorącej patelni, aż zmiękną i zaczną błyszczeć. Wyłóż nimi na zakładkę okrągłą formę o średnicy 23 cm, tak żeby trochę wystawały ponad brzeg. Najdłuższe końce przytnij."]},
+  {"timer": null,
+   "en": ["Mix the batter", "Whisk both rice flours with the baking powder and salt. In another bowl beat the eggs with the 130 g of sugar for 2 minutes, until pale, then stir in the coconut milk and the 60 g of melted butter. Add the flours and whisk until smooth; the batter should be thin."],
+   "pl": ["Wymieszaj ciasto", "Połącz obie mąki ryżowe z proszkiem do pieczenia i solą. W drugiej misce ubijaj jajka ze 130 g cukru przez 2 minuty, aż zjaśnieją, i wlej mleczko kokosowe oraz 60 g roztopionego masła. Wsyp mąki i mieszaj trzepaczką, aż znikną grudki. Ciasto ma być rzadkie."]},
+  {"timer": 20,
+   "en": ["Rest the batter", "Leave the batter for 20 minutes so that the rice flour can absorb the liquid and does not taste gritty. Meanwhile heat the oven to 180°C fan."],
+   "pl": ["Odstaw ciasto", "Zostaw ciasto na 20 minut. Mąka ryżowa musi napęcznieć, inaczej będzie zgrzytać w zębach. Tymczasem nagrzej piekarnik do 180°C z termoobiegiem."]},
+  {"timer": 15,
+   "en": ["Bake until just set", "Stir the batter again, as the flour sinks to the bottom, and pour it into the tin. Bake for 15 minutes, until the surface has set but is still pale."],
+   "pl": ["Podpiecz", "Zamieszaj ciasto jeszcze raz, bo mąka opada na dno, i wlej do formy. Piecz 15 minut, aż wierzch się zetnie, ale jeszcze będzie blady."]},
+  {"timer": 15,
+   "en": ["Add the topping", "Arrange the slices of salted egg and Gouda on top, quickly, so that the cake does not cool down. Bake for another 12–15 minutes, until risen and golden and a skewer comes out clean."],
+   "pl": ["Ułóż jajko i ser", "Szybko, żeby ciasto nie wystygło, rozłóż na wierzchu plasterki solonego jajka i goudy. Piecz kolejne 12–15 minut, aż ciasto urośnie i zezłoci się, a patyczek wyjdzie suchy."]},
+  {"timer": 2,
+   "en": ["Brown and serve", "Brush the top with the remaining melted butter, sprinkle with the tablespoon of sugar and put under a hot grill for 1–2 minutes, watching it closely, until brown in spots. Scatter with the coconut and serve warm, cut into 8 wedges."],
+   "pl": ["Przypiecz i podaj", "Posmaruj wierzch resztą masła, posyp łyżką cukru i wstaw pod rozgrzany grill na 1–2 minuty. Nie odchodź od piekarnika, wystarczą brązowe plamki. Posyp kokosem, pokrój na 8 kawałków i podawaj na ciepło."]}
+ ]
+}

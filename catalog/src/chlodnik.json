@@ -1,0 +1,68 @@
+{
+ "slug": "chlodnik",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 20, "rest": 150},
+ "serves": 4,
+ "kcal_est": 280,
+ "en": {
+  "title": "Chłodnik Litewski",
+  "subtitle": "Chilled beetroot soup with kefir, cucumber, radishes, dill and egg",
+  "cuisine": "Polish",
+  "tags": ["cold soup", "summer", "vegetables", "eggs"],
+  "intro": "On a hot day this is lunch: cold, bright pink, sour from kefir and full of crunchy cucumber and radish. The beetroot is cooked briefly in very little water, and that water goes into the soup too, so none of the colour is lost. A hard-boiled egg makes it filling.",
+  "chef_tip": "In late spring use botwinka, young beetroot sold with its leaves. Slice the stems and leaves and add them to the pan for the last 5 minutes. Outside the season, pre-cooked vacuum-packed beetroot works too; grate it and mix it with the water, lemon juice and sugar without cooking.",
+  "make_ahead": "The soup is better after a night in the fridge and keeps for 2 days. Boil the eggs and slice the radishes for the top on the day.",
+  "pairing": "New potatoes with butter and dill on the side, cold kompot or a wheat beer to drink.",
+  "inspired_by": "Polish and Lithuanian summer cooking"
+ },
+ "pl": {
+  "title": "Chłodnik litewski",
+  "subtitle": "Zimna zupa z buraków i kefiru z ogórkiem, rzodkiewką, koperkiem i jajkiem",
+  "cuisine": "polska",
+  "tags": ["chłodnik", "lato", "warzywa", "jajka"],
+  "intro": "W upał wystarczy za cały obiad: zimny, różowy, kwaskowaty od kefiru, z chrupiącym ogórkiem i rzodkiewką. Buraki gotują się krótko w małej ilości wody, która też trafia do zupy, dzięki czemu kolor jest naprawdę mocny. Do tego jajko na twardo i dużo koperku.",
+  "chef_tip": "Od maja rób go z botwinki: pokrojone łodygi i liście dorzuć do buraczków na ostatnie 5 minut gotowania. Poza sezonem możesz użyć gotowanych buraków pakowanych próżniowo; zetrzyj je i bez gotowania wymieszaj z wodą, sokiem z cytryny i cukrem.",
+  "make_ahead": "Po nocy w lodówce jest jeszcze lepszy i postoi 2 dni. Jajka ugotuj, a rzodkiewki do posypania pokrój w dniu podania.",
+  "pairing": "Obok młode ziemniaki z masłem i koperkiem, do picia zimny kompot albo piwo pszeniczne.",
+  "inspired_by": "polska i litewska kuchnia letnia"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Chłodnik", "items": [
+   [400, "g", "beetroot", "young if possible, peeled and coarsely grated", "buraki", "najlepiej młode, obrane i grubo starte"],
+   [200, "ml", "water", "", "woda", ""],
+   [1, "tbsp", "lemon juice", "plus more to taste", "sok z cytryny", "i więcej do smaku"],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [600, "ml", "kefir", "cold", "kefir", "zimny"],
+   [150, "g", "sour cream", "cold", "kwaśna śmietana 18%", "zimna"],
+   [1, "", "cucumber", "finely diced; or 3 small ones", "ogórek szklarniowy", "drobno pokrojony; latem 3 gruntowe"],
+   [6, "", "radishes", "thinly sliced", "rzodkiewek", "cienko pokrojonych"],
+   [4, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone, ze szczypiorem"],
+   [4, "tbsp", "fresh dill", "chopped", "koperek", "posiekany"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "", "eggs", "", "jajka", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Cook the beetroot", "Put the beetroot in a pan with the water, lemon juice, sugar and a pinch of salt. Cover and simmer over low heat for 10–12 minutes, until just tender. Leave to cool completely in its liquid, about 30 minutes; do not drain it."],
+   "pl": ["Ugotuj buraki", "Włóż buraki do garnka, wlej wodę i sok z cytryny, dodaj cukier i szczyptę soli. Gotuj pod przykryciem na małym ogniu 10–12 minut, aż buraki zmiękną, ale się nie rozgotują. Nie odlewaj wywaru i całkowicie wystudź w nim buraki; zajmie to około 30 minut."]},
+  {"timer": null,
+   "en": ["Mix the kefir base", "Whisk the kefir with the sour cream in a large bowl until smooth. Stir in the cold beetroot with all its liquid."],
+   "pl": ["Wymieszaj z kefirem", "W dużej misce wymieszaj trzepaczką kefir ze śmietaną, żeby nie było grudek. Dodaj zimne buraki razem z całym wywarem i dokładnie połącz."]},
+  {"timer": null,
+   "en": ["Add the vegetables", "Stir in the cucumber, most of the radishes, the spring onions and 3 tbsp of the dill. Season with salt and pepper; keep the remaining radishes and dill for the top."],
+   "pl": ["Dodaj warzywa", "Dorzuć ogórek, większość rzodkiewek, dymkę i 3 łyżki koperku. Dopraw solą i pieprzem. Resztę rzodkiewek i koperku zostaw do posypania."]},
+  {"timer": 120,
+   "en": ["Chill", "Cover and chill for at least 2 hours, until properly cold. The flavour changes as it stands, so taste again before serving and add salt or lemon juice if needed."],
+   "pl": ["Schłódź", "Przykryj i wstaw do lodówki na co najmniej 2 godziny, żeby zupa była naprawdę zimna. Przed podaniem spróbuj jeszcze raz i w razie potrzeby dodaj soli lub soku z cytryny."]},
+  {"timer": 9,
+   "en": ["Boil the eggs and serve", "Lower the eggs into boiling water and cook for 9 minutes, then cool in cold water, peel and halve. Ladle the soup into bowls, put an egg in each and scatter with the rest of the radishes and dill."],
+   "pl": ["Ugotuj jajka i podaj", "Włóż jajka do wrzątku i gotuj 9 minut. Ostudź w zimnej wodzie, obierz i przekrój na pół. Rozlej chłodnik do talerzy, do każdego włóż jajko i posyp resztą rzodkiewek i koperku."]}
+ ]
+}

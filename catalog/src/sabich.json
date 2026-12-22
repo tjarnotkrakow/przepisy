@@ -1,0 +1,83 @@
+{
+ "slug": "sabich",
+ "category": "Main",
+ "country": "Israel",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 30, "rest": 20},
+ "serves": 4,
+ "kcal_est": 600,
+ "en": {
+  "title": "Sabich",
+  "subtitle": "Fried aubergine, boiled egg, tahini and amba in warm pitta",
+  "cuisine": "Israeli",
+  "tags": ["street food", "sandwich", "vegetables", "eggs"],
+  "intro": "Iraqi Jews used to eat fried aubergine and hard-boiled eggs on Saturday morning, because cooking is not allowed on the Sabbath. In Israel the same breakfast was stuffed into a pitta and became one of the country's favourite street foods. Soft aubergine, creamy tahini, crunchy salad and sour, spicy amba need each other, so do not leave any of them out.",
+  "chef_tip": "Amba, a sour and spicy mango pickle sauce, is sold in Middle Eastern shops and online. Failing that, mix 3 tbsp of mango chutney with 1 tbsp of lemon juice and a pinch each of turmeric and chilli.",
+  "make_ahead": "The eggs and the aubergine can be cooked a day ahead and kept in the fridge. Warm the aubergine in a dry frying pan; make the salad fresh.",
+  "pairing": "Cold lager or iced mint tea.",
+  "inspired_by": "Iraqi-Jewish cooking and Tel Aviv street stalls"
+ },
+ "pl": {
+  "title": "Sabich",
+  "subtitle": "Pita ze smażonym bakłażanem, jajkiem, tahini i ambą",
+  "cuisine": "izraelska",
+  "tags": ["street food", "kanapka", "warzywa", "jajka"],
+  "intro": "Iraccy Żydzi jadali smażonego bakłażana i jajka na twardo w sobotni poranek, bo w szabat nie wolno gotować. W Izraelu to samo śniadanie trafiło do pity i stało się jednym z najpopularniejszych dań ulicznych. Miękki bakłażan, kremowe tahini, chrupiąca sałatka i kwaśno-ostra amba najlepiej smakują razem, więc nie pomijaj żadnego z tych dodatków.",
+  "chef_tip": "Ambę, czyli kwaśno-ostry sos z marynowanego mango, kupisz w sklepach z żywnością z Bliskiego Wschodu albo przez internet. Możesz ją zastąpić 3 łyżkami chutneya z mango wymieszanymi z 1 łyżką soku z cytryny, szczyptą kurkumy i szczyptą chili.",
+  "make_ahead": "Jajka i bakłażana możesz przygotować dzień wcześniej i trzymać w lodówce. Bakłażana podgrzej na suchej patelni, a sałatkę zrób na świeżo.",
+  "pairing": "Zimny lager albo mrożona herbata z miętą.",
+  "inspired_by": "kuchnia irackich Żydów i uliczne budki w Tel Awiwie"
+ },
+ "ingredients": [
+  {"en": "For the aubergine and eggs", "pl": "Bakłażan i jajka", "items": [
+   [2, "", "large aubergines", "about 300 g each, cut lengthwise into 1 cm slices", "duże bakłażany", "po około 300 g, pokrojone wzdłuż w plastry o grubości 1 cm"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [300, "ml", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"],
+   [4, "", "eggs", "", "jajka", ""]
+  ]},
+  {"en": "For the Israeli salad", "pl": "Sałatka izraelska", "items": [
+   [300, "g", "ripe tomatoes", "finely diced", "dojrzałe pomidory", "pokrojone w drobną kostkę"],
+   [1, "", "cucumber", "long, finely diced", "ogórek", "długi, pokrojony w drobną kostkę"],
+   [1, "", "red onion", "small, finely chopped", "czerwona cebula", "mała, drobno posiekana"],
+   [1, "tbsp", "fresh lemon juice", "", "świeży sok z cytryny", ""],
+   [1, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "For the tahini sauce", "pl": "Sos tahini", "items": [
+   [4, "tbsp", "tahini paste", "", "tahini", ""],
+   [1, "tbsp", "fresh lemon juice", "", "świeży sok z cytryny", ""],
+   [1, "", "garlic clove", "finely grated", "ząbek czosnku", "drobno starty"],
+   [4, "tbsp", "cold water", "", "zimna woda", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "", "pitta breads", "large, with a pocket", "chlebki pita", "duże, z kieszonką"],
+   [3, "tbsp", "amba (mango pickle)", "", "amba (sos z marynowanego mango)", ""],
+   [null, "", "fresh parsley leaves", "roughly chopped, to serve", "liście natki pietruszki", "grubo posiekane, do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Salt the aubergine", "Lay the aubergine slices in a colander, sprinkle with 1 tsp of salt and leave for 20 minutes. Pat them thoroughly dry with kitchen paper, as wet slices make the hot oil spit."],
+   "pl": ["Posól bakłażana", "Ułóż plastry bakłażana w durszlaku, posyp 1 łyżeczką soli i odstaw na 20 minut. Potem dokładnie osusz je ręcznikiem papierowym, bo od mokrych gorący olej mocno pryska."]},
+  {"timer": 10,
+   "en": ["Boil the eggs", "Put the eggs in a pan of cold water, bring to the boil and cook for 10 minutes. Cool under cold running water, peel and slice."],
+   "pl": ["Ugotuj jajka", "Włóż jajka do garnka z zimną wodą i gotuj 10 minut od chwili, gdy woda zawrze. Ostudź pod zimną bieżącą wodą, obierz i pokrój w plastry."]},
+  {"timer": null,
+   "en": ["Make the salad", "Mix the tomatoes, cucumber and onion with 1 tbsp of lemon juice and the olive oil. Season with salt and pepper."],
+   "pl": ["Zrób sałatkę", "Wymieszaj pomidory, ogórek i cebulę z 1 łyżką soku z cytryny i oliwą. Dopraw solą i pieprzem."]},
+  {"timer": null,
+   "en": ["Whisk the tahini sauce", "Whisk the tahini with the garlic, the other 1 tbsp of lemon juice and a pinch of salt. It will stiffen at first. Add the cold water a spoonful at a time, whisking, until the sauce is smooth and runs off the spoon."],
+   "pl": ["Zrób sos tahini", "Wymieszaj trzepaczką tahini z czosnkiem, pozostałą 1 łyżką soku z cytryny i szczyptą soli. Pasta najpierw zgęstnieje i tak ma być. Dolewaj po łyżce zimną wodę i mieszaj, aż sos będzie gładki i zacznie spływać z łyżki."]},
+  {"timer": 20,
+   "en": ["Fry the aubergine", "Heat the sunflower oil to 180°C in a wide, deep frying pan; a cube of bread should brown in about 60 seconds. Fry the aubergine in batches for 3–4 minutes on each side, until brown and completely soft. Drain on a rack or kitchen paper."],
+   "pl": ["Usmaż bakłażana", "W szerokiej, głębokiej patelni rozgrzej olej słonecznikowy do 180°C – kostka chleba powinna się w nim zrumienić w około 60 sekund. Smaż bakłażana partiami, po 3–4 minuty z każdej strony, aż będzie brązowy i zupełnie miękki. Odsącz na kratce albo ręczniku papierowym."]},
+  {"timer": null,
+   "en": ["Warm the pitta", "Warm the pittas in a dry frying pan for about 30 seconds on each side, until soft. Cut open along one edge."],
+   "pl": ["Podgrzej pity", "Podgrzej pity na suchej patelni, po około 30 sekund z każdej strony, aż zmiękną. Natnij je z jednej strony, żeby otworzyć kieszonkę."]},
+  {"timer": null,
+   "en": ["Fill and serve", "Spread the inside of each pitta with tahini sauce, then add the aubergine, 1 sliced egg and a few spoonfuls of salad. Finish with the amba, the rest of the tahini and the parsley, and eat straight away."],
+   "pl": ["Napełnij i podaj", "Posmaruj każdą pitę w środku sosem tahini. Włóż bakłażana, 1 pokrojone jajko i kilka łyżek sałatki. Polej ambą i resztą sosu, posyp natką pietruszki i jedz od razu."]}
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "slug": "ratatouille",
+ "category": "Main",
+ "country": "France",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 60, "rest": 20},
+ "serves": 4,
+ "kcal_est": 280,
+ "en": {
+  "title": "Ratatouille",
+  "subtitle": "Provençal stew of aubergine, courgette, peppers and tomatoes",
+  "cuisine": "French",
+  "tags": ["vegan", "vegetables", "summer", "stew"],
+  "intro": "In Nice, the vegetables for ratatouille are fried one after another and only then stewed together. It takes a little longer than throwing everything into one pot, but the courgette stays firm, the aubergine turns creamy and the peppers taste of peppers. Make it in late summer, when all of them are cheap and ripe.",
+  "chef_tip": "Do not skip salting the aubergine and courgettes: they lose water, brown better and soak up less oil. In August, replace the tinned tomatoes with 600 g of ripe fresh ones, peeled and chopped, and cook the sauce 10 minutes longer.",
+  "make_ahead": "Keeps for 4 days in the fridge and tastes better the next day. It is good hot, at room temperature or cold, on toast or with an egg.",
+  "pairing": "A dry rosé from Provence.",
+  "inspired_by": "Home cooking in Nice"
+ },
+ "pl": {
+  "title": "Ratatouille",
+  "subtitle": "Prowansalski gulasz z bakłażana, cukinii, papryki i pomidorów",
+  "cuisine": "francuska",
+  "tags": ["wegańskie", "warzywa", "lato", "gulasz"],
+  "intro": "W Nicei każde warzywo na ratatouille smaży się osobno, a dopiero potem dusi wszystkie razem. Trwa to trochę dłużej niż wersja „wszystko do jednego garnka”, ale cukinia zostaje jędrna, bakłażan robi się kremowy, a papryka smakuje papryką. Najlepiej gotować je w sierpniu i wrześniu, kiedy warzywa są dojrzałe i tanie.",
+  "chef_tip": "Nie pomijaj solenia bakłażana i cukinii: puszczą wodę, lepiej się zrumienią i wchłoną mniej oliwy. W sezonie zamiast puszki weź 600 g dojrzałych pomidorów, na przykład lima. Sparz je, obierz ze skórki, pokrój i gotuj sos 10 minut dłużej.",
+  "make_ahead": "W lodówce wytrzyma 4 dni, a następnego dnia jest jeszcze lepsze. Smakuje na gorąco, w temperaturze pokojowej i na zimno, na grzance albo z jajkiem sadzonym.",
+  "pairing": "Wytrawne różowe wino z Prowansji.",
+  "inspired_by": "kuchnia domowa Nicei"
+ },
+ "ingredients": [
+  {"en": "For the vegetables", "pl": "Warzywa", "items": [
+   [1, "", "large aubergine", "about 350 g, cut into 2 cm pieces", "duży bakłażan", "ok. 350 g, pokrojony w kawałki 2 cm"],
+   [2, "", "courgettes", "about 400 g in total, cut into thick half-moons", "cukinie", "łącznie ok. 400 g, pokrojone w grube półplasterki"],
+   [2, "", "red peppers", "deseeded, cut into 3 cm pieces", "czerwone papryki", "bez gniazd nasiennych, w kawałkach 3 cm"],
+   [1, "", "yellow pepper", "deseeded, cut into 3 cm pieces", "żółta papryka", "bez gniazda nasiennego, w kawałkach 3 cm"],
+   [4, "tbsp", "olive oil", "for frying", "oliwa", "do smażenia"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [1, "tbsp", "olive oil", "", "oliwa", ""],
+   [1, "", "onion", "thinly sliced", "cebula", "pokrojona w cienkie piórka"],
+   [3, "", "garlic cloves", "finely sliced", "ząbki czosnku", "cienko pokrojone"],
+   [400, "g", "tinned plum tomatoes", "with their juice", "całe pomidory z puszki", "bez skórki, z sokiem"],
+   [2, "tsp", "dried herbes de Provence", "", "zioła prowansalskie", ""],
+   [1, "tsp", "fine sea salt", "for salting the vegetables, plus more to taste", "drobna sól morska", "do posolenia warzyw i więcej do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [2, "tbsp", "fresh basil leaves", "torn", "świeże listki bazylii", "porwane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Salt the vegetables", "Toss the aubergine and courgettes with 1 tsp salt in a colander and leave for 20 minutes. Rinse quickly and pat very dry with kitchen paper."],
+   "pl": ["Posól warzywa", "Bakłażana i cukinie wymieszaj w durszlaku z 1 łyżeczką soli i zostaw na 20 minut. Szybko opłucz i dokładnie osusz papierowym ręcznikiem."]},
+  {"timer": 20,
+   "en": ["Make the tomato sauce", "Heat 1 tbsp olive oil in a wide pot over medium heat and cook the onion for 5 minutes, until soft. Add the garlic for the last minute. Crush in the tomatoes, add the herbs and simmer uncovered for 15 minutes, until thick."],
+   "pl": ["Ugotuj sos pomidorowy", "W szerokim garnku rozgrzej 1 łyżkę oliwy i smaż cebulę 5 minut na średnim ogniu, aż zmięknie. Pod koniec dodaj czosnek. Wrzuć pomidory z sokiem, rozgnieć je, dosyp zioła i gotuj bez przykrycia 15 minut, aż sos zgęstnieje."]},
+  {"timer": 8,
+   "en": ["Fry the peppers", "While the sauce cooks, heat 1 tbsp of the oil in a large frying pan over medium-high heat. Fry the peppers for 6–8 minutes, until they soften and the edges char a little. Add them to the sauce."],
+   "pl": ["Usmaż paprykę", "Gdy sos się gotuje, rozgrzej na dużej patelni 1 łyżkę oliwy. Smaż paprykę 6–8 minut na dość dużym ogniu, aż zmięknie i miejscami się przypiecze. Przełóż ją do sosu."]},
+  {"timer": 8,
+   "en": ["Fry the aubergine", "Heat 2 tbsp of the oil in the same pan and fry the aubergine for about 8 minutes, turning, until browned and soft in the middle. Do not add more oil if the pan looks dry; the aubergine will release some as it cooks. Add to the pot."],
+   "pl": ["Usmaż bakłażana", "Na tę samą patelnię wlej 2 łyżki oliwy i smaż bakłażana około 8 minut, obracając, aż się zrumieni i zmięknie w środku. Nie dolewaj tłuszczu, nawet jeśli patelnia wygląda na suchą, bo bakłażan po chwili go odda. Przełóż do garnka."]},
+  {"timer": 5,
+   "en": ["Fry the courgettes", "Fry the courgettes in the last tablespoon of oil for 4–5 minutes, until golden outside but still firm. Set them aside on a plate."],
+   "pl": ["Usmaż cukinię", "Na ostatniej łyżce oliwy smaż cukinię 4–5 minut, aż się zezłoci, ale w środku pozostanie jędrna. Na razie odłóż ją na talerz."]},
+  {"timer": 20,
+   "en": ["Stew everything together", "Cover the pot and simmer the peppers and aubergine in the sauce over a low heat for 10 minutes. Add the courgettes and cook for 10 minutes more, uncovered, stirring gently so that nothing breaks up."],
+   "pl": ["Uduś wszystko razem", "Przykryj garnek i duś paprykę z bakłażanem w sosie 10 minut na małym ogniu. Dodaj cukinię i duś jeszcze 10 minut bez przykrycia. Mieszaj delikatnie, żeby warzywa się nie rozpadły."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Season with pepper and, if needed, salt. Leave to stand for a few minutes, stir in the basil and serve warm or at room temperature."],
+   "pl": ["Dopraw i podaj", "Dopraw pieprzem i w razie potrzeby solą. Odstaw na kilka minut, wmieszaj bazylię i podawaj na ciepło albo w temperaturze pokojowej."]}
+ ]
+}

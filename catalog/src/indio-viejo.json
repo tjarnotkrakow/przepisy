@@ -1,0 +1,80 @@
+{
+ "slug": "indio-viejo",
+ "category": "Main",
+ "country": "Nicaragua",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 175, "rest": 0},
+ "serves": 6,
+ "kcal_est": 615,
+ "en": {
+  "title": "Indio viejo",
+  "subtitle": "Shredded beef in a thick corn stew with sour orange, achiote and mint",
+  "cuisine": "Nicaraguan",
+  "tags": ["stew", "beef", "slow-cooked", "family dinner"],
+  "intro": "Half stew, half porridge, this is one of the oldest dishes on the Nicaraguan table, built on ground corn long before anyone there had beef or onions. The brisket is boiled, shredded and fried with tomato and achiote, then cooked in its own broth thickened with masa. Sour orange and a handful of mint keep it fresh, and sweet fried plantain goes on the side.",
+  "chef_tip": "Whisk the masa harina with cold water, never hot, or it will set into lumps. Three or four corn tortillas, soaked in broth and blended, can replace part of the flour, and that is how many Nicaraguan cooks use up yesterday's tortillas.",
+  "make_ahead": "Boil and shred the beef up to 2 days ahead and keep it in the broth in the fridge. The finished stew sets when cold, so loosen it with broth or water over low heat.",
+  "pairing": "Pinolillo, a cold corn and cocoa drink, or a light lager.",
+  "inspired_by": "Nicaraguan home and market kitchens"
+ },
+ "pl": {
+  "title": "Indio viejo",
+  "subtitle": "Szarpana wołowina w gęstym sosie kukurydzianym z gorzką pomarańczą, achiote i miętą",
+  "cuisine": "nikaraguańska",
+  "tags": ["gulasz", "wołowina", "długo gotowane", "rodzinny obiad"],
+  "intro": "Trochę gulasz, trochę kasza. To jedno z najstarszych dań Nikaragui: mieloną kukurydzę gotowano tam na długo przed pojawieniem się wołowiny i cebuli. Mostek najpierw się gotuje, potem rozrywa na włókna, smaży z pomidorami i achiote, a na końcu dusi we własnym wywarze zagęszczonym masa hariną. Kwaśna pomarańcza i mięta odświeżają całość, a obok kładzie się słodkie smażone plantany.",
+  "chef_tip": "Masa harinę rozprowadzaj zawsze w zimnej wodzie, bo w gorącej od razu zbije się w grudki. Część mąki możesz zastąpić trzema, czterema tortillami kukurydzianymi, namoczonymi w wywarze i zmiksowanymi. Tak w Nikaragui zużywa się wczorajsze placki.",
+  "make_ahead": "Mięso możesz ugotować i rozdrobnić nawet 2 dni wcześniej. Trzymaj je w lodówce, w wywarze. Gotowe danie po wystudzeniu tężeje, dlatego przy odgrzewaniu dolej wywaru albo wody.",
+  "pairing": "Pinolillo, czyli zimny napój z kukurydzy i kakao, albo lekki lager.",
+  "inspired_by": "domy i targowe jadłodajnie w Nikaragui"
+ },
+ "ingredients": [
+  {"en": "For the beef", "pl": "Wołowina", "items": [
+   [900, "g", "beef brisket", "in 3 or 4 large pieces", "mostek wołowy", "w 3–4 dużych kawałkach"],
+   [2000, "ml", "cold water", "", "zimna woda", ""],
+   [1, "", "onion", "about 150 g, halved", "cebula", "ok. 150 g, przekrojona na pół"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the stew", "pl": "Sos", "items": [
+   [3, "tbsp", "neutral oil", "or lard", "olej o neutralnym smaku", "albo smalec"],
+   [1, "", "white onion", "about 150 g, finely chopped", "biała cebula", "ok. 150 g, drobno posiekana"],
+   [1, "", "green pepper", "about 150 g, finely diced", "zielona papryka", "ok. 150 g, w drobnej kostce"],
+   [4, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [350, "g", "tomatoes", "finely diced", "pomidory", "w drobnej kostce"],
+   [1, "tbsp", "achiote paste", "or 2 tsp sweet paprika and 0.5 tsp turmeric", "pasta achiote", "albo 2 łyżeczki słodkiej papryki i 0,5 łyżeczki kurkumy"],
+   [180, "g", "masa harina", "", "masa harina", ""],
+   [400, "ml", "water", "cold, for the masa", "woda", "zimna, do rozprowadzenia mąki"],
+   [60, "ml", "orange juice", "freshly squeezed; with the lime it replaces sour orange", "sok pomarańczowy", "świeżo wyciśnięty; razem z limonką zastępuje gorzką pomarańczę"],
+   [40, "ml", "lime juice", "", "sok z limonki", ""],
+   [15, "g", "fresh mint", "leaves, chopped", "świeża mięta", "listki, posiekane"]
+  ]},
+  {"en": "For the fried plantain", "pl": "Smażone plantany", "items": [
+   [3, "", "plantains", "ripe, yellow with black spots, about 250 g each", "plantany", "dojrzałe, żółte w czarne plamy, po ok. 250 g"],
+   [200, "ml", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Boil the brisket", "Put the brisket in a pot with the cold water, the halved onion and the salt. Bring to the boil, skim, then cover and simmer on low heat for about 120 minutes, until the meat pulls apart with a fork."],
+   "pl": ["Ugotuj mostek", "Mostek włóż do garnka, zalej zimną wodą, dodaj przekrojoną cebulę i sól. Zagotuj, zbierz pianę, przykryj i gotuj na małym ogniu około 120 minut, aż mięso będzie się dało rozerwać widelcem."]},
+  {"timer": null,
+   "en": ["Shred the meat", "Lift out the beef and strain the broth. Measure 1200 ml, adding water if there is less. Pull the meat into thin threads, so that it spreads evenly through the stew."],
+   "pl": ["Rozdziel mięso na włókna", "Wyjmij wołowinę, a wywar przecedź. Odmierz 1200 ml, a gdyby było go mniej, uzupełnij wodą. Mięso rozerwij na cienkie włókna, wtedy równo rozłoży się w sosie."]},
+  {"timer": 15,
+   "en": ["Fry the base", "Heat the 3 tablespoons of oil in a wide pot. Soften the chopped onion and green pepper for 6 minutes, add the garlic, tomatoes and achiote and cook for 5 minutes. Add the beef and fry for 4 minutes, until it takes on the red colour."],
+   "pl": ["Podsmaż mięso z warzywami", "W szerokim garnku rozgrzej 3 łyżki oleju. Smaż posiekaną cebulę i paprykę 6 minut, dodaj czosnek, pomidory i achiote, smaż jeszcze 5 minut. Dorzuć wołowinę i smaż 4 minuty, aż zabarwi się na czerwono."]},
+  {"timer": 20,
+   "en": ["Thicken with masa", "Whisk the masa harina with the 400 ml of cold water until smooth. Pour the hot broth over the meat, then add the masa in a thin stream, stirring all the time. Simmer on low heat for 20 minutes, stirring often and right down to the bottom, until as thick as soft polenta."],
+   "pl": ["Zagęść sos", "Masa harinę rozmieszaj trzepaczką z 400 ml zimnej wody, żeby nie było grudek. Mięso zalej gorącym wywarem i cienkim strumieniem wlewaj rozmieszaną mąkę, cały czas mieszając. Gotuj 20 minut na małym ogniu. Mieszaj często, sięgając do dna, aż sos będzie gęsty jak luźna polenta."]},
+  {"timer": 12,
+   "en": ["Fry the plantain", "Meanwhile, peel the plantains and cut them on the slant into slices 1.5 cm thick. Heat the 200 ml of oil to 170°C and fry in two batches for about 3 minutes on each side, until dark gold. Drain on kitchen paper."],
+   "pl": ["Usmaż plantany", "W tym czasie obierz plantany i pokrój ukośnie na plastry o grubości 1,5 cm. Rozgrzej 200 ml oleju do 170°C i smaż w dwóch partiach, około 3 minut z każdej strony, na ciemnozłoty kolor. Odsącz na papierowym ręczniku."]},
+  {"timer": 5,
+   "en": ["Add juice and mint", "Stir the orange juice, lime juice and most of the mint into the stew and cook for 5 minutes more. Taste: it should be clearly tart, and it may need more salt."],
+   "pl": ["Dodaj sok i miętę", "Do garnka wlej sok z pomarańczy i limonki, wsyp większość mięty i gotuj jeszcze 5 minut. Spróbuj: sos ma być wyraźnie kwaskowy. Jeśli trzeba, dosól."]},
+  {"timer": null,
+   "en": ["Serve", "Spoon the stew into deep plates, scatter with the rest of the mint and put the fried plantain beside it. Eat at once, before the stew sets."],
+   "pl": ["Podaj", "Nałóż do głębokich talerzy, posyp resztą mięty, a obok połóż smażone plantany. Jedz od razu, bo stygnąc, sos szybko tężeje."]}
+ ]
+}

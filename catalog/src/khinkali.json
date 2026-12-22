@@ -1,0 +1,76 @@
+{
+ "slug": "khinkali",
+ "category": "Main",
+ "country": "Georgia",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 75, "cook": 35, "rest": 40},
+ "serves": 4,
+ "kcal_est": 740,
+ "en": {
+  "title": "Khinkali",
+  "subtitle": "Large pleated dumplings with beef, pork and hot broth inside",
+  "cuisine": "Georgian",
+  "tags": ["dumplings", "beef", "pork", "sharing"],
+  "intro": "A khinkali is eaten by hand. Hold it by the topknot, bite a small hole, drink the broth, then eat the rest and leave the doughy knot on the plate, where it also serves for counting. The dumplings come from the mountains north of Tbilisi; the version with fresh coriander is the city one.",
+  "chef_tip": "Beat the stock into the meat until the filling is as loose as thick porridge; that liquid becomes the broth inside. The dough, on the other hand, has to be stiff. If the first dumpling leaks, the pleats were not pinched hard enough.",
+  "make_ahead": "Freeze them raw on a floured tray, not touching, and bag them once hard. Boil straight from the freezer for 14–15 minutes.",
+  "pairing": "Cold lager, the usual choice in Georgia, or tarragon lemonade.",
+  "inspired_by": "khinkali houses of Tbilisi"
+ },
+ "pl": {
+  "title": "Chinkali",
+  "subtitle": "Duże pierogi w kształcie sakiewek, z wołowiną, wieprzowiną i gorącym bulionem w środku",
+  "cuisine": "gruzińska",
+  "tags": ["pierożki", "wołowina", "wieprzowina", "do dzielenia się"],
+  "intro": "Sztućce odłóż na bok. Chinkali łapie się za czubek, nadgryza, wypija bulion, a dopiero potem zjada resztę. Twardy węzełek z ciasta zostaje na talerzu i na koniec wiadomo, kto ile zjadł. Pierogi pochodzą z gór na północ od Tbilisi, a dodatek świeżej kolendry to zwyczaj miejski.",
+  "chef_tip": "Bulion wrabiaj w mięso tak długo, aż farsz będzie luźny jak gęsta owsianka, bo to z niego weźmie się sok w środku. Ciasto odwrotnie: musi być twarde. Jeśli pierwszy pierożek przecieka, mocniej ściskaj zakładki.",
+  "make_ahead": "Surowe chinkali zamroź na oprószonej mąką tacy, tak żeby się nie stykały, a twarde przełóż do woreczka. Gotuj prosto z zamrażarki, 14–15 minut.",
+  "pairing": "Zimne jasne piwo, jak w Gruzji, albo lemoniada estragonowa.",
+  "inspired_by": "chinkalnie w Tbilisi"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "typ 500 lub 550, i trochę do wałkowania"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [240, "ml", "cold water", "", "zimna woda", ""]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [250, "g", "beef mince", "", "mielona wołowina", ""],
+   [250, "g", "pork mince", "from the shoulder or neck, not lean", "mielona wieprzowina", "z łopatki lub karkówki, nie za chuda"],
+   [1, "", "onion", "about 150 g, finely grated", "cebula", "ok. 150 g, starta na drobnej tarce"],
+   [2, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [20, "g", "fresh coriander", "finely chopped", "świeża kolendra", "drobno posiekana"],
+   [0.5, "tsp", "ground caraway", "", "kminek mielony", ""],
+   [0.5, "tsp", "chilli flakes", "", "płatki chili", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [200, "ml", "beef stock", "cold", "bulion wołowy", "zimny"]
+  ]},
+  {"en": "To cook and serve", "pl": "Gotowanie i podanie", "items": [
+   [4000, "ml", "water", "", "woda", ""],
+   [1, "tbsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "coarsely ground", "czarny pieprz mielony", "grubo mielony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 40,
+   "en": ["Make a stiff dough", "Mix the flour with 1 tsp of salt, pour in the cold water and bring together. Knead for about 10 minutes; it will be hard work, and the dough should end up firm and smooth. Wrap it and leave for 40 minutes."],
+   "pl": ["Zagnieć twarde ciasto", "Wymieszaj mąkę z 1 łyżeczką soli, wlej zimną wodę i połącz. Zagniataj około 10 minut, choć ciasto będzie stawiało opór. Ma wyjść zwarte i gładkie. Zawiń je i odstaw na 40 minut."]},
+  {"timer": null,
+   "en": ["Beat the filling", "Put the beef, pork, onion, garlic, coriander, caraway, chilli flakes, ½ tsp of pepper and 1½ tsp of salt in a bowl. Add the stock in four or five goes, stirring hard until each is absorbed. The filling should be soft and wet, but not separate. Keep it in the fridge."],
+   "pl": ["Wyrób farsz", "Włóż do miski oba mięsa, cebulę, czosnek, kolendrę, kminek, płatki chili, ½ łyżeczki pieprzu i 1½ łyżeczki soli. Bulion dolewaj w czterech lub pięciu porcjach i za każdym razem mieszaj energicznie, aż mięso go wchłonie. Farsz ma być miękki i mokry, ale płyn nie może z niego wypływać. Wstaw go do lodówki."]},
+  {"timer": null,
+   "en": ["Roll the rounds", "Shape the dough into a log and cut it into 24 pieces of about 30 g. Keep them covered. Roll each piece into a circle about 13 cm across, a little thinner at the edge than in the middle, where the weight of the filling sits."],
+   "pl": ["Rozwałkuj krążki", "Uformuj z ciasta wałek i podziel go na 24 kawałki po około 30 g. Trzymaj je pod przykryciem. Każdy rozwałkuj na krążek o średnicy około 13 cm. Brzegi mają być trochę cieńsze niż środek, na którym będzie leżał farsz."]},
+  {"timer": null,
+   "en": ["Pleat the dumplings", "Put a heaped tablespoon of filling, about 36 g, in the middle of a circle. Lift the edge and fold it into small pleats all the way round, like a drawstring purse; aim for at least 15. Gather them, squeeze and twist into a stalk, then pinch off the tip. Stand the dumplings on a floured tray."],
+   "pl": ["Zlep sakiewki", "Na środek krążka nałóż czubatą łyżkę farszu, około 36 g. Unieś brzeg i układaj go dookoła w drobne zakładki, jak ściąganą sakiewkę. Niech będzie ich co najmniej 15. Zbierz je razem, ściśnij, skręć w ogonek i urwij sam czubek. Gotowe chinkali stawiaj na tacy oprószonej mąką."]},
+  {"timer": 10,
+   "en": ["Boil in batches", "Bring the water to the boil in your widest pot with 1 tbsp of salt. Lower in 8 dumplings one at a time while you stir the water gently, so that none sticks to the bottom. Boil gently for 9–10 minutes; they rise early, but the meat needs the full time to reach 74°C."],
+   "pl": ["Gotuj partiami", "W najszerszym garnku zagotuj wodę z 1 łyżką soli. Delikatnie mieszając wodę, żeby nic nie przywarło do dna, wkładaj po jednym 8 chinkali. Gotuj na niezbyt dużym ogniu 9–10 minut. Wypłyną wcześniej, ale mięso potrzebuje całego tego czasu, żeby osiągnąć 74°C."]},
+  {"timer": null,
+   "en": ["Serve with pepper", "Lift the dumplings out with a slotted spoon, taking care not to pierce them, and grind plenty of coarse pepper over the top. Eat at once, while the other two batches boil. Count on 6 per person."],
+   "pl": ["Podaj z pieprzem", "Wyławiaj chinkali łyżką cedzakową, uważając, żeby ich nie przebić, i obficie posyp grubo mielonym pieprzem. Jedz od razu, a tymczasem gotuj dwie kolejne partie. Wychodzi po 6 sztuk na osobę."]}
+ ]
+}

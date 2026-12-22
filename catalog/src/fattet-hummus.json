@@ -1,0 +1,77 @@
+{
+ "slug": "fattet-hummus",
+ "category": "Starter",
+ "country": "Syria",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 90, "rest": 720},
+ "serves": 4,
+ "kcal_est": 770,
+ "en": {
+  "title": "Fattet hummus",
+  "subtitle": "Warm chickpeas on toasted flatbread with tahini yoghurt and sizzling butter",
+  "cuisine": "Syrian",
+  "tags": ["breakfast", "beans", "nuts", "comfort food"],
+  "intro": "On Friday mornings in Damascus people queue for this, often at small shops that sell little besides chickpeas and beans. It goes on the table in layers: bread soaked with hot broth, chickpeas, cool garlicky yoghurt and butter that hisses as it lands. Eat it at once, while there is still something crunchy in the bowl.",
+  "chef_tip": "For a quick version use 2 tins of chickpeas (about 500 g drained) and heat them for 10 minutes in water with the cumin. Bring the yoghurt to room temperature first, or it will cool the whole dish.",
+  "make_ahead": "The chickpeas can be cooked 3 days ahead and kept in their broth in the fridge. Toast the bread the day before; assemble everything at the last moment.",
+  "pairing": "Strong sweet black tea, with pickles, radishes and spring onions on the side.",
+  "inspired_by": "the chickpea and bean shops of Damascus"
+ },
+ "pl": {
+  "title": "Fattet hummus",
+  "subtitle": "Ciepła ciecierzyca na chrupiącym chlebku, z jogurtem z tahini i gorącym masłem",
+  "cuisine": "syryjska",
+  "tags": ["na śniadanie", "strączki", "orzechy", "comfort food"],
+  "intro": "W piątkowy poranek w Damaszku ustawiają się po fattę kolejki, często do małych lokali, które poza ciecierzycą i bobem prawie nic nie sprzedają. Do miski trafia chleb zalany gorącym wywarem, potem ciecierzyca, chłodny jogurt z czosnkiem i masło, które syczy, gdy spada na wierzch. Nie ma na co czekać: po kwadransie nic już nie chrupie.",
+  "chef_tip": "Gdy się spieszysz, weź 2 puszki ciecierzycy (ok. 500 g po odsączeniu) i podgrzewaj ją 10 minut w wodzie z kuminem. Jogurt wyjmij wcześniej z lodówki, bo zimny wystudzi całą miskę.",
+  "make_ahead": "Ciecierzycę możesz ugotować 3 dni wcześniej i trzymać w lodówce razem z wywarem. Chlebki podpiecz dzień wcześniej, ale wszystko składaj w ostatniej chwili.",
+  "pairing": "Mocna, słodka czarna herbata, a obok pikle, rzodkiewki i dymka.",
+  "inspired_by": "bary z ciecierzycą i bobem w Damaszku"
+ },
+ "ingredients": [
+  {"en": "For the chickpeas", "pl": "Ciecierzyca", "items": [
+   [250, "g", "dried chickpeas", "", "sucha ciecierzyca", ""],
+   [0.5, "tsp", "bicarbonate of soda", "", "soda oczyszczona", ""],
+   [2000, "ml", "water", "plus more for soaking", "woda", "plus woda do moczenia"],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the bread", "pl": "Chlebki", "items": [
+   [3, "", "flatbreads", "thin, about 60 g each", "podpłomyki (płaskie chlebki)", "cienkie, po ok. 60 g"],
+   [2, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""]
+  ]},
+  {"en": "For the tahini yoghurt", "pl": "Jogurt z tahini", "items": [
+   [400, "g", "plain yoghurt", "full-fat, at room temperature", "jogurt naturalny", "pełnotłusty, w temperaturze pokojowej"],
+   [80, "g", "tahini", "", "tahini", ""],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [2, "", "garlic cloves", "crushed", "ząbki czosnku", "roztarte"]
+  ]},
+  {"en": "For the top", "pl": "Na wierzch", "items": [
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [40, "g", "pine nuts", "", "orzeszki piniowe", ""],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the chickpeas", "Cover the chickpeas with plenty of cold water, stir in half the bicarbonate of soda and leave for 12 hours or overnight. Drain and rinse them well."],
+   "pl": ["Namocz ciecierzycę", "Zalej ciecierzycę dużą ilością zimnej wody, wsyp połowę sody i zostaw na 12 godzin albo na całą noc. Potem odcedź ją i dobrze opłucz."]},
+  {"timer": 75,
+   "en": ["Cook until soft", "Put the chickpeas in a pan with the 2000 ml of water and the remaining bicarbonate of soda. Bring to the boil, skim, and simmer for about 75 minutes, until they squash easily between two fingers. Stir in the cumin and 1.5 tsp of the salt and keep hot."],
+   "pl": ["Ugotuj do miękkości", "Przełóż ciecierzycę do garnka, wlej 2000 ml wody, dodaj resztę sody i zagotuj. Zbierz pianę i gotuj na małym ogniu ok. 75 minut, aż ziarna bez trudu rozgnieciesz w palcach. Dodaj kumin i 1,5 łyżeczki soli. Trzymaj na małym ogniu, żeby nie wystygła."]},
+  {"timer": 10,
+   "en": ["Toast the bread", "Heat the oven to 180°C fan. Cut or tear the flatbreads into 3 cm pieces, toss with the olive oil and bake for about 10 minutes, turning once, until crisp and golden."],
+   "pl": ["Podpiecz chlebki", "Rozgrzej piekarnik do 180°C z termoobiegiem. Porwij chlebki na kawałki wielkości ok. 3 cm, wymieszaj z oliwą i piecz ok. 10 minut, aż będą złote i chrupiące. W połowie pieczenia je przemieszaj."]},
+  {"timer": null,
+   "en": ["Mix the tahini yoghurt", "Whisk the tahini with the lemon juice, garlic, the remaining salt and 3 tbsp of the hot chickpea broth until smooth. Whisk in the yoghurt. It should run slowly off the spoon."],
+   "pl": ["Wymieszaj jogurt z tahini", "Utrzyj tahini z sokiem z cytryny, czosnkiem, resztą soli i 3 łyżkami gorącego wywaru z ciecierzycy na gładką pastę. Dodaj jogurt i wymieszaj trzepaczką. Sos powinien powoli spływać z łyżki."]},
+  {"timer": null,
+   "en": ["Build the layers", "Put the toasted bread in a wide, deep dish and spoon over about 150 ml of the hot broth, just enough to soften it in places. Lift the chickpeas out with a slotted spoon, spread them over the bread and cover with the tahini yoghurt."],
+   "pl": ["Ułóż warstwy", "Wsyp chlebki do szerokiej, głębokiej miski i polej ok. 150 ml gorącego wywaru, tak żeby zmiękły tylko miejscami. Rozłóż na nich ciecierzycę wyjętą łyżką cedzakową i przykryj ją jogurtem z tahini."]},
+  {"timer": 3,
+   "en": ["Finish with hot butter", "Melt the butter in a small pan over a medium heat, add the pine nuts and stir for about 3 minutes until golden. Take off the heat, stir in the paprika and pour over the yoghurt straight away. Scatter with the parsley and serve."],
+   "pl": ["Polej gorącym masłem", "Rozpuść masło na małej patelni, wsyp orzeszki i mieszaj na średnim ogniu ok. 3 minut, aż się zezłocą. Zdejmij z ognia, dodaj paprykę i od razu wylej na jogurt. Posyp natką i podawaj."]}
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "slug": "forshmak",
+ "category": "Starter",
+ "country": "Ukraine",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 10, "rest": 90},
+ "serves": 6,
+ "kcal_est": 370,
+ "en": {
+  "title": "Forshmak",
+  "subtitle": "Odesa-style chopped herring with apple, onion and egg on rye bread",
+  "cuisine": "Ukrainian",
+  "tags": ["fish", "party", "make ahead", "new year"],
+  "intro": "The name comes from a German and Yiddish word for a small taste before the meal. In Odesa this Jewish starter is made from salted herring, chopped with sour apple, onion, egg and soft butter. It is salty, slightly sweet and sharp, and goes further than you would expect from so little fish.",
+  "chef_tip": "Taste a piece of herring before you start. Mild matjes-style fillets need no soaking at all; very salty ones may want 1–2 hours in cold water or milk instead of 30 minutes. Do not salt the forshmak itself until it is finished, and then you will probably not need to.",
+  "make_ahead": "Forshmak is better after a night in the fridge and keeps for 2 days in a closed box. Spread it on the bread just before serving.",
+  "pairing": "Ice-cold vodka is traditional; black tea or a cold lager also works.",
+  "inspired_by": "Jewish home cooking in Odesa"
+ },
+ "pl": {
+  "title": "Forszmak śledziowy po odesku",
+  "subtitle": "Siekany śledź z jabłkiem, cebulą, jajkiem i masłem na żytnim chlebie",
+  "cuisine": "ukraińska",
+  "tags": ["ryby", "na imprezę", "do zrobienia wcześniej", "Nowy Rok"],
+  "intro": "Nie mylić z lubelskim forszmakiem, czyli gęstą zupą mięsną. Nazwa pochodzi z niemieckiego i jidysz i oznacza małą przekąskę przed posiłkiem. Odescy Żydzi robili ją z solonego śledzia, siekanego z kwaśnym jabłkiem, cebulą, jajkiem i miękkim masłem. Jest słona, trochę słodka i trochę kwaśna, a z kilku śledzi wychodzi jej zaskakująco dużo.",
+  "chef_tip": "Zanim zaczniesz, spróbuj śledzia. Łagodnych filetów à la matjas w ogóle nie trzeba moczyć, a bardzo słone zamiast 30 minut trzymaj w zimnej wodzie lub mleku 1–2 godziny. Forszmak sól dopiero na końcu, choć zwykle wcale nie trzeba.",
+  "make_ahead": "Po nocy w lodówce forszmak jest jeszcze lepszy. W zamkniętym pojemniku postoi 2 dni. Na chleb nakładaj go tuż przed podaniem.",
+  "pairing": "Tradycyjnie dobrze zmrożona wódka, ale pasuje też czarna herbata albo zimne jasne piwo.",
+  "inspired_by": "kuchnia odeskich Żydów"
+ },
+ "ingredients": [
+  {"en": "For the forshmak", "pl": "Forszmak", "items": [
+   [300, "g", "salted herring fillets", "matjes style, drained", "solone filety śledziowe", "à la matjas, odsączone"],
+   [2, "", "eggs", "", "jajka", ""],
+   [1, "", "tart apple", "such as Granny Smith", "kwaśne jabłko", "np. szara reneta albo Granny Smith"],
+   [1, "", "onion", "small, about 80 g", "cebula", "mała, około 80 g"],
+   [80, "g", "unsalted butter", "very soft", "masło", "bardzo miękkie"],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [0.5, "tsp", "caster sugar", "", "drobny cukier", ""],
+   [null, "", "black pepper", "freshly ground", "czarny pieprz", "świeżo mielony"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [240, "g", "rye bread", "6 slices", "chleb żytni", "6 kromek"],
+   [5, "g", "fresh dill", "chopped", "koperek", "posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the herring", "Cover the herring with cold water and leave for 30 minutes to draw out some of the salt. Drain, pat dry and check for bones."],
+   "pl": ["Wymocz śledzie", "Zalej śledzie zimną wodą i odstaw na 30 minut, żeby oddały trochę soli. Odsącz, osusz i sprawdź, czy nie zostały ości."]},
+  {"timer": 9,
+   "en": ["Boil the eggs", "Lower the eggs into boiling water and cook for 9 minutes. Cool them in cold water and peel. Set aside half an egg for the garnish."],
+   "pl": ["Ugotuj jajka", "Włóż jajka do wrzątku i gotuj 9 minut. Ostudź w zimnej wodzie i obierz. Połówkę jednego jajka odłóż do dekoracji."]},
+  {"timer": null,
+   "en": ["Prepare the apple and onion", "Peel and core the apple, grate it coarsely and mix at once with the lemon juice so that it does not brown. Chop the onion very finely, rinse in a sieve under cold water and squeeze dry."],
+   "pl": ["Przygotuj jabłko i cebulę", "Jabłko obierz, usuń gniazdo nasienne, zetrzyj na grubych oczkach i od razu wymieszaj z sokiem z cytryny, żeby nie ściemniało. Cebulę posiekaj bardzo drobno, przelej na sicie zimną wodą i odciśnij."]},
+  {"timer": null,
+   "en": ["Chop the herring", "Chop the herring and the eggs finely with a heavy knife, or pulse them briefly in a food processor. You want tiny pieces, not a smooth paste."],
+   "pl": ["Posiekaj śledzie", "Śledzie i jajka posiekaj drobno dużym nożem albo krótko rozdrobnij w malakserze, pulsacyjnie. Mają zostać małe kawałki, a nie gładka pasta."]},
+  {"timer": 60,
+   "en": ["Mix and chill", "Beat the soft butter with a fork, then mix in the herring, eggs, apple, onion, sugar and plenty of pepper. Taste; add a drop more lemon if it seems flat. Chill for 60 minutes so that the butter sets."],
+   "pl": ["Wymieszaj i schłodź", "Miękkie masło rozetrzyj widelcem i wymieszaj ze śledziami, jajkami, jabłkiem, cebulą, cukrem i sporą ilością pieprzu. Spróbuj i jeśli brakuje kwasu, dolej parę kropel soku z cytryny. Wstaw na 60 minut do lodówki, żeby masło stężało."]},
+  {"timer": null,
+   "en": ["Serve", "Toast the rye bread and let it cool. Spread thickly with the forshmak, then scatter with the reserved egg, chopped, and the dill."],
+   "pl": ["Podaj", "Opiecz chleb i poczekaj, aż ostygnie. Nałóż grubo forszmak, posyp koperkiem i odłożoną połówką jajka, drobno posiekaną."]}
+ ]
+}

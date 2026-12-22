@@ -1,0 +1,78 @@
+{
+ "slug": "aloo-paratha",
+ "category": "Starter",
+ "country": "India",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 50, "rest": 30},
+ "serves": 6,
+ "kcal_est": 390,
+ "en": {
+  "title": "Aloo Paratha",
+  "subtitle": "Wholewheat flatbreads stuffed with spiced potato, cooked in ghee, with yoghurt and pickle",
+  "cuisine": "Indian",
+  "tags": ["flatbread", "potatoes", "breakfast", "budget"],
+  "intro": "A Punjabi winter morning tends to start with one of these: a flatbread with a layer of potato inside, straight from the griddle and shiny with ghee. The filling is seasoned with green chilli, cumin and amchur, a sour powder made from dried unripe mango. Cold yoghurt and hot pickle on the side turn it into a full meal.",
+  "chef_tip": "The potato must be dry, cold and completely smooth, because one hard lump will tear the dough. If you have no atta, use half wholemeal and half plain flour, and sift out the coarse bran.",
+  "make_ahead": "The filling and the dough keep for a day in the fridge; bring the dough back to room temperature before rolling. Half-cooked parathas freeze well with baking paper between them.",
+  "pairing": "Strong milky chai in the morning, salted lassi later in the day.",
+  "inspired_by": "Punjabi breakfasts"
+ },
+ "pl": {
+  "title": "Aloo paratha",
+  "subtitle": "Pełnoziarniste placki z pikantnym farszem ziemniaczanym, smażone na ghee",
+  "cuisine": "indyjska",
+  "tags": ["placki", "ziemniaki", "na śniadanie", "tanie"],
+  "intro": "Zimowe śniadanie w Pendżabie często wygląda właśnie tak: gorący placek z ziemniakami w środku, prosto z patelni i błyszczący od ghee. Farsz doprawia się zielonym chili, kuminem i amchurem, czyli kwaśnym proszkiem z suszonego niedojrzałego mango. Z zimnym jogurtem i ostrymi piklami można się tym najeść do obiadu.",
+  "chef_tip": "Ziemniaki muszą być suche, zimne i bez jednej grudki, bo twardy kawałek przedziurawi ciasto. Zamiast mąki atta weź pół na pół pszenną pełnoziarnistą i zwykłą, a grube otręby odsiej.",
+  "make_ahead": "Farsz i ciasto wytrzymają dzień w lodówce, tylko przed wałkowaniem ogrzej ciasto do temperatury pokojowej. Podsmażone z obu stron placki można zamrozić, przełożone papierem do pieczenia.",
+  "pairing": "Rano mocna herbata chai z mlekiem, później słone lassi.",
+  "inspired_by": "pendżabskie śniadania"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [300, "g", "atta flour", "plus a little for rolling", "mąka atta", "i trochę do podsypania"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [200, "ml", "warm water", "", "ciepła woda", ""]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [450, "g", "floury potatoes", "similar in size, unpeeled", "ziemniaki mączyste", "podobnej wielkości, nieobrane"],
+   [2, "", "green chillies", "very finely chopped", "zielone papryczki chili", "bardzo drobno posiekane"],
+   [10, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [15, "g", "fresh coriander", "finely chopped", "świeża kolendra", "drobno posiekana"],
+   [1, "tsp", "cumin seeds", "whole", "kmin rzymski (kumin)", "całe ziarna"],
+   [1, "tsp", "amchur", "or 2 tsp lemon juice", "amchur (mango w proszku)", "albo 2 łyżeczki soku z cytryny"],
+   [0.5, "tsp", "garam masala", "", "garam masala", ""],
+   [0.75, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To cook and serve", "pl": "Smażenie i podanie", "items": [
+   [60, "g", "ghee", "melted", "ghee", "roztopione"],
+   [300, "g", "plain yoghurt", "cold", "jogurt naturalny", "zimny"],
+   [90, "g", "Indian mango pickle", "hot and sour; or lime pickle", "indyjskie pikle z mango (achar)", "ostre i kwaśne; albo pikle z limonki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Boil the potatoes", "Boil the potatoes in their skins for about 25 minutes, until a knife goes in easily. Drain, peel while warm and press through a ricer or grate finely. Spread on a plate and leave to cool completely, so the steam escapes."],
+   "pl": ["Ugotuj ziemniaki", "Gotuj ziemniaki w łupinach około 25 minut, aż nóż będzie wchodził bez oporu. Odcedź, jeszcze ciepłe obierz i przeciśnij przez praskę albo drobno zetrzyj. Rozłóż na talerzu i zostaw do całkowitego ostygnięcia, żeby odparowały."]},
+  {"timer": 30,
+   "en": ["Make the dough", "Mix the atta with 0.5 tsp salt and the rapeseed oil. Add the warm water gradually, stopping when the dough comes together, and knead for 6–8 minutes, until soft and smooth. It should be softer than pasta dough. Cover and rest for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę atta z 0,5 łyżeczki soli i olejem. Stopniowo dolewaj ciepłą wodę, aż ciasto zacznie się zlepiać, i wyrabiaj 6–8 minut, aż będzie gładkie i wyraźnie miększe niż ciasto na makaron. Przykryj i odstaw na 30 minut."]},
+  {"timer": null,
+   "en": ["Season the filling", "Toast the cumin in a dry pan for 1 minute and crush it lightly. Mix it into the cold potato with the chillies, ginger, coriander, amchur, garam masala and 0.75 tsp salt. Shape into 6 balls of about 75 g."],
+   "pl": ["Dopraw farsz", "Praż kumin 1 minutę na suchej patelni i lekko go rozgnieć. Dodaj do zimnych ziemniaków razem z papryczkami, imbirem, kolendrą, amchurem, garam masalą i 0,75 łyżeczki soli. Uformuj 6 kulek po około 75 g."]},
+  {"timer": null,
+   "en": ["Fill the parathas", "Divide the dough into 6 pieces. Roll one into a 12 cm circle, thinner at the edge than in the middle. Put a ball of filling on it, gather the edge up like a purse, pinch it shut and press flat. Repeat with the rest and leave them for 5 minutes, sealed side down."],
+   "pl": ["Nałóż farsz", "Podziel ciasto na 6 części. Jedną rozwałkuj na krążek o średnicy 12 cm, cieńszy na brzegu niż pośrodku. Połóż na nim kulkę farszu, zbierz brzegi jak sakiewkę, mocno zlep i spłaszcz dłonią. Tak samo zrób pozostałe i zostaw je na 5 minut zlepieniem do dołu."]},
+  {"timer": null,
+   "en": ["Roll them out", "Dust a parcel with flour and roll gently from the centre outwards, turning it often, into a round about 18 cm across. If the filling breaks through, dab the hole with flour and carry on."],
+   "pl": ["Rozwałkuj placki", "Oprósz sakiewkę mąką i wałkuj delikatnie od środka na zewnątrz, często obracając, aż placek będzie miał około 18 cm średnicy. Jeśli farsz gdzieś wyjdzie, posyp to miejsce mąką i wałkuj dalej."]},
+  {"timer": 4,
+   "en": ["Cook on the griddle", "Heat a heavy frying pan over a medium-high heat. Lay in a paratha and cook for 1 minute, until pale spots appear, then turn. Brush with 1 tsp ghee, turn again and brush the other side with 1 tsp. Press with a spatula and cook for about 3 minutes more, until both sides have brown patches."],
+   "pl": ["Usmaż na patelni", "Rozgrzej ciężką patelnię na średnio dużym ogniu. Połóż placek i smaż 1 minutę, aż pojawią się jasne plamy, po czym odwróć. Posmaruj 1 łyżeczką ghee, znów odwróć i posmaruj drugą stronę, też 1 łyżeczką. Dociskaj łopatką i smaż jeszcze około 3 minut, aż z obu stron będą brązowe plamki."]},
+  {"timer": null,
+   "en": ["Serve hot", "Cook the other parathas the same way and stack them in a clean tea towel to keep them soft. Serve with any remaining ghee, the cold yoghurt and the mango pickle."],
+   "pl": ["Podaj gorące", "Tak samo usmaż pozostałe placki i układaj je w czystej ściereczce, żeby nie wyschły. Podawaj z resztą ghee, zimnym jogurtem i piklami z mango."]}
+ ]
+}

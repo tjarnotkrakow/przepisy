@@ -1,0 +1,80 @@
+{
+ "slug": "makroudh-kairouan",
+ "category": "Dessert",
+ "country": "Tunisia",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 35, "rest": 90},
+ "serves": 16,
+ "kcal_est": 390,
+ "en": {
+  "title": "Makroudh de Kairouan",
+  "subtitle": "Fried semolina diamonds filled with dates and cinnamon, soaked in honey syrup",
+  "cuisine": "Tunisian",
+  "tags": ["pastry", "fried", "honey", "festive"],
+  "intro": "Kairouan is the town Tunisians go to for makroudh, and its pastry shops sell the little diamonds by weight from sticky pyramids. The dough is just semolina, olive oil and water, so it fries to a sandy crust around a soft line of spiced date paste. It is very sweet, and two pieces with coffee are plenty.",
+  "chef_tip": "Do not knead the dough as you would for bread. Press it together only until it holds: worked semolina turns elastic, and the pieces come out hard. If a log cracks, wet your fingertips and smooth it over.",
+  "make_ahead": "Makroudh are at their best the next day, when the syrup has gone right through. In a closed tin at room temperature they keep for 2 weeks.",
+  "pairing": "Strong coffee, or mint tea with pine nuts, both without sugar.",
+  "inspired_by": "the pastry shops of Kairouan"
+ },
+ "pl": {
+  "title": "Makroudh z Kairuanu",
+  "subtitle": "Smażone romby z kaszy manny z daktylami i cynamonem, nasączone syropem z miodem",
+  "cuisine": "tunezyjska",
+  "tags": ["wypieki", "smażone", "miód", "na święta"],
+  "intro": "Po makroudh jeździ się do Kairuanu, gdzie cukiernicy układają je w lepkie piramidy i sprzedają na wagę. Ciasto to tylko kasza manna, oliwa i woda, dlatego po usmażeniu jest kruche i lekko piaskowe, a w środku kryje się miękki pasek daktyli z cynamonem. To bardzo słodka rzecz, dwie sztuki do kawy wystarczą.",
+  "chef_tip": "Nie wyrabiaj tego ciasta jak drożdżowego. Dociskaj je tylko do chwili, gdy zacznie się trzymać, bo od ugniatania robi się gumowate, a po usmażeniu twarde. Jeśli wałek pęka, zwilż palce wodą i zagładź szczelinę.",
+  "make_ahead": "Najlepsze są na drugi dzień, kiedy syrop dojdzie do środka. W zamkniętej puszce, w temperaturze pokojowej, wytrzymają 2 tygodnie.",
+  "pairing": "Mocna kawa albo herbata z miętą i orzeszkami piniowymi, jedno i drugie bez cukru.",
+  "inspired_by": "cukiernie w Kairuanie"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "semolina", "medium, not instant", "kasza manna", "zwykła, nie błyskawiczna"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.25, "tsp", "bicarbonate of soda", "", "soda oczyszczona", ""],
+   [150, "ml", "olive oil", "", "oliwa z oliwek", ""],
+   [180, "ml", "warm water", "", "ciepła woda", ""]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [350, "g", "dried dates", "soft, stoned", "suszone daktyle", "miękkie, bez pestek"],
+   [1, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1.5, "tsp", "ground cinnamon", "", "cynamon mielony", ""],
+   [2, "tsp", "orange zest", "finely grated, from 1 unwaxed orange", "skórka otarta z pomarańczy", "drobno starta z 1 niewoskowanej pomarańczy"]
+  ]},
+  {"en": "For the syrup", "pl": "Syrop", "items": [
+   [300, "g", "granulated sugar", "", "cukier", ""],
+   [250, "ml", "water", "", "woda", ""],
+   [120, "g", "honey", "mild", "miód", "łagodny, np. akacjowy"],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""]
+  ]},
+  {"en": "For frying and finishing", "pl": "Smażenie i wykończenie", "items": [
+   [750, "ml", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"],
+   [2, "tbsp", "sesame seeds", "toasted", "sezam", "uprażony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Oil the semolina", "Mix the semolina, salt and bicarbonate of soda in a wide bowl. Warm the 150 ml of olive oil until hot to the touch, pour it over and rub between your palms until every grain is coated. Cover and leave for 1 hour."],
+   "pl": ["Natłuść kaszę", "W szerokiej misce wymieszaj kaszę mannę, sól i sodę. Podgrzej 150 ml oliwy, aż będzie gorąca w dotyku, wlej do kaszy i rozcieraj w dłoniach, aż każde ziarenko się natłuści. Przykryj i odstaw na 1 godzinę."]},
+  {"timer": 10,
+   "en": ["Boil the syrup", "Bring the sugar and water to the boil in a wide pan and simmer for 10 minutes. Take off the heat and stir in the honey and lemon juice. The syrup should be at room temperature when you use it."],
+   "pl": ["Ugotuj syrop", "W szerokim rondlu zagotuj cukier z wodą i gotuj 10 minut na małym ogniu. Zdejmij z ognia, wmieszaj miód i sok z cytryny. Do nasączania syrop ma mieć temperaturę pokojową."]},
+  {"timer": null,
+   "en": ["Make the date filling", "Blend the dates with 1 tablespoon of olive oil, the cinnamon and orange zest to a smooth, thick paste. If the dates are dry, steam them for 5 minutes first. With oiled hands, roll the paste into 4 ropes about 30 cm long."],
+   "pl": ["Zrób nadzienie", "Zmiksuj daktyle z 1 łyżką oliwy, cynamonem i skórką z pomarańczy na gładką, gęstą pastę. Jeśli są suche, najpierw potrzymaj je 5 minut na parze. Natłuszczonymi rękami uturlaj 4 wałeczki długości około 30 cm."]},
+  {"timer": 30,
+   "en": ["Bring the dough together", "Sprinkle the warm water over the semolina in three goes, pressing the dough together with your fingertips. Stop as soon as it holds when squeezed. Cover and leave for 30 minutes, so that the grains swell."],
+   "pl": ["Połącz ciasto", "Skrop kaszę ciepłą wodą w trzech turach i za każdym razem dociskaj ciasto palcami. Przestań, gdy ściśnięta grudka się nie rozpada. Przykryj i odstaw na 30 minut, żeby kasza napęczniała."]},
+  {"timer": null,
+   "en": ["Fill and cut", "Divide the dough into 4 and shape each piece into a log 30 cm long. Press a deep groove along it, lay in a date rope and close the dough over it. Flatten to 2 cm high, mark the top with a makroudh stamp or the tines of a fork and cut on the diagonal into 8 pieces. You should have 32."],
+   "pl": ["Nałóż nadzienie i pokrój", "Podziel ciasto na 4 części i z każdej uformuj wałek długości 30 cm. Wyciśnij wzdłuż głęboki rowek, włóż wałeczek z daktyli i zaklej go ciastem. Spłaszcz do wysokości 2 cm, odciśnij na wierzchu wzór stempelkiem albo widelcem i pokrój na ukos na 8 kawałków. Razem wyjdą 32 sztuki."]},
+  {"timer": 6,
+   "en": ["Fry", "Heat the sunflower oil in a deep pan to 170°C. Fry 8 pieces at a time for 5–6 minutes, turning them once, until deep golden brown all over. Move them as little as possible in the first minute, while they are fragile."],
+   "pl": ["Usmaż", "W głębokim rondlu rozgrzej olej słonecznikowy do 170°C. Smaż po 8 sztuk przez 5–6 minut, raz obracając, aż będą mocno złocistobrązowe. W pierwszej minucie nie ruszaj ich bez potrzeby, bo wtedy łatwo się kruszą."]},
+  {"timer": null,
+   "en": ["Soak and sprinkle", "Drain each batch for a few seconds and drop it, still hot, into the cool syrup. Leave for 3–4 minutes, turning once, then lift onto a rack over a tray. Sprinkle with the sesame seeds. Serve cold, 2 pieces per person."],
+   "pl": ["Nasącz i posyp", "Każdą partię odsącz przez kilka sekund i jeszcze gorącą wrzuć do chłodnego syropu. Zostaw na 3–4 minuty, w połowie obróć, wyłów na kratkę ustawioną nad blachą i posyp sezamem. Podawaj na zimno, po 2 sztuki na osobę."]}
+ ]
+}

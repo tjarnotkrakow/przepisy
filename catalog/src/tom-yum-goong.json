@@ -1,0 +1,77 @@
+{
+ "slug": "tom-yum-goong",
+ "category": "Soup",
+ "country": "Thailand",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 30, "rest": 0},
+ "serves": 4,
+ "kcal_est": 110,
+ "en": {
+  "title": "Tom Yum Goong",
+  "subtitle": "Hot and sour prawn soup with lemongrass, galangal and lime leaves",
+  "cuisine": "Thai",
+  "tags": ["seafood", "spicy", "clear soup", "light"],
+  "intro": "Tom yum lives or dies by its broth, and the best way to get one is to simmer the prawn heads and shells for ten minutes. Lemongrass, galangal and lime leaves then add their scent, and roasted chilli paste brings smokiness and a little sweetness. The lime juice goes in off the heat, so it tastes fresh and sharp.",
+  "chef_tip": "Only peeled prawns in the freezer? Take 250 g and use a light fish or chicken stock instead of water, skipping the shells. For the creamy version, tom yum nam khon, stir in 100 ml of evaporated milk just before the lime juice.",
+  "make_ahead": "Make the prawn stock a day ahead and keep it in the fridge, with the peeled prawns in a separate box. Finish the soup just before eating.",
+  "pairing": "A cold lager or an off-dry Riesling.",
+  "inspired_by": "Central Thai home cooking"
+ },
+ "pl": {
+  "title": "Tom yum goong",
+  "subtitle": "Ostro-kwaśna zupa z krewetkami, trawą cytrynową, galangalem i liśćmi limonki",
+  "cuisine": "tajska",
+  "tags": ["owoce morza", "ostre", "zupa czysta", "lekkie"],
+  "intro": "W tom yum wszystko zależy od wywaru, a najlepszy powstaje z głów i pancerzy krewetek, gotowanych zaledwie dziesięć minut. Potem dochodzą trawa cytrynowa, galangal i liście limonki, a pasta z prażonych papryczek dodaje dymnego smaku i odrobiny słodyczy. Sok z limonki wlewa się już po zdjęciu garnka z ognia, żeby zupa była świeża i wyraźnie kwaśna.",
+  "chef_tip": "Masz tylko mrożone, obrane krewetki? Weź 250 g, a zamiast gotować pancerze w wodzie, użyj lekkiego bulionu rybnego lub drobiowego. Jeśli wolisz zabielaną wersję, czyli tom yum nam khon, tuż przed dodaniem soku z limonki wlej 100 ml niesłodzonego mleka skondensowanego.",
+  "make_ahead": "Wywar z pancerzy możesz ugotować dzień wcześniej i trzymać w lodówce, a obrane krewetki obok, w osobnym pojemniku. Zupę dokończ tuż przed jedzeniem.",
+  "pairing": "Zimne jasne piwo albo półwytrawny riesling.",
+  "inspired_by": "domowa kuchnia środkowej Tajlandii"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [500, "g", "head-on prawns", "raw, shell on", "krewetki z głowami", "surowe, w pancerzach"],
+   [1200, "ml", "water", "", "woda", ""],
+   [3, "", "lemongrass stalks", "bruised and cut into 5 cm lengths", "łodygi trawy cytrynowej", "zgniecione i pokrojone na kawałki po 5 cm"],
+   [50, "g", "galangal", "thinly sliced", "galangal", "pokrojony w cienkie plasterki"],
+   [5, "", "kaffir lime leaves", "torn, central rib removed", "liści limonki kaffir", "porwanych, bez środkowego nerwu"]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [150, "g", "button mushrooms", "halved, or straw mushrooms", "pieczarki", "przekrojone na pół, albo grzyby słomiane z puszki"],
+   [2, "tbsp", "nam prik pao", "Thai roasted chilli paste", "pasta nam prik pao", "tajska pasta z prażonych papryczek"],
+   [3, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [1, "tsp", "palm sugar", "", "cukier palmowy", ""],
+   [3, "", "bird's eye chillies", "crushed, or fewer to taste", "papryczki chili bird's eye", "zgniecione, może być mniej"],
+   [80, "ml", "fresh lime juice", "from about 3 limes", "sok z limonki", "z około 3 limonek"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "coriander leaves", "", "świeża kolendra", ""],
+   [null, "", "lime wedges", "", "ćwiartki limonki", ""],
+   [null, "", "jasmine rice", "", "ryż jaśminowy", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Peel the prawns", "Twist off the prawn heads and peel off the shells, leaving the tails on if you like. Keep the heads and shells. Slit each prawn along the back, pull out the dark vein and put the prawns in the fridge."],
+   "pl": ["Obierz krewetki", "Oderwij krewetkom głowy i zdejmij pancerze. Jeśli chcesz, zostaw ogonki. Głów i pancerzy nie wyrzucaj. Natnij każdą krewetkę wzdłuż grzbietu, wyciągnij ciemne jelito i wstaw krewetki do lodówki."]},
+  {"timer": 10,
+   "en": ["Make the prawn stock", "Put the heads and shells in a saucepan with the water and bring to the boil. Simmer for 10 minutes, skimming off the foam, and press the heads with a spoon to release their orange juices. Strain and return the stock to the pan."],
+   "pl": ["Ugotuj wywar z pancerzy", "Włóż głowy i pancerze do garnka, zalej wodą i zagotuj. Gotuj na małym ogniu 10 minut, zbierając pianę. Przyciskaj głowy łyżką, żeby puściły pomarańczowy sok. Przecedź wywar i wlej z powrotem do garnka."]},
+  {"timer": 5,
+   "en": ["Infuse the aromatics", "Add the lemongrass, galangal and lime leaves to the stock. Simmer for 5 minutes, until the kitchen smells of citrus."],
+   "pl": ["Dodaj trawę cytrynową i galangal", "Wrzuć do wywaru trawę cytrynową, galangal i liście limonki. Gotuj na małym ogniu 5 minut, aż w całej kuchni zapachnie cytrusami."]},
+  {"timer": 4,
+   "en": ["Cook the mushrooms", "Add the mushrooms, nam prik pao, fish sauce and palm sugar. Stir until the paste has dissolved and cook for 4 minutes."],
+   "pl": ["Ugotuj grzyby", "Dodaj pieczarki, pastę nam prik pao, sos rybny i cukier palmowy. Mieszaj, aż pasta się rozpuści, i gotuj 4 minuty."]},
+  {"timer": 2,
+   "en": ["Add the prawns", "Slide in the prawns and cook for about 2 minutes. They are ready as soon as they turn pink and curl into a loose C; a tight ring means they are overcooked."],
+   "pl": ["Wrzuć krewetki", "Wrzuć krewetki i gotuj około 2 minut. Są gotowe, gdy tylko się zaróżowią i zegną w luźną literę C. Jeśli zwinęły się w ciasne kółko, gotowały się za długo."]},
+  {"timer": null,
+   "en": ["Finish with lime", "Take the pan off the heat and stir in the lime juice and crushed chillies. Taste: sour and salty should come first, then the heat. Add more fish sauce or lime if needed."],
+   "pl": ["Dodaj limonkę i chili", "Zdejmij garnek z ognia, wlej sok z limonki i dodaj zgniecione papryczki. Spróbuj: najpierw powinno być czuć kwaśny i słony smak, dopiero potem ostrość. W razie potrzeby dolej sosu rybnego albo soku z limonki."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle into deep bowls and scatter with coriander. Serve at once with lime wedges and jasmine rice. The lemongrass, galangal and lime leaves stay in the bowl; they are not meant to be eaten."],
+   "pl": ["Podaj", "Rozlej zupę do głębokich misek i posyp kolendrą. Podaj od razu, z ćwiartkami limonki i ryżem jaśminowym. Trawa cytrynowa, galangal i liście limonki zostają na dnie miski, ale się ich nie je."]}
+ ]
+}

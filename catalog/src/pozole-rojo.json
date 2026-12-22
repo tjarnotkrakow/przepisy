@@ -1,0 +1,84 @@
+{
+ "slug": "pozole-rojo",
+ "category": "Soup",
+ "country": "Mexico",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 145, "rest": 0},
+ "serves": 6,
+ "kcal_est": 680,
+ "en": {
+  "title": "Pozole Rojo",
+  "subtitle": "Red pork and hominy soup with dried chillies and crisp raw toppings",
+  "cuisine": "Mexican",
+  "tags": ["chowder", "pork", "slow-cooked", "festive"],
+  "intro": "Pozole is a whole meal in a bowl: pork cooked until it falls apart, large kernels of hominy and a broth coloured red by guajillo and ancho chillies. Mexicans make it for Independence Day in September and for big family gatherings. Everyone adds their own cabbage, radish, onion and lime at the table.",
+  "chef_tip": "Hominy is maize cooked with slaked lime (the mineral, not the fruit) until it swells and loses its skin; look for tins of maíz pozolero in Mexican food shops online. Tinned sweetcorn is no substitute, as it is sweet and soft. Large white beans come closer.",
+  "make_ahead": "The soup is even better the next day and keeps for 3 days in the fridge. Slice the raw toppings just before serving.",
+  "pairing": "A light Mexican lager or cold hibiscus water with lime.",
+  "inspired_by": "Mexican celebration cooking"
+ },
+ "pl": {
+  "title": "Pozole rojo",
+  "subtitle": "Czerwona zupa z wieprzowiną, kukurydzą hominy, suszonym chili i surowymi dodatkami",
+  "cuisine": "meksykańska",
+  "tags": ["gęsta zupa", "wieprzowina", "długo gotowane", "na święta"],
+  "intro": "Pozole to cały obiad w jednej misce: wieprzowina gotowana, aż się rozpada, duże ziarna kukurydzy hominy i wywar zabarwiony na czerwono przez chili guajillo i ancho. W Meksyku gotuje się je na wrześniowe Święto Niepodległości i na duże rodzinne spotkania. Kapustę, rzodkiewki, cebulę i limonkę każdy dodaje sobie sam przy stole.",
+  "chef_tip": "Hominy to kukurydza gotowana z wapnem spożywczym, dzięki czemu pęcznieje i traci skórkę. Szukaj puszek z napisem „maíz pozolero” w internetowych sklepach z meksykańską żywnością. Zwykła kukurydza z puszki się nie nadaje, bo jest słodka i miękka. Prędzej zastąpi ją duża biała fasola.",
+  "make_ahead": "Następnego dnia zupa jest jeszcze lepsza, a w lodówce postoi 3 dni. Surowe dodatki pokrój tuż przed podaniem.",
+  "pairing": "Lekki meksykański lager albo zimny napar z hibiskusa z limonką.",
+  "inspired_by": "odświętna kuchnia Meksyku"
+ },
+ "ingredients": [
+  {"en": "For the chilli paste", "pl": "Pasta z chili", "items": [
+   [6, "", "guajillo chillies", "", "suszonych papryczek guajillo", ""],
+   [3, "", "ancho chillies", "", "suszone papryczki ancho", ""],
+   [500, "ml", "boiling water", "for soaking", "wrzątek", "do namoczenia"],
+   [2, "", "garlic cloves", "peeled", "ząbki czosnku", "obrane"],
+   [1, "tsp", "dried oregano", "preferably Mexican", "suszone oregano", "najlepiej meksykańskie"]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1200, "g", "pork shoulder on the bone", "cut into 5–6 large pieces", "łopatka wieprzowa z kością", "pokrojona na 5–6 dużych kawałków"],
+   [1, "tbsp", "neutral oil", "", "olej rzepakowy", ""],
+   [1, "", "white onion", "halved", "biała cebula", "przekrojona na pół"],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "rozgniecione"],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [1, "tsp", "ground cumin", "", "mielony kmin rzymski", ""],
+   [1, "tbsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2500, "ml", "water", "", "woda", ""],
+   [800, "g", "white hominy", "tinned, drained weight", "biała kukurydza hominy", "z puszki, waga po odsączeniu"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [6, "", "corn tortillas", "", "tortilli kukurydzianych", ""],
+   [200, "g", "white cabbage", "very finely shredded", "biała kapusta", "bardzo cienko poszatkowana"],
+   [8, "", "radishes", "sliced", "rzodkiewek", "pokrojonych w plasterki"],
+   [1, "", "small onion", "finely chopped", "mała cebula", "drobno posiekana"],
+   [1, "", "avocado", "diced", "awokado", "pokrojone w kostkę"],
+   [2, "", "limes", "cut into wedges", "limonki", "pokrojone w cząstki"],
+   [null, "", "chilli flakes", "to taste", "płatki chili", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Toast and soak the chillies", "Remove the stalks and seeds from the chillies. Toast them in a dry pan for 20–30 seconds on each side, until fragrant. Cover with 500 ml boiling water and soak for 20 minutes, until soft."],
+   "pl": ["Upraż i namocz chili", "Z papryczek usuń ogonki i pestki. Praż na suchej patelni po 20–30 sekund z każdej strony, aż zaczną pachnieć. Zalej 500 ml wrzątku i odstaw na 20 minut, żeby zmiękły."]},
+  {"timer": null,
+   "en": ["Blend the chilli paste", "Put the chillies in a blender with 150 ml of the soaking water, the 2 peeled garlic cloves and the oregano. Blend until smooth, then rub through a sieve so that no bits of skin end up in the soup."],
+   "pl": ["Zmiksuj pastę", "Papryczki przełóż do blendera, dodaj 150 ml wody z moczenia, 2 obrane ząbki czosnku i oregano. Zmiksuj na gładko, a potem przetrzyj przez sito, żeby do zupy nie trafiły skórki."]},
+  {"timer": 15,
+   "en": ["Brown the pork", "Rub the pork with half the salt. Heat the oil in a large pot and brown the meat in batches, 3–4 minutes on each side. Put all the meat back in the pot, add the chilli paste and fry for 3 minutes, stirring, until it darkens."],
+   "pl": ["Obsmaż mięso", "Mięso natrzyj połową soli. W dużym garnku rozgrzej olej i obsmaż kawałki partiami, po 3–4 minuty z każdej strony. Włóż całe mięso z powrotem do garnka, dodaj pastę z chili i smaż 3 minuty, mieszając, aż ściemnieje."]},
+  {"timer": 90,
+   "en": ["Simmer the broth", "Add the halved onion, crushed garlic, bay leaf, cumin and the water. Bring to the boil, skim off the foam, then half-cover and simmer over low heat for 90 minutes."],
+   "pl": ["Ugotuj wywar", "Dodaj przekrojoną cebulę, rozgnieciony czosnek, liść laurowy, kmin i wodę. Zagotuj i zbierz szumowiny. Przykryj częściowo i gotuj na małym ogniu 90 minut, tak żeby wywar tylko pyrkał."]},
+  {"timer": 30,
+   "en": ["Add the hominy", "Rinse the hominy, add it to the pot with the rest of the salt and simmer for another 30 minutes, until the kernels are springy but not hard and the pork comes off the bone."],
+   "pl": ["Dodaj hominy", "Hominy przepłucz i wsyp do garnka razem z resztą soli. Gotuj jeszcze 30 minut. Ziarna mają być sprężyste, ale nie twarde, a mięso powinno samo odchodzić od kości."]},
+  {"timer": 10,
+   "en": ["Crisp the tortillas", "Meanwhile, heat the oven to 180°C fan. Lay the tortillas on a rack or tray and bake for about 10 minutes, until dry and crisp."],
+   "pl": ["Podpiecz tortille", "W tym czasie rozgrzej piekarnik do 180°C z termoobiegiem. Rozłóż tortille na kratce lub blasze i piecz około 10 minut, aż będą suche i chrupiące."]},
+  {"timer": null,
+   "en": ["Shred the pork and serve", "Lift out the meat, discard the bones, onion and bay leaf, and pull the pork apart with two forks. Return it to the soup and check the salt. Serve very hot, with the cabbage, radishes, chopped onion, avocado, lime and chilli flakes in separate bowls and the tortillas for crumbling on top."],
+   "pl": ["Rozdrobnij mięso i podaj", "Wyjmij mięso, a kości, cebulę i liść laurowy wyrzuć. Porwij wieprzowinę dwoma widelcami, włóż z powrotem do zupy i sprawdź, czy nie brakuje soli. Podawaj bardzo gorącą. Kapustę, rzodkiewki, posiekaną cebulę, awokado, limonkę i płatki chili postaw na stole w miseczkach razem z tortillami do pokruszenia na wierzch."]}
+ ]
+}

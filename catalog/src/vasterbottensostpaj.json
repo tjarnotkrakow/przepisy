@@ -1,0 +1,71 @@
+{
+ "slug": "vasterbottensostpaj",
+ "category": "Starter",
+ "country": "Sweden",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 50, "rest": 75},
+ "serves": 10,
+ "kcal_est": 375,
+ "en": {
+  "title": "Västerbottensostpaj",
+  "subtitle": "Swedish tart with aged Västerbotten cheese, eggs and cream in butter pastry",
+  "cuisine": "Swedish",
+  "tags": ["pie", "cheese", "party", "make ahead"],
+  "intro": "August in Sweden means crayfish parties with paper hats, and next to the crayfish there is almost always this tart. It has no bacon and no onion, just a great deal of cheese. Västerbotten is hard, grainy and slightly bitter, somewhere between mature cheddar and Parmesan, so a thin lukewarm slice is enough.",
+  "chef_tip": "Outside Sweden use a mature cheddar mixed with a hard aged cheese; in Poland Bursztyn, Stary Olęder or Lithuanian Dziugas work well. Hard cheeses are often made with animal rennet, so strict vegetarians should check the label.",
+  "make_ahead": "The tart is at its best a few hours after baking and keeps for 3 days in the fridge. Warm it for 10 minutes at 150°C fan, as it tastes of little when cold.",
+  "pairing": "A cold lager with a shot of aquavit, or a dry sparkling wine; without alcohol, elderflower cordial with sparkling water.",
+  "inspired_by": "Swedish August crayfish parties"
+ },
+ "pl": {
+  "title": "Västerbottensostpaj",
+  "subtitle": "Szwedzka tarta na kruchym cieście z dojrzałym serem västerbotten, jajkami i śmietanką",
+  "cuisine": "szwedzka",
+  "tags": ["tarta i pieróg", "ser", "na imprezę", "do zrobienia wcześniej"],
+  "intro": "W sierpniu Szwedzi zakładają papierowe czapeczki i jedzą raki, a obok raków prawie zawsze stoi ta tarta. Nie ma w niej boczku ani cebuli, jest za to mnóstwo sera. Västerbotten jest twardy, ziarnisty i lekko gorzkawy, coś między starym cheddarem a parmezanem. Tartę kroi się cienko i podaje letnią.",
+  "chef_tip": "Västerbotten trudno u nas kupić, ale świetnie zastąpi go Bursztyn, Stary Olęder albo litewski Dziugas, najlepiej pół na pół z dojrzałym cheddarem. Twarde sery często robi się na podpuszczce zwierzęcej, więc ścisły wegetarianin powinien sprawdzić etykietę.",
+  "make_ahead": "Najlepsza jest kilka godzin po upieczeniu, a w lodówce postoi 3 dni. Przed podaniem podgrzej ją przez 10 minut w 150°C z termoobiegiem, bo na zimno traci smak.",
+  "pairing": "Zimne jasne piwo i kieliszek wódki akvavit albo wytrawne wino musujące. Bez alkoholu: woda gazowana z syropem z czarnego bzu.",
+  "inspired_by": "szwedzkie sierpniowe przyjęcia z rakami"
+ },
+ "ingredients": [
+  {"en": "For the pastry", "pl": "Ciasto", "items": [
+   [180, "g", "plain flour", "all-purpose", "mąka pszenna", "typ 450 lub 550"],
+   [125, "g", "unsalted butter", "cold, diced", "masło", "zimne, w kostkach"],
+   [2, "tbsp", "cold water", "", "zimna woda", ""]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [300, "g", "Västerbotten cheese", "coarsely grated, or another strong aged cheese", "ser västerbotten", "starty na grubych oczkach, albo inny twardy, długo dojrzewający"],
+   [3, "", "eggs", "medium", "jajka", "średnie"],
+   [200, "ml", "whipping cream", "", "śmietanka 30%", ""],
+   [100, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [0.25, "tsp", "ground white pepper", "", "biały pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [150, "g", "mixed salad leaves", "", "mieszanka sałat", ""],
+   [10, "g", "fresh dill", "small sprigs", "koperek", "w małych gałązkach"],
+   [1, "", "lemon", "cut into wedges", "cytryna", "w cząstkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make and chill the pastry", "Rub the butter into the flour with your fingertips until it looks like coarse crumbs. Add the cold water and press together quickly into a dough. Press or roll it into a 24 cm loose-bottomed tart tin, about 3 mm thick and right up the sides, and chill for 30 minutes."],
+   "pl": ["Zrób i schłodź ciasto", "Rozetrzyj masło z mąką palcami na grube okruchy. Dodaj zimną wodę i szybko zlep ciasto. Wyłóż nim formę do tarty o średnicy 24 cm, najlepiej z wyjmowanym dnem: na grubość około 3 mm, aż po górny brzeg. Wstaw do lodówki na 30 minut."]},
+  {"timer": 20,
+   "en": ["Bake the case blind", "Heat the oven to 180°C fan. Prick the base with a fork, line it with baking paper and fill with baking weights. Bake for 14 minutes, lift out the paper and weights and bake for 6 minutes more, until the base is dry and pale gold."],
+   "pl": ["Podpiecz spód", "Nagrzej piekarnik do 180°C z termoobiegiem. Ponakłuwaj spód widelcem, przykryj papierem do pieczenia i obciąż ceramicznymi kulkami. Piecz 14 minut, zdejmij papier z obciążeniem i dopiekaj jeszcze 6 minut, aż ciasto będzie suche i jasnozłote."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Whisk the eggs with the cream, milk and white pepper, just enough to combine them without making foam. Add no salt, because the cheese is salty. Spread the grated cheese over the pastry base and slowly pour in the egg mixture."],
+   "pl": ["Przygotuj nadzienie", "Roztrzep jajka ze śmietanką, mlekiem i białym pieprzem, tylko do połączenia, żeby nie zrobiła się piana. Soli nie dodawaj, ser ma jej dość. Rozsyp go równo na podpieczonym spodzie i powoli zalej masą jajeczną."]},
+  {"timer": 30,
+   "en": ["Bake the tart", "Bake at 180°C fan for 30 minutes, until the top is golden brown and the filling is set at the edge but still trembles slightly in the middle. It will firm up as it cools."],
+   "pl": ["Upiecz tartę", "Piecz 30 minut w 180°C z termoobiegiem. Wierzch powinien się ładnie zrumienić, brzegi ściąć, a sam środek jeszcze lekko drżeć, gdy poruszysz formą. Stężeje, kiedy tarta przestygnie."]},
+  {"timer": 45,
+   "en": ["Cool until lukewarm", "Leave the tart in the tin for 45 minutes. Straight from the oven it is runny and tastes mainly of fat; lukewarm it slices cleanly and you can taste the cheese."],
+   "pl": ["Przestudź", "Zostaw tartę w formie na 45 minut. Prosto z pieca jest płynna i czuć w niej głównie tłuszcz, za to letnia daje się równo pokroić i wyraźnie smakuje serem."]},
+  {"timer": null,
+   "en": ["Slice and serve", "Cut into 10 narrow slices. Serve each with a handful of salad leaves, a few sprigs of dill and a lemon wedge to squeeze over the salad."],
+   "pl": ["Pokrój i podaj", "Podziel tartę na 10 wąskich kawałków. Do każdego dodaj garść sałaty, gałązkę koperku i cząstkę cytryny do skropienia sałaty."]}
+ ]
+}

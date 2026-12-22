@@ -1,0 +1,75 @@
+{
+ "slug": "enchilado-de-camarones",
+ "category": "Main",
+ "country": "Cuba",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 570,
+ "en": {
+  "title": "Enchilado de Camarones",
+  "subtitle": "Prawns in Creole tomato sauce with green pepper, white wine and cumin",
+  "cuisine": "Cuban",
+  "tags": ["seafood", "weeknight", "rice", "sauce"],
+  "intro": "Do not expect tortillas here, or much chilli. In Cuba, enchilado means shellfish cooked in a red Creole sauce, whether lobster, crab or prawns. The sauce does all the slow work; the prawns need barely five minutes at the end and stay firm and sweet against the garlic, wine and cumin.",
+  "chef_tip": "Buy raw grey prawns, not cooked pink ones, which turn to rubber when heated again. If yours come with shells, fry the shells in the oil for 3 minutes and lift them out before adding the onion: the sauce will taste much more of the sea.",
+  "make_ahead": "The sauce can be made 2 days ahead and kept in the fridge. Bring it to a simmer and add the prawns just before you eat.",
+  "pairing": "A chilled dry white wine, ideally the one you cooked with, and slices of avocado.",
+  "inspired_by": "Creole cooking of the Cuban coast"
+ },
+ "pl": {
+  "title": "Enchilado de camarones",
+  "subtitle": "Krewetki w kreolskim sosie pomidorowym z zieloną papryką, białym winem i kuminem",
+  "cuisine": "kubańska",
+  "tags": ["owoce morza", "na co dzień", "ryż", "z sosem"],
+  "intro": "Nazwa myli: nie ma tu ani tortilli, ani prawie wcale chili. Na Kubie enchilado to skorupiaki w czerwonym kreolskim sosie – homar, krab albo, jak tutaj, krewetki. Najwięcej czasu zajmuje sos, który spokojnie pyrka na małym ogniu. Krewetki wrzuca się dopiero na ostatnie pięć minut, dzięki czemu są jędrne i lekko słodkie.",
+  "chef_tip": "Kup krewetki surowe, szare. Różowe są już ugotowane i po podgrzaniu zrobią się gumowate. Jeśli masz krewetki w pancerzach, smaż same pancerze 3 minuty na oliwie i wyjmij, zanim dodasz cebulę – sos będzie dużo mocniej smakował morzem.",
+  "make_ahead": "Sos możesz ugotować 2 dni wcześniej i trzymać w lodówce. Przed jedzeniem zagotuj go i dopiero wtedy wrzuć krewetki.",
+  "pairing": "Schłodzone białe wino wytrawne, najlepiej to samo, które poszło do sosu, i kilka plastrów awokado.",
+  "inspired_by": "kreolska kuchnia kubańskiego wybrzeża"
+ },
+ "ingredients": [
+  {"en": "For the prawns", "pl": "Krewetki", "items": [
+   [700, "g", "raw prawns", "large, deveined", "surowe krewetki obrane", "duże, oczyszczone z jelit"],
+   [2, "tbsp", "lime juice", "", "sok z limonki", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [4, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "onion", "about 180 g, finely diced", "cebula", "ok. 180 g, drobno pokrojona"],
+   [1, "", "green pepper", "about 200 g, finely diced", "zielona papryka", "ok. 200 g, drobno pokrojona"],
+   [5, "", "garlic cloves", "finely chopped", "ząbków czosnku", "drobno posiekanych"],
+   [1, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [0.5, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [120, "ml", "dry white wine", "", "białe wino wytrawne", ""],
+   [400, "g", "tinned chopped tomatoes", "", "pomidory krojone z puszki", ""],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [1, "tsp", "hot pepper sauce", "optional", "ostry sos paprykowy", "można pominąć"],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [700, "g", "cooked rice", "long-grain, hot; from about 250 g raw", "ugotowany ryż", "długoziarnisty, gorący; z ok. 250 g suchego"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Season the prawns", "Pat the prawns dry and toss them with the lime juice and half a teaspoon of the salt. Keep them in the fridge while you make the sauce, but not much longer than 30 minutes, or the juice will start to cure them."],
+   "pl": ["Przypraw krewetki", "Osusz krewetki papierowym ręcznikiem i wymieszaj z sokiem z limonki i połową łyżeczki soli. Na czas gotowania sosu wstaw je do lodówki, ale nie na dłużej niż 30 minut, bo sok zacznie je ścinać."]},
+  {"timer": 8,
+   "en": ["Soften the vegetables", "Heat the olive oil in a wide pan over medium heat. Cook the onion and green pepper with the rest of the salt for 8 minutes, until soft and glossy but not brown."],
+   "pl": ["Zeszklij warzywa", "Rozgrzej oliwę na szerokiej patelni na średnim ogniu. Wrzuć cebulę, zieloną paprykę i resztę soli. Smaż 8 minut, aż warzywa będą miękkie i szkliste, ale nie brązowe."]},
+  {"timer": 2,
+   "en": ["Build the sauce", "Add the garlic, cumin and tomato purée and stir for 2 minutes. Pour in the wine, turn up the heat and boil until reduced by half."],
+   "pl": ["Dodaj przyprawy i wino", "Dorzuć czosnek, kumin i koncentrat, smaż 2 minuty, cały czas mieszając. Wlej wino, zwiększ ogień i gotuj, aż odparuje połowa."]},
+  {"timer": 15,
+   "en": ["Simmer until thick", "Add the tomatoes, the bay leaf and the hot pepper sauce, if using. Simmer over low heat for 15 minutes, until a spoon drawn across the pan leaves a clear trail. The prawns will release liquid later, so the sauce should be thicker now than you want it on the plate."],
+   "pl": ["Zredukuj sos", "Dodaj pomidory, liść laurowy i ostry sos, jeśli go używasz. Gotuj 15 minut na małym ogniu, aż łyżka przeciągnięta po dnie zostawi wyraźny ślad. Krewetki puszczą jeszcze sok, więc teraz sos powinien być gęstszy, niż ma być na talerzu."]},
+  {"timer": 5,
+   "en": ["Cook the prawns", "Add the prawns with their juices and spread them out in the sauce. Cook over medium heat for 4–5 minutes, turning them once, until they are pink all over and curled into a loose C. Take the pan off the heat straight away."],
+   "pl": ["Dodaj krewetki", "Włóż krewetki razem z sokiem i rozłóż je równo w sosie. Gotuj 4–5 minut na średnim ogniu, raz obracając, aż całe będą różowe i zwiną się w luźną literę C. Od razu zdejmij patelnię z ognia."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Remove the bay leaf, stir in the parsley and check the salt. Spoon the prawns over the hot rice with plenty of sauce."],
+   "pl": ["Dopraw i podaj", "Wyjmij liść laurowy, wmieszaj natkę i sprawdź, czy sos jest dość słony. Nałóż krewetki na gorący ryż i nie żałuj sosu."]}
+ ]
+}

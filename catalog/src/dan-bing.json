@@ -1,0 +1,73 @@
+{
+ "slug": "dan-bing",
+ "category": "Starter",
+ "country": "Taiwan",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 20, "rest": 20},
+ "serves": 4,
+ "kcal_est": 300,
+ "en": {
+  "title": "Dan Bing (Breakfast Egg Crêpe)",
+  "subtitle": "Thin chewy crêpe with a layer of egg and spring onion, rolled up and sliced",
+  "cuisine": "Taiwanese",
+  "tags": ["breakfast", "eggs", "pancakes", "street food"],
+  "intro": "Every Taiwanese breakfast shop has a hotplate with a row of these on it from about six in the morning. The batter is flour, starch and water, with no milk or egg, so the crêpe stays slightly elastic; the egg is fried separately and sticks to one side. You can add cheese, sweetcorn or tuna, but the version with spring onion alone is the one to learn first.",
+  "chef_tip": "The starch makes the crêpe chewy, so do not leave it out. Stir the batter before every ladleful, as the starch sinks to the bottom within a minute.",
+  "make_ahead": "The plain crêpes, without egg, can be stacked between sheets of baking paper and kept for 2 days in the fridge or 1 month in the freezer. Then breakfast takes 3 minutes.",
+  "pairing": "Hot or cold soya milk, or black tea with milk.",
+  "inspired_by": "Taiwanese breakfast shops"
+ },
+ "pl": {
+  "title": "Dan bing",
+  "subtitle": "Cienki, sprężysty naleśnik z jajkiem i dymką, zwinięty i pokrojony na kawałki",
+  "cuisine": "tajwańska",
+  "tags": ["na śniadanie", "jajka", "naleśniki", "street food"],
+  "intro": "Od szóstej rano w każdym tajwańskim barze śniadaniowym skwierczy na blasze cały rząd takich naleśników. W cieście nie ma ani mleka, ani jajek, tylko mąka, skrobia i woda, dlatego jest cienkie i lekko ciągnące. Jajko smaży się osobno, a naleśnik przykleja się do niego na patelni. Bywa jeszcze ser, kukurydza albo tuńczyk, ale zacznij od wersji z samą dymką.",
+  "chef_tip": "Nie pomijaj skrobi, bo bez niej wyjdzie zwykły naleśnik. Zamieszaj ciasto przed nabraniem każdej porcji, bo skrobia opada na dno już po minucie.",
+  "make_ahead": "Same naleśniki, bez jajka, przełóż papierem do pieczenia. W lodówce wytrzymają 2 dni, w zamrażarce 1 miesiąc, a śniadanie zrobisz potem w 3 minuty.",
+  "pairing": "Mleko sojowe, ciepłe albo zimne, lub czarna herbata z mlekiem.",
+  "inspired_by": "tajwańskie bary śniadaniowe"
+ },
+ "ingredients": [
+  {"en": "For the crêpes", "pl": "Naleśniki", "items": [
+   [120, "g", "plain flour", "low or medium protein", "mąka pszenna", "typ 450 lub 500"],
+   [30, "g", "tapioca starch", "or potato starch", "skrobia z tapioki", "albo ziemniaczana"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [280, "ml", "cold water", "", "zimna woda", ""],
+   [2, "tbsp", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"]
+  ]},
+  {"en": "For the egg layer", "pl": "Warstwa z jajkiem", "items": [
+   [4, "", "eggs", "large", "jajka", "duże"],
+   [4, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone"],
+   [0.25, "tsp", "ground white pepper", "", "biały pieprz mielony", ""]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [2, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [4, "tbsp", "water", "", "woda", ""],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "cornflour", "", "skrobia kukurydziana", ""],
+   [2, "tsp", "sriracha", "or another chilli sauce", "sriracha", "albo inny sos chili"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Mix the batter", "Whisk the flour, tapioca starch and salt with about half of the cold water until there are no lumps, then add the rest. The batter should be as thin as single cream. Leave for 20 minutes so that the crêpes do not tear."],
+   "pl": ["Wymieszaj ciasto", "Mąkę, skrobię z tapioki i sól wymieszaj trzepaczką z mniej więcej połową zimnej wody. Gdy znikną grudki, wlej resztę. Ciasto ma być rzadkie jak śmietanka do kawy. Odstaw na 20 minut, wtedy naleśniki nie będą się rwały."]},
+  {"timer": 2,
+   "en": ["Cook the sauce", "Stir the soy sauce, 4 tablespoons of water, sugar and cornflour together in a small pan. Heat, stirring, and simmer for 1–2 minutes, until thick enough to coat a spoon. This is a home version of the sweet soy paste used in Taiwan."],
+   "pl": ["Ugotuj sos", "W rondelku rozmieszaj sos sojowy, 4 łyżki wody, cukier i skrobię kukurydzianą. Podgrzewaj, cały czas mieszając, i gotuj 1–2 minuty, aż sos będzie oblepiał łyżkę. To domowy zamiennik tajwańskiej słodkiej pasty sojowej."]},
+  {"timer": 8,
+   "en": ["Fry the crêpes", "Heat a 24–26 cm non-stick pan over medium heat and brush it with a little of the oil. Stir the batter, pour in a quarter (about 90 ml) and tilt to cover the base. Fry for 1½ minutes, until set and dull, then turn and give it 30 seconds. It should stay pale. Make 3 more."],
+   "pl": ["Usmaż naleśniki", "Patelnię z nieprzywierającą powłoką, średnicy 24–26 cm, rozgrzej na średnim ogniu i posmaruj odrobiną oleju. Zamieszaj ciasto, wlej jedną czwartą (ok. 90 ml) i rozprowadź po dnie. Smaż 1½ minuty, aż naleśnik się zetnie i zmatowieje, odwróć i smaż jeszcze 30 sekund. Ma pozostać blady. Usmaż kolejne 3."]},
+  {"timer": 8,
+   "en": ["Fry on the egg", "Beat 1 egg with a quarter of the spring onions and a pinch of white pepper. Heat a teaspoon of the oil in the pan, pour in the egg and spread it out. While it is still wet, press a crêpe on top. After 1 minute turn everything over and fry for 30–60 seconds, until the crêpe has a few golden spots."],
+   "pl": ["Przyklej jajko", "Roztrzep 1 jajko z jedną czwartą dymki i szczyptą białego pieprzu. Na patelni rozgrzej łyżeczkę oleju, wlej jajko i rozprowadź. Póki jest płynne, połóż na nim naleśnik i lekko dociśnij. Po 1 minucie odwróć całość i smaż 30–60 sekund, aż na naleśniku pojawią się złote plamki."]},
+  {"timer": null,
+   "en": ["Roll and slice", "With the egg side up, roll the crêpe loosely in the pan with two spatulas and press it lightly. Move to a board and cut into 5–6 pieces. Do the same with the remaining eggs and crêpes."],
+   "pl": ["Zwiń i pokrój", "Jajko powinno być teraz na wierzchu. Zwiń naleśnik na patelni w luźny rulon, pomagając sobie dwiema łopatkami, i lekko go spłaszcz. Przełóż na deskę i pokrój na 5–6 kawałków. Tak samo zrób z pozostałymi."]},
+  {"timer": null,
+   "en": ["Sauce and serve", "Drizzle each portion with the sweet soy sauce, add a few drops of sriracha and serve immediately, one roll per person."],
+   "pl": ["Polej i podaj", "Każdą porcję polej słodkim sosem sojowym, dodaj kilka kropel srirachy i podawaj od razu, po jednym rulonie na osobę."]}
+ ]
+}

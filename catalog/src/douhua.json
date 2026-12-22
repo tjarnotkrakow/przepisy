@@ -1,0 +1,72 @@
+{
+ "slug": "douhua",
+ "category": "Dessert",
+ "country": "Taiwan",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 105, "rest": 500},
+ "serves": 4,
+ "kcal_est": 360,
+ "en": {
+  "title": "Douhua with Peanuts and Ginger Syrup",
+  "subtitle": "Soft soya milk pudding with tender peanuts, tapioca pearls and brown sugar syrup",
+  "cuisine": "Taiwanese",
+  "tags": ["vegan", "tofu", "pudding", "nuts"],
+  "intro": "Douhua is tofu caught at its softest, scooped in thin slices before it has been pressed. In Taiwan it is a sweet, sold from carts and small shops all year: with crushed ice in August, with hot ginger syrup in January. You choose the extras yourself, and peanuts simmered until they are as soft as beans are the classic one.",
+  "chef_tip": "The soya milk must contain only soya beans and water, with at least 3.5 g of protein per 100 ml; drinks with added calcium, sugar or oil will not set. Food-grade gypsum is sold online with cheese- and tofu-making supplies. Weigh it on a precise scale.",
+  "make_ahead": "The peanuts and syrup keep for 4 days in the fridge, the set pudding for 2 days. Cook the pearls just before serving.",
+  "pairing": "Hot oolong tea.",
+  "inspired_by": "Taiwanese dessert stalls"
+ },
+ "pl": {
+  "title": "Douhua z orzeszkami i syropem imbirowym",
+  "subtitle": "Delikatny pudding z mleka sojowego z miękkimi orzeszkami ziemnymi i perełkami tapioki",
+  "cuisine": "tajwańska",
+  "tags": ["wegańskie", "tofu", "pudding", "orzechy"],
+  "intro": "To tofu, którego nikt jeszcze nie odcisnął: tak miękkie, że nabiera się je płaską łyżką, warstwa po warstwie. Na Tajwanie jada się je na słodko przez cały rok, w sierpniu z kruszonym lodem, w styczniu z gorącym syropem imbirowym. Dodatki wybiera się samemu. Klasyka to orzeszki ziemne gotowane tak długo, aż zmiękną jak fasola.",
+  "chef_tip": "Kup napój sojowy, który ma w składzie tylko soję i wodę oraz co najmniej 3,5 g białka w 100 ml. Taki z dodatkiem wapnia, cukru albo oleju się nie zetnie. Gips spożywczy znajdziesz w sklepach internetowych z akcesoriami do sera i tofu. Odważ go na precyzyjnej wadze.",
+  "make_ahead": "Orzeszki i syrop wytrzymają w lodówce 4 dni, a pudding 2 dni. Tapiokę gotuj dopiero przed podaniem.",
+  "pairing": "Gorąca herbata oolong.",
+  "inspired_by": "tajwańskie stoiska z deserami"
+ },
+ "ingredients": [
+  {"en": "For the peanuts", "pl": "Orzeszki", "items": [
+   [100, "g", "peanuts", "raw, skinned", "orzeszki ziemne niesolone", "surowe, bez skórki"],
+   [0.25, "tsp", "bicarbonate of soda", "", "soda oczyszczona", ""],
+   [1200, "ml", "water", "for simmering, plus more for soaking", "woda", "do gotowania orzeszków, plus więcej do namoczenia"]
+  ]},
+  {"en": "For the pudding", "pl": "Pudding", "items": [
+   [800, "ml", "soya drink", "unsweetened, only soya beans and water", "napój sojowy", "niesłodzony, tylko soja i woda"],
+   [3, "g", "food-grade gypsum", "calcium sulphate", "gips spożywczy", "siarczan wapnia"],
+   [1, "tbsp", "cornflour", "", "skrobia kukurydziana", ""],
+   [40, "ml", "cold water", "", "zimna woda", ""]
+  ]},
+  {"en": "For the syrup and pearls", "pl": "Syrop i tapioka", "items": [
+   [40, "g", "fresh ginger", "sliced and lightly crushed", "świeży imbir", "w plasterkach, lekko rozgnieciony"],
+   [250, "ml", "water", "for the syrup", "woda", "do syropu"],
+   [90, "g", "dark brown sugar", "", "ciemny brązowy cukier", ""],
+   [50, "g", "tapioca pearls", "small, 2–3 mm", "perełki tapioki", "drobne, 2–3 mm"],
+   [1000, "ml", "water", "for the pearls", "woda", "do tapioki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 480,
+   "en": ["Soak the peanuts", "Cover the peanuts with plenty of cold water and leave in the fridge for 8 hours or overnight. Drain and rinse."],
+   "pl": ["Namocz orzeszki", "Zalej orzeszki dużą ilością zimnej wody i wstaw do lodówki na 8 godzin albo na całą noc. Odcedź i opłucz."]},
+  {"timer": 90,
+   "en": ["Simmer until soft", "Put the peanuts in a pan with the 1200 ml of water and the bicarbonate of soda. Bring to the boil, skim and simmer, half-covered, for about 90 minutes, until they crush easily against the roof of your mouth. Top up with boiling water if they are no longer covered. Drain."],
+   "pl": ["Ugotuj do miękkości", "Włóż orzeszki do garnka, wlej 1200 ml wody i dodaj sodę. Zagotuj, zbierz pianę i gotuj na małym ogniu, nie całkiem przykryte, około 90 minut, aż dadzą się rozgnieść językiem o podniebienie. Gdyby wystawały ponad wodę, dolej wrzątku. Odcedź."]},
+  {"timer": 15,
+   "en": ["Make the ginger syrup", "Simmer the ginger in the 250 ml of water for 10 minutes. Add the brown sugar and cook for 5 minutes more, until slightly syrupy. Strain, and mix the drained peanuts into the syrup so that they take on some sweetness."],
+   "pl": ["Ugotuj syrop", "Gotuj imbir w 250 ml wody 10 minut na małym ogniu. Wsyp brązowy cukier i gotuj jeszcze 5 minut, aż płyn lekko zgęstnieje. Przecedź i włóż do syropu odcedzone orzeszki, żeby trochę nasiąkły słodyczą."]},
+  {"timer": 10,
+   "en": ["Cook the pearls", "Boil the 1000 ml of water, add the tapioca pearls and stir. Cook gently for 10 minutes, or until they are see-through with at most a tiny white dot. Rinse in cold water and leave them in it until serving."],
+   "pl": ["Ugotuj tapiokę", "Zagotuj 1000 ml wody, wsyp perełki tapioki i zamieszaj. Gotuj 10 minut na małym ogniu, aż będą przejrzyste, najwyżej z białą kropką w środku. Przelej zimną wodą i zostaw w niej do podania."]},
+  {"timer": 20,
+   "en": ["Set the pudding", "Stir the gypsum and cornflour into the 40 ml of cold water in a deep 1.5 litre pot or bowl. Bring the soya drink to the boil, stirring, then leave it off the heat for 1 minute, to about 90°C. Stir the gypsum again and at once pour in the soya drink in one go from a height of 30 cm. Do not stir. Skim off the foam, cover and leave completely still for 20 minutes."],
+   "pl": ["Zetnij pudding", "W wysokim garnku lub misce o pojemności ok. 1,5 litra rozmieszaj gips i skrobię w 40 ml zimnej wody. Napój sojowy zagotuj, mieszając, zdejmij z ognia i odczekaj 1 minutę, aż będzie miał ok. 90°C. Jeszcze raz zamieszaj gips i od razu wlej napój jednym ruchem z wysokości 30 cm. Nie mieszaj. Zbierz pianę, przykryj i nie ruszaj przez 20 minut."]},
+  {"timer": null,
+   "en": ["Scoop and serve", "The pudding is ready when it wobbles as one piece. Pour off any liquid on the surface and scoop thin slices with a flat spoon into 4 bowls. Add the drained tapioca pearls, the peanuts and the ginger syrup, hot in winter or chilled in summer."],
+   "pl": ["Nałóż i podaj", "Pudding jest gotowy, gdy trzęsie się jako całość. Zlej płyn z wierzchu i płaską łyżką nabieraj cienkie płaty do 4 miseczek. Dodaj odcedzoną tapiokę, orzeszki i syrop imbirowy – gorący zimą, a latem schłodzony."]}
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "garash-torta",
+ "category": "Dessert",
+ "country": "Bulgaria",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 75, "cook": 65, "rest": 720},
+ "serves": 16,
+ "kcal_est": 535,
+ "en": {
+  "title": "Garash torta",
+  "subtitle": "Thin flourless walnut layers with dark chocolate ganache and a glossy glaze",
+  "cuisine": "Bulgarian",
+  "tags": ["cake", "chocolate", "nuts", "for guests"],
+  "intro": "The best-known Bulgarian cake carries the name of Kosta Garash, a confectioner who worked in Bulgaria at the end of the 19th century. It looks modest: low, dark and smooth. Inside there are five thin layers of walnuts, egg white and sugar, chewy like a soft macaroon, with ganache between them. There is no flour at all, and a narrow slice is enough.",
+  "chef_tip": "Grind the walnuts in short bursts with 2 tablespoons of the sugar. Ground for too long, they release oil and turn to paste, and the layers come out greasy.",
+  "make_ahead": "This cake needs a night in the fridge and is at its best on the second and third day. It keeps for 5 days, well covered; take it out 30 minutes before serving.",
+  "pairing": "Espresso without sugar, or a small glass of brandy.",
+  "inspired_by": "Bulgarian cake shops"
+ },
+ "pl": {
+  "title": "Tort Garasz",
+  "subtitle": "Cienkie blaty orzechowe bez mąki, przełożone kremem z gorzkiej czekolady, pod lśniącą polewą",
+  "cuisine": "bułgarska",
+  "tags": ["ciasto", "czekolada", "orzechy", "dla gości"],
+  "intro": "Najsłynniejszy bułgarski tort nosi nazwisko Kosty Garasza, cukiernika, który pracował w Bułgarii pod koniec XIX wieku. Wygląda skromnie: niski, ciemny, gładki. W środku ma pięć cienkich blatów z orzechów, białek i cukru, ciągnących się trochę jak miękki makaronik, a między nimi krem czekoladowy. Mąki nie ma tu wcale. Kroi się go na wąskie kawałki, bo jest bardzo treściwy.",
+  "chef_tip": "Orzechy miel krótkimi seriami, z 2 łyżkami odmierzonego cukru. Mielone za długo puszczą olej i zrobi się z nich pasta, a blaty wyjdą tłuste.",
+  "make_ahead": "Tort musi spędzić noc w lodówce, a najlepszy jest drugiego i trzeciego dnia. Dobrze przykryty wytrzyma 5 dni. Wyjmij go 30 minut przed podaniem.",
+  "pairing": "Espresso bez cukru albo kieliszek brandy.",
+  "inspired_by": "bułgarskie cukiernie"
+ },
+ "ingredients": [
+  {"en": "For the walnut layers", "pl": "Blaty orzechowe", "items": [
+   [300, "g", "walnuts", "", "orzechy włoskie", ""],
+   [250, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [8, "", "egg whites", "about 280 g in total, at room temperature", "białek jaj", "razem około 280 g, w temperaturze pokojowej"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the ganache", "pl": "Krem czekoladowy", "items": [
+   [400, "g", "dark chocolate", "55–60% cocoa, chopped", "gorzka czekolada", "55–60% kakao, posiekana"],
+   [400, "ml", "double cream", "", "śmietanka 36%", ""]
+  ]},
+  {"en": "For the glaze", "pl": "Polewa", "items": [
+   [150, "g", "dark chocolate", "chopped", "gorzka czekolada", "posiekana"],
+   [120, "ml", "double cream", "", "śmietanka 36%", ""],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [30, "g", "desiccated coconut", "or chopped pistachios, for the sides", "wiórki kokosowe", "albo siekane pistacje, na boki tortu"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 180,
+   "en": ["Make the ganache", "Heat 400 ml of cream until it steams and small bubbles appear at the edge. Pour it over the 400 g of chocolate, wait 3 minutes and stir from the middle until smooth. Cover and leave in a cool place for about 3 hours, until it spreads like soft butter."],
+   "pl": ["Zrób krem", "Podgrzej 400 ml śmietanki, aż zacznie parować, a przy brzegu pojawią się bąbelki. Zalej nią 400 g czekolady, odczekaj 3 minuty i mieszaj od środka na gładko. Przykryj i odstaw w chłodne miejsce na około 3 godziny. Krem jest gotowy, gdy daje się smarować jak miękkie masło."]},
+  {"timer": null,
+   "en": ["Mix the walnut batter", "Grind the walnuts finely with 2 tablespoons of the sugar. Whip the egg whites with the salt until foamy, add the rest of the sugar a spoonful at a time and whip to a thick, glossy meringue. Fold in the walnuts by hand in three additions, gently, so that the mixture stays airy."],
+   "pl": ["Wymieszaj masę orzechową", "Zmiel drobno orzechy z 2 łyżkami cukru. Białka ubij z solą na pianę, potem wsypuj po łyżce resztę cukru i ubijaj, aż beza będzie gęsta i lśniąca. Dodaj orzechy w trzech porcjach, mieszając już tylko szpatułką. Rób to delikatnie, żeby masa nie opadła."]},
+  {"timer": 20,
+   "en": ["Bake five thin layers", "Draw five 22 cm circles on baking paper and turn the paper over. Spread an equal amount of the mixture, about 160 g, inside each one. Bake two at a time at 160°C fan for 18–20 minutes, until golden and dry on top but still a little soft."],
+   "pl": ["Upiecz pięć cienkich blatów", "Na arkuszach papieru do pieczenia narysuj pięć kół o średnicy 22 cm i odwróć papier rysunkiem do dołu. Na każdym kole rozsmaruj równą porcję masy, około 160 g. Piecz po dwa blaty naraz, 18–20 minut w 160°C z termoobiegiem. Mają być złote i suche z wierzchu, ale jeszcze trochę miękkie."]},
+  {"timer": 60,
+   "en": ["Cool and peel", "Let the layers cool on the paper for 1 hour while the ganache is setting. Turn them over and peel off the paper slowly, holding it flat against itself. Trim uneven edges with a sharp knife."],
+   "pl": ["Wystudź i zdejmij papier", "Zostaw blaty na papierze na 1 godzinę, krem w tym czasie będzie tężał. Odwróć je i powoli ściągnij papier, prowadząc go płasko przy blacie. Nierówne brzegi przytnij ostrym nożem."]},
+  {"timer": null,
+   "en": ["Stack the cake", "Lay the first layer on a plate and spread it with about 150 g of ganache. Repeat with the next three, put the last one on top, flat side up, and press lightly. Cover the top and sides with a thin coat of the remaining ganache and smooth it with a palette knife."],
+   "pl": ["Przełóż tort", "Połóż pierwszy blat na paterze i rozsmaruj na nim około 150 g kremu. Powtórz to z trzema kolejnymi, ostatni połóż płaską stroną do góry i lekko dociśnij. Resztą kremu posmaruj cienko wierzch i boki, wyrównaj szpatułą."]},
+  {"timer": null,
+   "en": ["Glaze and coat the sides", "Chill the cake for 30 minutes. Heat the 120 ml of cream with the butter, pour over the 150 g of chocolate and stir until glossy. Let it cool until it is just warm, pour it over the middle of the cake and tilt the plate so that it runs evenly. Press the coconut onto the sides."],
+   "pl": ["Polej i obsyp boki", "Schłodź tort przez 30 minut. Podgrzej 120 ml śmietanki z masłem, zalej 150 g czekolady i mieszaj, aż polewa zacznie lśnić. Kiedy będzie już tylko lekko ciepła, wylej ją na środek tortu i przechyl paterę, żeby spłynęła równo. Boki obłóż wiórkami kokosowymi."]},
+  {"timer": 480,
+   "en": ["Leave overnight", "Put the cake in the fridge for at least 8 hours, so that the layers soften and take on the ganache. Take it out 30 minutes before serving and cut into 16 narrow slices with a hot, dry knife."],
+   "pl": ["Zostaw na noc", "Wstaw tort do lodówki na co najmniej 8 godzin, żeby blaty zmiękły i połączyły się z kremem. Wyjmij go 30 minut przed podaniem i pokrój gorącym, suchym nożem na 16 wąskich kawałków."]}
+ ]
+}

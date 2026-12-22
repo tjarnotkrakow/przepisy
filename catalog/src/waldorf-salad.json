@@ -1,0 +1,65 @@
+{
+ "slug": "waldorf-salad",
+ "category": "Starter",
+ "country": "United States",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 0, "rest": 15},
+ "serves": 4,
+ "kcal_est": 385,
+ "en": {
+  "title": "Waldorf Salad",
+  "subtitle": "Apples, celery, grapes and walnuts in a light lemon mayonnaise",
+  "cuisine": "American",
+  "tags": ["salad", "no-cook", "light", "autumn"],
+  "intro": "The first version, served at the Waldorf hotel in New York in the 1890s, had only apples, celery and mayonnaise. Walnuts came later, and grapes later still. What matters is crunch, so choose hard, juicy apples and eat the salad within the hour. Half the mayonnaise is replaced with yoghurt here, which makes it sharper and less heavy.",
+  "chef_tip": "Leave the skin on the apples: it adds colour and stops the cubes from softening. Mix a red and a green variety if you can, such as Gala and Granny Smith.",
+  "make_ahead": "The dressing keeps for 2 days in the fridge. Cut apples hold for about an hour in lemon juice; add the walnuts at the very end so that they stay crisp.",
+  "pairing": "A dry Riesling or cloudy apple juice with sparkling water.",
+  "inspired_by": "the Waldorf hotel in New York"
+ },
+ "pl": {
+  "title": "Sałatka Waldorf",
+  "subtitle": "Jabłka, seler naciowy, winogrona i orzechy włoskie w lekkim sosie majonezowo-jogurtowym",
+  "cuisine": "amerykańska",
+  "tags": ["sałatka", "bez gotowania", "lekkie", "jesień"],
+  "intro": "Kiedy w latach 90. XIX wieku podano ją w nowojorskim hotelu Waldorf, składała się tylko z jabłek, selera naciowego i majonezu. Orzechy doszły później, a winogrona jeszcze później. Ma przede wszystkim chrupać, więc weź twarde, soczyste jabłka i zjedz ją w ciągu godziny od zrobienia. Połowę majonezu zastępuje tu jogurt, dzięki czemu jest lżejsza i bardziej kwaskowa.",
+  "chef_tip": "Nie obieraj jabłek: skórka daje kolor, a kostka dłużej zostaje jędrna. Najładniej wygląda mieszanka czerwonych i zielonych, na przykład gali i granny smith.",
+  "make_ahead": "Sos możesz zrobić 2 dni wcześniej. Jabłka skropione cytryną nie zbrązowieją przez jakąś godzinę. Orzechy wsyp na samym końcu, bo w sosie miękną.",
+  "pairing": "Wytrawny riesling albo mętny sok jabłkowy z wodą gazowaną.",
+  "inspired_by": "hotel Waldorf w Nowym Jorku"
+ },
+ "ingredients": [
+  {"en": "For the dressing", "pl": "Sos", "items": [
+   [80, "g", "mayonnaise", "", "majonez", ""],
+   [80, "g", "plain yoghurt", "thick", "jogurt naturalny", "gęsty"],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "pinch", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [3, "", "apples", "crisp, about 180 g each", "jabłka", "twarde, po około 180 g"],
+   [3, "", "celery sticks", "about 150 g in total, sliced", "łodygi selera naciowego", "razem około 150 g, w plasterkach"],
+   [150, "g", "grapes", "seedless, red or black, halved", "winogrona", "ciemne, bezpestkowe, przekrojone na pół"],
+   [80, "g", "walnuts", "halves, roughly broken", "orzechy włoskie", "połówki, grubo połamane"],
+   [1, "", "butterhead lettuce", "small, about 150 g, leaves separated", "sałata masłowa", "mała, około 150 g, podzielona na liście"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Stir the dressing", "In a bowl large enough for the whole salad, whisk the mayonnaise with the yoghurt, 1 tablespoon of the lemon juice, the salt and the pepper. It should be thick enough to cling to a spoon."],
+   "pl": ["Wymieszaj sos", "W misce, w której zmieści się cała sałatka, połącz majonez z jogurtem, 1 łyżką soku z cytryny, solą i pieprzem. Sos powinien być na tyle gęsty, żeby trzymał się łyżki."]},
+  {"timer": null,
+   "en": ["Cut the apples", "Quarter and core the apples without peeling them and cut into 1.5 cm cubes. Toss straight away with the remaining tablespoon of lemon juice so that they do not brown."],
+   "pl": ["Pokrój jabłka", "Podziel nieobrane jabłka na ćwiartki, wytnij gniazda nasienne i pokrój w kostkę 1,5 cm. Od razu wymieszaj z drugą łyżką soku z cytryny, żeby nie zbrązowiały."]},
+  {"timer": 15,
+   "en": ["Mix and chill", "Add the apples, celery and grapes to the dressing and turn with a large spoon until everything is thinly coated. Cover and chill for 15 minutes; the salad is best cold, but a long wait would make it watery."],
+   "pl": ["Połącz i schłódź", "Przełóż do sosu jabłka, seler naciowy i winogrona, a potem mieszaj dużą łyżką, aż wszystko cienko się nim pokryje. Przykryj i wstaw na 15 minut do lodówki. Dłużej nie warto, bo owoce puszczą sok."]},
+  {"timer": null,
+   "en": ["Add the walnuts", "Just before serving, fold in two thirds of the walnuts. Taste and add a little more lemon juice or salt if the apples are very sweet."],
+   "pl": ["Dodaj orzechy", "Tuż przed podaniem wmieszaj dwie trzecie orzechów. Spróbuj, a jeśli jabłka są bardzo słodkie, dolej kilka kropel soku z cytryny albo dodaj szczyptę soli."]},
+  {"timer": null,
+   "en": ["Serve in lettuce leaves", "Wash and dry the lettuce and lay 2–3 leaves on each of four plates to form shallow cups. Fill them with the salad and scatter over the rest of the walnuts."],
+   "pl": ["Podaj na sałacie", "Umyj i osusz liście sałaty. Na czterech talerzykach ułóż po 2–3, tak żeby powstały płytkie miseczki, i nałóż w nie sałatkę. Posyp resztą orzechów."]}
+ ]
+}

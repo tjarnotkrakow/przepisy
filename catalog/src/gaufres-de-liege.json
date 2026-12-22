@@ -1,0 +1,69 @@
+{
+ "slug": "gaufres-de-liege",
+ "category": "Dessert",
+ "country": "Belgium",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 30, "rest": 90},
+ "serves": 12,
+ "kcal_est": 420,
+ "en": {
+  "title": "Gaufres de Liège",
+  "subtitle": "Dense, buttery yeast waffles with caramelised pearl sugar",
+  "cuisine": "Belgian",
+  "tags": ["street food", "caramel", "pastry", "snack"],
+  "intro": "Belgium has two famous waffles. The Brussels one is light and rectangular and needs cream or fruit; the Liège one is a lump of brioche dough full of sugar nibs, with ragged edges and a crust of caramel. People buy it in the street, wrapped in paper, and eat it warm with nothing on top.",
+  "chef_tip": "Belgian pearl sugar has large, hard nibs that melt slowly; look for it online. The fine Polish decorating sugar dissolves in the dough, so sugar cubes broken into pieces the size of a pea are a better substitute.",
+  "make_ahead": "The dough, before the pearl sugar goes in, can rise overnight in the fridge. Baked waffles freeze well; reheat them for 5 minutes in the oven at 160°C to crisp the caramel again.",
+  "pairing": "Black coffee, or hot chocolate in winter.",
+  "inspired_by": "the waffle stalls of Liège"
+ },
+ "pl": {
+  "title": "Gaufres de Liège",
+  "subtitle": "Gofry z Liège: maślane, drożdżowe, ze skarmelizowanym cukrem perłowym",
+  "cuisine": "belgijska",
+  "tags": ["street food", "karmel", "wypieki", "przekąska"],
+  "intro": "Belgia ma dwa słynne gofry. Brukselski jest lekki, prostokątny i prosi się o bitą śmietanę albo owoce. Ten z Liège robi się z maślanego ciasta drożdżowego z grubym cukrem, który w gofrownicy topi się i zastyga w karmelową skorupkę. Jest ciężki, nieforemny i dość słodki, żeby obyć się bez dodatków. Kupuje się go na ulicy i je na ciepło, prosto z papierka.",
+  "chef_tip": "Prawdziwy belgijski cukier perłowy ma duże, twarde grudki, które topią się powoli – szukaj go w internecie. Drobny, do posypywania drożdżówek, rozpuści się w cieście. Lepiej potłucz cukier w kostkach na kawałki wielkości grochu.",
+  "make_ahead": "Ciasto bez cukru perłowego może wyrastać przez noc w lodówce. Upieczone gofry dobrze się mrożą; wystarczy 5 minut w piekarniku nagrzanym do 160°C, żeby karmel znów był chrupiący.",
+  "pairing": "Czarna kawa, a zimą gorąca czekolada.",
+  "inspired_by": "budki z goframi w Liège"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [180, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [10, "g", "instant dried yeast", "", "drożdże instant", ""],
+   [30, "g", "light brown sugar", "", "jasny brązowy cukier", ""],
+   [2, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [2, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [500, "g", "strong white flour", "", "mąka pszenna chlebowa", ""],
+   [0.5, "tsp", "ground cinnamon", "", "cynamon mielony", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [220, "g", "unsalted butter", "soft, in pieces", "masło", "miękkie, w kawałkach"]
+  ]},
+  {"en": "To finish", "pl": "Wykończenie", "items": [
+   [250, "g", "pearl sugar", "large Belgian nibs", "cukier perłowy", "belgijski, gruby"],
+   [1, "tbsp", "neutral oil", "for greasing the iron", "olej o neutralnym smaku", "do smarowania gofrownicy"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Mix the dough", "Whisk the milk with the yeast, brown sugar, eggs and vanilla in the bowl of a mixer. Add the flour, cinnamon and salt and knead with the dough hook for 8 minutes, until the dough is smooth and stiff."],
+   "pl": ["Wyrób ciasto", "W misie robota rozmieszaj mleko z drożdżami, brązowym cukrem, jajkami i wanilią. Wsyp mąkę, cynamon i sól. Wyrabiaj hakiem 8 minut, aż ciasto będzie gładkie i dość twarde."]},
+  {"timer": 8,
+   "en": ["Work in the butter", "With the mixer running, add the soft butter a piece at a time, waiting until each one disappears. Knead for another 8 minutes or so. The dough will turn soft, shiny and a little sticky; do not add more flour."],
+   "pl": ["Dodaj masło", "Nie wyłączając robota, dodawaj miękkie masło po kawałku. Każdy następny wrzucaj dopiero wtedy, gdy poprzedni zniknie w cieście. Wyrabiaj jeszcze około 8 minut. Ciasto zrobi się miękkie, błyszczące i trochę lepkie, ale mąki już nie dosypuj."]},
+  {"timer": 70,
+   "en": ["Let it rise", "Cover the bowl and leave the dough at room temperature for about 70 minutes, until it has nearly doubled. All that butter makes it slow, so go by the size rather than the clock."],
+   "pl": ["Odstaw do wyrośnięcia", "Przykryj miskę i zostaw ciasto w temperaturze pokojowej na około 70 minut, aż prawie podwoi objętość. Przy takiej ilości masła rośnie leniwie, więc patrz na ciasto, nie na zegarek."]},
+  {"timer": 20,
+   "en": ["Add the pearl sugar", "Tip the pearl sugar onto the dough and fold it in by hand, just until it is evenly spread. Divide into 12 pieces of about 110 g and shape them loosely into ovals. Leave to rest for 20 minutes, no longer, or the sugar will start to dissolve."],
+   "pl": ["Wgnieć cukier perłowy", "Wysyp cukier perłowy na ciasto i zagnieć ręką, tylko tyle, żeby się równo rozłożył. Podziel ciasto na 12 kawałków po około 110 g i uformuj z nich niedbałe owale. Odstaw na 20 minut, nie dłużej, bo cukier zacznie się rozpuszczać."]},
+  {"timer": 4,
+   "en": ["Bake the waffles", "Heat a deep-pocketed waffle iron to about 180°C (medium) and brush it lightly with oil. Put a piece of dough in the middle of each plate, close and bake for 4 minutes, until deep brown and glossy with caramel. A hotter iron burns the sugar before the middle is done."],
+   "pl": ["Upiecz gofry", "Rozgrzej gofrownicę z głęboką kratką do około 180°C (średnia moc) i lekko posmaruj olejem. Połóż po kawałku ciasta na środku każdego pola, zamknij i piecz 4 minuty, aż gofry będą ciemnozłote i błyszczące od karmelu. W gorętszej gofrownicy cukier się spali, zanim środek się dopiecze."]},
+  {"timer": 3,
+   "en": ["Cool and serve", "Lift the waffles out with a fork, never with your fingers, as the caramel is scalding. Leave on a rack for 3 minutes so the crust sets. Wipe melted sugar off the iron with a thick damp cloth before the next batch, and serve the waffles warm and plain."],
+   "pl": ["Ostudź i podaj", "Wyjmuj gofry widelcem, nie palcami, bo karmel parzy. Połóż je na kratce na 3 minuty, żeby skorupka stwardniała. Przed następną partią zetrzyj z płyt stopiony cukier grubą, wilgotną ściereczką. Podawaj ciepłe, bez dodatków."]}
+ ]
+}

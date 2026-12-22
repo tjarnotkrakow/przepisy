@@ -1,0 +1,68 @@
+{
+ "slug": "kjotsupa",
+ "category": "Soup",
+ "country": "Iceland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 95, "rest": 0},
+ "serves": 6,
+ "kcal_est": 620,
+ "en": {
+  "title": "Kjötsúpa",
+  "subtitle": "Icelandic lamb soup with swede, carrots, potatoes and cabbage",
+  "cuisine": "Icelandic",
+  "tags": ["one pot", "lamb", "winter", "family dinner"],
+  "intro": "Once the weather turns, Icelandic families put a big pot of this on the stove, enough for two days, because it is better on the second. There is no browning and no thickening flour: lamb on the bone goes into cold water, the roots follow, and two spoonfuls of dried soup vegetables and some thyme do the seasoning. The broth is clear, sweet from the swede and full of large pieces of meat.",
+  "chef_tip": "Ask the butcher to saw the shoulder into pieces about 5 cm across. Lamb neck works just as well and is cheaper, but it needs 15–20 minutes longer.",
+  "make_ahead": "The soup keeps for 3 days in the fridge and tastes better reheated. The rice will go on drinking the broth, so add a little water when you warm it up.",
+  "pairing": "Buttered dark rye bread and cold water or a light lager.",
+  "inspired_by": "Icelandic farmhouse cooking"
+ },
+ "pl": {
+  "title": "Kjötsúpa",
+  "subtitle": "Islandzka zupa z jagnięciny z brukwią, marchewką, ziemniakami i kapustą",
+  "cuisine": "islandzka",
+  "tags": ["z jednego garnka", "jagnięcina", "zima", "rodzinny obiad"],
+  "intro": "Gdy na Islandii robi się zimno i wietrznie, w domach gotuje się tę zupę, najlepiej od razu na dwa dni. Mięsa się nie obsmaża, a wywaru nie zagęszcza mąką: jagnięcina z kością trafia do zimnej wody, potem dochodzą dwie łyżki suszonej włoszczyzny, tymianek i warzywa. Wychodzi klarowna zupa, lekko słodka od brukwi, z dużymi kawałkami mięsa.",
+  "chef_tip": "Poproś rzeźnika o pocięcie łopatki na kawałki po około 5 cm. Równie dobra, a tańsza, jest karkówka jagnięca, tylko trzeba ją gotować 15–20 minut dłużej.",
+  "make_ahead": "W lodówce wytrzyma 3 dni, a odgrzana smakuje jeszcze lepiej. Ryż będzie dalej chłonął wywar, więc przy podgrzewaniu dolej trochę wody.",
+  "pairing": "Ciemny żytni chleb z masłem, do tego zimna woda albo lekki lager.",
+  "inspired_by": "kuchnia islandzkich gospodarstw wiejskich"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [1500, "g", "lamb shoulder", "on the bone, cut into large pieces", "łopatka jagnięca", "z kością, pocięta na duże kawałki"],
+   [2200, "ml", "cold water", "", "zimna woda", ""],
+   [1, "tbsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "", "onion", "roughly chopped", "cebula", "grubo posiekana"],
+   [2, "tbsp", "dried soup vegetables", "carrot, leek, celeriac and parsley, without salt", "suszona włoszczyzna", "marchew, por, seler i pietruszka, bez soli"],
+   [1, "tsp", "dried thyme", "", "suszony tymianek", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the vegetables", "pl": "Warzywa", "items": [
+   [500, "g", "swede", "peeled, in 2 cm cubes", "brukiew", "obrana, w kostce 2 cm"],
+   [4, "", "carrots", "about 300 g in total, in thick slices", "marchewki", "razem ok. 300 g, w grubych plasterkach"],
+   [50, "g", "long-grain rice", "or rolled oats", "ryż długoziarnisty", "albo płatki owsiane"],
+   [500, "g", "waxy potatoes", "peeled, in large pieces", "ziemniaki sałatkowe", "obrane, w dużych kawałkach"],
+   [200, "g", "white cabbage", "cut into strips", "biała kapusta", "pokrojona w paski"],
+   [1, "", "leek", "about 200 g, sliced", "por", "ok. 200 g, w plasterkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Start the broth", "Put the lamb in a pot of about 6 litres and pour over the cold water. Bring slowly to the boil over medium heat, which takes about 20 minutes, and skim off the foam with a slotted spoon until the surface is clean."],
+   "pl": ["Zagotuj mięso", "Włóż jagnięcinę do garnka o pojemności około 6 litrów i zalej zimną wodą. Powoli doprowadź do wrzenia na średnim ogniu, co potrwa około 20 minut. Szumowiny zbieraj łyżką cedzakową, aż wywar będzie czysty."]},
+  {"timer": 40,
+   "en": ["Season and simmer", "Add the salt, onion, dried soup vegetables, thyme and pepper. Turn the heat down, half cover the pot and simmer gently for 40 minutes. The liquid should only tremble, or the broth will turn cloudy."],
+   "pl": ["Dopraw i gotuj powoli", "Dodaj sól, cebulę, suszoną włoszczyznę, tymianek i pieprz. Zmniejsz ogień, przykryj garnek do połowy i gotuj 40 minut. Zupa ma tylko pyrkać, bo inaczej zmętnieje."]},
+  {"timer": 10,
+   "en": ["Add the swede and carrots", "Stir in the swede, carrots and rice. These need the longest, so give them a 10-minute start before the potatoes go in."],
+   "pl": ["Dołóż brukiew i marchew", "Wrzuć brukiew i marchewki, wsyp ryż i zamieszaj. Potrzebują najwięcej czasu, dlatego gotuj je 10 minut, zanim dodasz ziemniaki."]},
+  {"timer": 25,
+   "en": ["Finish the vegetables", "Add the potatoes and cook for 10 minutes, then the cabbage and leek and cook for 15 minutes more. The soup is ready when the potatoes are tender and the lamb comes away from the bone easily."],
+   "pl": ["Dodaj resztę warzyw", "Dorzuć ziemniaki i gotuj 10 minut, potem dodaj kapustę i pora i gotuj jeszcze 15 minut. Zupa jest gotowa, gdy ziemniaki są miękkie, a mięso łatwo odchodzi od kości."]},
+  {"timer": null,
+   "en": ["Bone the lamb and serve", "Lift out the lamb, discard the bones and any large pieces of fat and return the meat to the pot in big chunks. Taste for salt and ladle into deep bowls, with meat and vegetables in every portion."],
+   "pl": ["Oddziel mięso od kości", "Wyjmij jagnięcinę, usuń kości i większe kawałki tłuszczu, a mięso w dużych porcjach włóż z powrotem do garnka. Spróbuj, czy nie brakuje soli. Nalewaj do głębokich talerzy, tak żeby każdy dostał i mięso, i warzywa."]}
+ ]
+}

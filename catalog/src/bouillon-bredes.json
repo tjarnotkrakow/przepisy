@@ -1,0 +1,64 @@
+{
+ "slug": "bouillon-bredes",
+ "category": "Soup",
+ "country": "Mauritius",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 15, "rest": 0},
+ "serves": 4,
+ "kcal_est": 300,
+ "en": {
+  "title": "Bouillon Brèdes",
+  "subtitle": "Light broth of pak choi with garlic, ginger and chilli, spooned over rice",
+  "cuisine": "Mauritian",
+  "tags": ["clear soup", "quick", "vegan", "light"],
+  "intro": "Brèdes is the Mauritian Creole word for edible leaves, from watercress and pak choi to the shoots of chayote and moringa. In this soup they are dropped into boiling water flavoured with fried onion, garlic and ginger, and taken off the heat while still bright green. People ladle it over rice at supper, next to something spicier.",
+  "chef_tip": "Any tender greens will do: watercress and spinach need only 30 seconds, chard as long as pak choi. Do not swap the water for a strong stock; the soup should taste of the leaves.",
+  "make_ahead": "The broth can wait for a day in the fridge, but add the greens only just before serving, as they turn grey and limp when reheated.",
+  "pairing": "Black tea with vanilla, a Mauritian favourite, or plain water.",
+  "inspired_by": "Mauritian weekday cooking"
+ },
+ "pl": {
+  "title": "Bouillon brèdes",
+  "subtitle": "Lekka zupa z pak choi, czosnkiem, imbirem i chili, nalewana na ryż",
+  "cuisine": "maurytyjska",
+  "tags": ["zupa czysta", "szybkie", "wegańskie", "lekkie"],
+  "intro": "Słowem „brèdes” Maurytyjczycy określają wszelkie jadalne liście: rukiew wodną, pak choi, pędy kolczocha czy moringę. Tutaj trafiają na chwilę do wrzątku z podsmażoną cebulą, czosnkiem i imbirem, a garnek schodzi z ognia, póki są jaskrawozielone. To delikatna zupa na kolację: polewa się nią ryż, a obok stawia coś ostrzejszego.",
+  "chef_tip": "Pak choi możesz zastąpić boćwiną, gotuje się tak samo długo. Szpinakowi i rukwi wodnej wystarczy 30 sekund. Nie zamieniaj wody na mocny bulion, bo zagłuszy smak liści.",
+  "make_ahead": "Sam wywar postoi w lodówce jeden dzień. Liście wrzuć dopiero przed podaniem, bo odgrzewane szarzeją i wiotczeją.",
+  "pairing": "Czarna herbata z wanilią, na Mauritiusie bardzo popularna, albo zwykła woda.",
+  "inspired_by": "codzienna kuchnia Mauritiusa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [4, "", "pak choi", "about 500 g in total", "kapusty pak choi", "razem około 500 g"],
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "", "onion", "thinly sliced", "cebula", "pokrojona w cienkie piórka"],
+   [4, "", "garlic cloves", "lightly crushed", "ząbki czosnku", "lekko zgniecione"],
+   [15, "g", "fresh ginger", "cut into thin matchsticks", "świeży imbir", "pokrojony w cienkie słupki"],
+   [2, "", "dried red chillies", "whole", "suszone czerwone papryczki chili", "w całości"],
+   [1200, "ml", "water", "", "woda", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [600, "g", "cooked rice", "hot", "ugotowany ryż", "gorący"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the greens", "Separate the pak choi leaves and wash them well, as grit hides near the root. Cut off the white stalks and slice them into 2 cm pieces. Tear the green leaves in half and keep them separate."],
+   "pl": ["Przygotuj pak choi", "Oddziel liście i dokładnie je umyj, bo przy nasadzie lubi zostać piasek. Białe łodygi odetnij i pokrój w kawałki po 2 cm. Zielone części porwij na pół i odłóż osobno."]},
+  {"timer": 4,
+   "en": ["Soften the onion", "Heat the oil in a pot over medium heat. Fry the onion for 3 minutes, until soft but pale. Add the garlic, ginger and whole chillies and stir for 1 minute, until you can smell the garlic."],
+   "pl": ["Zeszklij cebulę", "Rozgrzej olej w garnku na średnim ogniu. Smaż cebulę 3 minuty, tak żeby zmiękła, ale się nie zrumieniła. Dodaj czosnek, imbir i całe papryczki, mieszaj 1 minutę, aż czosnek zapachnie."]},
+  {"timer": 7,
+   "en": ["Boil the broth", "Pour in the water, add the salt and bring to the boil. Simmer for 7 minutes, so that the ginger and garlic flavour the water. For a hotter soup, press one of the chillies against the side of the pot."],
+   "pl": ["Zagotuj wywar", "Wlej wodę, wsyp sól i zagotuj. Gotuj na małym ogniu 7 minut, żeby woda przeszła imbirem i czosnkiem. Jeśli lubisz ostrzej, rozgnieć jedną papryczkę o ściankę garnka."]},
+  {"timer": 2,
+   "en": ["Wilt the greens", "Turn the heat up, drop in the white stalks and boil for 1 minute. Add the green leaves, push them under and cook for 1 minute more, uncovered. Take the pot off the heat at once."],
+   "pl": ["Wrzuć pak choi", "Zwiększ ogień, wrzuć białe łodygi i gotuj 1 minutę. Dodaj zielone liście, zanurz je łyżką i gotuj jeszcze 1 minutę bez przykrycia. Od razu zdejmij garnek z ognia."]},
+  {"timer": null,
+   "en": ["Serve over rice", "Taste for salt and take out the chillies. Put the hot rice in four bowls and ladle the greens and broth over it, or serve the rice on the side."],
+   "pl": ["Nalej na ryż", "Spróbuj, czy zupa jest dość słona, i wyłów papryczki. Rozłóż gorący ryż do czterech misek, zalej wywarem i dodaj warzywa. Ryż możesz też podać osobno."]}
+ ]
+}

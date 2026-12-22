@@ -1,0 +1,76 @@
+{
+ "slug": "seared-scallops-cauliflower",
+ "category": "Starter",
+ "country": "France",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 30, "rest": 0},
+ "serves": 4,
+ "kcal_est": 440,
+ "en": {
+  "title": "Seared Scallops, Cauliflower & Brown Butter",
+  "subtitle": "With cauliflower purée, hazelnuts, capers and golden raisins",
+  "cuisine": "Modern European",
+  "tags": ["seafood", "for guests", "nuts"],
+  "intro": "Scallops are sweet, so they like company that is nutty, sour and salty: butter cooked until it browns, hazelnuts, capers and raisins plumped in vinegar. Under them goes a smooth cauliflower purée. The scallops themselves take three minutes, which is why everything else has to be ready before they touch the pan.",
+  "chef_tip": "Frozen scallops are fine if you thaw them overnight in the fridge on a sieve set over a bowl, then dry them very well. Water is what stands between you and a brown crust.",
+  "make_ahead": "The purée and the caper and raisin relish keep for 2 days in the fridge. Warm the purée gently with a spoonful of cream; brown the butter and sear the scallops just before serving.",
+  "pairing": "A lightly oaked Chardonnay, ideally a white Burgundy.",
+  "inspired_by": "modern French bistro cooking"
+ },
+ "pl": {
+  "title": "Przegrzebki z kremem z kalafiora i palonym masłem",
+  "subtitle": "Z orzechami laskowymi, kaparami i rodzynkami",
+  "cuisine": "nowoczesna europejska",
+  "tags": ["owoce morza", "dla gości", "orzechy"],
+  "intro": "Przegrzebki są słodkie, więc lubią dodatki orzechowe, kwaśne i słone: masło palone na brązowo, orzechy laskowe, kapary i rodzynki namoczone w occie. Pod spód idzie gładki krem z kalafiora. Same przegrzebki smażą się trzy minuty, dlatego cała reszta musi być gotowa, zanim trafią na patelnię.",
+  "chef_tip": "Mrożone przegrzebki też się nadają. Rozmrażaj je przez noc w lodówce, na sitku ustawionym nad miską, a potem bardzo dokładnie osusz. Mokre puszczą wodę i zamiast się zrumienić, będą się gotować.",
+  "make_ahead": "Krem z kalafiora oraz kapary z rodzynkami można trzymać w lodówce 2 dni. Krem podgrzej powoli z łyżką śmietanki, a masło zrumień i przegrzebki obsmaż tuż przed podaniem.",
+  "pairing": "Chardonnay lekko dojrzewane w beczce, najlepiej z Burgundii.",
+  "inspired_by": "nowoczesne francuskie bistro"
+ },
+ "ingredients": [
+  {"en": "For the cauliflower purée", "pl": "Krem z kalafiora", "items": [
+   [600, "g", "cauliflower", "cut into small florets", "kalafior", "podzielony na małe różyczki"],
+   [30, "g", "unsalted butter", "", "masło niesolone", ""],
+   [60, "ml", "double cream", "warm", "śmietanka 36%", "ciepła"],
+   [null, "", "fine sea salt", "for the cooking water and to taste", "drobna sól morska", "do gotowania i do smaku"]
+  ]},
+  {"en": "For the capers and raisins", "pl": "Kapary z rodzynkami", "items": [
+   [40, "g", "golden raisins", "", "złote rodzynki", ""],
+   [50, "ml", "white wine vinegar", "", "ocet z białego wina", ""],
+   [1, "tbsp", "capers in brine", "drained", "kapary w zalewie", "odsączone"],
+   [1, "tsp", "grated lemon zest", "", "skórka otarta z cytryny", ""]
+  ]},
+  {"en": "For the brown butter", "pl": "Palone masło", "items": [
+   [40, "g", "hazelnuts", "blanched", "orzechy laskowe", "bez skórki"],
+   [50, "g", "unsalted butter", "", "masło niesolone", ""],
+   [2, "tsp", "lemon juice", "", "sok z cytryny", ""]
+  ]},
+  {"en": "For the scallops", "pl": "Przegrzebki", "items": [
+   [12, "", "king scallops", "about 360 g in total, without roe", "dużych przegrzebków", "około 360 g łącznie, bez ikry"],
+   [20, "g", "clarified butter", "for searing", "masło klarowane", "do smażenia"],
+   [null, "", "flaky sea salt", "to taste", "płatki soli morskiej", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Soak the raisins", "Put the raisins in a small bowl, pour over the vinegar and leave for 15 minutes until plump. Drain and mix with the capers and lemon zest."],
+   "pl": ["Namocz rodzynki", "Zalej rodzynki octem i zostaw na 15 minut, żeby napęczniały. Odcedź i wymieszaj z kaparami i skórką z cytryny."]},
+  {"timer": 10,
+   "en": ["Toast the hazelnuts", "Spread the hazelnuts on a tray and toast at 160°C fan for 8–10 minutes, until golden and fragrant. Leave to cool a little, then chop roughly."],
+   "pl": ["Upraż orzechy", "Rozsyp orzechy na blasze i praż w piekarniku w 160°C z termoobiegiem 8–10 minut, aż się zezłocą i zaczną pachnieć. Przestudź i grubo posiekaj."]},
+  {"timer": 12,
+   "en": ["Make the purée", "Boil the cauliflower in salted water for 10–12 minutes, until very soft. Drain it well and let it steam dry for a minute, then blend with the 30 g of butter and the warm cream until completely smooth. Season with salt and keep warm under a lid."],
+   "pl": ["Zrób krem z kalafiora", "Gotuj kalafior w osolonej wodzie 10–12 minut, aż będzie bardzo miękki. Odcedź i odczekaj minutę, żeby odparował. Zmiksuj z 30 g masła i ciepłą śmietanką na zupełnie gładki krem, dopraw solą i trzymaj pod przykryciem, żeby nie wystygł."]},
+  {"timer": 4,
+   "en": ["Brown the butter", "Melt the 50 g of butter in a small light-coloured pan over medium heat. After 3–4 minutes it will foam, turn amber and smell of nuts. Take it off the heat straight away, then add the lemon juice and the chopped hazelnuts."],
+   "pl": ["Zrumień masło", "W małym rondelku, najlepiej jasnym, roztop na średnim ogniu 50 g masła. Po 3–4 minutach zacznie się pienić, nabierze bursztynowego koloru i zapachnie orzechami. Od razu zdejmij je z ognia, dodaj sok z cytryny i posiekane orzechy."]},
+  {"timer": 3,
+   "en": ["Sear the scallops", "Dry the scallops thoroughly with kitchen paper and season with flaky salt just before they go in. Heat the clarified butter in a heavy pan over high heat until it shimmers. Lay the scallops in with space between them and leave them alone for 2 minutes, until a brown crust forms. Turn and cook for another 30–60 seconds; they should still give slightly when pressed."],
+   "pl": ["Obsmaż przegrzebki", "Bardzo dokładnie osusz przegrzebki ręcznikiem papierowym i posól tuż przed smażeniem. Na patelni z grubym dnem mocno rozgrzej masło klarowane. Ułóż przegrzebki tak, żeby się nie stykały, i nie ruszaj ich przez 2 minuty, aż się zrumienią. Obróć i smaż jeszcze 30–60 sekund; pod palcem mają być lekko sprężyste."]},
+  {"timer": null,
+   "en": ["Plate up", "Spread the purée over four warm plates and put 3 scallops on each, browned side up. Spoon over the brown butter with the hazelnuts, scatter with the capers and raisins and serve immediately."],
+   "pl": ["Podaj", "Rozłóż krem z kalafiora na czterech podgrzanych talerzach, a na nim po 3 przegrzebki, zrumienioną stroną do góry. Polej palonym masłem z orzechami, posyp kaparami z rodzynkami i od razu podaj."]}
+ ]
+}

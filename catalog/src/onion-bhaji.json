@@ -1,0 +1,82 @@
+{
+ "slug": "onion-bhaji",
+ "category": "Starter",
+ "country": "India",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 25, "rest": 15},
+ "serves": 4,
+ "kcal_est": 430,
+ "en": {
+  "title": "Onion Bhaji",
+  "subtitle": "Crisp onion fritters in spiced gram flour with mint chutney and tamarind sauce",
+  "cuisine": "Indian",
+  "tags": ["fritters", "fried", "vegan", "street food"],
+  "intro": "In India these fritters go with tea, ideally while the rain is coming down outside; abroad they became a standard starter in curry houses. There is far more onion than batter here, and that is the point: thin slices held together by a little gram flour, crisp at the ragged edges and soft in the middle.",
+  "chef_tip": "Use as little water as you can: the salted onions release plenty of their own. For more crunch, replace 2 tbsp of the gram flour with rice flour.",
+  "make_ahead": "Both sauces can be made a day ahead and kept in the fridge. Fry the bhajis just before serving; leftovers crisp up again in 8 minutes at 180°C fan.",
+  "pairing": "Hot, milky masala chai as in India, or a cold lager.",
+  "inspired_by": "Indian street food"
+ },
+ "pl": {
+  "title": "Bhaji z cebuli",
+  "subtitle": "Chrupiące placuszki cebulowe na mące z ciecierzycy, chutney miętowy i sos z tamaryndowca",
+  "cuisine": "indyjska",
+  "tags": ["kotleciki i racuchy", "smażone", "wegańskie", "street food"],
+  "intro": "W Indiach takie placuszki je się do herbaty, najchętniej wtedy, gdy za oknem leje. Za granicą to stała przystawka w indyjskich restauracjach. Cebuli jest tu znacznie więcej niż ciasta i o to właśnie chodzi: cienkie piórka skleja tylko odrobina mąki z ciecierzycy, więc brzegi są chrupiące, a środek miękki.",
+  "chef_tip": "Dodaj jak najmniej wody, bo posolona cebula sama puści sporo soku. Jeśli chcesz, żeby bhaji były jeszcze bardziej chrupiące, 2 łyżki mąki z ciecierzycy zastąp mąką ryżową.",
+  "make_ahead": "Oba sosy możesz zrobić dzień wcześniej i trzymać w lodówce. Bhaji smaż tuż przed podaniem, a te, które zostaną, odśwież przez 8 minut w piekarniku nagrzanym do 180°C z termoobiegiem.",
+  "pairing": "Jak w Indiach – gorąca masala chai z mlekiem. Pasuje też zimny lager.",
+  "inspired_by": "indyjskie jedzenie uliczne"
+ },
+ "ingredients": [
+  {"en": "For the bhajis", "pl": "Bhaji", "items": [
+   [400, "g", "onions", "halved and thinly sliced", "cebule", "przekrojone na pół i pokrojone w cienkie piórka"],
+   [1, "tsp", "fine sea salt", "plus a pinch for the chutney", "drobna sól morska", "i szczypta do chutneya"],
+   [130, "g", "gram flour", "also sold as besan", "mąka z ciecierzycy", "w sklepach indyjskich jako besan"],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [0.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [1, "tsp", "ajwain", "or caraway seeds", "ajwan", "albo zwykły kminek"],
+   [1, "", "red chilli", "finely chopped", "czerwona papryczka chili", "drobno posiekana"],
+   [80, "ml", "iced water", "50 ml for the batter, 2 tbsp for the chutney", "woda z lodem", "50 ml do ciasta, 2 łyżki do chutneya"],
+   [750, "ml", "neutral oil", "for deep frying", "olej o neutralnym smaku", "np. rzepakowy, do smażenia"]
+  ]},
+  {"en": "For the mint chutney", "pl": "Chutney miętowy", "items": [
+   [30, "g", "fresh mint", "leaves only", "świeża mięta", "same listki"],
+   [40, "g", "fresh coriander", "10 g of it for the bhajis", "świeża kolendra", "z tego 10 g do bhaji"],
+   [1, "", "green chilli", "roughly chopped", "zielona papryczka chili", "grubo posiekana"],
+   [1, "tsp", "fresh ginger", "grated", "świeży imbir", "starty"],
+   [2, "tbsp", "chana dal", "ready-roasted, or roasted chickpeas", "chana dal", "prażony, gotowy do jedzenia, albo prażona ciecierzyca"],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""]
+  ]},
+  {"en": "For the tamarind sauce", "pl": "Sos z tamaryndowca", "items": [
+   [2, "tbsp", "tamarind paste", "", "pasta z tamaryndowca", ""],
+   [3, "tbsp", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [60, "ml", "water", "", "woda", ""],
+   [0.25, "tsp", "black salt", "or ordinary fine salt", "czarna sól (kala namak)", "albo zwykła drobna sól"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Salt the onions", "Put the onions in a large bowl, sprinkle with 1 teaspoon of salt and rub it in with your hands so the slices separate. Leave for 15 minutes to soften and release their juice. Do not drain them."],
+   "pl": ["Posól cebulę", "Wrzuć cebulę do dużej miski, posyp 1 łyżeczką soli i wymasuj rękami, żeby piórka się rozdzieliły. Odstaw na 15 minut, aż zmięknie i puści sok. Nie odlewaj go."]},
+  {"timer": null,
+   "en": ["Make the chutney", "Blend the mint, 30 g of the coriander, the green chilli, ginger, roasted chana dal and lemon juice with 2 tablespoons of iced water to a thick green paste. Season with a pinch of salt."],
+   "pl": ["Zrób chutney", "Zmiksuj miętę, 30 g kolendry, zieloną papryczkę, imbir, prażony chana dal, sok z cytryny i 2 łyżki lodowatej wody na gęstą zieloną pastę. Dopraw szczyptą soli."]},
+  {"timer": 3,
+   "en": ["Make the tamarind sauce", "Put the tamarind paste, sugar, black salt and 60 ml of water in a small pan. Bring to a simmer and cook for 3 minutes, stirring, until glossy. Leave to cool; it thickens as it stands."],
+   "pl": ["Ugotuj sos", "Włóż do małego rondelka pastę z tamaryndowca, cukier i czarną sól, wlej 60 ml wody. Zagotuj i gotuj na małym ogniu 3 minuty, mieszając, aż sos będzie lśniący. Ostudź; stygnąc, jeszcze zgęstnieje."]},
+  {"timer": null,
+   "en": ["Mix the batter", "Chop the remaining 10 g of coriander and add it to the onions with the red chilli, cumin, turmeric, ajwain and gram flour. Add 50 ml of iced water a little at a time and mix by hand, stopping as soon as the onions are coated in a thick, sticky batter."],
+   "pl": ["Połącz cebulę z mąką", "Posiekaj pozostałe 10 g kolendry i dodaj do cebuli razem z czerwoną papryczką, kuminem, kurkumą, ajwanem i mąką z ciecierzycy. Dolewaj po trochu 50 ml lodowatej wody i mieszaj ręką. Przestań dolewać, gdy cebulę oblepi gęste, klejące ciasto."]},
+  {"timer": null,
+   "en": ["Heat the oil", "Pour the oil into a wide, heavy pot; it should be at least 2 cm deep and come no more than halfway up. Heat to 170°C. A drop of batter should rise at once and sizzle steadily without browning straight away."],
+   "pl": ["Rozgrzej olej", "Wlej olej do szerokiego garnka z grubym dnem: warstwa powinna mieć co najmniej 2 cm i sięgać najwyżej do połowy garnka. Rozgrzej do 170°C. Kropla ciasta ma od razu wypłynąć i równo skwierczeć, ale nie ciemnieć natychmiast."]},
+  {"timer": 5,
+   "en": ["Fry the bhajis", "Drop heaped tablespoons of the mixture into the oil, 4–5 at a time, and leave them ragged. Fry for 4–5 minutes, turning once, until deep golden, with no raw batter left in the middle. Drain on a rack or kitchen paper and repeat with the rest."],
+   "pl": ["Usmaż bhaji", "Kładź na olej czubate łyżki masy, po 4–5 sztuk naraz. Nie wygładzaj ich, postrzępione brzegi będą najbardziej chrupiące. Smaż 4–5 minut, raz obracając, aż będą mocno złote, a w środku nie zostanie surowe ciasto. Odsącz na kratce lub papierowym ręczniku i usmaż resztę."]},
+  {"timer": null,
+   "en": ["Serve", "Pile the hot bhajis onto a plate and serve straight away with the mint chutney and tamarind sauce in small bowls."],
+   "pl": ["Podaj", "Ułóż gorące bhaji na talerzu i od razu podawaj z chutneyem miętowym i sosem z tamaryndowca w miseczkach."]}
+ ]
+}

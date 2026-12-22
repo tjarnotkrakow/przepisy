@@ -1,0 +1,68 @@
+{
+ "slug": "som-tam",
+ "category": "Starter",
+ "country": "Thailand",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 0, "rest": 0},
+ "serves": 4,
+ "kcal_est": 200,
+ "en": {
+  "title": "Som Tam",
+  "subtitle": "Pounded green papaya salad with peanuts, dried shrimp, lime and chilli",
+  "cuisine": "Thai",
+  "tags": ["salad", "spicy", "no-cook", "street food"],
+  "intro": "The papaya in this salad is unripe: green, crisp and almost without flavour of its own, which is why it takes the dressing so well. Lime, fish sauce, palm sugar and chilli are pounded together in a mortar and the vegetables are lightly bruised in the same bowl. This is the version with peanuts and dried shrimp, known as som tam Thai.",
+  "chef_tip": "No green papaya? Use 300 g of kohlrabi and 100 g of carrot cut into thin matchsticks. They have a similar crunch, and Thais abroad often make the salad this way.",
+  "make_ahead": "Shred the papaya a few hours ahead and keep it in the fridge in cold water; dry it well before use. Dress the salad just before eating, as it goes watery within half an hour.",
+  "pairing": "Cold lager or iced tea, with sticky rice on the side.",
+  "inspired_by": "Street stalls in Thailand"
+ },
+ "pl": {
+  "title": "Som tam",
+  "subtitle": "Tajska sałatka z zielonej papai z orzeszkami, suszonymi krewetkami, limonką i chili",
+  "cuisine": "tajska",
+  "tags": ["sałatka", "ostre", "bez gotowania", "street food"],
+  "intro": "Papaja jest tu niedojrzała: zielona, chrupiąca i prawie bez smaku, dlatego tak dobrze chłonie sos. Limonkę, sos rybny, cukier palmowy i chili uciera się w moździerzu, a potem w tym samym naczyniu lekko tłucze się warzywa. To wersja z orzeszkami i suszonymi krewetkami, czyli som tam Thai.",
+  "chef_tip": "Nie masz zielonej papai? Weź 300 g kalarepy i 100 g marchewki, pokrojonych w cienkie słupki. Chrupią podobnie i Tajowie mieszkający za granicą często robią som tam właśnie z nich.",
+  "make_ahead": "Papaję możesz zetrzeć kilka godzin wcześniej i trzymać w lodówce w zimnej wodzie, a przed użyciem dobrze ją osusz. Sos dodaj tuż przed jedzeniem, bo po pół godzinie sałatka robi się wodnista.",
+  "pairing": "Zimne jasne piwo albo mrożona herbata, a obok ryż kleisty.",
+  "inspired_by": "uliczne stragany w Tajlandii"
+ },
+ "ingredients": [
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [400, "g", "green papaya", "peeled and deseeded weight", "zielona papaja", "waga po obraniu i usunięciu pestek"],
+   [20, "g", "dried shrimp", "", "suszone krewetki", ""],
+   [4, "", "long beans", "cut into 3 cm lengths, or 60 g blanched green beans", "strąki fasolki chińskiej długiej", "pokrojone na kawałki po 3 cm, albo 60 g obgotowanej fasolki szparagowej"],
+   [8, "", "cherry tomatoes", "halved", "pomidorków koktajlowych", "przekrojonych na pół"],
+   [60, "g", "roasted unsalted peanuts", "", "prażone orzeszki ziemne niesolone", ""]
+  ]},
+  {"en": "For the dressing", "pl": "Sos", "items": [
+   [3, "", "bird's eye chillies", "or fewer, to taste", "papryczki chili bird's eye", "albo mniej, do smaku"],
+   [3, "", "garlic cloves", "peeled", "ząbki czosnku", "obrane"],
+   [2, "tbsp", "palm sugar", "finely chopped", "cukier palmowy", "drobno posiekany"],
+   [3, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [3, "", "limes", "juice only, about 60 ml", "limonki", "sam sok, około 60 ml"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Soak the shrimp", "Cover the dried shrimp with warm water and leave for 10 minutes, then drain. If you are using ordinary green beans, blanch them for 4 minutes and cool them in cold water; only long beans can be used raw here."],
+   "pl": ["Namocz krewetki", "Zalej suszone krewetki ciepłą wodą, odstaw na 10 minut i odcedź. Jeśli używasz zwykłej fasolki szparagowej, gotuj ją 4 minuty i przelej zimną wodą. Na surowo dodaje się tu tylko długą fasolkę chińską."]},
+  {"timer": null,
+   "en": ["Shred the papaya", "Cut the papaya into long, thin matchsticks with a julienne peeler, a mandoline or the coarse side of a grater. If it feels wet, pat it dry."],
+   "pl": ["Zetrzyj papaję", "Potnij papaję na długie, cienkie słupki obieraczką do julienne albo na szatkownicy. Możesz też zetrzeć ją na tarce o grubych oczkach. Jeśli jest mokra, osusz ją ręcznikiem papierowym."]},
+  {"timer": null,
+   "en": ["Pound the chilli and garlic", "Crush the chillies and garlic in a large mortar, leaving visible pieces. Add the palm sugar and pound until it melts into the garlic, then add the shrimp and half of the peanuts and give them a few light blows."],
+   "pl": ["Utłucz chili z czosnkiem", "W dużym moździerzu zgnieć chili z czosnkiem, ale nie na gładko, kawałki mają być widoczne. Dodaj cukier palmowy i ucieraj, aż połączy się z czosnkiem. Wrzuć krewetki i połowę orzeszków, a potem kilka razy lekko uderz tłuczkiem."]},
+  {"timer": null,
+   "en": ["Mix the dressing", "Pour in the fish sauce and lime juice and stir until the sugar has dissolved. The dressing should be sour, salty, sweet and very hot, stronger than you think it needs to be, as the papaya will dilute it."],
+   "pl": ["Wymieszaj sos", "Wlej sos rybny i sok z limonki, mieszaj, aż cukier się rozpuści. Sos ma być kwaśny, słony, słodki i bardzo ostry. Powinien smakować aż za mocno, bo papaja go rozcieńczy."]},
+  {"timer": null,
+   "en": ["Bruise the vegetables", "Add the beans and tomatoes and press them with the pestle until they crack and give up a little juice. Add the papaya and pound lightly while turning the salad over with a spoon. If the mortar is small, do this in a big bowl with the end of a rolling pin."],
+   "pl": ["Potłucz lekko warzywa", "Dodaj fasolkę i pomidorki i przyciśnij je tłuczkiem, żeby popękały i puściły trochę soku. Dorzuć papaję i lekko uderzaj tłuczkiem, drugą ręką przewracając sałatkę łyżką. Jeśli moździerz jest mały, zrób to w dużej misce końcem wałka."]},
+  {"timer": null,
+   "en": ["Taste and serve", "Taste and add more lime, fish sauce or sugar if needed. Pile the salad onto a plate with all its juices, scatter with the remaining peanuts and serve straight away."],
+   "pl": ["Spróbuj i podaj", "Spróbuj i w razie potrzeby dodaj soku z limonki, sosu rybnego albo cukru. Przełóż sałatkę na talerz razem z sosem, posyp resztą orzeszków i od razu podaj."]}
+ ]
+}

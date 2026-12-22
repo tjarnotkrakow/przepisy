@@ -1,0 +1,72 @@
+{
+ "slug": "makhlouta",
+ "category": "Soup",
+ "country": "Lebanon",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 125, "rest": 720},
+ "serves": 6,
+ "kcal_est": 440,
+ "en": {
+  "title": "Makhlouta",
+  "subtitle": "Thick mountain soup of chickpeas, beans, lentils, bulgur and browned onions",
+  "cuisine": "Lebanese",
+  "tags": ["chowder", "vegan", "budget", "winter"],
+  "intro": "Makhlouta means \"mixed\", and the pot takes whatever pulses and grains are left in the cupboard. In the Lebanese mountains, where winters are long and snowy, it is a full meal. The flavour comes from two things: cumin and a large amount of onion, fried in olive oil until properly brown.",
+  "chef_tip": "Do not hurry the onions. Pale ones give a sweet, flat soup; dark brown ones give it colour and a meaty taste without any meat. Stop just before they blacken.",
+  "make_ahead": "It keeps for 4 days in the fridge and 3 months in the freezer. The grains go on drinking, so add water and a little salt when you reheat it.",
+  "pairing": "Olives, pickled turnips, raw spring onions and warm flatbread.",
+  "inspired_by": "winter cooking in the Lebanese mountains"
+ },
+ "pl": {
+  "title": "Makhlouta",
+  "subtitle": "Gęsta zupa z libańskich gór: ciecierzyca, fasola, soczewica, bulgur i zrumieniona cebula",
+  "cuisine": "libańska",
+  "tags": ["gęsta zupa", "wegańskie", "tanie", "zima"],
+  "intro": "Po arabsku makhlouta to „mieszana”, bo do garnka trafiają wszystkie strączki i kasze, jakie zostały w spiżarni. W libańskich górach zimą leży śnieg i taka zupa wystarcza za cały obiad. O smaku decydują kumin i cebula: dużo cebuli, usmażonej na oliwie na ciemny brąz.",
+  "chef_tip": "Z cebulą się nie spiesz. Po bladej zupa będzie słodkawa i mdła, a po ciemnobrązowej nabierze koloru i smaku prawie jak na mięsie. Zdejmij ją z ognia, zanim zacznie czernieć.",
+  "make_ahead": "W lodówce postoi 4 dni, w zamrażarce 3 miesiące. Bulgur i ryż dalej piją wodę, więc przy odgrzewaniu trzeba jej dolać i trochę dosolić.",
+  "pairing": "Oliwki, marynowana rzepa, dymka i ciepły płaski chlebek.",
+  "inspired_by": "zimowa kuchnia libańskich gór"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [120, "g", "dried chickpeas", "", "sucha ciecierzyca", ""],
+   [120, "g", "dried white beans", "", "biała fasola sucha", ""],
+   [2500, "ml", "water", "plus more for soaking", "woda", "i dodatkowo do namaczania"],
+   [150, "g", "brown lentils", "", "brązowa soczewica", ""],
+   [50, "g", "short-grain rice", "", "ryż krótkoziarnisty", ""],
+   [60, "g", "coarse bulgur", "", "bulgur gruby", ""],
+   [2, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [2.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the onions", "pl": "Cebula", "items": [
+   [4, "", "onions", "about 500 g in total, finely chopped", "cebule", "razem ok. 500 g, drobno posiekane"],
+   [80, "ml", "olive oil", "", "oliwa z oliwek", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "", "lemon", "cut into 6 wedges", "cytryna", "pokrojona na 6 cząstek"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the chickpeas and beans", "Put the chickpeas and white beans in a bowl, cover with three times as much cold water and leave overnight, about 12 hours. The lentils go in dry later."],
+   "pl": ["Namocz ciecierzycę i fasolę", "Wsyp ciecierzycę i fasolę do miski, zalej trzykrotną ilością zimnej wody i zostaw na noc, na około 12 godzin. Soczewicy moczyć nie trzeba."]},
+  {"timer": 75,
+   "en": ["Cook them until tender", "Drain and rinse, then put them in a large pot with the 2500 ml water. Bring to the boil, boil hard for 10 minutes and skim. Cover and simmer over low heat for 65 minutes, until a chickpea squashes easily between two fingers."],
+   "pl": ["Ugotuj je do miękkości", "Odcedź, opłucz i przełóż do dużego garnka z 2500 ml wody. Zagotuj, trzymaj 10 minut na dużym ogniu i zbierz pianę. Potem przykryj i gotuj na małym ogniu 65 minut, aż ciecierzyca da się łatwo rozgnieść w palcach."]},
+  {"timer": 30,
+   "en": ["Brown the onions", "Meanwhile, heat the olive oil in a wide pan and fry the onions over medium heat for 25–30 minutes. Stir more and more often towards the end, until they are an even dark brown. Set aside a third for the top."],
+   "pl": ["Zrumień cebulę", "Tymczasem rozgrzej oliwę na szerokiej patelni i smaż cebulę na średnim ogniu 25–30 minut. Pod koniec mieszaj coraz częściej, aż będzie równomiernie ciemnobrązowa. Jedną trzecią odłóż na wierzch."]},
+  {"timer": 20,
+   "en": ["Add the lentils", "Stir the lentils and the larger part of the onions, with their oil, into the pot. Simmer for 20 minutes, until the lentils are almost soft."],
+   "pl": ["Dodaj soczewicę", "Do garnka wsyp soczewicę i dodaj większą część cebuli razem z oliwą. Gotuj na małym ogniu 20 minut, aż soczewica będzie prawie miękka."]},
+  {"timer": 25,
+   "en": ["Add the grains", "Add the rice, bulgur, cumin, salt and pepper. Simmer for 20–25 minutes, stirring along the bottom, because the soup thickens fast now and likes to stick. Pour in a little hot water if it stops moving when you stir."],
+   "pl": ["Dodaj ryż i bulgur", "Wsyp ryż, bulgur, kumin, sól i pieprz. Gotuj 20–25 minut, mieszając po samym dnie, bo zupa teraz szybko gęstnieje i lubi przywierać. Jeśli zrobi się z niej papka, dolej trochę gorącej wody."]},
+  {"timer": 5,
+   "en": ["Rest and serve", "Turn off the heat and leave for 5 minutes. Taste for salt, ladle into 6 bowls and top with the reserved onions. Serve with the lemon wedges."],
+   "pl": ["Odstaw i podaj", "Wyłącz ogień i odczekaj 5 minut. Sprawdź, czy zupa jest dość słona, rozlej do 6 misek i na wierzch połóż odłożoną cebulę. Podaj z cząstkami cytryny."]}
+ ]
+}

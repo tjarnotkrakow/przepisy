@@ -1,0 +1,74 @@
+{
+ "slug": "lahpet-thoke",
+ "category": "Starter",
+ "country": "Myanmar",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 30, "rest": 480},
+ "serves": 4,
+ "kcal_est": 380,
+ "en": {
+  "title": "Lahpet Thoke",
+  "subtitle": "Fermented tea leaf salad with cabbage, tomatoes, crisp peas, peanuts and fried garlic",
+  "cuisine": "Burmese",
+  "tags": ["salad", "fermented", "vegan", "sharing"],
+  "intro": "Few places in the world eat their tea as well as drink it. In Myanmar fermented leaves, soft, sour and a little bitter, are offered to guests in the middle of the table, surrounded by small heaps of nuts, seeds and fried garlic. Everything is tossed together with cabbage, tomatoes and lime. It keeps students awake before exams, so think twice before serving it late in the evening.",
+  "chef_tip": "Ready-made lahpet is sold online and in some Asian shops, often already mixed with garlic and chilli. For a stand-in, brew 25 g of large-leaf green tea twice, squeeze the leaves, chop them and leave overnight in the fridge with 1 tablespoon of lime juice, a little salt and oil.",
+  "make_ahead": "The fried peas, peanuts, sesame and garlic stay crisp for a week in separate jars. Cut the vegetables a few hours ahead, but toss the salad only at the table.",
+  "pairing": "Plain hot green tea, unsweetened.",
+  "inspired_by": "the lahpet trays of Burmese family homes"
+ },
+ "pl": {
+  "title": "Lahpet thoke",
+  "subtitle": "Sałatka z kiszonych liści herbaty z kapustą, pomidorami, orzeszkami i chrupiącym grochem",
+  "cuisine": "birmańska",
+  "tags": ["sałatka", "z kiszonką", "wegańskie", "do dzielenia się"],
+  "intro": "Birmańczycy herbatę nie tylko piją, ale i jedzą. Kiszone liście, miękkie, kwaśne i lekko gorzkie, stawia się przed gośćmi na środku stołu, a dookoła układa kupki orzeszków, sezamu, grochu i smażonego czosnku. Potem wszystko miesza się z kapustą, pomidorami i limonką. Studenci jedzą tę sałatkę przed egzaminami, żeby nie zasnąć, więc późnym wieczorem lepiej uważać.",
+  "chef_tip": "Gotowy lahpet kupisz przez internet i w niektórych sklepach azjatyckich, często już z czosnkiem i chili. Awaryjnie zaparz dwa razy 25 g liściastej zielonej herbaty, liście odciśnij i posiekaj. Wymieszaj je z 1 łyżką soku z limonki, odrobiną soli i oleju i zostaw na noc w lodówce.",
+  "make_ahead": "Groch, czosnek, orzeszki i sezam przesyp do osobnych słoików, będą chrupać jeszcze przez tydzień. Warzywa pokrój kilka godzin wcześniej, ale sałatkę mieszaj dopiero przy stole.",
+  "pairing": "Zwykła gorąca zielona herbata, bez cukru.",
+  "inspired_by": "tace z lahpetem w birmańskich domach"
+ },
+ "ingredients": [
+  {"en": "Crisp toppings", "pl": "Chrupiące dodatki", "items": [
+   [80, "g", "yellow split peas", "", "żółty groch łuskany", ""],
+   [null, "", "water", "for soaking", "woda", "do namoczenia"],
+   [250, "ml", "groundnut oil", "for frying; 3 tbsp of it for the dressing", "olej arachidowy", "do smażenia, z tego 3 łyżki do sosu"],
+   [8, "", "garlic cloves", "thinly sliced", "ząbków czosnku", "w cienkich plasterkach"],
+   [60, "g", "peanuts", "", "orzeszki ziemne niesolone", ""],
+   [2, "tbsp", "sesame seeds", "", "sezam", ""]
+  ]},
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [120, "g", "pickled tea leaves (lahpet)", "ready to eat, chopped", "kiszone liście herbaty (lahpet)", "gotowe do jedzenia, posiekane"],
+   [250, "g", "white cabbage", "very finely shredded", "biała kapusta", "bardzo cienko poszatkowana"],
+   [250, "g", "tomatoes", "firm, cut into thin wedges", "pomidory", "jędrne, w cienkich cząstkach"],
+   [2, "", "green chillies", "about 10 g each, thinly sliced", "zielone papryczki chili", "po ok. 10 g, w cienkich plasterkach"],
+   [2, "", "limes", "1 juiced, 1 cut into wedges", "limonki", "z 1 wyciśnięty sok, 1 w cząstkach"],
+   [1, "tbsp", "light soy sauce", "in place of the usual fish sauce and dried shrimp", "jasny sos sojowy", "zamiast tradycyjnego sosu rybnego i suszonych krewetek"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 480,
+   "en": ["Soak the peas", "Cover the split peas with cold water and leave overnight, about 8 hours. Drain, spread on a towel and pat very dry: wet peas make the hot oil boil over."],
+   "pl": ["Namocz groch", "Zalej groch zimną wodą i zostaw na noc, na około 8 godzin. Odcedź, rozłóż na ściereczce i bardzo dokładnie osusz, bo od mokrego gorący olej wykipi."]},
+  {"timer": 5,
+   "en": ["Fry the garlic", "Put the garlic and the groundnut oil in a small deep pan and warm slowly over medium-low heat for about 5 minutes, until the slices are pale gold. Lift them out with a slotted spoon and drain on paper; they crisp up as they cool."],
+   "pl": ["Usmaż czosnek", "Włóż czosnek do małego głębokiego rondla, zalej olejem arachidowym i powoli podgrzewaj na umiarkowanym ogniu około 5 minut, aż plasterki będą jasnozłote. Wyjmij je łyżką cedzakową i odsącz na papierze. Schrupieją, gdy ostygną."]},
+  {"timer": null,
+   "en": ["Fry the peas", "Heat the same oil to 170°C. Fry the peas in two batches for 4–6 minutes each, until they stop bubbling, float and are crunchy right through. Taste one before you take them out. Drain on paper and sprinkle with half the salt. Save 3 tablespoons of the oil."],
+   "pl": ["Usmaż groch", "Rozgrzej ten sam olej do 170°C. Smaż groch w dwóch partiach po 4–6 minut, aż olej przestanie się wokół niego pienić, a ziarna wypłyną i będą całkiem chrupiące. Zanim go wyjmiesz, spróbuj jednego ziarna. Odsącz na papierze i posyp połową soli. Zachowaj 3 łyżki oleju."]},
+  {"timer": 8,
+   "en": ["Toast the peanuts and sesame", "Toast the peanuts in a dry pan over medium heat for 6–8 minutes, until brown in spots, and tip them out. Give the sesame seeds 1–2 minutes in the same pan, until golden. Let everything cool completely."],
+   "pl": ["Upraż orzeszki i sezam", "Orzeszki praż na suchej patelni na średnim ogniu 6–8 minut, aż miejscami zbrązowieją, i przesyp je do miski. Na tę samą patelnię wsyp sezam i praż 1–2 minuty, aż się zezłoci. Wszystko całkiem ostudź."]},
+  {"timer": null,
+   "en": ["Dress the tea leaves", "Taste the lahpet. If it is very sour or salty, rinse it and squeeze it dry. Mix it with the 3 tablespoons of garlicky oil, the soy sauce, half the lime juice and the rest of the salt, until the leaves are glossy."],
+   "pl": ["Dopraw liście herbaty", "Spróbuj lahpetu. Jeśli jest bardzo kwaśny albo słony, opłucz go i odciśnij. Wymieszaj liście z 3 łyżkami oleju po smażeniu czosnku, sosem sojowym, połową soku z limonki i resztą soli, aż będą błyszczeć."]},
+  {"timer": null,
+   "en": ["Arrange the platter", "Heap the tea leaves in the middle of a large platter. Set the cabbage, tomatoes, fried peas, peanuts, sesame, garlic and chillies around them in separate piles, and put the lime wedges at the edge."],
+   "pl": ["Ułóż półmisek", "Na środku dużego półmiska połóż liście herbaty. Dookoła ułóż osobne kupki kapusty, pomidorów, smażonego grochu, orzeszków, sezamu, czosnku i chili, a na brzegu cząstki limonki."]},
+  {"timer": null,
+   "en": ["Toss at the table", "Show the platter to everyone, then pour over the remaining lime juice and mix it all thoroughly with two spoons. Eat within 10 minutes, while the peas and peanuts still crunch."],
+   "pl": ["Wymieszaj przy stole", "Najpierw pokaż półmisek gościom, potem polej resztą soku z limonki i dokładnie wymieszaj wszystko dwiema łyżkami. Zjedz w ciągu 10 minut, póki groch i orzeszki chrupią."]}
+ ]
+}

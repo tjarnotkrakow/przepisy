@@ -1,0 +1,68 @@
+{
+ "slug": "welsh-rarebit",
+ "category": "Starter",
+ "country": "United Kingdom",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 15, "rest": 0},
+ "serves": 4,
+ "kcal_est": 420,
+ "en": {
+  "title": "Welsh Rarebit",
+  "subtitle": "Toast under a thick sauce of mature Cheddar, ale and mustard, browned under the grill",
+  "cuisine": "British",
+  "tags": ["cheese", "quick", "comfort food", "oven"],
+  "intro": "This is cheese on toast taken seriously: instead of slices of cheese, the bread gets a thick sauce of mature Cheddar, ale and hot mustard, then goes under the grill until it blisters. It used to be called Welsh rabbit, although no rabbit was ever involved. Good for a late supper, or cut into fingers with drinks.",
+  "chef_tip": "Buy a block of mature Cheddar and grate it yourself. Bagged grated cheese is dusted with starch and melts into a grainy sauce. The sauce should be thick enough to stay on the bread.",
+  "make_ahead": "The sauce keeps in the fridge for 3 days and sets firm, so you can simply spread it cold on the toast and grill it.",
+  "pairing": "The same ale that went into the sauce, or a dry cider.",
+  "inspired_by": "British pub food"
+ },
+ "pl": {
+  "title": "Welsh rarebit",
+  "subtitle": "Grzanki z gęstym sosem z cheddara, piwa i musztardy, zapieczone pod grillem",
+  "cuisine": "brytyjska",
+  "tags": ["ser", "szybkie", "comfort food", "z piekarnika"],
+  "intro": "Grzanka z serem, tylko porządniejsza: zamiast plasterka na chleb trafia gęsty sos z dojrzałego cheddara, piwa i ostrej musztardy, a potem całość idzie pod grill, aż wierzch się przyrumieni. Dawniej nazywano to danie „Welsh rabbit”, czyli walijskim królikiem, choć królika nigdy w nim nie było. Pasuje na późną kolację, a pokrojona w paski także do piwa.",
+  "chef_tip": "Kup dojrzały cheddar w kawałku i zetrzyj go w domu. Ser tarty z torebki jest obsypany skrobią i sos wychodzi z niego grudkowaty. Gotowy sos ma być tak gęsty, żeby nie spływał z chleba.",
+  "make_ahead": "Sos wytrzyma w lodówce 3 dni. Na zimno tężeje, więc możesz go po prostu rozsmarować na grzankach i zapiec.",
+  "pairing": "To samo piwo, które trafiło do sosu, albo wytrawny cydr.",
+  "inspired_by": "brytyjska kuchnia pubowa"
+ },
+ "ingredients": [
+  {"en": "For the cheese sauce", "pl": "Sos serowy", "items": [
+   [25, "g", "unsalted butter", "", "masło", ""],
+   [25, "g", "plain flour", "", "mąka pszenna", ""],
+   [75, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [75, "ml", "bitter ale", "or another not too bitter amber or dark beer", "piwo ale", "bursztynowe lub ciemne, niezbyt gorzkie"],
+   [200, "g", "mature cheddar", "coarsely grated", "dojrzały cheddar", "grubo starty"],
+   [1, "tsp", "mustard powder", "or 2 tsp of hot mustard", "gorczyca mielona", "albo 2 łyżeczki ostrej musztardy"],
+   [1, "tsp", "Worcestershire sauce", "vegetarian, without anchovies", "sos Worcestershire", "wegetariański, bez anchois"],
+   [1, "pinch", "cayenne pepper", "", "pieprz cayenne", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "For the toast", "pl": "Grzanki", "items": [
+   [240, "g", "white bread", "4 thick slices from a crusty loaf", "chleb pszenny", "4 grube kromki z chrupiącą skórką"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 4,
+   "en": ["Toast the bread", "Heat the oven grill to its highest setting. Lay the bread on a baking tray and toast it for 1–2 minutes on each side, until golden."],
+   "pl": ["Opiecz chleb", "Rozgrzej grill w piekarniku na najwyższą moc. Kromki ułóż na blasze i opiekaj 1–2 minuty z każdej strony, aż się zezłocą."]},
+  {"timer": 2,
+   "en": ["Make the roux", "Melt the butter in a small saucepan over medium-low heat. Stir in the flour and cook for 2 minutes, stirring, without letting it brown."],
+   "pl": ["Zrób zasmażkę", "W małym rondlu rozpuść masło na niedużym ogniu. Wsyp mąkę i smaż 2 minuty, cały czas mieszając. Nie powinna się zrumienić."]},
+  {"timer": 3,
+   "en": ["Add the milk and ale", "Whisk in the milk, then the ale, a little at a time, until smooth. Cook for 2–3 minutes, stirring, until the sauce is very thick."],
+   "pl": ["Wlej mleko i piwo", "Wlewaj po trochu mleko, a potem piwo, mieszając trzepaczką na gładko. Gotuj 2–3 minuty, cały czas mieszając, aż sos będzie bardzo gęsty."]},
+  {"timer": null,
+   "en": ["Melt in the cheese", "Take the pan off the heat and stir in the Cheddar in three batches, letting each one melt before adding the next. Add the mustard powder, Worcestershire sauce and cayenne. Taste, and add salt only if the cheese has not brought enough."],
+   "pl": ["Rozpuść ser", "Zdejmij rondel z ognia i dodawaj cheddar w trzech partiach. Kolejną wsypuj dopiero wtedy, gdy poprzednia się rozpuści. Dodaj gorczycę, sos Worcestershire i cayenne. Spróbuj i dosól tylko wtedy, gdy ser jest mało słony."]},
+  {"timer": null,
+   "en": ["Top the toast", "Spread the sauce thickly over the toast, right up to the crusts, so that the edges do not burn under the grill."],
+   "pl": ["Rozsmaruj sos", "Grubo posmaruj grzanki sosem aż po same brzegi, żeby skórka nie przypaliła się pod grillem."]},
+  {"timer": 4,
+   "en": ["Grill until blistered", "Slide the tray back under the grill for 3–4 minutes, until the top bubbles and is flecked with dark brown. Do not walk away, because it burns quickly. Serve at once."],
+   "pl": ["Zapiecz pod grillem", "Wsuń blachę z powrotem pod grill na 3–4 minuty, aż sos zacznie bulgotać i pojawią się na nim ciemnobrązowe plamki. Nie odchodź od piekarnika, bo grzanki szybko się przypalają. Podawaj od razu."]}
+ ]
+}

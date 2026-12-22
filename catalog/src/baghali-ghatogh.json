@@ -1,0 +1,72 @@
+{
+ "slug": "baghali-ghatogh",
+ "category": "Main",
+ "country": "Iran",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 40, "rest": 0},
+ "serves": 4,
+ "kcal_est": 620,
+ "en": {
+  "title": "Baghali Ghatogh",
+  "subtitle": "Broad beans stewed with dill and garlic, eggs set on top, steamed rice",
+  "cuisine": "Persian",
+  "tags": ["beans", "eggs", "weeknight", "spring"],
+  "intro": "In Gilan, on the rainy Caspian side of Iran, lunch is often rice with something green. Here it is beans stewed in butter with turmeric, a great deal of garlic and more dill than seems reasonable. The eggs are cracked in at the end, and a soft yolk makes the sauce.",
+  "chef_tip": "Gilan has its own mottled bean, pacha baghala, which is not sold in Poland. Young broad beans are the usual stand-in, frozen ones included. Out of season use cooked butter beans and skip the peeling.",
+  "make_ahead": "The bean stew keeps for 2 days in the fridge without the eggs. Reheat it with a splash of water and add the eggs then.",
+  "pairing": "Pickled garlic and olives, which are always on the table in Gilan, and black tea.",
+  "inspired_by": "everyday lunches in Rasht"
+ },
+ "pl": {
+  "title": "Baghali Ghatogh",
+  "subtitle": "Bób duszony z koperkiem i czosnkiem, z jajkami ściętymi na wierzchu i ryżem",
+  "cuisine": "perska",
+  "tags": ["strączki", "jajka", "na co dzień", "wiosna"],
+  "intro": "Bób z koperkiem znamy dobrze, ale w Gilanie, na deszczowym północnym krańcu Iranu, robi się z niego cały obiad. Dusi się go w maśle z kurkumą, czosnkiem i taką ilością koperku, że aż trudno uwierzyć. Pod koniec wbija się jajka. Żółtka mają zostać płynne, bo wymieszane z ryżem zastępują sos.",
+  "chef_tip": "W Gilanie używa się miejscowej nakrapianej fasoli pacha baghala, której w Polsce nie ma. Najlepiej zastąpi ją młody bób, także mrożony. Poza sezonem weź ugotowanego Pięknego Jasia, wtedy odpada też obieranie.",
+  "make_ahead": "Bób bez jajek postoi w lodówce 2 dni. Podgrzej go z odrobiną wody i dopiero wtedy wbij jajka.",
+  "pairing": "Marynowany czosnek i oliwki, których w Gilanie nie może zabraknąć na stole, oraz czarna herbata.",
+  "inspired_by": "codzienne obiady w Raszcie"
+ },
+ "ingredients": [
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [300, "g", "basmati rice", "", "ryż basmati", ""],
+   [600, "ml", "water", "plus more for rinsing", "woda", "i dodatkowo do płukania"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [20, "g", "unsalted butter", "", "masło", ""]
+  ]},
+  {"en": "For the beans", "pl": "Bób", "items": [
+   [700, "g", "fresh broad beans", "shelled weight, or frozen", "świeży bób", "waga bez strąków, może być mrożony"],
+   [null, "", "boiling water", "for scalding", "wrzątek", "do sparzenia"],
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [6, "", "garlic cloves", "finely chopped", "ząbków czosnku", "drobno posiekanych"],
+   [1, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [100, "g", "fresh dill", "thick stalks removed, finely chopped", "koperek", "bez grubych łodyg, drobno posiekany"],
+   [300, "ml", "water", "", "woda", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [4, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 35,
+   "en": ["Start the rice", "Rinse the rice until the water is clear. Put it in a pot with the 600 ml water, 1 teaspoon of salt and the 20 g butter and cook uncovered over medium heat for 10 minutes, until the water has sunk below the surface. Wrap the lid in a tea towel, cover and steam over very low heat for 25 minutes."],
+   "pl": ["Nastaw ryż", "Płucz ryż, aż woda będzie czysta. Wsyp go do garnka, wlej 600 ml wody, dodaj 1 łyżeczkę soli i 20 g masła. Gotuj bez przykrycia na średnim ogniu 10 minut, aż woda zniknie z powierzchni. Przykryj pokrywką owiniętą w ściereczkę i trzymaj na najmniejszym ogniu 25 minut."]},
+  {"timer": 2,
+   "en": ["Peel the beans", "Cover the broad beans with boiling water, leave for 2 minutes, drain and cool under the tap. Nick each skin with a nail and squeeze out the green bean. It takes a while, but the skins would make the stew tough."],
+   "pl": ["Obierz bób", "Zalej bób wrzątkiem, po 2 minutach odcedź i ostudź pod kranem. Natnij każdą łupinę paznokciem i wyciśnij zielone ziarno. Trochę to trwa, ale w łupinach bób byłby twardy."]},
+  {"timer": 3,
+   "en": ["Fry the garlic", "Melt the 50 g butter in a wide pan with a lid. Fry the garlic over low heat for 2–3 minutes, until soft and fragrant but still pale, then stir in the turmeric."],
+   "pl": ["Podsmaż czosnek", "Na szerokiej, głębokiej patelni z pokrywką stop 50 g masła. Smaż czosnek na małym ogniu 2–3 minuty, aż zmięknie i zacznie pachnieć. Ma zostać jasny. Wsyp kurkumę i wymieszaj."]},
+  {"timer": 20,
+   "en": ["Stew the beans", "Add the beans and dill and stir for 2 minutes, until the dill wilts. Pour in the 300 ml water, add 1 teaspoon of salt and the pepper, cover and simmer over low heat for 15–20 minutes. The beans should be tender and some of them falling apart, in a small amount of thick sauce."],
+   "pl": ["Uduś bób", "Dodaj bób i koperek i mieszaj 2 minuty, aż koperek zwiędnie. Wlej 300 ml wody, dosyp 1 łyżeczkę soli i pieprz, przykryj i duś na małym ogniu 15–20 minut. Bób ma być miękki, część ziaren może się rozpaść, a na patelni powinno zostać trochę gęstego sosu."]},
+  {"timer": 5,
+   "en": ["Add the eggs", "Make 4 hollows in the beans and crack an egg into each. Cover and cook over low heat for 4–5 minutes, until the whites are set and the yolks still soft. In many homes the whites are stirred gently into the beans; that is fine too."],
+   "pl": ["Wbij jajka", "Zrób w bobie 4 wgłębienia i do każdego wbij jajko. Przykryj i trzymaj na małym ogniu 4–5 minut, aż białka się zetną, a żółtka będą jeszcze miękkie. W wielu domach białko delikatnie miesza się z bobem i tak też jest dobrze."]},
+  {"timer": null,
+   "en": ["Serve with the rice", "Fluff the rice with a fork and divide it between 4 plates. Spoon the beans and one egg over each portion and eat at once, breaking the yolk into the rice."],
+   "pl": ["Podaj z ryżem", "Spulchnij ryż widelcem i rozłóż na 4 talerze. Na każdą porcję nałóż bób i jedno jajko. Jedz od razu, a żółtko rozetrzyj z ryżem."]}
+ ]
+}

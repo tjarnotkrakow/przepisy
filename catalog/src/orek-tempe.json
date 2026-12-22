@@ -1,0 +1,75 @@
+{
+ "slug": "orek-tempe",
+ "category": "Main",
+ "country": "Indonesia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 25, "rest": 0},
+ "serves": 4,
+ "kcal_est": 560,
+ "en": {
+  "title": "Orek Tempe",
+  "subtitle": "Fried tempeh and green beans in a sticky glaze of kecap manis, tamarind and chilli",
+  "cuisine": "Indonesian",
+  "tags": ["vegan", "weeknight", "spicy", "rice"],
+  "intro": "Look into the glass cabinet of any warteg, the cheap Javanese canteen, and there will be a dish of orek tempe between the greens and the fried eggs. Tempeh is cut into thin strips, fried until brown and turned in a dark sauce that tastes sweet first, then sour, then hot. A few spoonfuls are enough to season a whole plate of rice.",
+  "chef_tip": "Cut the tempeh no thicker than 5 mm, so that it fries through and has plenty of surface for the glaze. No galangal at the shop? Use half the amount of fresh ginger.",
+  "make_ahead": "It keeps for 4 days in the fridge and tastes just as good at room temperature, which makes it handy for lunchboxes. Add the beans fresh if you want them crisp.",
+  "pairing": "Iced tea with lime, and a plain cucumber salad on the side.",
+  "inspired_by": "the warteg canteens of Java"
+ },
+ "pl": {
+  "title": "Orek tempe",
+  "subtitle": "Smażony tempeh z fasolką szparagową w lepkim sosie z kecap manis, tamaryndowca i chili",
+  "cuisine": "indonezyjska",
+  "tags": ["wegańskie", "na co dzień", "ostre", "ryż"],
+  "intro": "W jawajskich wartegach, czyli tanich jadłodajniach, za szybą zawsze stoi półmisek orek tempe, zwykle gdzieś między zieleniną a sadzonymi jajkami. Cienkie paski tempehu smaży się na brązowo i miesza z ciemnym sosem, który jest najpierw słodki, potem kwaśny, a na końcu ostry. Smak jest tak mocny, że kilka łyżek wystarcza na cały talerz ryżu.",
+  "chef_tip": "Tempeh pokrój w paski nie grubsze niż 5 mm, wtedy dobrze się wysmaży i zbierze dużo sosu. Galangal kupisz w sklepach azjatyckich, także mrożony, a gdy go nie ma, weź o połowę mniej świeżego imbiru.",
+  "make_ahead": "W lodówce wytrzyma 4 dni. Na zimno też jest dobry, więc nadaje się do pudełka, tylko fasolkę lepiej wtedy dorzucić świeżo usmażoną.",
+  "pairing": "Mrożona herbata, a obok plasterki ogórka skropione limonką.",
+  "inspired_by": "jawajskie jadłodajnie warteg"
+ },
+ "ingredients": [
+  {"en": "For the stir-fry", "pl": "Tempeh i warzywa", "items": [
+   [400, "g", "tempeh", "in strips 4 cm long and 5 mm thick", "tempeh", "w paskach długości 4 cm i grubości 5 mm"],
+   [200, "ml", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"],
+   [200, "g", "green beans", "thinly sliced on the diagonal", "fasolka szparagowa", "pokrojona ukośnie w cienkie kawałki"],
+   [5, "", "shallots", "about 20 g each, thinly sliced", "szalotek", "po ok. 20 g, w cienkich plasterkach"],
+   [4, "", "garlic cloves", "thinly sliced", "ząbki czosnku", "w cienkich plasterkach"],
+   [2, "", "red chillies", "sliced on the diagonal", "czerwone papryczki chili", "pokrojone ukośnie"],
+   [2, "", "bird's eye chillies", "sliced, optional", "papryczki chili bird's eye", "pokrojone, opcjonalnie"],
+   [20, "g", "galangal", "in thick slices, bruised", "galangal", "w grubych plastrach, rozgnieciony"],
+   [2, "", "bay leaves", "Indonesian salam leaves if you have them", "liście laurowe", "albo indonezyjskie liście salam"]
+  ]},
+  {"en": "For the glaze", "pl": "Sos", "items": [
+   [4, "tbsp", "kecap manis", "", "kecap manis", ""],
+   [30, "g", "palm sugar", "chopped", "cukier palmowy", "posiekany"],
+   [2, "tsp", "tamarind paste", "", "pasta z tamaryndowca", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [100, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [600, "g", "cooked rice", "hot, from about 240 g raw jasmine rice", "ugotowany ryż", "gorący, z ok. 240 g suchego ryżu jaśminowego"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Fry the tempeh", "Heat the oil in a wok to 170°C; a strip of tempeh should sizzle at once. Fry the tempeh in 2 batches, 4–5 minutes each, turning, until evenly brown and firm at the edges. Drain on kitchen paper."],
+   "pl": ["Usmaż tempeh", "Rozgrzej olej w woku do 170°C – wrzucony pasek tempehu powinien od razu zaskwierczeć. Smaż w 2 partiach, po 4–5 minut, obracając, aż paski równo zbrązowieją i stwardnieją na brzegach. Odsącz na papierze."]},
+  {"timer": null,
+   "en": ["Mix the glaze", "While the tempeh fries, stir together the kecap manis, palm sugar, tamarind paste, salt and water. The sugar does not have to dissolve completely; the heat of the wok will take care of that."],
+   "pl": ["Wymieszaj sos", "Kiedy tempeh się smaży, połącz kecap manis, cukier palmowy, pastę z tamaryndowca, sól i wodę. Cukier nie musi się całkiem rozpuścić, dokończy to gorący wok."]},
+  {"timer": 4,
+   "en": ["Fry the aromatics", "Pour off the oil, leaving about 2 tablespoons in the wok. Fry the shallots, garlic, both kinds of chilli, galangal and bay leaves over medium heat for 3–4 minutes, until the shallots are soft and golden and the galangal smells strong."],
+   "pl": ["Podsmaż szalotkę z przyprawami", "Odlej olej, zostawiając w woku około 2 łyżek. Na średnim ogniu smaż szalotkę, czosnek, oba rodzaje chili, galangal i liście laurowe przez 3–4 minuty. Szalotka ma zmięknąć i się zezłocić, a galangal mocno zapachnieć."]},
+  {"timer": 3,
+   "en": ["Add the beans", "Turn up the heat, add the green beans and stir-fry for 3 minutes. They should turn bright green and keep some bite, because they will go on cooking in the glaze."],
+   "pl": ["Dorzuć fasolkę", "Zwiększ ogień, wsyp fasolkę i smaż 3 minuty, cały czas mieszając. Ma zrobić się jaskrawozielona, ale jeszcze twardawa, bo dojdzie w sosie."]},
+  {"timer": 5,
+   "en": ["Reduce the glaze", "Pour in the glaze and let it bubble for 2–3 minutes, until syrupy. Add the tempeh and toss for another 2 minutes, until almost no liquid is left and every strip is dark and shiny. Taste: it may need a little more salt or tamarind."],
+   "pl": ["Odparuj sos", "Wlej sos i gotuj 2–3 minuty, aż zgęstnieje jak syrop. Wrzuć tempeh i mieszaj jeszcze 2 minuty, aż płyn prawie zniknie, a paski będą ciemne i błyszczące. Spróbuj, czy nie brakuje soli albo tamaryndowca."]},
+  {"timer": null,
+   "en": ["Serve with rice", "Take out the galangal and bay leaves. Serve the tempeh warm or at room temperature with the hot rice, about 150 g per person."],
+   "pl": ["Podaj z ryżem", "Wyjmij galangal i liście laurowe. Podaj tempeh ciepły albo w temperaturze pokojowej, z gorącym ryżem – około 150 g na osobę."]}
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "slug": "iskender-kebab",
+ "category": "Main",
+ "country": "Turkey",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 40, "cook": 30, "rest": 180},
+ "serves": 4,
+ "kcal_est": 920,
+ "en": {
+  "title": "İskender Kebab",
+  "subtitle": "Thin slices of lamb on pide with tomato sauce, yoghurt and browned butter",
+  "cuisine": "Turkish",
+  "tags": ["lamb", "sauce", "for guests"],
+  "intro": "This is the kebab from Bursa that is eaten with a knife and fork: bread at the bottom, thin slices of meat on top, tomato sauce, a big spoonful of yoghurt and hot butter poured over at the table. In a restaurant the lamb is carved from a vertical spit. At home, half-frozen meat sliced as thinly as possible and seared in a very hot pan comes close.",
+  "chef_tip": "Lamb shoulder, which is fattier and cheaper than leg, also works well. If lamb is hard to get, use beef sirloin or ribeye; in Turkey the spit is often made of both meats.",
+  "make_ahead": "Marinate the lamb and make the tomato sauce a day ahead. Sear the meat and brown the butter just before serving.",
+  "pairing": "Ayran or dark grape juice, in place of şıra, the lightly fermented grape juice served in Bursa.",
+  "inspired_by": "Kebab restaurants of Bursa"
+ },
+ "pl": {
+  "title": "İskender kebab",
+  "subtitle": "Cienkie plastry jagnięciny na chlebie pide, z sosem pomidorowym, jogurtem i gorącym masłem",
+  "cuisine": "turecka",
+  "tags": ["jagnięcina", "z sosem", "dla gości"],
+  "intro": "Ten kebab z Bursy je się nożem i widelcem. Na spodzie leży chleb, na nim cienkie plastry mięsa, sos pomidorowy i duża łyżka jogurtu, a na koniec przy stole całość polewa się gorącym masłem. W restauracji mięso ścina się z pionowego rożna. W domu podobny efekt daje na wpół zmrożona jagnięcina, pokrojona jak najcieniej i szybko obsmażona na mocno rozgrzanej patelni.",
+  "chef_tip": "Dobra będzie też łopatka jagnięca, tłustsza i tańsza od udźca. Jeśli trudno o jagnięcinę, weź rostbef albo antrykot wołowy. W Turcji na rożen często trafiają oba rodzaje mięsa.",
+  "make_ahead": "Mięso zamarynuj, a sos pomidorowy ugotuj dzień wcześniej. Jagnięcinę obsmaż i masło zrumień dopiero przed podaniem.",
+  "pairing": "Ajran albo sok z ciemnych winogron, zamiast şıry, czyli lekko sfermentowanego soku z winogron, który pije się do tego w Bursie.",
+  "inspired_by": "restauracje z kebabem w Bursie"
+ },
+ "ingredients": [
+  {"en": "For the lamb", "pl": "Jagnięcina", "items": [
+   [600, "g", "lamb leg", "boneless, trimmed", "udziec jagnięcy", "bez kości i błon"],
+   [1, "", "onion", "grated, juice only", "cebula", "starta, sam sok"],
+   [3, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [0.5, "tsp", "ground black pepper", "", "czarny pieprz mielony", ""],
+   [1, "tsp", "fine sea salt", "plus a little for the sauce and yoghurt", "drobna sól morska", "i trochę do sosu i jogurtu"]
+  ]},
+  {"en": "For the sauce and butter", "pl": "Sos i masło", "items": [
+   [80, "g", "unsalted butter", "", "masło", ""],
+   [2, "", "ripe tomatoes", "peeled and finely diced", "pomidory", "dojrzałe, obrane, drobno pokrojone"],
+   [200, "g", "passata", "", "passata pomidorowa", ""],
+   [1, "tbsp", "tomato paste", "", "koncentrat pomidorowy", ""],
+   [1, "pinch", "sugar", "", "cukier", ""]
+  ]},
+  {"en": "To assemble", "pl": "Do złożenia", "items": [
+   [400, "g", "full-fat yoghurt", "thick, at room temperature", "jogurt naturalny", "pełnotłusty, gęsty, w temperaturze pokojowej"],
+   [1, "", "garlic clove", "finely grated", "ząbek czosnku", "drobno starty"],
+   [4, "", "pide breads", "or thick flatbreads, about 100 g each", "chlebki pide", "albo inne grube placki, po około 100 g"],
+   [null, "", "sumac", "to serve", "sumak", "do posypania"],
+   [null, "", "fresh parsley", "chopped, to serve", "natka pietruszki", "posiekana, do posypania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Freeze and slice the lamb", "Wrap the lamb tightly and put it in the freezer for about 1 hour, until firm but not frozen through. With a very sharp knife, cut it across the grain into slices 2 mm thick."],
+   "pl": ["Podmroź i pokrój mięso", "Zawiń ciasno jagnięcinę i włóż do zamrażarki na około 1 godzinę, żeby stwardniała, ale nie zamarzła na kość. Bardzo ostrym nożem pokrój ją w poprzek włókien na plastry grubości 2 mm."]},
+  {"timer": 120,
+   "en": ["Marinate", "Mix the onion juice with the olive oil, cumin, paprika, pepper and salt. Turn the lamb in the marinade until every slice is coated, cover and chill for 2 hours or overnight."],
+   "pl": ["Zamarynuj", "Wymieszaj sok z cebuli z oliwą, kuminem, papryką, pieprzem i solą. Obtocz dokładnie wszystkie plastry w marynacie, przykryj i wstaw do lodówki na 2 godziny albo na całą noc."]},
+  {"timer": 10,
+   "en": ["Make the tomato sauce", "Melt 20 g of the butter in a small pan. Add the tomatoes, passata, tomato paste and sugar and simmer over low heat for 10 minutes, until thick. Season with salt and keep warm."],
+   "pl": ["Ugotuj sos pomidorowy", "Rozpuść w rondelku 20 g masła. Dodaj pomidory, passatę, koncentrat i cukier, gotuj na małym ogniu 10 minut, aż sos zgęstnieje. Dopraw solą i trzymaj w cieple."]},
+  {"timer": null,
+   "en": ["Prepare the yoghurt and bread", "Mix the yoghurt with the garlic and a pinch of salt. Warm the pide in a dry pan for about 1 minute on each side, cut it into 3 cm squares and spread them over four heated plates. Spoon a little of the tomato sauce over the bread."],
+   "pl": ["Przygotuj jogurt i chleb", "Wymieszaj jogurt z czosnkiem i szczyptą soli. Podgrzej pide na suchej patelni, po około 1 minucie z każdej strony, pokrój w kwadraty o boku 3 cm i rozłóż na czterech podgrzanych talerzach. Polej chleb odrobiną sosu pomidorowego."]},
+  {"timer": null,
+   "en": ["Sear the lamb", "Heat a heavy frying pan until very hot. Sear the lamb in 3–4 batches, spread out in a single layer, for 2–3 minutes per batch, until browned at the edges. If the pan is crowded, the meat will stew in its own juice."],
+   "pl": ["Obsmaż jagnięcinę", "Mocno rozgrzej ciężką patelnię. Smaż mięso w 3–4 partiach, rozłożone w jednej warstwie, każdą 2–3 minuty, aż przyrumieni się na brzegach. Na przepełnionej patelni jagnięcina puści sok i zacznie się dusić."]},
+  {"timer": null,
+   "en": ["Assemble", "Lay the lamb and its juices over the bread, spoon on the rest of the tomato sauce and put the yoghurt at the side. Heat the remaining 60 g of butter until it foams and smells nutty, and pour it sizzling over the meat. Sprinkle with sumac and parsley and serve at once."],
+   "pl": ["Złóż danie", "Ułóż mięso na chlebie razem z sokiem, który puściło, polej resztą sosu pomidorowego, a z boku połóż jogurt. Pozostałe 60 g masła podgrzej, aż się spieni i zapachnie orzechami, i skwierczącym polej jagnięcinę. Posyp sumakiem i natką, od razu podaj."]}
+ ]
+}

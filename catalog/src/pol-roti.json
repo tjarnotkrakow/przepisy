@@ -1,0 +1,72 @@
+{
+ "slug": "pol-roti",
+ "category": "Starter",
+ "country": "Sri Lanka",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 25, "rest": 20},
+ "serves": 4,
+ "kcal_est": 470,
+ "en": {
+  "title": "Pol Roti with Coconut Sambol",
+  "subtitle": "Thick coconut flatbreads from the griddle with a hot red coconut and lime relish",
+  "cuisine": "Sri Lankan",
+  "tags": ["flatbread", "coconut", "vegan", "breakfast"],
+  "intro": "No yeast, no rolling pin, and breakfast is on the table in a little over an hour. Coconut (pol in Sinhala) turns up twice: kneaded into the dough, and pounded raw with chilli and lime in the sambol. The breads are short and slightly chewy, with scorched spots from the dry pan.",
+  "chef_tip": "Frozen grated coconut from an Asian shop is almost as good as fresh. If you only have desiccated, use half the weight and soak it for 15 minutes in the same weight of warm water.",
+  "make_ahead": "Shape the dough up to a day ahead and keep it wrapped in the fridge. The sambol is best on the day it is made, because raw coconut sours quickly.",
+  "pairing": "Strong Ceylon tea with milk and sugar.",
+  "inspired_by": "Sri Lankan home breakfasts"
+ },
+ "pl": {
+  "title": "Pol roti z sambolem kokosowym",
+  "subtitle": "Grube placki z kokosem z suchej patelni i czerwona, ostra pasta z kokosa i limonki",
+  "cuisine": "lankijska",
+  "tags": ["placki", "kokos", "wegańskie", "na śniadanie"],
+  "intro": "Obejdzie się bez drożdży i bez wałka, a śniadanie stoi na stole po niewiele ponad godzinie. Kokos, po syngalesku „pol”, trafia tu i do ciasta, i do sambolu, w którym uciera się go na surowo z chili i limonką. Placki są zwarte, trochę kruche i mają przypalone plamki od suchej patelni.",
+  "chef_tip": "Mrożony tarty kokos ze sklepu azjatyckiego jest prawie tak dobry jak świeży. Jeśli masz tylko wiórki, odważ ich połowę i namocz przez 15 minut w takiej samej ilości ciepłej wody.",
+  "make_ahead": "Uformowane kulki ciasta mogą poczekać w lodówce do następnego dnia, szczelnie zawinięte. Sambol zjedz tego samego dnia, bo surowy kokos szybko kwaśnieje.",
+  "pairing": "Mocna herbata cejlońska z mlekiem i cukrem.",
+  "inspired_by": "lankijskie śniadania domowe"
+ },
+ "ingredients": [
+  {"en": "For the roti", "pl": "Placki", "items": [
+   [250, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "plus trochę do podsypywania"],
+   [100, "g", "fresh grated coconut", "or frozen, thawed", "świeży tarty kokos", "albo mrożony, rozmrożony"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "", "red onion", "small, about 60 g, finely chopped", "czerwona cebula", "mała, ok. 60 g, drobno posiekana"],
+   [2, "", "green chillies", "finely chopped", "zielone papryczki chili", "drobno posiekane"],
+   [8, "", "curry leaves", "finely shredded", "liści curry", "drobno pokrojonych"],
+   [120, "ml", "water", "", "woda", ""],
+   [1, "tbsp", "coconut oil", "", "olej kokosowy", ""]
+  ]},
+  {"en": "For the coconut sambol", "pl": "Sambol kokosowy", "items": [
+   [5, "", "dried red chillies", "", "suszonych czerwonych papryczek chili", ""],
+   [0.5, "tsp", "coarse sea salt", "", "gruba sól morska", ""],
+   [2, "", "shallots", "about 50 g in total, sliced", "szalotki", "łącznie ok. 50 g, w plasterkach"],
+   [1, "tsp", "sweet paprika", "for colour", "papryka słodka mielona", "dla koloru"],
+   [120, "g", "fresh grated coconut", "or frozen, thawed", "świeży tarty kokos", "albo mrożony, rozmrożony"],
+   [2, "tbsp", "lime juice", "", "sok z limonki", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Make the dough", "Rub the flour, 100 g of coconut, fine salt and coconut oil together with your fingers. Mix in the red onion, green chillies and curry leaves. Pour in the water a little at a time and bring together into a soft dough that no longer sticks to your hands. Do not knead for long. Cover and rest for 20 minutes."],
+   "pl": ["Zagnieć ciasto", "Rozetrzyj w palcach mąkę ze 100 g kokosa, drobną solą i olejem kokosowym. Dodaj czerwoną cebulę, zielone chili i liście curry. Wlewaj wodę po trochu i zagnieć miękkie ciasto, które nie klei się do rąk. Nie wyrabiaj go długo. Przykryj i odstaw na 20 minut."]},
+  {"timer": null,
+   "en": ["Pound the chilli paste", "Break up the dried chillies and pound them in a mortar with the coarse salt to rough flakes. Add the shallots and paprika and pound to a wet red paste. A small food processor works too, used in short bursts."],
+   "pl": ["Utrzyj pastę z chili", "Suszone papryczki połam i utłucz w moździerzu z grubą solą na grube płatki. Dodaj szalotki i paprykę i ucieraj, aż powstanie mokra, czerwona pasta. Możesz też użyć małego malaksera, włączając go na krótko."]},
+  {"timer": null,
+   "en": ["Finish the sambol", "Add the 120 g of coconut a handful at a time, pounding and turning until every shred is orange-red. Work in the lime juice with your fingers and taste. It should be salty, sour and hot, moist but not wet."],
+   "pl": ["Dokończ sambol", "Dokładaj garściami 120 g kokosa, ucierając i mieszając, aż cały zrobi się pomarańczowoczerwony. Wgnieć palcami sok z limonki i spróbuj. Ma być słono, kwaśno i ostro, a sambol powinien być wilgotny, ale nie mokry."]},
+  {"timer": null,
+   "en": ["Shape the breads", "Divide the dough into 8 balls of about 70 g. On a floured board or a piece of baking paper, pat each one out with your fingertips into a round 11–12 cm across and about 5 mm thick. Rough edges are fine."],
+   "pl": ["Uformuj placki", "Podziel ciasto na 8 kulek, po około 70 g. Na oprószonym mąką blacie albo papierze do pieczenia rozklep każdą palcami na krążek o średnicy 11–12 cm i grubości około 5 mm. Brzegi mogą być nierówne."]},
+  {"timer": 6,
+   "en": ["Cook in a dry pan", "Heat a cast-iron pan over a medium heat without any fat. Cook 2–3 breads at a time for about 3 minutes on each side, until they have dark brown spots and sound hollow when tapped. If they colour sooner, lower the heat, or the middle will stay raw."],
+   "pl": ["Usmaż na suchej patelni", "Rozgrzej żeliwną patelnię na średnim ogniu, bez tłuszczu. Smaż po 2–3 placki, około 3 minut z każdej strony, aż będą miały ciemne plamki i zaczną głucho brzmieć przy stukaniu. Jeśli rumienią się szybciej, zmniejsz ogień, bo zostaną surowe w środku."]},
+  {"timer": null,
+   "en": ["Serve hot", "Keep the finished breads in a cloth, so that they stay soft while you cook the rest. Serve 2 per person with a generous spoonful of sambol, tearing the bread and pinching up the coconut with it."],
+   "pl": ["Podaj na gorąco", "Usmażone placki zawijaj w ściereczkę, żeby nie wyschły, zanim zrobisz resztę. Podawaj po 2 na osobę, z solidną łyżką sambolu. Placek rwie się w rękach i nabiera nim kokos."]}
+ ]
+}

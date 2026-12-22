@@ -1,0 +1,79 @@
+{
+ "slug": "kremowka",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 60, "rest": 270},
+ "serves": 10,
+ "kcal_est": 460,
+ "en": {
+  "title": "Kremówka",
+  "subtitle": "Two sheets of puff pastry with a thick layer of vanilla custard",
+  "cuisine": "Polish",
+  "tags": ["pastry", "custard", "for guests"],
+  "intro": "In Kraków it is kremówka, in Warsaw napoleonka, and the argument over the name will never end. John Paul II remembered the ones he ate as a boy in Wadowice. This version uses a quick puff pastry made by hand and a real custard with egg yolks and butter, set firmly enough to be cut into neat slices.",
+  "chef_tip": "Cut the top sheet of pastry into 10 pieces before you lay it on the custard. Then you only need to slide the knife between them and the filling will not squeeze out. If you are short of time, use 2 sheets of ready-made all-butter puff pastry.",
+  "make_ahead": "The pastry sheets can be baked a day ahead and kept in a dry place. Once filled, kremówka is best on the same day; by the next day the bottom goes soft.",
+  "pairing": "Black coffee, or tea with lemon.",
+  "inspired_by": "Cake shops of Kraków and Wadowice"
+ },
+ "pl": {
+  "title": "Kremówka",
+  "subtitle": "Dwa płaty ciasta francuskiego i gruba warstwa kremu waniliowego",
+  "cuisine": "polska",
+  "tags": ["wypieki", "krem", "dla gości"],
+  "intro": "W Krakowie kremówka, w Warszawie napoleonka i pewnie nigdy się w tej sprawie nie dogadamy. Tę z Wadowic wspominał po latach Jan Paweł II. Nasza ma szybkie, domowe ciasto francuskie i prawdziwy krem na żółtkach i maśle, na tyle zwarty, że da się go równo pokroić.",
+  "chef_tip": "Górny płat pokrój na 10 kawałków, zanim położysz go na kremie. Potem wystarczy wsunąć nóż między kawałki i krem nie wypłynie bokami. Gdy brakuje czasu, weź 2 rolki gotowego ciasta francuskiego na maśle.",
+  "make_ahead": "Płaty możesz upiec dzień wcześniej i trzymać w suchym miejscu. Przełożona kremówka jest najlepsza tego samego dnia, bo do jutra spód zmięknie.",
+  "pairing": "Czarna kawa albo herbata z cytryną.",
+  "inspired_by": "cukiernie Krakowa i Wadowic"
+ },
+ "ingredients": [
+  {"en": "For the puff pastry", "pl": "Ciasto francuskie", "items": [
+   [250, "g", "plain flour", "plus extra for dusting", "mąka pszenna", "i trochę do podsypania"],
+   [200, "g", "unsalted butter", "cold, in 2 cm cubes", "masło", "zimne, w kostce 2 cm"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [110, "ml", "cold water", "", "zimna woda", ""]
+  ]},
+  {"en": "For the custard", "pl": "Krem", "items": [
+   [750, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [1, "", "vanilla pod", "split, seeds scraped out", "laska wanilii", "rozcięta, z wyskrobanymi ziarenkami"],
+   [5, "", "egg yolks", "", "żółtek", ""],
+   [130, "g", "caster sugar", "", "drobny cukier do wypieków", ""],
+   [45, "g", "plain flour", "", "mąka pszenna", ""],
+   [45, "g", "cornflour", "", "skrobia kukurydziana", ""],
+   [80, "g", "butter", "soft", "masło", "miękkie"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To finish", "pl": "Do posypania", "items": [
+   [30, "g", "icing sugar", "", "cukier puder", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the dough", "Mix the flour and salt in a bowl. Toss in the cold butter and flatten each cube between your fingers, but do not rub it in. Pour in the cold water and bring together quickly into a rough dough with pieces of butter showing. Wrap in cling film and chill for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "W misce wymieszaj mąkę z solą. Wrzuć zimne masło i każdą kostkę spłaszcz w palcach, ale nie wcieraj jej w mąkę. Wlej zimną wodę i szybko zbierz wszystko w niedbałą kulę. Kawałki masła mają być widoczne. Zawiń w folię i wstaw do lodówki na 30 minut."]},
+  {"timer": 60,
+   "en": ["Fold the dough", "On a floured surface, roll the dough into a rectangle about 20 × 40 cm. Fold in thirds like a letter, turn by 90 degrees, roll out and fold again. Chill for 30 minutes, then repeat both folds. Chill for another 30 minutes."],
+   "pl": ["Złóż ciasto", "Na blacie podsypanym mąką rozwałkuj ciasto na prostokąt około 20 × 40 cm. Złóż na trzy jak list, obróć o 90 stopni, rozwałkuj i złóż jeszcze raz. Schłodź przez 30 minut i powtórz oba składania. Znów wstaw do lodówki na 30 minut."]},
+  {"timer": null,
+   "en": ["Bake the pastry sheets", "Heat the oven to 190°C fan. Halve the dough and roll each half to 22 × 32 cm, about 3 mm thick. Lay on baking paper and prick all over with a fork. Bake one at a time: 12 minutes under a second sheet of paper and a baking tray, then 8–10 minutes uncovered, until evenly brown. Cool and trim to 20 × 30 cm."],
+   "pl": ["Upiecz płaty", "Rozgrzej piekarnik do 190°C z termoobiegiem. Podziel ciasto na pół i każdą część rozwałkuj na 22 × 32 cm, na grubość około 3 mm. Połóż na papierze do pieczenia i gęsto nakłuj widelcem. Piecz po jednym płacie: 12 minut pod papierem i drugą blachą, potem 8–10 minut bez przykrycia, aż równo się zarumieni. Ostudź i przytnij do 20 × 30 cm."]},
+  {"timer": 20,
+   "en": ["Infuse the milk", "Heat 600 ml of the milk with the vanilla pod and seeds until it steams. Take off the heat, cover and leave for 20 minutes, then remove the pod."],
+   "pl": ["Zaparz wanilię", "Podgrzej 600 ml mleka z laską i ziarenkami wanilii, aż zacznie parować. Zdejmij z ognia, przykryj i zostaw na 20 minut, potem wyjmij laskę."]},
+  {"timer": 3,
+   "en": ["Cook the custard", "Whisk the yolks, sugar, flour, cornflour and salt with the remaining 150 ml cold milk until smooth. Bring the vanilla milk to the boil and pour half of it into the yolks, whisking. Return everything to the pan and cook over a medium heat, whisking hard, until very thick. Let it bubble for 2–3 minutes so that it does not taste of flour."],
+   "pl": ["Ugotuj krem", "Żółtka, cukier, mąkę, skrobię i sól wymieszaj trzepaczką z pozostałymi 150 ml zimnego mleka na gładko. Zagotuj mleko z wanilią i połowę wlej do żółtek, cały czas mieszając. Przelej wszystko do garnka i podgrzewaj na średnim ogniu, energicznie mieszając, aż krem mocno zgęstnieje. Gotuj jeszcze 2–3 minuty, żeby nie smakował mąką."]},
+  {"timer": 15,
+   "en": ["Beat in the butter", "Take the custard off the heat and leave for 15 minutes, whisking now and then so that no skin forms. Beat in the soft butter a spoonful at a time, until smooth and glossy."],
+   "pl": ["Dodaj masło", "Zdejmij krem z ognia i studź 15 minut. Co jakiś czas przemieszaj, żeby nie zrobił się kożuch. Dodawaj po łyżce miękkiego masła i ucieraj, aż krem będzie gładki i lśniący."]},
+  {"timer": 180,
+   "en": ["Assemble and chill", "Line a 20 × 30 cm tin with baking paper and put in the first pastry sheet. Spread over the warm custard and level it. Cut the second sheet into 10 rectangles, 6 × 10 cm each, and lay them side by side on top. Chill for at least 3 hours."],
+   "pl": ["Przełóż kremem", "Formę 20 × 30 cm wyłóż papierem do pieczenia i włóż do niej pierwszy płat. Rozsmaruj na nim równo ciepły krem. Drugi płat pokrój na 10 prostokątów, każdy 6 × 10 cm, i ułóż je obok siebie na wierzchu. Wstaw do lodówki na co najmniej 3 godziny."]},
+  {"timer": null,
+   "en": ["Cut and serve", "Lift the cake out of the tin by the paper. Cut between the pieces of pastry with a long sharp knife, wiping it after each cut. Dust thickly with icing sugar just before serving."],
+   "pl": ["Pokrój i podaj", "Wyjmij ciasto z formy razem z papierem. Długim, ostrym nożem krój między kawałkami ciasta i po każdym cięciu wycieraj ostrze. Tuż przed podaniem grubo posyp cukrem pudrem."]}
+ ]
+}

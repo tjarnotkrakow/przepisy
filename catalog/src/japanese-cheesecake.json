@@ -1,0 +1,74 @@
+{
+ "slug": "japanese-cheesecake",
+ "category": "Dessert",
+ "country": "Japan",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 35, "cook": 70, "rest": 210},
+ "serves": 8,
+ "kcal_est": 310,
+ "en": {
+  "title": "Japanese Cotton Cheesecake",
+  "subtitle": "Light soufflé cheesecake baked in a water bath",
+  "cuisine": "Japanese",
+  "tags": ["cake", "cheese", "oven", "for guests"],
+  "intro": "This is a cheesecake crossed with a sponge: whisked egg whites make it so light that it wobbles when you move the plate. It is less sweet than most cheesecakes, with a fine, moist crumb. The recipe is not difficult, but the oven must be gentle and the cake must cool slowly.",
+  "chef_tip": "Use a full-fat cream cheese such as Philadelphia, not curd cheese, which would make the crumb grainy. If you only have a springform tin, wrap the outside in two layers of strong foil so that no water gets in.",
+  "make_ahead": "The cheesecake keeps for 3 days in the fridge, well covered. Take it out 20 minutes before serving; it is softer when it is not ice-cold.",
+  "pairing": "Sencha or a matcha latte, and strawberries or raspberries on the side.",
+  "inspired_by": "Japanese cake shops"
+ },
+ "pl": {
+  "title": "Sernik japoński",
+  "subtitle": "Bardzo lekki, puszysty sernik na ubitych białkach, pieczony w kąpieli wodnej",
+  "cuisine": "japońska",
+  "tags": ["ciasto", "ser", "z piekarnika", "dla gości"],
+  "intro": "To coś pomiędzy sernikiem a biszkoptem. Dzięki ubitym białkom jest tak lekki, że drży przy każdym ruchu talerza. Jest też mniej słodki niż większość serników, delikatny i wilgotny w środku. Przepis nie jest trudny, ale piekarnik nie może być za gorący, a ciasto musi powoli wystygnąć.",
+  "chef_tip": "Weź tłusty serek śmietankowy typu Philadelphia, a nie twaróg, bo z twarogiem masa nie będzie tak gładka. Jeśli masz tylko tortownicę, owiń ją z zewnątrz dwiema warstwami mocnej folii aluminiowej, żeby do środka nie dostała się woda.",
+  "make_ahead": "Sernik wytrzyma 3 dni w lodówce, szczelnie przykryty. Wyjmij go 20 minut przed podaniem, bo lekko ogrzany jest bardziej miękki.",
+  "pairing": "Zielona herbata sencha albo matcha latte, a do tego truskawki lub maliny.",
+  "inspired_by": "japońskie cukiernie"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Masa serowa", "items": [
+   [250, "g", "cream cheese", "full fat", "serek śmietankowy", "tłusty, typu Philadelphia"],
+   [100, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [50, "g", "unsalted butter", "cubed", "masło", "pokrojone w kostkę"],
+   [6, "", "egg yolks", "", "żółtek", ""],
+   [60, "g", "plain flour", "", "mąka pszenna", ""],
+   [20, "g", "cornflour", "", "skrobia kukurydziana", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""]
+  ]},
+  {"en": "For the meringue", "pl": "Piana", "items": [
+   [6, "", "egg whites", "at room temperature", "białek", "w temperaturze pokojowej"],
+   [1, "tsp", "lemon juice", "", "sok z cytryny", ""],
+   [120, "g", "caster sugar", "", "cukier drobny do wypieków", ""]
+  ]},
+  {"en": "For the water bath", "pl": "Kąpiel wodna", "items": [
+   [null, "", "water", "hot", "woda", "gorąca"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the tin and oven", "Heat the oven to 140°C fan. Line the base and sides of a round cake tin, 20 cm across and at least 8 cm deep, with baking paper that stands about 3 cm above the rim. The tin must have a solid base. Have a larger roasting tin ready and put the kettle on."],
+   "pl": ["Przygotuj formę i piekarnik", "Nagrzej piekarnik do 140°C z termoobiegiem. Okrągłą formę o średnicy 20 cm i wysokości co najmniej 8 cm, z niewyjmowanym dnem, wyłóż papierem do pieczenia, tak żeby wystawał około 3 cm ponad brzeg. Przygotuj większą blachę i zagotuj wodę."]},
+  {"timer": null,
+   "en": ["Make the cheese mixture", "Warm the cream cheese, milk and butter in a saucepan over low heat, whisking until smooth; do not let it boil. Take off the heat and cool for 5 minutes. Whisk in the egg yolks one at a time, then the vanilla. Sift in the flour and cornflour and whisk just until there are no lumps."],
+   "pl": ["Zrób masę serową", "Podgrzewaj serek, mleko i masło w rondlu na małym ogniu, mieszając trzepaczką, aż masa będzie gładka. Nie gotuj jej. Zdejmij z ognia i studź 5 minut. Wmieszaj po jednym żółtka, potem wanilię. Przesiej do masy mąkę i skrobię i mieszaj tylko do zniknięcia grudek."]},
+  {"timer": null,
+   "en": ["Whisk the egg whites", "In a clean, dry bowl whisk the egg whites with the lemon juice until foamy. Add the sugar in three additions and carry on at medium speed until the whites are glossy and form soft peaks that bend over at the tip. Do not whisk them until stiff, or the cheesecake will crack."],
+   "pl": ["Ubij białka", "W czystej, suchej misce ubijaj białka z sokiem z cytryny, aż się spienią. Dodaj cukier w trzech porcjach i ubijaj dalej na średnich obrotach, aż piana będzie lśniąca, a jej czubek na trzepaczce zacznie się zaginać. Nie ubijaj jej na sztywno, bo sernik popęka."]},
+  {"timer": null,
+   "en": ["Fold together", "Fold a third of the whites into the cheese mixture with a spatula to loosen it. Add the rest in two batches, folding gently from the bottom up, until you can no longer see any white streaks. The batter should be light but still pourable."],
+   "pl": ["Połącz masy", "Jedną trzecią piany wmieszaj szpatułką do masy serowej, żeby ją rozluźnić. Resztę dodaj w dwóch porcjach i mieszaj delikatnie, od dna do góry, aż znikną białe smugi. Masa ma być lekka, ale nadal lejąca."]},
+  {"timer": 70,
+   "en": ["Bake in a water bath", "Pour the batter into the lined tin and tap it once or twice on the worktop. Stand it in the roasting tin and pour in hot water to a depth of about 3 cm. Bake for 70 minutes without opening the door for the first 45 minutes. It is done when the top is golden and a skewer comes out clean."],
+   "pl": ["Upiecz w kąpieli wodnej", "Przelej masę do formy i raz czy dwa stuknij nią o blat. Wstaw formę do większej blachy i wlej do niej gorącą wodę na wysokość około 3 cm. Piecz 70 minut, przez pierwsze 45 minut nie otwierając piekarnika. Sernik jest gotowy, gdy wierzch się zezłoci, a wbity patyczek będzie suchy."]},
+  {"timer": 30,
+   "en": ["Cool slowly", "Turn off the oven, prop the door open slightly with a wooden spoon and leave the cheesecake inside for 30 minutes. It will sink a little, which is normal; sudden cold would make it collapse."],
+   "pl": ["Studź powoli", "Wyłącz piekarnik, uchyl drzwiczki, blokując je drewnianą łyżką, i zostaw sernik w środku na 30 minut. Trochę opadnie i to normalne, ale gdyby wystygł zbyt szybko, mógłby się zapaść."]},
+  {"timer": 120,
+   "en": ["Chill and serve", "Take the tin out of the water, lift the cheesecake out by the paper and let it cool on a wire rack for about 1 hour. Chill for at least 2 hours. Cut with a long knife dipped in hot water and wiped dry before every slice."],
+   "pl": ["Schłodź i podaj", "Wyjmij formę z wody, sernik wyciągnij za papier i zostaw na kratce na około 1 godzinę, aż wystygnie. Potem wstaw go do lodówki na co najmniej 2 godziny. Krój długim nożem, przed każdym cięciem zanurzonym w gorącej wodzie i wytartym."]}
+ ]
+}

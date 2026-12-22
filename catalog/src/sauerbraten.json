@@ -1,0 +1,92 @@
+{
+ "slug": "sauerbraten",
+ "category": "Main",
+ "country": "Germany",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 210, "rest": 3000},
+ "serves": 6,
+ "kcal_est": 700,
+ "en": {
+  "title": "Sauerbraten",
+  "subtitle": "Vinegar-marinated pot roast in gingerbread gravy, with braised red cabbage",
+  "cuisine": "German",
+  "tags": ["beef", "slow-cooked", "sweet and sour", "winter"],
+  "intro": "Germany's great Sunday roast starts days before anyone sits down: a joint of beef lies in spiced red wine vinegar until it turns tender and gently sour. In the Rhineland the gravy is thickened with crumbled gingerbread and sweetened with raisins, and that sweet-sour, clove-scented sauce is the whole point. Potatoes or dumplings are there to soak it up.",
+  "chef_tip": "Taste the gravy before it goes on the table: it should be clearly sweet and sour at the same time. Adjust with a spoonful of redcurrant jelly or a few drops of vinegar until neither side wins.",
+  "make_ahead": "Sauerbraten is even better the next day: keep the sliced meat in its gravy in the fridge for up to 2 days and reheat gently. The red cabbage keeps for 3 days.",
+  "pairing": "A ripe German Spätburgunder (Pinot Noir) or a malty dark lager.",
+  "inspired_by": "Rhineland Sunday cooking"
+ },
+ "pl": {
+  "title": "Sauerbraten",
+  "subtitle": "Wołowina marynowana w occie, w sosie piernikowym z rodzynkami, z duszoną czerwoną kapustą",
+  "cuisine": "niemiecka",
+  "tags": ["wołowina", "długo gotowane", "słodko-kwaśne", "zima"],
+  "intro": "Do tej pieczeni trzeba się zabrać dwa dni wcześniej: tyle wołowina leży w korzennej marynacie z wina i octu, żeby skruszeć i nabrać kwaskowatego smaku. W Nadrenii sos zagęszcza się pokruszonymi piernikami i dosładza rodzynkami, więc wychodzi słodko-kwaśny i pachnie goździkami. To dla tego sosu robi się całe danie, więc nie żałuj do niego ziemniaków albo klusek.",
+  "chef_tip": "Spróbuj sosu przed podaniem. Ma być wyraźnie słodki i wyraźnie kwaśny: gdy brakuje słodyczy, dodaj łyżkę galaretki porzeczkowej, gdy kwasu – kilka kropel octu.",
+  "make_ahead": "Następnego dnia sauerbraten smakuje jeszcze lepiej. Pokrojone mięso trzymaj w sosie w lodówce do 2 dni i podgrzewaj na małym ogniu. Kapusta postoi w lodówce 3 dni.",
+  "pairing": "Niemieckie pinot noir (Spätburgunder) albo ciemny, słodowy lager.",
+  "inspired_by": "niedzielna kuchnia Nadrenii"
+ },
+ "ingredients": [
+  {"en": "For the marinade", "pl": "Marynata", "items": [
+   [1200, "g", "beef topside or silverside", "in one piece, tied", "wołowina zrazowa", "górna lub dolna, w jednym kawałku, obwiązana sznurkiem"],
+   [400, "ml", "dry red wine", "", "wytrawne czerwone wino", ""],
+   [250, "ml", "red wine vinegar", "", "czerwony ocet winny", ""],
+   [250, "ml", "water", "", "woda", ""],
+   [2, "", "onions", "sliced", "cebule", "pokrojone w plastry"],
+   [2, "", "carrots", "sliced", "marchewki", "pokrojone w plasterki"],
+   [100, "g", "celeriac", "diced", "seler korzeniowy", "pokrojony w kostkę"],
+   [4, "", "bay leaves", "", "liście laurowe", ""],
+   [6, "", "cloves", "", "goździków", ""],
+   [10, "", "juniper berries", "lightly crushed", "ziaren jałowca", "lekko rozgniecionych"],
+   [1, "tsp", "black peppercorns", "", "czarny pieprz w ziarnach", ""],
+   [1, "tbsp", "caster sugar", "", "drobny cukier", ""]
+  ]},
+  {"en": "For the roast and gravy", "pl": "Pieczeń i sos", "items": [
+   [2, "tbsp", "clarified butter", "or lard, for searing", "masło klarowane", "albo smalec, do obsmażenia"],
+   [1, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [60, "g", "Lebkuchen or dark gingerbread", "without icing or chocolate, crumbled", "pierniki", "bez polewy i nadzienia, pokruszone"],
+   [50, "g", "raisins", "", "rodzynki", ""],
+   [1, "tbsp", "redcurrant jelly", "", "galaretka z czerwonej porzeczki", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "For the red cabbage", "pl": "Czerwona kapusta", "items": [
+   [800, "g", "red cabbage", "finely shredded", "czerwona kapusta", "drobno poszatkowana"],
+   [2, "", "tart apples", "peeled and grated", "kwaśne jabłka", "obrane i starte na tarce"],
+   [1, "", "onion", "finely sliced", "cebula", "pokrojona w cienkie piórka"],
+   [30, "g", "butter", "", "masło", ""],
+   [3, "tbsp", "red wine vinegar", "", "czerwony ocet winny", ""],
+   [2, "tbsp", "light brown sugar", "", "jasny cukier trzcinowy", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [150, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "boiled potatoes", "or potato dumplings", "ugotowane ziemniaki", "albo kluski ziemniaczane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the marinade", "Bring the wine, vinegar, water, onions, carrots, celeriac, bay, cloves, juniper, peppercorns and caster sugar to the boil in a pan, then leave until completely cold, about 2 hours. A hot marinade would start cooking the meat."],
+   "pl": ["Ugotuj marynatę", "Zagotuj w garnku wino, ocet i wodę z cebulą, marchewką, selerem, liśćmi laurowymi, goździkami, jałowcem, pieprzem i drobnym cukrem. Odstaw na około 2 godziny, żeby marynata całkiem wystygła, bo gorąca zacznie ścinać mięso."]},
+  {"timer": null,
+   "en": ["Marinate for two days", "Put the beef in a snug glass or ceramic dish, or in a strong food bag, and pour over the cold marinade so the meat is covered. Refrigerate for 48 hours, turning it once or twice a day."],
+   "pl": ["Marynuj dwa dni", "Włóż mięso do niedużego szklanego lub kamionkowego naczynia albo do mocnego woreczka i zalej zimną marynatą tak, żeby było całe przykryte. Trzymaj w lodówce 48 godzin i obracaj raz lub dwa razy dziennie."]},
+  {"timer": 10,
+   "en": ["Sear the beef", "Lift out the beef and strain the marinade, keeping both the liquid and the vegetables. Pat the meat very dry and season it with salt. Heat the clarified butter in a casserole over a high heat, brown the meat on all sides for about 10 minutes, then lift it out."],
+   "pl": ["Obsmaż mięso", "Wyjmij mięso i przecedź marynatę; zachowaj i płyn, i warzywa. Mięso dokładnie osusz i posól. Mocno rozgrzej masło klarowane w żeliwnym garnku i obsmażaj wołowinę około 10 minut, aż zrumieni się z każdej strony. Wyjmij ją na talerz."]},
+  {"timer": 180,
+   "en": ["Braise slowly", "Fry the drained vegetables in the casserole for 5 minutes, stir in the tomato purée, then pour in 600 ml of the strained marinade and bring to the boil. Return the beef, cover and cook in the oven at 150°C fan for 3 hours, turning the meat halfway, until a skewer slides in with no resistance."],
+   "pl": ["Duś powoli", "Na tym samym tłuszczu smaż odsączone warzywa przez 5 minut, dodaj koncentrat, wlej 600 ml marynaty i zagotuj. Włóż mięso, przykryj i wstaw do piekarnika nagrzanego do 150°C z termoobiegiem. Duś 3 godziny, w połowie obróć. Mięso jest gotowe, gdy szpikulec wchodzi w nie bez oporu."]},
+  {"timer": 60,
+   "en": ["Cook the red cabbage", "While the beef braises, melt the butter in a wide pan and soften the onion for 5 minutes. Add the cabbage, apples, vinegar, brown sugar, bay leaves and 150 ml water. Cover and cook gently for 1 hour, stirring now and then, until soft and glossy. Season with salt."],
+   "pl": ["Uduś kapustę", "Kiedy mięso jest w piekarniku, roztop masło w szerokim garnku i szklij cebulę przez 5 minut. Dodaj kapustę, jabłka, ocet, cukier trzcinowy, liście laurowe i 150 ml wody. Duś pod przykryciem na małym ogniu 1 godzinę, co jakiś czas mieszając, aż kapusta zmięknie i zacznie się błyszczeć. Dopraw solą."]},
+  {"timer": 10,
+   "en": ["Make the gravy", "Rest the beef on a board under foil. Strain the braising liquid into a pan, pressing the vegetables through the sieve, and add the crumbled gingerbread, raisins and redcurrant jelly. Simmer for 8–10 minutes, whisking, until the gingerbread dissolves and the gravy coats a spoon. Season with salt."],
+   "pl": ["Zrób sos", "Wyjmij mięso na deskę i przykryj folią aluminiową. Sos przecedź do rondla, przecierając warzywa przez sito. Dodaj pokruszone pierniki, rodzynki i galaretkę porzeczkową. Gotuj na małym ogniu 8–10 minut, mieszając trzepaczką, aż pierniki się rozpuszczą, a sos zacznie oblepiać łyżkę. Dopraw solą."]},
+  {"timer": null,
+   "en": ["Slice and serve", "Carve the beef across the grain into slices 1 cm thick and lay them in the hot gravy. Serve with the red cabbage and boiled potatoes or potato dumplings."],
+   "pl": ["Pokrój i podaj", "Pokrój mięso w poprzek włókien na plastry grubości 1 cm i włóż je do gorącego sosu. Podawaj z czerwoną kapustą i ziemniakami albo kluskami ziemniaczanymi."]}
+ ]
+}

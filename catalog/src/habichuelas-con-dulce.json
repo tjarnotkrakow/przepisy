@@ -1,0 +1,77 @@
+{
+ "slug": "habichuelas-con-dulce",
+ "category": "Dessert",
+ "country": "Dominican Republic",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 140, "rest": 960},
+ "serves": 16,
+ "kcal_est": 340,
+ "en": {
+  "title": "Habichuelas con Dulce",
+  "subtitle": "Chilled sweet cream of red beans and coconut milk with sweet potato and raisins",
+  "cuisine": "Dominican",
+  "tags": ["beans", "easter", "coconut", "make ahead"],
+  "intro": "In Lent Dominicans cook this by the huge potful and send bowls of it round to the neighbours. The beans are blended and sieved, so what you taste is not beans but something close to chestnut cream with coconut, cinnamon and cloves. Soft cubes of sweet potato and raisins sit in it, and small milk biscuits float on top.",
+  "chef_tip": "Sieving takes ten minutes and decides everything: bean skins would make the cream gritty. Dominicans use white-fleshed sweet potato, which is drier and less sweet, but the orange kind from the supermarket works if you cut it into larger cubes.",
+  "make_ahead": "It keeps for 5 days in the fridge and thickens each day; stir in a little cold milk before serving. The beans can be cooked and frozen a month ahead.",
+  "pairing": "Black coffee, or simply a glass of cold water.",
+  "inspired_by": "Dominican home cooking in Lent and Holy Week"
+ },
+ "pl": {
+  "title": "Habichuelas con dulce",
+  "subtitle": "Słodki krem z czerwonej fasoli i mleczka kokosowego z batatem i rodzynkami, na zimno",
+  "cuisine": "dominikańska",
+  "tags": ["strączki", "Wielkanoc", "kokos", "do zrobienia wcześniej"],
+  "intro": "Fasola na deser brzmi dziwnie tylko do pierwszej łyżki. Zmiksowana i przetarta przez sito smakuje raczej jak krem kasztanowy z kokosem, cynamonem i goździkami. Na Dominikanie gotuje się ją w Wielkim Poście, zawsze wielki gar, bo miseczki roznosi się potem po sąsiadach. W środku są miękkie kostki batata i rodzynki, a na wierzchu pływają małe mleczne herbatniki.",
+  "chef_tip": "Nie pomijaj przecierania. Zajmuje dziesięć minut, a bez niego krem będzie szorstki od łupinek. Na Dominikanie używa się batatów o białym miąższu, mniej słodkich i bardziej suchych. Pomarańczowe z supermarketu też się nadają, tylko pokrój je w większą kostkę.",
+  "make_ahead": "W lodówce postoi 5 dni i z każdym dniem będzie gęstszy; przed podaniem rozrzedź go zimnym mlekiem. Samą fasolę możesz ugotować i zamrozić nawet miesiąc wcześniej.",
+  "pairing": "Czarna kawa albo po prostu szklanka zimnej wody.",
+  "inspired_by": "dominikańska kuchnia domowa na Wielki Post i Wielki Tydzień"
+ },
+ "ingredients": [
+  {"en": "For the beans", "pl": "Fasola", "items": [
+   [400, "g", "dried red kidney beans", "", "czerwona fasola sucha", ""],
+   [2000, "ml", "water", "plus more for soaking", "woda", "i dodatkowo do namoczenia fasoli"]
+  ]},
+  {"en": "For the cream", "pl": "Krem", "items": [
+   [400, "ml", "coconut milk", "full-fat", "mleczko kokosowe", "pełnotłuste"],
+   [400, "ml", "evaporated milk", "", "mleko skondensowane niesłodzone", ""],
+   [250, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [200, "g", "granulated sugar", "", "cukier", ""],
+   [2, "", "cinnamon sticks", "", "laski cynamonu", ""],
+   [6, "", "cloves", "", "goździki", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [450, "g", "sweet potatoes", "peeled weight, in 2 cm cubes", "bataty", "waga po obraniu, w kostce o boku 2 cm"],
+   [120, "g", "raisins", "", "rodzynki", ""],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [150, "g", "butter biscuits", "small, with milk if you can find them", "herbatniki maślane", "małe, najlepiej mleczne"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the beans", "Cover the beans with plenty of cold water, at least three times their volume, and leave for 12 hours. Drain and rinse them."],
+   "pl": ["Namocz fasolę", "Wsyp fasolę do dużej miski, zalej zimną wodą, której ma być przynajmniej trzy razy więcej niż ziaren, i zostaw na 12 godzin. Potem odcedź i opłucz."]},
+  {"timer": 85,
+   "en": ["Cook the beans", "Put the beans in a large pot with the 2000 ml of fresh water and bring to the boil. Boil hard for 10 minutes, which kidney beans need to be safe to eat, then cover and simmer for 60–75 minutes. They must be so soft that they turn to paste between your fingers. Do not salt them yet."],
+   "pl": ["Ugotuj fasolę", "Włóż fasolę do dużego garnka, wlej 2000 ml świeżej wody i zagotuj. Przez 10 minut gotuj na dużym ogniu, bo niedogotowana czerwona fasola szkodzi, a potem przykryj i gotuj 60–75 minut na małym. Ma być tak miękka, żeby dało się ją rozetrzeć w palcach na pastę. Na razie nie sól."]},
+  {"timer": null,
+   "en": ["Blend and sieve", "Drain the beans over a bowl to keep the cooking water. Blend them in 2 batches with 700 ml of this water in all until completely smooth; top up with plain water if you are short. Rub the purée through a sieve back into the clean pot and throw away the skins."],
+   "pl": ["Zmiksuj i przetrzyj", "Odcedź fasolę nad miską, żeby zachować wodę z gotowania. Zmiksuj ją w 2 partiach na gładko, dolewając w sumie 700 ml tej wody. Jeśli zostało jej mniej, uzupełnij zwykłą. Przetrzyj purée przez sito do czystego garnka, a łupinki wyrzuć."]},
+  {"timer": 10,
+   "en": ["Add milk and spices", "Stir the coconut milk, evaporated milk, whole milk, sugar, cinnamon, cloves and salt into the purée. Bring to a simmer over medium heat, stirring along the bottom, and cook gently for 10 minutes."],
+   "pl": ["Dodaj mleko i przyprawy", "Do purée wlej mleczko kokosowe, mleko skondensowane i zwykłe mleko. Dodaj cukier, cynamon, goździki i sól. Podgrzewaj na średnim ogniu, mieszając po dnie, aż zacznie lekko bulgotać, a potem gotuj 10 minut na małym."]},
+  {"timer": 25,
+   "en": ["Cook the sweet potato", "Add the sweet potato cubes, raisins and butter. Simmer over low heat for 20–25 minutes, stirring often, because the cream catches easily. The cubes should be tender but whole, and the cream should run off the spoon like thin custard; it sets further in the fridge."],
+   "pl": ["Ugotuj bataty w kremie", "Wrzuć kostki batata, rodzynki i masło. Gotuj 20–25 minut na małym ogniu i często mieszaj, bo krem łatwo się przypala. Bataty mają być miękkie, ale całe, a krem powinien spływać z łyżki jak rzadki budyń. W lodówce jeszcze zgęstnieje."]},
+  {"timer": 240,
+   "en": ["Cool and chill", "Take out the cinnamon and cloves and stir in the vanilla. Leave the pot until lukewarm, stirring a few times so that no skin forms, then cover and chill for at least 4 hours."],
+   "pl": ["Wystudź i schłodź", "Wyłów cynamon i goździki, wmieszaj ekstrakt waniliowy. Zostaw krem, aż będzie letni, i zamieszaj go kilka razy, żeby nie zrobił się kożuch. Przykryj i wstaw do lodówki na co najmniej 4 godziny."]},
+  {"timer": null,
+   "en": ["Serve with biscuits", "Stir the cream and ladle it into small bowls, making sure that everyone gets sweet potato and raisins. Lay a few biscuits on top just before serving, while they are still crisp."],
+   "pl": ["Podaj z herbatnikami", "Zamieszaj krem i rozlej do małych miseczek, tak żeby w każdej były bataty i rodzynki. Herbatniki połóż na wierzchu tuż przed podaniem, wtedy nie zdążą rozmięknąć."]}
+ ]
+}

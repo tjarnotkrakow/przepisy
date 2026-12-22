@@ -1,0 +1,67 @@
+{
+ "slug": "avgolemono",
+ "category": "Soup",
+ "country": "Greece",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 10, "cook": 25, "rest": 0},
+ "serves": 4,
+ "kcal_est": 300,
+ "en": {
+  "title": "Avgolemono",
+  "subtitle": "Chicken broth with orzo, thickened with egg and lemon",
+  "cuisine": "Greek",
+  "tags": ["eggs", "citrus", "comfort food", "weeknight"],
+  "intro": "The name means simply egg and lemon, and those two turn an ordinary chicken broth into something thick, golden and sharp, without a drop of cream. Greeks make it from Sunday's broth, for a cold or for no reason at all. The only delicate moment is adding the eggs, and a ladleful of hot soup takes care of that.",
+  "chef_tip": "Leftover broth from a boiled chicken is ideal: strain it, and add the meat off the bone at the end. Take the eggs out of the fridge early or put them in warm water for 10 minutes, because cold ones curdle more easily.",
+  "make_ahead": "Cook the broth with the onion and orzo ahead if you like, but add the eggs and lemon just before serving. Leftovers can be reheated only very gently, without boiling.",
+  "pairing": "A dry Assyrtiko, or water with a slice of lemon.",
+  "inspired_by": "Greek home cooking"
+ },
+ "pl": {
+  "title": "Avgolemono",
+  "subtitle": "Bulion drobiowy z makaronem orzo, zagęszczony jajkami i sokiem z cytryny",
+  "cuisine": "grecka",
+  "tags": ["jajka", "cytrusy", "comfort food", "na co dzień"],
+  "intro": "Nazwa znaczy po prostu „jajko i cytryna”. Te dwa składniki wystarczą, żeby ze zwykłego bulionu zrobiła się gęsta, złota, przyjemnie kwaśna zupa – bez kropli śmietany. Grecy gotują ją na przeziębienie, na chłodny wieczór i wtedy, gdy zostanie im bulion z niedzieli. Uważać trzeba tylko przy dodawaniu jajek, ale wystarczy je zahartować.",
+  "chef_tip": "To świetny sposób na niedzielny rosół: przecedź go i ugotuj na nim avgolemono, a na koniec dorzuć obrane z kości mięso. Jajka wyjmij wcześniej z lodówki albo włóż na 10 minut do ciepłej wody, bo zimne łatwiej się ścinają.",
+  "make_ahead": "Bulion z cebulą i makaronem możesz ugotować wcześniej, ale jajka z cytryną dodaj tuż przed podaniem. Resztę zupy odgrzewaj bardzo delikatnie i nie doprowadzaj do wrzenia.",
+  "pairing": "Wytrawne assyrtiko albo woda z plasterkiem cytryny.",
+  "inspired_by": "grecka kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "onion", "finely diced", "cebula", "drobno posiekana"],
+   [100, "g", "orzo pasta", "also sold as risoni", "makaron orzo", "czyli risoni"],
+   [1200, "ml", "chicken stock", "hot, homemade if possible", "bulion drobiowy", "gorący, najlepiej domowy"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "For the egg and lemon", "pl": "Jajka z cytryną", "items": [
+   [3, "", "large eggs", "at room temperature", "duże jajka", "w temperaturze pokojowej"],
+   [80, "ml", "freshly squeezed lemon juice", "from about 2 lemons", "sok z cytryny", "świeżo wyciśnięty, z ok. 2 cytryn"],
+   [3, "tbsp", "fresh dill", "finely chopped", "koperek", "drobno posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Soften the onion", "Heat the olive oil in a medium pot. Add the onion and a pinch of salt and cook over a medium heat for about 5 minutes, until soft and translucent."],
+   "pl": ["Zeszklij cebulę", "Rozgrzej oliwę w średnim garnku. Wrzuć cebulę ze szczyptą soli i smaż na średnim ogniu około 5 minut, aż zmięknie i się zeszkli."]},
+  {"timer": 10,
+   "en": ["Cook the orzo", "Add the orzo and stir for 1 minute, so the oil coats it. Pour in the hot stock, bring to the boil and simmer for 9–10 minutes, until the pasta is just tender."],
+   "pl": ["Ugotuj makaron", "Wsyp orzo i mieszaj 1 minutę, żeby każde ziarenko pokryło się oliwą. Wlej gorący bulion, zagotuj i trzymaj na małym ogniu 9–10 minut, aż makaron będzie al dente."]},
+  {"timer": null,
+   "en": ["Whisk the eggs and lemon", "Meanwhile, whisk the eggs in a bowl for about 1 minute, until frothy. Pour in the lemon juice in a thin stream, whisking all the time."],
+   "pl": ["Ubij jajka z cytryną", "W czasie gotowania makaronu ubijaj jajka trzepaczką w misce około 1 minuty, aż się spienią. Cienkim strumieniem wlej sok z cytryny, nie przestając ubijać."]},
+  {"timer": null,
+   "en": ["Temper the eggs", "Take the pot off the heat. Ladle out about 200 ml of the hot broth and pour it slowly into the eggs, whisking hard. This warms them gradually, so they do not scramble in the soup."],
+   "pl": ["Zahartuj jajka", "Zdejmij garnek z ognia. Nabierz około 200 ml gorącego bulionu i powoli wlewaj do jajek, energicznie mieszając trzepaczką. Dzięki temu ogrzeją się stopniowo i nie zetną się w zupie."]},
+  {"timer": 4,
+   "en": ["Thicken the soup", "Pour the egg mixture into the pot in a thin stream, stirring. Return to the lowest heat and stir for 3–4 minutes, until the soup lightly coats a spoon. It must not boil."],
+   "pl": ["Zagęść zupę", "Wlej jajka cienkim strumieniem do garnka, cały czas mieszając. Postaw go z powrotem na najmniejszym ogniu i mieszaj 3–4 minuty, aż zupa zacznie lekko oblepiać łyżkę. Nie może się zagotować."]},
+  {"timer": null,
+   "en": ["Season and serve", "Stir in most of the dill and season with salt and pepper. Ladle into warm bowls, scatter with the rest of the dill and serve at once: the pasta keeps swelling as the soup stands."],
+   "pl": ["Dopraw i podaj", "Wsyp większość koperku, dopraw solą i pieprzem. Rozlej do ogrzanych misek, posyp resztą koperku i od razu podawaj, bo makaron w stojącej zupie szybko pęcznieje."]}
+ ]
+}

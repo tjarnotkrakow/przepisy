@@ -1,0 +1,75 @@
+{
+ "slug": "zagorski-strukli",
+ "category": "Main",
+ "country": "Croatia",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 45, "rest": 40},
+ "serves": 6,
+ "kcal_est": 680,
+ "en": {
+  "title": "Zagorski štrukli",
+  "subtitle": "Curd cheese parcels in hand-stretched dough, boiled, then baked under cream",
+  "cuisine": "Croatian",
+  "tags": ["cheese", "dumplings", "oven", "comfort food"],
+  "intro": "Štrukli come from Zagorje, the hills north of Zagreb, where the same rolls of cheese and thin dough are eaten boiled, in soup or baked. This is the baked version that Zagreb restaurants serve in small earthenware dishes. The dough is stretched by hand like strudel, the filling is mild and barely salty, and the cream on top bakes to a brown-spotted crust.",
+  "chef_tip": "Knead the dough until it is as soft as an earlobe and never skip the rest: relaxed dough stretches, tight dough tears. Small holes do not matter, because they disappear inside the roll.",
+  "make_ahead": "Freeze the raw parcels on a floured tray, then pack them in a bag for up to 2 months. Boil from frozen, adding 3 minutes, and bake as usual.",
+  "pairing": "A crisp white from Zagorje such as Škrlet or Graševina, and a green salad.",
+  "inspired_by": "farmhouse kitchens of Hrvatsko Zagorje"
+ },
+ "pl": {
+  "title": "Zagorski štrukli",
+  "subtitle": "Zawijane pierogi z twarogiem, w cieście rozciąganym jak na strudel, gotowane i zapiekane w śmietanie",
+  "cuisine": "chorwacka",
+  "tags": ["ser", "pierożki", "z piekarnika", "comfort food"],
+  "intro": "Zagorje to pagórki na północ od Zagrzebia i ojczyzna štrukli, które je się tam z wody, w zupie albo zapiekane. Te ostatnie zagrzebskie restauracje podają w glinianych naczyniach, prosto z piekarnika. Komuś wychowanemu na leniwych i pierogach z serem smak będzie znajomy: łagodny twaróg, cieniutkie ciasto i śmietana zapieczona na rumiano.",
+  "chef_tip": "Wyrabiaj ciasto, aż będzie miękkie jak płatek ucha, i nie skracaj odpoczynku. Wypoczęte da się cienko rozciągnąć, inaczej od razu się rwie. Małymi dziurami się nie przejmuj, po zwinięciu znikną.",
+  "make_ahead": "Surowe štrukli zamroź na oprószonej mąką tacy i przesyp do woreczka; wytrzymają 2 miesiące. Gotuj bez rozmrażania, o 3 minuty dłużej, a potem zapiecz jak zwykle.",
+  "pairing": "Rześkie białe wino z Zagorja, na przykład škrlet albo graševina, i zielona sałata.",
+  "inspired_by": "wiejska kuchnia Zagorja"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [330, "g", "plain flour", "300 g for the dough, the rest for the cloth", "mąka pszenna", "typ 500 lub 550; 300 g do ciasta, reszta na obrus"],
+   [1, "", "egg", "", "jajko", ""],
+   [120, "ml", "warm water", "", "ciepła woda", ""],
+   [2, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [1, "tsp", "white wine vinegar", "", "ocet z białego wina", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [600, "g", "twaróg", "or another fresh, dry curd cheese", "twaróg półtłusty", "świeży, niekwaśny"],
+   [2, "", "eggs", "", "jajka", ""],
+   [150, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For boiling and baking", "pl": "Gotowanie i zapiekanie", "items": [
+   [3000, "ml", "water", "", "woda", ""],
+   [1, "tbsp", "fine sea salt", "", "drobna sól morska", ""],
+   [50, "g", "unsalted butter", "melted", "masło", "roztopione"],
+   [200, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [150, "ml", "double cream", "", "śmietanka 36%", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 40,
+   "en": ["Knead and rest the dough", "Mix 300 g of the flour with the salt, egg, warm water, vinegar and 1 tablespoon of the sunflower oil. Knead for 10 minutes, until smooth, soft and elastic. Shape into a ball, brush with the remaining tablespoon of oil, cover with a warm bowl and leave for 40 minutes."],
+   "pl": ["Zagnieć ciasto", "Połącz 300 g mąki z solą, jajkiem, ciepłą wodą, octem i 1 łyżką oleju. Wyrabiaj 10 minut, aż ciasto będzie gładkie, miękkie i elastyczne. Uformuj kulę, posmaruj pozostałą łyżką oleju, przykryj ciepłą miską i zostaw na 40 minut."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Mash the twaróg with a fork and stir in the eggs, 150 g of sour cream and 1 teaspoon of salt. The filling should spread easily but not run; if the cheese is very dry, add a spoonful of cream."],
+   "pl": ["Przygotuj farsz", "Rozgnieć twaróg widelcem i wymieszaj z jajkami, 150 g śmietany i 1 łyżeczką soli. Farsz ma się łatwo rozsmarowywać, ale nie spływać. Bardzo suchy ser rozluźnij dodatkową łyżką śmietany."]},
+  {"timer": null,
+   "en": ["Stretch the dough", "Cover a table with a clean cloth and dust it with the rest of the flour. Roll the dough out as far as it will go, then slide the backs of your hands underneath and stretch it from the middle outwards to about 60 × 80 cm. You should be able to see the pattern of the cloth. Trim off the thick edges."],
+   "pl": ["Rozciągnij ciasto", "Rozłóż na stole czysty obrus i oprósz go resztą mąki. Rozwałkuj ciasto, jak cienko się da, potem wsuń pod nie grzbiety dłoni i rozciągaj od środka na zewnątrz do rozmiaru około 60 × 80 cm. Powinien przez nie prześwitywać wzór obrusa. Grube brzegi odetnij."]},
+  {"timer": null,
+   "en": ["Fill, roll and cut", "Spread the filling over the dough and drizzle with 1 tablespoon of the melted butter. Lift the cloth to roll up both long sides until they meet in the middle, then cut between them. Press the edge of a small plate into the two rolls to divide each into 9 parcels, 18 in all; the plate seals the ends as it cuts."],
+   "pl": ["Nałóż farsz, zwiń i podziel", "Rozsmaruj farsz na cieście i skrop 1 łyżką roztopionego masła. Unosząc obrus, zwiń oba dłuższe boki do środka, aż się spotkają, i przetnij ciasto między rulonami. Każdy podziel na 9 części, razem 18, naciskając brzegiem małego talerzyka. Talerzyk nie tylko tnie, ale też skleja końce."]},
+  {"timer": 10,
+   "en": ["Boil the parcels", "Bring the water to the boil with 1 tablespoon of salt. Cook the štrukli in two batches at a gentle simmer, about 5 minutes per batch once they have floated. Lift out with a slotted spoon and drain well."],
+   "pl": ["Ugotuj štrukli", "Zagotuj wodę z 1 łyżką soli. Gotuj štrukli w dwóch partiach na małym ogniu, około 5 minut od wypłynięcia. Wyjmuj łyżką cedzakową i dobrze odsącz."]},
+  {"timer": 25,
+   "en": ["Bake under cream", "Heat the oven to 190°C fan. Brush a 25 × 35 cm dish with a little of the melted butter and arrange the parcels in it in one layer. Mix 200 g of sour cream with the double cream, pour it over and drizzle with the rest of the butter. Bake for 25 minutes, until browned in spots and bubbling. Serve 3 per person."],
+   "pl": ["Zapiecz w śmietanie", "Rozgrzej piekarnik do 190°C z termoobiegiem. Naczynie 25 × 35 cm posmaruj odrobiną roztopionego masła i ułóż štrukli w jednej warstwie. Wymieszaj 200 g kwaśnej śmietany ze śmietanką, zalej nią štrukli i polej resztą masła. Piecz 25 minut, aż wierzch miejscami się zrumieni, a śmietana zacznie bulgotać. Podawaj po 3 sztuki."]}
+ ]
+}

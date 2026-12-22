@@ -1,0 +1,71 @@
+{
+ "slug": "egg-tarts",
+ "category": "Dessert",
+ "country": "China",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 25, "rest": 130},
+ "serves": 12,
+ "kcal_est": 250,
+ "en": {
+  "title": "Hong Kong Egg Tarts",
+  "subtitle": "Small puff pastry tarts with a smooth, just-set egg custard",
+  "cuisine": "Chinese",
+  "tags": ["pastry", "eggs", "custard", "snack"],
+  "intro": "Hong Kong's bakeries and tea cafés sell these tarts warm, straight from the tray. Unlike Portuguese custard tarts they are not caramelised: the filling stays bright yellow and glossy, tastes clearly of egg and is only lightly sweet. You make it with sugar syrup and evaporated milk, and most of the work goes into the puff pastry.",
+  "chef_tip": "Short of time? Use two rolls of ready-made all-butter puff pastry and start at the step where you cut out the discs. If the butter starts to break through your own dough, put it straight back in the fridge for 10 minutes.",
+  "make_ahead": "The finished pastry keeps for 2 days in the fridge or a month in the freezer; thaw it overnight in the fridge. The tarts are best on the day, but 5 minutes in a hot oven will crisp the pastry again.",
+  "pairing": "Strong black tea with milk, the way it is served in Hong Kong, or a cup of pu-erh.",
+  "inspired_by": "Hong Kong bakeries and tea cafés"
+ },
+ "pl": {
+  "title": "Tartaletki jajeczne z Hongkongu",
+  "subtitle": "Babeczki z ciasta francuskiego z gładkim kremem jajecznym",
+  "cuisine": "chińska",
+  "tags": ["wypieki", "jajka", "krem", "przekąska"],
+  "intro": "W hongkońskich piekarniach i herbaciarniach sprzedaje się te tartaletki jeszcze ciepłe, prosto z blachy. W odróżnieniu od portugalskich pastéis de nata nie są przypieczone na wierzchu: krem zostaje żółty i błyszczący, wyraźnie smakuje jajkiem i jest tylko lekko słodki. Robi się go z syropu cukrowego i niesłodzonego mleka skondensowanego, a najwięcej pracy wymaga ciasto francuskie.",
+  "chef_tip": "Nie masz czasu na własne ciasto? Kup dwa opakowania gotowego ciasta francuskiego na maśle i zacznij od wycinania krążków. Jeśli robisz własne i przy wałkowaniu masło zaczyna przebijać, od razu włóż ciasto na 10 minut do lodówki.",
+  "make_ahead": "Gotowe ciasto wytrzyma 2 dni w lodówce albo miesiąc w zamrażarce; rozmrażaj je przez noc w lodówce. Tartaletki są najlepsze w dniu pieczenia, ale po 5 minutach w gorącym piekarniku ciasto znów będzie chrupiące.",
+  "pairing": "Mocna czarna herbata z mlekiem, tak jak w Hongkongu, albo filiżanka herbaty pu-erh.",
+  "inspired_by": "hongkońskie piekarnie i herbaciarnie"
+ },
+ "ingredients": [
+  {"en": "For the puff pastry", "pl": "Ciasto francuskie", "items": [
+   [250, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "typ 450–550, plus trochę do podsypania"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [30, "g", "unsalted butter", "cold, diced", "masło", "zimne, pokrojone w kostkę"],
+   [130, "ml", "cold water", "ice-cold", "zimna woda", "lodowata"],
+   [150, "g", "unsalted butter", "for the butter block, cool but pliable", "masło", "do wałkowania, chłodne, ale plastyczne"]
+  ]},
+  {"en": "For the egg custard", "pl": "Krem jajeczny", "items": [
+   [220, "ml", "boiling water", "", "wrzątek", ""],
+   [100, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [3, "", "eggs", "large", "jajka", "duże"],
+   [90, "ml", "evaporated milk", "from a tin or carton", "mleko skondensowane niesłodzone", "z puszki lub kartonika"],
+   [0.5, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the dough", "Mix the flour and salt in a bowl and rub in the 30 g cold butter with your fingertips. Pour in the cold water and bring everything together into a rough dough without kneading it for long. Wrap and chill for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj w misce mąkę z solą i rozetrzyj palcami z 30 g zimnego masła. Wlej zimną wodę i szybko połącz wszystko w szorstkie ciasto, nie wyrabiaj go długo. Zawiń i włóż do lodówki na 30 minut."]},
+  {"timer": 20,
+   "en": ["Fold in the butter", "Put the 150 g butter between two sheets of baking parchment and beat it with a rolling pin into a 15 cm square. On a floured surface roll the dough into a 22 cm square, set the butter on it diagonally and fold the corners of the dough over it like an envelope. Seal the edges, roll out to 40 × 20 cm, fold in three like a letter and chill for 20 minutes."],
+   "pl": ["Zamknij masło w cieście", "Połóż 150 g masła między dwoma arkuszami papieru do pieczenia i rozbij wałkiem na kwadrat o boku 15 cm. Na oprószonym mąką blacie rozwałkuj ciasto na kwadrat o boku 22 cm, ułóż na nim masło po skosie i złóż rogi ciasta do środka jak kopertę. Zlep brzegi, rozwałkuj ciasto na prostokąt 40 × 20 cm, złóż na trzy jak list i włóż na 20 minut do lodówki."]},
+  {"timer": 30,
+   "en": ["Fold twice more", "Turn the dough by 90 degrees, roll it out to 40 × 20 cm again and fold in three. Chill for 20 minutes and repeat once more. After this last fold leave the dough in the fridge for at least 30 minutes."],
+   "pl": ["Złóż ciasto jeszcze dwa razy", "Obróć ciasto o 90 stopni, znów rozwałkuj na 40 × 20 cm i złóż na trzy. Schładzaj 20 minut i powtórz to jeszcze raz. Po ostatnim składaniu zostaw ciasto w lodówce na co najmniej 30 minut."]},
+  {"timer": 20,
+   "en": ["Line the tins", "Roll the pastry out 3 mm thick and cut out 12 discs, 10 cm across. Press them into 12 tart tins about 7 cm wide, making the base a little thinner than the sides and letting the edge stand slightly above the rim. Chill the lined tins for 20 minutes."],
+   "pl": ["Wyłóż foremki", "Rozwałkuj ciasto na grubość 3 mm i wytnij 12 krążków o średnicy 10 cm. Wylep nimi 12 foremek o średnicy około 7 cm, tak żeby spód był trochę cieńszy niż boki, a ciasto lekko wystawało ponad brzeg. Wstaw foremki na 20 minut do lodówki."]},
+  {"timer": null,
+   "en": ["Make the custard", "Stir the sugar into the boiling water until it dissolves and leave until lukewarm. Beat the eggs with the evaporated milk and vanilla without making them frothy, then pour in the syrup, stirring. Strain twice through a fine sieve, so that the custard bakes smooth."],
+   "pl": ["Zrób krem", "Rozpuść cukier we wrzątku i poczekaj, aż syrop będzie letni. Wymieszaj jajka z mlekiem skondensowanym i wanilią, ale ich nie ubijaj, a potem, mieszając, wlej syrop. Przecedź dwa razy przez gęste sitko, żeby krem był gładki."]},
+  {"timer": 25,
+   "en": ["Bake the tarts", "Heat the oven to 190°C fan. Fill the pastry cases about 80 per cent full and bake on the lowest shelf for 12 minutes, until the edges start to brown. Lower the oven to 160°C fan and bake for another 10–13 minutes. The custard is ready when it is slightly domed and only the middle trembles."],
+   "pl": ["Upiecz tartaletki", "Rozgrzej piekarnik do 190°C z termoobiegiem. Napełnij foremki kremem do około 80 procent wysokości i piecz na najniższym poziomie 12 minut, aż brzegi zaczną się rumienić. Zmniejsz temperaturę do 160°C z termoobiegiem i piecz jeszcze 10–13 minut. Krem jest gotowy, gdy lekko się wybrzuszy i drży już tylko na środku."]},
+  {"timer": 10,
+   "en": ["Cool and serve", "Leave the tarts in their tins for 10 minutes, then ease them out. The custard sinks a little and finishes setting as it cools. Serve warm or at room temperature, one per person or two for the hungry."],
+   "pl": ["Przestudź i podaj", "Zostaw tartaletki w foremkach na 10 minut, potem ostrożnie je wyjmij. Stygnąc, krem trochę opadnie i do końca się zetnie. Podawaj ciepłe albo w temperaturze pokojowej, po jednej na osobę, a łakomczuchom po dwie."]}
+ ]
+}

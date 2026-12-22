@@ -1,0 +1,69 @@
+{
+ "slug": "spaghetti-alle-vongole",
+ "category": "Main",
+ "country": "Italy",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 15, "cook": 20, "rest": 60},
+ "serves": 4,
+ "kcal_est": 580,
+ "en": {
+  "title": "Spaghetti alle Vongole",
+  "subtitle": "Spaghetti with clams, garlic, white wine, chilli and parsley",
+  "cuisine": "Italian",
+  "tags": ["pasta", "seafood", "summer", "for guests"],
+  "intro": "Neapolitans eat this on Christmas Eve and at lunch by the sea in August. This is the white version, without tomatoes, and the sauce is nothing more than clam juice, olive oil and wine, bound by the starch of the spaghetti. That is why the pasta leaves the water early and finishes cooking in the pan.",
+  "chef_tip": "Fresh clams appear at Polish fish counters mostly towards the end of the week; frozen cooked clams in their shells are a fair substitute. Thaw 800 g in the fridge, skip the soaking and warm them through for 2 minutes only.",
+  "make_ahead": "This one cannot wait. You can soak the clams and chop the garlic, chilli and parsley in advance, but cook it just before you sit down.",
+  "pairing": "Falanghina or Vermentino, very cold. No Parmesan: Italians do not put it on clams.",
+  "inspired_by": "Neapolitan cooking"
+ },
+ "pl": {
+  "title": "Spaghetti alle vongole",
+  "subtitle": "Spaghetti z małżami, czosnkiem, białym winem, chili i natką",
+  "cuisine": "włoska",
+  "tags": ["makaron", "owoce morza", "lato", "dla gości"],
+  "intro": "Neapolitańczycy jedzą ten makaron w Wigilię i w sierpniu nad morzem. To wersja biała, bez pomidorów: sos powstaje z soku, który puszczą małże, z oliwy, wina i skrobi ze spaghetti. Dlatego makaron wyjmuje się z wody trochę wcześniej i dogotowuje już na patelni.",
+  "chef_tip": "Świeże vongole trafiają u nas do sklepów rybnych zwykle pod koniec tygodnia. Z mrożonych, gotowanych w muszlach, też wyjdzie dobry makaron: rozmroź 800 g w lodówce, pomiń moczenie i tylko podgrzej je przez 2 minuty.",
+  "make_ahead": "To danie nie lubi czekać. Wcześniej możesz wymoczyć małże i posiekać dodatki, ale gotuj tuż przed podaniem.",
+  "pairing": "Mocno schłodzona falanghina albo vermentino. Parmezan zostaw w lodówce, Włosi nie sypią go na małże.",
+  "inspired_by": "kuchnia neapolitańska"
+ },
+ "ingredients": [
+  {"en": "For soaking the clams", "pl": "Moczenie małży", "items": [
+   [1000, "g", "clams", "live, in their shells", "małże (vongole)", "żywe, w muszlach"],
+   [1000, "ml", "cold water", "", "zimna woda", ""],
+   [30, "g", "coarse sea salt", "for the soaking water", "gruba sól morska", "do moczenia"]
+  ]},
+  {"en": "For the pasta", "pl": "Makaron", "items": [
+   [360, "g", "spaghetti", "", "spaghetti", ""],
+   [3000, "ml", "water", "for the pasta", "woda", "na makaron"],
+   [1, "tbsp", "fine sea salt", "for the pasta water", "drobna sól morska", "do wody na makaron"],
+   [80, "ml", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [3, "", "garlic cloves", "thinly sliced", "ząbki czosnku", "pokrojone w cienkie plasterki"],
+   [1, "", "red chilli", "finely chopped", "czerwona papryczka chili", "drobno posiekana"],
+   [120, "ml", "dry white wine", "", "białe wino wytrawne", ""],
+   [20, "g", "flat-leaf parsley", "leaves and thin stalks, chopped", "natka pietruszki", "listki i cienkie łodyżki, posiekane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Purge the clams", "Dissolve the coarse salt in the cold water. Throw away clams with broken shells and open ones that do not close when tapped. Soak the rest in the salted water in a cool place for 60 minutes, so that they spit out the sand, then lift them out by hand, leaving the sand behind, and rinse."],
+   "pl": ["Wypłucz piasek z małży", "Rozpuść grubą sól w zimnej wodzie. Wyrzuć małże z pękniętą muszlą oraz otwarte, które nie zamykają się po stuknięciu. Pozostałe mocz 60 minut w słonej wodzie, w chłodnym miejscu, żeby wypluły piasek. Wyjmij je ręką, żeby piasek został na dnie, i opłucz."]},
+  {"timer": 4,
+   "en": ["Open the clams", "Put 3000 ml of water on to boil for the pasta. Meanwhile, warm the olive oil in a wide, deep pan with the garlic and chilli for 1 minute, without browning. Turn up the heat, add the clams and wine, cover and cook for 3–4 minutes, shaking the pan, until the shells open."],
+   "pl": ["Otwórz małże", "Wstaw 3000 ml wody na makaron. Tymczasem w szerokiej, głębokiej patelni podgrzewaj oliwę z czosnkiem i chili przez 1 minutę, tak żeby czosnek się nie zrumienił. Zwiększ ogień, wrzuć małże, wlej wino i przykryj. Gotuj 3–4 minuty, potrząsając patelnią, aż muszle się otworzą."]},
+  {"timer": null,
+   "en": ["Lift them out", "Transfer the clams to a bowl with a slotted spoon and discard any that have stayed shut. Take about half of them out of their shells. If there is sand in the pan, strain the juices through a fine sieve and pour them back."],
+   "pl": ["Wyjmij małże", "Przełóż małże łyżką cedzakową do miski, a zamknięte wyrzuć. Mniej więcej połowę wyjmij z muszli. Jeśli na dnie patelni widać piasek, przecedź sos przez gęste sitko i wlej go z powrotem."]},
+  {"timer": 7,
+   "en": ["Cook the spaghetti", "Add the fine salt to the boiling water; the clams bring salt of their own, so use no more. Cook the spaghetti for 3 minutes less than the packet says, usually about 7 minutes. Save a mugful of the water."],
+   "pl": ["Ugotuj spaghetti", "Do wrzątku wsyp drobną sól. Więcej nie trzeba, bo małże też są słone. Gotuj spaghetti o 3 minuty krócej, niż podano na opakowaniu, zwykle około 7 minut. Zachowaj kubek wody z gotowania."]},
+  {"timer": 3,
+   "en": ["Finish the pasta in the juices", "Bring the clam juices back to the boil, lift in the spaghetti and cook over high heat for 2–3 minutes, tossing all the time. Add the pasta water a splash at a time, until the sauce turns cloudy and coats the strands."],
+   "pl": ["Dogotuj makaron w sosie", "Zagotuj sos na patelni, przełóż do niego spaghetti szczypcami i gotuj 2–3 minuty na dużym ogniu, cały czas mieszając. Dolewaj po trochu wody z makaronu, aż sos zmętnieje i zacznie oblepiać nitki."]},
+  {"timer": null,
+   "en": ["Add the clams and serve", "Return all the clams to the pan with the parsley, toss for half a minute and take off the heat. Taste before adding any salt. Serve in warm bowls, with another bowl on the table for the empty shells."],
+   "pl": ["Dodaj małże i podaj", "Wrzuć na patelnię wszystkie małże i natkę, mieszaj przez pół minuty i zdejmij z ognia. Zanim posolisz, spróbuj. Podawaj na podgrzanych głębokich talerzach, a na stole postaw dodatkową miskę na muszle."]}
+ ]
+}

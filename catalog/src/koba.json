@@ -1,0 +1,74 @@
+{
+ "slug": "koba",
+ "category": "Dessert",
+ "country": "Madagascar",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 45, "cook": 180, "rest": 240},
+ "serves": 10,
+ "kcal_est": 330,
+ "en": {
+  "title": "Koba Akondro",
+  "subtitle": "Banana and rice flour log with a peanut centre, steamed in banana leaf",
+  "cuisine": "Malagasy",
+  "tags": ["steamed", "nuts", "fruit", "street food"],
+  "intro": "At bus stops and markets in Madagascar vendors slice koba from thick, leaf-wrapped logs and hand it over on a scrap of the same leaf. It is dense, chewy and dark, something between a cake and a set pudding, with the taste of ripe banana outside and roasted peanut within. Long steaming does the work: there are no eggs, no butter and no raising agent.",
+  "chef_tip": "The bananas should be almost black, as they provide moisture as well as sugar. If the paste cracks when you spread it, work in a spoonful or two of water. For a chewier log, replace 50 g of the rice flour with glutinous rice flour.",
+  "make_ahead": "It is best made a day ahead. In its leaf it keeps for 4 days in the fridge; bring slices to room temperature or warm them briefly in a steamer, because cold koba is hard.",
+  "pairing": "Black coffee, or vanilla tea.",
+  "inspired_by": "Malagasy market stalls"
+ },
+ "pl": {
+  "title": "Koba akondro",
+  "subtitle": "Rolada z bananów i mąki ryżowej z orzeszkami ziemnymi w środku, gotowana na parze w liściu",
+  "cuisine": "malgaska",
+  "tags": ["na parze", "orzechy", "owoce", "street food"],
+  "intro": "Sprzedawcy na malgaskich targach i przystankach kroją kobę z grubych wałków owiniętych liśćmi i podają plaster na skrawku tego samego liścia. Jest ciemna, zwarta i lekko ciągnąca, trochę jak ciasto, a trochę jak zastygły budyń. Z zewnątrz smakuje dojrzałym bananem, w środku prażonymi orzeszkami. Nie ma w niej jajek, masła ani proszku do pieczenia, za to na parze spędza prawie trzy godziny.",
+  "chef_tip": "Banany powinny być prawie czarne, bo to z nich bierze się słodycz i wilgoć. Jeśli masa pęka przy rozsmarowywaniu, dodaj łyżkę lub dwie wody. Mrożone liście bananowca mają sklepy azjatyckie; bez nich zawiń roladę w papier do pieczenia i folię, straci tylko trochę aromatu.",
+  "make_ahead": "Najlepiej zrób kobę dzień wcześniej. Zawinięta w liść wytrzyma 4 dni w lodówce. Zimna jest twarda, więc plastry ogrzej do temperatury pokojowej albo krótko podgrzej na parze.",
+  "pairing": "Czarna kawa albo herbata z wanilią.",
+  "inspired_by": "malgaskie stragany"
+ },
+ "ingredients": [
+  {"en": "For the banana paste", "pl": "Masa bananowa", "items": [
+   [5, "", "bananas", "very ripe, about 500 g in total, weighed peeled", "bananów", "bardzo dojrzałych, razem ok. 500 g bez skórki"],
+   [60, "g", "dark brown sugar", "", "ciemny brązowy cukier", ""],
+   [2, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [270, "g", "rice flour", "", "mąka ryżowa", ""]
+  ]},
+  {"en": "For the peanut centre", "pl": "Nadzienie orzechowe", "items": [
+   [220, "g", "peanuts", "unsalted, skinned", "orzeszki ziemne niesolone", "bez skórek"],
+   [50, "g", "dark brown sugar", "", "ciemny brązowy cukier", ""],
+   [3, "tbsp", "honey", "", "miód", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For wrapping and steaming", "pl": "Zawijanie i gotowanie", "items": [
+   [3, "", "banana leaves", "about 30 x 40 cm each, thawed if frozen", "liście bananowca", "ok. 30 x 40 cm każdy, mrożone rozmroź"],
+   [1500, "ml", "water", "for steaming, plus more for topping up", "woda", "do gotowania na parze i do dolewania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Roast the peanuts", "Heat the oven to 170°C fan and roast the peanuts on a tray for about 10 minutes, until golden and fragrant. Let them cool completely; warm nuts turn to butter when you grind them."],
+   "pl": ["Upraż orzeszki", "Rozgrzej piekarnik do 170°C z termoobiegiem i praż orzeszki na blasze około 10 minut, aż się zezłocą i zapachną. Zupełnie je wystudź, bo ciepłe podczas mielenia zmienią się w masło orzechowe."]},
+  {"timer": null,
+   "en": ["Make the centre", "Pulse the peanuts in a food processor until they look like coarse breadcrumbs. Mix with 50 g of sugar, the honey and a quarter of a teaspoon of salt. Press the mixture firmly on a sheet of baking paper into a roll 22 cm long."],
+   "pl": ["Przygotuj nadzienie", "Rozdrobnij orzeszki w malakserze, włączając go na krótkie chwile, tak żeby przypominały grubą bułkę tartą. Wymieszaj z 50 g cukru, miodem i ćwiercią łyżeczki soli. Na papierze do pieczenia mocno ściśnij masę w wałek długości 22 cm."]},
+  {"timer": null,
+   "en": ["Mix the banana paste", "Mash the bananas with 60 g of sugar, the vanilla and a quarter of a teaspoon of salt until almost smooth. Stir in the rice flour to make a thick, sticky paste that holds its shape on the spoon."],
+   "pl": ["Wymieszaj masę bananową", "Rozgnieć banany z 60 g cukru, wanilią i ćwiercią łyżeczki soli, prawie na gładko. Wsyp mąkę ryżową i wymieszaj na gęstą, lepką masę, która nie spada z łyżki."]},
+  {"timer": null,
+   "en": ["Soften the leaves", "Wipe the banana leaves and pass them briefly over a gas flame or a hot dry pan, until they turn glossy and flexible. Lay 2 of them on the worktop so that they overlap by half, shiny side down."],
+   "pl": ["Zmiękcz liście", "Wytrzyj liście bananowca i przeciągnij je krótko nad płomieniem albo po gorącej, suchej patelni, aż zaczną błyszczeć i dadzą się zginać. Rozłóż 2 liście na blacie błyszczącą stroną w dół, tak żeby zachodziły na siebie do połowy."]},
+  {"timer": null,
+   "en": ["Roll the log", "With a wet spatula spread the banana paste over the leaves in a rectangle of 24 x 20 cm. Place the peanut roll along the longer side and use the leaf to roll the paste around it. Seal the seam and ends with wet fingers. Wrap tightly, add the third leaf and then a layer of foil, and tie with string in several places."],
+   "pl": ["Zwiń roladę", "Mokrą szpatułką rozsmaruj masę bananową na liściach w prostokąt 24 x 20 cm. Wzdłuż dłuższego boku połóż wałek z orzeszków i, unosząc liść, owiń go masą. Złącze i końce zalep mokrymi palcami. Zawiń ciasno w liście, dołóż trzeci, na to warstwę folii aluminiowej i zwiąż w kilku miejscach sznurkiem."]},
+  {"timer": 170,
+   "en": ["Steam for a long time", "Bring the water to the boil in a wide pot with a steaming rack. Lay the log on the rack, above the water, cover tightly and steam over a medium-low heat for 2 hours 50 minutes. Check the level every 30 minutes and top up with boiling water. The finished log feels firm all over when pressed."],
+   "pl": ["Ugotuj na parze", "W szerokim garnku z wkładem do gotowania na parze zagotuj wodę. Połóż roladę na wkładzie, nad wodą, szczelnie przykryj i gotuj na niedużym ogniu 2 godziny i 50 minut. Co 30 minut sprawdzaj poziom wody i dolewaj wrzątku. Gotowa rolada pod naciskiem jest wszędzie twarda."]},
+  {"timer": 240,
+   "en": ["Cool and slice", "Leave the log wrapped until completely cold, at least 4 hours; hot koba is sticky and falls apart. Unwrap it and cut into 10 thick slices with a wet knife. Serve at room temperature, on pieces of the leaf."],
+   "pl": ["Wystudź i pokrój", "Zostaw roladę w liściach, aż całkiem ostygnie, co najmniej 4 godziny. Gorąca jest lepka i się rozpada. Rozwiń ją i mokrym nożem pokrój na 10 grubych plastrów. Podawaj w temperaturze pokojowej, na kawałkach liścia."]}
+ ]
+}

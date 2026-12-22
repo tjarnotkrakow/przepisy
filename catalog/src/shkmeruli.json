@@ -1,0 +1,74 @@
+{
+ "slug": "shkmeruli",
+ "category": "Main",
+ "country": "Georgia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 50, "rest": 30},
+ "serves": 4,
+ "kcal_est": 950,
+ "en": {
+  "title": "Shkmeruli",
+  "subtitle": "Crisp pan-fried chicken baked briefly in a garlic, milk and cream sauce",
+  "cuisine": "Georgian",
+  "tags": ["chicken", "sauce", "comfort food", "sharing"],
+  "intro": "This chicken is named after Shkmeri, a village in the mountain region of Racha. The bird is flattened and fried under a weight until the skin crackles, then goes into the oven in a clay dish of hot milk with a whole head of garlic. The sauce is thin on purpose: half the pleasure is tearing bread into it.",
+  "chef_tip": "Pour the sauce round the chicken, never over it, and the skin stays crisp. A clay ketsi keeps everything bubbling at the table, but a cast-iron pan does the same job. Village versions use only milk; cream makes the sauce less likely to split.",
+  "make_ahead": "Salt the chicken the night before and leave it uncovered in the fridge, which dries the skin for frying. The finished dish does not wait.",
+  "pairing": "A sharp tomato and cucumber salad and a dry white Tsolikouri.",
+  "inspired_by": "home cooking of Racha"
+ },
+ "pl": {
+  "title": "Szkmeruli",
+  "subtitle": "Chrupiący kurczak z patelni, zapiekany w mlecznym sosie z całą główką czosnku",
+  "cuisine": "gruzińska",
+  "tags": ["kurczak", "z sosem", "comfort food", "do dzielenia się"],
+  "intro": "Cała główka czosnku na jednego kurczaka i ani ząbka mniej. Danie pochodzi ze wsi Szkmeri w górskim regionie Racza. Rozpłaszczonego kurczaka smaży się pod obciążeniem, aż skórka będzie naprawdę chrupiąca, a potem wstawia do pieca w gorącym mleku z czosnkiem. Sos celowo jest rzadki, żeby było w czym maczać chleb.",
+  "chef_tip": "Sos wlewaj obok kurczaka, nie na niego, wtedy skórka zostanie chrupiąca. Gliniane naczynie ketsi długo trzyma ciepło, ale żeliwna patelnia poradzi sobie tak samo. Na wsi robi się szkmeruli na samym mleku, śmietanka zmniejsza ryzyko, że sos się zwarzy.",
+  "make_ahead": "Kurczaka możesz posolić wieczorem i zostawić na noc w lodówce bez przykrycia, skóra obeschnie i lepiej się zrumieni. Gotowe danie podawaj od razu.",
+  "pairing": "Sałatka z pomidorów i ogórków z odrobiną octu, do tego białe wytrawne colikouri.",
+  "inspired_by": "kuchnia domowa Raczy"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [1, "", "whole chicken", "small, about 1300 g", "kurczak (cały)", "mały, ok. 1300 g"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [2, "tbsp", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"],
+   [20, "g", "unsalted butter", "", "masło", ""]
+  ]},
+  {"en": "For the garlic sauce", "pl": "Sos czosnkowy", "items": [
+   [12, "", "garlic cloves", "about 50 g in total", "ząbków czosnku", "ok. 50 g łącznie"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [20, "g", "unsalted butter", "", "masło", ""],
+   [1, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [300, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [150, "ml", "double cream", "", "śmietanka 36%", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [10, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [1, "", "Georgian bread", "about 300 g, or a baguette", "chleb gruziński (szoti)", "ok. 300 g, albo bagietka"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Flatten and season", "Cut out the chicken's backbone with kitchen scissors, open the bird and press hard on the breast until it lies flat. Dry it very well, rub all over with 1½ tsp of salt, the pepper and paprika, and leave for 30 minutes at room temperature."],
+   "pl": ["Rozpłaszcz i przypraw kurczaka", "Nożycami kuchennymi wytnij kurczakowi kręgosłup, rozłóż go i mocno naciśnij na mostek, żeby leżał płasko. Bardzo dokładnie osusz. Natrzyj 1½ łyżeczki soli, pieprzem i papryką i zostaw na 30 minut w temperaturze pokojowej."]},
+  {"timer": 20,
+   "en": ["Fry under a weight", "Heat the sunflower oil and 20 g of butter in a wide, heavy pan over a medium heat. Lay the chicken in skin side down, cover with baking paper and set a heavy pot on top. Fry for 18–20 minutes, until the skin is deep golden and crisp. Turn the heat down if it browns too fast."],
+   "pl": ["Usmaż pod obciążeniem", "Na szerokiej, ciężkiej patelni rozgrzej na średnim ogniu olej i 20 g masła. Połóż kurczaka skórą do dołu, przykryj papierem do pieczenia i przyciśnij ciężkim garnkiem. Smaż 18–20 minut, aż skórka będzie mocno złota i chrupiąca. Gdyby rumieniła się za szybko, zmniejsz ogień."]},
+  {"timer": 12,
+   "en": ["Cook the other side", "Remove the weight and paper, turn the chicken over and fry for another 10–12 minutes. Meanwhile, heat the oven to 200°C fan and pound the garlic to a paste with ½ tsp of salt."],
+   "pl": ["Podsmaż z drugiej strony", "Zdejmij garnek i papier, odwróć kurczaka i smaż jeszcze 10–12 minut. W tym czasie rozgrzej piekarnik do 200°C z termoobiegiem, a czosnek utrzyj w moździerzu z ½ łyżeczki soli na pastę."]},
+  {"timer": 5,
+   "en": ["Make the garlic sauce", "Lift out the chicken and pour off the fat. Melt 20 g of butter in the same pan over a low heat and stir the garlic in it for 1 minute; it must not brown. Add the ground coriander, milk and cream, scrape the base of the pan and heat for about 4 minutes, until it steams."],
+   "pl": ["Zrób sos czosnkowy", "Wyjmij kurczaka i odlej tłuszcz. Na tej samej patelni roztop 20 g masła na małym ogniu i mieszaj w nim czosnek przez 1 minutę, nie dając mu się zrumienić. Dodaj mieloną kolendrę, mleko i śmietankę, zeskrob to, co przywarło do dna, i podgrzewaj około 4 minut, aż sos zacznie parować."]},
+  {"timer": 12,
+   "en": ["Bake in the sauce", "Cut the chicken into 8 pieces. Pour the sauce into a clay or cast-iron dish and set the pieces in it, skin side up and above the liquid. Bake for 10–12 minutes, until the sauce bubbles at the edges and the thickest part of the thigh reaches 74°C."],
+   "pl": ["Zapiecz w sosie", "Podziel kurczaka na 8 kawałków. Wlej sos do naczynia glinianego albo żeliwnego i ułóż w nim mięso skórą do góry, tak żeby wystawała ponad płyn. Piecz 10–12 minut, aż sos zacznie bulgotać przy brzegach, a udko w najgrubszym miejscu będzie miało 74°C."]},
+  {"timer": null,
+   "en": ["Serve bubbling hot", "Scatter with fresh coriander and carry the dish straight to the table. Tear the bread and use it to mop up the garlic sauce."],
+   "pl": ["Podaj prosto z pieca", "Posyp świeżą kolendrą i postaw naczynie na środku stołu, póki jeszcze bulgocze. Chleb rwij na kawałki i maczaj w czosnkowym sosie."]}
+ ]
+}

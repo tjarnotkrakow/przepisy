@@ -1,0 +1,76 @@
+{
+ "slug": "tochitura-moldoveneasca",
+ "category": "Main",
+ "country": "Moldova",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 95, "rest": 0},
+ "serves": 4,
+ "kcal_est": 990,
+ "en": {
+  "title": "Tochitură moldovenească",
+  "subtitle": "Pork and smoked sausage braised in wine, with polenta, sheep's cheese and a fried egg",
+  "cuisine": "Moldovan",
+  "tags": ["pork", "porridge", "comfort food", "winter"],
+  "intro": "This is what people cooked on both banks of the Prut when a pig was slaughtered before Christmas, and it is still winter food. The Moldavian version has no tomato: the pork fries in lard, simmers in white wine with garlic and bay, and then fries again in its own fat. On the plate it needs three things: firm mămăligă, salty sheep's cheese and an egg with a runny yolk.",
+  "chef_tip": "Do not hurry the last stage. When the wine and water have gone, only fat is left in the pan, and that is when the meat gets its brown edges.",
+  "make_ahead": "The braised pork is even better the next day and keeps for 3 days in the fridge. Make the polenta and the eggs just before serving.",
+  "pairing": "A dry Moldovan red such as Fetească neagră, or a glass of plum brandy; pickles go well with it too.",
+  "inspired_by": "winter cooking in the Prut valley"
+ },
+ "pl": {
+  "title": "Tochitură moldovenească",
+  "subtitle": "Wieprzowina i wędzona kiełbasa duszone w winie z czosnkiem, z mamałygą, owczym serem i jajkiem sadzonym",
+  "cuisine": "mołdawska",
+  "tags": ["wieprzowina", "kasza", "comfort food", "zima"],
+  "intro": "Po obu stronach Prutu tochitură robiło się przy świniobiciu przed Bożym Narodzeniem i do dziś jest to danie na zimę. Wersja mołdawska obywa się bez pomidorów. Mięso najpierw smaży się na smalcu, potem dusi w białym winie z czosnkiem i liściem laurowym, a na koniec dosmaża we własnym tłuszczu. Do tego muszą być trzy rzeczy: twarda mamałyga, słony owczy ser i jajko z płynnym żółtkiem.",
+  "chef_tip": "Nie spiesz się pod koniec. Dopiero gdy wino i woda całkiem odparują, na patelni zostaje sam tłuszcz i mięso przypieka się na brązowo.",
+  "make_ahead": "Uduszone mięso następnego dnia jest jeszcze lepsze, a w lodówce postoi 3 dni. Mamałygę i jajka przygotuj tuż przed podaniem.",
+  "pairing": "Czerwone wytrawne wino z Mołdawii, na przykład fetească neagră, albo kieliszek śliwowicy. Na stole przydadzą się też ogórki kiszone.",
+  "inspired_by": "zimowa kuchnia znad Prutu"
+ },
+ "ingredients": [
+  {"en": "For the pork", "pl": "Mięso", "items": [
+   [600, "g", "pork shoulder", "cut into 3 cm cubes", "łopatka wieprzowa", "w kostce 3 cm"],
+   [200, "g", "smoked sausage", "thickly sliced", "kiełbasa wędzona", "w grubych plasterkach"],
+   [1, "tbsp", "lard", "", "smalec", ""],
+   [6, "", "garlic cloves", "sliced", "ząbków czosnku", "w plasterkach"],
+   [200, "ml", "dry white wine", "", "białe wino wytrawne", ""],
+   [200, "ml", "water", "", "woda", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [1, "tsp", "dried thyme", "", "suszony tymianek", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "freshly ground", "czarny pieprz mielony", "świeżo zmielony"]
+  ]},
+  {"en": "For the mămăligă", "pl": "Mamałyga", "items": [
+   [240, "g", "polenta", "coarse, not instant", "kasza kukurydziana (polenta)", "zwykła, nie błyskawiczna"],
+   [1000, "ml", "water", "", "woda", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "", "eggs", "", "jajka", ""],
+   [1, "tbsp", "lard", "for frying the eggs", "smalec", "do usmażenia jajek"],
+   [120, "g", "bryndza", "or feta, crumbled", "bryndza", "albo feta, pokruszona"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Brown the pork", "Pat the pork dry and season it with 1 teaspoon of salt and the pepper. Melt 1 tablespoon of lard in a wide, deep pan over a high heat and brown the meat for about 12 minutes, in two batches if the pan is crowded. Add the sausage and fry for 3 minutes more."],
+   "pl": ["Obsmaż mięso", "Osusz łopatkę, dopraw 1 łyżeczką soli i pieprzem. Na szerokiej, głębokiej patelni rozgrzej na dużym ogniu 1 łyżkę smalcu i obsmażaj mięso około 12 minut, w dwóch partiach, jeśli robi się ciasno. Dorzuć kiełbasę i smaż jeszcze 3 minuty."]},
+  {"timer": null,
+   "en": ["Add garlic and wine", "Lower the heat, stir in the garlic and cook for 1 minute, just until you can smell it. Pour in the wine, scrape up the brown bits from the bottom and let it boil for 3 minutes."],
+   "pl": ["Dodaj czosnek i wino", "Zmniejsz ogień, wrzuć czosnek i smaż 1 minutę, tylko do momentu, gdy zacznie pachnieć. Wlej wino, zeskrob z dna to, co przywarło, i gotuj na większym ogniu 3 minuty."]},
+  {"timer": 60,
+   "en": ["Braise until tender", "Add 200 ml of water, the bay leaves and the thyme. Cover and cook over a low heat for 60 minutes, until the pork gives way easily to a fork. If the pan dries out too early, add a splash of water."],
+   "pl": ["Uduś do miękkości", "Wlej 200 ml wody, dodaj liście laurowe i tymianek. Duś pod przykryciem na małym ogniu 60 minut, aż mięso da się bez trudu rozdzielić widelcem. Gdyby płyn odparował za wcześnie, podlej wodą."]},
+  {"timer": 25,
+   "en": ["Cook the mămăligă", "Meanwhile, bring 1000 ml of water to the boil with 1 teaspoon of salt. Whisk in the polenta in a thin stream and cook over a low heat for 25–30 minutes, stirring often. It should be thick and pull away from the sides of the pot."],
+   "pl": ["Ugotuj mamałygę", "W tym czasie zagotuj 1000 ml wody z 1 łyżeczką soli. Wsyp kaszę cienkim strumieniem, mieszając trzepaczką, i gotuj na małym ogniu 25–30 minut. Często mieszaj. Mamałyga ma być gęsta i odchodzić od ścianek garnka."]},
+  {"timer": 12,
+   "en": ["Fry in its own fat", "Take the lid off the pork, turn up the heat and let the liquid boil away, 10–12 minutes. Stir towards the end: when only clear fat is left and the pieces are sizzling and brown, the tochitură is ready."],
+   "pl": ["Dosmaż we własnym tłuszczu", "Zdejmij pokrywkę, zwiększ ogień i odparuj cały płyn, co zajmie 10–12 minut. Pod koniec mieszaj. Gdy na patelni zostanie sam klarowny tłuszcz, a mięso zacznie skwierczeć i zbrązowieje, tochitură jest gotowa."]},
+  {"timer": null,
+   "en": ["Fry the eggs and serve", "Fry the eggs in the second tablespoon of lard, leaving the yolks runny. Turn the mămăligă out onto a board and cut it with a string or a wet knife. Serve it with the pork and its fat, an egg on top and the crumbled bryndza on the side."],
+   "pl": ["Usmaż jajka i podaj", "Na drugiej łyżce smalcu usmaż jajka sadzone, tak żeby żółtka zostały płynne. Mamałygę wyłóż na deskę i pokrój nitką albo mokrym nożem. Podaj z mięsem polanym tłuszczem z patelni, jajkiem na wierzchu i pokruszoną bryndzą obok."]}
+ ]
+}

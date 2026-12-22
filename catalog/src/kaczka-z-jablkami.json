@@ -1,0 +1,76 @@
+{
+ "slug": "kaczka-z-jablkami",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 125, "rest": 50},
+ "serves": 4,
+ "kcal_est": 950,
+ "en": {
+  "title": "Roast Duck with Apples",
+  "subtitle": "Marjoram-rubbed duck with roast apples and braised red cabbage",
+  "cuisine": "Polish",
+  "tags": ["roast", "duck", "festive", "autumn"],
+  "intro": "Marjoram, garlic and sharp apples are all a duck needs. Half an hour in salt, a hot start and then slow roasting melt most of the fat, so the skin turns crisp and the leg meat comes away from the bone. The apples cook in the same tin and are eaten with the meat, next to warm red cabbage.",
+  "chef_tip": "Salt the duck and rub it with marjoram the evening before, then leave it uncovered in the fridge: the skin dries out and roasts crisper. Save the fat from the tin in a jar; nothing is better for frying potatoes.",
+  "make_ahead": "The red cabbage can be cooked a day or two ahead and tastes better reheated. Roast the duck on the day.",
+  "pairing": "Kopytka or Silesian dumplings with the sauce, and a glass of pinot noir.",
+  "inspired_by": "Polish festive cooking"
+ },
+ "pl": {
+  "title": "Kaczka pieczona z jabłkami",
+  "subtitle": "Kaczka natarta majerankiem, z pieczonymi jabłkami i czerwoną kapustą",
+  "cuisine": "polska",
+  "tags": ["pieczeń", "kaczka", "na święta", "jesień"],
+  "intro": "Majeranek, czosnek i kwaśne jabłka – więcej kaczce nie trzeba. Najpierw piecze się ją krótko w wysokiej temperaturze, a potem powoli, żeby wytopić tłuszcz. Skórka robi się chrupiąca, a mięso z udek łatwo odchodzi od kości. Jabłka pieką się w tej samej blasze i trafiają na talerz razem z mięsem i ciepłą czerwoną kapustą.",
+  "chef_tip": "Natrzyj kaczkę solą i majerankiem już poprzedniego wieczoru i zostaw bez przykrycia w lodówce. Skóra obeschnie i lepiej się przypiecze. Wytopiony tłuszcz zlej do słoika, bo ziemniaki smażone na nim są najlepsze.",
+  "make_ahead": "Kapustę ugotuj dzień lub dwa wcześniej, odgrzewana jest nawet smaczniejsza. Kaczkę piecz w dniu podania.",
+  "pairing": "Kopytka albo kluski śląskie do sosu i kieliszek pinot noir.",
+  "inspired_by": "polska kuchnia świąteczna"
+ },
+ "ingredients": [
+  {"en": "For the duck", "pl": "Kaczka", "items": [
+   [1, "", "whole duck", "about 2000 g, without giblets", "kaczka (cała)", "około 2000 g, bez podrobów"],
+   [1, "tbsp", "coarse sea salt", "", "gruba sól morska", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [2, "tbsp", "dried marjoram", "rubbed between your fingers", "suszony majeranek", "roztarty w palcach"],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "roztarte"],
+   [200, "ml", "cold water", "for the roasting tin", "zimna woda", "do blachy"],
+   [1, "tbsp", "honey", "", "miód", ""]
+  ]},
+  {"en": "For the apples", "pl": "Jabłka", "items": [
+   [5, "", "tart apples", "firm ones, quartered and cored", "kwaśnych jabłek", "twardych, np. szara reneta; pokrojonych w ćwiartki, bez gniazd nasiennych"]
+  ]},
+  {"en": "For the red cabbage", "pl": "Czerwona kapusta", "items": [
+   [600, "g", "red cabbage", "finely shredded", "czerwona kapusta", "drobno poszatkowana"],
+   [1, "", "apple", "coarsely grated", "jabłko", "grubo starte"],
+   [2, "tbsp", "unsalted butter", "", "masło", ""],
+   [2, "tbsp", "red wine vinegar", "", "ocet z czerwonego wina", ""],
+   [1, "tbsp", "light brown sugar", "", "jasny brązowy cukier", ""],
+   [3, "", "cloves", "", "goździki", ""],
+   [100, "ml", "cold water", "for braising", "zimna woda", "do duszenia"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Season the duck", "Pat the duck dry. Score the skin on the breast in a diamond pattern without cutting into the meat, and prick the skin around the legs. Rub the duck inside and out with the salt, pepper, marjoram and garlic. Leave at room temperature for 30 minutes."],
+   "pl": ["Natrzyj kaczkę", "Osusz kaczkę ręcznikiem papierowym. Skórę na piersi natnij w kratkę, tak żeby nie przeciąć mięsa, a przy udkach ponakłuwaj. Natrzyj kaczkę w środku i z wierzchu solą, pieprzem, majerankiem i czosnkiem. Odstaw na 30 minut w temperaturze pokojowej."]},
+  {"timer": 20,
+   "en": ["Start in a hot oven", "Heat the oven to 220°C fan. Put the quarters of 2 apples inside the duck. Set it breast side up on a rack over a deep roasting tin and pour 200 ml of water into the tin. Roast for 20 minutes."],
+   "pl": ["Zacznij w gorącym piekarniku", "Rozgrzej piekarnik do 220°C z termoobiegiem. Do środka kaczki włóż ćwiartki 2 jabłek. Ułóż ją piersią do góry na kratce nad głęboką blachą, a do blachy wlej 200 ml wody. Piecz 20 minut."]},
+  {"timer": 70,
+   "en": ["Roast slowly", "Lower the oven to 170°C fan and roast for 70 minutes, basting with the fat from the tin every 20 minutes. If the tin runs dry, add a splash of water. If the skin gets too dark, cover the duck loosely with foil."],
+   "pl": ["Piecz powoli", "Zmniejsz temperaturę do 170°C i piecz 70 minut, co 20 minut polewając kaczkę wytopionym tłuszczem z blachy. Gdy płyn odparuje, dolej trochę wody. Jeśli skóra za mocno ciemnieje, przykryj kaczkę luźno folią aluminiową."]},
+  {"timer": 40,
+   "en": ["Braise the cabbage", "Meanwhile, melt the butter in a pan and add the cabbage, grated apple, vinegar, sugar, cloves and 100 ml of water. Cover and cook gently for about 40 minutes, stirring now and then, until soft. Take out the cloves and season with salt."],
+   "pl": ["Uduś kapustę", "Gdy kaczka się piecze, rozpuść w garnku masło. Dodaj kapustę, starte jabłko, ocet, cukier, goździki i 100 ml wody. Duś pod przykryciem na małym ogniu około 40 minut, od czasu do czasu mieszając, aż kapusta zmięknie. Wyjmij goździki i dopraw solą."]},
+  {"timer": 30,
+   "en": ["Add the apples", "Spoon most of the fat off the top into a jar, leaving the juices in the tin. Add the remaining apple quarters, turn them in the juices and roast with the duck for 30 minutes. Brush the skin with the honey 10 minutes before the end. The duck is done when the thickest part of the thigh reaches 80°C and the leg moves easily in its joint."],
+   "pl": ["Dołóż jabłka", "Zbierz łyżką z wierzchu większość tłuszczu i przelej do słoika, a sos zostaw w blasze. Włóż do niego pozostałe ćwiartki jabłek, obróć je i piecz razem z kaczką 30 minut. Na 10 minut przed końcem posmaruj skórę miodem. Kaczka jest gotowa, gdy udko w najgrubszym miejscu ma 80°C i łatwo porusza się w stawie."]},
+  {"timer": 20,
+   "en": ["Rest, carve and serve", "Move the duck to a board and let it rest for 20 minutes. Skim the fat from the juices in the tin and boil them briefly in a small pan to make a sauce. Carve the duck and serve with the roast apples, red cabbage and sauce."],
+   "pl": ["Pokrój i podaj", "Przełóż kaczkę na deskę i daj jej odpocząć 20 minut. Z sosu w blasze zbierz tłuszcz, przelej sos do rondelka i krótko zagotuj. Podziel kaczkę i podaj z pieczonymi jabłkami, czerwoną kapustą i sosem."]}
+ ]
+}

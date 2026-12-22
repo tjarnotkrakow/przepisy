@@ -1,0 +1,73 @@
+{
+ "slug": "treska-v-majoneze",
+ "category": "Starter",
+ "country": "Slovakia",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 25, "rest": 510},
+ "serves": 6,
+ "kcal_est": 510,
+ "en": {
+  "title": "Treska v majonéze",
+  "subtitle": "Slovak deli salad of flaked cod with pickled onion and carrot in mustard mayonnaise",
+  "cuisine": "Slovak",
+  "tags": ["fish", "salad", "make ahead", "lunchbox"],
+  "intro": "Ask a Slovak living abroad what they miss, and treska will be somewhere near the top. It is sold by weight at every deli counter and eaten for breakfast or a mid-morning snack, straight from the tub with a fresh roll. Sour onion and carrot keep it lively, so it is lighter in taste than it looks.",
+  "chef_tip": "Squeeze the vegetables and drain the fish well before mixing. Any leftover brine thins the mayonnaise, and after a night in the fridge you would have a puddle at the bottom of the bowl.",
+  "make_ahead": "It has to stand overnight anyway, and it is best on the second day. Keep it in the fridge in a closed container and eat within 3 days. Do not freeze it.",
+  "pairing": "Kofola, the herbal cola Slovaks and Czechs grew up with; otherwise a pale lager or black tea with lemon.",
+  "inspired_by": "Slovak delicatessen counters"
+ },
+ "pl": {
+  "title": "Treska v majonéze",
+  "subtitle": "Słowacka sałatka z dorsza z marynowaną cebulą i marchewką w majonezie z musztardą",
+  "cuisine": "słowacka",
+  "tags": ["ryby", "sałatka", "do zrobienia wcześniej", "do pudełka"],
+  "intro": "Zapytaj Słowaka mieszkającego za granicą, czego mu brakuje, a prędzej czy później powie: treski. Sprzedaje się ją na wagę w każdych delikatesach, a zjada na drugie śniadanie, prosto z pudełka, ze świeżą bułką. Kwaśna cebula i marchewka sprawiają, że mimo majonezu sałatka wcale nie jest ciężka.",
+  "chef_tip": "Warzywa mocno odciśnij, a rybę dobrze odsącz. Resztki zalewy rozrzedzają majonez, a rano na dnie miski znajdziesz kałużę.",
+  "make_ahead": "Sałatka i tak musi postać przez noc, a najlepsza jest drugiego dnia. Trzymaj ją w lodówce, w zamkniętym pojemniku, i zjedz w ciągu 3 dni. Nie nadaje się do mrożenia.",
+  "pairing": "Kofola, jeśli ma być naprawdę po słowacku, a poza tym jasny lager albo herbata z cytryną.",
+  "inspired_by": "lady słowackich delikatesów"
+ },
+ "ingredients": [
+  {"en": "For the vegetables and fish", "pl": "Warzywa i ryba", "items": [
+   [600, "ml", "water", "", "woda", ""],
+   [100, "ml", "white wine vinegar", "", "ocet z białego wina", ""],
+   [2, "tbsp", "granulated sugar", "", "cukier", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [2, "", "onions", "about 200 g in total, finely chopped", "cebule", "łącznie ok. 200 g, drobno posiekane"],
+   [1, "", "carrot", "about 120 g, coarsely grated", "marchewka", "ok. 120 g, starta na grubych oczkach"],
+   [600, "g", "cod fillet", "skinless; thawed if frozen", "filet z dorsza", "bez skóry; mrożony wcześniej rozmroź"]
+  ]},
+  {"en": "For the dressing", "pl": "Sos", "items": [
+   [220, "g", "mayonnaise", "a thick one", "majonez", "gęsty"],
+   [1, "tbsp", "Dijon mustard", "or another smooth, medium-hot one", "musztarda dijon", "albo sarepska"],
+   [0.5, "tsp", "ground white pepper", "", "biały pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [6, "", "white rolls", "fresh, about 50 g each; rohlíky if you can get them", "kajzerek", "świeżych, po ok. 50 g; na Słowacji byłyby to rohlíky"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Simmer the brine", "Put the water, vinegar, sugar, salt, bay leaves and allspice in a wide pan. Bring to the boil and simmer for 10 minutes, so that the spices have time to give up their flavour."],
+   "pl": ["Ugotuj zalewę", "Do szerokiego rondla wlej wodę i ocet, dodaj cukier, sól, liście laurowe i ziele angielskie. Zagotuj i trzymaj na małym ogniu 10 minut, żeby przyprawy oddały smak."]},
+  {"timer": 2,
+   "en": ["Pickle the vegetables", "Add the onions and carrot and cook for 2 minutes. They should lose their raw sharpness but stay crunchy. Lift them out with a fine sieve or slotted spoon into a colander and leave to drain and cool."],
+   "pl": ["Zamarynuj warzywa", "Wrzuć cebulę i marchewkę, gotuj 2 minuty. Mają stracić surową ostrość, ale dalej chrupać. Wyłów je sitkiem albo łyżką cedzakową, przełóż na durszlak i zostaw do odsączenia i ostygnięcia."]},
+  {"timer": 8,
+   "en": ["Poach the cod", "Lower the cod into the same brine and turn the heat down until it barely moves. Poach for about 8 minutes, until the fish is opaque and flakes under a fork. Take care not to boil it hard, which makes cod dry."],
+   "pl": ["Ugotuj dorsza", "Do tej samej zalewy włóż dorsza i zmniejsz ogień, tak żeby płyn ledwo pyrkał. Gotuj około 8 minut, aż ryba zbieleje w środku i zacznie się rozdzielać pod widelcem. Od mocnego wrzenia dorsz robi się suchy."]},
+  {"timer": 30,
+   "en": ["Cool and flake", "Move the fish to a plate lined with kitchen paper and leave for 30 minutes to cool. Break it into large flakes with your fingers, feeling for bones as you go. The brine can be thrown away."],
+   "pl": ["Ostudź i rozdziel rybę", "Przełóż rybę na talerz wyłożony ręcznikiem papierowym i studź 30 minut. Rozdziel ją palcami na spore płatki i przy okazji sprawdź, czy nie zostały ości. Zalewę wylej."]},
+  {"timer": null,
+   "en": ["Mix the salad", "Stir the mayonnaise with the mustard and white pepper in a large bowl. Squeeze the vegetables firmly and add them. Fold in the cod with a spatula, using only a few strokes, so that there are still pieces of fish to bite on. Taste for salt."],
+   "pl": ["Wymieszaj sałatkę", "W dużej misce wymieszaj majonez z musztardą i białym pieprzem. Warzywa mocno odciśnij i dodaj do sosu. Na końcu delikatnie wmieszaj dorsza szpatułką, tylko kilkoma ruchami, żeby zostały wyraźne kawałki. Spróbuj, czy nie brakuje soli."]},
+  {"timer": 480,
+   "en": ["Chill overnight", "Cover and chill for at least 8 hours. The salad thickens and the fish takes on the sour taste of the vegetables. Serve cold, about 150 g per person, with fresh rolls."],
+   "pl": ["Schłodź przez noc", "Przykryj i wstaw do lodówki na co najmniej 8 godzin. Sałatka zgęstnieje, a ryba przejdzie smakiem kwaśnych warzyw. Podawaj zimną, po około 150 g na osobę, ze świeżymi kajzerkami."]}
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "slug": "basi-digua",
+ "category": "Dessert",
+ "country": "China",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 20, "cook": 25, "rest": 0},
+ "serves": 4,
+ "kcal_est": 500,
+ "en": {
+  "title": "Basi Digua (Toffee Sweet Potatoes)",
+  "subtitle": "Fried sweet potato chunks in caramel that pulls into threads, dipped in iced water",
+  "cuisine": "Chinese",
+  "tags": ["fried", "caramel", "sharing", "autumn"],
+  "intro": "Basi means “pulling threads”, and that is what happens when you lift a piece from the plate: the hot caramel stretches into long golden hairs. You then dip it in iced water, where the coating snaps hard in a second while the sweet potato inside stays soft. The dish comes from the north of China and has to be eaten within minutes, by everyone at once.",
+  "chef_tip": "The potatoes must be hot when they meet the caramel; cold ones make it seize into lumps. If you are frying and caramelising on your own, keep the fried chunks in the oven at 100°C while the sugar melts.",
+  "make_ahead": "Fry the potatoes once, up to 3 hours ahead, and leave them at room temperature. The second frying and the caramel have to be done at the last minute.",
+  "pairing": "Hot, strong oolong tea without sugar.",
+  "inspired_by": "home and banquet cooking of northern China"
+ },
+ "pl": {
+  "title": "Basi digua",
+  "subtitle": "Smażone bataty w karmelu, który ciągnie się w długie nitki, maczane w lodowatej wodzie",
+  "cuisine": "chińska",
+  "tags": ["smażone", "karmel", "do dzielenia się", "jesień"],
+  "intro": "„Basi” znaczy po chińsku „ciągnąć nitki”. Gdy podnosisz kawałek z półmiska, gorący karmel wyciąga się w cieniutkie złote włoski. Potem zanurza się go na moment w lodowatej wodzie i polewa natychmiast twardnieje jak szkło, a środek zostaje miękki i gorący. To deser z północy Chin. Trzeba go zjeść od razu, najlepiej w kilka osób.",
+  "chef_tip": "Do karmelu wrzucaj wyłącznie gorące bataty, bo od zimnych zbryli się w jednej chwili. Jeśli gotujesz w pojedynkę, usmażone kawałki przetrzymaj w piekarniku nagrzanym do 100°C, aż cukier się stopi.",
+  "make_ahead": "Pierwsze smażenie możesz zrobić do 3 godzin wcześniej i zostawić bataty w temperaturze pokojowej. Drugie smażenie i karmel muszą być na ostatnią chwilę.",
+  "pairing": "Gorący, mocny oolong bez cukru.",
+  "inspired_by": "domowa i bankietowa kuchnia północnych Chin"
+ },
+ "ingredients": [
+  {"en": "For the sweet potatoes", "pl": "Bataty", "items": [
+   [600, "g", "sweet potatoes", "orange-fleshed, weighed peeled", "bataty", "pomarańczowe, waga po obraniu"],
+   [40, "g", "potato starch", "", "skrobia ziemniaczana", ""],
+   [700, "ml", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"]
+  ]},
+  {"en": "For the caramel", "pl": "Karmel", "items": [
+   [140, "g", "granulated sugar", "", "cukier", ""],
+   [3, "tbsp", "water", "", "woda", ""],
+   [1, "tbsp", "neutral oil", "plus a little for the plate", "olej o neutralnym smaku", "plus trochę do posmarowania półmiska"],
+   [1, "tbsp", "sesame seeds", "toasted", "sezam", "uprażony"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [500, "ml", "iced water", "drinkable, in a bowl", "woda z lodem", "zdatna do picia, w misce"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Get everything ready", "Brush a serving plate with oil so that the caramel does not weld itself to it, and put the bowl of iced water on the table. Cut the sweet potatoes into irregular chunks of about 3 cm and dry them well with a cloth."],
+   "pl": ["Przygotuj wszystko zawczasu", "Półmisek posmaruj olejem, inaczej karmel przyklei się do niego na dobre. Miskę z lodowatą wodą postaw od razu na stole. Bataty pokrój w nieregularne kawałki wielkości ok. 3 cm i dobrze osusz ściereczką."]},
+  {"timer": 7,
+   "en": ["Fry until soft", "Heat the 700 ml of oil to 160°C in a deep pan or wok; it must not come more than halfway up. Toss the chunks in the starch, shake off the excess and fry in two batches for about 7 minutes each, until a skewer goes in easily. Drain on kitchen paper."],
+   "pl": ["Usmaż do miękkości", "W głębokim rondlu lub woku rozgrzej 700 ml oleju do 160°C. Olej może sięgać najwyżej do połowy naczynia. Obtocz bataty w skrobi, strzepnij nadmiar i smaż w dwóch partiach, każdą około 7 minut, aż patyczek będzie wchodził bez oporu. Osącz na papierowym ręczniku."]},
+  {"timer": 2,
+   "en": ["Fry again until crisp", "Raise the oil to 180°C, return all the potatoes and fry for 1–2 minutes, until the outside is crisp and golden. Lift them out with a slotted spoon and keep them hot."],
+   "pl": ["Usmaż drugi raz", "Podgrzej olej do 180°C, wrzuć wszystkie bataty naraz i smaż 1–2 minuty, aż z wierzchu będą złote i chrupiące. Wyjmij łyżką cedzakową i trzymaj w cieple."]},
+  {"timer": 6,
+   "en": ["Make the caramel", "Put the sugar, water and 1 tablespoon of oil in a clean wide pan over medium-low heat. Stir until the sugar dissolves, then let it bubble for about 6 minutes. First the bubbles are large and white, then small and pale yellow. When the syrup turns light amber, about 165°C, take it off the heat at once."],
+   "pl": ["Zrób karmel", "Na czystą, szeroką patelnię wsyp cukier, dodaj wodę i 1 łyżkę oleju. Mieszaj na niedużym ogniu, aż cukier się rozpuści, a potem zostaw na około 6 minut, niech bulgocze. Bąble będą najpierw duże i białe, później drobne i żółtawe. Gdy karmel nabierze koloru jasnego bursztynu (ok. 165°C), natychmiast zdejmij go z ognia."]},
+  {"timer": null,
+   "en": ["Coat the potatoes", "Tip in the hot potatoes and sesame seeds and turn them quickly with a spatula for 10–15 seconds, until every piece is covered. Slide them onto the oiled plate. Do not taste yet: the caramel burns badly."],
+   "pl": ["Obtocz bataty w karmelu", "Wrzuć na patelnię gorące bataty i sezam i szybko obracaj łopatką przez 10–15 sekund, aż każdy kawałek się oblepi. Przełóż na natłuszczony półmisek. Jeszcze nie próbuj, bo karmel mocno parzy."]},
+  {"timer": null,
+   "en": ["Pull, dip and eat", "Serve at once. Everyone picks up a piece with chopsticks, pulls it away until the threads break and dips it in the iced water for 2–3 seconds, so that the caramel hardens and cools. After 5 minutes the pieces stick together for good."],
+   "pl": ["Ciągnij, zanurz i jedz", "Podawaj natychmiast. Każdy bierze kawałek pałeczkami, odciąga go, aż nitki się zerwą, i zanurza na 2–3 sekundy w lodowatej wodzie, żeby karmel stwardniał i ostygł. Po 5 minutach wszystko sklei się na amen."]}
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "chiles-rellenos",
+ "category": "Main",
+ "country": "Mexico",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 45, "cook": 50, "rest": 15},
+ "serves": 4,
+ "kcal_est": 770,
+ "en": {
+  "title": "Chiles Rellenos",
+  "subtitle": "Roasted poblano peppers filled with cheese, fried in egg batter, with tomato sauce",
+  "cuisine": "Mexican",
+  "tags": ["fried", "cheese", "eggs", "sauce"],
+  "intro": "Poblano peppers are charred, peeled and filled with cheese, then dipped in whipped eggs and fried until golden. They are served in caldillo, a thin tomato sauce that soaks into the coating. There are several stages, but none of them is difficult and most of the work can be done in advance.",
+  "chef_tip": "Fresh poblanos are rare in Polish shops. Long, pointed sweet peppers such as ramiro are the best stand-in; add a pinch of chilli flakes to the cheese to bring back a little of the heat.",
+  "make_ahead": "The sauce keeps for 2 days in the fridge, and the peppers can be peeled and filled the day before. Whip the eggs and fry at the last minute.",
+  "pairing": "A cold Mexican lager with lime or a dry rosé; without alcohol, hibiscus water.",
+  "inspired_by": "Mexican home cooking"
+ },
+ "pl": {
+  "title": "Chiles rellenos",
+  "subtitle": "Opiekane papryki poblano z serem, smażone w cieście jajecznym, z sosem pomidorowym",
+  "cuisine": "meksykańska",
+  "tags": ["smażone", "ser", "jajka", "z sosem"],
+  "intro": "Papryki poblano opala się, obiera ze skórki i napełnia serem, a potem obtacza w ubitych jajkach i smaży na złoto. Podaje się je w caldillo, rzadkim sosie pomidorowym, którym nasiąka puszyste ciasto. Etapów jest kilka, ale żaden nie jest trudny, a większość pracy da się wykonać wcześniej.",
+  "chef_tip": "Świeże poblano rzadko trafia do polskich sklepów. Najlepiej zastąpi je długa, spiczasta papryka, np. ramiro. Jest słodka, więc do sera dodaj szczyptę płatków chili.",
+  "make_ahead": "Sos postoi w lodówce 2 dni, a papryki możesz obrać i napełnić dzień wcześniej. Jajka ubij dopiero tuż przed smażeniem.",
+  "pairing": "Zimny meksykański lager z limonką albo wytrawne różowe wino. Bez alkoholu – zimny napar z hibiskusa.",
+  "inspired_by": "meksykańska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the peppers", "pl": "Papryki", "items": [
+   [8, "", "poblano peppers", "about 120 g each", "papryk poblano", "po ok. 120 g"],
+   [240, "g", "Oaxaca cheese", "or low-moisture mozzarella, coarsely grated", "ser oaxaca", "lub mozzarella w bloku, grubo starta"],
+   [40, "g", "plain flour", "for coating", "mąka pszenna", "do obtoczenia"]
+  ]},
+  {"en": "For the tomato sauce", "pl": "Sos pomidorowy caldillo", "items": [
+   [6, "", "tomatoes", "ripe, about 800 g in total", "pomidorów", "dojrzałych, łącznie ok. 800 g"],
+   [1, "", "white onion", "quartered", "biała cebula", "pokrojona w ćwiartki"],
+   [2, "", "garlic cloves", "unpeeled", "ząbki czosnku", "nieobrane"],
+   [1, "", "green chilli", "serrano or another small one", "mała zielona papryczka chili", "np. serrano"],
+   [2, "tbsp", "vegetable oil", "", "olej roślinny", ""],
+   [200, "ml", "water", "", "woda", ""],
+   [1, "tsp", "dried oregano", "preferably Mexican", "suszone oregano", "najlepiej meksykańskie"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the batter and frying", "pl": "Ciasto i smażenie", "items": [
+   [6, "", "large eggs", "separated", "dużych jajek", "osobno białka i żółtka"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [400, "ml", "vegetable oil", "for frying", "olej roślinny", "do smażenia"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [400, "g", "cooked white rice", "hot", "ugotowany biały ryż", "gorący"],
+   [60, "g", "queso fresco", "or feta, crumbled", "queso fresco", "lub feta, pokruszony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Char the peppers", "Heat the grill to its highest setting. Lay the peppers on a baking tray close to the element and grill for 8–10 minutes, turning with tongs, until the skin is black and blistered all over but the flesh is still firm."],
+   "pl": ["Opal papryki", "Rozgrzej grill w piekarniku na najwyższą moc. Papryki ułóż na blasze tuż pod grzałką i opiekaj 8–10 minut, obracając szczypcami, aż skórka ze wszystkich stron sczernieje i pokryje się pęcherzami, a miąższ pozostanie jędrny."]},
+  {"timer": 15,
+   "en": ["Steam and peel", "Put the peppers in a bowl, cover with a lid or plate and leave for 15 minutes. Rub off the skin with your fingers. Make a cut along one side and take out the seeds, leaving the stalk in place and taking care not to tear the flesh."],
+   "pl": ["Obierz ze skórki", "Włóż papryki do miski, przykryj talerzem lub pokrywką i zostaw na 15 minut. Potem zetrzyj skórkę palcami. Każdą paprykę natnij wzdłuż z jednej strony i usuń pestki, ale zostaw ogonek i uważaj, żeby nie rozerwać miąższu."]},
+  {"timer": null,
+   "en": ["Fill the peppers", "Divide the cheese between the peppers, about 30 g in each, and press the edges of the cut together. If they will not stay closed, secure them with a cocktail stick. Pat the peppers dry and keep them in the fridge until you are ready to fry."],
+   "pl": ["Napełnij papryki serem", "Włóż ser do papryk, po około 30 g na sztukę, i ściśnij brzegi nacięcia. Jeśli się rozchodzą, zepnij je wykałaczką. Osusz papryki ręcznikiem papierowym i do czasu smażenia trzymaj w lodówce."]},
+  {"timer": 25,
+   "en": ["Make the tomato sauce", "Brown the tomatoes, onion, garlic and chilli in a dry frying pan for about 10 minutes, turning. Peel the garlic, pull the stalk off the chilli and blend everything with the water. Heat 2 tbsp oil in a wide pan, pour in the sauce, add the oregano and 1 tsp salt and simmer for 15 minutes. It should stay thin. Keep it warm."],
+   "pl": ["Ugotuj sos", "Pomidory, cebulę, czosnek i chili przypiekaj na suchej patelni około 10 minut, obracając. Czosnek obierz, papryczce oderwij ogonek i zmiksuj wszystko z wodą. W szerokim rondlu rozgrzej 2 łyżki oleju, wlej sos, dodaj oregano i 1 łyżeczkę soli i gotuj na małym ogniu 15 minut. Sos ma być rzadki. Trzymaj go w cieple."]},
+  {"timer": null,
+   "en": ["Whip the eggs", "Whisk the egg whites with a pinch of salt until stiff. Add the yolks one at a time, mixing on the lowest speed only until combined. Use the batter straight away, as it soon collapses."],
+   "pl": ["Ubij jajka", "Białka ubij ze szczyptą soli na sztywną pianę. Dodawaj po jednym żółtku i miksuj na najniższych obrotach, tylko do połączenia. Od razu zabierz się do smażenia, bo masa szybko opada."]},
+  {"timer": 15,
+   "en": ["Fry the peppers", "Heat 400 ml oil in a deep frying pan to 180°C. Turn each pepper in the flour, shake off the excess, dip it in the egg batter and lower it into the oil. Fry two at a time for about 1–2 minutes on each side, until golden, letting the oil heat up again between batches. Drain on kitchen paper."],
+   "pl": ["Usmaż papryki", "W głębokiej patelni rozgrzej 400 ml oleju do 180°C. Każdą paprykę obtocz w mące, strzepnij nadmiar, zanurz w masie jajecznej i włóż do oleju. Smaż na złoto po dwie sztuki naraz, 1–2 minuty z każdej strony. Przed każdą następną partią poczekaj, aż olej znów się rozgrzeje. Odsącz na ręczniku papierowym."]},
+  {"timer": null,
+   "en": ["Serve in the sauce", "Ladle the hot sauce into deep plates and put two peppers on each. Remember to take out the cocktail sticks. Scatter with the crumbled queso fresco and serve at once with the rice."],
+   "pl": ["Podaj w sosie", "Rozlej gorący sos do głębokich talerzy i na każdym ułóż dwie papryki. Pamiętaj, żeby wyjąć wykałaczki. Posyp pokruszonym serem i od razu podaj z ryżem."]}
+ ]
+}

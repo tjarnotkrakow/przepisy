@@ -1,0 +1,69 @@
+{
+ "slug": "nkrakra-light-soup",
+ "category": "Soup",
+ "country": "Ghana",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 75, "rest": 0},
+ "serves": 6,
+ "kcal_est": 385,
+ "en": {
+  "title": "Nkrakra (Ghanaian Light Soup)",
+  "subtitle": "Thin, fiery tomato and chicken broth with ginger and aubergine",
+  "cuisine": "Ghanaian",
+  "tags": ["chicken", "spicy", "light"],
+  "intro": "\"Light\" means thin, not timid: this broth is red, fiercely hot and full of ginger. The vegetables boil whole in the pot with the chicken, then come out, go through the blender and are strained back in, so the soup has body but no bits. Ghanaians eat it with fufu, and also cook it for anyone with a cold.",
+  "chef_tip": "Take the seeds out of the chillies if you are not used to Scotch bonnet, or use only one. For the version with goat, choose shoulder on the bone and simmer it for about 60 minutes longer before the vegetables go in.",
+  "make_ahead": "Like most broths it is better the next day. It keeps for 3 days in the fridge and freezes for 3 months.",
+  "pairing": "Alcohol-free ginger beer, or a cold lager.",
+  "inspired_by": "Akan home cooking"
+ },
+ "pl": {
+  "title": "Nkrakra (ghańska „light soup”)",
+  "subtitle": "Rzadka, piekielnie ostra zupa pomidorowa na kurczaku, z imbirem i bakłażanem",
+  "cuisine": "ghańska",
+  "tags": ["kurczak", "ostre", "lekkie"],
+  "intro": "„Light” odnosi się tu do gęstości, bo na pewno nie do ostrości: zupa jest czerwona, piecze w język i mocno pachnie imbirem. Pomidory, cebula i bakłażan gotują się w całości razem z kurczakiem, potem idą do blendera i przez sito wracają do garnka. W Ghanie je się tę zupę z fufu, a przeziębionym podaje się ją tak jak u nas rosół.",
+  "chef_tip": "Jeśli rzadko jesz tak ostre potrawy, usuń z papryczek pestki albo daj tylko jedną. Wersję z koziną ugotuj na łopatce z kością i dolicz ok. 60 minut gotowania, zanim włożysz warzywa.",
+  "make_ahead": "Jak większość zup na mięsie, następnego dnia smakuje lepiej. W lodówce możesz ją trzymać 3 dni, w zamrażarce 3 miesiące.",
+  "pairing": "Bezalkoholowe piwo imbirowe albo zimny lager.",
+  "inspired_by": "kuchnia domowa ludu Akan"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [1, "", "whole chicken", "about 1500 g, cut into 12 pieces on the bone", "kurczak (cały)", "ok. 1500 g, podzielony na 12 kawałków z kością"],
+   [40, "g", "fresh ginger", "peeled, sliced", "świeży imbir", "obrany, w plasterkach"],
+   [4, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [2, "", "onions", "about 300 g in total, peeled", "cebule", "razem ok. 300 g, obrane"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [2000, "ml", "water", "", "woda", ""],
+   [500, "g", "tomatoes", "ripe, whole", "pomidory", "dojrzałe, w całości"],
+   [1, "", "aubergine", "about 300 g, peeled, halved; or the same weight of small garden eggs", "bakłażan", "ok. 300 g, obrany, przekrojony na pół; albo tyle samo małych białych bakłażanów afrykańskich"],
+   [2, "", "Scotch bonnet chillies", "stalks removed", "papryczki scotch bonnet", "bez ogonków; mogą być habanero"],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Blend the seasoning", "Blend the ginger, garlic and one of the onions with 100 ml of the water to a smooth paste. Put the chicken in a large pot and rub it with the paste and the salt."],
+   "pl": ["Zmiksuj przyprawy", "Imbir, czosnek i jedną cebulę zmiksuj ze 100 ml wody na gładką pastę. Kawałki kurczaka włóż do dużego garnka i natrzyj pastą oraz solą."]},
+  {"timer": 10,
+   "en": ["Steam the chicken", "Cover the pot and set it over medium heat for 10 minutes, turning the pieces twice. The chicken cooks in its own juices and takes on the ginger; no oil is needed."],
+   "pl": ["Podduś kurczaka", "Przykryj garnek i duś 10 minut na średnim ogniu, dwa razy obracając kawałki. Mięso puści sok i nasiąknie imbirem, więc oleju tu nie trzeba."]},
+  {"timer": 20,
+   "en": ["Boil the vegetables", "Pour in the remaining 1900 ml of water and add the whole tomatoes, the second onion, the aubergine, chillies and bay leaves. Bring to the boil, skim and simmer for 20 minutes, until the vegetables are completely soft."],
+   "pl": ["Ugotuj warzywa", "Wlej pozostałe 1900 ml wody, włóż całe pomidory, drugą cebulę, bakłażana, papryczki i liście laurowe. Zagotuj, zbierz pianę i gotuj 20 minut na małym ogniu, aż warzywa zupełnie zmiękną."]},
+  {"timer": null,
+   "en": ["Blend and strain", "Lift the vegetables out with a slotted spoon; leave the chicken and bay leaves in the pot. Blend the soft vegetables with the tomato purée and a ladle of broth, holding the lid down with a cloth, then press through a fine sieve back into the soup."],
+   "pl": ["Zmiksuj i przetrzyj", "Warzywa wyjmij łyżką cedzakową, a kurczaka i liście laurowe zostaw w garnku. Miękkie warzywa zmiksuj z koncentratem i chochlą wywaru, przytrzymując pokrywkę blendera przez ściereczkę. Mus przetrzyj przez gęste sito prosto do zupy."]},
+  {"timer": 30,
+   "en": ["Simmer until done", "Simmer half-covered for 25–30 minutes, until the chicken is tender (at least 74°C) and the raw tomato smell has gone. The soup should run off the spoon like broth; thin it with a little hot water if it does not."],
+   "pl": ["Gotuj do miękkości", "Gotuj pod uchyloną pokrywką 25–30 minut, aż kurczak będzie miękki (co najmniej 74°C w środku), a zapach surowych pomidorów zniknie. Zupa ma spływać z łyżki jak rosół. Jeśli jest gęstsza, dolej trochę gorącej wody."]},
+  {"timer": null,
+   "en": ["Skim and serve", "Spoon off excess fat, take out the bay leaves and check the salt. Put two pieces of chicken in each deep bowl and ladle the very hot soup over them."],
+   "pl": ["Odtłuść i podaj", "Zbierz z wierzchu nadmiar tłuszczu, wyjmij liście laurowe i sprawdź, czy zupa jest dość słona. Do każdej głębokiej miski włóż dwa kawałki kurczaka i zalej bardzo gorącym wywarem."]}
+ ]
+}

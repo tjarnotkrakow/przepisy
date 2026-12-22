@@ -1,0 +1,83 @@
+{
+ "slug": "cioppino",
+ "category": "Soup",
+ "country": "United States",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 50, "rest": 0},
+ "serves": 6,
+ "kcal_est": 470,
+ "en": {
+  "title": "Cioppino",
+  "subtitle": "San Francisco soup of fish, mussels, prawns and squid in tomato and white wine",
+  "cuisine": "American",
+  "tags": ["seafood", "fish", "for guests", "light"],
+  "intro": "Italian fishermen in San Francisco cooked this from whatever was left of the day's catch, and the name probably comes from ciuppin, a fish soup from Liguria. It is brighter and more tomatoey than French bouillabaisse, with fennel in the base and a mild prickle of chilli. In season Dungeness crab goes in as well. Toasted sourdough, the city's own bread, is there to mop up the broth.",
+  "chef_tip": "Seafood cooks in minutes and toughens just as fast, so finish the tomato base first and add the fish only when everyone is ready to sit down. Buy live mussels on the day you mean to cook them; they should smell of the sea and nothing else.",
+  "make_ahead": "The tomato base can be made 2 days ahead, or frozen for 2 months. Bring it back to a simmer and cook the seafood in it just before serving.",
+  "pairing": "The same dry white wine that went into the pot, or sparkling water with lemon.",
+  "inspired_by": "Italian fishing families of San Francisco"
+ },
+ "pl": {
+  "title": "Cioppino",
+  "subtitle": "Zupa rybna z San Francisco z mulami, krewetkami i kalmarami w pomidorach i białym winie",
+  "cuisine": "amerykańska",
+  "tags": ["owoce morza", "ryby", "dla gości", "lekkie"],
+  "intro": "Gotowali ją włoscy rybacy w San Francisco z tego, co zostało z połowu, a nazwa pochodzi zapewne od ciuppin, zupy rybnej z Ligurii. Jest bardziej pomidorowa niż francuska bouillabaisse, lekko pikantna i pachnie koprem włoskim. W sezonie wrzuca się do niej także kraba. Podaje się ją z grzankami z chleba na zakwasie, którymi na koniec wyciera się talerz.",
+  "chef_tip": "Ryby i owoce morza dochodzą w kilka minut i równie szybko twardnieją. Ugotuj najpierw całą bazę, a resztę wrzuć dopiero wtedy, gdy goście siadają do stołu. Żywe mule kup w dniu gotowania; powinny pachnieć morzem i niczym więcej.",
+  "make_ahead": "Bazę pomidorową możesz ugotować 2 dni wcześniej albo zamrozić na 2 miesiące. Przed podaniem zagotuj ją i dopiero wtedy dodaj ryby i owoce morza.",
+  "pairing": "To samo białe wytrawne wino, które trafiło do garnka, albo woda gazowana z cytryną.",
+  "inspired_by": "kuchnia włoskich rybaków z San Francisco"
+ },
+ "ingredients": [
+  {"en": "For the tomato base", "pl": "Baza pomidorowa", "items": [
+   [4, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "onion", "about 150 g, finely chopped", "cebula", "około 150 g, drobno posiekana"],
+   [1, "", "fennel bulb", "about 250 g, finely chopped, fronds saved", "bulwa kopru włoskiego", "około 250 g, drobno posiekana; zielone listki odłożone"],
+   [4, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [0.5, "tsp", "chilli flakes", "", "płatki chili", ""],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [250, "ml", "dry white wine", "", "białe wino wytrawne", ""],
+   [800, "g", "tinned plum tomatoes", "2 tins, crushed by hand", "pomidory całe z puszki", "2 puszki, rozgniecione w dłoni"],
+   [700, "ml", "fish stock", "or vegetable stock", "bulion rybny", "albo warzywny"],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [1, "tsp", "dried oregano", "", "suszone oregano", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the seafood", "pl": "Ryby i owoce morza", "items": [
+   [600, "g", "mussels", "live, in their shells", "omułki", "czyli mule, żywe, w muszlach"],
+   [500, "g", "white fish fillet", "cod, halibut or monkfish, skinless, in 4 cm chunks", "filet z białej ryby", "dorsz, halibut albo żabnica, bez skóry, w kawałkach 4 cm"],
+   [300, "g", "raw prawns", "peeled and deveined", "surowe krewetki obrane", "oczyszczone z ciemnej żyłki"],
+   [250, "g", "squid", "cleaned, cut into 1 cm rings", "kalmary", "oczyszczone, w krążkach grubości 1 cm"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [240, "g", "sourdough bread", "6 slices", "chleb na zakwasie", "6 kromek"],
+   [1, "", "garlic clove", "halved", "ząbek czosnku", "przekrojony na pół"],
+   [20, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [1, "", "lemon", "cut into 6 wedges", "cytryna", "pokrojona na 6 cząstek"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Clean the mussels", "Rinse the mussels under cold water, scrub them and pull off the beards. Tap any that are open on the worktop: if they do not close, throw them away, along with any that are cracked. Keep them in the fridge under a damp cloth, together with the fish, prawns and squid."],
+   "pl": ["Oczyść mule", "Opłucz mule w zimnej wodzie, wyszoruj i oderwij włókniste „brody”. Otwarte postukaj o blat. Te, które się nie zamkną, wyrzuć razem z pękniętymi. Resztę trzymaj w lodówce pod wilgotną ściereczką, podobnie jak rybę, krewetki i kalmary."]},
+  {"timer": 10,
+   "en": ["Soften the vegetables", "Heat the olive oil in a large wide pot over a medium-low heat. Add the onion, fennel and salt and cook for 10 minutes, stirring, until soft and sweet but not brown."],
+   "pl": ["Zeszklij warzywa", "W dużym, szerokim garnku rozgrzej oliwę na niezbyt dużym ogniu. Wrzuć cebulę i koper włoski, posól i smaż 10 minut, mieszając. Warzywa mają zmięknąć i zrobić się słodkie, ale się nie zrumienić."]},
+  {"timer": 5,
+   "en": ["Add the wine", "Stir in the chopped garlic, chilli flakes and tomato purée and fry for 2 minutes, until the purée turns brick red. Pour in the wine and boil hard for 3 minutes, until it has reduced by half."],
+   "pl": ["Wlej wino", "Dodaj posiekany czosnek, płatki chili i koncentrat. Smaż 2 minuty, aż koncentrat ściemnieje. Wlej wino i gotuj 3 minuty na dużym ogniu, żeby odparowało do połowy."]},
+  {"timer": 25,
+   "en": ["Simmer the base", "Add the crushed tomatoes, fish stock, bay leaf and oregano. Simmer half covered for 25 minutes, until the soup tastes rounded and has thickened slightly. Taste for salt, remembering that the mussels will add more."],
+   "pl": ["Ugotuj bazę", "Dodaj pomidory, bulion rybny, liść laurowy i oregano. Gotuj 25 minut na małym ogniu pod uchyloną pokrywką, aż zupa trochę zgęstnieje, a pomidory stracą surowy smak. Z soleniem uważaj, bo mule też są słone."]},
+  {"timer": 5,
+   "en": ["Toast the bread", "While the base cooks, toast the sourdough under a hot grill or in a dry pan until charred at the edges. Rub the hot slices with the cut side of the halved garlic clove."],
+   "pl": ["Zrób grzanki", "Tymczasem opiecz kromki chleba pod grillem w piekarniku albo na suchej patelni, aż brzegi mocno się przyrumienią. Gorące natrzyj przekrojonym ząbkiem czosnku."]},
+  {"timer": 7,
+   "en": ["Cook the seafood", "Bring the soup to a lively simmer and add the mussels and fish. Cover and cook for 4 minutes. Push the prawns and squid under the surface, cover and cook for 2–3 minutes more, until the prawns are pink, the fish flakes and the mussels are open. Discard any that stay shut."],
+   "pl": ["Dodaj ryby i owoce morza", "Zagotuj zupę, włóż mule i rybę, przykryj i gotuj 4 minuty. Zanurz w niej krewetki i kalmary, znowu przykryj i trzymaj na ogniu jeszcze 2–3 minuty. Krewetki mają być różowe, ryba ma się rozdzielać na płatki, a mule muszą się otworzyć. Te, które zostały zamknięte, wyrzuć."]},
+  {"timer": null,
+   "en": ["Serve", "Stir gently so the fish stays in chunks and take out the bay leaf. Ladle into deep bowls, sharing out the seafood, and scatter with the parsley and fennel fronds. Serve with the garlic toast, lemon wedges and an empty bowl for the shells."],
+   "pl": ["Podaj", "Wyjmij liść laurowy i zamieszaj zupę delikatnie, żeby nie rozbić ryby. Rozlej do głębokich talerzy, pilnując, by każdy dostał wszystkiego po trochu, i posyp natką oraz listkami kopru. Podaj z grzankami i cytryną, a na stole postaw miskę na muszle."]}
+ ]
+}

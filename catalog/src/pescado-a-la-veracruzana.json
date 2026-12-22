@@ -1,0 +1,78 @@
+{
+ "slug": "pescado-a-la-veracruzana",
+ "category": "Main",
+ "country": "Mexico",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 40, "rest": 0},
+ "serves": 4,
+ "kcal_est": 560,
+ "en": {
+  "title": "Pescado a la veracruzana",
+  "subtitle": "White fish simmered in tomato sauce with green olives, capers and pickled jalapeños",
+  "cuisine": "Mexican",
+  "tags": ["fish", "light", "weeknight", "sauce"],
+  "intro": "Veracruz was the port where Spanish ships came in, and the sauce shows it: olives, capers and olive oil from one side of the Atlantic, tomatoes and jalapeños from the other. It is salty, sour and only slightly hot. On the coast they make it with a whole red snapper; with cod fillets it is an easy dinner, ready in the time the rice needs.",
+  "chef_tip": "Salt the sauce at the very end, because olives, capers and jalapeños bring plenty of their own. In winter use tinned plum tomatoes instead of pale fresh ones. Zander or sea bass work just as well as cod.",
+  "make_ahead": "The sauce keeps for 3 days in the fridge and freezes well for 3 months. Warm it up and cook the fish in it just before serving.",
+  "pairing": "A dry white wine such as Albariño, or a light lager with lime.",
+  "inspired_by": "home cooking on the Gulf of Mexico"
+ },
+ "pl": {
+  "title": "Pescado a la veracruzana",
+  "subtitle": "Biała ryba duszona w sosie pomidorowym z oliwkami, kaparami i marynowanym jalapeño",
+  "cuisine": "meksykańska",
+  "tags": ["ryby", "lekkie", "na co dzień", "z sosem"],
+  "intro": "Do portu w Veracruz przypływały hiszpańskie statki i w tym sosie od razu to widać: oliwki, kapary i oliwa są zza oceanu, pomidory i jalapeño – miejscowe. Jest słony, kwaskowy i tylko trochę ostry. Nad Zatoką Meksykańską dusi się w nim całego lucjana. Z filetami z dorsza to szybki obiad, gotowy w tym samym czasie co ryż.",
+  "chef_tip": "Sos posól dopiero na końcu, bo oliwki, kapary i jalapeño są już słone. Zimą lepsze od bladych świeżych pomidorów będą całe pomidory z puszki. Zamiast dorsza możesz wziąć sandacza albo labraksa.",
+  "make_ahead": "Sam sos postoi 3 dni w lodówce, a w zamrażarce 3 miesiące. Przed obiadem podgrzej go i dopiero wtedy włóż rybę.",
+  "pairing": "Wytrawne białe wino, np. albariño, albo lekki lager z limonką.",
+  "inspired_by": "kuchnia domowa znad Zatoki Meksykańskiej"
+ },
+ "ingredients": [
+  {"en": "For the fish", "pl": "Ryba", "items": [
+   [600, "g", "cod fillet", "4 pieces, skinned", "filet z dorsza", "4 kawałki bez skóry"],
+   [2, "tbsp", "lime juice", "", "sok z limonki", ""],
+   [1, "tsp", "fine sea salt", "for the fish, sauce and rice", "drobna sól morska", "do ryby, sosu i ryżu"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [3, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "white onion", "about 150 g, thinly sliced", "biała cebula", "około 150 g, w cienkich piórkach"],
+   [3, "", "garlic cloves", "thinly sliced", "ząbki czosnku", "w cienkich plasterkach"],
+   [800, "g", "tomatoes", "ripe, peeled and chopped", "pomidory", "dojrzałe, obrane ze skórki i pokrojone"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [1, "tsp", "Mexican oregano", "or ordinary dried oregano", "oregano meksykańskie", "albo zwykłe suszone oregano"],
+   [80, "g", "green olives", "pitted, halved", "zielone oliwki", "bez pestek, przekrojone na pół"],
+   [2, "tbsp", "capers", "drained", "kapary", "odsączone"],
+   [40, "g", "pickled chillies", "jalapeños, sliced, plus 1 tablespoon of their brine", "marynowane ostre papryczki", "jalapeño w plasterkach i 1 łyżka zalewy"],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [280, "g", "long-grain rice", "", "ryż długoziarnisty", ""],
+   [500, "ml", "water", "for the rice", "woda", "do ryżu"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Season the fish", "Pat the cod dry, rub it with the lime juice and half of the salt and keep it in the fridge while you make the sauce. The salt firms up the flesh, so the fillets hold together later."],
+   "pl": ["Dopraw rybę", "Osusz dorsza, natrzyj go sokiem z limonki i połową soli, włóż do lodówki na czas gotowania sosu. Sól usztywni mięso i filety nie rozpadną się podczas duszenia."]},
+  {"timer": 10,
+   "en": ["Soften the onion", "Heat the olive oil in a wide pan with a lid. Fry the onion over medium heat for 8 minutes, until soft and just starting to colour, then add the garlic and cook for another 2 minutes."],
+   "pl": ["Zeszklij cebulę", "Na szerokiej patelni, do której masz pokrywkę, rozgrzej oliwę. Smaż cebulę 8 minut na średnim ogniu, aż zmięknie i zacznie się złocić. Dorzuć czosnek i smaż jeszcze 2 minuty."]},
+  {"timer": 12,
+   "en": ["Simmer the tomatoes", "Add the tomatoes, bay leaves and oregano. Simmer uncovered for about 12 minutes, stirring now and then, until the tomatoes have collapsed and most of the watery juice has gone."],
+   "pl": ["Odparuj pomidory", "Dodaj pomidory, liście laurowe i oregano. Gotuj bez przykrycia około 12 minut, czasem zamieszaj, aż pomidory się rozpadną, a wodnisty sok prawie zniknie."]},
+  {"timer": 25,
+   "en": ["Cook the rice", "Meanwhile rinse the rice, put it in a pan with the water and a quarter of the salt and bring to the boil. Cover, cook over the lowest heat for 15 minutes and leave off the heat, still covered, for 10 minutes."],
+   "pl": ["Ugotuj ryż", "Gdy sos się gotuje, opłucz ryż, zalej wodą, dodaj jedną czwartą soli i zagotuj. Przykryj, trzymaj 15 minut na najmniejszym ogniu, a potem zostaw na 10 minut pod przykryciem, już bez grzania."]},
+  {"timer": 5,
+   "en": ["Add the olives and capers", "Stir the olives, capers, pickled chillies and the spoonful of brine into the sauce and cook for 5 minutes. Taste, and only now add as much of the remaining salt as it needs."],
+   "pl": ["Dodaj oliwki i kapary", "Wmieszaj do sosu oliwki, kapary, jalapeño i łyżkę zalewy, gotuj 5 minut. Spróbuj i dopiero teraz dosól resztą soli, jeśli trzeba."]},
+  {"timer": 8,
+   "en": ["Cook the fish in the sauce", "Lay the cod in the sauce and spoon some over the top. Cover and simmer over low heat for 7–8 minutes, depending on the thickness, without turning. The fish is done when it is opaque and comes apart in large flakes."],
+   "pl": ["Uduś rybę", "Ułóż dorsza w sosie i trochę nim polej z wierzchu. Przykryj i duś na małym ogniu 7–8 minut, zależnie od grubości, bez odwracania. Ryba jest gotowa, gdy zbieleje w środku i daje się rozdzielić na duże płatki."]},
+  {"timer": null,
+   "en": ["Serve", "Take out the bay leaves and scatter with parsley. Lift the fillets carefully with a wide spatula onto the rice and pour the sauce over and around them."],
+   "pl": ["Podaj", "Wyjmij liście laurowe i posyp danie natką. Szeroką łopatką ostrożnie przełóż filety na ryż i polej sosem."]}
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "boxty",
+ "category": "Starter",
+ "country": "Ireland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 45, "rest": 15},
+ "serves": 4,
+ "kcal_est": 480,
+ "en": {
+  "title": "Boxty with Chive Crème Fraîche",
+  "subtitle": "Irish pancakes of mashed and grated raw potato, fried until crisp",
+  "cuisine": "Irish",
+  "tags": ["potatoes", "fried", "brunch"],
+  "intro": "Boxty comes from the north-western counties of Ireland, where a rhyme claims that a girl who cannot make it will never find a husband. The batter mixes mashed potato with raw grated potato, so the pancakes are soft inside and crisp at the edges. A cold chive sauce goes well with them, and so does a fried egg.",
+  "chef_tip": "Squeeze the grated potato as hard as you can, in a clean tea towel. The drier it is, the crisper the edges. Choose floury potatoes, the kind that fall apart when boiled.",
+  "make_ahead": "The chive sauce keeps for 2 days in the fridge. Cooked boxty can be reheated for 5 minutes in a 180°C fan oven until crisp again.",
+  "pairing": "A pale ale, dry cider or a glass of cold buttermilk.",
+  "inspired_by": "Irish farmhouse cooking"
+ },
+ "pl": {
+  "title": "Boxty z sosem szczypiorkowym",
+  "subtitle": "Irlandzkie placki z gotowanych i surowych ziemniaków z zimnym sosem z crème fraîche",
+  "cuisine": "irlandzka",
+  "tags": ["ziemniaki", "smażone", "na brunch"],
+  "intro": "Boxty pochodzą z północno-zachodnich hrabstw Irlandii, gdzie według znanej rymowanki dziewczyna, która nie umie ich usmażyć, nie znajdzie męża. Do ciasta idzie i ziemniaczane purée, i surowe tarte ziemniaki, dlatego placki są miękkie w środku i chrupiące na brzegach. Podaje się je z zimnym sosem szczypiorkowym, dobre są też z jajkiem sadzonym.",
+  "chef_tip": "Starte ziemniaki odciśnij w ściereczce tak mocno, jak się da. Im mniej w nich wody, tym bardziej chrupiące będą brzegi. Wybierz ziemniaki mączyste, takie, które rozsypują się podczas gotowania.",
+  "make_ahead": "Sos szczypiorkowy wytrzyma w lodówce 2 dni. Usmażone placki odgrzej przez 5 minut w piekarniku nagrzanym do 180°C z termoobiegiem, a znów będą chrupiące.",
+  "pairing": "Piwo pale ale, wytrawny cydr albo szklanka zimnej maślanki.",
+  "inspired_by": "irlandzka kuchnia wiejska"
+ },
+ "ingredients": [
+  {"en": "For the boxty", "pl": "Placki", "items": [
+   [500, "g", "floury potatoes", "such as Maris Piper or King Edward", "ziemniaki mączyste", "typ C lub B-C"],
+   [150, "g", "plain flour", "", "mąka pszenna", ""],
+   [120, "ml", "buttermilk", "", "maślanka", ""],
+   [1, "", "egg", "", "jajko", ""],
+   [1, "tsp", "fine sea salt", "plus extra for the cooking water", "drobna sól morska", "i trochę do gotowania ziemniaków"],
+   [null, "", "ground white pepper", "to taste", "mielony biały pieprz", "do smaku"],
+   [3, "tbsp", "vegetable oil", "for frying", "olej roślinny", "do smażenia"]
+  ]},
+  {"en": "For the chive crème fraîche", "pl": "Sos szczypiorkowy", "items": [
+   [150, "g", "crème fraîche", "or thick soured cream", "crème fraîche", "albo gęsta śmietana 18%"],
+   [20, "g", "chives", "finely chopped", "szczypiorek", "drobno posiekany"],
+   [1, "tsp", "lemon juice", "", "sok z cytryny", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "ground black pepper", "to taste", "mielony czarny pieprz", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 18,
+   "en": ["Boil and mash the potatoes", "Peel 300 g of the potatoes, cut into quarters and boil in salted water for 15–18 minutes, until completely tender. Drain, return to the pan over a low heat for 1 minute to dry out, then mash until smooth and leave to cool a little."],
+   "pl": ["Ugotuj i rozgnieć ziemniaki", "Obierz 300 g ziemniaków, pokrój na ćwiartki i gotuj w osolonej wodzie 15–18 minut, aż będą zupełnie miękkie. Odcedź, postaw garnek jeszcze na 1 minutę na małym ogniu, żeby ziemniaki odparowały, po czym rozgnieć je na gładko i lekko przestudź."]},
+  {"timer": null,
+   "en": ["Grate the raw potatoes", "Peel the remaining 200 g of potatoes and grate them coarsely. Wrap in a clean tea towel and wring hard over the sink. You should be left with about 120 g of fairly dry shreds."],
+   "pl": ["Zetrzyj surowe ziemniaki", "Obierz pozostałe 200 g ziemniaków i zetrzyj na tarce o grubych oczkach. Zawiń w czystą ściereczkę i mocno wyciśnij nad zlewem. Powinno zostać około 120 g dość suchych wiórków."]},
+  {"timer": 15,
+   "en": ["Mix the batter", "Put the mash, grated potato, flour, buttermilk, egg, salt and a pinch of white pepper in a bowl and stir with a fork just until combined. The batter should be thick and slightly sticky. Cover and leave to rest for 15 minutes."],
+   "pl": ["Wymieszaj ciasto", "Do miski włóż purée, odciśnięte ziemniaki, mąkę, maślankę, jajko, sól i szczyptę białego pieprzu. Wymieszaj widelcem, tylko do połączenia składników. Ciasto ma być gęste i trochę lepkie. Przykryj i odstaw na 15 minut."]},
+  {"timer": null,
+   "en": ["Make the chive sauce", "Stir the crème fraîche with the chives and lemon juice, season with salt and black pepper and put in the fridge until you are ready to serve."],
+   "pl": ["Zrób sos szczypiorkowy", "Wymieszaj crème fraîche ze szczypiorkiem i sokiem z cytryny, dopraw solą i czarnym pieprzem. Wstaw do lodówki, aż placki będą gotowe."]},
+  {"timer": 8,
+   "en": ["Fry the first batch", "Heat 1 tbsp of the vegetable oil in a large non-stick frying pan over a medium-high heat. For each pancake spoon in 2 heaped tbsp of batter (about 60 g) and flatten it into a round about 8 cm across. Fry 3–4 at a time for 3–4 minutes on each side, until deep golden and crisp."],
+   "pl": ["Usmaż pierwszą porcję", "Na dużej patelni z nieprzywierającą powłoką rozgrzej 1 łyżkę oleju na dość dużym ogniu. Na każdy placek nałóż 2 czubate łyżki ciasta (około 60 g) i spłaszcz do średnicy około 8 cm. Smaż 3–4 sztuki naraz, po 3–4 minuty z każdej strony, aż będą złotobrązowe i chrupiące."]},
+  {"timer": null,
+   "en": ["Fry the rest", "Keep the cooked boxty warm on a rack in a 100°C fan oven. Fry the remaining batter in the same way, adding a little oil before each batch. You should get about 12 pancakes."],
+   "pl": ["Usmaż resztę", "Gotowe placki trzymaj na kratce w piekarniku nagrzanym do 100°C z termoobiegiem. Resztę ciasta usmaż tak samo, przed każdą porcją dolewając trochę oleju. Powinno wyjść około 12 placków."]},
+  {"timer": null,
+   "en": ["Serve", "Serve the boxty straight away, 3 per person, with the cold chive sauce on the side."],
+   "pl": ["Podaj", "Podawaj od razu, po 3 placki na osobę, z zimnym sosem szczypiorkowym."]}
+ ]
+}

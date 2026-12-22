@@ -1,0 +1,89 @@
+{
+ "slug": "koshari",
+ "category": "Main",
+ "country": "Egypt",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 80, "rest": 10},
+ "serves": 6,
+ "kcal_est": 640,
+ "en": {
+  "title": "Koshari",
+  "subtitle": "Rice, lentils, macaroni and chickpeas with spiced tomato sauce and crisp onions",
+  "cuisine": "Egyptian",
+  "tags": ["vegan", "street food", "budget", "lentils"],
+  "intro": "Cairo has whole restaurants that sell nothing but koshari, and the cooks fill the bowls at a speed that is a show in itself. On paper it is a pile of starch; in the bowl it works because of what goes on top: a sharp tomato sauce, a garlic and vinegar splash called dakka, and onions fried until dark and brittle.",
+  "chef_tip": "Fry the onions first and keep the oil. A few spoonfuls of it in the rice and the sauce give the whole bowl its flavour. Take the onions out when they are golden brown, because they darken further as they cool; left in the oil too long they turn bitter.",
+  "make_ahead": "The sauce and dakka keep for 4 days in the fridge, and the fried onions for 3 days in a closed jar. The rice with lentils reheats well with a splash of water.",
+  "pairing": "Iced hibiscus tea (karkade), or water with lemon.",
+  "inspired_by": "koshari shops in Cairo"
+ },
+ "pl": {
+  "title": "Koshari",
+  "subtitle": "Ryż, soczewica, makaron i ciecierzyca z pikantnym sosem pomidorowym i chrupiącą cebulą",
+  "cuisine": "egipska",
+  "tags": ["wegańskie", "street food", "tanie", "soczewica"],
+  "intro": "W Kairze są lokale, które nie sprzedają nic poza koshari, a kucharze napełniają miski w takim tempie, że samo patrzenie jest rozrywką. Ryż z makaronem w jednej misce brzmi dziwnie, dopóki nie dojdą dodatki: kwaskowy sos pomidorowy, dakka z czosnku i octu oraz cebula usmażona na ciemno i na chrupko.",
+  "chef_tip": "Zacznij od cebuli i nie wylewaj oleju, bo to kilka łyżek tego tłuszczu daje smak ryżowi i sosowi. Wyjmij cebulę, gdy jest złotobrązowa. Na sicie jeszcze ściemnieje, a przetrzymana w oleju będzie gorzka.",
+  "make_ahead": "Sos i dakka postoją w lodówce 4 dni, a usmażona cebula 3 dni w zakręconym słoiku. Ryż z soczewicą dobrze się odgrzewa, trzeba go tylko skropić wodą.",
+  "pairing": "Mrożony napar z hibiskusa, czyli karkade, albo woda z cytryną.",
+  "inspired_by": "bary z koshari w Kairze"
+ },
+ "ingredients": [
+  {"en": "For the crisp onions", "pl": "Chrupiąca cebula", "items": [
+   [4, "", "onions", "in thin rings, about 500 g in total", "cebule", "w cienkich krążkach, łącznie ok. 500 g"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [300, "ml", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"]
+  ]},
+  {"en": "For the tomato sauce", "pl": "Sos pomidorowy", "items": [
+   [4, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [0.5, "tsp", "chilli flakes", "or more, to taste", "płatki chili", "albo więcej, do smaku"],
+   [700, "g", "passata", "", "passata pomidorowa", ""],
+   [1, "tbsp", "white wine vinegar", "", "ocet z białego wina", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the dakka", "pl": "Dakka", "items": [
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "roztarte"],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [4, "tbsp", "white wine vinegar", "", "ocet z białego wina", ""],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [100, "ml", "boiling water", "", "wrzątek", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the rice, lentils and pasta", "pl": "Ryż, soczewica i makaron", "items": [
+   [200, "g", "brown lentils", "rinsed", "brązowa soczewica", "opłukana"],
+   [50, "g", "vermicelli", "egg-free, broken into 2 cm pieces", "makaron nitki", "bez jajek, połamany na kawałki po 2 cm"],
+   [250, "g", "short-grain rice", "Egyptian, or any round-grain rice, rinsed", "ryż krótkoziarnisty", "egipski albo inny okrągłoziarnisty, opłukany"],
+   [550, "ml", "water", "hot, plus more for boiling", "woda", "gorąca, i dodatkowo do gotowania"],
+   [1, "tsp", "fine sea salt", "plus more for the pasta water", "drobna sól morska", "i trochę do gotowania makaronu"],
+   [200, "g", "macaroni", "small, egg-free", "makaron kolanka", "mały, bez jajek"],
+   [240, "g", "tinned chickpeas", "drained weight", "ciecierzyca z puszki", "waga po odsączeniu"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Fry the onions", "Toss the onion rings with ½ teaspoon of salt and the flour and shake off the excess. Heat the sunflower oil to 170°C in a wide pan and fry the onions in two batches, 8–10 minutes each, stirring, until golden brown. Drain on a sieve, then on kitchen paper. Keep the oil."],
+   "pl": ["Usmaż cebulę", "Wymieszaj krążki cebuli z ½ łyżeczki soli i mąką, strząśnij nadmiar. W szerokim rondlu rozgrzej olej słonecznikowy do 170°C i smaż cebulę w dwóch partiach po 8–10 minut, mieszając, aż będzie złotobrązowa. Odsącz ją na sicie, a potem na ręczniku papierowym. Oleju nie wylewaj."]},
+  {"timer": 20,
+   "en": ["Cook the tomato sauce", "Warm 2 tablespoons of the onion oil in a saucepan and fry the chopped garlic for 30 seconds. Add 1 teaspoon of cumin, the coriander and chilli flakes, then the passata, 1 tablespoon of vinegar and 1 teaspoon of salt. Simmer for 20 minutes, until slightly thickened."],
+   "pl": ["Ugotuj sos", "Podgrzej w rondlu 2 łyżki oleju po cebuli i podsmaż posiekany czosnek przez 30 sekund. Dodaj 1 łyżeczkę kminu, kolendrę i płatki chili, a po chwili passatę, 1 łyżkę octu i 1 łyżeczkę soli. Gotuj na małym ogniu 20 minut, aż sos lekko zgęstnieje."]},
+  {"timer": null,
+   "en": ["Mix the dakka", "Put the crushed garlic, the second teaspoon of cumin, 4 tablespoons of vinegar, the lemon juice and ½ teaspoon of salt in a jar. Pour in the boiling water, stir and leave to stand until you serve."],
+   "pl": ["Zrób dakkę", "Do słoika włóż roztarty czosnek, drugą łyżeczkę kminu, 4 łyżki octu, sok z cytryny i ½ łyżeczki soli. Wlej wrzątek, zamieszaj i odstaw aż do podania."]},
+  {"timer": 15,
+   "en": ["Half-cook the lentils", "Cover the lentils with plenty of cold water, bring to the boil and simmer for 12–15 minutes. They should still be firm in the middle, because they will finish with the rice. Drain."],
+   "pl": ["Podgotuj soczewicę", "Zalej soczewicę dużą ilością zimnej wody, zagotuj i gotuj na małym ogniu 12–15 minut. W środku ma być jeszcze twardawa, bo dojdzie razem z ryżem. Odcedź."]},
+  {"timer": 25,
+   "en": ["Cook the rice with the lentils", "Heat 2 more tablespoons of the onion oil in a heavy pan and stir the vermicelli until brown. Add the rice, lentils, 550 ml of hot water and 1 teaspoon of salt. Bring to the boil, cover and cook on the lowest heat for 15 minutes. Take off the heat and leave covered for 10 minutes."],
+   "pl": ["Ugotuj ryż z soczewicą", "W garnku z grubym dnem rozgrzej kolejne 2 łyżki oleju po cebuli i mieszaj w nim nitki, aż zbrązowieją. Dodaj ryż, soczewicę, 550 ml gorącej wody i 1 łyżeczkę soli. Zagotuj, przykryj i gotuj na najmniejszym ogniu 15 minut. Zdejmij z ognia i zostaw pod przykryciem na 10 minut."]},
+  {"timer": 10,
+   "en": ["Boil the macaroni", "Meanwhile, boil the macaroni in salted water for the time given on the packet, usually 8–10 minutes. Add the chickpeas for the last minute to heat them through, and drain them together."],
+   "pl": ["Ugotuj makaron", "W tym czasie ugotuj kolanka w osolonej wodzie według opisu na opakowaniu, zwykle 8–10 minut. Na ostatnią minutę dorzuć ciecierzycę, żeby się zagrzała, i odcedź wszystko razem."]},
+  {"timer": null,
+   "en": ["Build the bowls", "Divide the rice and lentils among 6 bowls, then add the macaroni with the chickpeas. Spoon over the hot tomato sauce, 1–2 tablespoons of dakka and a big handful of onions. Everyone mixes their own bowl at the table and adds more dakka to taste."],
+   "pl": ["Ułóż warstwy", "Rozłóż ryż z soczewicą do 6 misek, na to daj makaron z ciecierzycą. Polej gorącym sosem i 1–2 łyżkami dakki, a na wierzch nasyp dużą garść cebuli. Każdy miesza swoją porcję sam i dolewa dakki, ile lubi."]}
+ ]
+}

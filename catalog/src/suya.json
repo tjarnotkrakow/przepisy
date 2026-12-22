@@ -1,0 +1,70 @@
+{
+ "slug": "suya",
+ "category": "Starter",
+ "country": "Nigeria",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 35, "cook": 15, "rest": 90},
+ "serves": 4,
+ "kcal_est": 420,
+ "en": {
+  "title": "Suya",
+  "subtitle": "Thin grilled beef skewers in peanut and chilli spice, with raw onion and tomato",
+  "cuisine": "Nigerian",
+  "tags": ["skewers", "street food", "spicy", "beef"],
+  "intro": "After dark the suya sellers of Nigerian towns light their charcoal and push skewers of beef into a ring around the fire. The meat is sliced very thin, coated in yaji, a dry mix of ground peanuts, ginger and chilli, and handed over in newspaper with raw onion. The outside is toasty and hot, the inside still juicy.",
+  "chef_tip": "Peanuts release oil as you grind them, and an oily yaji slides off the meat. Grind in short bursts and press the powder in kitchen paper until it is dry and loose.",
+  "make_ahead": "Yaji keeps for 2 weeks in a jar in the fridge, so make a double batch. The meat can sit in the spice overnight, but add its salt only an hour before grilling.",
+  "pairing": "A cold lager, or a glass of chilled hibiscus and ginger zobo.",
+  "inspired_by": "Hausa street grills in Kano and Lagos"
+ },
+ "pl": {
+  "title": "Suya",
+  "subtitle": "Cienkie szaszłyki wołowe w ostrej posypce z orzeszków ziemnych, z surową cebulą i pomidorem",
+  "cuisine": "nigeryjska",
+  "tags": ["szaszłyki", "street food", "ostre", "wołowina"],
+  "intro": "Po zmroku na ulicach nigeryjskich miast sprzedawcy suyi rozpalają węgiel i wbijają szaszłyki dookoła ognia. Wołowina jest pokrojona w bardzo cienkie plastry i obtoczona w yaji, suchej mieszance zmielonych orzeszków, imbiru i chili. Z wierzchu przypieka się na chrupko, w środku zostaje soczysta, a klient dostaje ją w gazecie, z krążkami surowej cebuli.",
+  "chef_tip": "Orzeszki miel krótkimi seriami, inaczej zrobi się z nich masło. Potem odciśnij proszek w ręczniku papierowym: im mniej w nim tłuszczu, tym lepiej trzyma się mięsa.",
+  "make_ahead": "Yaji można zrobić na zapas, w słoiku w lodówce wytrzyma 2 tygodnie. Mięso w przyprawach może leżeć całą noc, ale posól je dopiero na godzinę przed grillowaniem.",
+  "pairing": "Zimne jasne piwo albo schłodzony napar z hibiskusa z imbirem.",
+  "inspired_by": "uliczne grille Hausańczyków w Kano i Lagos"
+ },
+ "ingredients": [
+  {"en": "For the skewers", "pl": "Szaszłyki", "items": [
+   [600, "g", "sirloin steak", "in one piece, trimmed", "rostbef wołowy", "w jednym kawałku, oczyszczony z błon"],
+   [3, "tbsp", "groundnut oil", "", "olej arachidowy", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [12, "", "bamboo skewers", "soaked in water for 30 minutes", "patyczków do szaszłyków", "bambusowych, namoczonych przez 30 minut w wodzie"]
+  ]},
+  {"en": "For the yaji spice", "pl": "Przyprawa yaji", "items": [
+   [80, "g", "peanuts", "roasted and skinned", "orzeszki ziemne niesolone", "prażone, bez skórki"],
+   [1, "tbsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [2, "tsp", "ground ginger", "", "imbir mielony", ""],
+   [2, "tsp", "cayenne pepper", "1 tsp for a milder version", "pieprz cayenne", "1 łyżeczka, jeśli ma być łagodniej"],
+   [2, "tsp", "onion powder", "", "cebula w proszku", ""],
+   [1, "tsp", "garlic powder", "", "czosnek granulowany", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "", "red onion", "in thin rings", "czerwona cebula", "w cienkich krążkach"],
+   [200, "g", "tomatoes", "sliced", "pomidory", "w plasterkach"],
+   [150, "g", "white cabbage", "very finely shredded", "biała kapusta", "bardzo cienko poszatkowana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Firm up the beef", "Put the sirloin in the freezer for 30 minutes, until the surface is firm but the middle is not frozen. It will then slice cleanly. Soak the bamboo skewers in water at the same time."],
+   "pl": ["Podmroź mięso", "Włóż rostbef na 30 minut do zamrażarki. Ma stwardnieć z wierzchu, ale nie zamarznąć na kość. Taki łatwo pokroić w równe, cienkie plastry. W tym czasie namocz patyczki."]},
+  {"timer": null,
+   "en": ["Make the yaji", "Grind the peanuts in short bursts to a fine meal. Wrap it in kitchen paper and press hard to draw out the oil, then rub it loose with your fingers. Mix with the paprika, ginger, cayenne, onion powder and garlic powder. Set aside 2 tablespoons for serving."],
+   "pl": ["Przygotuj yaji", "Orzeszki zmiel pulsacyjnie na drobny proszek. Zawiń go w ręcznik papierowy i mocno ściśnij, żeby oddał tłuszcz, a potem rozetrzyj palcami. Wymieszaj z papryką, imbirem, pieprzem cayenne, cebulą w proszku i czosnkiem. Odłóż 2 łyżki do podania."]},
+  {"timer": 60,
+   "en": ["Slice, skewer and coat", "Cut the beef across the grain into slices 3 mm thick and about 4 cm wide. Thread them flat onto the 12 skewers. Rub with half the groundnut oil and the salt, then press the yaji on all sides. Cover and leave in the fridge for 60 minutes."],
+   "pl": ["Nadziej i obtocz", "Pokrój mięso w poprzek włókien na plastry grubości 3 mm i szerokości około 4 cm. Nabij je płasko na 12 patyczków, natrzyj połową oleju i solą, a potem dociśnij do nich yaji z każdej strony. Przykryj i odstaw do lodówki na 60 minut."]},
+  {"timer": 5,
+   "en": ["Grill fast", "Heat a charcoal grill or a ridged griddle pan until very hot. Drizzle the skewers with the remaining oil. Grill in batches for about 2 minutes on each side, until the edges are charred in places and the peanut coating smells toasted. Do not cook them for longer than 5 minutes or the thin meat will dry out."],
+   "pl": ["Grilluj krótko", "Mocno rozgrzej grill węglowy albo patelnię grillową. Skrop szaszłyki resztą oleju i piecz partiami, mniej więcej po 2 minuty z każdej strony, aż brzegi miejscami się przypieką, a orzeszki zapachną. Dłużej niż 5 minut nie warto: tak cienkie mięso szybko wysycha."]},
+  {"timer": null,
+   "en": ["Serve with raw vegetables", "Dust the hot skewers with the reserved yaji, 3 skewers per person. Pile the red onion, tomatoes and cabbage next to them and eat straight away."],
+   "pl": ["Podaj z surowymi warzywami", "Gorące szaszłyki posyp odłożonym yaji, po 3 sztuki na osobę. Obok połóż krążki cebuli, pomidory i kapustę. Jedz od razu."]}
+ ]
+}

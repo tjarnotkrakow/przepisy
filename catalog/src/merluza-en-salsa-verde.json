@@ -1,0 +1,73 @@
+{
+ "slug": "merluza-en-salsa-verde",
+ "category": "Main",
+ "country": "Spain",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 20, "rest": 30},
+ "serves": 4,
+ "kcal_est": 370,
+ "en": {
+  "title": "Merluza en Salsa Verde",
+  "subtitle": "Hake and clams in a light parsley, garlic and white wine sauce with peas",
+  "cuisine": "Spanish",
+  "tags": ["fish", "seafood", "light", "for guests"],
+  "intro": "There is no cream and no butter in this Basque sauce, only olive oil, wine, clam juices and a spoonful of flour, shaken in the pan until they turn into one glossy green liquid. Hake is soft and mild, so garlic and parsley set the flavour. Basque families cook it for Sunday lunch, and it is a common choice for Christmas Eve too.",
+  "chef_tip": "Keep the pan moving in small circles rather than stirring with a spoon. The gelatine from the hake skin binds the oil and wine, and the fillets stay whole. Cod loin or pollock can replace hake; add a minute or so for thicker pieces.",
+  "make_ahead": "The dish takes 20 minutes and should be eaten at once. Ahead of time you can purge the clams and chop the garlic and parsley; keep the clams in the fridge under a damp cloth for up to 6 hours.",
+  "pairing": "A glass of txakoli or albariño, and plain boiled potatoes or bread for the sauce.",
+  "inspired_by": "Basque home cooking"
+ },
+ "pl": {
+  "title": "Merluza en salsa verde",
+  "subtitle": "Morszczuk z małżami w lekkim sosie z natki, czosnku i białego wina, z zielonym groszkiem",
+  "cuisine": "hiszpańska",
+  "tags": ["ryby", "owoce morza", "lekkie", "dla gości"],
+  "intro": "W tym sosie nie ma ani śmietany, ani masła. Jest oliwa, wino, sok z małży i łyżka mąki, a potrząsanie patelnią łączy je w lśniącą, zieloną emulsję. Morszczuk ma delikatne mięso i łagodny smak, dlatego najmocniej czuć tu czosnek i natkę. Baskowie jedzą go w niedzielę na obiad, a często także w Wigilię.",
+  "chef_tip": "Zamiast mieszać łyżką, poruszaj patelnią małymi, kolistymi ruchami. Żelatyna ze skóry ryby połączy oliwę z winem, a filety zostaną w całości. Morszczuka możesz zastąpić polędwicą z dorsza albo czarniakiem; grubsze kawałki trzymaj na ogniu minutę dłużej.",
+  "make_ahead": "Całość zajmuje 20 minut i trzeba ją zjeść od razu. Wcześniej możesz oczyścić małże z piasku oraz posiekać czosnek i natkę. Małże przechowasz w lodówce pod wilgotną ściereczką do 6 godzin.",
+  "pairing": "Kieliszek txakoli albo albariño, do tego ziemniaki z wody lub chleb do sosu.",
+  "inspired_by": "baskijska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "Clams", "pl": "Małże", "items": [
+   [300, "g", "clams", "live, in their shells", "małże (vongole)", "żywe, w muszlach"],
+   [1000, "ml", "cold water", "for purging the clams", "zimna woda", "do wypłukania piasku"],
+   [2, "tbsp", "fine sea salt", "for purging the clams", "drobna sól morska", "do wypłukania piasku"]
+  ]},
+  {"en": "Fish and sauce", "pl": "Ryba i sos", "items": [
+   [4, "", "hake fillets", "skin on, about 180 g each", "filety z morszczuka", "ze skórą, po ok. 180 g"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [5, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [4, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [120, "ml", "dry white wine", "", "białe wino wytrawne", ""],
+   [200, "ml", "fish stock", "warm", "bulion rybny", "ciepły"],
+   [100, "g", "frozen peas", "thawed", "groszek mrożony", "rozmrożony"],
+   [25, "g", "flat-leaf parsley", "leaves only, finely chopped", "natka pietruszki", "same listki, drobno posiekane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Purge the clams", "Stir the 2 tablespoons of salt into the cold water, add the clams and leave them for 30 minutes so that they spit out their sand. Lift them out with your hands, leaving the grit behind, and rinse. Throw away any that are broken or stay open when tapped."],
+   "pl": ["Oczyść małże z piasku", "W zimnej wodzie rozpuść 2 łyżki soli, włóż małże i zostaw na 30 minut, żeby wypluły piasek. Wyjmij je ręką, bez zlewania wody, bo piasek leży na dnie, i opłucz. Wyrzuć pęknięte oraz te, które nie zamykają się po stuknięciu."]},
+  {"timer": null,
+   "en": ["Season the fish", "Take the hake out of the fridge 15 minutes before cooking. Feel for bones and pull them out with tweezers, pat the fillets dry and season both sides with 1 teaspoon of salt."],
+   "pl": ["Posól rybę", "Wyjmij morszczuka z lodówki 15 minut przed smażeniem. Sprawdź palcami, czy nie ma ości, i wyciągnij je pęsetą. Filety osusz i posól z obu stron, w sumie 1 łyżeczką soli."]},
+  {"timer": 3,
+   "en": ["Warm the garlic", "Put the olive oil and garlic in a wide pan, about 28 cm across, over a low heat. Cook for 2–3 minutes, until the garlic sizzles softly and smells sweet. Do not let it colour."],
+   "pl": ["Podgrzej czosnek", "Na szeroką patelnię (około 28 cm) wlej oliwę, dodaj czosnek i postaw na małym ogniu. Smaż 2–3 minuty, aż zacznie cicho skwierczeć i pachnieć. Ma zostać biały."]},
+  {"timer": 2,
+   "en": ["Start the sauce", "Stir in the flour and cook for 1 minute. Pour in the wine, let it bubble for 1 minute, then add the warm stock and half the parsley. Swirl the pan until the sauce is smooth and thin."],
+   "pl": ["Zrób bazę sosu", "Wsyp mąkę i smaż 1 minutę, mieszając. Wlej wino, gotuj 1 minutę, po czym dodaj ciepły bulion i połowę natki. Poruszaj patelnią, aż sos będzie gładki. Na razie powinien być rzadki."]},
+  {"timer": 4,
+   "en": ["Cook the hake", "Lay the fillets in the sauce, skin side up, and simmer gently for 4 minutes, moving the pan in small circles all the time. The sauce will turn cloudy and begin to thicken."],
+   "pl": ["Włóż morszczuka", "Ułóż filety w sosie skórą do góry i gotuj 4 minuty na małym ogniu, cały czas zataczając patelnią małe kółka. Sos zmętnieje i zacznie gęstnieć."]},
+  {"timer": 4,
+   "en": ["Add the clams and peas", "Turn the fillets carefully with a wide spatula. Tuck the clams and peas around them, cover and cook over medium heat for 3–4 minutes, until the clams open. The fish is ready when it is white throughout and flakes easily (about 60°C). Discard any clams that stay shut."],
+   "pl": ["Dodaj małże i groszek", "Szeroką łopatką ostrożnie odwróć filety. Dookoła rozłóż małże i groszek, przykryj i gotuj na średnim ogniu 3–4 minuty, aż muszle się otworzą. Ryba jest gotowa, gdy zrobi się biała w całym przekroju i łatwo się rozwarstwia (około 60°C). Zamknięte małże wyrzuć."]},
+  {"timer": null,
+   "en": ["Finish with parsley", "Take the pan off the heat, scatter in the remaining parsley and swirl for another half a minute, until the sauce looks glossy. Taste before adding salt, as the clams are salty. Serve in shallow bowls with plenty of sauce."],
+   "pl": ["Dokończ sos", "Zdejmij patelnię z ognia, wsyp resztę natki i poruszaj nią jeszcze pół minuty, aż sos zacznie błyszczeć. Zanim dosolisz, spróbuj, bo małże są słone. Podaj w głębokich talerzach i nie żałuj sosu."]}
+ ]
+}

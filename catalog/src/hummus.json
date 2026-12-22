@@ -1,0 +1,69 @@
+{
+ "slug": "hummus",
+ "category": "Starter",
+ "country": "Lebanon",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 75, "rest": 720},
+ "serves": 6,
+ "kcal_est": 350,
+ "en": {
+  "title": "Hummus",
+  "subtitle": "Smooth chickpea and tahini dip with lemon and olive oil",
+  "cuisine": "Lebanese",
+  "tags": ["dip", "vegan", "beans", "sharing"],
+  "intro": "Two things make hummus smooth: chickpeas cooked until they squash between your fingers, and ice water blended into plenty of tahini. In Lebanon it is served freshly made and generously covered with olive oil, with pitta instead of a spoon. Dried chickpeas take planning, but they taste much better than tinned.",
+  "chef_tip": "The tahini decides the flavour. Choose a pale, runny one made from hulled sesame, such as a Lebanese or Palestinian one; dark tahini from unhulled seeds is bitter. Stir it well, because the oil rises to the top.",
+  "make_ahead": "Hummus keeps for 4 days in a closed container in the fridge. Take it out an hour before serving and loosen it with a spoonful of water. The cooked chickpeas can be frozen.",
+  "pairing": "Raw vegetables, olives and pickles; to drink, mint lemonade or arak with ice water.",
+  "inspired_by": "the Lebanese mezze table"
+ },
+ "pl": {
+  "title": "Hummus",
+  "subtitle": "Gładka pasta z ciecierzycy i tahini z cytryną i oliwą",
+  "cuisine": "libańska",
+  "tags": ["pasta i dip", "wegańskie", "strączki", "do dzielenia się"],
+  "intro": "Hummus jest gładki dzięki dwóm rzeczom: ciecierzycy ugotowanej tak miękko, że rozgniata się w palcach, i lodowatej wodzie zmiksowanej z dużą ilością tahini. W Libanie trafia na stół zaraz po zrobieniu, obficie polany oliwą, a zamiast łyżki służy pita. O suchej ciecierzycy trzeba pomyśleć dzień wcześniej, ale jest dużo smaczniejsza niż ta z puszki.",
+  "chef_tip": "O smaku decyduje tahini. Wybierz jasne i płynne, z łuskanego sezamu, np. libańskie albo palestyńskie. Ciemne, z niełuskanego, jest gorzkie. Przed użyciem dobrze je wymieszaj, bo olej zbiera się na wierzchu.",
+  "make_ahead": "W zamkniętym pojemniku w lodówce hummus postoi 4 dni. Wyjmij go godzinę przed podaniem i rozrzedź łyżką wody. Ugotowaną ciecierzycę można zamrozić.",
+  "pairing": "Surowe warzywa, oliwki i pikle, a do picia lemoniada z miętą albo arak z lodowatą wodą.",
+  "inspired_by": "libański stół meze"
+ },
+ "ingredients": [
+  {"en": "For the chickpeas", "pl": "Ciecierzyca", "items": [
+   [200, "g", "dried chickpeas", "", "sucha ciecierzyca", ""],
+   [1, "tsp", "bicarbonate of soda", "", "soda oczyszczona", ""],
+   [1500, "ml", "water", "plus more for soaking", "woda", "plus do namoczenia"]
+  ]},
+  {"en": "For the hummus", "pl": "Hummus", "items": [
+   [150, "ml", "tahini", "well stirred", "tahini", "dobrze wymieszane"],
+   [60, "ml", "lemon juice", "from about 2 lemons", "sok z cytryny", "z ok. 2 cytryn"],
+   [1, "", "garlic clove", "finely grated", "ząbek czosnku", "drobno starty"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [80, "ml", "iced water", "", "lodowata woda", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [null, "", "sweet paprika", "or sumac", "papryka słodka mielona", "albo sumak"],
+   [null, "", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [null, "", "pitta breads", "warm", "chlebki pita", "ciepłe"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the chickpeas", "Rinse the chickpeas, put them in a large bowl and cover with at least three times their volume of cold water. Leave overnight, about 12 hours; they will double in size."],
+   "pl": ["Namocz ciecierzycę", "Ciecierzycę opłucz, włóż do dużej miski i zalej zimną wodą, której powinno być co najmniej trzy razy więcej. Zostaw na noc, na około 12 godzin. Podwoi objętość."]},
+  {"timer": 75,
+   "en": ["Cook the chickpeas", "Drain and rinse the chickpeas, put them in a large pot with 1.5 litres of water and the bicarbonate of soda and bring to the boil. Skim off the foam and simmer for 45–75 minutes, depending on their age, until they squash between two fingers without resistance."],
+   "pl": ["Ugotuj ciecierzycę", "Ciecierzycę odcedź i opłucz, włóż do dużego garnka, wlej 1,5 litra wody, dodaj sodę i zagotuj. Zbierz pianę i gotuj na małym ogniu 45–75 minut, zależnie od tego, jak jest stara, aż da się bez oporu rozgnieść w dwóch palcach."]},
+  {"timer": null,
+   "en": ["Remove the skins", "Drain the chickpeas and cover with plenty of cold water. Rub them gently between your hands, let the skins float up and pour them off. Repeat two or three times. You do not have to catch every skin. Drain well and keep a spoonful of whole chickpeas for serving."],
+   "pl": ["Usuń łupinki", "Odcedź ciecierzycę i zalej dużą ilością zimnej wody. Delikatnie pocieraj ją w dłoniach, a gdy łupinki wypłyną, zlej je razem z wodą. Powtórz dwa lub trzy razy, nie musisz wyłapać wszystkich. Dobrze odcedź i odłóż łyżkę całych ziaren do podania."]},
+  {"timer": null,
+   "en": ["Blend the hummus", "Blend the chickpeas in a food processor for 2 minutes, to a thick paste. Add the tahini, lemon juice, garlic and salt and blend again. With the motor running, slowly pour in the iced water and go on blending for 3–4 minutes, until the hummus is pale, smooth and fluffy."],
+   "pl": ["Zmiksuj hummus", "Miksuj ciecierzycę w malakserze przez 2 minuty, na gęstą pastę. Dodaj tahini, sok z cytryny, czosnek i sól i zmiksuj ponownie. Nie wyłączając urządzenia, powoli wlewaj lodowatą wodę i miksuj jeszcze 3–4 minuty, aż hummus będzie jasny, gładki i puszysty."]},
+  {"timer": null,
+   "en": ["Season and serve", "Taste and add more salt or lemon if needed; remember that hummus thickens as it cools. Spread it on a wide plate and make a hollow with the back of a spoon. Pour in the olive oil, add the whole chickpeas, a pinch of paprika and parsley and serve with warm pitta."],
+   "pl": ["Dopraw i podaj", "Spróbuj i w razie potrzeby dodaj soli albo cytryny. Pamiętaj, że po schłodzeniu hummus zgęstnieje. Rozsmaruj go na szerokim talerzu i wypukłą stroną łyżki zrób wgłębienie. Wlej w nie oliwę, dodaj całe ziarna ciecierzycy, szczyptę papryki i natkę. Podaj z ciepłą pitą."]}
+ ]
+}

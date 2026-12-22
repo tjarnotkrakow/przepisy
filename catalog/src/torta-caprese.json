@@ -1,0 +1,70 @@
+{
+ "slug": "torta-caprese",
+ "category": "Dessert",
+ "country": "Italy",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 55, "rest": 120},
+ "serves": 10,
+ "kcal_est": 480,
+ "en": {
+  "title": "Torta Caprese",
+  "subtitle": "Flourless chocolate and almond cake from the island of Capri",
+  "cuisine": "Italian",
+  "tags": ["chocolate", "cake", "nuts"],
+  "intro": "The story told on Capri is that a baker forgot to add flour to a chocolate and almond cake, and the customers asked for it again. Whether or not it is true, the cake does very well without flour: it is moist and dense in the middle, with a thin, cracked crust. It is also gluten-free, and rich enough that a small slice will do.",
+  "chef_tip": "Do not wait for a dry skewer. The cake is ready when the edges are firm and a few moist crumbs stick to the skewer; it sets as it cools.",
+  "make_ahead": "The cake keeps for 4 days in an airtight tin at room temperature and is even better on the second day.",
+  "pairing": "Espresso or a small glass of chilled limoncello.",
+  "inspired_by": "Capri pastry shops"
+ },
+ "pl": {
+  "title": "Torta caprese",
+  "subtitle": "Ciasto czekoladowo-migdałowe bez mąki z wyspy Capri",
+  "cuisine": "włoska",
+  "tags": ["czekolada", "ciasto", "orzechy"],
+  "intro": "Na Capri opowiadają, że pewien cukiernik zapomniał dodać mąki do ciasta z czekoladą i migdałami, a klienci poprosili o dokładkę. Ile w tym prawdy, nie wiadomo, ale mąka naprawdę nie jest tu potrzebna: ciasto jest w środku wilgotne i zwarte, a z wierzchu ma cienką, popękaną skórkę. Nie zawiera glutenu i jest tak treściwe, że wystarczy mały kawałek.",
+  "chef_tip": "Nie czekaj, aż patyczek będzie suchy. Ciasto jest gotowe, gdy brzegi się zetną, a na patyczku zostaje kilka wilgotnych okruchów. Stężeje, gdy ostygnie.",
+  "make_ahead": "W szczelnym pojemniku, w temperaturze pokojowej, ciasto wytrzyma 4 dni. Drugiego dnia jest nawet lepsze.",
+  "pairing": "Espresso albo kieliszek zimnego limoncello.",
+  "inspired_by": "cukiernie na Capri"
+ },
+ "ingredients": [
+  {"en": "For the cake", "pl": "Ciasto", "items": [
+   [200, "g", "dark chocolate", "70% cocoa, chopped", "gorzka czekolada", "70% kakao, posiekana"],
+   [200, "g", "unsalted butter", "diced", "masło", "pokrojone w kostkę"],
+   [200, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [4, "", "eggs", "at room temperature, separated", "jajka", "w temperaturze pokojowej, białka oddzielone od żółtek"],
+   [200, "g", "ground almonds", "", "migdały mielone", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To finish", "pl": "Dodatkowo", "items": [
+   [null, "", "unsalted butter", "for greasing the tin", "masło", "do posmarowania formy"],
+   [null, "", "icing sugar", "to serve", "cukier puder", "do posypania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the tin", "Heat the oven to 160°C fan. Grease a 22 cm springform tin with butter and line the base with baking paper."],
+   "pl": ["Przygotuj formę", "Nagrzej piekarnik do 160°C z termoobiegiem. Tortownicę o średnicy 22 cm posmaruj masłem, a dno wyłóż papierem do pieczenia."]},
+  {"timer": 10,
+   "en": ["Melt the chocolate", "Melt the chocolate with the butter in a bowl set over a pan of gently simmering water, stirring until smooth. Take off the heat and leave for 10 minutes; the mixture should be warm, not hot."],
+   "pl": ["Rozpuść czekoladę", "Czekoladę z masłem rozpuść w misce ustawionej nad garnkiem z lekko gotującą się wodą, mieszając do gładkości. Zdejmij z ognia i odstaw na 10 minut. Masa ma być ciepła, ale nie gorąca."]},
+  {"timer": null,
+   "en": ["Mix the batter", "Stir the caster sugar and vanilla into the chocolate, then the egg yolks, one at a time. Finally stir in the ground almonds. The batter will be thick and grainy."],
+   "pl": ["Wymieszaj masę", "Do czekolady dodaj cukier i ekstrakt waniliowy, a potem żółtka, po jednym, za każdym razem mieszając. Na koniec wsyp mielone migdały. Masa będzie gęsta i ziarnista."]},
+  {"timer": null,
+   "en": ["Whisk the egg whites", "In a clean bowl whisk the egg whites with the salt to soft peaks. Stop before they turn stiff and dry, or they will be hard to fold in."],
+   "pl": ["Ubij białka", "W czystej misce ubij białka ze szczyptą soli na lekką pianę, której czubki jeszcze opadają. Nie ubijaj do sztywności, bo trudno będzie ją wmieszać."]},
+  {"timer": null,
+   "en": ["Fold them in", "Stir a third of the egg whites into the batter to loosen it. Fold in the rest in two batches with a spatula, just until no white streaks are left."],
+   "pl": ["Połącz masę z pianą", "Najpierw wmieszaj jedną trzecią piany, żeby rozluźnić masę. Resztę dodaj w dwóch partiach i mieszaj delikatnie szpatułką, tylko do chwili, gdy znikną białe smugi."]},
+  {"timer": 50,
+   "en": ["Bake", "Pour the batter into the tin, level the top and bake for 45–50 minutes, until the top is cracked and the edges are firm. A skewer pushed into the middle should come out with a few moist crumbs."],
+   "pl": ["Upiecz", "Przełóż masę do tortownicy, wyrównaj i piecz 45–50 minut, aż wierzch popęka, a brzegi się zetną. Na patyczku wbitym w środek powinno zostać kilka wilgotnych okruchów."]},
+  {"timer": 120,
+   "en": ["Cool and serve", "Leave the cake in the tin for 2 hours, until completely cold, as it is fragile while warm. Run a knife round the edge, remove the ring, dust thickly with icing sugar and slice."],
+   "pl": ["Ostudź i podaj", "Zostaw ciasto w formie na 2 godziny, aż zupełnie ostygnie, bo ciepłe łatwo się łamie. Obkrój brzegi nożem, zdejmij obręcz, gęsto oprósz cukrem pudrem i pokrój."]}
+ ]
+}

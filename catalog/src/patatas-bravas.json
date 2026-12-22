@@ -1,0 +1,75 @@
+{
+ "slug": "patatas-bravas",
+ "category": "Starter",
+ "country": "Spain",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 55, "rest": 15},
+ "serves": 4,
+ "kcal_est": 700,
+ "en": {
+  "title": "Patatas Bravas",
+  "subtitle": "Twice-fried potatoes with a hot smoked paprika sauce and garlic allioli",
+  "cuisine": "Spanish",
+  "tags": ["potatoes", "fried", "spicy", "sharing"],
+  "intro": "The potatoes everyone orders first in a Spanish tapas bar. They are boiled briefly, dried and fried twice, so the outside is properly crisp and the inside stays fluffy. Two sauces go on top: a hot, smoky tomato one, the brava, and a garlicky allioli.",
+  "chef_tip": "Do not skip the drying. Fifteen minutes on a clean tea towel gets rid of the surface water, and that is what makes the crust.",
+  "make_ahead": "The tomato sauce keeps for 3 days in the fridge, the allioli (it contains raw yolk) until the next day. The first frying can be done 2 hours ahead, the second just before serving.",
+  "pairing": "A cold lager, or a dry white such as albariño.",
+  "inspired_by": "Spanish tapas bars"
+ },
+ "pl": {
+  "title": "Patatas bravas",
+  "subtitle": "Dwa razy smażone ziemniaki z ostrym sosem pomidorowym i czosnkowym allioli",
+  "cuisine": "hiszpańska",
+  "tags": ["ziemniaki", "smażone", "ostre", "do dzielenia się"],
+  "intro": "W hiszpańskich barach tapas te ziemniaki zamawia się na początek. Najpierw krótko się je gotuje, potem suszy i smaży dwa razy, więc z wierzchu są naprawdę chrupiące, a w środku puszyste. Do tego dwa sosy: ostry pomidorowy z wędzoną papryką, czyli brava, i czosnkowe allioli.",
+  "chef_tip": "Nie skracaj suszenia. Kwadrans na czystej ściereczce wystarczy, żeby ziemniaki odparowały – mokre nigdy nie zrobią się chrupiące.",
+  "make_ahead": "Sos pomidorowy wytrzyma w lodówce 3 dni, allioli z surowym żółtkiem tylko do następnego dnia. Pierwsze smażenie możesz zrobić 2 godziny wcześniej, drugie tuż przed podaniem.",
+  "pairing": "Zimny lager albo wytrawne białe wino, na przykład albariño.",
+  "inspired_by": "hiszpańskie bary tapas"
+ },
+ "ingredients": [
+  {"en": "For the potatoes", "pl": "Ziemniaki", "items": [
+   [800, "g", "floury potatoes", "peeled, cut into 2 cm cubes", "ziemniaki mączyste", "typ B lub C, obrane, pokrojone w kostkę 2 cm"],
+   [1000, "ml", "sunflower oil", "or rapeseed, for deep frying", "olej słonecznikowy", "lub rzepakowy, do głębokiego smażenia"],
+   [null, "", "fine sea salt", "for the water, the sauce and the finished potatoes", "drobna sól morska", "do wody, sosu i usmażonych ziemniaków"]
+  ]},
+  {"en": "For the spicy tomato sauce", "pl": "Ostry sos pomidorowy", "items": [
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "small onion", "finely chopped", "mała cebula", "drobno posiekana"],
+   [1, "tsp", "chilli flakes", "or 2 dried chillies, crumbled", "płatki chili", "albo 2 pokruszone suszone papryczki"],
+   [2, "tsp", "smoked pimentón de la Vera", "sweet", "wędzona papryka (pimentón de la Vera)", "słodka"],
+   [400, "g", "tinned plum tomatoes", "whole, peeled", "pomidory z puszki", "całe, bez skórki"],
+   [1, "tsp", "caster sugar", "", "cukier", ""],
+   [1, "tbsp", "sherry vinegar", "or red wine vinegar", "ocet z sherry", "lub z czerwonego wina"]
+  ]},
+  {"en": "For the garlic allioli", "pl": "Czosnkowe allioli", "items": [
+   [2, "", "garlic cloves", "green germ removed", "ząbki czosnku", "bez zielonych kiełków"],
+   [1, "", "large egg yolk", "at room temperature", "duże żółtko", "w temperaturze pokojowej"],
+   [100, "ml", "mild olive oil", "", "łagodna oliwa z oliwek", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "lemon juice", "fresh", "sok z cytryny", "świeżo wyciśnięty"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Parboil the potatoes", "Put the potatoes in a pan of cold, well-salted water and bring to the boil. Simmer for 6–8 minutes, until the edges soften but the cubes still hold together. Drain, spread out on a clean tea towel and leave to dry for 15 minutes."],
+   "pl": ["Podgotuj ziemniaki", "Włóż ziemniaki do garnka, zalej zimną, dobrze osoloną wodą i zagotuj. Gotuj na małym ogniu 6–8 minut, aż zmiękną z brzegu, ale nie zaczną się rozpadać. Odcedź, rozłóż na czystej ściereczce i zostaw na 15 minut, żeby odparowały."]},
+  {"timer": 20,
+   "en": ["Make the tomato sauce", "While the potatoes dry, soften the onion in the olive oil in a saucepan over medium heat for 5 minutes. Add the chilli flakes and smoked pimentón and stir for 30 seconds; paprika burns easily. Add the tomatoes and sugar and cook for 15 minutes, until thick. Add the vinegar, blend until smooth and season with salt."],
+   "pl": ["Ugotuj sos pomidorowy", "Gdy ziemniaki schną, zeszklij w rondlu cebulę na oliwie, na średnim ogniu, około 5 minut. Wsyp chili i wędzoną paprykę i mieszaj 30 sekund – papryka łatwo się przypala. Dodaj pomidory i cukier, gotuj 15 minut, aż sos zgęstnieje. Wlej ocet, zmiksuj na gładko i dopraw solą."]},
+  {"timer": null,
+   "en": ["Make the allioli", "Crush the garlic with the salt to a smooth paste and whisk in the egg yolk. Add the mild olive oil, first drop by drop, then in a thin stream, whisking all the time, until the sauce is thick. Stir in the lemon juice."],
+   "pl": ["Zrób allioli", "Rozetrzyj czosnek z solą na gładką pastę i wymieszaj z żółtkiem. Cały czas ubijając, wlewaj łagodną oliwę, najpierw po kropli, potem cienką strużką, aż sos zgęstnieje jak majonez. Na koniec dodaj sok z cytryny."]},
+  {"timer": 6,
+   "en": ["Fry once", "Heat the sunflower oil to 150°C in a deep, heavy pan; a cube of potato should bubble gently. Fry the potatoes in batches for 5–6 minutes, until they form a pale crust. Lift out onto a wire rack."],
+   "pl": ["Usmaż pierwszy raz", "W głębokim garnku z grubym dnem rozgrzej olej do 150°C – kostka ziemniaka powinna spokojnie bulgotać. Smaż ziemniaki partiami po 5–6 minut, aż pokryją się jasną skórką. Wyjmij łyżką cedzakową na kratkę."]},
+  {"timer": 4,
+   "en": ["Fry again", "Raise the oil to 190°C. Fry the potatoes again, still in batches, for 3–4 minutes, until deep golden and crisp. Drain on kitchen paper and salt them while they are hot."],
+   "pl": ["Usmaż drugi raz", "Podgrzej olej do 190°C. Usmaż ziemniaki jeszcze raz, też partiami, po 3–4 minuty, aż będą rumiane i chrupiące. Odsącz na ręczniku papierowym i od razu posól."]},
+  {"timer": null,
+   "en": ["Serve", "Pile the potatoes onto a warm plate, spoon over the warm tomato sauce and finish with the allioli. Serve at once, before the crust softens."],
+   "pl": ["Podaj", "Wyłóż ziemniaki na podgrzany półmisek, polej ciepłym sosem pomidorowym, a na wierzch nałóż allioli. Podaj natychmiast, zanim skórka zmięknie."]}
+ ]
+}

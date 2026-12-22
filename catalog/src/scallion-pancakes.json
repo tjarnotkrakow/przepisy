@@ -1,0 +1,76 @@
+{
+ "slug": "scallion-pancakes",
+ "category": "Starter",
+ "country": "China",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 25, "rest": 40},
+ "serves": 4,
+ "kcal_est": 480,
+ "en": {
+  "title": "Scallion Pancakes",
+  "subtitle": "Crisp, flaky Chinese flatbreads with spring onion and a soy and vinegar dip",
+  "cuisine": "Chinese",
+  "tags": ["flatbread", "vegan", "snack", "street food"],
+  "intro": "In China cong you bing are sold from street stalls, often for breakfast, and eaten straight from the paper. The dough is just flour and water; the layers come from oil brushed over a thin sheet of dough, which is then rolled up and coiled like a snail shell. Fried in a pan, the pancakes are crisp outside, soft inside and taste strongly of spring onion.",
+  "chef_tip": "Dry the spring onions well after washing: wet ones tear the dough and make the oil spit. Before cutting, push the hot pancake together from the sides with two spatulas, and the layers will open up.",
+  "make_ahead": "Stack the rolled-out raw pancakes with baking parchment between them and freeze for up to 2 months. Fry from frozen over a medium-low heat, a minute or two longer on each side.",
+  "pairing": "Jasmine tea, soya milk as in China, or a light lager.",
+  "inspired_by": "Chinese street stalls"
+ },
+ "pl": {
+  "title": "Placki z dymką (cong you bing)",
+  "subtitle": "Chrupiące, listkujące się chińskie placki z sosem sojowo-octowym",
+  "cuisine": "chińska",
+  "tags": ["placki", "wegańskie", "przekąska", "street food"],
+  "intro": "W Chinach cong you bing kupuje się na ulicy, często na śniadanie, i zjada prosto z papieru. Ciasto to tylko mąka i woda, a warstwy powstają dzięki temu, że cienki płat ciasta smaruje się olejem, zwija w rulon, a potem w ślimaka. Usmażone placki są chrupiące z zewnątrz, miękkie w środku i mocno pachną dymką.",
+  "chef_tip": "Umytą dymkę dobrze osusz, bo mokra rozrywa ciasto i pryska na patelni. Gorący placek ściśnij z boków dwiema łopatkami, zanim go pokroisz – warstwy ładnie się rozdzielą.",
+  "make_ahead": "Surowe, rozwałkowane placki przełóż papierem do pieczenia i zamroź – wytrzymają do 2 miesięcy. Smaż je bez rozmrażania na niezbyt dużym ogniu, z każdej strony o minutę lub dwie dłużej.",
+  "pairing": "Herbata jaśminowa, mleko sojowe, jak w Chinach, albo jasny lager.",
+  "inspired_by": "chińskie stragany uliczne"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [300, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "plus trochę do podsypania"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [120, "ml", "boiling water", "", "wrzątek", ""],
+   [60, "ml", "cold water", "", "zimna woda", ""]
+  ]},
+  {"en": "For the layers", "pl": "Warstwy", "items": [
+   [3, "tbsp", "neutral oil", "such as rapeseed", "olej o neutralnym smaku", "np. rzepakowy"],
+   [2, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [0.5, "tsp", "five-spice powder", "", "przyprawa pięciu smaków", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [80, "g", "spring onions", "about 6, finely chopped", "dymka", "około 6 sztuk, drobno posiekana"]
+  ]},
+  {"en": "For frying", "pl": "Smażenie", "items": [
+   [3, "tbsp", "neutral oil", "such as rapeseed", "olej o neutralnym smaku", "np. rzepakowy"]
+  ]},
+  {"en": "For the dip", "pl": "Sos", "items": [
+   [3, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [1, "tbsp", "Chinese black vinegar", "", "czarny ocet ryżowy (Chinkiang)", ""],
+   [1, "tsp", "toasted sesame oil", "", "prażony olej sezamowy", ""],
+   [0.5, "tsp", "chilli flakes", "optional", "płatki chili", "opcjonalnie"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the dough", "Mix 300 g flour with 0.5 tsp salt. Pour in the boiling water, stirring with chopsticks or a fork, then add the cold water. Knead for 5 minutes, until smooth and soft. Cover and leave for 30 minutes, so the dough relaxes and rolls out easily."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj 300 g mąki z 0,5 łyżeczki soli. Wlej wrzątek, mieszając pałeczkami albo widelcem, a potem zimną wodę. Zagniataj 5 minut, aż ciasto będzie gładkie i miękkie. Przykryj i zostaw na 30 minut, żeby odpoczęło i łatwo się wałkowało."]},
+  {"timer": null,
+   "en": ["Mix the spiced oil", "Heat 3 tbsp oil in a small pan and pour it over 2 tbsp flour, the five-spice and 0.5 tsp salt. Stir to a thin paste. The flour keeps the oil between the layers instead of letting it run out."],
+   "pl": ["Przygotuj olej z przyprawami", "Rozgrzej w rondelku 3 łyżki oleju i wlej go do 2 łyżek mąki wymieszanych z przyprawą pięciu smaków i 0,5 łyżeczki soli. Wymieszaj na rzadką pastę. Dzięki mące olej nie wypłynie spomiędzy warstw."]},
+  {"timer": 10,
+   "en": ["Roll and coil", "Divide the dough into 4 pieces. Roll one out into a very thin rectangle, about 30 × 20 cm, brush with a quarter of the paste and scatter over a quarter of the spring onions. Roll up tightly from the long side, then coil the roll like a snail shell and tuck the end underneath. Do the same with the rest, cover and leave for 10 minutes."],
+   "pl": ["Zwiń ślimaki", "Podziel ciasto na 4 części. Pierwszą rozwałkuj bardzo cienko na prostokąt około 30 × 20 cm, posmaruj jedną czwartą pasty i posyp jedną czwartą dymki. Zwiń ciasno, zaczynając od dłuższego boku, a rulon skręć w ślimaka i podwiń koniec pod spód. Tak samo zrób pozostałe, przykryj i odstaw na 10 minut."]},
+  {"timer": null,
+   "en": ["Roll out the pancakes", "On a lightly floured surface press each coil flat and roll it gently into a pancake 18–20 cm across. A few spring onions may break through; that does not matter."],
+   "pl": ["Rozwałkuj placki", "Na lekko oprószonym mąką blacie spłaszcz każdego ślimaka dłonią i delikatnie rozwałkuj na placek o średnicy 18–20 cm. Nic nie szkodzi, jeśli gdzieniegdzie przebije się dymka."]},
+  {"timer": 24,
+   "en": ["Fry the pancakes", "Heat about 2 tsp oil in a frying pan over a medium heat. Fry a pancake for about 3 minutes on each side, pressing it lightly with a spatula, until golden brown and crisp. Fry the rest in the same way, adding fresh oil each time. The heat should not be high, or the inside will stay doughy."],
+   "pl": ["Usmaż placki", "Rozgrzej na patelni około 2 łyżeczek oleju na średnim ogniu. Smaż placek po około 3 minuty z każdej strony, lekko dociskając łopatką, aż będzie rumiany i chrupiący. Tak samo usmaż resztę, za każdym razem dolewając oleju. Ogień nie może być duży, bo środek zostanie surowy."]},
+  {"timer": null,
+   "en": ["Mix the dip and serve", "Stir together the soy sauce, vinegar, sesame oil and chilli flakes. Cut the hot pancakes into wedges and serve straight away with the dip."],
+   "pl": ["Wymieszaj sos i podaj", "Połącz sos sojowy, ocet, olej sezamowy i płatki chili. Gorące placki pokrój na trójkąty i od razu podawaj z sosem."]}
+ ]
+}

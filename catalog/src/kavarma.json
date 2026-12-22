@@ -1,0 +1,74 @@
+{
+ "slug": "kavarma",
+ "category": "Main",
+ "country": "Bulgaria",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 120, "rest": 0},
+ "serves": 4,
+ "kcal_est": 780,
+ "en": {
+  "title": "Kavarma",
+  "subtitle": "Pork with leek, peppers, mushrooms and red wine, slow-baked in clay pots",
+  "cuisine": "Bulgarian",
+  "tags": ["stew", "pork", "slow-cooked", "oven"],
+  "intro": "In a Bulgarian tavern kavarma comes to the table in its own lidded clay pot, still bubbling, and the first thing you notice when the lid comes off is the savory. The meat is browned first and then left alone in the oven with onions, leek and peppers, which melt into a thick sauce. No flour is needed.",
+  "chef_tip": "No clay pots? One lidded casserole of about 3 litres works just as well; give it 15 minutes longer. Clay cracks from sudden heat, so always start it in a cold oven.",
+  "make_ahead": "Kavarma can be made up to 3 days ahead and reheated slowly in the oven. It also freezes well for 2 months, though not in the clay pots.",
+  "pairing": "A dry Bulgarian red, best of all Mavrud, or a dark beer.",
+  "inspired_by": "Bulgarian mehana cooking"
+ },
+ "pl": {
+  "title": "Kawarma",
+  "subtitle": "Wieprzowina z porem, papryką, pieczarkami i czerwonym winem, pieczona w glinianych garnuszkach",
+  "cuisine": "bułgarska",
+  "tags": ["gulasz", "wieprzowina", "długo gotowane", "z piekarnika"],
+  "intro": "W bułgarskiej mehanie każdy dostaje kawarmę we własnym glinianym garnuszku, jeszcze bulgoczącą, i po podniesieniu pokrywki od razu czuć cząber. Mięso trzeba najpierw obsmażyć, a potem piekarnik robi swoje: cebula, por i papryka rozpadają się na gęsty sos, do którego nie potrzeba ani łyżki mąki. Wystarczy dobry chleb.",
+  "chef_tip": "Nie masz garnuszków? Użyj jednego naczynia żaroodpornego z pokrywką, o pojemności około 3 litrów, i piecz o 15 minut dłużej. Glina pęka od nagłego gorąca, dlatego zawsze wstawiaj ją do zimnego piekarnika.",
+  "make_ahead": "Kawarmę możesz przygotować do 3 dni wcześniej i powoli odgrzać w piekarniku. Dobrze znosi też mrożenie, do 2 miesięcy, ale nie w glinianych naczyniach.",
+  "pairing": "Bułgarskie czerwone wytrawne wino, najlepiej mavrud, albo ciemne piwo.",
+  "inspired_by": "kuchnia bułgarskich mehan"
+ },
+ "ingredients": [
+  {"en": "For the kavarma", "pl": "Kawarma", "items": [
+   [700, "g", "pork neck", "cut into 3 cm cubes", "karkówka wieprzowa", "w kostce 3 cm"],
+   [3, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [2, "", "onions", "about 300 g in total, sliced", "cebule", "razem około 300 g, w piórkach"],
+   [1, "", "leek", "about 200 g, white and pale green part, sliced", "por", "około 200 g, biała i jasnozielona część, w plasterkach"],
+   [2, "", "red peppers", "cut into strips", "czerwone papryki", "w paskach"],
+   [250, "g", "button mushrooms", "quartered", "pieczarki", "w ćwiartkach"],
+   [1, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [1, "tbsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [150, "ml", "dry red wine", "", "czerwone wino wytrawne", ""],
+   [300, "g", "tomatoes", "peeled and chopped, or tinned", "pomidory", "obrane i pokrojone, mogą być z puszki"],
+   [2, "tsp", "dried savory", "", "suszony cząber", ""],
+   [2, "", "bay leaves", "torn in half", "liście laurowe", "przerwane na pół"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [null, "", "black pepper", "freshly ground, to taste", "czarny pieprz mielony", "świeżo zmielony, do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [240, "g", "country bread", "sliced", "chleb wiejski", "pokrojony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Brown the pork", "Pat the pork dry and season it with 1 teaspoon of salt and some pepper. Heat 2 tablespoons of oil in a large pan over a high heat and brown the meat in two batches, 5–6 minutes each, until it has a dark crust. Lift it out into a bowl."],
+   "pl": ["Obsmaż mięso", "Osusz karkówkę, dopraw 1 łyżeczką soli i pieprzem. Na dużej patelni mocno rozgrzej 2 łyżki oleju i obsmaż mięso w dwóch partiach, każdą po 5–6 minut, na ciemnobrązowo. Przełóż do miski."]},
+  {"timer": 8,
+   "en": ["Soften onions and leek", "Pour the last tablespoon of sunflower oil into the same pan, lower the heat to medium and add the onions, leek and the remaining ½ teaspoon of salt. Cook for 8 minutes, until soft, scraping the brown bits off the bottom."],
+   "pl": ["Zeszklij cebulę i por", "Na tę samą patelnię wlej ostatnią łyżkę oleju i zmniejsz ogień do średniego. Wrzuć cebulę, por i pozostałe ½ łyżeczki soli. Smaż 8 minut, aż zmiękną, zeskrobując z dna to, co przywarło."]},
+  {"timer": 6,
+   "en": ["Add peppers and mushrooms", "Add the peppers and mushrooms, turn the heat back up and fry for 6 minutes, until the mushroom liquid has gone. Stir in the tomato purée and fry for another minute."],
+   "pl": ["Dodaj paprykę i pieczarki", "Dorzuć paprykę i pieczarki, znowu zwiększ ogień i smaż 6 minut, aż odparuje woda z pieczarek. Dodaj koncentrat i smaż jeszcze minutę."]},
+  {"timer": null,
+   "en": ["Pour in the wine", "Take the pan off the heat and stir in the ground paprika, then add the wine and boil for 2–3 minutes. Return the pork with its juices, add the tomatoes and savory and mix well."],
+   "pl": ["Wlej wino", "Zdejmij patelnię z ognia, wsyp mieloną paprykę i wymieszaj. Wlej wino, postaw z powrotem na ogniu i gotuj 2–3 minuty. Włóż mięso razem z sokiem, który puściło, dodaj pomidory i cząber, wymieszaj."]},
+  {"timer": 90,
+   "en": ["Bake in clay pots", "Let the stew cool for a few minutes, so that the clay does not crack. Divide it between 4 clay pots of about 600 ml, tuck half a bay leaf into each and put on the lids. Set them in a cold oven, turn it to 160°C fan and bake for 90 minutes from switching on, until the pork falls apart under a fork."],
+   "pl": ["Piecz w garnuszkach", "Odczekaj kilka minut, aż gulasz przestygnie, żeby glina nie pękła. Rozłóż go do 4 glinianych garnuszków o pojemności około 600 ml, do każdego wsuń połówkę liścia laurowego i przykryj. Wstaw do zimnego piekarnika, ustaw 160°C z termoobiegiem i piecz 90 minut, licząc od włączenia. Mięso ma się rozpadać pod widelcem."]},
+  {"timer": null,
+   "en": ["Serve in the pots", "Let the pots stand on a wooden board for a few minutes, never on a cold or wet surface. Scatter parsley over the kavarma and serve with bread to mop up the sauce."],
+   "pl": ["Podaj w garnuszkach", "Odstaw garnuszki na kilka minut na drewnianą deskę, nigdy na zimny ani mokry blat. Posyp kawarmę natką i podaj z chlebem, którym zbierzesz sos."]}
+ ]
+}

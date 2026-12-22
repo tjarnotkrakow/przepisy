@@ -1,0 +1,76 @@
+{
+ "slug": "karpatka",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 75, "rest": 240},
+ "serves": 12,
+ "kcal_est": 410,
+ "en": {
+  "title": "Karpatka",
+  "subtitle": "Two craggy sheets of choux pastry with a thick layer of vanilla custard buttercream",
+  "cuisine": "Polish",
+  "tags": ["cake", "custard", "for guests"],
+  "intro": "Choux pastry left to puff up as it likes makes ridges and valleys, and under icing sugar they look like the snow-covered Carpathians, which gave the cake its name. Between the two sheets sits a tall layer of custard beaten with butter: firm enough to cut, soft enough to squeeze out at the sides. It is a cake for name days, and for the bakery queue on Saturday morning.",
+  "chef_tip": "The butter and the custard must both be at room temperature when they meet. If the cream looks curdled, one of them was too cold: stand the bowl in warm water for a minute and beat again.",
+  "make_ahead": "The choux sheets can be baked a day earlier and kept uncovered in a dry place. Keep the finished cake in the fridge and eat it within 2 days; after that the pastry softens.",
+  "pairing": "Black tea with lemon, or a small strong coffee.",
+  "inspired_by": "Polish neighbourhood cake shops"
+ },
+ "pl": {
+  "title": "Karpatka",
+  "subtitle": "Dwa pofałdowane płaty ciasta parzonego przełożone grubą warstwą kremu budyniowego",
+  "cuisine": "polska",
+  "tags": ["ciasto", "krem", "dla gości"],
+  "intro": "Ciasta parzonego nie trzeba wyrównywać, bo i tak wyrośnie po swojemu: w garby, szczyty i doliny. Oprószone cukrem pudrem przypomina ośnieżone Karpaty i stąd nazwa. Krem jest na prawdziwym budyniu z żółtek, utarty z masłem, na tyle zwarty, żeby ciasto dało się pokroić w równe kwadraty.",
+  "chef_tip": "Masło i budyń muszą mieć tę samą, pokojową temperaturę. Jeśli krem się zwarzył, coś było za zimne. Wstaw miskę na minutę do ciepłej wody i ucieraj dalej, zwykle to wystarcza.",
+  "make_ahead": "Płaty możesz upiec dzień wcześniej i zostawić bez przykrycia w suchym miejscu. Przełożoną karpatkę trzymaj w lodówce i zjedz w ciągu 2 dni, później ciasto mięknie.",
+  "pairing": "Herbata z cytryną albo mała mocna kawa.",
+  "inspired_by": "osiedlowe cukiernie"
+ },
+ "ingredients": [
+  {"en": "For the choux pastry", "pl": "Ciasto parzone", "items": [
+   [250, "ml", "water", "", "woda", ""],
+   [125, "g", "unsalted butter", "cubed", "masło", "pokrojone w kostkę"],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [160, "g", "plain flour", "sifted", "mąka pszenna", "typ 450 lub 500, przesiana"],
+   [5, "", "eggs", "medium, at room temperature", "jajek", "rozmiar M, w temperaturze pokojowej"]
+  ]},
+  {"en": "For the custard cream", "pl": "Krem budyniowy", "items": [
+   [750, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [150, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "", "vanilla pod", "or 1 tbsp vanilla extract", "laska wanilii", "albo 1 łyżka ekstraktu waniliowego"],
+   [4, "", "egg yolks", "", "żółtka", ""],
+   [50, "g", "plain flour", "", "mąka pszenna", ""],
+   [50, "g", "potato starch", "", "skrobia ziemniaczana", ""],
+   [200, "g", "unsalted butter", "soft, at room temperature", "masło", "miękkie, w temperaturze pokojowej"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [2, "tbsp", "icing sugar", "", "cukier puder", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Cook the choux paste", "Bring the water, cubed butter and salt to a rolling boil. Tip in the 160 g of flour all at once and beat with a wooden spoon over low heat for 2 minutes, until the paste forms a smooth ball and leaves a thin film on the pan. Move it to a bowl and cool for 10 minutes."],
+   "pl": ["Zaparz ciasto", "Zagotuj wodę z pokrojonym masłem i solą. Gdy mocno wrze, wsyp naraz 160 g mąki i ucieraj drewnianą łyżką na małym ogniu przez 2 minuty, aż powstanie gładka kula, a na dnie garnka cienki nalot. Przełóż do miski i studź 10 minut."]},
+  {"timer": null,
+   "en": ["Beat in the eggs", "Heat the oven to 180°C fan. Beat 4 eggs into the paste one at a time, waiting until each has disappeared. Whisk the fifth and add only as much as you need: the paste should fall slowly from the spoon in a thick V shape."],
+   "pl": ["Wbij jajka", "Nagrzej piekarnik do 180°C z termoobiegiem. Wmiksuj 4 jajka, po jednym, każde dopiero wtedy, gdy poprzednie zniknie w cieście. Piąte rozbełtaj i dodaj tylko tyle, ile trzeba. Ciasto ma być gęste i powoli zwisać z łyżki w kształcie trójkąta."]},
+  {"timer": 60,
+   "en": ["Bake two sheets", "Line a 20 × 30 cm tin with baking paper and spread in half the paste, unevenly, leaving peaks. Bake for 30 minutes without opening the door for the first 20, until deep golden and dry. Lift out onto a rack and bake the second half in the same way."],
+   "pl": ["Upiecz dwa płaty", "Blaszkę 20 × 30 cm wyłóż papierem i rozsmaruj w niej połowę ciasta, byle jak, z górkami. Piecz 30 minut na mocno złoty kolor; przez pierwsze 20 nie otwieraj piekarnika, bo ciasto opadnie. Przełóż na kratkę i tak samo upiecz drugą połowę."]},
+  {"timer": 8,
+   "en": ["Make the custard", "Whisk the yolks, 50 g flour and starch with 200 ml of the milk. Heat the rest of the milk with the sugar and the split vanilla pod and its seeds. When it boils, remove the pod, pour in the yolk mixture and whisk hard over medium heat. Once it has thickened and started to bubble, cook for 2 full minutes, still whisking."],
+   "pl": ["Ugotuj budyń", "Żółtka, 50 g mąki i skrobię rozmieszaj w 200 ml mleka. Resztę mleka podgrzej z cukrem oraz rozciętą laską wanilii i jej ziarenkami. Gdy zawrze, wyjmij laskę, wlej masę żółtkową i energicznie mieszaj trzepaczką na średnim ogniu. Od chwili, gdy zgęstnieje i zacznie bulgotać, gotuj pełne 2 minuty, cały czas mieszając."]},
+  {"timer": 60,
+   "en": ["Cool the custard", "Scrape the custard into a wide dish and press cling film directly on the surface so that no skin forms. Leave for about 1 hour, until it is at room temperature all the way through. Do not put it in the fridge."],
+   "pl": ["Wystudź budyń", "Przełóż budyń do szerokiego naczynia i przykryj folią tak, żeby dotykała powierzchni, wtedy nie zrobi się kożuch. Studź około 1 godziny, aż w środku też będzie miał temperaturę pokojową. Nie wstawiaj go do lodówki."]},
+  {"timer": null,
+   "en": ["Beat the cream", "Beat the 200 g of soft butter for 5 minutes, until pale and fluffy. Keep the mixer running and add the custard one spoonful at a time. Stop as soon as the cream is smooth and thick."],
+   "pl": ["Utrzyj krem", "200 g miękkiego masła ucieraj mikserem 5 minut, aż zbieleje i zrobi się puszyste. Dodawaj po łyżce budyniu, cały czas miksując. Gdy krem jest gładki i gęsty, od razu przestań."]},
+  {"timer": 180,
+   "en": ["Fill, chill and dust", "Put the flatter sheet back in the lined tin, spread it with all the cream and lay the craggier sheet on top, pressing gently. Chill for 3 hours. Dust with the icing sugar and cut into 12 squares with a serrated knife."],
+   "pl": ["Przełóż i schłodź", "Bardziej płaski płat włóż z powrotem do wyłożonej papierem blaszki, rozsmaruj na nim cały krem i przykryj tym z większymi górkami. Lekko dociśnij. Chłodź 3 godziny, potem oprósz cukrem pudrem i pokrój nożem z ząbkami na 12 kwadratów."]}
+ ]
+}

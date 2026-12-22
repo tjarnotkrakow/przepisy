@@ -1,0 +1,77 @@
+{
+ "slug": "zurek",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 60, "rest": 0},
+ "serves": 6,
+ "kcal_est": 550,
+ "en": {
+  "title": "Żurek",
+  "subtitle": "Sour rye soup with white sausage, smoked bacon and egg",
+  "cuisine": "Polish",
+  "tags": ["fermented", "easter", "comfort food"],
+  "intro": "The sourness comes from fermented rye flour, and it is rounder and more bready than anything lemon or vinegar can give. Smoked bacon, garlic, marjoram and horseradish do the rest. No stock cube is needed, because the bacon and the sausage flavour the water. In Poland it is the soup of Easter morning, but a bottle of starter makes it possible on any cold weekday.",
+  "chef_tip": "Starters differ a lot in strength. Pour in two thirds, let the soup simmer for a few minutes, taste, and only then decide about the rest.",
+  "make_ahead": "The soup without cream and eggs keeps for 2 days in the fridge, sausages included, and tastes better on the second day. Reheat it gently and add the cream at the end.",
+  "pairing": "A light lager or bread kvass; both have the malty taste that suits rye.",
+  "inspired_by": "Polish home cooking and the Easter table"
+ },
+ "pl": {
+  "title": "Żurek",
+  "subtitle": "Na wędzonym boczku, z białą kiełbasą, jajkiem i chrzanem",
+  "cuisine": "polska",
+  "tags": ["z kiszonką", "Wielkanoc", "comfort food"],
+  "intro": "Zupa na wędzonym boczku i wodzie, w której parzyła się biała kiełbasa, nie potrzebuje kostki rosołowej. Czosnek i majeranek dochodzą na końcu, żeby było je naprawdę czuć, a chrzan dodaje zupie ostrości. Żurek jest dobry na wielkanocne śniadanie, ale też na zwykły zimny dzień.",
+  "chef_tip": "Zakwasy bardzo różnią się kwaśnością. Wlej najpierw dwie trzecie butelki, pogotuj zupę kilka minut, spróbuj i dopiero wtedy zdecyduj, czy dodać resztę.",
+  "make_ahead": "Zupę bez śmietanki i jajek, ale już z kiełbasą, możesz ugotować 2 dni wcześniej i trzymać w lodówce. Następnego dnia jest nawet lepsza. Podgrzej ją na małym ogniu i zabiel tuż przed podaniem.",
+  "pairing": "Jasny lager albo kwas chlebowy.",
+  "inspired_by": "polska kuchnia domowa i wielkanocne śniadanie"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [200, "g", "smoked bacon", "in a piece, cut into small cubes", "wędzony boczek", "w kawałku, pokrojony w drobną kostkę"],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [1500, "ml", "water", "", "woda", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [5, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""],
+   [6, "", "Polish white sausages (biała kiełbasa)", "raw, about 100 g each", "białych kiełbas", "surowych, po ok. 100 g"],
+   [500, "ml", "żurek sour rye starter", "shaken well", "zakwas na żurek", "dobrze wstrząśnięty"],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [1, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [100, "ml", "whipping cream", "", "śmietanka 30%", ""],
+   [2, "tbsp", "prepared horseradish", "plus more to serve", "chrzan ze słoika", "i trochę do podania"],
+   [null, "", "fine sea salt", "to taste", "sól", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [3, "", "large eggs", "", "duże jajka", ""],
+   [null, "", "dark rye bread", "to serve", "ciemny chleb żytni", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Render the bacon", "Put the bacon in a large, heavy pan over medium heat, with no extra fat. Fry for 8–10 minutes, stirring now and then, until the fat has run out and the cubes are golden. Lift out half of them and keep for serving."],
+   "pl": ["Wytop boczek", "Wrzuć boczek do dużego garnka z grubym dnem, bez dodatku tłuszczu. Smaż na średnim ogniu 8–10 minut, od czasu do czasu mieszając, aż tłuszcz się wytopi, a kawałki zrobią się złote. Połowę wyjmij i odłóż do posypania zupy."]},
+  {"timer": 15,
+   "en": ["Make the broth", "Add the onion to the pan and soften it in the bacon fat for 5 minutes. Pour in the water, add the bay leaves, allspice and peppercorns, bring to the boil and simmer over low heat for 15 minutes."],
+   "pl": ["Ugotuj wywar", "Dodaj do garnka cebulę i smaż 5 minut na tłuszczu z boczku, aż się zeszkli. Wlej wodę, wrzuć liście laurowe, ziele angielskie i ziarna pieprzu. Zagotuj, zmniejsz ogień i gotuj jeszcze 15 minut."]},
+  {"timer": 20,
+   "en": ["Poach the sausages", "Prick the sausages in a few places, lower them into the broth and poach for 20 minutes without letting it boil, or the casings will split. Take them out and cut into thick slices."],
+   "pl": ["Sparz kiełbasę", "Białą kiełbasę nakłuj w kilku miejscach, włóż do wywaru i parz 20 minut na małym ogniu. Wywar nie może się gotować, bo osłonki popękają. Wyjmij kiełbasę i pokrój w grube plastry."]},
+  {"timer": 9,
+   "en": ["Boil the eggs", "While the sausages cook, boil the eggs for 9 minutes. Cool them in cold water, peel and cut in half."],
+   "pl": ["Ugotuj jajka", "Kiedy kiełbasa się parzy, ugotuj jajka na twardo: 9 minut od zagotowania wody. Przelej je zimną wodą, obierz i przekrój na pół."]},
+  {"timer": 10,
+   "en": ["Add the starter", "Fish out the bay leaves, allspice and peppercorns. Pour in the starter in a thin stream, stirring all the time so that the flour does not form lumps, and bring to the boil. Cook over low heat for 10 minutes, stirring often, until the soup thickens slightly."],
+   "pl": ["Wlej zakwas", "Wyłów liście laurowe, ziele angielskie i pieprz. Wlewaj zakwas cienkim strumieniem i cały czas mieszaj, żeby mąka nie zbiła się w grudki. Zagotuj i trzymaj na małym ogniu 10 minut, często mieszając, aż zupa lekko zgęstnieje."]},
+  {"timer": null,
+   "en": ["Season", "Stir a ladleful of hot soup into the whipping cream, then pour it back into the pan. Add the garlic, 2 tbsp horseradish and the marjoram, rubbed between your palms. Taste before adding salt, because the bacon and sausage are salty, and finish with pepper."],
+   "pl": ["Zabiel i dopraw", "Zahartuj śmietankę chochlą gorącej zupy i wlej do garnka. Dodaj czosnek, 2 łyżki chrzanu i majeranek roztarty w dłoniach. Spróbuj, zanim posolisz, bo boczek i kiełbasa są już słone. Na koniec dopraw pieprzem."]},
+  {"timer": null,
+   "en": ["Serve", "Return the sliced sausage to the pan and warm it through. Ladle into bowls, add half an egg and some of the reserved bacon to each, and serve with rye bread and extra horseradish."],
+   "pl": ["Podaj", "Włóż plastry kiełbasy do zupy i podgrzej. Rozlej do talerzy, do każdego włóż połówkę jajka i posyp odłożonym boczkiem. Podaj z żytnim chlebem i dodatkowym chrzanem."]}
+ ]
+}

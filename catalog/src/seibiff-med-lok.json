@@ -1,0 +1,75 @@
+{
+ "slug": "seibiff-med-lok",
+ "category": "Main",
+ "country": "Norway",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 620,
+ "en": {
+  "title": "Seibiff med Løk",
+  "subtitle": "Pan-fried coley with browned onions, boiled potatoes and grated carrot salad",
+  "cuisine": "Norwegian",
+  "tags": ["fish", "weeknight", "budget", "family dinner"],
+  "intro": "Biff means steak, and on the Norwegian coast coley is treated like one: floured, fried in butter until brown and buried under onions. Sei has darker, fuller-tasting flesh than cod, so it can stand up to the sweetness of a whole pan of them. With boiled potatoes and raw carrot on the side it is an ordinary weekday dinner, and a cheap one.",
+  "chef_tip": "Give the onions their full 20 minutes; they are half of the dish. Dry the fish well and flour it only just before frying, or the coating turns to paste.",
+  "make_ahead": "The onions can be cooked a day ahead and warmed in the pan. Leftover fish is good cold on buttered rye bread, with the onions and some lemon.",
+  "pairing": "A light lager or sparkling water with lemon.",
+  "inspired_by": "weekday dinners on the Norwegian coast"
+ },
+ "pl": {
+  "title": "Seibiff med Løk",
+  "subtitle": "Smażony czarniak ze złotą cebulą, ziemniakami z wody i surówką z marchewki",
+  "cuisine": "norweska",
+  "tags": ["ryby", "na co dzień", "tanie", "rodzinny obiad"],
+  "intro": "„Biff” to po norwesku stek i dokładnie tak traktuje się tu czarniaka: obtacza w mące, smaży na maśle na brązowo i przykrywa górą cebuli. To ryba o ciemniejszym mięsie i mocniejszym smaku niż dorsz, więc słodka cebula jej nie zagłusza. Do tego ziemniaki z wody i surówka z marchewki – zwykły, niedrogi obiad w środku tygodnia.",
+  "chef_tip": "Nie skracaj smażenia cebuli, te 20 minut robi różnicę. Rybę dokładnie osusz i obtaczaj w mące tuż przed położeniem na patelnię, bo inaczej mąka namoknie i zrobi się z niej papka.",
+  "make_ahead": "Cebulę można usmażyć dzień wcześniej i tylko podgrzać. Ryba, która zostanie, jest dobra na zimno: na żytnim chlebie z masłem, cebulą i cytryną.",
+  "pairing": "Lekkie jasne piwo albo woda gazowana z cytryną.",
+  "inspired_by": "codzienne obiady na norweskim wybrzeżu"
+ },
+ "ingredients": [
+  {"en": "For the fish and onions", "pl": "Ryba i cebula", "items": [
+   [700, "g", "coley fillet", "skinless, in 8 pieces; pollock or cod also works", "filet z czarniaka", "bez skóry, w 8 kawałkach; może być też mintaj albo dorsz"],
+   [4, "", "onions", "about 600 g in total, sliced", "cebule", "razem ok. 600 g, w piórkach"],
+   [80, "g", "unsalted butter", "", "masło", ""],
+   [2, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [50, "g", "plain flour", "", "mąka pszenna", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [100, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "For the side dishes", "pl": "Dodatki", "items": [
+   [800, "g", "potatoes", "peeled", "ziemniaki", "obrane"],
+   [4, "", "carrots", "about 400 g in total, coarsely grated", "marchewki", "razem ok. 400 g, grubo starte"],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [1, "tsp", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [1, "", "lemon", "cut into wedges", "cytryna", "pokrojona w cząstki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 22,
+   "en": ["Boil the potatoes", "Cover the potatoes with cold water, add 1 teaspoon of the salt and boil for 20–22 minutes, until tender. Drain and keep covered until the fish is ready."],
+   "pl": ["Ugotuj ziemniaki", "Zalej ziemniaki zimną wodą, wsyp 1 łyżeczkę soli i gotuj 20–22 minuty do miękkości. Odcedź i trzymaj pod przykryciem, aż ryba będzie gotowa."]},
+  {"timer": 20,
+   "en": ["Brown the onions", "While the potatoes cook, melt 40 g of the butter in a wide frying pan. Cook the onions over medium heat for about 20 minutes, stirring often, until soft and deep golden. Add a spoonful of the water if they start to catch. Season with ¼ teaspoon of salt and move to a plate."],
+   "pl": ["Zrumień cebulę", "Kiedy ziemniaki się gotują, na szerokiej patelni rozpuść 40 g masła. Smaż cebulę na średnim ogniu około 20 minut, często mieszając, aż będzie miękka i ciemnozłota. Gdy zacznie przywierać, wlej łyżkę wody. Dodaj ¼ łyżeczki soli i przełóż na talerz."]},
+  {"timer": null,
+   "en": ["Make the carrot salad", "Toss the grated carrots with the lemon juice, sugar, a pinch of salt and half of the parsley. Leave to stand while you fry the fish; the carrots will soften and turn juicy."],
+   "pl": ["Zrób surówkę", "Startą marchewkę wymieszaj z sokiem z cytryny, cukrem, szczyptą soli i połową natki. Odstaw na czas smażenia ryby, a zmięknie i puści trochę soku."]},
+  {"timer": null,
+   "en": ["Flour the fish", "Pat the coley dry with kitchen paper. Mix the flour with the pepper and the remaining salt on a plate, turn the pieces in it and shake off what does not stick."],
+   "pl": ["Obtocz rybę", "Osusz czarniaka papierowym ręcznikiem. Na talerzu wymieszaj mąkę z pieprzem i resztą soli, obtocz kawałki ryby i strząśnij nadmiar."]},
+  {"timer": 7,
+   "en": ["Fry the coley", "Heat the rapeseed oil with 30 g of butter in the onion pan over medium-high heat. When the butter stops foaming, fry the fish for 3–4 minutes on the first side and 2–3 minutes on the second, in two batches if the pan is small. It is done when brown outside and flaking inside."],
+   "pl": ["Usmaż czarniaka", "Na patelni po cebuli rozgrzej olej z 30 g masła na średnio dużym ogniu. Gdy masło przestanie się pienić, smaż rybę 3–4 minuty z jednej strony i 2–3 minuty z drugiej, w dwóch partiach, jeśli patelnia jest mała. Z wierzchu ma być rumiana, a w środku rozdzielać się na płatki."]},
+  {"timer": 2,
+   "en": ["Make a quick pan sauce", "Lift out the fish. Put the onions back, pour in the rest of the water and the last 10 g of butter and boil for 1–2 minutes, scraping up the brown bits, until the onions are glossy."],
+   "pl": ["Zrób sos na patelni", "Wyjmij rybę. Włóż z powrotem cebulę, wlej resztę wody, dodaj ostatnie 10 g masła i gotuj 1–2 minuty, zeskrobując z dna przysmażone resztki, aż cebula będzie błyszcząca."]},
+  {"timer": null,
+   "en": ["Serve", "Put 2 pieces of coley on each plate and heap the onions over them. Add the potatoes and carrot salad, sprinkle with the rest of the parsley and serve with lemon wedges."],
+   "pl": ["Podaj", "Połóż na talerzach po 2 kawałki czarniaka i przykryj je cebulą. Dodaj ziemniaki i surówkę, posyp resztą natki i podaj z cząstkami cytryny."]}
+ ]
+}

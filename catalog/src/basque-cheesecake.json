@@ -1,0 +1,69 @@
+{
+ "slug": "basque-cheesecake",
+ "category": "Dessert",
+ "country": "Spain",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 50, "rest": 120},
+ "serves": 12,
+ "kcal_est": 520,
+ "en": {
+  "title": "Basque burnt cheesecake",
+  "subtitle": "Crustless cheesecake with a dark top and a soft, creamy centre",
+  "cuisine": "Spanish",
+  "tags": ["cake", "oven", "for guests", "make ahead"],
+  "intro": "This cheesecake comes from La Viña, a bar in San Sebastián, and breaks most of the usual rules: no biscuit base, no water bath, a very hot oven. The top turns almost black and tastes of bitter caramel, while the centre stays soft and creamy. It takes one bowl and about 20 minutes of work.",
+  "chef_tip": "Do not lower the oven temperature or cover the top with foil: the dark top is what balances the sweet, creamy centre. Use full-fat cream cheese, as light versions make the mixture watery.",
+  "make_ahead": "Best made the day before, when the centre has had time to set. It keeps covered in the fridge for up to 4 days; take it out an hour before serving.",
+  "pairing": "Black coffee, or a small glass of sweet Pedro Ximénez sherry.",
+  "inspired_by": "La Viña, San Sebastián"
+ },
+ "pl": {
+  "title": "Sernik baskijski",
+  "subtitle": "Sernik bez spodu, mocno przypieczony z wierzchu i kremowy w środku",
+  "cuisine": "hiszpańska",
+  "tags": ["ciasto", "z piekarnika", "dla gości", "do zrobienia wcześniej"],
+  "intro": "Pochodzi z baru La Viña w San Sebastián i robi się go wbrew zasadom: bez spodu, bez kąpieli wodnej, za to w bardzo gorącym piekarniku. Wierzch prawie czernieje i smakuje jak gorzkawy karmel, a środek zostaje miękki i kremowy. Wystarczy jedna miska i około 20 minut pracy.",
+  "chef_tip": "Nie zmniejszaj temperatury i nie przykrywaj wierzchu folią – ciemna, gorzkawa skórka ma równoważyć słodki środek. Weź pełnotłusty serek śmietankowy bez dodatków, a nie twaróg z wiaderka: z twarogu wyjdzie dobry sernik, ale nie baskijski.",
+  "make_ahead": "Najlepiej upiec go dzień wcześniej, żeby środek zdążył stężeć. Pod przykryciem postoi w lodówce do 4 dni; wyjmij go godzinę przed podaniem.",
+  "pairing": "Czarna kawa albo kieliszek słodkiego sherry Pedro Ximénez.",
+  "inspired_by": "La Viña, San Sebastián"
+ },
+ "ingredients": [
+  {"en": "For the cheesecake", "pl": "Masa serowa", "items": [
+   [900, "g", "cream cheese", "full fat, at room temperature", "serek śmietankowy", "pełnotłusty, typu Philadelphia, w temperaturze pokojowej"],
+   [250, "g", "caster sugar", "", "drobny cukier", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [5, "", "large eggs", "at room temperature", "dużych jajek", "w temperaturze pokojowej"],
+   [500, "ml", "double cream", "", "śmietanka 36%", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt z wanilii", ""],
+   [30, "g", "plain flour", "", "mąka pszenna", ""]
+  ]},
+  {"en": "For the tin", "pl": "Do formy", "items": [
+   [10, "g", "unsalted butter", "softened", "masło niesolone", "miękkie"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Line the tin", "Heat the oven to 210°C fan. Grease a 23 cm springform tin with the butter. Crumple two large sheets of baking parchment, smooth them out and press them into the tin crosswise, so that they stand at least 5 cm above the rim: the cake rises a lot before it sinks."],
+   "pl": ["Wyłóż formę papierem", "Rozgrzej piekarnik do 210°C z termoobiegiem. Tortownicę o średnicy 23 cm posmaruj masłem. Dwa duże arkusze papieru do pieczenia zgnieć, rozprostuj i wciśnij do formy na krzyż, tak żeby wystawały co najmniej 5 cm ponad brzeg – sernik mocno urośnie, zanim opadnie."]},
+  {"timer": null,
+   "en": ["Beat the cheese and sugar", "Beat the cream cheese with the sugar and salt on a medium speed for about 2 minutes, until there are no lumps left. Scrape down the sides of the bowl."],
+   "pl": ["Utrzyj serek z cukrem", "Miksuj serek z cukrem i solą na średnich obrotach około 2 minut, aż nie będzie żadnych grudek. Zgarnij masę ze ścianek miski."]},
+  {"timer": null,
+   "en": ["Add the eggs", "Beat in the eggs one at a time on a low speed, waiting until each has disappeared into the mixture. Do not whip: too much air makes the cake crack and turn spongy."],
+   "pl": ["Wmieszaj jajka", "Na małych obrotach dodawaj jajka po jednym, każde następne dopiero wtedy, gdy poprzednie połączy się z masą. Nie ubijaj, bo od nadmiaru powietrza sernik popęka i będzie gąbczasty."]},
+  {"timer": null,
+   "en": ["Add the cream and flour", "Pour in the cream and vanilla and mix briefly. Sift in the flour and stir until it disappears. The mixture will be as thin as pancake batter, which is right."],
+   "pl": ["Dodaj śmietankę i mąkę", "Wlej śmietankę i wanilię i krótko zmiksuj. Przesiej do miski mąkę i mieszaj tylko do połączenia. Masa będzie rzadka jak ciasto na naleśniki – taka ma być."]},
+  {"timer": 50,
+   "en": ["Bake", "Pour the mixture into the tin and tap it on the worktop to bring up the larger bubbles. Bake on the middle shelf for 45–50 minutes. The top should be dark brown, almost black in places, and the centre should still wobble like jelly when you nudge the tin."],
+   "pl": ["Upiecz", "Przelej masę do formy i postukaj nią o blat, żeby pozbyć się większych pęcherzyków powietrza. Piecz na środkowej półce 45–50 minut. Wierzch ma być ciemnobrązowy, miejscami prawie czarny, a środek po poruszeniu formą powinien trząść się jak galaretka."]},
+  {"timer": 120,
+   "en": ["Cool", "Leave the cake in its tin on a rack for at least 2 hours. The centre will sink, as it should. After 2 hours it is still very soft; for clean slices, chill it overnight."],
+   "pl": ["Ostudź", "Zostaw sernik w formie na kratce co najmniej na 2 godziny. Środek opadnie i tak ma być. Po 2 godzinach będzie jeszcze bardzo miękki; jeśli chcesz kroić równe kawałki, wstaw go na noc do lodówki."]},
+  {"timer": null,
+   "en": ["Slice and serve", "Lift the cake out by the parchment and peel the paper away from the sides. Cut with a knife dipped in hot water, wiping it between slices. Serve at room temperature or lightly chilled."],
+   "pl": ["Pokrój i podaj", "Wyjmij sernik z formy, trzymając za papier, i odklej papier od boków. Krój nożem zanurzonym w gorącej wodzie, za każdym razem go wycierając. Podawaj w temperaturze pokojowej albo lekko schłodzony."]}
+ ]
+}

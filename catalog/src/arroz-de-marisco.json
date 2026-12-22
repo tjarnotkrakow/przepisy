@@ -1,0 +1,77 @@
+{
+ "slug": "arroz-de-marisco",
+ "category": "Main",
+ "country": "Portugal",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 40, "cook": 60, "rest": 30},
+ "serves": 4,
+ "kcal_est": 600,
+ "en": {
+  "title": "Arroz de Marisco",
+  "subtitle": "Soupy rice with prawns, mussels and clams in a tomato broth",
+  "cuisine": "Portuguese",
+  "tags": ["seafood", "rice", "for guests"],
+  "intro": "This is not a dry paella: the rice should swim in a red broth and be eaten with a spoon. All the flavour comes from the stock, boiled from the prawn heads and shells and topped up with the liquor from the mussels and clams. In Portugal the pot goes straight to the table, because the rice keeps drinking and will not wait.",
+  "chef_tip": "Carolino is the Portuguese rice for this dish; arborio is the closest substitute. Do not rinse it, as the starch thickens the broth. Frozen mussels and clams will do: add them, thawed, with the prawns, and pour the wine into the base before the tomatoes.",
+  "make_ahead": "The prawn stock can be made a day ahead and kept in the fridge. Cook the rice just before you sit down.",
+  "pairing": "A Portuguese alvarinho or another crisp, dry white wine.",
+  "inspired_by": "home cooking of the Portuguese coast"
+ },
+ "pl": {
+  "title": "Arroz de marisco",
+  "subtitle": "Ryż z krewetkami, mulami i małżami w pomidorowym wywarze",
+  "cuisine": "portugalska",
+  "tags": ["owoce morza", "ryż", "dla gości"],
+  "intro": "To nie paella: ryż ma pływać w czerwonym wywarze i je się go łyżką. Cały smak bierze się z wywaru na głowach i pancerzykach krewetek, do którego dolewamy sok z muli i małży. W Portugalii garnek trafia prosto na stół i wszyscy już wtedy siedzą, bo ryż cały czas chłonie płyn i szybko gęstnieje.",
+  "chef_tip": "Portugalczycy używają ryżu carolino, u nas najłatwiej zastąpić go arborio. Nie płucz go, bo skrobia zagęszcza wywar. Zamiast żywych muli i małży możesz wziąć mrożone: rozmroź je i dodaj razem z krewetkami, a wino wlej do cebuli przed pomidorami.",
+  "make_ahead": "Wywar z krewetek możesz ugotować dzień wcześniej i trzymać w lodówce. Ryż gotuj tuż przed podaniem.",
+  "pairing": "Portugalskie alvarinho albo inne rześkie, wytrawne białe wino.",
+  "inspired_by": "domowa kuchnia portugalskiego wybrzeża"
+ },
+ "ingredients": [
+  {"en": "For the seafood and stock", "pl": "Owoce morza i wywar", "items": [
+   [600, "g", "raw shell-on prawns", "with heads", "surowe krewetki", "w pancerzykach, z głowami"],
+   [500, "g", "live mussels", "", "żywe mule (omułki)", ""],
+   [500, "g", "clams", "live, for example vongole", "małże", "żywe, np. vongole"],
+   [1500, "ml", "water", "plus more for soaking the clams", "woda", "i dodatkowa do moczenia małży"],
+   [1, "", "carrot", "cut into chunks", "marchewka", "pokrojona na kawałki"],
+   [1, "", "bay leaf", "", "liść laurowy", ""]
+  ]},
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [3, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [2, "", "onion", "", "cebule", ""],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [1, "pinch", "chilli flakes", "", "płatki chili", ""],
+   [200, "g", "tinned chopped tomatoes", "", "pomidory krojone z puszki", ""],
+   [150, "ml", "dry white wine", "", "białe wino wytrawne", ""],
+   [300, "g", "round-grain rice", "carolino or arborio", "ryż okrągłoziarnisty", "carolino lub arborio"],
+   [null, "", "fine sea salt", "to taste, plus some for soaking the clams", "sól", "do smaku i do moczenia małży"]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [4, "tbsp", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [null, "", "lemon wedges", "to serve", "ćwiartki cytryny", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Clean the seafood", "Soak the clams for 30 minutes in cold water with 1 tbsp salt per litre, so that they give up their sand. Scrub the mussels and pull off the beards. Throw away any shells that are broken or do not close when tapped. Set 8 prawns aside whole; peel and devein the rest, keeping the heads and shells."],
+   "pl": ["Oczyść owoce morza", "Zalej małże zimną wodą z solą (1 łyżka na litr) i zostaw na 30 minut, żeby wypuściły piasek. Mule wyszoruj i oderwij bisior, czyli „brodę”. Wyrzuć sztuki z pękniętą muszlą i te, które nie zamykają się po stuknięciu. Zostaw 8 krewetek w całości, resztę obierz i usuń ciemne żyłki. Głowy i pancerzyki zachowaj."]},
+  {"timer": 20,
+   "en": ["Make the prawn stock", "Peel the onions; cut one into quarters and finely chop the other for the rice. Fry the prawn heads and shells in 1 tbsp olive oil for 3 minutes, until red. Add 1500 ml water, the quartered onion, carrot and bay leaf, simmer for 20 minutes, then strain, pressing well."],
+   "pl": ["Ugotuj wywar z krewetek", "Obierz cebule. Jedną pokrój w ćwiartki, drugą drobno posiekaj do ryżu. Na 1 łyżce oliwy smaż głowy i pancerzyki krewetek 3 minuty, aż poczerwienieją. Wlej 1500 ml wody, dodaj cebulę w ćwiartkach, marchewkę i liść laurowy. Gotuj na małym ogniu 20 minut, przecedź i dobrze odciśnij."]},
+  {"timer": 5,
+   "en": ["Open the mussels and clams", "Put the mussels and clams in a wide pan with the wine, cover and cook over high heat for 4–5 minutes, until they open. Throw away any that stay shut. Strain the liquor through a fine sieve into the stock. Keep a few shells for decoration and take the meat out of the rest."],
+   "pl": ["Otwórz mule i małże", "Do szerokiego garnka włóż mule i małże, wlej wino, przykryj i trzymaj na dużym ogniu 4–5 minut, aż się otworzą. Te, które zostały zamknięte, wyrzuć. Płyn przecedź przez gęste sitko do wywaru. Kilka muszli zostaw do dekoracji, z pozostałych wyjmij mięso."]},
+  {"timer": 12,
+   "en": ["Cook the base", "Heat the remaining 2 tbsp olive oil in the same pan and soften the chopped onion for 5 minutes. Add the garlic, paprika and chilli flakes, stir for a minute, then add the tomatoes and cook for 6 minutes, until thick."],
+   "pl": ["Zrób sos", "W tym samym garnku rozgrzej pozostałe 2 łyżki oliwy i szklij posiekaną cebulę 5 minut. Dodaj czosnek, paprykę i płatki chili, mieszaj minutę, wlej pomidory i smaż 6 minut, aż sos zgęstnieje."]},
+  {"timer": 13,
+   "en": ["Cook the rice", "Stir in the rice and pour on 1200 ml of hot stock. Simmer uncovered over medium heat for 12–13 minutes, stirring now and then. The rice should be almost done and still covered with broth; if not, add more stock or hot water."],
+   "pl": ["Ugotuj ryż", "Wsyp ryż, zamieszaj i wlej 1200 ml gorącego wywaru. Gotuj bez przykrycia na średnim ogniu 12–13 minut, od czasu do czasu mieszając. Ryż ma być prawie miękki i wciąż przykryty płynem. Jeśli nie jest, dolej wywaru albo gorącej wody."]},
+  {"timer": 4,
+   "en": ["Add the seafood and serve", "Put in the whole and peeled prawns and cook for 3–4 minutes, until pink. Add the mussel and clam meat just to warm it through, then taste and season with salt. Scatter with coriander, top with the reserved shells and serve straight away, with lemon wedges."],
+   "pl": ["Dodaj owoce morza i podaj", "Włóż całe i obrane krewetki i gotuj 3–4 minuty, aż się zaróżowią. Na koniec dodaj mięso muli i małży, tylko żeby się zagrzało. Spróbuj i dopiero teraz posól. Posyp kolendrą, ułóż na wierzchu odłożone muszle i od razu podawaj z cytryną."]}
+ ]
+}

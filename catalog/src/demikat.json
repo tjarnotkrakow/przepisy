@@ -1,0 +1,69 @@
+{
+ "slug": "demikat",
+ "category": "Soup",
+ "country": "Slovakia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 460,
+ "en": {
+  "title": "Demikát",
+  "subtitle": "Shepherds' soup of bryndza sheep's cheese with potatoes, onion, paprika and toasted bread",
+  "cuisine": "Slovak",
+  "tags": ["cheese", "quick", "budget", "comfort food"],
+  "intro": "Demikát grew out of what a Slovak shepherd had to hand: bryndza, onion, caraway and yesterday's bread. It is ready in under an hour and tastes far more generous than its shopping list, salty and slightly sour, with a rosy tint from the paprika. In spring, when the first bryndza of the season arrives, it is at its best.",
+  "chef_tip": "Once the bryndza is in, the soup must not boil, or the cheese splits into small grains. If that happens, a few seconds with a stick blender will smooth it out again.",
+  "make_ahead": "Cook the potato base up to 2 days ahead and stir in the bryndza only after reheating. Finished soup can be warmed up once, slowly, over the lowest heat.",
+  "pairing": "Buttermilk or soured milk, or a pale lager.",
+  "inspired_by": "shepherds' huts in the Slovak mountains"
+ },
+ "pl": {
+  "title": "Demikát",
+  "subtitle": "Słowacka pasterska zupa z bryndzy z ziemniakami, cebulą, papryką i grzankami",
+  "cuisine": "słowacka",
+  "tags": ["ser", "szybkie", "tanie", "comfort food"],
+  "intro": "Baca miał pod ręką bryndzę, cebulę, kminek i czerstwy chleb. Z tego powstała ta zupa, słona, lekko kwaskowa, różowawa od papryki i dużo bardziej sycąca, niż można by sądzić po liście zakupów. Najlepsza jest wiosną, kiedy pojawia się pierwsza w sezonie bryndza.",
+  "chef_tip": "Po dodaniu bryndzy zupa nie może się już zagotować, bo ser zwarzy się w drobne grudki. Jeśli do tego dojdzie, wystarczy kilka sekund miksowania blenderem ręcznym.",
+  "make_ahead": "Sam wywar z ziemniakami możesz ugotować 2 dni wcześniej, a bryndzę dodać po podgrzaniu. Gotową zupę da się odgrzać raz, powoli i na najmniejszym ogniu.",
+  "pairing": "Maślanka, zsiadłe mleko albo jasny lager.",
+  "inspired_by": "bacówki w słowackich górach"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [2, "", "onions", "finely chopped", "cebule", "drobno posiekane"],
+   [1, "tsp", "caraway seeds", "", "kminek", ""],
+   [2, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [1200, "ml", "vegetable stock", "low in salt", "bulion warzywny", "słabo osolony"],
+   [400, "g", "potatoes", "peeled, in 1 cm cubes", "ziemniaki", "obrane, w kostce 1 cm"],
+   [200, "g", "bryndza", "at room temperature", "bryndza", "w temperaturze pokojowej"],
+   [100, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [160, "g", "rye bread", "a day or two old, in 1.5 cm cubes", "chleb żytni", "jedno- lub dwudniowy, w kostce 1,5 cm"],
+   [15, "g", "chives", "finely snipped", "szczypiorek", "drobno posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Toast the bread", "Heat the oven to 180°C fan. Spread the bread cubes on a tray and toast for about 10 minutes, until dry and crisp. No fat is needed, since the soup has plenty of its own."],
+   "pl": ["Zrób grzanki", "Rozgrzej piekarnik do 180°C z termoobiegiem. Rozłóż kostki chleba na blasze i piecz około 10 minut, aż wyschną i będą chrupiące. Tłuszcz jest niepotrzebny, w samej zupie jest go dość."]},
+  {"timer": 8,
+   "en": ["Soften the onions", "Melt the butter in a pot over medium heat and cook the onions with the caraway for 7–8 minutes, until soft and just starting to colour. Take the pot off the heat, add the paprika and stir for a few seconds."],
+   "pl": ["Zeszklij cebulę", "Rozpuść w garnku masło i smaż cebulę z kminkiem 7–8 minut na średnim ogniu, aż zmięknie i zacznie się złocić. Zdejmij garnek z ognia, wsyp paprykę i mieszaj przez kilka sekund."]},
+  {"timer": 15,
+   "en": ["Cook the potatoes", "Pour in the stock straight away, so that the paprika does not burn, and add the potatoes. Bring to the boil and simmer for about 15 minutes, until they are completely soft. Crush a few against the side of the pot to thicken the broth a little."],
+   "pl": ["Ugotuj ziemniaki", "Od razu wlej bulion, żeby papryka się nie przypaliła, i dodaj ziemniaki. Zagotuj, a potem gotuj na małym ogniu około 15 minut, do pełnej miękkości. Kilka kawałków rozgnieć o ściankę garnka, dzięki temu wywar trochę zgęstnieje."]},
+  {"timer": null,
+   "en": ["Dissolve the bryndza", "Mash the bryndza with the sour cream in a bowl. Add two ladles of hot soup, one at a time, and whisk until there are no lumps."],
+   "pl": ["Rozprowadź bryndzę", "Rozgnieć w misce bryndzę ze śmietaną. Dolej dwie chochle gorącej zupy, jedną po drugiej, i mieszaj trzepaczką, aż znikną grudki."]},
+  {"timer": null,
+   "en": ["Finish off the heat", "Take the pot off the heat and wait until the soup stops bubbling. Stir in the bryndza mixture and season with pepper. Salt is rarely needed, but taste first."],
+   "pl": ["Dodaj ser do zupy", "Zdejmij garnek z ognia i poczekaj, aż zupa przestanie bulgotać. Wlej rozprowadzoną bryndzę, wymieszaj i dopraw pieprzem. Soli zwykle już nie trzeba, ale spróbuj."]},
+  {"timer": null,
+   "en": ["Serve at once", "Ladle into warm bowls, drop a handful of toasted bread into each and scatter with chives. Pass the rest of the bread round separately, so that it stays crisp."],
+   "pl": ["Podaj od razu", "Rozlej zupę do ogrzanych misek, do każdej wrzuć garść grzanek i posyp szczypiorkiem. Resztę grzanek podaj osobno, żeby nie rozmokły."]}
+ ]
+}

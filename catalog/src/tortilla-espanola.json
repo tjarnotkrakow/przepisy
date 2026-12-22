@@ -1,0 +1,62 @@
+{
+ "slug": "tortilla-espanola",
+ "category": "Starter",
+ "country": "Spain",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 15, "cook": 40, "rest": 20},
+ "serves": 4,
+ "kcal_est": 580,
+ "en": {
+  "title": "Tortilla Española",
+  "subtitle": "Thick Spanish omelette with potatoes and onion cooked slowly in olive oil",
+  "cuisine": "Spanish",
+  "tags": ["eggs", "potatoes", "picnic", "make ahead"],
+  "intro": "Eggs, potatoes, onion, olive oil and salt: a Spanish tortilla has nothing to do with the Mexican flatbread. The potatoes are cooked slowly in plenty of oil until soft, not fried, then soaked in the beaten eggs. Eat it warm or at room temperature, in wedges, on its own or in a bread roll.",
+  "chef_tip": "Take the tortilla off the heat while the centre still wobbles, because it goes on setting as it rests. If you are cooking for small children or pregnant women, give it 2–3 minutes more, until firm all the way through.",
+  "make_ahead": "It keeps for 2 days in the fridge, covered. Take it out half an hour before eating, because cold it tastes of very little.",
+  "pairing": "A chilled fino sherry, a glass of dry cider or a simple tomato salad.",
+  "inspired_by": "Spanish home and bar cooking"
+ },
+ "pl": {
+  "title": "Tortilla hiszpańska",
+  "subtitle": "Gruby omlet z ziemniakami i cebulą, powoli duszonymi w oliwie",
+  "cuisine": "hiszpańska",
+  "tags": ["jajka", "ziemniaki", "na piknik", "do zrobienia wcześniej"],
+  "intro": "Jajka, ziemniaki, cebula, oliwa i sól. Z meksykańskim plackiem hiszpańska tortilla ma wspólną tylko nazwę. Ziemniaków się nie smaży, tylko powoli dusi w dużej ilości oliwy, a potem miesza z roztrzepanymi jajkami i odstawia, żeby nasiąkły. Je się ją ciepłą albo w temperaturze pokojowej, pokrojoną jak tort, samą lub w bułce.",
+  "chef_tip": "Zdejmij tortillę z ognia, gdy środek jeszcze lekko się trzęsie, bo już po zdjęciu nadal się ścina. Dla małych dzieci i kobiet w ciąży smaż ją 2–3 minuty dłużej, aż będzie całkiem ścięta.",
+  "make_ahead": "Pod przykryciem wytrzyma w lodówce 2 dni. Wyjmij ją pół godziny przed jedzeniem, bo prosto z lodówki prawie nie ma smaku.",
+  "pairing": "Schłodzone sherry fino, wytrawny cydr albo po prostu sałatka z pomidorów.",
+  "inspired_by": "hiszpańska kuchnia domowa i barowa"
+ },
+ "ingredients": [
+  {"en": "For the tortilla", "pl": "Tortilla", "items": [
+   [600, "g", "waxy potatoes", "peeled, cut into 3 mm slices", "ziemniaki sałatkowe", "typ A, obrane, pokrojone w plasterki 3 mm"],
+   [1, "", "large yellow onion", "thinly sliced", "duża cebula", "cienko pokrojona"],
+   [150, "ml", "extra-virgin olive oil", "part of it is drained off after cooking", "oliwa z oliwek extra virgin", "część odlejesz po duszeniu"],
+   [8, "", "large eggs", "at room temperature", "dużych jajek", "rozmiar L, w temperaturze pokojowej"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Cook the potatoes and onion", "Heat the olive oil in a 24 cm non-stick frying pan over medium-low heat. Add the potatoes, onion and half the salt. Cook for 20–25 minutes, turning them gently now and then, until a knife slides in easily. They should be soft, not browned."],
+   "pl": ["Uduś ziemniaki z cebulą", "Na patelni nieprzywierającej o średnicy 24 cm rozgrzej oliwę na dość małym ogniu. Dodaj ziemniaki, cebulę i połowę soli. Duś 20–25 minut, co jakiś czas delikatnie przewracając, aż nóż będzie wchodził bez oporu. Ziemniaki mają zmięknąć, a nie się zrumienić."]},
+  {"timer": 10,
+   "en": ["Soak in the eggs", "In a large bowl, beat the eggs with the rest of the salt and some pepper, just until combined. Drain the potatoes and onion in a sieve and keep the oil. Stir them into the eggs while still warm and leave for 10 minutes."],
+   "pl": ["Połącz z jajkami", "W dużej misce roztrzep jajka widelcem z resztą soli i odrobiną pieprzu, tylko do połączenia. Odcedź ziemniaki z cebulą na sicie, a oliwę zachowaj. Jeszcze ciepłe wmieszaj do jajek i odstaw na 10 minut, żeby nasiąkły."]},
+  {"timer": 5,
+   "en": ["Set the first side", "Wipe out the pan, add 1 tablespoon of the drained oil and set over medium heat. Pour in the mixture, level it and turn the heat to low. Cook for 4–5 minutes, drawing the edges in with a spatula, until the base is golden and the top still loose."],
+   "pl": ["Usmaż pierwszą stronę", "Wytrzyj patelnię, wlej 1 łyżkę odlanej oliwy i rozgrzej na średnim ogniu. Wlej masę, wyrównaj i zmniejsz ogień do małego. Smaż 4–5 minut, podgarniając brzegi łopatką do środka, aż spód się zezłoci, a wierzch będzie jeszcze płynny."]},
+  {"timer": null,
+   "en": ["Turn it over", "Cover the pan with a flat plate larger than the pan itself. Press the plate down with one hand and turn the pan over in one quick movement, over the sink the first time. Slide the tortilla back in, uncooked side down, and tuck in the edges."],
+   "pl": ["Przewróć", "Przykryj patelnię płaskim talerzem, większym od niej. Dociśnij go dłonią i jednym szybkim ruchem odwróć patelnię do góry dnem – za pierwszym razem najlepiej nad zlewem. Zsuń tortillę z powrotem, surową stroną do dołu, i podwiń brzegi."]},
+  {"timer": 4,
+   "en": ["Set the second side", "Cook for another 3–4 minutes over low heat. The sides should be firm when you press them and the centre should still give a little. For a tortilla set all the way through, add 2–3 minutes."],
+   "pl": ["Usmaż drugą stronę", "Smaż jeszcze 3–4 minuty na małym ogniu. Boki powinny być sprężyste, a środek lekko się uginać. Jeśli wolisz tortillę całkiem ściętą, dodaj 2–3 minuty."]},
+  {"timer": 10,
+   "en": ["Rest and cut", "Slide the tortilla onto a board and leave it for 10 minutes, so that it firms up and does not run when cut. Serve in wedges, warm or at room temperature."],
+   "pl": ["Odstaw i pokrój", "Zsuń tortillę na deskę i odczekaj 10 minut, żeby stężała i nie rozpłynęła się przy krojeniu. Podawaj pokrojoną w trójkąty, ciepłą albo w temperaturze pokojowej."]}
+ ]
+}

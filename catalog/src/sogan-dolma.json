@@ -1,0 +1,83 @@
+{
+ "slug": "sogan-dolma",
+ "category": "Main",
+ "country": "Bosnia and Herzegovina",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 110, "rest": 0},
+ "serves": 4,
+ "kcal_est": 560,
+ "en": {
+  "title": "Sogan-dolma",
+  "subtitle": "Onion layers stuffed with beef and rice, braised in a paprika and tomato broth",
+  "cuisine": "Bosnian",
+  "tags": ["beef", "slow-cooked", "family dinner", "make ahead"],
+  "intro": "The name comes from the Turkish for stuffed onion, and the dish is a speciality of Mostar and the rest of Herzegovina. A short boil with vinegar loosens the onion layers so that they slip off whole, ready to fill. After more than an hour in the pot they are sweet and soft enough to cut with a spoon, and a spoonful of cold yoghurt gives the sauce the sourness it needs.",
+  "chef_tip": "Choose wide, slightly flat onions with few shoots at the top, all of the same size. Pack the dolmas tightly: gaps in the pot let them tip over and open, so fill any holes with a wedge of onion or potato.",
+  "make_ahead": "The dish tastes better on the second day. Keep it in its sauce in the fridge for up to 3 days and warm it gently, covered, with a few spoonfuls of water.",
+  "pairing": "Fresh bread for the sauce and a glass of ayran.",
+  "inspired_by": "home cooking in Mostar and Herzegovina"
+ },
+ "pl": {
+  "title": "Sogan-dolma",
+  "subtitle": "Cebule faszerowane wołowiną i ryżem, duszone w sosie paprykowo-pomidorowym",
+  "cuisine": "bośniacka",
+  "tags": ["wołowina", "długo gotowane", "rodzinny obiad", "do zrobienia wcześniej"],
+  "intro": "Po turecku to po prostu faszerowana cebula, a danie jest specjalnością Mostaru i całej Hercegowiny. Cebule najpierw krótko się obgotowuje w wodzie z octem, żeby warstwy dało się zsunąć w całości i nadziać. Po ponad godzinie duszenia są słodkie i tak miękkie, że nóż nie jest potrzebny. Na wierzch idzie łyżka zimnego, kwaśnego jogurtu.",
+  "chef_tip": "Wybierz cebule szerokie, lekko spłaszczone, wszystkie podobnej wielkości. Układaj dolmy ciasno, bo w luźnym garnku poprzewracają się i otworzą. Puste miejsca wypełnij kawałkami cebuli albo ziemniaka.",
+  "make_ahead": "Następnego dnia smakuje jeszcze lepiej. W lodówce, w sosie, postoi do 3 dni. Odgrzewaj powoli pod przykryciem, z kilkoma łyżkami wody.",
+  "pairing": "Świeży chleb do sosu i szklanka ajranu.",
+  "inspired_by": "kuchnia domowa Mostaru i Hercegowiny"
+ },
+ "ingredients": [
+  {"en": "For the onions", "pl": "Cebule", "items": [
+   [6, "", "onions", "large, about 200 g each", "cebul", "dużych, po ok. 200 g"],
+   [2500, "ml", "water", "for boiling the onions", "woda", "do gotowania cebuli"],
+   [2, "tbsp", "white wine vinegar", "", "ocet z białego wina", ""],
+   [2, "tsp", "fine sea salt", "for the cooking water", "drobna sól morska", "do wody"]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [2, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [500, "g", "beef mince", "", "mielona wołowina", ""],
+   [80, "g", "pudding rice", "rinsed", "ryż okrągłoziarnisty", "opłukany"],
+   [1, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [2, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For braising", "pl": "Sos", "items": [
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [1, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [2, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [600, "ml", "beef stock", "hot", "bulion wołowy", "gorący"],
+   [1, "tbsp", "white wine vinegar", "", "ocet z białego wina", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [200, "g", "plain yoghurt", "thick", "jogurt naturalny", "gęsty"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Boil the onions", "Peel the onions and cut off both ends. Make one cut down the side of each, from top to bottom and only as deep as the centre. Bring the water to the boil with 2 tablespoons of vinegar and 2 teaspoons of salt and cook the onions for 15–20 minutes, until the layers are pliable but not falling apart. Drain and cool."],
+   "pl": ["Obgotuj cebule", "Obierz cebule i odetnij oba końce. Każdą natnij wzdłuż z jednej strony, tylko do środka. Zagotuj wodę z 2 łyżkami octu i 2 łyżeczkami soli, włóż cebule i gotuj 15–20 minut, aż warstwy będą giętkie, ale nie zaczną się rozpadać. Odcedź i ostudź."]},
+  {"timer": null,
+   "en": ["Separate the layers", "Carefully slip off the 4 outer layers of each onion to get 24 shells. Chop half of the small hearts finely for the filling and slice the rest for the bottom of the pot."],
+   "pl": ["Rozdziel warstwy", "Z każdej cebuli ostrożnie zsuń 4 zewnętrzne warstwy. Będzie ich razem 24. Połowę małych środków drobno posiekaj do farszu, a resztę pokrój w plasterki i zostaw na dno garnka."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Fry the chopped onion in the sunflower oil for 5 minutes, until golden, and let it cool slightly. Mix it with the beef, rice, 1 tablespoon of tomato purée, 2 teaspoons of paprika, 1 teaspoon of salt and the pepper."],
+   "pl": ["Przygotuj farsz", "Posiekaną cebulę smaż na oleju 5 minut, aż się zezłoci, i lekko przestudź. Wymieszaj ją z wołowiną, ryżem, 1 łyżką koncentratu, 2 łyżeczkami papryki, 1 łyżeczką soli i pieprzem."]},
+  {"timer": null,
+   "en": ["Fill the onions", "Put a heaped tablespoon of filling, about 30 g, into each onion layer and let it roll closed around the meat. Do not pack it hard, as the rice needs room to swell. Lay the sliced onion in a wide, heavy pot and stand the dolmas on it, open end up, pressed closely together."],
+   "pl": ["Nadziej cebule", "W każdą warstwę cebuli włóż czubatą łyżkę farszu, około 30 g, i zwiń ją wokół mięsa. Nie upychaj, bo ryż musi mieć miejsce, żeby napęcznieć. Dno szerokiego garnka wyłóż plasterkami cebuli i ustaw na nich dolmy na sztorc, ciasno jedna przy drugiej."]},
+  {"timer": null,
+   "en": ["Make the broth", "Melt the butter in a small pan, stir in 1 tablespoon of tomato purée and fry for 1 minute. Take the pan off the heat and add 2 teaspoons of paprika, then the hot stock and 1 tablespoon of vinegar. Pour over the dolmas so that they are almost covered and tuck in the bay leaves."],
+   "pl": ["Zrób sos", "W rondelku roztop masło, dodaj 1 łyżkę koncentratu i smaż 1 minutę. Zdejmij z ognia, wsyp 2 łyżeczki papryki, a potem wlej gorący bulion i 1 łyżkę octu. Zalej dolmy tak, żeby były prawie przykryte, i wsuń między nie liście laurowe."]},
+  {"timer": 75,
+   "en": ["Braise gently", "Cover and simmer over a very low heat for 75 minutes. Do not stir, only shake the pot now and then. The rice should be soft and the onions translucent. If there is a lot of thin sauce, take off the lid for the last 10 minutes."],
+   "pl": ["Duś na małym ogniu", "Przykryj i duś 75 minut na bardzo małym ogniu. Nie mieszaj, tylko od czasu do czasu potrząśnij garnkiem. Ryż ma być miękki, a cebula szklista. Jeśli sos jest rzadki, na ostatnie 10 minut zdejmij pokrywkę."]},
+  {"timer": null,
+   "en": ["Serve with yoghurt", "Take out the bay leaves. Lift 6 dolmas onto each plate, spoon the sauce over them and add a spoonful of cold yoghurt."],
+   "pl": ["Podaj z jogurtem", "Wyjmij liście laurowe. Na każdy talerz nałóż po 6 dolm, polej je sosem i dodaj łyżkę zimnego jogurtu."]}
+ ]
+}

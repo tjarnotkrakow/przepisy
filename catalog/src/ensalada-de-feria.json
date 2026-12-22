@@ -1,0 +1,69 @@
+{
+ "slug": "ensalada-de-feria",
+ "category": "Starter",
+ "country": "Panama",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 60, "rest": 60},
+ "serves": 8,
+ "kcal_est": 280,
+ "en": {
+  "title": "Ensalada de Feria",
+  "subtitle": "Bright pink potato and beetroot salad with eggs, celery and mayonnaise",
+  "cuisine": "Panamanian",
+  "tags": ["salad", "potatoes", "party", "make ahead"],
+  "intro": "Panamanians serve this pink salad at birthdays, at Christmas and from carnival stalls, usually next to arroz con pollo. It is a potato salad with beetroot, and the beetroot dyes everything the colour of raspberry ice cream. The flavour is mild and creamy, with crunch from raw celery and onion.",
+  "chef_tip": "Fold in the beetroot last and the mayonnaise will turn an even pink while the potatoes stay whole. For a paler salad with separate colours, toss the beetroot in a little extra vinegar and scatter it on top just before serving.",
+  "make_ahead": "Make it up to a day ahead; the colour deepens overnight. Keep it in the fridge and do not leave it out on a warm table for longer than an hour.",
+  "pairing": "Chicken with rice or roast pork, and cold hibiscus tea or a light lager.",
+  "inspired_by": "Panamanian birthday parties and carnival food stalls"
+ },
+ "pl": {
+  "title": "Ensalada de feria",
+  "subtitle": "Różowa sałatka z ziemniaków i buraków z jajkami, selerem naciowym i majonezem",
+  "cuisine": "panamska",
+  "tags": ["sałatka", "ziemniaki", "na imprezę", "do zrobienia wcześniej"],
+  "intro": "Panamska kuzynka naszej sałatki jarzynowej, tyle że cała różowa. Pojawia się na urodzinach, w Boże Narodzenie i na karnawałowych straganach, najczęściej obok arroz con pollo, czyli kurczaka z ryżem. W smaku jest łagodna i kremowa, lekko słodka od buraków, a surowy seler naciowy i cebula przyjemnie w niej chrupią.",
+  "chef_tip": "Buraki dodaj na samym końcu, wtedy majonez zabarwi się równo, a ziemniaki się nie rozpadną. Jeśli wolisz, żeby kolory się nie zmieszały, skrop buraki dodatkową odrobiną octu i rozłóż je na wierzchu tuż przed podaniem.",
+  "make_ahead": "Możesz ją zrobić dzień wcześniej. Przez noc kolor będzie jeszcze mocniejszy. Trzymaj ją w lodówce, a na ciepłym stole nie dłużej niż godzinę.",
+  "pairing": "Kurczak z ryżem albo pieczona wieprzowina, do picia zimny napar z hibiskusa lub lekkie jasne piwo.",
+  "inspired_by": "panamskie urodziny i stragany karnawałowe"
+ },
+ "ingredients": [
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [400, "g", "beetroot", "3–4 small ones, unpeeled", "buraki", "3–4 małe, nieobrane"],
+   [900, "g", "waxy potatoes", "", "ziemniaki sałatkowe", ""],
+   [4, "", "eggs", "", "jajka", ""],
+   [2, "", "celery sticks", "about 80 g in total, finely diced", "łodygi selera naciowego", "razem ok. 80 g, w drobnej kostce"],
+   [1, "", "onion", "small, about 80 g, finely chopped", "cebula", "mała, ok. 80 g, drobno posiekana"],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [2, "tsp", "fine sea salt", "for the cooking water and the sauce", "drobna sól morska", "do gotowania ziemniaków i do sosu"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [150, "g", "mayonnaise", "", "majonez", ""],
+   [1, "tbsp", "Dijon mustard", "or a mild yellow one", "musztarda dijon", "albo łagodna stołowa"],
+   [1, "tbsp", "white wine vinegar", "", "ocet z białego wina", ""],
+   [0.25, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 50,
+   "en": ["Boil the beetroot", "Wash the beetroot but leave the skin and the root tip on, so that the colour stays inside. Cover with cold water, bring to the boil and simmer for about 50 minutes, until a knife slides in easily. Cool under running water and rub off the skins."],
+   "pl": ["Ugotuj buraki", "Buraki umyj, ale nie obieraj ich i nie obcinaj korzonków, wtedy nie stracą koloru. Zalej zimną wodą, zagotuj i gotuj na małym ogniu około 50 minut, aż nóż wejdzie bez oporu. Przelej zimną wodą i zsuń skórkę palcami."]},
+  {"timer": 12,
+   "en": ["Cook the potatoes", "Meanwhile, peel the potatoes and cut them into 1.5 cm cubes. Put them in a pan of cold water with 1.5 teaspoons of the salt, bring to the boil and simmer for 10–12 minutes. They should be tender but keep their corners. Drain and spread out on a tray to steam dry."],
+   "pl": ["Ugotuj ziemniaki", "Kiedy buraki się gotują, obierz ziemniaki i pokrój w kostkę o boku 1,5 cm. Zalej zimną wodą, dodaj 1,5 łyżeczki soli, zagotuj i gotuj 10–12 minut na małym ogniu. Mają być miękkie, ale z wyraźnymi krawędziami. Odcedź je i rozłóż na tacy, żeby odparowały."]},
+  {"timer": 10,
+   "en": ["Boil the eggs", "Lower the eggs into boiling water and cook for 10 minutes. Cool them in cold water, peel and chop coarsely. Keep one back to slice for the top if you like."],
+   "pl": ["Ugotuj jajka", "Włóż jajka do wrzątku i gotuj 10 minut. Ostudź je w zimnej wodzie, obierz i grubo posiekaj. Jedno możesz odłożyć i pokroić w plasterki do dekoracji."]},
+  {"timer": null,
+   "en": ["Stir the sauce", "In a large bowl, mix the mayonnaise, mustard, vinegar, pepper and the remaining half teaspoon of salt. Stir in the celery, the onion and most of the parsley."],
+   "pl": ["Wymieszaj sos", "W dużej misce połącz majonez z musztardą, octem, pieprzem i pozostałą połową łyżeczki soli. Dodaj seler naciowy, cebulę i większość natki."]},
+  {"timer": null,
+   "en": ["Fold everything together", "Cut the beetroot into 1 cm cubes. Add the cooled potatoes and eggs to the sauce and turn them over gently with a wide spoon. Add the beetroot last and fold only until the salad is evenly pink."],
+   "pl": ["Połącz składniki", "Buraki pokrój w kostkę o boku 1 cm. Do sosu włóż wystudzone ziemniaki i jajka i ostrożnie przemieszaj szeroką łyżką. Na koniec dodaj buraki i mieszaj tylko do chwili, gdy sałatka zrobi się równo różowa."]},
+  {"timer": 60,
+   "en": ["Chill and serve", "Cover and chill for at least 60 minutes. Taste before serving, because cold potatoes often need another pinch of salt, and scatter over the rest of the parsley."],
+   "pl": ["Schłodź i podaj", "Przykryj i wstaw do lodówki przynajmniej na 60 minut. Przed podaniem spróbuj, bo zimne ziemniaki często potrzebują jeszcze szczypty soli. Posyp resztą natki."]}
+ ]
+}

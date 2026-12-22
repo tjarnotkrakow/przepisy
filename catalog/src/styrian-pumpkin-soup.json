@@ -1,0 +1,67 @@
+{
+ "slug": "styrian-pumpkin-soup",
+ "category": "Soup",
+ "country": "Austria",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 50, "rest": 0},
+ "serves": 6,
+ "kcal_est": 330,
+ "en": {
+  "title": "Styrian Pumpkin Soup",
+  "subtitle": "Roast pumpkin soup with toasted seeds and dark green pumpkin seed oil",
+  "cuisine": "Austrian",
+  "tags": ["creamy soup", "vegetables", "autumn"],
+  "intro": "Styria, in the south-east of Austria, is known for its pumpkin seed oil: almost black in the bottle, green on the spoon, with a taste of toasted nuts. A few drops give a mild, slightly sweet pumpkin soup a strong, nutty flavour. Roasting the vegetables first gives the soup more flavour than boiling them.",
+  "chef_tip": "Never heat pumpkin seed oil, because it turns bitter; drizzle it over the soup in the bowl. Look for oil made from roasted seeds, dark and thick, ideally labelled “Steirisches Kürbiskernöl”.",
+  "make_ahead": "Without the cream the soup keeps for 3 days in the fridge or 3 months in the freezer. Add the cream when you reheat it.",
+  "pairing": "A dry Riesling or cloudy apple juice.",
+  "inspired_by": "home cooking in Styria"
+ },
+ "pl": {
+  "title": "Styryjska zupa dyniowa",
+  "subtitle": "Krem z pieczonej dyni z prażonymi pestkami i ciemnozielonym olejem z pestek dyni",
+  "cuisine": "austriacka",
+  "tags": ["zupa krem", "warzywa", "jesień"],
+  "intro": "Styria na południowym wschodzie Austrii słynie z oleju z pestek dyni: w butelce jest prawie czarny, na łyżce zielony, a smakuje prażonymi orzechami. Kilka kropel wystarczy, żeby łagodna, lekko słodka zupa dyniowa zrobiła się wyrazista i orzechowa. Warzywa najpierw się piecze, bo wtedy krem ma dużo więcej smaku niż z gotowanych.",
+  "chef_tip": "Oleju z pestek dyni nie podgrzewaj, bo zgorzknieje, tylko polej nim zupę już na talerzu. Szukaj oleju z prażonych pestek, ciemnego i gęstego, najlepiej z napisem „Steirisches Kürbiskernöl”.",
+  "make_ahead": "Bez śmietanki zupa wytrzyma 3 dni w lodówce albo 3 miesiące w zamrażarce. Śmietankę dodaj dopiero przy odgrzewaniu.",
+  "pairing": "Wytrawny riesling albo mętny sok jabłkowy.",
+  "inspired_by": "kuchnia domowa Styrii"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1200, "g", "pumpkin", "Hokkaido, unpeeled, deseeded and cut into 3 cm chunks", "dynia hokkaido", "ze skórką, bez pestek, pokrojona w kawałki po 3 cm"],
+   [1, "", "onion", "cut into wedges", "cebula", "pokrojona w ósemki"],
+   [2, "", "carrots", "sliced", "marchewki", "pokrojone w plasterki"],
+   [30, "g", "unsalted butter", "melted", "masło", "roztopione"],
+   [1000, "ml", "vegetable stock", "hot", "bulion warzywny", "gorący"],
+   [150, "ml", "single cream", "", "śmietanka 18%", ""],
+   [1, "pinch", "ground nutmeg", "", "mielona gałka muszkatołowa", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [60, "g", "raw pumpkin seeds (pepitas)", "hulled", "pestki dyni", "surowe, łuskane"],
+   [100, "ml", "crème fraîche", "or thick soured cream", "crème fraîche", "albo gęsta kwaśna śmietana 18%"],
+   [2, "tbsp", "dark Styrian pumpkin seed oil", "from roasted seeds", "olej z pestek dyni", "ciemny, z prażonych pestek"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 40,
+   "en": ["Roast the vegetables", "Heat the oven to 200°C fan. Toss the pumpkin, onion and carrots with the melted butter, salt and pepper on a large tray. Roast for 35–40 minutes, turning once, until soft and browned at the edges."],
+   "pl": ["Upiecz warzywa", "Nagrzej piekarnik do 200°C z termoobiegiem. Na dużej blasze wymieszaj dynię, cebulę i marchewki z roztopionym masłem, solą i pieprzem. Piecz 35–40 minut, raz mieszając, aż warzywa będą miękkie i przyrumienione na brzegach."]},
+  {"timer": 4,
+   "en": ["Toast the seeds", "Toast the pumpkin seeds in a dry frying pan over a medium heat for 3–4 minutes, shaking the pan, until they swell and start to pop. Tip onto a plate at once."],
+   "pl": ["Upraż pestki", "Praż pestki dyni na suchej patelni na średnim ogniu 3–4 minuty, potrząsając patelnią, aż napęcznieją i zaczną strzelać. Od razu przesyp je na talerz."]},
+  {"timer": 10,
+   "en": ["Simmer the soup", "Put the roast vegetables in a pot, pour in the hot stock and add the nutmeg. Simmer over a low heat for 10 minutes."],
+   "pl": ["Ugotuj zupę", "Przełóż upieczone warzywa do garnka, wlej gorący bulion i dodaj gałkę muszkatołową. Gotuj na małym ogniu 10 minut."]},
+  {"timer": null,
+   "en": ["Blend until smooth", "Blend the soup until completely smooth. Stir in the cream and warm through without boiling. If the soup is too thick, add a little water. Season with salt and pepper."],
+   "pl": ["Zmiksuj na krem", "Zmiksuj zupę na zupełnie gładki krem. Wlej śmietankę i podgrzej, ale nie zagotowuj. Jeśli zupa jest za gęsta, dolej trochę wody. Dopraw solą i pieprzem."]},
+  {"timer": null,
+   "en": ["Serve with oil and seeds", "Ladle into bowls, add a spoonful of crème fraîche to each, scatter with the toasted seeds and drizzle with the pumpkin seed oil."],
+   "pl": ["Podaj z olejem i pestkami", "Rozlej zupę do misek, do każdej dodaj łyżkę crème fraîche, posyp prażonymi pestkami i polej olejem z pestek dyni."]}
+ ]
+}

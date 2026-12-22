@@ -1,0 +1,77 @@
+{
+ "slug": "coxinha",
+ "category": "Starter",
+ "country": "Brazil",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 60, "rest": 90},
+ "serves": 8,
+ "kcal_est": 540,
+ "en": {
+  "title": "Coxinha",
+  "subtitle": "Brazilian chicken croquettes shaped like a drumstick, with a creamy filling",
+  "cuisine": "Brazilian",
+  "tags": ["street food", "fried", "party", "chicken"],
+  "intro": "The name means \"little thigh\", and that is exactly what these croquettes look like: a pointed drop of soft dough filled with shredded chicken and creamy requeijão cheese. In Brazil they are sold in every snack bar and turn up at every children's birthday party. The chicken is poached in the same stock that later goes into the dough, so the pastry has plenty of flavour as well.",
+  "chef_tip": "Requeijão is a mild, spreadable Brazilian cheese. If you cannot get it, beat 100 g of full-fat cream cheese with 1–2 tablespoons of crème fraîche until it is soft enough to spread.",
+  "make_ahead": "The breaded, uncooked coxinhas keep for a day in the fridge or two months in the freezer. Fry them from frozen at 160°C for 8–9 minutes, so the middle heats through before the crust darkens.",
+  "pairing": "A cold light lager or guaraná, the Brazilian soft drink. A bottle of hot sauce on the table is a good idea too.",
+  "inspired_by": "Brazilian snack bars and birthday parties"
+ },
+ "pl": {
+  "title": "Coxinha",
+  "subtitle": "Brazylijskie krokiety z kurczakiem w kształcie małego udka",
+  "cuisine": "brazylijska",
+  "tags": ["street food", "smażone", "na imprezę", "kurczak"],
+  "intro": "Nazwa znaczy „udeczko” i dokładnie tak te krokiety wyglądają: to spiczaste krople z miękkiego ciasta, w środku z szarpanym kurczakiem i kremowym serkiem requeijão. W Brazylii kupisz je w każdym barze z przekąskami, nie może ich też zabraknąć na urodzinach dzieci. Kurczaka gotuje się w bulionie, na którym potem powstaje ciasto, dlatego smaczne jest nie tylko nadzienie.",
+  "chef_tip": "Requeijão to łagodny brazylijski serek do smarowania, w Polsce trudno dostępny. Zamiast niego utrzyj 100 g tłustego serka śmietankowego z 1–2 łyżkami śmietany 18%, aż da się łatwo rozsmarować.",
+  "make_ahead": "Opanierowane, surowe coxinhy wytrzymają dzień w lodówce albo dwa miesiące w zamrażarce. Zamrożonych nie rozmrażaj: smaż je 8–9 minut w 160°C, żeby środek zdążył się zagrzać, zanim panierka ściemnieje.",
+  "pairing": "Zimny jasny lager albo guaraná, brazylijski napój gazowany. Postaw też na stole ostry sos.",
+  "inspired_by": "brazylijskie bary z przekąskami i przyjęcia urodzinowe"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [400, "g", "chicken breast", "skinless", "filet z piersi kurczaka", "bez skóry"],
+   [800, "ml", "chicken stock", "lightly salted; for the chicken, the filling and the dough", "bulion drobiowy", "lekko solony; do kurczaka, nadzienia i ciasta"],
+   [1, "tbsp", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "finely diced", "cebula", "drobno posiekana"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [120, "g", "requeijão", "or cream cheese, see tip", "requeijão", "albo serek śmietankowy, patrz wskazówka"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.25, "tsp", "ground white pepper", "", "biały pieprz mielony", ""]
+  ]},
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [2, "tbsp", "unsalted butter", "", "masło", ""],
+   [300, "g", "plain flour", "", "mąka pszenna", ""]
+  ]},
+  {"en": "For coating and frying", "pl": "Panierka i smażenie", "items": [
+   [60, "g", "plain flour", "", "mąka pszenna", ""],
+   [2, "", "eggs", "large, beaten", "jajka", "duże, roztrzepane"],
+   [120, "g", "breadcrumbs", "dried, fine", "bułka tarta", "drobna"],
+   [1000, "ml", "neutral oil", "sunflower or rapeseed", "olej o neutralnym smaku", "np. rzepakowy lub słonecznikowy"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 18,
+   "en": ["Poach the chicken", "Put the chicken in a small saucepan, pour over the stock and bring slowly to a simmer. Cook gently for 15–18 minutes, until the thickest part reaches 74°C. Lift out the chicken and shred it finely with two forks. Strain the stock and keep it."],
+   "pl": ["Ugotuj kurczaka", "Włóż kurczaka do małego garnka, zalej bulionem i powoli doprowadź do wrzenia. Gotuj na małym ogniu 15–18 minut, aż mięso w najgrubszym miejscu będzie miało 74°C. Wyjmij je i drobno poszarp dwoma widelcami. Bulion przecedź i zachowaj."]},
+  {"timer": 60,
+   "en": ["Make the filling", "Melt 1 tbsp butter in a frying pan and soften the onion for about 5 minutes. Add the garlic, and a minute later the chicken, salt, white pepper and 100 ml of the stock. Cook until the liquid has almost gone. Take off the heat, stir in the requeijão and leave to cool, then chill for 1 hour, until firm enough to shape."],
+   "pl": ["Zrób nadzienie", "Rozpuść na patelni 1 łyżkę masła i szklij cebulę około 5 minut. Dorzuć czosnek, a po minucie kurczaka, sól, biały pieprz i 100 ml bulionu. Smaż, aż płyn prawie całkiem odparuje. Zdejmij z ognia, wymieszaj z serkiem requeijão i ostudź, a potem wstaw do lodówki na 1 godzinę, żeby masa stężała i dała się formować."]},
+  {"timer": 4,
+   "en": ["Cook the dough", "Measure 500 ml of the remaining stock into a wide saucepan, add 2 tbsp butter and bring to a full boil. Tip in the 300 g flour all at once and stir hard with a wooden spoon. Keep stirring over a medium heat for 3–4 minutes, until you have a smooth ball that leaves the sides of the pan clean. When it is cool enough to touch, knead briefly until smooth."],
+   "pl": ["Zaparz ciasto", "Odmierz do szerokiego garnka 500 ml pozostałego bulionu, dodaj 2 łyżki masła i zagotuj. Wsyp naraz 300 g mąki i energicznie mieszaj drewnianą łyżką. Trzymaj na średnim ogniu jeszcze 3–4 minuty, cały czas mieszając, aż powstanie gładka kula, która odchodzi od ścianek garnka. Gdy przestygnie na tyle, że nie parzy, krótko ją zagnieć."]},
+  {"timer": null,
+   "en": ["Shape the coxinhas", "Divide the dough into 16 pieces and roll them into balls. Flatten one in your palm into a disc about 9 cm across and put a heaped tablespoon of filling in the middle. Gather the edges over the filling, pinch them together and draw the top into a point, so that you get a drop with no cracks. Damp hands stop the dough sticking."],
+   "pl": ["Uformuj krokiety", "Podziel ciasto na 16 części i utocz z nich kulki. Każdą rozpłaszcz w dłoni na krążek o średnicy około 9 cm i połóż na środku czubatą łyżkę nadzienia. Zbierz brzegi nad farszem, zlep je i wyciągnij górę w szpic, tak żeby powstała kropla bez pęknięć. Zwilż dłonie, a ciasto nie będzie się kleić."]},
+  {"timer": 30,
+   "en": ["Coat and chill", "Put the 60 g flour, the beaten eggs and the breadcrumbs in three shallow bowls. Roll each coxinha in the flour, shake off the excess, dip in the egg and coat in breadcrumbs, pressing them on lightly. Chill for 30 minutes so they keep their shape in the oil."],
+   "pl": ["Opanieruj i schłodź", "Przygotuj trzy głębokie talerze: jeden z 60 g mąki, drugi z roztrzepanymi jajkami, trzeci z bułką tartą. Każdy krokiet obtocz w mące, strzepnij nadmiar, zanurz w jajku i obtocz w bułce, lekko ją dociskając. Wstaw do lodówki na 30 minut, żeby krokiety nie straciły kształtu w oleju."]},
+  {"timer": 5,
+   "en": ["Fry until golden", "Heat the oil to 175°C in a deep, heavy saucepan. Fry the coxinhas 4 at a time for 4–5 minutes, turning them, until evenly golden brown. Let the oil come back to temperature before each batch."],
+   "pl": ["Usmaż na złoto", "Rozgrzej olej do 175°C w głębokim garnku z grubym dnem. Smaż po 4 krokiety przez 4–5 minut, obracając je, aż równo się zrumienią. Przed każdą partią poczekaj, aż olej znów się nagrzeje."]},
+  {"timer": null,
+   "en": ["Drain and serve", "Lift the coxinhas out with a slotted spoon and drain them on a wire rack, where the crust stays crisper than on paper. Leave them for a few minutes, because the filling is very hot, and serve warm, two per person."],
+   "pl": ["Odsącz i podaj", "Wyjmij krokiety łyżką cedzakową i odsącz na metalowej kratce – na papierze panierka szybciej mięknie. Odczekaj kilka minut, bo nadzienie jest bardzo gorące. Podawaj ciepłe, po dwa na osobę."]}
+ ]
+}

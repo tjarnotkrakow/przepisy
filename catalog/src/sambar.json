@@ -1,0 +1,82 @@
+{
+ "slug": "sambar",
+ "category": "Soup",
+ "country": "India",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 55, "rest": 30},
+ "serves": 4,
+ "kcal_est": 270,
+ "en": {
+  "title": "Sambar",
+  "subtitle": "Tangy South Indian dal soup with moringa pods, aubergine and mustard seeds",
+  "cuisine": "Indian",
+  "tags": ["lentils", "vegetables", "spicy", "vegan"],
+  "intro": "In South India sambar turns up from morning to night: with idli and dosa at breakfast, over rice at lunch. It is a thick, hot soup of toor dal cooked until it collapses, soured with tamarind and finished with sizzling oil, mustard seeds and curry leaves. The vegetables change with the season; the tamarind and the tempering do not.",
+  "chef_tip": "No sambar powder? Toast 1 tbsp coriander seeds, 1 tsp fenugreek seeds, 1 tsp cumin seeds and 2 dried red chillies in a dry pan for 2 minutes, then grind. If you cannot find moringa pods, use 150 g green beans.",
+  "make_ahead": "Cook the dal and strain the tamarind up to 2 days ahead and keep them in the fridge. Cook the vegetables and make the tempering on the day.",
+  "pairing": "Serve with rice, idli or dosa and a glass of salted buttermilk.",
+  "inspired_by": "Tamil home cooking"
+ },
+ "pl": {
+  "title": "Sambar",
+  "subtitle": "Kwaskowa i ostra zupa z południa Indii: toor dal, strąki moringi i bakłażan",
+  "cuisine": "indyjska",
+  "tags": ["soczewica", "warzywa", "ostre", "wegańskie"],
+  "intro": "Na południu Indii sambar je się od rana do wieczora: na śniadanie z idli i dosą, na obiad z ryżem. To gęsta, ostra zupa z grochu toor dal, rozgotowanego na krem i zakwaszonego tamaryndowcem. Na koniec wlewa się do niej gorący olej z gorczycą i liśćmi curry. Warzywa zmieniają się z porą roku, tamaryndowiec i przyprawiony olej są zawsze.",
+  "chef_tip": "Nie masz gotowej przyprawy do sambaru? Upraż na suchej patelni przez 2 minuty 1 łyżkę ziaren kolendry, po 1 łyżeczce ziaren kozieradki i kuminu oraz 2 suszone papryczki chili, a potem zmiel. Strąki moringi kupisz w sklepach indyjskich, zwykle mrożone; można je zastąpić 150 g fasolki szparagowej.",
+  "make_ahead": "Dal i wodę z tamaryndowca możesz przygotować do 2 dni wcześniej i trzymać w lodówce. Warzywa ugotuj, a przyprawy usmaż dopiero w dniu podania.",
+  "pairing": "Podaj z ryżem, idli albo dosą, a do picia – lekko osoloną maślankę.",
+  "inspired_by": "domowa kuchnia tamilska"
+ },
+ "ingredients": [
+  {"en": "For the dal", "pl": "Dal", "items": [
+   [150, "g", "pigeon peas", "split (toor dal), rinsed until the water runs clear", "groch gołębi (nikla indyjska)", "łuskany (toor dal), przepłukany, aż woda będzie czysta"],
+   [0.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [1300, "ml", "water", "1 litre for the dal, 300 ml for the vegetables", "woda", "1 litr do dalu, 300 ml do warzyw"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the vegetables", "pl": "Warzywa", "items": [
+   [2, "", "moringa pods", "also sold as drumsticks; stringy skin peeled, cut into 5 cm lengths", "strąki moringi", "obrane z włókien, pokrojone na 5-centymetrowe kawałki"],
+   [1, "", "aubergine", "about 250 g, cut into 3 cm cubes", "bakłażan", "ok. 250 g, pokrojony w 3-centymetrową kostkę"],
+   [8, "", "shallots", "small, about 120 g in total, peeled and left whole", "szalotek", "małych, łącznie ok. 120 g, obranych, w całości"],
+   [1, "", "tomato", "roughly chopped", "pomidor", "grubo pokrojony"],
+   [2, "", "green chillies", "slit lengthways", "zielone papryczki chili", "nacięte wzdłuż"],
+   [1.5, "tbsp", "sambar powder", "see the tip", "przyprawa sambar", "zob. wskazówkę"],
+   [0.5, "tsp", "chilli powder", "hot; less if you like it milder", "chili mielone", "ostre; mniej, jeśli wolisz łagodniej"]
+  ]},
+  {"en": "For the tamarind water", "pl": "Woda z tamaryndowca", "items": [
+   [20, "g", "tamarind block", "", "tamaryndowiec w bloku", ""],
+   [120, "ml", "warm water", "", "ciepła woda", ""]
+  ]},
+  {"en": "For the tempering", "pl": "Tadka (przyprawiony olej)", "items": [
+   [2, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [1, "tsp", "black mustard seeds", "", "gorczyca czarna", ""],
+   [1, "tsp", "cumin seeds", "", "kmin rzymski (kumin)", ""],
+   [2, "", "dried red chillies", "broken in half", "suszone czerwone papryczki chili", "przełamane na pół"],
+   [10, "", "curry leaves", "fresh or frozen", "liści curry", "świeżych lub mrożonych"],
+   [1, "pinch", "asafoetida", "optional", "asafetyda", "można pominąć"],
+   [2, "tbsp", "fresh coriander", "chopped", "świeża kolendra", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the dal and tamarind", "Cover the rinsed toor dal (split pigeon peas) with plenty of cold water and leave for 30 minutes. In a small bowl pour 120 ml of warm water over the tamarind and leave it to soften. Then mash it with your fingers and press it through a sieve; throw away the seeds and fibres."],
+   "pl": ["Namocz dal i tamaryndowiec", "Przepłukany groch, czyli toor dal, zalej dużą ilością zimnej wody i odstaw na 30 minut. Tamaryndowiec zalej w miseczce 120 ml ciepłej wody i zostaw, żeby zmiękł. Potem rozgnieć go palcami i przetrzyj przez sitko, a pestki i włókna wyrzuć."]},
+  {"timer": 40,
+   "en": ["Cook the dal", "Drain the dal and put it in a heavy pot with the turmeric and 1 litre of fresh water. Bring to the boil, skim off the foam, then half-cover and simmer for about 40 minutes until the grains fall apart. Whisk until fairly smooth."],
+   "pl": ["Ugotuj dal", "Odcedź dal, przełóż do garnka z grubym dnem, dodaj kurkumę i 1 litr świeżej wody. Zagotuj, zbierz pianę i gotuj na małym ogniu, pod uchyloną pokrywką, około 40 minut, aż ziarna zaczną się rozpadać. Roztrzep trzepaczką na dość gładki krem."]},
+  {"timer": 15,
+   "en": ["Cook the vegetables", "While the dal simmers, put the moringa pods, aubergine, shallots, tomato, green chillies, sambar powder, chilli powder and salt in a second pot with 300 ml of water. Bring to the boil, cover and simmer for 12–15 minutes until the vegetables are tender but still whole."],
+   "pl": ["Ugotuj warzywa", "Gdy dal się gotuje, włóż do drugiego garnka moringę, bakłażana, szalotki, pomidora i zielone papryczki. Wsyp przyprawę do sambaru, mielone chili i sól, wlej 300 ml wody i zagotuj. Gotuj pod przykryciem na małym ogniu 12–15 minut, aż warzywa będą miękkie, ale nadal w całości."]},
+  {"timer": 8,
+   "en": ["Bring it together", "Stir the dal and the tamarind water into the vegetables and simmer for 8 minutes. The sambar should be thicker than a broth but still easy to pour; loosen it with a little hot water if needed."],
+   "pl": ["Połącz dal z warzywami", "Do warzyw wlej dal i wodę z tamaryndowca, wymieszaj i gotuj na małym ogniu 8 minut. Sambar ma być gęstszy od bulionu, ale wciąż lejący. Jeśli wyszedł za gęsty, dolej trochę gorącej wody."]},
+  {"timer": null,
+   "en": ["Make the tempering", "Heat the sunflower oil in a small pan over medium heat. Add the mustard seeds and, when they start to pop, the cumin, dried chillies, asafoetida and curry leaves. Stand back, as the leaves spit. Fry for about 20 seconds, until fragrant, and take off the heat."],
+   "pl": ["Usmaż przyprawy", "W małym rondelku rozgrzej olej na średnim ogniu. Wsyp gorczycę, a gdy zacznie strzelać, dodaj kumin, suszone chili, asafetydę i liście curry. Odsuń się, bo liście pryskają. Smaż około 20 sekund, aż wszystko zapachnie, i zdejmij z ognia."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Pour the hot tempering straight into the sambar and stir. Taste: it should be sour, hot and well salted. Scatter with the chopped coriander and serve at once. The moringa pods are eaten with the fingers: scrape out the soft flesh with your teeth and leave the tough skin."],
+   "pl": ["Dopraw i podaj", "Gorący olej z przyprawami wlej prosto do sambaru i wymieszaj. Spróbuj: zupa ma być kwaśna, ostra i porządnie posolona. Posyp posiekaną kolendrą i od razu podawaj. Strąki moringi je się palcami: miękki miąższ wyskrobuje się zębami, a łykowatą skórkę odkłada na brzeg talerza."]}
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "short-ribs-polenta",
+ "category": "Main",
+ "country": "United States",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 220, "rest": 0},
+ "serves": 4,
+ "kcal_est": 1210,
+ "en": {
+  "title": "Red Wine–Braised Short Ribs",
+  "subtitle": "Beef on the bone, slowly cooked in wine, with Parmesan polenta and gremolata",
+  "cuisine": "American",
+  "tags": ["beef", "slow-cooked", "for guests", "winter"],
+  "intro": "Short ribs are a tough, well-marbled cut that needs time and very little else. After three hours in the oven with red wine and vegetables, the meat slides off the bone and the liquid has turned into a dark, sticky sauce. Soft polenta soaks it up, and a spoonful of gremolata, chopped parsley with lemon and garlic, wakes everything up.",
+  "chef_tip": "Brown the ribs patiently on every side, because that is where the colour and flavour of the sauce come from. If you cook them a day ahead, the fat sets on top of the sauce in the fridge and lifts off in one piece.",
+  "make_ahead": "The ribs keep in their sauce for 3 days in the fridge and are even better reheated. Cook the polenta and chop the gremolata just before serving.",
+  "pairing": "The same wine that went into the pot: a Merlot, a Grenache or a Côtes du Rhône.",
+  "inspired_by": "Bon Appétit's most-saved list, 2026"
+ },
+ "pl": {
+  "title": "Żeberka wołowe w czerwonym winie",
+  "subtitle": "Długo duszona wołowina z kością, do tego polenta z parmezanem i gremolata",
+  "cuisine": "amerykańska",
+  "tags": ["wołowina", "długo gotowane", "dla gości", "zima"],
+  "intro": "Żeberka wołowe to twarde, przerośnięte tłuszczem mięso, któremu potrzeba przede wszystkim czasu. Po trzech godzinach w piekarniku, z czerwonym winem i warzywami, samo odchodzi od kości, a z płynu robi się ciemny, gęsty sos. Najlepiej podać je z miękką polentą, która ten sos wchłonie. Łyżka gremolaty, czyli natki z cytryną i czosnkiem, odświeża całe danie.",
+  "chef_tip": "Poproś rzeźnika o szponder z kością pocięty na grube kawałki, to właśnie są żeberka wołowe. Cierpliwie zrumień je ze wszystkich stron, bo od tego zależy kolor i smak sosu. Jeśli ugotujesz je dzień wcześniej, tłuszcz zastygnie w lodówce na wierzchu sosu i zdejmiesz go jednym ruchem.",
+  "make_ahead": "Żeberka w sosie wytrzymają w lodówce 3 dni i po odgrzaniu są jeszcze lepsze. Polentę i gremolatę zrób tuż przed podaniem.",
+  "pairing": "To samo wino, które trafiło do garnka: merlot, grenache albo côtes du Rhône.",
+  "inspired_by": "najczęściej zapisywane przepisy Bon Appétit, 2026"
+ },
+ "ingredients": [
+  {"en": "For the short ribs", "pl": "Żeberka", "items": [
+   [1400, "g", "bone-in beef short ribs", "cut into 5 cm pieces, about 8", "żeberka wołowe", "z kością, pocięte na kawałki po 5 cm, około 8 sztuk"],
+   [1, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [2, "", "onions", "roughly chopped", "cebule", "grubo posiekane"],
+   [2, "", "carrots", "roughly chopped", "marchewki", "grubo pokrojone"],
+   [2, "", "celery sticks", "roughly chopped", "łodygi selera naciowego", "grubo pokrojone"],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "zgniecione"],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [500, "ml", "dry red wine", "such as Merlot or Grenache", "czerwone wino wytrawne", "na przykład merlot lub grenache"],
+   [400, "ml", "beef stock", "lightly salted", "bulion wołowy", "lekko solony"],
+   [3, "", "thyme sprigs", "", "gałązki tymianku", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "freshly ground, to taste", "czarny pieprz", "świeżo mielony, do smaku"]
+  ]},
+  {"en": "For the parmesan polenta", "pl": "Polenta z parmezanem", "items": [
+   [200, "g", "polenta", "coarse, not instant", "kasza kukurydziana (polenta)", "gruba, nie błyskawiczna"],
+   [700, "ml", "water", "", "woda", ""],
+   [500, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [60, "g", "parmesan", "finely grated", "parmezan", "drobno starty"],
+   [30, "g", "unsalted butter", "", "masło", ""]
+  ]},
+  {"en": "For the gremolata", "pl": "Gremolata", "items": [
+   [20, "g", "flat-leaf parsley", "leaves only", "natka pietruszki", "same listki"],
+   [1, "tsp", "lemon zest", "finely grated", "skórka otarta z cytryny", "drobno starta"],
+   [1, "", "garlic clove", "very finely chopped", "ząbek czosnku", "bardzo drobno posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the ribs", "Heat the oven to 150°C fan. Pat the ribs dry, season generously with salt and pepper and dust with the flour. Dry meat browns; wet meat only stews."],
+   "pl": ["Przygotuj żeberka", "Nagrzej piekarnik do 150°C z termoobiegiem. Żeberka dokładnie osusz, porządnie posól i popieprz, a potem oprósz mąką. Suche mięso się zrumieni, mokre będzie się tylko dusić."]},
+  {"timer": 15,
+   "en": ["Brown the meat", "Heat the olive oil in a large ovenproof casserole over medium-high heat. Brown the ribs in two batches for 6–8 minutes each, turning them, until dark brown on all sides. Lift out onto a plate and leave about 1 tbsp of fat in the casserole."],
+   "pl": ["Obsmaż mięso", "W dużym garnku, który można wstawić do piekarnika, rozgrzej oliwę na średnio dużym ogniu. Smaż żeberka w dwóch partiach, każdą 6–8 minut, obracając, aż ze wszystkich stron będą ciemnobrązowe. Przełóż na talerz, a w garnku zostaw około 1 łyżki tłuszczu."]},
+  {"timer": 15,
+   "en": ["Make the base", "Lower the heat to medium and cook the onions, carrots and celery for 8 minutes, until they start to colour. Add the garlic and tomato purée and fry for 1 minute. Pour in the wine, scrape up everything stuck to the bottom and boil for about 6 minutes, until reduced by half."],
+   "pl": ["Przygotuj bazę sosu", "Zmniejsz ogień do średniego i smaż cebule, marchewki i seler naciowy 8 minut, aż zaczną się rumienić. Dodaj czosnek i koncentrat, smaż 1 minutę. Wlej wino, zeskrob z dna wszystko, co przywarło, i gotuj około 6 minut, aż odparuje połowa."]},
+  {"timer": 180,
+   "en": ["Braise in the oven", "Return the ribs to the casserole and add the stock, thyme and bay leaves; the liquid should reach about three quarters of the way up the meat. Bring to the boil, cover and cook in the oven for 3 hours, turning the ribs once halfway through, until the meat comes away from the bone."],
+   "pl": ["Duś w piekarniku", "Włóż żeberka z powrotem, wlej bulion, dodaj tymianek i liście laurowe. Płyn powinien sięgać mniej więcej do trzech czwartych wysokości mięsa. Zagotuj, przykryj i wstaw do piekarnika na 3 godziny. W połowie tego czasu obróć żeberka. Są gotowe, gdy mięso odchodzi od kości."]},
+  {"timer": 30,
+   "en": ["Cook the polenta", "For the last half hour, bring the water, milk and half a teaspoon of salt to the boil in a heavy pan. Pour in the polenta in a thin stream, whisking all the time. Cook over low heat for 25–30 minutes, stirring often, until thick and creamy. Off the heat, stir in the butter and Parmesan."],
+   "pl": ["Ugotuj polentę", "Pół godziny przed końcem duszenia zagotuj w garnku z grubym dnem wodę z mlekiem i połową łyżeczki soli. Wsypuj kaszę cienkim strumieniem, cały czas mieszając trzepaczką. Gotuj na małym ogniu 25–30 minut, często mieszając, aż będzie gęsta i kremowa. Zdejmij z ognia, wmieszaj masło i parmezan."]},
+  {"timer": 10,
+   "en": ["Reduce the sauce", "Lift out the ribs and keep them warm under foil. Strain the sauce, pressing the vegetables with a spoon, and skim off the fat. Boil for 8–10 minutes, until it coats a spoon. Taste before you add salt."],
+   "pl": ["Zredukuj sos", "Wyjmij żeberka i trzymaj je w cieple pod folią. Sos przecedź, wyciskając łyżką warzywa, i zbierz z niego tłuszcz. Gotuj 8–10 minut, aż będzie oblepiał łyżkę. Zanim go posolisz, spróbuj."]},
+  {"timer": null,
+   "en": ["Make the gremolata and serve", "Finely chop the parsley and mix it with the lemon zest and garlic. Spoon the polenta onto warm plates, put the ribs on top, pour over the sauce and scatter with the gremolata."],
+   "pl": ["Zrób gremolatę i podaj", "Natkę drobno posiekaj i wymieszaj ze skórką z cytryny i czosnkiem. Nałóż polentę na podgrzane talerze, ułóż na niej żeberka, polej sosem i posyp gremolatą."]}
+ ]
+}

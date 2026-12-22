@@ -1,0 +1,66 @@
+{
+ "slug": "farikal",
+ "category": "Main",
+ "country": "Norway",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 160, "rest": 0},
+ "serves": 6,
+ "kcal_est": 790,
+ "en": {
+  "title": "Fårikål",
+  "subtitle": "Norwegian lamb and cabbage stew with whole peppercorns and boiled potatoes",
+  "cuisine": "Norwegian",
+  "tags": ["lamb", "stew", "one pot", "autumn"],
+  "intro": "Norway's national dish has a day of its own, the last Thursday in September, when the lambs are down from the mountains and the new cabbage is in. The name simply means mutton in cabbage, and there is little more to it: meat, cabbage, salt, water and a surprising amount of whole pepper. Nothing is browned; two and a half hours of quiet simmering do the work.",
+  "chef_tip": "Choose pieces with bone and some fat, because they flavour the cabbage. If you would rather not bite on peppercorns, tie them in a piece of muslin or put them in a tea infuser and take it out at the end.",
+  "make_ahead": "Norwegians cook a double batch on purpose, since fårikål is better reheated. It keeps for 3 days in the fridge; lift the set fat off the top before warming.",
+  "pairing": "A malty amber lager, and a small glass of aquavit for those who want one.",
+  "inspired_by": "Norwegian autumn home cooking"
+ },
+ "pl": {
+  "title": "Fårikål",
+  "subtitle": "Norweska jagnięcina duszona z białą kapustą i ziarnami pieprzu, z ziemniakami",
+  "cuisine": "norweska",
+  "tags": ["jagnięcina", "gulasz", "z jednego garnka", "jesień"],
+  "intro": "Norweskie danie narodowe ma nawet własne święto, w ostatni czwartek września, kiedy owce schodzą z górskich pastwisk. Nazwa znaczy tyle co „baranina w kapuście” i właściwie na tym przepis się kończy: mięso, kapusta, sól, woda i zaskakująco dużo pieprzu w ziarnach. Niczego się nie obsmaża. Garnek stoi na małym ogniu dwie i pół godziny, a kapusta przechodzi smakiem mięsa.",
+  "chef_tip": "Wybierz kawałki z kością i odrobiną tłuszczu, bo to one dają smak kapuście. Jeśli nie lubisz trafiać na ziarna pieprzu, zawiąż je w gazie albo włóż do zaparzacza do herbaty i na końcu wyjmij.",
+  "make_ahead": "Norwegowie celowo gotują podwójną porcję, bo odgrzewane fårikål jest jeszcze lepsze. W lodówce wytrzyma 3 dni; przed podgrzaniem zdejmij z wierzchu zastygły tłuszcz.",
+  "pairing": "Bursztynowy, słodowy lager, a dla chętnych kieliszek akvavitu.",
+  "inspired_by": "norweska jesienna kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the stew", "pl": "Mięso i kapusta", "items": [
+   [1800, "g", "lamb shoulder", "or neck, on the bone, in 4–5 cm slices", "łopatka jagnięca", "albo karkówka, z kością, w plastrach 4–5 cm"],
+   [1800, "g", "white cabbage", "about 1 large head", "biała kapusta", "1 duża główka"],
+   [30, "g", "plain flour", "", "mąka pszenna", ""],
+   [4, "tsp", "black peppercorns", "", "ziarna czarnego pieprzu", ""],
+   [3, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [400, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1500, "g", "potatoes", "", "ziemniaki", ""],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Cut the cabbage", "Remove the outer leaves and cut the cabbage into wedges 4–5 cm thick, leaving the core in so that they hold together. Trim only the thickest fat from the lamb."],
+   "pl": ["Pokrój kapustę", "Zdejmij wierzchnie liście i pokrój kapustę na kliny grubości 4–5 cm. Nie wycinaj głąba, bo to on trzyma liście razem. Z mięsa usuń tylko najgrubszy tłuszcz."]},
+  {"timer": null,
+   "en": ["Layer the pot", "Take a heavy pot of about 7 litres and put a layer of lamb in it, fat side down. Cover with cabbage and sprinkle with some of the flour, peppercorns and salt. Repeat until everything is used, finishing with cabbage. It will be very full, but the cabbage soon sinks."],
+   "pl": ["Ułóż warstwy", "Na dnie ciężkiego garnka o pojemności około 7 litrów ułóż warstwę mięsa, tłuszczem do dołu. Przykryj kapustą, posyp częścią mąki, pieprzu i soli. Układaj tak na zmianę do końca składników, na wierzchu powinna być kapusta. Garnek będzie pełny po brzegi, ale kapusta szybko opadnie."]},
+  {"timer": 10,
+   "en": ["Bring to the boil", "Pour in the water, cover and bring slowly to the boil over medium heat, about 10 minutes. The liquid will not cover the meat, and it does not need to: the cabbage gives off a lot of juice."],
+   "pl": ["Zagotuj", "Wlej wodę, przykryj i na średnim ogniu powoli doprowadź do wrzenia, co potrwa około 10 minut. Woda nie zakryje mięsa i nie musi, bo kapusta puści dużo soku."]},
+  {"timer": 150,
+   "en": ["Simmer slowly", "Turn the heat right down and simmer under the lid for about 2½ hours. Do not stir, only shake the pot from time to time so that nothing catches. The stew is done when the meat falls off the bone."],
+   "pl": ["Duś na małym ogniu", "Zmniejsz ogień do minimum i duś pod przykryciem około 2½ godziny. Nie mieszaj, tylko co jakiś czas potrząśnij garnkiem, żeby nic nie przywarło. Danie jest gotowe, gdy mięso samo odchodzi od kości."]},
+  {"timer": 25,
+   "en": ["Boil the potatoes", "About half an hour before the end, cover the potatoes with cold water and boil them in their skins for 20–25 minutes, until tender. Drain, and peel them if you like."],
+   "pl": ["Ugotuj ziemniaki", "Mniej więcej pół godziny przed końcem zalej ziemniaki zimną wodą i gotuj w mundurkach 20–25 minut, aż zmiękną. Odcedź, a jeśli wolisz, obierz."]},
+  {"timer": null,
+   "en": ["Serve very hot", "Taste the juices for salt. Serve the lamb and cabbage on hot plates with plenty of the peppery broth and the potatoes, sprinkled with parsley. Lamb fat sets quickly, so the plates really need to be warm."],
+   "pl": ["Podaj bardzo gorące", "Spróbuj, czy sos nie wymaga soli. Mięso i kapustę wyłóż na gorące talerze, polej sporą ilością pieprznego wywaru, dodaj ziemniaki i posyp natką. Jagnięcy tłuszcz szybko zastyga, więc talerze naprawdę trzeba podgrzać."]}
+ ]
+}

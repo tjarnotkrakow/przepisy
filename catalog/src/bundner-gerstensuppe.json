@@ -1,0 +1,70 @@
+{
+ "slug": "bundner-gerstensuppe",
+ "category": "Soup",
+ "country": "Switzerland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 85, "rest": 0},
+ "serves": 6,
+ "kcal_est": 345,
+ "en": {
+  "title": "Bündner Gerstensuppe",
+  "subtitle": "Thick barley soup from Graubünden with air-dried beef, bacon and root vegetables",
+  "cuisine": "Swiss",
+  "tags": ["chowder", "winter", "one pot", "make ahead"],
+  "intro": "Skiers in Graubünden know this one from every mountain restaurant between Davos and St. Moritz. Barley simmers for more than an hour with leek, celeriac and carrot until the broth thickens by itself, and small cubes of Bündnerfleisch, the local air-dried beef, season it with their salt. A little cream goes in at the end.",
+  "chef_tip": "Do not salt the soup until it is finished: the dried beef and bacon release salt the whole time. If you cannot find Bündnerfleisch, bresaola or another air-dried beef does the job.",
+  "make_ahead": "It tastes even better the next day and keeps for 3 days in the fridge. The barley goes on drinking up liquid, so thin the soup with 200–300 ml of stock or water when you reheat it.",
+  "pairing": "A light Pinot Noir from Graubünden, or dry cider, with dark rye bread.",
+  "inspired_by": "the mountain restaurants of Graubünden"
+ },
+ "pl": {
+  "title": "Bündner Gerstensuppe",
+  "subtitle": "Gęsta zupa jęczmienna z Gryzonii z suszoną wołowiną, boczkiem i warzywami",
+  "cuisine": "szwajcarska",
+  "tags": ["gęsta zupa", "zima", "z jednego garnka", "do zrobienia wcześniej"],
+  "intro": "Szwajcarska kuzynka krupniku. W Gryzonii, od Davos po St. Moritz, narciarze zamawiają ją w każdej restauracji przy stoku. Kasza gotuje się ponad godzinę z porem, selerem i marchewką, aż sama zagęści wywar, a kostki suszonej wołowiny, czyli Bündnerfleisch, oddają mu słony, mięsny smak. Na koniec wlewa się trochę śmietanki.",
+  "chef_tip": "Z soleniem poczekaj do końca, bo suszona wołowina i boczek cały czas oddają sól. Bündnerfleisch trudno u nas kupić, ale możesz go zastąpić bresaolą albo inną wołowiną dojrzewającą.",
+  "make_ahead": "Następnego dnia jest jeszcze lepsza, a w lodówce wytrzyma 3 dni. Kasza dalej pije płyn, więc przy odgrzewaniu dolej 200–300 ml bulionu albo wody.",
+  "pairing": "Lekki pinot noir z Gryzonii albo wytrawny cydr, a do tego ciemny chleb żytni.",
+  "inspired_by": "górskie restauracje Gryzonii"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [20, "g", "unsalted butter", "", "masło", ""],
+   [100, "g", "smoked bacon", "in 5 mm cubes", "wędzony boczek", "w kostce 5 mm"],
+   [1, "", "onion", "about 120 g, finely chopped", "cebula", "ok. 120 g, drobno posiekana"],
+   [1, "", "leek", "white and pale green part, about 150 g, finely sliced", "por", "biała i jasnozielona część, ok. 150 g, w cienkich plasterkach"],
+   [2, "", "carrots", "about 80 g each, in 5 mm cubes", "marchewki", "po ok. 80 g, w kostce 5 mm"],
+   [150, "g", "celeriac", "in 5 mm cubes", "seler korzeniowy", "w kostce 5 mm"],
+   [100, "g", "dried beef", "Bündnerfleisch or bresaola, in 5 mm cubes", "suszona wołowina", "Bündnerfleisch albo bresaola, w kostce 5 mm"],
+   [120, "g", "pearl barley", "rinsed", "kasza jęczmienna perłowa", "opłukana"],
+   [1800, "ml", "beef stock", "low in salt", "bulion wołowy", "mało słony"],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [250, "g", "waxy potatoes", "in 1 cm cubes", "ziemniaki sałatkowe", "w kostce 1 cm"]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [100, "ml", "double cream", "", "śmietanka 36%", ""],
+   [0.25, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [15, "g", "chives", "finely cut", "szczypiorek", "drobno posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Render the bacon", "Melt the butter in a large heavy pot, add the bacon and fry over a medium heat for about 5 minutes, until its fat runs and the edges turn golden."],
+   "pl": ["Wytop boczek", "W dużym garnku z grubym dnem rozpuść masło, dodaj boczek i smaż około 5 minut na średnim ogniu, aż tłuszcz się wytopi, a brzegi zezłocą."]},
+  {"timer": 7,
+   "en": ["Soften the vegetables", "Add the onion, leek, carrots and celeriac and cook for 5 minutes, stirring, until they soften but do not brown. Tip in the dried beef and barley and stir for 2 minutes, so that the grains are coated in fat."],
+   "pl": ["Zeszklij warzywa", "Dorzuć cebulę, por, marchewki i seler. Podsmażaj 5 minut, mieszając, tak żeby zmiękły, ale się nie zrumieniły. Wsyp suszoną wołowinę i kaszę i mieszaj jeszcze 2 minuty, aż ziarna pokryją się tłuszczem."]},
+  {"timer": 45,
+   "en": ["Simmer the barley", "Pour in the stock, add the bay leaf and bring to the boil. Cover, leaving a small gap, and simmer over a low heat for 45 minutes. Stir now and then, as barley likes to stick to the bottom."],
+   "pl": ["Ugotuj kaszę", "Wlej bulion, wrzuć liść laurowy i zagotuj. Przykryj, zostawiając małą szparę, i gotuj 45 minut na małym ogniu. Od czasu do czasu zamieszaj, bo kasza lubi przywierać do dna."]},
+  {"timer": 25,
+   "en": ["Add the potatoes", "Add the potatoes and simmer for another 20–25 minutes, until they are tender and the barley is swollen and soft. The soup should be thick but still pour from the ladle; add a little hot water if it needs it."],
+   "pl": ["Dodaj ziemniaki", "Wsyp ziemniaki i gotuj jeszcze 20–25 minut, aż będą miękkie, a kasza napęcznieje. Zupa ma być gęsta, ale wciąż lać się z chochli. W razie potrzeby dolej trochę gorącej wody."]},
+  {"timer": 3,
+   "en": ["Finish with cream", "Take out the bay leaf, stir in the cream and pepper and warm through for 2–3 minutes without boiling. Taste and only now add salt if needed. Ladle into deep plates and scatter with chives."],
+   "pl": ["Wlej śmietankę", "Wyjmij liść laurowy, wlej śmietankę, dodaj pieprz i podgrzewaj 2–3 minuty, nie gotując. Spróbuj i dopiero teraz ewentualnie dosól. Rozlej do głębokich talerzy i posyp szczypiorkiem."]}
+ ]
+}

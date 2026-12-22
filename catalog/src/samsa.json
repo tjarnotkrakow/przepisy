@@ -1,0 +1,75 @@
+{
+ "slug": "samsa",
+ "category": "Starter",
+ "country": "Uzbekistan",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 28, "rest": 95},
+ "serves": 6,
+ "kcal_est": 640,
+ "en": {
+  "title": "Uzbek Lamb Samsa",
+  "subtitle": "Flaky triangular pastries with hand-chopped lamb, onion and cumin",
+  "cuisine": "Uzbek",
+  "tags": ["pastry", "lamb", "street food", "oven"],
+  "intro": "Samsa is sold in the street all over Uzbekistan, straight from the clay tandoor, where the pastries bake stuck to the hot wall. It is a cousin of the Indian samosa, but baked rather than fried, and juicier: there is nearly as much onion as meat. At home a very hot oven and a rolled butter dough give a similar flaky crust.",
+  "chef_tip": "Chop the lamb with a knife into pieces the size of a pea. Mince packs together into a ball, while small dice stay loose and juicy. In Uzbekistan lamb tail fat goes in as well, so choose a shoulder with some fat on it.",
+  "make_ahead": "Freeze the shaped raw pastries on a tray and bake them from frozen, 8–10 minutes longer. Baked ones crisp up again in 8 minutes at 180°C.",
+  "pairing": "Green tea, and a small bowl of vinegar with chilli and onion for dipping.",
+  "inspired_by": "the tandoor bakers of Samarkand"
+ },
+ "pl": {
+  "title": "Samsa z jagnięciną",
+  "subtitle": "Trójkątne pierogi z listkującego się ciasta z siekaną jagnięciną, cebulą i kuminem",
+  "cuisine": "uzbecka",
+  "tags": ["wypieki", "jagnięcina", "street food", "z piekarnika"],
+  "intro": "Samsę kupuje się w Uzbekistanie na ulicy, prosto z glinianego pieca, w którym pierogi pieką się przyklejone do gorącej ściany. To krewna indyjskiej samosy, ale pieczona, a nie smażona. W farszu jest prawie tyle cebuli co mięsa, dlatego wychodzi bardzo soczysty. W domu wystarczy mocno nagrzany piekarnik i ciasto zwijane z masłem.",
+  "chef_tip": "Jagnięcinę posiekaj nożem na kawałki wielkości groszku. Mielona zbije się w kulkę, a siekana zostanie luźna i soczysta. Uzbecy dodają jeszcze tłuszcz z ogona baraniego, dlatego wybierz łopatkę, na której jest trochę tłuszczu.",
+  "make_ahead": "Surowe pierogi zamroź na tacy i piecz bez rozmrażania, o 8–10 minut dłużej. Upieczone odzyskają chrupkość po 8 minutach w 180°C.",
+  "pairing": "Zielona herbata, a do maczania miseczka octu z chili i cebulą.",
+  "inspired_by": "uliczne piekarnie Samarkandy"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [400, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "typ 500 lub 550, plus trochę do podsypywania"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [210, "ml", "cold water", "", "zimna woda", ""],
+   [120, "g", "unsalted butter", "very soft", "masło", "bardzo miękkie"]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [500, "g", "lamb shoulder", "boneless, with some fat", "łopatka jagnięca", "bez kości, z odrobiną tłuszczu"],
+   [3, "", "onions", "about 380 g in total", "cebule", "razem ok. 380 g"],
+   [2, "tsp", "cumin seeds", "whole", "kmin rzymski (kumin)", "całe ziarna"],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [1, "", "egg yolk", "", "żółtko", ""],
+   [1, "tbsp", "cold water", "", "zimna woda", ""],
+   [1, "tbsp", "sesame seeds", "or nigella seeds", "sezam", "albo czarnuszka"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Knead the dough", "Mix the flour with 1 teaspoon of salt, add 210 ml of cold water and knead for 8 minutes into a smooth, elastic dough. Wrap and leave for 30 minutes at room temperature."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z 1 łyżeczką soli, wlej 210 ml zimnej wody i zagniataj 8 minut, aż ciasto będzie gładkie i sprężyste. Owiń je i zostaw na 30 minut w temperaturze pokojowej."]},
+  {"timer": 60,
+   "en": ["Butter, roll up and chill", "Roll the dough out on a floured surface into a thin rectangle of about 40 x 60 cm. Spread all the soft butter over it, right to the edges. Starting from a short side, roll it up tightly into a log about 40 cm long, wrap and chill for 60 minutes, until the butter is firm."],
+   "pl": ["Posmaruj, zwiń i schłódź", "Rozwałkuj ciasto na podsypanym blacie w cienki prostokąt, około 40 x 60 cm. Rozsmaruj na nim całe miękkie masło, aż po brzegi. Zacznij od krótszego boku i zwiń ciasno w rulon długości około 40 cm. Owiń go i włóż na 60 minut do lodówki, żeby masło stwardniało."]},
+  {"timer": null,
+   "en": ["Prepare the filling", "Cut the lamb into 5 mm dice and chop the onions finely. Rub the cumin between your palms and mix it with the meat, onions and pepper. Add 1 1/2 teaspoons of salt only just before shaping, because it draws the juice out of the onions."],
+   "pl": ["Przygotuj farsz", "Pokrój jagnięcinę w kostkę o boku 5 mm, a cebule drobno posiekaj. Kumin rozetrzyj w dłoniach i wymieszaj z mięsem, cebulą i pieprzem. Sól (1 1/2 łyżeczki) wsyp dopiero tuż przed lepieniem, bo cebula od razu puszcza po niej sok."]},
+  {"timer": null,
+   "en": ["Roll out the rounds", "Cut the log into 12 thick slices. Lay each slice with the spiral facing up, flatten it with your palm and roll into a 15 cm round, thinner at the edge than in the middle. Work with a few at a time and keep the others in the fridge."],
+   "pl": ["Rozwałkuj krążki", "Pokrój rulon na 12 grubych plastrów. Każdy połóż spiralą do góry, spłaszcz dłonią i rozwałkuj na krążek o średnicy 15 cm, cieńszy na brzegach niż na środku. Wyjmuj po kilka plastrów, reszta niech czeka w lodówce."]},
+  {"timer": null,
+   "en": ["Shape the triangles", "Turn the round over so that the spiral is on the outside. Put 2 heaped tablespoons of filling (about 70 g) in the middle, fold three sides over it to make a triangle and pinch the seams well. Set on 2 lined baking trays with the seams underneath."],
+   "pl": ["Uformuj trójkąty", "Odwróć krążek, żeby spirala była na zewnątrz. Na środek nałóż 2 czubate łyżki farszu (około 70 g), załóż na niego trzy boki tak, żeby powstał trójkąt, i dokładnie zlep. Układaj złączeniem do dołu na 2 blachach z papierem do pieczenia."]},
+  {"timer": 28,
+   "en": ["Bake very hot", "Heat the oven to 210°C fan. Beat the egg yolk with 1 tablespoon of water, brush the pastries and sprinkle with sesame. Bake both trays for 25–28 minutes, swapping them halfway, until deep brown and flaky, with the filling at 74°C or more."],
+   "pl": ["Upiecz w wysokiej temperaturze", "Rozgrzej piekarnik do 210°C z termoobiegiem. Roztrzep żółtko z 1 łyżką wody, posmaruj pierogi i posyp sezamem. Piecz obie blachy naraz 25–28 minut, w połowie zamień je miejscami. Skórka ma być mocno rumiana i listkująca się, a farsz powinien mieć co najmniej 74°C."]},
+  {"timer": 5,
+   "en": ["Let them settle", "Leave the samsa on the trays for 5 minutes, as the juice inside is scalding. Serve hot, 2 per person; bite off a corner first and let the steam out."],
+   "pl": ["Odczekaj chwilę", "Zostaw samsę na blachach jeszcze na 5 minut, bo sok w środku parzy. Podawaj gorącą, po 2 sztuki na osobę. Najpierw odgryź róg i wypuść parę."]}
+ ]
+}

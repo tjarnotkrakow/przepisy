@@ -1,0 +1,76 @@
+{
+ "slug": "kafteji",
+ "category": "Main",
+ "country": "Tunisia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 50, "rest": 0},
+ "serves": 4,
+ "kcal_est": 650,
+ "en": {
+  "title": "Kafteji",
+  "subtitle": "Fried pumpkin, potatoes, courgettes, peppers and eggs, chopped together with harissa",
+  "cuisine": "Tunisian",
+  "tags": ["vegetables", "fried", "street food", "eggs"],
+  "intro": "You can hear a kafteji stall before you see it: two knives drumming on a board as they reduce a pile of fried vegetables and eggs to a coarse hash. Sweet pumpkin, hot harissa and thick tomato sauce end up in the same mouthful. In Tunisia it goes on a plate with extra chips or straight into a baguette.",
+  "chef_tip": "Fry each vegetable on its own, because pumpkin is done in half the time that potatoes need. Dry the pieces well first, and never crowd the pan, or they will drink the oil instead of browning.",
+  "make_ahead": "You can cook the tomato sauce 3 days ahead. Fry the vegetables and eggs just before serving, as they go limp when reheated.",
+  "pairing": "Cold lemonade, or a light lager.",
+  "inspired_by": "street stalls in Tunis and Kairouan"
+ },
+ "pl": {
+  "title": "Kafteji",
+  "subtitle": "Smażona dynia, ziemniaki, cukinia, papryka i jajka, posiekane razem z harissą",
+  "cuisine": "tunezyjska",
+  "tags": ["warzywa", "smażone", "street food", "jajka"],
+  "intro": "Stoisko z kafteji najpierw słychać, dopiero potem widać: dwa noże stukają o deskę i zamieniają górę smażonych warzyw z jajkami w grubą siekankę. Słodka dynia miesza się przy tym z ostrą harissą i sosem z pomidorów. W Tunezji podaje się ją na talerzu z dodatkową porcją frytek albo od razu w bagietce.",
+  "chef_tip": "Każde warzywo smaż osobno, bo dynia jest gotowa dwa razy szybciej niż ziemniaki. Kawałki dobrze osusz i nie zapełniaj całej patelni, inaczej zamiast się zrumienić, nasiąkną olejem.",
+  "make_ahead": "Sos pomidorowy możesz zrobić 3 dni wcześniej. Warzywa i jajka smaż tuż przed podaniem, bo odgrzewane robią się miękkie i wodniste.",
+  "pairing": "Zimna lemoniada albo lekkie jasne piwo.",
+  "inspired_by": "uliczne stoiska w Tunisie i Kairuanie"
+ },
+ "ingredients": [
+  {"en": "For the vegetables and eggs", "pl": "Warzywa i jajka", "items": [
+   [500, "g", "potatoes", "peeled, in sticks 1 cm thick", "ziemniaki", "obrane, w słupkach grubości 1 cm"],
+   [400, "g", "pumpkin", "peeled weight, in 1.5 cm cubes", "dynia", "waga po obraniu, w kostce 1,5 cm"],
+   [2, "", "courgettes", "about 400 g in total, in 1 cm slices", "cukinie", "łącznie ok. 400 g, w plastrach 1 cm"],
+   [3, "", "green peppers", "about 450 g in total, in wide strips", "zielone papryki", "łącznie ok. 450 g, w szerokich paskach"],
+   [4, "", "eggs", "", "jajka", ""],
+   [500, "ml", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the tomato sauce", "pl": "Sos pomidorowy", "items": [
+   [1, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [2, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [400, "g", "tomatoes", "ripe, coarsely grated, skins discarded", "pomidory", "dojrzałe, starte na grubych oczkach, bez skórki"],
+   [1, "tbsp", "harissa", "plus more to serve", "harissa", "i trochę do podania"],
+   [1.5, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [0.5, "tsp", "ground caraway", "", "kminek mielony", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [2, "", "baguettes", "small, about 150 g each", "bagietki", "małe, po ok. 150 g"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Cook the tomato sauce", "Heat the olive oil in a small pan and fry the garlic for 30 seconds. Add the coriander and caraway, the core of the Tunisian spice mix tabil, then the tomatoes, harissa and ½ teaspoon of salt. Simmer for 10–12 minutes, until thick."],
+   "pl": ["Zrób sos", "W małym rondlu rozgrzej oliwę i podsmaż czosnek przez 30 sekund. Dodaj kolendrę i kminek, czyli podstawę tunezyjskiej mieszanki tabil, a zaraz potem pomidory, harissę i ½ łyżeczki soli. Gotuj na małym ogniu 10–12 minut, aż sos zgęstnieje."]},
+  {"timer": 10,
+   "en": ["Fry the potatoes", "Rinse the potatoes and dry them well in a cloth. Heat the sunflower oil in a wide, deep pan to 170°C and fry the potatoes for 8–10 minutes, in two batches if needed, until golden and soft inside. Lift out onto kitchen paper."],
+   "pl": ["Usmaż ziemniaki", "Opłucz ziemniaki i dokładnie osusz w ściereczce. W szerokim, głębokim rondlu rozgrzej olej słonecznikowy do 170°C. Smaż ziemniaki 8–10 minut, w razie potrzeby na dwa razy, aż będą złote i miękkie w środku. Wyjmij na ręcznik papierowy."]},
+  {"timer": null,
+   "en": ["Fry the other vegetables", "In the same oil, one after another, fry the pumpkin for 4 minutes, the courgettes for 4–5 minutes and the peppers for 5–6 minutes. Everything should be soft and browned at the edges. Drain each batch well and sprinkle all the vegetables with 1 teaspoon of salt."],
+   "pl": ["Usmaż resztę warzyw", "W tym samym oleju smaż po kolei: dynię 4 minuty, cukinię 4–5 minut i paprykę 5–6 minut. Warzywa mają być miękkie i przyrumienione na brzegach. Każdą partię dobrze odsącz, a na koniec posyp wszystko 1 łyżeczką soli."]},
+  {"timer": 2,
+   "en": ["Fry the eggs", "Break the eggs one at a time into the hot oil and fry for 1–2 minutes, spooning oil over them, until the whites are crisp at the edges and the yolks just set. Drain."],
+   "pl": ["Usmaż jajka", "Wbijaj jajka pojedynczo do gorącego oleju i smaż 1–2 minuty, polewając je z wierzchu, aż białka będą chrupiące na brzegach, a żółtka ledwo ścięte. Odsącz."]},
+  {"timer": null,
+   "en": ["Chop everything together", "Set aside a handful of potatoes per person. Pile the rest of the vegetables on a large board with the eggs and chop with one or two big knives into pieces of about 1 cm. Work in the tomato sauce as you go. It should be a coarse hash, not a paste."],
+   "pl": ["Posiekaj razem", "Odłóż po garści ziemniaków na osobę. Resztę warzyw zsyp na dużą deskę, dołóż jajka i siekaj jednym albo dwoma dużymi nożami na kawałki wielkości około 1 cm, dodając po trochu sos pomidorowy. Ma wyjść gruba siekanka, nie pasta."]},
+  {"timer": null,
+   "en": ["Serve hot", "Divide the kafteji among 4 plates, put the whole potato sticks on top and scatter with parsley. Serve at once with half a baguette each and more harissa, or stuff it into the bread."],
+   "pl": ["Podaj na gorąco", "Rozłóż kafteji na 4 talerze, na wierzchu ułóż całe słupki ziemniaków i posyp natką. Podawaj od razu, z połówką bagietki na osobę i dodatkową harissą. Możesz też nałożyć wszystko prosto do pieczywa."]}
+ ]
+}

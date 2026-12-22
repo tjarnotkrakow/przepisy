@@ -1,0 +1,78 @@
+{
+ "slug": "sopa-de-capirotadas",
+ "category": "Soup",
+ "country": "Honduras",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 55, "rest": 15},
+ "serves": 6,
+ "kcal_est": 400,
+ "en": {
+  "title": "Sopa de capirotadas",
+  "subtitle": "Honduran Lenten soup with fried corn and cheese dumplings in golden achiote broth",
+  "cuisine": "Honduran",
+  "tags": ["cheese", "easter", "fritters", "family dinner"],
+  "intro": "During Lent and Holy Week, when meat is off the table, Hondurans fry little patties of corn dough and salty cheese and drop them into a broth coloured with achiote. Some of the dough is stirred into the pot, so the soup thickens slightly and tastes of corn. The dumplings are crisp when they go in and soft with a chewy middle when they reach the table.",
+  "chef_tip": "Salt the broth only at the end, because the cheese gives off plenty of salt. If a test patty falls apart in the oil, knead a spoonful of masa harina into the dough.",
+  "make_ahead": "Fry the patties a day ahead and keep them in the fridge, separate from the broth. They go into the hot soup straight from the fridge, 3 minutes longer than fresh ones.",
+  "pairing": "Cold limeade or tamarind drink.",
+  "inspired_by": "Honduran Holy Week cooking"
+ },
+ "pl": {
+  "title": "Sopa de capirotadas",
+  "subtitle": "Wielkopostna zupa z Hondurasu ze smażonymi kluskami z masy kukurydzianej i sera",
+  "cuisine": "honduraska",
+  "tags": ["ser", "Wielkanoc", "kotleciki i racuchy", "rodzinny obiad"],
+  "intro": "W Wielkim Poście i w Wielkim Tygodniu, kiedy nie je się mięsa, w honduraskich domach smaży się placuszki z ciasta kukurydzianego i słonego sera, a potem wrzuca je do wywaru zabarwionego achiote. Trochę ciasta rozprowadza się w garnku, dlatego zupa jest lekko zawiesista i pachnie kukurydzą. Kluski wrzuca się chrupiące, ale na talerzu są już miękkie, w środku lekko ciągnące.",
+  "chef_tip": "Wywar dosól dopiero na końcu, bo sporo soli odda ser. Usmaż na próbę jeden placuszek. Jeśli się rozpada, dodaj do ciasta łyżkę masa hariny.",
+  "make_ahead": "Placuszki możesz usmażyć dzień wcześniej i trzymać w lodówce, osobno od wywaru. Do gorącej zupy wrzuć je prosto z lodówki i gotuj 3 minuty dłużej niż świeże.",
+  "pairing": "Zimna lemoniada z limonek albo napój z tamaryndowca.",
+  "inspired_by": "honduraska kuchnia Wielkiego Tygodnia"
+ },
+ "ingredients": [
+  {"en": "For the dumplings", "pl": "Kluski", "items": [
+   [250, "g", "masa harina", "", "masa harina", ""],
+   [320, "ml", "warm water", "", "ciepła woda", ""],
+   [180, "g", "cotija", "finely grated; or half Parmesan, half feta", "ser cotija", "drobno starty; albo pół na pół parmezan i feta"],
+   [1, "", "egg", "", "jajko", ""],
+   [0.5, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [300, "ml", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"]
+  ]},
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [1, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "", "onion", "about 150 g, finely chopped", "cebula", "ok. 150 g, drobno posiekana"],
+   [1, "", "green pepper", "about 150 g, finely diced", "zielona papryka", "ok. 150 g, w drobnej kostce"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [400, "g", "tomatoes", "finely diced", "pomidory", "w drobnej kostce"],
+   [1, "tbsp", "achiote paste", "or 2 tsp sweet paprika and 0.5 tsp turmeric", "pasta achiote", "albo 2 łyżeczki słodkiej papryki i 0,5 łyżeczki kurkumy"],
+   [0.5, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1800, "ml", "vegetable stock", "low in salt", "bulion warzywny", "mało słony"],
+   [2, "", "eggs", "beaten", "jajka", "roztrzepane"],
+   [20, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Mix the dough", "Mix the masa harina with the baking powder and warm water and leave for 15 minutes. Weigh out 60 g of this plain dough and set it aside for thickening. Knead the cotija and the whole egg into the rest until the dough is even and soft."],
+   "pl": ["Zagnieć ciasto", "Masa harinę wymieszaj z proszkiem do pieczenia i ciepłą wodą, odstaw na 15 minut. Odłóż 60 g tego ciasta do zagęszczenia zupy. W resztę wgnieć ser i całe jajko, aż masa będzie jednolita i miękka."]},
+  {"timer": null,
+   "en": ["Shape the patties", "With damp hands, roll the dough into 24 balls the size of a walnut, about 30 g each, and flatten them into patties 1.5 cm thick. Some cooks make rings instead; press your thumb into the middle if you like."],
+   "pl": ["Uformuj placuszki", "Zwilżonymi dłońmi ulep 24 kulki wielkości orzecha włoskiego, po około 30 g, i spłaszcz je do grubości 1,5 cm. W niektórych domach robi się z nich krążki z dziurką. Jeśli chcesz, wgnieć środek kciukiem."]},
+  {"timer": 18,
+   "en": ["Fry until golden", "Heat the 300 ml of oil to 175°C in a deep frying pan. Fry the patties in three batches for about 3 minutes on each side, until golden with a crisp skin. Drain on kitchen paper."],
+   "pl": ["Usmaż na złoto", "Na głębokiej patelni rozgrzej 300 ml oleju do 175°C. Smaż w trzech partiach, około 3 minut z każdej strony, aż placuszki będą złote i chrupiące z wierzchu. Odsącz na papierowym ręczniku."]},
+  {"timer": 12,
+   "en": ["Cook the base", "Heat 1 tablespoon of oil in a large pot and soften the onion and pepper for 6 minutes over medium heat. Add the garlic, cumin, achiote paste and tomatoes and cook for another 6 minutes, crushing the paste, until the tomatoes break down."],
+   "pl": ["Podsmaż warzywa", "W dużym garnku rozgrzej 1 łyżkę oleju i smaż cebulę z papryką 6 minut na średnim ogniu. Dodaj czosnek, kumin, pastę achiote i pomidory. Smaż kolejne 6 minut, rozcierając pastę, aż pomidory się rozpadną."]},
+  {"timer": 10,
+   "en": ["Thicken the broth", "Pour in the stock and bring to the boil. Whisk the reserved dough with a ladleful of broth until there are no lumps, pour it back into the pot and simmer for 10 minutes. The soup should lightly coat a spoon."],
+   "pl": ["Zagęść zupę", "Wlej bulion i zagotuj. Odłożone ciasto rozprowadź trzepaczką w chochli wywaru, żeby nie było grudek, wlej do garnka i gotuj 10 minut na małym ogniu. Zupa ma tylko lekko oblepiać łyżkę."]},
+  {"timer": 5,
+   "en": ["Add eggs and dumplings", "Stir the soup in a circle and pour in the beaten eggs in a thin stream, so that they set in threads. Add the fried patties and simmer very gently for 5 minutes, without stirring, until they have softened on the outside."],
+   "pl": ["Wlej jajka, włóż kluski", "Zamieszaj zupę kolistym ruchem i cienkim strumieniem wlej roztrzepane jajka, żeby ścięły się w nitki. Dodaj usmażone placuszki i trzymaj 5 minut na bardzo małym ogniu, już bez mieszania, aż zmiękną z wierzchu."]},
+  {"timer": null,
+   "en": ["Season and serve", "Stir in the coriander, taste and only now add salt. Serve at once, 4 dumplings per bowl, because they keep drinking up the broth."],
+   "pl": ["Dopraw i podaj", "Wsyp kolendrę, spróbuj i dopiero teraz dosól. Podawaj od razu, po 4 kluski na porcję, bo szybko wchłaniają wywar."]}
+ ]
+}

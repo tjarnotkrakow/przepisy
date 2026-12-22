@@ -1,0 +1,77 @@
+{
+ "slug": "yakgwa",
+ "category": "Dessert",
+ "country": "South Korea",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 50, "cook": 45, "rest": 450},
+ "serves": 12,
+ "kcal_est": 290,
+ "en": {
+  "title": "Yakgwa",
+  "subtitle": "Flower-shaped honey and sesame cookies, fried slowly and soaked in ginger syrup",
+  "cuisine": "Korean",
+  "tags": ["biscuits", "fried", "honey", "festive"],
+  "intro": "At Chuseok and at weddings these glossy flowers are stacked high on the table, two or three to a guest with a cup of tea. The dough is made with sesame oil and honey, folded a few times and fried so gently that thin layers open up inside. Those layers then drink in the ginger syrup, so a yakgwa is soft, dense and sticky, never crisp.",
+  "chef_tip": "Use a thermometer. In oil that is too hot the outside browns before the layers open, and the middle stays doughy and will not take up syrup. No flower cutter? Cut 4 cm squares, as they do in Gaeseong.",
+  "make_ahead": "Yakgwa taste best the next day and keep for 1 week in a closed box at room temperature, or 2 months in the freezer. The syrup can be made several days ahead.",
+  "pairing": "Unsweetened green tea, or sujeonggwa, the Korean cinnamon and ginger punch.",
+  "inspired_by": "Korean holiday tables"
+ },
+ "pl": {
+  "title": "Yakgwa",
+  "subtitle": "Miodowe ciasteczka w kształcie kwiatów, smażone powoli i nasączone syropem imbirowym",
+  "cuisine": "koreańska",
+  "tags": ["ciasteczka", "smażone", "miód", "na święta"],
+  "intro": "Na święto Chuseok i na wesela układa się na stole wysokie stosy tych błyszczących kwiatków. Do herbaty wystarczą dwie sztuki, bo są naprawdę słodkie. Ciasto z olejem sezamowym i miodem składa się kilka razy, a potem smaży w oleju dużo chłodniejszym niż do frytek, żeby w środku otworzyły się cienkie warstwy. To w nie wsiąka syrop z imbirem i cynamonem. Gotowe yakgwa są miękkie, zwarte i lepkie, ani trochę kruche.",
+  "chef_tip": "Przyda się termometr. W zbyt gorącym oleju ciastka zrumienią się, zanim otworzą się warstwy, a surowy środek nie wciągnie syropu. Nie masz foremki w kształcie kwiatka? Pokrój ciasto w kwadraty o boku 4 cm, tak robi się w Gaeseong.",
+  "make_ahead": "Najlepsze są na drugi dzień. W zamkniętym pudełku, w temperaturze pokojowej, wytrzymają 1 tydzień, a w zamrażarce 2 miesiące. Syrop też można ugotować kilka dni wcześniej.",
+  "pairing": "Niesłodzona zielona herbata albo sujeonggwa, koreański napój z cynamonu i imbiru.",
+  "inspired_by": "koreański stół świąteczny"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [260, "g", "plain flour", "not strong bread flour", "mąka pszenna", "typ 450 albo 500, nie chlebowa"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "ground cinnamon", "", "cynamon mielony", ""],
+   [1, "pinch", "ground white pepper", "", "biały pieprz mielony", ""],
+   [60, "ml", "toasted sesame oil", "", "prażony olej sezamowy", ""],
+   [60, "g", "honey", "runny", "miód", "płynny"],
+   [60, "ml", "sake", "or soju; Korean cheongju is similar", "sake", "albo soju; podobne jest koreańskie cheongju"]
+  ]},
+  {"en": "For the syrup", "pl": "Syrop", "items": [
+   [300, "g", "rice syrup", "", "syrop ryżowy", ""],
+   [100, "g", "honey", "", "miód", ""],
+   [100, "ml", "water", "", "woda", ""],
+   [20, "g", "fresh ginger", "thinly sliced", "świeży imbir", "w cienkich plasterkach"],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""]
+  ]},
+  {"en": "For frying and decorating", "pl": "Smażenie i dekoracja", "items": [
+   [800, "ml", "neutral oil", "for deep-frying", "olej o neutralnym smaku", "do smażenia w głębokim tłuszczu"],
+   [15, "g", "pine nuts", "roughly chopped", "orzeszki piniowe", "grubo posiekane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Make the ginger syrup", "Put the rice syrup, 100 g of honey, water, ginger and cinnamon stick in a pan. Bring to the boil, simmer over low heat for 5 minutes and leave to cool in the pan. It should be as runny as warm honey."],
+   "pl": ["Ugotuj syrop", "Wlej do rondla syrop ryżowy, 100 g miodu i wodę, dorzuć imbir i laskę cynamonu. Zagotuj, potrzymaj 5 minut na małym ogniu i zostaw w rondlu do wystygnięcia. Syrop ma być rzadki jak ciepły miód."]},
+  {"timer": null,
+   "en": ["Rub in the sesame oil", "Mix the flour, salt, ground cinnamon and white pepper. Pour in the sesame oil and rub it in with your fingertips until the flour looks like damp sand. Push it through a coarse sieve, so that every grain is coated: this is what makes the layers."],
+   "pl": ["Rozetrzyj mąkę z olejem", "Wymieszaj mąkę z solą, mielonym cynamonem i białym pieprzem. Wlej olej sezamowy i rozcieraj palcami, aż mąka będzie przypominać wilgotny piasek. Przetrzyj ją przez rzadkie sito, żeby tłuszcz otoczył każde ziarenko. Od tego zależy, czy ciastka będą warstwowe."]},
+  {"timer": 30,
+   "en": ["Bring the dough together", "Stir the sake with 60 g of honey, pour over the flour and mix with a spatula using a cutting movement. Stop as soon as no dry flour is left; do not knead, or the cookies will be tough. Wrap the crumbly dough and chill for 30 minutes."],
+   "pl": ["Połącz składniki", "Rozmieszaj sake z 60 g miodu, wlej do mąki i mieszaj szpatułką, jakby siekając ciasto. Przestań, gdy tylko zniknie sucha mąka. Nie zagniataj, bo ciastka wyjdą twarde. Ciasto będzie się kruszyć i tak ma być. Zawiń je i włóż na 30 minut do lodówki."]},
+  {"timer": null,
+   "en": ["Fold and cut", "Press the dough into a rectangle, cut it in half, stack the halves and roll out again. Do this 3 times. Roll the dough 8 mm thick, cut out 24 flowers about 4–5 cm across, pressing the scraps together, and prick each one in the middle with a skewer."],
+   "pl": ["Złóż ciasto i wytnij kwiatki", "Uformuj z ciasta prostokąt, przekrój na pół, połóż jedną połowę na drugiej i znów rozwałkuj. Zrób tak 3 razy. Rozwałkuj ciasto na grubość 8 mm i wytnij 24 kwiatki o średnicy 4–5 cm, sklejając ścinki. Każdy nakłuj patyczkiem na środku."]},
+  {"timer": 16,
+   "en": ["Fry slowly", "Heat the oil to 110°C in a wide pan. Fry 12 cookies at a time for about 10 minutes, turning them now and then: they will sink, then float and puff up in layers. Raise the heat until the oil reaches 150°C and fry for 5–6 minutes more, until deep golden brown. Let the oil cool to 110°C before the second batch."],
+   "pl": ["Smaż powoli", "Rozgrzej olej w szerokim garnku do 110°C. Wkładaj po 12 ciastek i smaż około 10 minut, od czasu do czasu odwracając. Najpierw opadną, potem wypłyną i rozwarstwią się na bokach. Zwiększ ogień, aż olej dojdzie do 150°C, i smaż jeszcze 5–6 minut na ciemnozłoty kolor. Przed drugą partią ostudź olej do 110°C."]},
+  {"timer": 360,
+   "en": ["Soak in the syrup", "Drain the cookies on a rack for 5 minutes, then lay them, still warm, in the cool syrup. Leave for 6 hours, turning them once or twice, until they feel heavy and are dark and soft all the way through."],
+   "pl": ["Nasącz syropem", "Odsączaj ciastka na kratce przez 5 minut i jeszcze ciepłe włóż do chłodnego syropu. Zostaw na 6 godzin, w tym czasie raz lub dwa razy je odwróć. Gotowe są ciężkie, ciemne i miękkie na wskroś."]},
+  {"timer": 60,
+   "en": ["Drain and decorate", "Lift the yakgwa onto a rack and let the extra syrup drip off for 1 hour. Put a pinch of chopped pine nuts in the middle of each flower and serve 2 per person. Keep the leftover syrup for tea or porridge."],
+   "pl": ["Osącz i udekoruj", "Przełóż yakgwa na kratkę i odczekaj 1 godzinę, aż spłynie nadmiar syropu. Na środku każdego kwiatka połóż szczyptę posiekanych orzeszków piniowych. Podawaj po 2 sztuki na osobę, a resztę syropu zachowaj do herbaty albo owsianki."]}
+ ]
+}

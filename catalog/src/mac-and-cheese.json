@@ -1,0 +1,76 @@
+{
+ "slug": "mac-and-cheese",
+ "category": "Main",
+ "country": "United States",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 50, "rest": 10},
+ "serves": 6,
+ "kcal_est": 770,
+ "en": {
+  "title": "Baked Mac and Cheese",
+  "subtitle": "Macaroni in a Cheddar and Gruyère sauce under a crisp breadcrumb topping",
+  "cuisine": "American",
+  "tags": ["pasta", "cheese", "oven", "comfort food"],
+  "intro": "Mac and cheese can come from a box or straight from the pan, but the baked version is the one people make for guests and holidays. Macaroni goes into a smooth white sauce with mature Cheddar for flavour and Gruyère for stretch, then under a layer of buttered crumbs. Make the sauce a little looser than seems right: the pasta drinks it up in the oven.",
+  "chef_tip": "Buy the cheese in a block and grate it yourself, because the starch on ready-grated cheese makes the sauce grainy. Parmesan and traditional Gruyère are made with animal rennet; for strict vegetarians choose cheeses made with microbial rennet.",
+  "make_ahead": "Assemble the dish up to a day ahead without the crumbs and keep it covered in the fridge. Add the topping just before baking and allow 10 minutes more in the oven.",
+  "pairing": "A lightly oaked Chardonnay or an amber ale, and a green salad with a sharp vinaigrette.",
+  "inspired_by": "American home cooking"
+ },
+ "pl": {
+  "title": "Mac and cheese z piekarnika",
+  "subtitle": "Makaron w sosie z cheddara i gruyère’a, zapieczony pod chrupiącą posypką",
+  "cuisine": "amerykańska",
+  "tags": ["makaron", "ser", "z piekarnika", "comfort food"],
+  "intro": "Na co dzień Amerykanie robią mac and cheese z pudełka albo na szybko w garnku, ale na święta i dla gości zapiekają go w piekarniku. Kolanka mieszamy z gładkim beszamelem, do którego idzie dojrzały cheddar dla smaku i gruyère, żeby się ciągnęło, a wierzch przykrywamy maślaną posypką z panko. Sos ma się wydawać trochę za rzadki, bo makaron wypije go podczas pieczenia.",
+  "chef_tip": "Kup ser w kawałku i zetrzyj go w domu, bo tarty z torebki jest obsypany skrobią i sos wychodzi z niego grudkowaty. Zamiast gruyère’a sprawdzi się długo dojrzewający polski ser, na przykład bursztyn. Parmezan i tradycyjny gruyère robi się na podpuszczce zwierzęcej, więc dla wegetarian wybierz sery na podpuszczce mikrobiologicznej.",
+  "make_ahead": "Zapiekankę bez posypki możesz przygotować dzień wcześniej i trzymać pod przykryciem w lodówce. Posyp ją tuż przed pieczeniem i piecz o 10 minut dłużej.",
+  "pairing": "Chardonnay lekko starzone w beczce albo bursztynowe ale, a do tego zielona sałata z kwaśnym winegretem.",
+  "inspired_by": "amerykańska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the pasta", "pl": "Makaron", "items": [
+   [400, "g", "elbow macaroni", "", "makaron kolanka", ""]
+  ]},
+  {"en": "For the cheese sauce", "pl": "Sos serowy", "items": [
+   [60, "g", "unsalted butter", "plus a little for the dish", "masło", "plus odrobina do formy"],
+   [60, "g", "plain flour", "", "mąka pszenna", ""],
+   [900, "ml", "whole milk", "warmed", "mleko 3,2%", "ciepłe"],
+   [200, "g", "sharp cheddar", "coarsely grated", "dojrzały cheddar", "grubo starty"],
+   [120, "g", "gruyère", "coarsely grated", "gruyère", "grubo starty"],
+   [1, "tsp", "mustard powder", "or 2 tsp of hot mustard", "gorczyca mielona", "albo 2 łyżeczki ostrej musztardy"],
+   [0.25, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [1, "pinch", "cayenne pepper", "", "pieprz cayenne", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "For the topping", "pl": "Posypka", "items": [
+   [60, "g", "panko breadcrumbs", "", "panierka panko", ""],
+   [25, "g", "unsalted butter", "melted", "masło", "roztopione"],
+   [40, "g", "parmesan", "finely grated", "parmezan", "drobno starty"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Cook the macaroni", "Heat the oven to 180°C fan and butter a baking dish of about 30 × 20 cm. Cook the macaroni in plenty of salted water for 2 minutes less than the packet says; it should still be firm in the middle. Drain."],
+   "pl": ["Ugotuj makaron", "Nagrzej piekarnik do 180°C z termoobiegiem, a formę o wymiarach około 30 × 20 cm posmaruj masłem. Makaron ugotuj w dużej ilości osolonej wody, o 2 minuty krócej, niż podano na opakowaniu. W środku powinien być jeszcze twardawy. Odcedź."]},
+  {"timer": 3,
+   "en": ["Make the roux", "Melt 60 g of butter in a large saucepan over medium heat. Stir in the flour and cook for 2–3 minutes, stirring, without letting it brown."],
+   "pl": ["Zrób zasmażkę", "W dużym garnku na średnim ogniu rozpuść 60 g masła. Wsyp mąkę i smaż 2–3 minuty, cały czas mieszając. Nie powinna się zrumienić."]},
+  {"timer": 8,
+   "en": ["Cook the white sauce", "Whisk in the warm milk a little at a time, until there are no lumps. Bring to a gentle simmer and cook for 6–8 minutes, stirring, until the sauce lightly coats the back of a spoon."],
+   "pl": ["Ugotuj beszamel", "Wlewaj po trochu ciepłe mleko, mieszając trzepaczką, żeby nie było grudek. Doprowadź do lekkiego wrzenia i gotuj 6–8 minut, mieszając, aż sos lekko oblepi łyżkę."]},
+  {"timer": null,
+   "en": ["Melt in the cheese", "Take the pan off the heat. Stir in the Cheddar and Gruyère in handfuls until melted, then add the mustard powder, nutmeg and cayenne. Season with salt: the sauce should taste slightly too salty on its own."],
+   "pl": ["Rozpuść ser", "Zdejmij garnek z ognia. Partiami wsypuj cheddar i gruyère, mieszając, aż się rozpuszczą. Dodaj gorczycę, gałkę i cayenne. Dopraw solą. Sam sos powinien być odrobinę za słony, bo makaron złagodzi smak."]},
+  {"timer": null,
+   "en": ["Fill the dish", "Stir the drained macaroni into the sauce, making sure it gets inside the tubes, and tip everything into the buttered dish."],
+   "pl": ["Przełóż do formy", "Wsyp makaron do sosu i dobrze wymieszaj, żeby sos dostał się do środka kolanek. Przełóż całość do przygotowanej formy."]},
+  {"timer": 27,
+   "en": ["Add the topping and bake", "Mix the panko with the melted butter and Parmesan and scatter it over the top. Bake for 25–27 minutes, until the sauce bubbles at the edges and the crumbs are golden brown."],
+   "pl": ["Posyp i zapiecz", "Panko wymieszaj z roztopionym masłem i parmezanem i rozsyp równo na wierzchu. Piecz 25–27 minut, aż sos zacznie bulgotać przy brzegach, a posypka się zrumieni."]},
+  {"timer": 10,
+   "en": ["Leave to stand", "Leave to stand for 10 minutes before serving. The sauce will thicken and stay on the pasta instead of running over the plate."],
+   "pl": ["Odczekaj i podaj", "Przed podaniem odstaw na 10 minut. Sos zgęstnieje i będzie trzymał się makaronu, zamiast rozlewać się po talerzu."]}
+ ]
+}

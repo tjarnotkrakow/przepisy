@@ -1,0 +1,97 @@
+{
+ "slug": "svickova-na-smetane",
+ "category": "Main",
+ "country": "Czechia",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 70, "cook": 190, "rest": 1440},
+ "serves": 6,
+ "kcal_est": 1050,
+ "en": {
+  "title": "Svíčková na smetaně",
+  "subtitle": "Marinated beef in a smooth root vegetable and cream sauce, with bread dumplings",
+  "cuisine": "Czech",
+  "tags": ["beef", "sauce", "slow-cooked", "for guests"],
+  "intro": "Czechs order this at weddings, argue about whose mother makes it best and judge a pub by it. The sauce is the point: carrot, celeriac and parsley root cooked with the beef until soft, then blended with cream, so that it is sweet, sour and gently spiced at once. Svíčková means tenderloin, but at home a cheaper cut from the shoulder is used, and it stays juicier.",
+  "chef_tip": "Balance the sauce only after blending: lemon juice for sourness, sugar for sweetness, salt last. It should be the colour of a pale carrot. If it is brown, the vegetables were fried too dark; if it is white, there is too much cream.",
+  "make_ahead": "The meat slices neatly when cold, so you can braise it and blend the sauce 2 days ahead; add the cream when you reheat. The dumplings freeze well in slices; reheat them over steam for 5 minutes.",
+  "pairing": "A Czech pilsner, or a dry Riesling from Moravia.",
+  "inspired_by": "Czech Sunday and wedding cooking"
+ },
+ "pl": {
+  "title": "Svíčková na smetaně",
+  "subtitle": "Czeska pieczeń wołowa w śmietanowym sosie z warzyw korzeniowych, z knedlikiem i borówką",
+  "cuisine": "czeska",
+  "tags": ["wołowina", "z sosem", "długo gotowane", "dla gości"],
+  "intro": "Czesi jedzą ją na weselach, spierają się, czyja mama robi najlepszą, i po niej oceniają gospodę. Najważniejszy jest sos: marchew, seler i pietruszka duszą się z mięsem do miękkości, a potem miksuje się je ze śmietanką. Jest słodki, kwaśny i lekko korzenny jednocześnie. Svíčková to po czesku polędwica, ale w domach bierze się tańszy kawałek łopatki, bo po długim duszeniu jest bardziej soczysty.",
+  "chef_tip": "Sos doprawiaj dopiero po zmiksowaniu: najpierw sokiem z cytryny, potem cukrem, na końcu solą. Powinien mieć kolor bladej marchewki. Brązowy oznacza, że warzywa były za mocno zrumienione, a biały, że jest w nim za dużo śmietanki.",
+  "make_ahead": "Mięso i zmiksowany sos możesz przygotować 2 dni wcześniej: zimną pieczeń łatwiej równo pokroić. Śmietankę dodaj przy odgrzewaniu. Knedliki zamroź w plastrach, a potem podgrzej 5 minut na parze.",
+  "pairing": "Czeski pilsner albo wytrawny riesling z Moraw.",
+  "inspired_by": "czeska kuchnia niedzielna i weselna"
+ },
+ "ingredients": [
+  {"en": "For the beef", "pl": "Mięso i marynata", "items": [
+   [1200, "g", "beef chuck", "one long, neat piece from the shoulder", "łopatka wołowa", "w jednym podłużnym kawałku"],
+   [80, "g", "smoked bacon", "fatty, in 5 mm strips, chilled", "wędzony boczek", "tłusty, w słupkach grubości 5 mm, schłodzony"],
+   [3, "", "carrots", "about 300 g in total, diced", "marchewki", "razem około 300 g, w kostce"],
+   [250, "g", "celeriac", "peeled, diced", "seler korzeniowy", "obrany, w kostce"],
+   [150, "g", "parsley root", "peeled, diced; or parsnip", "korzeń pietruszki", "obrany, w kostce"],
+   [2, "", "onions", "about 250 g in total, diced", "cebule", "razem około 250 g, w kostce"],
+   [4, "", "bay leaves", "", "liście laurowe", ""],
+   [6, "", "allspice berries", "", "ziaren ziela angielskiego", ""],
+   [10, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""],
+   [0.5, "tsp", "dried thyme", "", "suszony tymianek", ""],
+   [3, "tbsp", "white wine vinegar", "", "ocet z białego wina", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [2, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1, "tbsp", "Dijon mustard", "", "musztarda dijon", ""],
+   [2, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [800, "ml", "beef stock", "hot", "bulion wołowy", "gorący"],
+   [250, "ml", "double cream", "", "śmietanka 36%", ""],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""]
+  ]},
+  {"en": "For the bread dumplings", "pl": "Knedliki", "items": [
+   [400, "g", "plain flour", "slightly gritty if you can find it", "mąka pszenna", "najlepiej krupczatka typ 500"],
+   [7, "g", "instant dried yeast", "", "drożdże instant", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [200, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [1, "", "egg", "", "jajko", ""],
+   [2, "", "white rolls", "a day old, about 100 g in total, in 1 cm cubes", "kajzerki", "wczorajsze, razem około 100 g, w kostce 1 cm"],
+   [null, "", "fine sea salt", "for the cooking water", "drobna sól morska", "do gotowania knedlików"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [120, "g", "lingonberry jam", "or cranberry preserve", "konfitura z borówki brusznicy", "albo żurawina ze słoika"],
+   [100, "ml", "double cream", "whipped, without sugar", "śmietanka 36%", "ubita bez cukru"],
+   [1, "", "lemon", "in 6 slices", "cytryna", "w 6 plasterkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 1440,
+   "en": ["Lard and marinate the beef", "Push the bacon strips into the beef along the grain, making tunnels with a thin knife. Rub the meat with 1½ teaspoons of salt. Put it in a deep dish with the carrots, celeriac, parsley root, onions, bay leaves, allspice, peppercorns, thyme and vinegar. Cover and chill for 24 hours, turning once or twice."],
+   "pl": ["Naszpikuj i zamarynuj mięso", "Cienkim nożem zrób w mięsie tunele wzdłuż włókien i wsuń w nie słupki boczku. Natrzyj mięso 1½ łyżeczki soli. Włóż do głębokiego naczynia razem z marchewką, selerem, pietruszką, cebulą, liśćmi laurowymi, zielem angielskim, pieprzem i tymiankiem, skrop octem. Przykryj i wstaw do lodówki na 24 godziny. Obróć raz lub dwa."]},
+  {"timer": 25,
+   "en": ["Brown the meat and vegetables", "Lift out the beef and pat it dry. Heat the oven to 150°C fan. Melt the butter in a heavy ovenproof pot and brown the beef for 10 minutes, turning, then take it out. Put in the vegetables with the spices and juices and fry for 12 minutes, until golden at the edges. Add 1 tablespoon of the sugar and the mustard and stir for 1 minute, then dust with the 2 tablespoons of flour."],
+   "pl": ["Obsmaż mięso i warzywa", "Wyjmij mięso i osusz. Nagrzej piekarnik do 150°C z termoobiegiem. W ciężkim garnku, który można wstawić do piekarnika, rozpuść masło, obsmaż mięso ze wszystkich stron, razem przez 10 minut, i wyjmij. Włóż warzywa z przyprawami i sokiem z marynaty i smaż 12 minut, aż zezłocą się na brzegach. Dodaj 1 łyżkę cukru i musztardę, mieszaj 1 minutę, na koniec oprósz 2 łyżkami mąki."]},
+  {"timer": 150,
+   "en": ["Braise until tender", "Pour in the hot stock while stirring and lay the beef on top; the liquid should come halfway up. Cover and braise in the oven for about 150 minutes, turning the meat once, until a skewer goes in and out without resistance."],
+   "pl": ["Duś do miękkości", "Mieszając, wlej gorący bulion i połóż na warzywach mięso. Płyn powinien sięgać do połowy jego wysokości. Przykryj i wstaw do piekarnika na około 150 minut. W połowie czasu odwróć pieczeń. Jest gotowa, gdy szpikulec wchodzi w nią i wychodzi bez oporu."]},
+  {"timer": 60,
+   "en": ["Make the dumpling dough", "While the beef is in the oven, mix the flour, yeast and 1 teaspoon of salt, then add the milk and egg and knead for 10 minutes, until smooth and elastic. Work in the cubes of white roll at the end. Cover and leave to rise in a warm place for 1 hour, until doubled."],
+   "pl": ["Zagnieć ciasto na knedliki", "Gdy mięso jest w piekarniku, wymieszaj mąkę z drożdżami i 1 łyżeczką soli, dodaj mleko i jajko i wyrabiaj 10 minut na gładkie, sprężyste ciasto. Na końcu wgnieć kostki bułki. Przykryj i odstaw w ciepłe miejsce na 1 godzinę, aż podwoi objętość."]},
+  {"timer": 20,
+   "en": ["Shape and boil the dumplings", "Shape the dough into two loaves about 18 cm long, cover and leave for 20 minutes. Lower them into a wide pot of simmering salted water, cover and cook for 18–20 minutes, turning them over halfway. Lift out and prick at once in several places, so that the steam escapes and they do not collapse."],
+   "pl": ["Uformuj i ugotuj knedliki", "Uformuj z ciasta dwa wałki długości około 18 cm, przykryj i zostaw na 20 minut. Włóż je do szerokiego garnka z lekko wrzącą osoloną wodą, przykryj i gotuj 18–20 minut, w połowie czasu obróć. Po wyjęciu od razu nakłuj w kilku miejscach, żeby uszła para. Inaczej opadną."]},
+  {"timer": null,
+   "en": ["Blend the sauce", "Lift the beef onto a board and cover it with foil. Take out the bay leaves and as many allspice berries and peppercorns as you can find. Blend everything else until completely smooth, then press it through a sieve into a clean pan."],
+   "pl": ["Zmiksuj sos", "Przełóż mięso na deskę i przykryj folią. Z garnka wyłów liście laurowe oraz tyle ziaren ziela angielskiego i pieprzu, ile się da. Resztę zmiksuj na zupełnie gładki sos i przetrzyj przez sito do czystego rondla."]},
+  {"timer": 10,
+   "en": ["Finish with cream", "Stir in 250 ml of cream and simmer gently for 8–10 minutes, until the sauce coats a spoon. Season with the lemon juice and the remaining 1 tablespoon of sugar, adding them little by little, and up to ½ teaspoon of salt."],
+   "pl": ["Dodaj śmietankę", "Wlej 250 ml śmietanki i gotuj na małym ogniu 8–10 minut, aż sos będzie oblepiał łyżkę. Doprawiaj po trochu sokiem z cytryny i pozostałą 1 łyżką cukru. Soli dodaj najwyżej ½ łyżeczki."]},
+  {"timer": null,
+   "en": ["Slice and serve", "Cut the beef across the grain into slices 1 cm thick. Slice the dumplings with a thread pulled around them, as a knife squashes them. Pour a generous pool of sauce on each plate, add the beef and 4 slices of dumpling, and top the meat with a slice of lemon, a spoonful of whipped cream and some jam."],
+   "pl": ["Pokrój i podaj", "Pokrój mięso w poprzek włókien na plastry grubości 1 cm. Knedliki krój nitką owiniętą wokół wałka, bo nóż je zgniata. Na każdy talerz nalej dużo sosu, połóż mięso i 4 plastry knedlika. Na mięsie ułóż plasterek cytryny, a na nim łyżkę bitej śmietany i konfiturę."]}
+ ]
+}

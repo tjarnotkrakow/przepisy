@@ -1,0 +1,67 @@
+{
+ "slug": "chorreadas",
+ "category": "Starter",
+ "country": "Costa Rica",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 25, "rest": 10},
+ "serves": 4,
+ "kcal_est": 370,
+ "en": {
+  "title": "Chorreadas",
+  "subtitle": "Thin pancakes of blended fresh sweetcorn, served hot with sour cream",
+  "cuisine": "Costa Rican",
+  "tags": ["pancakes", "breakfast", "vegetables", "budget"],
+  "intro": "The name comes from chorrear, to pour, because the batter goes straight from the jug onto a hot griddle. Costa Ricans eat chorreadas for breakfast or with afternoon coffee, folded around a spoonful of natilla, the local thin sour cream. They are softer than flour pancakes and taste of corn first, with only a little sweetness.",
+  "chef_tip": "Costa Rican maize is starchier than European sweetcorn, so this batter needs a little more flour to hold. If the first pancake tears when you turn it, stir in another tablespoon of flour and cook the next one a minute longer.",
+  "make_ahead": "The batter keeps for a day in the fridge; stir it well before use. Cooked chorreadas reheat in a dry pan in about 1 minute per side.",
+  "pairing": "Black filter coffee in the morning, or a glass of cold milk.",
+  "inspired_by": "Costa Rican roadside kitchens and family breakfasts"
+ },
+ "pl": {
+  "title": "Chorreadas",
+  "subtitle": "Cienkie placuszki ze zmiksowanej świeżej kukurydzy, podawane na gorąco z kwaśną śmietaną",
+  "cuisine": "kostarykańska",
+  "tags": ["naleśniki", "na śniadanie", "warzywa", "tanie"],
+  "intro": "Nazwa wzięła się od hiszpańskiego chorrear, „lać”, bo ciasto leje się z dzbanka prosto na gorącą blachę. Kostarykanie jedzą chorreadas na śniadanie albo do popołudniowej kawy, złożone na pół, z łyżką natilli, czyli tamtejszej rzadkiej śmietany. Są bardziej miękkie niż zwykłe naleśniki i smakują przede wszystkim kukurydzą, a słodkie są tylko odrobinę.",
+  "chef_tip": "Kukurydza w Kostaryce ma więcej skrobi niż nasza cukrowa, dlatego tutaj mąki jest odrobinę więcej. Jeśli pierwszy placek rwie się przy obracaniu, dosyp do ciasta jeszcze łyżkę mąki, a następny smaż o minutę dłużej.",
+  "make_ahead": "Ciasto może postać dobę w lodówce, tylko porządnie je potem zamieszaj. Usmażone placki odgrzejesz na suchej patelni, mniej więcej po 1 minucie z każdej strony.",
+  "pairing": "Rano czarna kawa z ekspresu przelewowego, dla dzieci szklanka zimnego mleka.",
+  "inspired_by": "przydrożne bary i domowe śniadania w Kostaryce"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [4, "", "corn cobs", "about 500 g kernels in total; or the same weight of frozen sweetcorn, thawed", "kolby kukurydzy", "razem ok. 500 g ziaren; albo tyle samo kukurydzy mrożonej, rozmrożonej"],
+   [80, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [1, "", "egg", "", "jajko", ""],
+   [30, "g", "unsalted butter", "melted", "masło", "roztopione"],
+   [80, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For frying and serving", "pl": "Smażenie i podanie", "items": [
+   [15, "g", "unsalted butter", "for frying", "masło", "do smażenia"],
+   [160, "g", "sour cream", "", "kwaśna śmietana 18%", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Cut off the kernels", "Stand each cob upright in a wide bowl and slice off the kernels from top to bottom. Scrape the bare cob with the back of the knife to collect the milky juice; it helps the pancakes hold together. If you use thawed frozen corn, drain it and pat it dry."],
+   "pl": ["Zetnij ziarna z kolb", "Ustaw kolbę pionowo w szerokiej misce i zetnij ziarna nożem z góry na dół. Potem przeciągnij po niej tępą stroną ostrza, żeby zebrać mleczny sok, bo to on pomaga plackom się trzymać. Kukurydzę mrożoną po rozmrożeniu odcedź i osusz."]},
+  {"timer": null,
+   "en": ["Blend the batter", "Put the corn, milk, egg, melted butter, sugar and salt in a blender. Blend for about 30 seconds, until thick and almost smooth; a few small bits of corn are welcome. Add the flour and pulse briefly, just until it disappears."],
+   "pl": ["Zmiksuj ciasto", "Do kielicha blendera włóż kukurydzę, wlej mleko i roztopione masło, wbij jajko, dodaj cukier i sól. Miksuj około 30 sekund na gęstą, prawie gładką masę – drobinki kukurydzy mogą zostać. Wsyp mąkę i włącz blender jeszcze na chwilę, tylko żeby się wmieszała."]},
+  {"timer": 10,
+   "en": ["Let it rest", "Leave the batter for 10 minutes so that the flour can absorb the liquid. It should pour slowly, like thick cream. If it sits in a lump on the spoon, loosen it with a splash of milk."],
+   "pl": ["Odstaw ciasto", "Daj ciastu odpocząć 10 minut, żeby mąka wchłonęła płyn. Ma się lać powoli, jak gęsta śmietana. Jeśli stoi na łyżce, rozrzedź je odrobiną mleka."]},
+  {"timer": 3,
+   "en": ["Pour the first pancakes", "Heat a large non-stick or cast-iron pan over medium heat and wipe it with a little of the frying butter. Cook 2 pancakes at a time: for each one pour in about 80 ml of batter and spread it with the back of a spoon to a round 13–14 cm across. They are ready to turn after 3 minutes, when the top is dull and the edges lift."],
+   "pl": ["Usmaż placki z jednej strony", "Dużą patelnię, żeliwną albo nieprzywierającą, rozgrzej na średnim ogniu i posmaruj odrobiną masła. Smaż po 2 placki naraz. Na każdy wylej około 80 ml ciasta i rozprowadź je grzbietem łyżki na krążek o średnicy 13–14 cm. Po 3 minutach, kiedy wierzch zmatowieje, a brzegi zaczną odstawać, placki można obracać."]},
+  {"timer": 2,
+   "en": ["Turn and finish", "Slide a wide spatula right under the pancake and turn it in one go. Cook for 2 more minutes, until there are brown patches on both sides and the middle springs back. Fry the remaining batter in the same way, greasing the pan each time; you should get 8 pancakes."],
+   "pl": ["Obróć i dosmaż", "Wsuń szeroką łopatkę głęboko pod placek i obróć go jednym ruchem. Smaż jeszcze 2 minuty, aż z obu stron pojawią się brązowe plamki, a środek będzie sprężysty. Resztę ciasta usmaż tak samo, za każdym razem natłuszczając patelnię. Powinno wyjść 8 placków."]},
+  {"timer": null,
+   "en": ["Serve hot", "Stack the chorreadas under a clean cloth to keep them warm and soft. Serve 2 per person with a good spoonful of sour cream, spread on top or folded inside."],
+   "pl": ["Podaj na gorąco", "Usmażone chorreadas układaj jedne na drugich pod czystą ściereczką, żeby nie wystygły i nie wyschły. Podawaj po 2 na osobę, z solidną łyżką śmietany na wierzchu albo w środku."]}
+ ]
+}

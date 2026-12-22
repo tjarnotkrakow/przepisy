@@ -1,0 +1,69 @@
+{
+ "slug": "smashed-avocado-toast",
+ "category": "Starter",
+ "country": "Australia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 10, "rest": 0},
+ "serves": 4,
+ "kcal_est": 465,
+ "en": {
+  "title": "Smashed Avocado on Toast",
+  "subtitle": "Chunky avocado and feta on sourdough with tomatoes, mint and homemade dukkah",
+  "cuisine": "Australian",
+  "tags": ["brunch", "quick", "light", "sandwich"],
+  "intro": "Order \"smashed avo\" in almost any Australian café and you get thick sourdough under a rough green heap, never a smooth paste. The avocado is crushed with a fork, sharpened with lemon and mixed with salty feta. Dukkah, an Egyptian mix of toasted nuts, seeds and spices that Australian cafés have made their own, adds the crunch.",
+  "chef_tip": "A ripe avocado gives slightly when pressed near the stalk. If yours are hard, leave them in a paper bag with a banana for a day or two; no amount of lemon rescues an unripe one.",
+  "make_ahead": "Dukkah keeps for 1 month in a jar. The avocado has to be mashed just before serving, because it goes brown.",
+  "pairing": "A flat white, or orange juice.",
+  "inspired_by": "the café breakfasts of Melbourne and Sydney"
+ },
+ "pl": {
+  "title": "Tosty z awokado po australijsku",
+  "subtitle": "Rozgniecione awokado z fetą na chlebie na zakwasie, z pomidorkami, miętą i domową dukką",
+  "cuisine": "australijska",
+  "tags": ["na brunch", "szybkie", "lekkie", "kanapka"],
+  "intro": "Australijczycy mówią na to „smashed avo”: gruba kromka chleba na zakwasie, a na niej awokado rozgniecione widelcem, z wyraźnymi kawałkami, sokiem z cytryny i słoną fetą. Żadnej gładkiej pasty. Do tego coś chrupiącego, czyli dukka, egipska mieszanka prażonych orzechów, sezamu i przypraw, która na dobre zadomowiła się w tamtejszych kawiarniach.",
+  "chef_tip": "Dojrzałe awokado lekko ugina się przy ogonku. Twarde włóż na dzień lub dwa do papierowej torby razem z bananem. Niedojrzałego nie uratuje nawet dużo cytryny.",
+  "make_ahead": "Dukkę zrób na zapas, w słoiku postoi miesiąc. Awokado rozgniataj tuż przed podaniem, bo ciemnieje.",
+  "pairing": "Flat white albo sok pomarańczowy.",
+  "inspired_by": "śniadania w kawiarniach Melbourne i Sydney"
+ },
+ "ingredients": [
+  {"en": "Dukkah", "pl": "Dukka", "items": [
+   [30, "g", "hazelnuts", "", "orzechy laskowe", ""],
+   [1, "tbsp", "sesame seeds", "", "sezam", ""],
+   [2, "tsp", "coriander seeds", "", "kolendra w ziarnach", ""],
+   [1, "tsp", "cumin seeds", "whole", "kmin rzymski (kumin)", "w ziarnach"],
+   [0.25, "tsp", "flaky sea salt", "", "sól morska w płatkach", ""]
+  ]},
+  {"en": "Toast", "pl": "Tosty", "items": [
+   [280, "g", "sourdough bread", "4 thick slices", "chleb na zakwasie", "4 grube kromki"],
+   [2, "", "avocados", "ripe, about 200 g each", "awokado", "dojrzałe, po ok. 200 g"],
+   [1.5, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [100, "g", "feta", "crumbled", "ser feta", "pokruszony"],
+   [200, "g", "cherry tomatoes", "halved", "pomidorki koktajlowe", "przekrojone na pół"],
+   [1, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [8, "g", "fresh mint", "leaves only, torn", "świeża mięta", "same listki, porwane"],
+   [0.5, "tsp", "chilli flakes", "", "płatki chili", ""],
+   [0.25, "tsp", "flaky sea salt", "", "sól morska w płatkach", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 6,
+   "en": ["Toast the dukkah", "Toast the hazelnuts in a dry frying pan over a medium heat for 4 minutes, shaking the pan. Add the sesame, coriander and cumin seeds and toast for 2 minutes more, until the sesame is golden and everything smells warm and spicy. Tip onto a plate at once so nothing burns."],
+   "pl": ["Upraż dukkę", "Na suchej patelni praż orzechy 4 minuty na średnim ogniu, często potrząsając. Dosyp sezam, kolendrę i kumin i praż jeszcze 2 minuty, aż sezam się zezłoci, a przyprawy zaczną mocno pachnieć. Od razu przesyp wszystko na talerz, żeby się nie przypaliło."]},
+  {"timer": null,
+   "en": ["Crush it", "Rub off any loose hazelnut skins. Pound the mixture with ¼ teaspoon of salt in a mortar to a coarse, crumbly mix. Stop before it turns oily; dukkah is not a paste."],
+   "pl": ["Utłucz mieszankę", "Zetrzyj z orzechów skórki, które łatwo odchodzą. Utłucz całość w moździerzu z ¼ łyżeczki soli na grube okruchy. Przestań, zanim orzechy puszczą tłuszcz, bo dukka ma być sypka."]},
+  {"timer": 4,
+   "en": ["Toast the bread", "Toast the sourdough for about 4 minutes in a toaster, on a griddle or under the grill, until the edges are dark golden. It needs a firm crust to carry the topping."],
+   "pl": ["Opiecz chleb", "Opiekaj kromki około 4 minut w tosterze, na patelni grillowej albo pod grillem, aż brzegi będą mocno rumiane. Miękki chleb nie utrzyma awokado."]},
+  {"timer": null,
+   "en": ["Smash the avocado", "Halve and stone the avocados and scoop the flesh into a bowl. Add the lemon juice and ¼ teaspoon of salt and crush with a fork, leaving some lumps the size of a hazelnut. Fold in two thirds of the feta."],
+   "pl": ["Rozgnieć awokado", "Przekrój awokado, usuń pestki i wybierz miąższ łyżką do miski. Dodaj sok z cytryny i ¼ łyżeczki soli, rozgnieć widelcem, ale zostaw kawałki wielkości orzecha laskowego. Wmieszaj dwie trzecie fety."]},
+  {"timer": null,
+   "en": ["Build the toasts", "Pile the avocado onto the hot toast. Toss the tomatoes with the olive oil and spoon them over, then add the rest of the feta, the mint, chilli flakes and a generous spoonful of dukkah on each slice. Serve straight away."],
+   "pl": ["Ułóż tosty", "Rozłóż awokado na gorących kromkach. Pomidorki wymieszaj z oliwą i ułóż na wierzchu. Posyp resztą fety, miętą, płatkami chili i czubatą łyżką dukki na każdą kromkę. Podawaj od razu."]}
+ ]
+}

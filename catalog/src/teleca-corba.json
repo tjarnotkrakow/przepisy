@@ -1,0 +1,76 @@
+{
+ "slug": "teleca-corba",
+ "category": "Soup",
+ "country": "Serbia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 95, "rest": 0},
+ "serves": 6,
+ "kcal_est": 290,
+ "en": {
+  "title": "Teleća čorba",
+  "subtitle": "Thick veal soup with root vegetables, paprika roux, egg yolks and lemon",
+  "cuisine": "Serbian",
+  "tags": ["veal", "chowder", "comfort food", "family dinner"],
+  "intro": "Serbs draw a firm line between supa, which is clear, and čorba, which is thickened. Teleća čorba is the best-known of the second kind, found on nearly every kafana menu and ordered before the grilled meat. Small cubes of veal and root vegetables sit in a pale orange broth, creamy from egg yolk and sour cream and sharp with lemon.",
+  "chef_tip": "Cut the veal and vegetables into equal cubes, about 1 cm: every spoonful should hold some of each. A piece of veal shin bone added to the pot makes the broth stronger; take it out before thickening.",
+  "make_ahead": "Cook the soup up to and including the roux a day ahead. Reheat, then stir in the egg yolks and cream just before serving, because it must not boil after that.",
+  "pairing": "A dry, fresh white such as Tamjanika, and plenty of white bread.",
+  "inspired_by": "lunch menus of Serbian kafanas"
+ },
+ "pl": {
+  "title": "Teleća čorba",
+  "subtitle": "Gęsta zupa cielęca z warzywami korzeniowymi, zasmażką z papryką, żółtkami i cytryną",
+  "cuisine": "serbska",
+  "tags": ["cielęcina", "gęsta zupa", "comfort food", "rodzinny obiad"],
+  "intro": "W Serbii supa to zupa czysta, a čorba – zagęszczona. Najbardziej znana jest właśnie cielęca: ma ją w karcie prawie każda kafana, czyli tradycyjna knajpa, a goście zamawiają ją przed mięsem z rusztu. Drobna kostka cielęciny i warzyw pływa w jasnopomarańczowym wywarze, zaprawionym żółtkami i śmietaną, z wyraźnym kwaskiem cytryny. Smakiem przypomina naszą potrawkę, tylko że je się ją łyżką.",
+  "chef_tip": "Mięso i warzywa pokrój w równą kostkę, około 1 cm, żeby na łyżkę trafiało wszystko naraz. Jeśli rzeźnik dorzuci kawałek kości cielęcej, ugotuj ją razem z mięsem i wyjmij, zanim dodasz zasmażkę.",
+  "make_ahead": "Zupę z zasmażką możesz ugotować dzień wcześniej. Żółtka ze śmietaną dodaj dopiero po odgrzaniu, bo później nie może się już zagotować.",
+  "pairing": "Świeże białe wino wytrawne, na przykład tamjanika, i dużo białego chleba.",
+  "inspired_by": "obiady w serbskich kafanach"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [500, "g", "veal shoulder", "cut into 1 cm cubes", "łopatka cielęca", "w kostce 1 cm"],
+   [1800, "ml", "cold water", "", "zimna woda", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [8, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""],
+   [2, "", "carrots", "about 200 g in total, in 1 cm cubes", "marchewki", "razem ok. 200 g, w kostce 1 cm"],
+   [80, "g", "parsley root", "or parsnip, in 1 cm cubes", "korzeń pietruszki", "w kostce 1 cm"],
+   [100, "g", "celeriac", "in 1 cm cubes", "seler korzeniowy", "w kostce 1 cm"]
+  ]},
+  {"en": "For the roux", "pl": "Zasmażka", "items": [
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "about 120 g, finely chopped", "cebula", "ok. 120 g, drobno posiekana"],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""]
+  ]},
+  {"en": "To finish", "pl": "Wykończenie", "items": [
+   [2, "", "egg yolks", "", "żółtka", ""],
+   [150, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [2, "tbsp", "lemon juice", "or more, to taste", "sok z cytryny", "albo więcej, do smaku"],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 45,
+   "en": ["Simmer the veal", "Put the veal in a large pot with the cold water and salt. Bring slowly to a simmer, about 10 minutes, and skim off the grey foam. Add the bay leaves and peppercorns, half cover and cook for 45 minutes over low heat, so that the surface barely moves."],
+   "pl": ["Ugotuj cielęcinę", "Włóż mięso do dużego garnka, wlej zimną wodę i dodaj sól. Podgrzewaj powoli, mniej więcej 10 minut, a gdy woda zacznie mrugać, zbierz szarą pianę. Dorzuć liście laurowe i pieprz, przykryj nie do końca i gotuj 45 minut na małym ogniu, tak żeby tylko pyrkało."]},
+  {"timer": 25,
+   "en": ["Add the vegetables", "Stir in the carrots, parsley root and celeriac. Cook for another 25 minutes, until the vegetables are soft and a cube of veal breaks up when pressed with a spoon."],
+   "pl": ["Dodaj warzywa", "Wsyp marchewkę, pietruszkę i seler. Gotuj jeszcze 25 minut, aż warzywa będą miękkie, a kawałek mięsa da się rozgnieść łyżką."]},
+  {"timer": 10,
+   "en": ["Cook the roux", "Meanwhile melt the butter in a small pan and soften the onion in it for 8 minutes without letting it brown. Add the flour and stir for 2 minutes, until it smells nutty but is still pale. Take the pan off the heat and stir in the paprika, which burns easily."],
+   "pl": ["Zrób zasmażkę", "Tymczasem na małej patelni rozpuść masło i zeszklij na nim cebulę. Potrwa to 8 minut; nie może się zrumienić. Wsyp mąkę i mieszaj 2 minuty, aż zapachnie orzechowo, ale pozostanie jasna. Zdejmij z ognia i dopiero wtedy dodaj paprykę, bo łatwo się przypala."]},
+  {"timer": 10,
+   "en": ["Thicken the soup", "Loosen the roux with a ladle of hot broth, stirring until smooth, then add another ladle. Pour it into the pot and simmer for 10 minutes, stirring now and then, until the soup coats the spoon lightly. Pick out the bay leaves."],
+   "pl": ["Zagęść zupę", "Rozprowadź zasmażkę chochlą gorącego wywaru, mieszając do gładkości, i dolej drugą. Przelej do garnka i gotuj 10 minut, mieszając od czasu do czasu, aż zupa lekko oblepi łyżkę. Wyjmij liście laurowe."]},
+  {"timer": 3,
+   "en": ["Stir in yolks and cream", "Turn the heat to its lowest. Whisk the egg yolks with the sour cream, then whisk in 2 ladles of hot soup, a little at a time. Pour the mixture back into the pot and stir for 2–3 minutes. The soup should steam but not boil, or the yolks will curdle."],
+   "pl": ["Zapraw żółtkami", "Zmniejsz ogień do minimum. Rozmieszaj żółtka ze śmietaną i zahartuj je, wlewając po trochu 2 chochle gorącej zupy. Przelej wszystko do garnka i mieszaj 2–3 minuty. Zupa ma parować, ale nie wrzeć, inaczej żółtka się zetną."]},
+  {"timer": null,
+   "en": ["Sharpen and serve", "Take the pot off the heat, add the lemon juice and taste. The sourness should be clear but not aggressive, so add more by the teaspoon. Scatter with the parsley and serve with white bread."],
+   "pl": ["Zakwaś i podaj", "Zdejmij garnek z ognia, wlej sok z cytryny i spróbuj. Kwasek ma być wyraźny, ale nie ostry; w razie potrzeby dolewaj po łyżeczce. Posyp natką i podawaj z białym chlebem."]}
+ ]
+}

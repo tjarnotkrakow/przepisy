@@ -1,0 +1,81 @@
+{
+ "slug": "apfelstrudel",
+ "category": "Dessert",
+ "country": "Austria",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 50, "rest": 60},
+ "serves": 8,
+ "kcal_est": 470,
+ "en": {
+  "title": "Apfelstrudel",
+  "subtitle": "Hand-stretched dough filled with apples, raisins and crumbs browned in butter",
+  "cuisine": "Austrian",
+  "tags": ["pastry", "fruit", "autumn"],
+  "intro": "The dough has only flour, water, oil and a little vinegar in it, and it is stretched by hand over a cloth until you can read a newspaper through it. Inside are tart apples, raisins and buttered crumbs, which soak up the juice and keep the pastry crisp. Viennese cafés serve it warm, under a thick layer of icing sugar.",
+  "chef_tip": "Small holes in the dough do not matter, because they disappear in the roll; patch larger ones with a piece cut from the thick edge. Use sour apples that stay firm when baked, such as Boskoop or Granny Smith.",
+  "make_ahead": "The dough keeps for 24 hours in the fridge, oiled and wrapped; let it stand for an hour at room temperature before you stretch it. Bake the strudel on the day you eat it.",
+  "pairing": "Coffee with milk foam, as in Vienna, or a small glass of sweet white wine. Vanilla sauce and unsweetened whipped cream are the usual extras.",
+  "inspired_by": "Viennese coffeehouse baking"
+ },
+ "pl": {
+  "title": "Strudel jabłkowy",
+  "subtitle": "Cieniutkie, ręcznie rozciągane ciasto z jabłkami, rodzynkami i bułką tartą zrumienioną na maśle",
+  "cuisine": "austriacka",
+  "tags": ["wypieki", "owoce", "jesień"],
+  "intro": "Ciasto to tylko mąka, woda, olej i odrobina octu, ale rozciąga się je na obrusie tak cienko, że da się przez nie czytać gazetę. W środku są kwaśne jabłka, rodzynki i bułka tarta zrumieniona na maśle, która wchłania sok, dzięki czemu spód nie rozmięka. W wiedeńskich kawiarniach strudel podaje się na ciepło, pod grubą warstwą cukru pudru.",
+  "chef_tip": "Małymi dziurkami w cieście się nie przejmuj, znikną po zwinięciu, a większe załataj kawałkiem odciętym z grubszego brzegu. Najlepsze są kwaśne, twarde jabłka: szara reneta, boskoop albo antonówka.",
+  "make_ahead": "Ciasto posmarowane olejem i owinięte folią może leżeć w lodówce 24 godziny. Wyjmij je godzinę przed rozciąganiem. Sam strudel upiecz w dniu podania.",
+  "pairing": "Kawa ze spienionym mlekiem, jak w Wiedniu, albo kieliszek słodkiego białego wina. Do strudla pasuje też sos waniliowy lub niesłodzona bita śmietana.",
+  "inspired_by": "wypieki z wiedeńskich kawiarni"
+ },
+ "ingredients": [
+  {"en": "For the strudel dough", "pl": "Ciasto", "items": [
+   [250, "g", "strong white flour", "high in protein", "mąka pszenna chlebowa", "albo typ 550 o dużej zawartości białka"],
+   [130, "ml", "lukewarm water", "", "letnia woda", ""],
+   [1, "tbsp", "white vinegar", "or cider vinegar", "ocet spirytusowy", "albo jabłkowy"],
+   [2, "tbsp", "sunflower oil", "plus a little for coating", "olej słonecznikowy", "i trochę do posmarowania"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [30, "g", "plain flour", "for the cloth", "mąka pszenna", "do oprószenia obrusa"]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [1000, "g", "tart apples", "such as Boskoop or Granny Smith; peeled, cored and thinly sliced", "kwaśne jabłka", "np. szara reneta lub boskoop; obrane, bez gniazd nasiennych, w cienkich plasterkach"],
+   [80, "g", "raisins", "soaked in hot water for 10 minutes and drained", "rodzynki", "namoczone 10 minut w gorącej wodzie i odsączone"],
+   [80, "g", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "ground cinnamon", "", "cynamon mielony", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [50, "g", "walnuts", "chopped, optional", "orzechy włoskie", "posiekane, można pominąć"]
+  ]},
+  {"en": "For the crumbs and to finish", "pl": "Bułka tarta i wykończenie", "items": [
+   [80, "g", "breadcrumbs", "", "bułka tarta", ""],
+   [100, "g", "butter", "", "masło", ""],
+   [20, "g", "icing sugar", "for dusting", "cukier puder", "do oprószenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Knead the dough", "Mix the strong flour with the salt. Add the lukewarm water, vinegar and 2 tablespoons of sunflower oil and knead for about 10 minutes, until the dough is smooth, soft and elastic and no longer sticks to your hands."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę chlebową z solą. Dodaj letnią wodę, ocet i 2 łyżki oleju i wyrabiaj około 10 minut, aż ciasto będzie gładkie, miękkie i elastyczne i przestanie kleić się do rąk."]},
+  {"timer": 45,
+   "en": ["Rest the dough", "Shape the dough into a ball, coat it with a little oil, cover with an upturned warm bowl and leave at room temperature for at least 45 minutes. Without this rest it will spring back and tear."],
+   "pl": ["Odstaw ciasto", "Uformuj kulę, posmaruj ją olejem, przykryj ciepłą miską i zostaw w temperaturze pokojowej na co najmniej 45 minut. Jeśli nie odpocznie, będzie się kurczyć i rwać."]},
+  {"timer": 3,
+   "en": ["Brown the crumbs", "Melt the butter. Pour half of it into a frying pan, add the breadcrumbs and stir over a medium heat for about 3 minutes, until golden. Tip onto a plate to cool. Keep the rest of the butter for brushing."],
+   "pl": ["Zrumień bułkę tartą", "Roztop masło. Połowę wlej na patelnię, wsyp bułkę tartą i mieszaj na średnim ogniu około 3 minut, aż się zezłoci. Przesyp na talerz, żeby ostygła. Resztę masła zostaw do smarowania."]},
+  {"timer": null,
+   "en": ["Prepare the filling", "Heat the oven to 180°C fan and line a large baking tray with baking paper. Toss the apples with the lemon juice, sugar, cinnamon, raisins and walnuts just before you stretch the dough, so that they do not release too much juice."],
+   "pl": ["Przygotuj nadzienie", "Nagrzej piekarnik do 180°C z termoobiegiem, a dużą blachę wyłóż papierem do pieczenia. Jabłka wymieszaj z sokiem z cytryny, cukrem, cynamonem, rodzynkami i orzechami tuż przed rozciąganiem ciasta, żeby nie puściły za dużo soku."]},
+  {"timer": null,
+   "en": ["Stretch the dough", "Spread a clean cloth over the table and dust it with the plain flour. Roll the dough out as far as it will go, then slide the backs of your hands underneath and stretch it from the middle outwards until it is translucent and measures about 50 × 60 cm. Cut off the thick edges."],
+   "pl": ["Rozciągnij ciasto", "Rozłóż na stole czysty obrus i oprósz go mąką pszenną. Rozwałkuj ciasto najcieniej, jak się da, a potem wsuń pod nie dłonie grzbietami do góry i rozciągaj od środka na boki, aż zacznie prześwitywać i będzie miało około 50 × 60 cm. Grube brzegi odetnij."]},
+  {"timer": null,
+   "en": ["Fill and roll", "Brush the dough with some of the melted butter and scatter over the crumbs. Lay the apples in a strip along one 50 cm side, leaving 5 cm free at the edges. Fold in the sides, lift the cloth and let the strudel roll itself up. Slide it onto the tray with the seam underneath."],
+   "pl": ["Nałóż nadzienie i zwiń", "Posmaruj ciasto częścią roztopionego masła i posyp bułką tartą. Jabłka ułóż pasem wzdłuż boku o długości 50 cm, zostawiając 5 cm wolnego brzegu. Załóż boki do środka, unieś obrus i pozwól, żeby strudel sam się zwinął. Zsuń go na blachę łączeniem do dołu."]},
+  {"timer": 45,
+   "en": ["Bake", "Brush the strudel with butter and bake for 40–45 minutes, until deep golden and crisp. Brush it with the remaining butter halfway through."],
+   "pl": ["Upiecz strudel", "Posmaruj strudel masłem i piecz 40–45 minut, aż będzie mocno złoty i chrupiący. W połowie pieczenia posmaruj go resztą masła."]},
+  {"timer": 15,
+   "en": ["Cool and dust with sugar", "Leave the strudel on the tray for 15 minutes so that the filling settles. Dust generously with icing sugar, cut with a serrated knife and serve warm."],
+   "pl": ["Przestudź i oprósz cukrem", "Zostaw strudel na blasze na 15 minut, żeby nadzienie trochę stężało. Obficie oprósz cukrem pudrem, pokrój nożem z ząbkami i podawaj na ciepło."]}
+ ]
+}

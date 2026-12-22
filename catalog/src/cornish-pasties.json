@@ -1,0 +1,72 @@
+{
+ "slug": "cornish-pasties",
+ "category": "Main",
+ "country": "United Kingdom",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 60, "cook": 55, "rest": 190},
+ "serves": 6,
+ "kcal_est": 720,
+ "en": {
+  "title": "Cornish Pasties",
+  "subtitle": "Hand-held pies with beef, potato, swede and onion, crimped along the side",
+  "cuisine": "British",
+  "tags": ["pie", "beef", "picnic", "lunchbox"],
+  "intro": "Cornish miners and farm workers took these to work because a pasty is a whole dinner in a crust. The filling goes in raw: beef, potato, swede and onion cook together under the pastry and make their own gravy. Since 2011 the name has been protected, and a true Cornish pasty is D-shaped, crimped at the side and free of carrots.",
+  "chef_tip": "Strong bread flour is right here, because the pastry has to stretch round the filling and not crack. Cut the vegetables into thin flakes rather than cubes, so that they are cooked by the time the crust is brown.",
+  "make_ahead": "Freeze the pasties raw on a tray, then bake from frozen for 15 minutes longer. Baked ones keep for 2 days in the fridge; reheat them in the oven at 160°C fan for 20 minutes.",
+  "pairing": "Strong tea with milk, dry cider or a brown ale.",
+  "inspired_by": "Cornish bakeries"
+ },
+ "pl": {
+  "title": "Cornish pasties",
+  "subtitle": "Kornwalijskie pieczone pierogi z wołowiną, ziemniakami, brukwią i cebulą",
+  "cuisine": "brytyjska",
+  "tags": ["tarta i pieróg", "wołowina", "na piknik", "do pudełka"],
+  "intro": "Kornwalijscy górnicy brali je do kopalni, bo w jednym pierogu mieścił się cały obiad. Farsz wkłada się na surowo. Wołowina, ziemniaki, brukiew i cebula dochodzą dopiero w piekarniku, a ich sok zamienia się w sos. Od 2011 roku nazwa jest chroniona: prawdziwy pieróg z Kornwalii ma kształt półkola i falbankę z boku, a w farszu ani kawałka marchewki.",
+  "chef_tip": "Weź mąkę chlebową, bo ciasto musi się dobrze rozciągać i nie pękać na farszu. Warzywa krój w cienkie płatki, nie w kostkę, wtedy zdążą zmięknąć. Brukwi szukaj jesienią i zimą na targu, a w zastępstwie weź białą rzepę.",
+  "make_ahead": "Surowe pierogi zamroź na tacy i piecz bez rozmrażania, o 15 minut dłużej. Upieczone przechowasz w lodówce 2 dni, odgrzewaj je 20 minut w 160°C z termoobiegiem.",
+  "pairing": "Mocna herbata z mlekiem, wytrawny cydr albo ciemne piwo ale.",
+  "inspired_by": "piekarnie Kornwalii"
+ },
+ "ingredients": [
+  {"en": "For the pastry", "pl": "Ciasto", "items": [
+   [500, "g", "strong white flour", "", "mąka pszenna chlebowa", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [120, "g", "lard", "cold, diced", "smalec", "zimny, w kawałkach"],
+   [25, "g", "unsalted butter", "cold, diced", "masło", "zimne, w kawałkach"],
+   [175, "ml", "cold water", "plus a little for sealing the edges", "zimna woda", "plus odrobina do sklejania brzegów"]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [450, "g", "flank steak", "or beef skirt, the traditional cut; in 1 cm pieces", "łata wołowa", "albo przepona, tradycyjnie używana w Kornwalii; w kawałkach po 1 cm"],
+   [450, "g", "waxy potatoes", "peeled, in thin flakes", "ziemniaki sałatkowe", "obrane, w cienkich płatkach"],
+   [250, "g", "swede", "peeled, in thin flakes", "brukiew", "obrana, w cienkich płatkach"],
+   [1, "", "onion", "large, about 200 g, finely chopped", "cebula", "duża, ok. 200 g, drobno posiekana"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1.5, "tsp", "black pepper", "coarsely ground", "czarny pieprz mielony", "grubo zmielony"]
+  ]},
+  {"en": "For the glaze", "pl": "Do smarowania", "items": [
+   [1, "", "egg", "medium, beaten", "jajko", "średnie, roztrzepane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 180,
+   "en": ["Make the pastry", "Mix the flour with 1 teaspoon of salt and rub in the lard and butter until you have crumbs. Pour in the cold water and knead for 8–10 minutes, longer than ordinary shortcrust, until the dough is smooth and elastic. Wrap it and chill for 3 hours, or it will spring back when you roll it."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z 1 łyżeczką soli i rozetrzyj ze smalcem i masłem na okruchy. Wlej zimną wodę i zagniataj 8–10 minut, dłużej niż zwykłe kruche ciasto, aż będzie gładkie i sprężyste. Zawiń je i włóż do lodówki na 3 godziny. Prosto po zagnieceniu kurczyłoby się przy wałkowaniu."]},
+  {"timer": null,
+   "en": ["Prepare the filling", "Put the flank steak, potatoes, swede and onion in a large bowl. Season with 2 teaspoons of salt and the pepper, which should be noticeable, and mix with your hands. Do this just before shaping, because salted potatoes soon become watery."],
+   "pl": ["Przygotuj farsz", "Wrzuć do dużej miski mięso, ziemniaki, brukiew i cebulę. Dodaj 2 łyżeczki soli i cały pieprz, bo ma być wyczuwalny, i wymieszaj rękami. Zrób to dopiero przed lepieniem: posolone ziemniaki szybko puszczają wodę."]},
+  {"timer": null,
+   "en": ["Roll out the circles", "Heat the oven to 165°C fan and line two baking sheets with baking paper. Divide the pastry into 6 pieces of about 135 g and roll each one into a circle 22 cm across, about 3 mm thick."],
+   "pl": ["Rozwałkuj krążki", "Nagrzej piekarnik do 165°C z termoobiegiem i wyłóż dwie blachy papierem do pieczenia. Podziel ciasto na 6 kawałków po około 135 g i każdy rozwałkuj na krążek o średnicy 22 cm i grubości około 3 mm."]},
+  {"timer": null,
+   "en": ["Fill and crimp", "Heap a sixth of the filling, about 225 g, on one half of each circle, leaving a 2 cm border. Brush the border with water, fold the pastry over and press the edges together. Starting at one end, fold small sections of the edge over one another like a rope and tuck the last one underneath."],
+   "pl": ["Nałóż farsz i sklej", "Na połowie każdego krążka ułóż szóstą część farszu, około 225 g, i zostaw 2 cm wolnego brzegu. Zwilż brzeg wodą, przykryj drugą połową ciasta i mocno dociśnij. Zacznij od rogu i zawijaj brzeg po kawałku na siebie, jak przy ozdobnej falbance pierogów. Ostatnią zakładkę podwiń pod spód."]},
+  {"timer": 55,
+   "en": ["Glaze and bake", "Set the pasties on the sheets, brush with the beaten egg and cut a small slit in the top of each. Bake for 50–55 minutes, until deep golden and firm underneath. The filling should be bubbling in the slit and a skewer should go through the vegetables easily."],
+   "pl": ["Posmaruj i upiecz", "Przełóż pierogi na blachy, posmaruj roztrzepanym jajkiem i natnij każdy lekko z wierzchu. Piecz 50–55 minut, aż będą mocno złote, a spód twardy. W nacięciu ma bulgotać sos, a patyczek powinien gładko wchodzić w warzywa."]},
+  {"timer": 10,
+   "en": ["Cool a little and eat", "Leave the pasties on the sheet for at least 10 minutes, because the filling is scalding hot. Eat them from the hand, one per person; they need no sauce."],
+   "pl": ["Przestudź i podaj", "Zostaw pierogi na blasze co najmniej 10 minut, bo farsz parzy. Podawaj po jednym na osobę. Je się je z ręki i bez sosu, bo ten jest już w środku."]}
+ ]
+}

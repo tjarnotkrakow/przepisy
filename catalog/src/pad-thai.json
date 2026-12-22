@@ -1,0 +1,77 @@
+{
+ "slug": "pad-thai",
+ "category": "Main",
+ "country": "Thailand",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 15, "rest": 30},
+ "serves": 4,
+ "kcal_est": 710,
+ "en": {
+  "title": "Pad Thai",
+  "subtitle": "Rice noodles stir-fried with prawns, tofu and egg in a tamarind sauce",
+  "cuisine": "Thai",
+  "tags": ["noodles", "seafood", "street food"],
+  "intro": "Good pad thai is glossy rather than saucy: the noodles soak up tamarind, fish sauce and palm sugar until they taste sour, salty and sweet at once. Bean sprouts and peanuts are added at the very end for crunch. Lime and chilli are added at the table, so everyone sets their own heat.",
+  "chef_tip": "A home burner cannot heat a wok the way a street stall does. Once the prawns and tofu are done, cook the rest in two batches, each with half of the garlic, shallots, eggs, noodles and sauce, or the noodles will stew in their own steam.",
+  "make_ahead": "The sauce keeps for a week in a jar in the fridge. Everything else can be cut and measured a few hours ahead, but fry the noodles just before eating.",
+  "pairing": "A cold Thai lager such as Singha, or unsweetened iced tea with lime.",
+  "inspired_by": "Bangkok street food"
+ },
+ "pl": {
+  "title": "Pad thai",
+  "subtitle": "Smażony makaron ryżowy z krewetkami, tofu i jajkiem w sosie z tamaryndowca",
+  "cuisine": "tajska",
+  "tags": ["kluski i nudle", "owoce morza", "street food"],
+  "intro": "Dobry pad thai nie pływa w sosie. Makaron wchłania tamaryndowiec, sos rybny i cukier palmowy, dzięki czemu smakuje jednocześnie kwaśno, słono i słodko. Kiełki i orzeszki dodaje się na samym końcu, żeby chrupały, a limonkę i chili każdy dodaje sobie przy stole.",
+  "chef_tip": "Domowa kuchenka nie rozgrzeje woka tak mocno jak uliczny palnik. Gdy krewetki i tofu są już usmażone, resztę smaż w dwóch partiach, każdą z połową czosnku, szalotek, jajek, makaronu i sosu. Inaczej zbierze się za dużo pary i makaron zacznie się dusić.",
+  "make_ahead": "Sos postoi w słoiku w lodówce tydzień. Resztę składników możesz pokroić i odmierzyć kilka godzin wcześniej, ale makaron smaż tuż przed jedzeniem.",
+  "pairing": "Zimne jasne piwo, na przykład tajska Singha, albo niesłodzona mrożona herbata z limonką.",
+  "inspired_by": "uliczna kuchnia Bangkoku"
+ },
+ "ingredients": [
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [50, "g", "tamarind block", "seedless", "tamaryndowiec w bloku", "bez pestek"],
+   [120, "ml", "boiling water", "for the tamarind", "wrzątek", "do zalania tamaryndowca"],
+   [3, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [4, "tbsp", "palm sugar", "shaved", "cukier palmowy", "starty albo drobno posiekany"]
+  ]},
+  {"en": "For the noodles", "pl": "Makaron i dodatki", "items": [
+   [300, "g", "flat rice noodles", "about 5 mm wide", "makaron ryżowy wstążki", "o szerokości około 5 mm"],
+   [400, "g", "raw tiger prawns", "peeled, deveined, halved lengthways", "surowe krewetki tygrysie", "obrane, bez jelita, przekrojone wzdłuż na pół"],
+   [3, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [80, "g", "firm tofu", "cut into thin strips", "tofu twarde", "pokrojone w cienkie paski"],
+   [3, "", "garlic cloves", "finely sliced", "ząbki czosnku", "cienko pokrojone"],
+   [3, "", "shallots", "finely sliced", "szalotki", "cienko pokrojone"],
+   [4, "", "eggs", "lightly beaten", "jajka", "lekko roztrzepane"],
+   [150, "g", "bean sprouts", "", "kiełki fasoli mung", ""],
+   [4, "", "spring onions", "cut into 4 cm lengths", "dymki", "pokrojone na odcinki po 4 cm"],
+   [60, "g", "roasted unsalted peanuts", "roughly crushed", "prażone orzeszki ziemne niesolone", "grubo rozdrobnione"],
+   [null, "", "fresh lime wedges", "to serve", "ćwiartki limonki", "do podania"],
+   [null, "", "crushed red chilli flakes", "to serve", "płatki chili", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the noodles", "Cover the noodles with plenty of warm water, about 50°C, and leave for 25–30 minutes. They should bend easily but still be firm in the middle, because they finish cooking in the wok. Drain well."],
+   "pl": ["Namocz makaron", "Zalej makaron dużą ilością ciepłej wody (około 50°C) i odstaw na 25–30 minut. Ma się łatwo wyginać, ale w środku pozostać twardawy, bo dojdzie w woku. Dobrze go odcedź."]},
+  {"timer": 10,
+   "en": ["Make the sauce", "Break up the tamarind, pour over the boiling water and leave for 10 minutes. Mash it with a fork and press through a sieve; you need about 100 ml of thick purée. Warm it in a small pan with the fish sauce and palm sugar just until the sugar melts. The sauce should taste strongly sour, salty and sweet."],
+   "pl": ["Przygotuj sos", "Rozdrobnij tamaryndowiec, zalej go wrzątkiem i odstaw na 10 minut. Rozgnieć widelcem i przetrzyj przez sito, powinno wyjść około 100 ml gęstego przecieru. Podgrzej go w rondelku z sosem rybnym i cukrem palmowym, tylko do rozpuszczenia cukru. Sos ma być mocno kwaśny, słony i słodki."]},
+  {"timer": null,
+   "en": ["Fry the prawns and tofu", "Heat a wok over the highest heat until it just starts to smoke and add 1 tbsp of the oil. Fry the prawns for about 1 minute on each side, until they turn pink, and move them to a plate. Add another 1 tbsp of oil, fry the tofu for 2–3 minutes until golden, and take it out too."],
+   "pl": ["Usmaż krewetki i tofu", "Rozgrzej wok na największym ogniu, aż zacznie lekko dymić, i wlej 1 łyżkę oleju. Smaż krewetki mniej więcej po 1 minucie z każdej strony, aż się zaróżowią, i przełóż na talerz. Dolej 1 łyżkę oleju, smaż tofu 2–3 minuty na złoto i też je wyjmij."]},
+  {"timer": null,
+   "en": ["Cook the eggs", "Pour in the last spoonful of oil and stir-fry the garlic and shallots for 30 seconds. Push them to one side, pour in the eggs and let them set for a few seconds, then break them into large, soft pieces."],
+   "pl": ["Usmaż jajka", "Wlej ostatnią łyżkę oleju i smaż czosnek z szalotkami przez 30 sekund, cały czas mieszając. Odsuń je na bok, wlej jajka, daj im kilka sekund, żeby się ścięły, i podziel łopatką na duże, miękkie kawałki."]},
+  {"timer": 3,
+   "en": ["Fry the noodles", "Add the drained noodles and pour over the sauce. Toss over high heat for 2–3 minutes, until the noodles have absorbed the sauce and are tender but springy. If they are still hard, sprinkle in a spoonful or two of water."],
+   "pl": ["Podsmaż makaron", "Wrzuć odcedzony makaron i polej go sosem. Smaż na dużym ogniu 2–3 minuty, ciągle przerzucając, aż makaron wchłonie sos i będzie miękki, ale sprężysty. Jeśli nadal jest twardy, skrop go łyżką lub dwiema łyżkami wody."]},
+  {"timer": null,
+   "en": ["Return the prawns", "Return the prawns and tofu to the wok, add the spring onions and two thirds of the bean sprouts, and toss for another 30 seconds. The sprouts should stay crunchy."],
+   "pl": ["Dorzuć krewetki", "Włóż z powrotem krewetki i tofu, dodaj dymkę i dwie trzecie kiełków. Wymieszaj i smaż jeszcze 30 sekund. Kiełki mają pozostać chrupiące."]},
+  {"timer": null,
+   "en": ["Serve", "Divide the noodles among four plates and scatter with the peanuts. Serve at once with the rest of the raw sprouts, the lime wedges and chilli flakes on the side."],
+   "pl": ["Podaj", "Rozłóż makaron na cztery talerze i posyp orzeszkami. Podaj od razu, a resztę surowych kiełków, ćwiartki limonki i płatki chili postaw obok."]}
+ ]
+}

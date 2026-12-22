@@ -1,0 +1,75 @@
+{
+ "slug": "picarones",
+ "category": "Dessert",
+ "country": "Peru",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 60, "rest": 90},
+ "serves": 8,
+ "kcal_est": 450,
+ "en": {
+  "title": "Picarones",
+  "subtitle": "Peruvian squash and sweet potato doughnuts with spiced cane sugar syrup",
+  "cuisine": "Peruvian",
+  "tags": ["fried", "street food", "autumn"],
+  "intro": "Street vendors in Lima shape these rings by hand and drop them straight into hot oil. Squash and sweet potato make up a good half of the dough, so the inside stays soft and a little chewy while the outside turns crisp. A dark syrup with cinnamon, cloves and orange goes over them at the last moment.",
+  "chef_tip": "In Peru the syrup is made with chancaca, blocks of unrefined cane sugar. Dark muscovado comes closest; you may also find it as piloncillo, panela or rapadura.",
+  "make_ahead": "The syrup keeps for 2 weeks in a jar in the fridge; warm it before serving. The dough and the frying should be done on the day, as picarones go soft within an hour of frying.",
+  "pairing": "Cold chicha morada, the Peruvian purple corn drink, or strong black coffee.",
+  "inspired_by": "Street food of Lima"
+ },
+ "pl": {
+  "title": "Picarones",
+  "subtitle": "Peruwiańskie oponki z dyni i batatów z korzennym syropem z cukru trzcinowego",
+  "cuisine": "peruwiańska",
+  "tags": ["smażone", "street food", "jesień"],
+  "intro": "Na ulicach Limy sprzedawcy formują je w dłoniach i wrzucają prosto na gorący olej. Dynia i bataty to dobra połowa ciasta, dlatego oponki są w środku miękkie i lekko ciągnące, a z wierzchu chrupiące. Tuż przed podaniem polewa się je ciemnym syropem z cynamonem, goździkami i pomarańczą.",
+  "chef_tip": "W Peru syrop gotuje się z chancaki, czyli nierafinowanego cukru trzcinowego w kostkach. U nas najbliżej mu do ciemnego muscovado; w sklepach internetowych szukaj też paneli albo rapadury.",
+  "make_ahead": "Syrop postoi w słoiku w lodówce 2 tygodnie, przed podaniem go podgrzej. Ciasto przygotuj i usmaż w dniu podania, najlepiej tuż przed jedzeniem, bo po godzinie oponki miękną.",
+  "pairing": "Zimna chicha morada, czyli peruwiański napój z fioletowej kukurydzy, albo mocna czarna kawa.",
+  "inspired_by": "uliczne jedzenie z Limy"
+ },
+ "ingredients": [
+  {"en": "For the syrup", "pl": "Syrop", "items": [
+   [250, "g", "dark brown sugar", "preferably muscovado; chancaca in Peru", "ciemny cukier trzcinowy", "najlepiej muscovado, w Peru chancaca"],
+   [300, "ml", "water", "", "woda", ""],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [3, "", "strips orange peel", "without the white pith", "paski skórki z pomarańczy", "bez białej części"],
+   [3, "", "whole cloves", "", "goździki", ""]
+  ]},
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [250, "g", "sweet potato", "peeled, in chunks", "batat", "obrany, w kawałkach"],
+   [250, "g", "butternut squash", "peeled, in chunks", "dynia piżmowa", "obrana, w kawałkach"],
+   [20, "g", "fresh yeast", "or 7 g instant", "świeże drożdże", "lub 7 g instant"],
+   [100, "ml", "warm water", "about 37°C", "ciepła woda", "około 37°C"],
+   [1, "tbsp", "sugar", "", "cukier", ""],
+   [350, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "tsp", "ground anise", "", "mielony anyż", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1000, "ml", "neutral oil", "for deep frying", "olej rzepakowy", "do smażenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Steam the vegetables", "Steam the sweet potato and squash for 18–20 minutes, until a knife goes in without resistance. Mash or blend until completely smooth, then spread the purée on a plate and leave for about 30 minutes, until barely warm. Hot purée would kill the yeast."],
+   "pl": ["Ugotuj warzywa na parze", "Gotuj batat i dynię na parze 18–20 minut, aż nóż będzie wchodził bez oporu. Zmiksuj na gładkie purée, rozłóż na talerzu i studź około 30 minut, aż będzie ledwo ciepłe. Gorące zabiłoby drożdże."]},
+  {"timer": 20,
+   "en": ["Make the syrup", "While the purée cools, put the dark brown sugar, water, cinnamon, orange peel and cloves in a saucepan. Bring to the boil, stirring until the sugar dissolves, then simmer for 15–20 minutes, until the syrup lightly coats a spoon. Strain; it will thicken as it cools."],
+   "pl": ["Ugotuj syrop", "Gdy purée stygnie, włóż do rondelka ciemny cukier, cynamon, skórkę z pomarańczy i goździki, wlej wodę. Zagotuj i mieszaj, aż cukier się rozpuści, a potem gotuj na małym ogniu 15–20 minut, aż syrop będzie lekko oblepiał łyżkę. Przecedź. Stygnąc, jeszcze zgęstnieje."]},
+  {"timer": 10,
+   "en": ["Start the yeast", "Crumble the yeast into the 100 ml warm water, add the sugar and stir. Leave for 10 minutes, until foamy."],
+   "pl": ["Przygotuj rozczyn", "Rozkrusz drożdże do 100 ml ciepłej wody, dodaj cukier i wymieszaj. Odstaw na 10 minut, aż rozczyn się spieni."]},
+  {"timer": null,
+   "en": ["Mix the dough", "Put the purée, flour, anise and salt in a large bowl and pour in the yeast. Beat with a wooden spoon or a dough hook for about 5 minutes, until smooth and elastic. The dough should be soft and very sticky, too soft to roll out. Do not add more flour, or the picarones will be heavy."],
+   "pl": ["Wyrób ciasto", "Do dużej miski włóż purée, mąkę, anyż i sól, wlej rozczyn. Wyrabiaj drewnianą łyżką albo hakiem miksera około 5 minut, aż ciasto będzie gładkie i elastyczne. Ma być luźne i mocno się kleić, nie da się go wałkować. Nie dosypuj mąki, bo oponki wyjdą ciężkie."]},
+  {"timer": 60,
+   "en": ["Let it rise", "Cover the bowl and leave in a warm place for about 60 minutes, until the dough has doubled and is full of bubbles."],
+   "pl": ["Odstaw do wyrośnięcia", "Przykryj miskę i zostaw w ciepłym miejscu na około 60 minut, aż ciasto podwoi objętość i będzie pełne pęcherzyków."]},
+  {"timer": null,
+   "en": ["Shape and fry", "Heat the oil to 175–180°C in a deep, wide pan. Keep a bowl of water next to you. With wet hands, take a piece of dough the size of a small egg, about 55 g, push your thumb through the middle, stretch it into a ring and lower it into the oil. Fry 4 at a time for about 2 minutes on each side, until deep golden. You should get 16."],
+   "pl": ["Uformuj i usmaż", "W szerokim, głębokim garnku rozgrzej olej do 175–180°C. Obok postaw miskę z wodą. Mokrymi dłońmi oderwij kawałek ciasta wielkości małego jajka, około 55 g, zrób kciukiem dziurę w środku, rozciągnij w oponkę i ostrożnie włóż do oleju. Smaż po 4 sztuki, około 2 minut z każdej strony, aż będą mocno złote. Powinno wyjść 16 sztuk."]},
+  {"timer": null,
+   "en": ["Pour over the syrup", "Drain the picarones briefly on a rack. Serve 2 per person at once, with plenty of warm syrup poured over."],
+   "pl": ["Polej syropem", "Odsącz oponki na kratce. Podawaj od razu, po 2 na osobę, obficie polane ciepłym syropem."]}
+ ]
+}

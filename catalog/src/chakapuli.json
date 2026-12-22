@@ -1,0 +1,71 @@
+{
+ "slug": "chakapuli",
+ "category": "Main",
+ "country": "Georgia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 110, "rest": 10},
+ "serves": 4,
+ "kcal_est": 600,
+ "en": {
+  "title": "Chakapuli",
+  "subtitle": "Georgian spring stew of lamb, tarragon, sour plums and white wine",
+  "cuisine": "Georgian",
+  "tags": ["lamb", "stew", "spring", "easter"],
+  "intro": "In Georgia chakapuli means spring and Easter: the first lamb, armfuls of tarragon and plums picked while still green and mouth-puckeringly sour. Nothing is browned. Meat, herbs and wine go into the pot together and simmer into a thin, sharp, very green sauce that you mop up with bread.",
+  "chef_tip": "Outside the short green plum season use unripe gooseberries, or leave the fruit out and add 3 more tablespoons of tkemali. Green tkemali is closest to the original; Georgian shops and bakeries sell it.",
+  "make_ahead": "It reheats well the next day. Keep a handful of the herbs back and stir them in when you warm it up, so the stew tastes fresh again.",
+  "pairing": "A dry Georgian white such as Tsinandali, or an amber Rkatsiteli.",
+  "inspired_by": "the Georgian Easter table"
+ },
+ "pl": {
+  "title": "Czakapuli",
+  "subtitle": "Gruziński wiosenny gulasz jagnięcy z estragonem, kwaśnymi śliwkami i białym winem",
+  "cuisine": "gruzińska",
+  "tags": ["jagnięcina", "gulasz", "wiosna", "Wielkanoc"],
+  "intro": "Czakapuli to w Gruzji smak wiosny i Wielkanocy: młoda jagnięcina, całe naręcza estragonu i śliwki zerwane, gdy są jeszcze zielone i okropnie kwaśne. Niczego się tu nie obsmaża. Mięso, zioła i wino trafiają razem do garnka i duszą się w rzadkim, kwaskowatym, bardzo zielonym sosie, który wyjada się chlebem.",
+  "chef_tip": "Sezon na zielone śliwki jest krótki. Poza nim weź niedojrzały agrest albo pomiń owoce i dodaj 3 łyżki tkemali więcej. Najbliższe oryginałowi jest zielone tkemali; kupisz je w gruzińskich sklepach i piekarniach.",
+  "make_ahead": "Gulasz dobrze się odgrzewa następnego dnia. Odłóż garść ziół i wmieszaj je przy podgrzewaniu, żeby znów smakował świeżo.",
+  "pairing": "Wytrawne białe wino gruzińskie, na przykład cinandali, albo bursztynowe rkaciteli.",
+  "inspired_by": "gruziński stół wielkanocny"
+ },
+ "ingredients": [
+  {"en": "For the stew", "pl": "Gulasz", "items": [
+   [800, "g", "lamb shoulder", "boneless, trimmed of excess fat, cut into 4 cm pieces", "łopatka jagnięca", "bez kości i nadmiaru tłuszczu, pokrojona na kawałki po 4 cm"],
+   [80, "g", "fresh tarragon", "leaves and soft stems, roughly chopped", "świeży estragon", "listki i miękkie łodyżki, grubo posiekane"],
+   [150, "g", "spring onions", "white and green parts, sliced", "dymka", "biała i zielona część, pokrojona"],
+   [50, "g", "fresh coriander", "leaves and stems, chopped", "świeża kolendra", "listki i łodygi, posiekane"],
+   [30, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [250, "ml", "dry white wine", "", "wytrawne białe wino", ""],
+   [250, "ml", "water", "", "woda", ""],
+   [250, "g", "green plums", "sour and unripe, left whole", "zielone śliwki", "kwaśne, niedojrzałe, w całości"],
+   [3, "tbsp", "tkemali", "Georgian sour plum sauce, preferably green", "tkemali", "gruziński sos z kwaśnych śliwek, najlepiej zielony"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "ground black pepper", "", "mielony czarny pieprz", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "Georgian bread", "or another white bread with a good crust", "chleb gruziński (szoti)", "lub inny biały chleb z chrupiącą skórką"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the herbs", "Mix the tarragon, spring onions, coriander and parsley in a large bowl. Set aside about a third for the end of cooking. It looks like far too much greenery, but it wilts down to a sauce."],
+   "pl": ["Przygotuj zioła", "W dużej misce wymieszaj estragon, dymkę, kolendrę i natkę. Mniej więcej jedną trzecią odłóż na koniec gotowania. Wydaje się, że zieleniny jest o wiele za dużo, ale w garnku zwiędnie i zrobi się z niej sos."]},
+  {"timer": null,
+   "en": ["Layer the pot", "Toss the lamb with the salt and pepper. In a heavy pot, layer the raw meat with the larger portion of herbs. Pour in the wine and water; the liquid should almost cover the meat."],
+   "pl": ["Ułóż wszystko w garnku", "Wymieszaj mięso z solą i pieprzem. W garnku z grubym dnem układaj na przemian surową jagnięcinę i większą część ziół. Wlej wino i wodę – płyn powinien prawie przykryć mięso."]},
+  {"timer": 75,
+   "en": ["Simmer the lamb", "Bring to the boil and skim off any foam. Cover, turn the heat to low and simmer for 75 minutes, stirring once or twice, until the meat is nearly tender."],
+   "pl": ["Uduś jagnięcinę", "Zagotuj i zbierz pianę. Przykryj, zmniejsz ogień i duś 75 minut, aż mięso będzie prawie miękkie. Po drodze zamieszaj raz lub dwa razy."]},
+  {"timer": 25,
+   "en": ["Add the plums and tkemali", "Add the whole plums, tkemali and garlic. Cover again and simmer for another 25 minutes, until the lamb can be cut with a spoon and the plums are soft but have not all burst."],
+   "pl": ["Dodaj śliwki i tkemali", "Dorzuć całe śliwki, tkemali i czosnek. Znów przykryj i duś jeszcze 25 minut, aż mięso da się przekroić łyżką, a śliwki zmiękną, choć nie wszystkie popękają."]},
+  {"timer": 5,
+   "en": ["Stir in the fresh herbs", "Stir in the herbs you set aside and cook for 5 minutes without a lid. Taste: the sauce should be clearly sour. Add more tkemali or salt if it needs it."],
+   "pl": ["Dorzuć resztę ziół", "Wmieszaj odłożone zioła i gotuj 5 minut bez przykrycia. Spróbuj: sos ma być wyraźnie kwaśny. W razie potrzeby dodaj tkemali albo soli."]},
+  {"timer": 10,
+   "en": ["Rest and serve", "Take the pot off the heat and leave it for 10 minutes. Skim off any fat and serve in deep bowls with bread. Warn everyone that the plums have stones."],
+   "pl": ["Odstaw i podaj", "Zdejmij garnek z ognia i odstaw na 10 minut. Zbierz tłuszcz z wierzchu i podaj w głębokich miskach, z chlebem. Uprzedź gości, że śliwki mają pestki."]}
+ ]
+}

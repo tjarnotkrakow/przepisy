@@ -1,0 +1,71 @@
+{
+ "slug": "buuz",
+ "category": "Starter",
+ "country": "Mongolia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 60, "cook": 20, "rest": 30},
+ "serves": 6,
+ "kcal_est": 370,
+ "en": {
+  "title": "Buuz",
+  "subtitle": "Juicy steamed beef dumplings with caraway, pleated around a small open top",
+  "cuisine": "Mongolian",
+  "tags": ["dumplings", "steamed", "beef", "new year"],
+  "intro": "Before Tsagaan Sar, the Mongolian lunar new year, families sit down together and fold buuz by the hundred, then freeze them on the balcony or in the yard. Visitors are fed from that supply for days. The seasoning is plain, only onion, garlic, salt and a little caraway, so what you taste is good fatty meat and the broth it releases.",
+  "chef_tip": "Do not buy lean mince: with less than 20% fat the filling turns dry and crumbly. Mutton is the everyday choice in Mongolia, so mix in lamb mince if you can get it.",
+  "make_ahead": "Freeze the raw buuz on a floured tray, then bag them; they keep for 2 months. Steam straight from the freezer for 25 minutes.",
+  "pairing": "Suutei tsai, the salted milk tea, and pickled vegetables.",
+  "inspired_by": "Tsagaan Sar family tables"
+ },
+ "pl": {
+  "title": "Buuz",
+  "subtitle": "Soczyste pierożki z wołowiną i kminkiem, gotowane na parze, z małym otworem na czubku",
+  "cuisine": "mongolska",
+  "tags": ["pierożki", "na parze", "wołowina", "Nowy Rok"],
+  "intro": "Na Cagaan Sar, czyli księżycowy Nowy Rok, mongolskie rodziny lepią buuz setkami i zamrażają je na balkonie, bo mróz jest tam pewny. Potem przez kilka dni częstuje się nimi każdego gościa. Przypraw jest niewiele: cebula, czosnek, sól, trochę kminku. O smaku decydują tłuste mięso i sok, który zbiera się w środku.",
+  "chef_tip": "Nie kupuj chudego mięsa, bo przy zawartości tłuszczu poniżej 20% farsz wyjdzie suchy i sypki. W Mongolii na co dzień używa się baraniny, więc jeśli trafisz na mieloną jagnięcinę, dodaj jej do wołowiny.",
+  "make_ahead": "Surowe buuz zamroź na oprószonej mąką tacy i przełóż do woreczka, wytrzymają 2 miesiące. Gotuj na parze prosto z zamrażarki przez 25 minut.",
+  "pairing": "Suutei caj, czyli słona herbata z mlekiem, i kiszone albo marynowane warzywa.",
+  "inspired_by": "rodzinne stoły na Cagaan Sar"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [300, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "typ 500 lub 550, plus trochę do podsypania"],
+   [150, "ml", "warm water", "", "ciepła woda", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [400, "g", "beef mince", "at least 20% fat, or half lamb", "mielona wołowina", "min. 20% tłuszczu, może być pół na pół z jagnięciną"],
+   [1, "", "onion", "about 150 g, very finely chopped", "cebula", "ok. 150 g, bardzo drobno posiekana"],
+   [2, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [0.5, "tsp", "caraway seeds", "crushed in a mortar", "kminek", "utłuczony w moździerzu"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [80, "ml", "cold water", "", "zimna woda", ""]
+  ]},
+  {"en": "For steaming", "pl": "Do gotowania na parze", "items": [
+   [1, "tbsp", "neutral oil", "for greasing the steamer", "olej o neutralnym smaku", "do posmarowania parownika"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the dough", "Mix the flour with 0.5 tsp of salt, pour in the warm water and knead for 8 minutes into a smooth, fairly firm dough. Wrap and rest for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z 0,5 łyżeczki soli, wlej ciepłą wodę i zagniataj 8 minut. Ciasto ma być gładkie i raczej twarde. Zawiń je w folię i odstaw na 30 minut."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Put the mince, onion, garlic, caraway, 1 tsp of salt and the pepper in a bowl. Add the cold water in three goes, stirring firmly in one direction until the meat has absorbed it all and turned sticky. That water becomes the broth inside. Keep in the fridge."],
+   "pl": ["Wyrób farsz", "Włóż do miski mięso, cebulę, czosnek, kminek, 1 łyżeczkę soli i pieprz. Zimną wodę wlewaj na trzy razy, energicznie mieszając w jedną stronę, aż mięso ją wchłonie i zrobi się lepkie. To z niej powstanie sok w środku pierożka. Wstaw farsz do lodówki."]},
+  {"timer": null,
+   "en": ["Roll the rounds", "Roll the dough into a rope and cut it into 24 pieces of about 18 g. Flatten each and roll it into a round 9 cm across, leaving the middle a little thicker than the edge. Keep the rounds under a cloth."],
+   "pl": ["Rozwałkuj krążki", "Utocz z ciasta wałek i podziel go na 24 kawałki, po około 18 g. Każdy spłaszcz i rozwałkuj na krążek o średnicy 9 cm, na środku trochę grubszy niż na brzegach. Gotowe przykrywaj ściereczką."]},
+  {"timer": null,
+   "en": ["Pleat the dumplings", "Put a heaped tablespoon of filling, about 26 g, in the middle of a round. Hold it in one palm and pinch small pleats around the edge with the other hand, turning as you go. Leave an opening of about 1 cm at the top for the steam."],
+   "pl": ["Ulep pierożki", "Na środek krążka nałóż czubatą łyżkę farszu, około 26 g. Trzymaj go na jednej dłoni, a palcami drugiej układaj brzeg w małe fałdki, cały czas obracając pierożek. Na czubku zostaw otwór szeroki na około 1 cm, żeby para miała którędy wyjść."]},
+  {"timer": 20,
+   "en": ["Steam the buuz", "Dip the bases in the oil or grease the steamer trays, and set the buuz 2 cm apart. Place over fast-boiling water, cover and steam for 20 minutes without lifting the lid. The meat should reach at least 74°C. Work in two batches if your steamer is small, keeping the raw ones cold."],
+   "pl": ["Ugotuj na parze", "Zanurz spody pierożków w oleju albo posmaruj nim sita i ustaw buuz co 2 cm. Gotuj na parze 20 minut nad mocno wrzącą wodą, nie podnosząc pokrywki. Mięso musi mieć w środku co najmniej 74°C. Jeśli parownik jest mały, rób dwie partie, a surowe pierożki trzymaj w lodówce."]},
+  {"timer": 1,
+   "en": ["Fan and serve", "Take off the lid and fan the dumplings with a piece of card for 1 minute, as Mongolian cooks do; the dough dries slightly and turns glossy. Serve 4 each. Eat them with your fingers, biting a small hole first and drinking the broth."],
+   "pl": ["Owiej powietrzem i podaj", "Zdejmij pokrywkę i przez 1 minutę wachluj pierożki kawałkiem kartonu, jak robią to Mongołowie. Ciasto obeschnie i nabierze połysku. Podawaj po 4 sztuki. Je się je palcami: najpierw nadgryź ciasto i wypij sok, dopiero potem zjedz resztę."]}
+ ]
+}

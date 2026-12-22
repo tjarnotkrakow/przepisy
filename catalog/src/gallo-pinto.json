@@ -1,0 +1,71 @@
+{
+ "slug": "gallo-pinto",
+ "category": "Main",
+ "country": "Costa Rica",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 30, "rest": 0},
+ "serves": 4,
+ "kcal_est": 660,
+ "en": {
+  "title": "Gallo pinto",
+  "subtitle": "Fried rice and black beans with Salsa Lizano, fried eggs and ripe plantain",
+  "cuisine": "Costa Rican",
+  "tags": ["breakfast", "rice", "beans", "budget"],
+  "intro": "Costa Ricans start the day with yesterday's rice and beans, fried together with onion, sweet pepper and plenty of coriander. The bean liquid stains the rice in patches, hence the name, which means spotted rooster. What makes it Costa Rican rather than Nicaraguan is the choice of black beans and a good splash of Salsa Lizano, a thin, slightly sweet brown sauce with cumin.",
+  "chef_tip": "The rice must be cold and dry, cooked the day before, or the pan will be full of mush. If you have no Lizano, mix 2 tablespoons of HP-style brown sauce with 1 tablespoon of water and 0.5 teaspoon of ground cumin.",
+  "make_ahead": "Cook the rice a day ahead, about 220 g raw weight, spread it out to cool quickly and keep it in the fridge. Rice should be reheated only once, so fry only as much as you will eat at once.",
+  "pairing": "Costa Rican coffee, black or with hot milk.",
+  "inspired_by": "breakfast in Costa Rican homes and sodas"
+ },
+ "pl": {
+  "title": "Gallo pinto",
+  "subtitle": "Ryż smażony z czarną fasolą i sosem Lizano, z jajkiem sadzonym i dojrzałym plantanem",
+  "cuisine": "kostarykańska",
+  "tags": ["na śniadanie", "ryż", "strączki", "tanie"],
+  "intro": "Wczorajszy ryż, wczorajsza fasola, cebula, papryka i dużo kolendry – tak wygląda śniadanie w Kostaryce. Zalewa z fasoli barwi ryż w ciemne plamki i stąd nazwa, która znaczy „nakrapiany kogut”. W Nikaragui robi się podobne danie z czerwoną fasolą. Kostarykanie biorą czarną i doprawiają ją rzadkim, lekko słodkim sosem Lizano, w którym czuć kumin.",
+  "chef_tip": "Ryż ma być zimny i sypki, ugotowany poprzedniego dnia, bo ze świeżego wyjdzie papka. Zamiast sosu Lizano wymieszaj 2 łyżki brązowego sosu typu HP z 1 łyżką wody i 0,5 łyżeczki mielonego kuminu.",
+  "make_ahead": "Dzień wcześniej ugotuj około 220 g suchego ryżu, rozłóż go cienko, żeby szybko wystygł, i schowaj do lodówki. Ryż odgrzewa się tylko raz, więc usmaż tylko tyle, ile zjesz od razu.",
+  "pairing": "Kawa z Kostaryki, czarna albo z gorącym mlekiem.",
+  "inspired_by": "śniadania w kostarykańskich domach i barach zwanych soda"
+ },
+ "ingredients": [
+  {"en": "For the gallo pinto", "pl": "Gallo pinto", "items": [
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "", "onion", "about 150 g, finely chopped", "cebula", "ok. 150 g, drobno posiekana"],
+   [1, "", "red pepper", "about 180 g, finely diced", "czerwona papryka", "ok. 180 g, w drobnej kostce"],
+   [2, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [240, "g", "tinned black beans", "1 tin, drained weight; keep the liquid", "czarna fasola z puszki", "1 puszka, waga po odsączeniu; zachowaj zalewę"],
+   [600, "g", "cooked rice", "long-grain, cold, from the day before", "ugotowany ryż", "długoziarnisty, zimny, z poprzedniego dnia"],
+   [3, "tbsp", "Salsa Lizano", "plus more at the table", "sos Lizano", "i więcej do podania"],
+   [20, "g", "fresh coriander", "chopped, stalks included", "świeża kolendra", "posiekana razem z łodyżkami"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "For the breakfast plate", "pl": "Na talerz", "items": [
+   [2, "", "plantains", "ripe, with black patches, about 250 g each", "plantany", "dojrzałe, w czarne plamy, po ok. 250 g"],
+   [3, "tbsp", "neutral oil", "for the plantain and eggs", "olej o neutralnym smaku", "do plantanów i jajek"],
+   [4, "", "eggs", "", "jajka", ""],
+   [120, "g", "sour cream", "", "kwaśna śmietana 18%", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Fry the plantain", "Peel the plantains and slice them on the slant, about 1.5 cm thick. Heat 2 tablespoons of the oil for the plate in a frying pan over medium heat and fry the slices for 3–4 minutes on each side, until dark gold and soft. Keep warm."],
+   "pl": ["Usmaż plantany", "Obierz plantany i pokrój ukośnie na plastry o grubości około 1,5 cm. Rozgrzej na patelni 2 łyżki oleju z porcji do plantanów i jajek. Smaż na średnim ogniu 3–4 minuty z każdej strony, aż będą ciemnozłote i miękkie. Odłóż w ciepłe miejsce."]},
+  {"timer": 8,
+   "en": ["Soften the vegetables", "In a wide pan, heat the 2 tablespoons of oil for the pinto. Fry the onion and red pepper for 7 minutes over medium heat, until soft and lightly coloured. Add the garlic and stir for 1 minute."],
+   "pl": ["Podsmaż warzywa", "Na szerokiej patelni rozgrzej 2 łyżki oleju. Smaż cebulę z papryką 7 minut na średnim ogniu, aż zmiękną i lekko się zrumienią. Dodaj czosnek i mieszaj 1 minutę."]},
+  {"timer": 4,
+   "en": ["Add the beans", "Add the beans with 100 ml of their liquid and 2 tablespoons of Salsa Lizano. Simmer for 3–4 minutes, until about half of the liquid has gone. A few crushed beans do no harm."],
+   "pl": ["Dodaj fasolę", "Wsyp fasolę, wlej 100 ml zalewy z puszki i 2 łyżki sosu Lizano. Gotuj 3–4 minuty, aż mniej więcej połowa płynu odparuje. Nie szkodzi, jeśli część ziaren się rozgniecie."]},
+  {"timer": 6,
+   "en": ["Fry with the rice", "Break up the cold rice with your fingers and add it to the pan. Turn up the heat and fry for 5–6 minutes, lifting and turning rather than stirring, until the rice is hot, speckled and dry. Mix in the coriander and the last tablespoon of Lizano, taste and add salt."],
+   "pl": ["Wsyp ryż i smaż", "Zimny ryż rozdziel palcami i dodaj na patelnię. Zwiększ ogień i smaż 5–6 minut. Nie mieszaj w kółko, tylko podważaj i przewracaj, aż ryż będzie gorący, nakrapiany i suchy. Dorzuć kolendrę i ostatnią łyżkę sosu Lizano, spróbuj i dosól."]},
+  {"timer": 3,
+   "en": ["Fry the eggs", "Heat the remaining tablespoon of oil in the plantain pan and fry the eggs for about 3 minutes, until the whites are set and the yolks still run."],
+   "pl": ["Usmaż jajka", "Na patelni po plantanach rozgrzej ostatnią łyżkę oleju i smaż jajka sadzone około 3 minut. Białka mają się ściąć, a żółtka mają być płynne."]},
+  {"timer": null,
+   "en": ["Fill the plates", "Pack the gallo pinto into a small bowl and turn it out onto each plate. Add an egg, some fried plantain and a spoonful of sour cream. Put the Lizano bottle on the table."],
+   "pl": ["Nałóż na talerze", "Każdą porcję gallo pinto ubij w miseczce i wyłóż na talerz do góry dnem. Dołóż jajko, kilka plastrów plantana i łyżkę śmietany. Butelkę Lizano postaw na stole."]}
+ ]
+}

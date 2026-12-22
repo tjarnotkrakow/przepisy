@@ -1,0 +1,62 @@
+{
+ "slug": "dakos",
+ "category": "Starter",
+ "country": "Greece",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 0, "rest": 10},
+ "serves": 4,
+ "kcal_est": 410,
+ "en": {
+  "title": "Dakos",
+  "subtitle": "Cretan barley rusks with grated tomato, feta, capers and olive oil",
+  "cuisine": "Greek",
+  "tags": ["no-cook", "summer", "cheese", "quick"],
+  "intro": "Crete's answer to bruschetta starts with a barley rusk so hard that you could not bite into it dry. Grated tomato and olive oil soften it from above, and within ten minutes it is chewy in the middle and still crunchy at the edges. It takes no cooking, only tomatoes that taste of something.",
+  "chef_tip": "Barley rusks (paximadia) are sold in Greek delis and online. As a substitute, dry thick slices of wholemeal sourdough in the oven at 120°C fan until hard right through, 40–60 minutes.",
+  "make_ahead": "The tomatoes can be grated up to 3 hours ahead and kept in the fridge. Assemble the dakos just before serving, or the rusks will go soggy.",
+  "pairing": "A cold Assyrtiko, or homemade lemonade.",
+  "inspired_by": "Cretan home cooking"
+ },
+ "pl": {
+  "title": "Dakos",
+  "subtitle": "Kreteńskie suchary jęczmienne z tartym pomidorem, fetą, kaparami i oliwą",
+  "cuisine": "grecka",
+  "tags": ["bez gotowania", "lato", "ser", "szybkie"],
+  "intro": "Coś jak bruschetta, tylko że z Krety i na jęczmiennym sucharze, tak twardym, że bez zwilżenia nie da się go ugryźć. Tarty pomidor i oliwa zmiękczają go od góry i po dziesięciu minutach środek jest już miękki, a brzegi wciąż chrupią. Niczego się tu nie gotuje, za to pomidory muszą naprawdę smakować pomidorami.",
+  "chef_tip": "Suchary jęczmienne (paximadia) kupisz w greckich delikatesach i w internecie. Zamiast nich możesz wysuszyć grube kromki razowego chleba na zakwasie: 40–60 minut w 120°C z termoobiegiem, aż będą twarde na wylot.",
+  "make_ahead": "Pomidory można zetrzeć do 3 godzin wcześniej i trzymać w lodówce. Dakos składaj tuż przed podaniem, inaczej suchary całkiem rozmiękną.",
+  "pairing": "Dobrze schłodzone assyrtiko albo domowa lemoniada.",
+  "inspired_by": "kreteńska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the dakos", "pl": "Dakos", "items": [
+   [4, "", "barley rusk pieces", "paximadia, about 12 cm across", "suchary jęczmienne", "paximadia, o średnicy ok. 12 cm"],
+   [400, "g", "very ripe tomatoes", "", "bardzo dojrzałe pomidory", ""],
+   [150, "g", "feta", "or soft Cretan mizithra", "feta", "albo miękka kreteńska mizithra"],
+   [1, "", "red onion", "small, thinly sliced", "czerwona cebula", "mała, pokrojona w cienkie piórka"],
+   [2, "tbsp", "capers in brine", "drained", "kapary w zalewie", "odsączone"],
+   [4, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [1, "tsp", "dried oregano", "", "suszone oregano", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Grate the tomatoes", "Halve the tomatoes and grate them, cut side down, on the coarse side of a grater until only the skin is left in your hand. Throw the skins away. Tip the pulp into a sieve over a bowl, add a pinch of salt and leave for 5 minutes. Keep the juice."],
+   "pl": ["Zetrzyj pomidory", "Przekrój pomidory na pół i zetrzyj na grubych oczkach, przykładając do tarki stronę przekrojenia. W dłoni zostanie sama skórka, którą wyrzuć. Przełóż miąższ na sito ustawione na misce, dodaj szczyptę soli i zostaw na 5 minut. Soku nie wylewaj."]},
+  {"timer": null,
+   "en": ["Moisten the rusks", "Lay the rusks on a serving dish and spoon the tomato juice over them. If there is not enough to moisten the whole surface, sprinkle them with a little water. They should be damp, not soaked."],
+   "pl": ["Zwilż suchary", "Ułóż suchary na półmisku i polej je po trochu sokiem z pomidorów. Jeśli soku nie wystarczy na całą powierzchnię, skrop je jeszcze wodą. Mają być wilgotne, a nie namoczone."]},
+  {"timer": null,
+   "en": ["Add the tomato", "Pour half the olive oil over the rusks and spread with the grated tomato, right to the edges. Scatter with the onion and capers."],
+   "pl": ["Nałóż pomidory", "Polej suchary połową oliwy i rozłóż na nich tarte pomidory, aż po same brzegi. Na wierzchu rozrzuć cebulę i kapary."]},
+  {"timer": null,
+   "en": ["Add the feta", "Crumble the feta over the top in fairly large pieces. Sprinkle with the oregano and pepper and pour over the rest of the olive oil."],
+   "pl": ["Dodaj fetę", "Pokrusz na wierzch fetę, w dość dużych kawałkach. Posyp oregano i pieprzem, polej resztą oliwy."]},
+  {"timer": 10,
+   "en": ["Let it stand", "Leave the dakos at room temperature for 10 minutes, so the rusks take up the juices, then serve straight away. Eat with a knife and fork, or with your hands and plenty of napkins."],
+   "pl": ["Odczekaj chwilę", "Zostaw dakos na 10 minut w temperaturze pokojowej, żeby suchary wciągnęły sok i oliwę, i od razu podawaj. Je się go nożem i widelcem albo rękami, z zapasem serwetek."]}
+ ]
+}

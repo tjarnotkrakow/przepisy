@@ -1,0 +1,65 @@
+{
+ "slug": "guacamole",
+ "category": "Starter",
+ "country": "Mexico",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 10, "rest": 0},
+ "serves": 4,
+ "kcal_est": 440,
+ "en": {
+  "title": "Guacamole with Totopos",
+  "subtitle": "Coarsely mashed avocado with tomato, chilli and lime, with home-fried tortilla chips",
+  "cuisine": "Mexican",
+  "tags": ["dip", "vegan", "party", "snack"],
+  "intro": "Good guacamole is mostly avocado: lime, onion, chilli and coriander are there to season it, not to fill the bowl. Mash it with a fork and leave some pieces whole. Totopos, crisp triangles of fried corn tortilla, take ten minutes and taste far better than chips from a bag.",
+  "chef_tip": "The avocados must be ripe, which means they give slightly when pressed near the stalk. Hard ones will ripen in 2–3 days in a paper bag with an apple.",
+  "make_ahead": "The totopos can be fried a day ahead and kept in an airtight tin. Guacamole is best straight away; press cling film onto the surface of any leftovers and eat them within a day.",
+  "pairing": "Cold lager with lime, a paloma cocktail or sparkling water with grapefruit juice.",
+  "inspired_by": "Mexican home cooking"
+ },
+ "pl": {
+  "title": "Guacamole z totopos",
+  "subtitle": "Rozgniecione awokado z pomidorem, chili i limonką oraz domowe chipsy z tortilli",
+  "cuisine": "meksykańska",
+  "tags": ["pasta i dip", "wegańskie", "na imprezę", "przekąska"],
+  "intro": "W dobrym guacamole najważniejsze jest awokado, a limonka, cebula, chili i kolendra mają je tylko doprawić. Rozgnieć je widelcem i zostaw trochę większych kawałków. Totopos, czyli chrupiące trójkąty ze smażonej tortilli kukurydzianej, robi się w dziesięć minut i są dużo lepsze niż chipsy z paczki.",
+  "chef_tip": "Awokado musi być dojrzałe, czyli lekko uginać się pod palcem przy szypułce. Twarde dojdzie w 2–3 dni w papierowej torbie razem z jabłkiem.",
+  "make_ahead": "Totopos możesz usmażyć dzień wcześniej i trzymać w szczelnej puszce. Guacamole najlepiej zjeść od razu. Jeśli coś zostanie, przykryj folią spożywczą tak, żeby przylegała do powierzchni, i zjedz najpóźniej następnego dnia.",
+  "pairing": "Zimny lager z limonką, koktajl paloma albo woda gazowana z sokiem grejpfrutowym.",
+  "inspired_by": "meksykańska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the guacamole", "pl": "Guacamole", "items": [
+   [3, "", "ripe avocados", "preferably Hass", "dojrzałe awokado", "najlepiej odmiany Hass"],
+   [2, "", "limes", "", "limonki", ""],
+   [0.5, "", "white onion", "very finely chopped", "białej cebuli", "bardzo drobno posiekanej"],
+   [2, "", "serrano chillies", "or 1 jalapeño, seeds removed, finely chopped", "papryczki serrano", "lub 1 jalapeño, bez pestek, drobno posiekane"],
+   [150, "g", "ripe tomatoes", "seeds removed, diced", "dojrzałe pomidory", "bez pestek, pokrojone w kostkę"],
+   [15, "g", "coriander leaves", "chopped", "listki kolendry", "posiekane"],
+   [0.5, "tsp", "fine sea salt", "or to taste", "drobna sól morska", "lub do smaku"]
+  ]},
+  {"en": "For the totopos", "pl": "Totopos", "items": [
+   [8, "", "corn tortillas", "preferably a day old", "tortilli kukurydzianych", "najlepiej z poprzedniego dnia"],
+   [500, "ml", "neutral oil", "for frying", "olej rzepakowy", "do smażenia"],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Cut the tortillas", "Cut each tortilla into 6 triangles. If they are fresh and moist, spread them on a tea towel for a few minutes to dry; they will absorb less oil and spit less."],
+   "pl": ["Pokrój tortille", "Każdą tortillę pokrój na 6 trójkątów. Jeśli są świeże i wilgotne, rozłóż je na kilka minut na ściereczce, żeby przeschły. Wchłoną wtedy mniej tłuszczu i będą mniej pryskać."]},
+  {"timer": 10,
+   "en": ["Fry the totopos", "Heat the oil in a heavy saucepan to 175°C. Fry the triangles in batches for 1–2 minutes, turning them, until golden and no longer bubbling. Drain on kitchen paper and salt while still hot."],
+   "pl": ["Usmaż totopos", "W rondlu z grubym dnem rozgrzej olej do 175°C. Smaż trójkąty partiami przez 1–2 minuty, obracając, aż będą złote i przestaną bąbelkować. Odsącz na ręczniku papierowym i posól jeszcze gorące."]},
+  {"timer": null,
+   "en": ["Season the onion", "In a large bowl, mix the onion, chillies and salt with the juice of 1 lime. Leave for a few minutes, so that the onion loses its harshness. Cut the other lime into wedges."],
+   "pl": ["Przygotuj cebulę", "W dużej misce wymieszaj cebulę, chili i sól z sokiem z 1 limonki. Zostaw na kilka minut, żeby cebula straciła ostrość. Drugą limonkę pokrój w cząstki."]},
+  {"timer": null,
+   "en": ["Mash the avocado", "Halve the avocados, remove the stones and scoop the flesh into the bowl. Mash roughly with a fork, stopping while there are still visible pieces."],
+   "pl": ["Rozgnieć awokado", "Awokado przekrój na pół, usuń pestki i wyjmij miąższ łyżką prosto do miski. Rozgnieć widelcem, ale niezbyt dokładnie, tak żeby zostały wyraźne kawałki."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Fold in the tomatoes and coriander. Taste and add more salt or lime juice if needed. Serve straight away with the totopos and lime wedges."],
+   "pl": ["Dopraw i podaj", "Delikatnie wmieszaj pomidory i kolendrę. Spróbuj i w razie potrzeby dodaj soli albo soku z limonki. Podaj od razu z totopos i cząstkami limonki."]}
+ ]
+}

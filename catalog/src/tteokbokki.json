@@ -1,0 +1,74 @@
+{
+ "slug": "tteokbokki",
+ "category": "Starter",
+ "country": "South Korea",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 40, "rest": 0},
+ "serves": 4,
+ "kcal_est": 480,
+ "en": {
+  "title": "Tteokbokki",
+  "subtitle": "Chewy rice cakes in a thick red gochujang sauce, with cabbage, shiitake and boiled eggs",
+  "cuisine": "Korean",
+  "tags": ["street food", "spicy", "snack", "rice"],
+  "intro": "Korean schoolchildren buy tteokbokki on the way home and eat it from a paper cup with a toothpick. The rice cakes are chewy and almost bland; the sauce around them is hot, sweet and thick enough to cling. Street stalls usually add fish cakes and an anchovy stock, but here kombu and dried shiitake do that job.",
+  "chef_tip": "Asian shops sell tteok chilled or frozen. If they come as thin oval slices instead of cylinders, simmer them for only 5–6 minutes. For a milder sauce leave out the gochugaru and keep the gochujang, which also thickens it.",
+  "make_ahead": "The stock and the boiled eggs keep for 2 days in the fridge. Cook the rice cakes just before eating, as they harden when they cool; a splash of water and a few minutes over low heat will soften leftovers.",
+  "pairing": "Cold barley tea, or a light Korean lager.",
+  "inspired_by": "Seoul street stalls"
+ },
+ "pl": {
+  "title": "Tteokbokki",
+  "subtitle": "Sprężyste kluski ryżowe w gęstym, ostrym sosie gochujang, z kapustą, shiitake i jajkiem",
+  "cuisine": "koreańska",
+  "tags": ["street food", "ostre", "przekąska", "ryż"],
+  "intro": "Koreańskie dzieciaki kupują tteokbokki po szkole i wyjadają wykałaczką z papierowego kubka. Same kluski są sprężyste i prawie bez smaku, za to sos jest ostry, słodki i tak gęsty, że się do nich klei. Uliczni sprzedawcy dorzucają zwykle placki rybne i gotują na wywarze z anchois. Tu zastępują je wodorosty kombu i suszone shiitake.",
+  "chef_tip": "Tteok kupisz w sklepie azjatyckim, z lodówki albo z zamrażarki. Jeśli trafisz na cienkie owalne plasterki zamiast wałeczków, gotuj je tylko 5–6 minut. Wolisz łagodniej? Pomiń gochugaru, ale zostaw gochujang, bo ta pasta zagęszcza sos.",
+  "make_ahead": "Wywar i jajka na twardo możesz przygotować 2 dni wcześniej i trzymać w lodówce. Kluski gotuj tuż przed jedzeniem, bo stygnąc, twardnieją. To, co zostanie, podgrzej na małym ogniu z odrobiną wody, a kluski znowu zmiękną.",
+  "pairing": "Zimna herbata jęczmienna albo lekki koreański lager.",
+  "inspired_by": "uliczne stragany w Seulu"
+ },
+ "ingredients": [
+  {"en": "For the stock", "pl": "Wywar", "items": [
+   [900, "ml", "water", "", "woda", ""],
+   [10, "g", "kombu", "1 piece, about 10 × 10 cm", "kombu", "1 kawałek, około 10 × 10 cm"],
+   [15, "g", "dried shiitake mushrooms", "4–5 caps", "suszone grzyby shiitake", "4–5 kapeluszy"]
+  ]},
+  {"en": "For the rice cakes and sauce", "pl": "Kluski i sos", "items": [
+   [500, "g", "rice cakes", "cylinders (garae-tteok), about 5 cm long", "koreańskie kluski ryżowe (tteok)", "wałeczki długości około 5 cm"],
+   [60, "g", "gochujang", "about 3 tablespoons", "gochujang", "około 3 łyżek"],
+   [1, "tbsp", "gochugaru", "", "gochugaru", ""],
+   [1, "tbsp", "soy sauce", "", "sos sojowy", ""],
+   [20, "g", "granulated sugar", "", "cukier", ""],
+   [2, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [200, "g", "white cabbage", "in 3 cm pieces", "biała kapusta", "pokrojona w kawałki 3 cm"],
+   [3, "", "spring onions", "cut into 4 cm lengths", "dymki", "pokrojone na odcinki 4 cm"]
+  ]},
+  {"en": "To finish", "pl": "Do podania", "items": [
+   [4, "", "eggs", "", "jajka", ""],
+   [2, "tsp", "toasted sesame oil", "", "prażony olej sezamowy", ""],
+   [1, "tbsp", "sesame seeds", "toasted", "sezam", "uprażony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Make the stock", "Put the water, kombu and dried shiitake in a pan and bring slowly to a simmer. Take the kombu out after 10 minutes, because it turns bitter and slimy if it boils for long, and simmer the mushrooms for another 10 minutes."],
+   "pl": ["Ugotuj wywar", "Wlej do garnka wodę, włóż kombu i suszone shiitake i powoli podgrzewaj, aż zacznie lekko pyrkać. Po 10 minutach wyjmij kombu, bo gotowane dłużej gorzknieje i robi się śliskie. Grzyby gotuj jeszcze 10 minut."]},
+  {"timer": 9,
+   "en": ["Boil the eggs", "While the stock cooks, lower the eggs into a pan of boiling water and cook for 9 minutes. Cool them under the cold tap and peel."],
+   "pl": ["Ugotuj jajka", "Gdy wywar się gotuje, włóż jajka do wrzątku i gotuj 9 minut. Przelej je zimną wodą i obierz."]},
+  {"timer": 10,
+   "en": ["Soak the rice cakes", "Separate the rice cakes with your fingers and cover them with cold water for 10 minutes, or 20 minutes if they are frozen. They will cook evenly and not split. Drain."],
+   "pl": ["Namocz kluski", "Rozdziel kluski palcami i zalej je zimną wodą na 10 minut, a zamrożone na 20 minut. Dzięki temu ugotują się równo i nie popękają. Odcedź je."]},
+  {"timer": null,
+   "en": ["Stir the sauce together", "Lift out the mushrooms, cut off the hard stalks and slice the caps. Measure 700 ml of the stock into a wide pan, topping it up with water if needed. Whisk in the gochujang, gochugaru, soy sauce, sugar and garlic until no lumps are left."],
+   "pl": ["Przygotuj sos", "Wyjmij grzyby, odetnij twarde nóżki, a kapelusze pokrój w paski. Odmierz 700 ml wywaru na szeroką patelnię; jeśli zabraknie, dolej wody. Wmieszaj gochujang, gochugaru, sos sojowy, cukier i czosnek, aż nie będzie grudek."]},
+  {"timer": 12,
+   "en": ["Simmer the rice cakes", "Bring the sauce to the boil, add the rice cakes, cabbage and sliced shiitake and lower the heat to medium. Simmer for 10–12 minutes, stirring often so that nothing sticks to the bottom. The rice cakes should be soft all the way through and the sauce thick and glossy."],
+   "pl": ["Gotuj kluski w sosie", "Zagotuj sos, wrzuć kluski, kapustę i pokrojone shiitake, zmniejsz ogień do średniego. Gotuj 10–12 minut i często mieszaj, bo kluski lubią przywierać do dna. Mają być miękkie w środku, a sos gęsty i lśniący."]},
+  {"timer": 2,
+   "en": ["Finish and serve", "Add the spring onions and the eggs and cook for 2 minutes, spooning the sauce over the eggs. Take off the heat, stir in the sesame oil and scatter with sesame seeds. Eat at once, while the rice cakes are chewy."],
+   "pl": ["Dodaj jajka i podaj", "Dorzuć dymkę i jajka, gotuj jeszcze 2 minuty, polewając jajka sosem. Zdejmij z ognia, wmieszaj olej sezamowy i posyp sezamem. Jedz od razu, póki kluski są sprężyste."]}
+ ]
+}

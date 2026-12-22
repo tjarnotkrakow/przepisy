@@ -1,0 +1,78 @@
+{
+ "slug": "barmbrack",
+ "category": "Dessert",
+ "country": "Ireland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 45, "rest": 435},
+ "serves": 12,
+ "kcal_est": 345,
+ "en": {
+  "title": "Barmbrack",
+  "subtitle": "Yeasted Halloween loaf with tea-soaked raisins, candied peel and a honey glaze",
+  "cuisine": "Irish",
+  "tags": ["bread", "fruit", "autumn", "festive"],
+  "intro": "Every slice of a Halloween brack used to be inspected before it was bitten, because the baker hid a ring inside and whoever got it would be married within the year. Without the ring it is simply a good fruited loaf: soft, mildly spiced and only lightly sweet, with raisins plumped in strong tea. It is made to be sliced and buttered.",
+  "chef_tip": "Drain the fruit really well and pat it dry, otherwise the dough turns sticky and rises badly. If you hide a ring, wrap it in baking paper and warn everyone at the table.",
+  "make_ahead": "Soak the fruit the evening before. The loaf keeps for 3 days, well wrapped, and is excellent toasted; sliced, it freezes for 2 months.",
+  "pairing": "Strong Irish breakfast tea with milk.",
+  "inspired_by": "Irish Halloween baking"
+ },
+ "pl": {
+  "title": "Barmbrack",
+  "subtitle": "Irlandzki chlebek drożdżowy na Halloween, z rodzynkami moczonymi w herbacie, polany miodem",
+  "cuisine": "irlandzka",
+  "tags": ["pieczywo", "owoce", "jesień", "na święta"],
+  "intro": "Kto znalazł w swojej kromce pierścionek, ten miał w ciągu roku stanąć na ślubnym kobiercu, więc halloweenowy barmbrack oglądano dokładnie, zanim się go ugryzło. Bez pierścionka to po prostu miękki drożdżowy chlebek, korzenny i mniej słodki niż baba, z rodzynkami napęczniałymi od mocnej herbaty. Kroi się go na grube kromki i smaruje masłem.",
+  "chef_tip": "Rodzynki dobrze odsącz i osusz papierowym ręcznikiem, bo z mokrych ciasto się klei i słabo rośnie. Jeśli chcesz ukryć w środku pierścionek, zawiń go w papier do pieczenia i koniecznie uprzedź gości.",
+  "make_ahead": "Rodzynki namocz poprzedniego wieczoru. Szczelnie zawinięty chlebek jest dobry przez 3 dni, a kiedy zaczyna czerstwieć, świetnie smakuje z tostera. Pokrojony możesz zamrozić na 2 miesiące.",
+  "pairing": "Mocna czarna herbata z mlekiem.",
+  "inspired_by": "irlandzkie wypieki na Halloween"
+ },
+ "ingredients": [
+  {"en": "For the fruit", "pl": "Bakalie", "items": [
+   [5, "g", "black tea", "2 strong tea bags", "herbata czarna", "2 torebki mocnej herbaty"],
+   [350, "ml", "boiling water", "", "wrzątek", ""],
+   [150, "g", "raisins", "", "rodzynki", ""],
+   [150, "g", "golden raisins", "sultanas", "rodzynki złote", "czyli sułtanki"],
+   [50, "g", "candied orange peel", "finely chopped", "kandyzowana skórka pomarańczowa", "drobno posiekana"]
+  ]},
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [450, "g", "strong white flour", "plus a little for the worktop", "mąka pszenna chlebowa", "typ 650–750, plus trochę do podsypania"],
+   [7, "g", "instant dried yeast", "1 sachet", "drożdże instant", "1 torebka"],
+   [50, "g", "light brown sugar", "", "jasny brązowy cukier", ""],
+   [2, "tsp", "mixed spice", "or 1 tsp cinnamon with ½ tsp each of allspice and nutmeg", "mieszanka korzenna (mixed spice)", "albo 1 łyżeczka cynamonu i po ½ łyżeczki mielonego ziela angielskiego i gałki muszkatołowej"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [150, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [1, "", "egg", "at room temperature", "jajko", "w temperaturze pokojowej"],
+   [50, "g", "unsalted butter", "soft, plus a little for the tin", "masło", "miękkie, plus trochę do formy"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch i do podania", "items": [
+   [2, "tbsp", "honey", "", "miód", ""],
+   [90, "g", "salted butter", "for spreading", "masło solone", "do smarowania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 240,
+   "en": ["Soak the fruit", "Brew the tea in the boiling water for 5 minutes and take out the bags. Put the raisins and golden raisins in a bowl, pour the hot tea over them and leave for at least 4 hours, or overnight. Drain, saving 75 ml of the tea, and pat the fruit dry."],
+   "pl": ["Namocz rodzynki", "Zalej herbatę wrzątkiem, zaparzaj 5 minut i wyjmij torebki. Gorącym naparem zalej oba rodzaje rodzynek i odstaw na co najmniej 4 godziny, a najlepiej na noc. Odcedź, zachowaj 75 ml herbaty, a rodzynki dobrze osusz."]},
+  {"timer": 10,
+   "en": ["Knead the dough", "Mix the flour, yeast, sugar, spice and salt in a large bowl. Add the milk, the saved tea (lukewarm, not hot) and the egg, and bring together. Knead for 10 minutes, working in the soft butter a piece at a time, until the dough is smooth, elastic and slightly tacky."],
+   "pl": ["Zagnieć ciasto", "W dużej misce wymieszaj mąkę, drożdże, cukier, przyprawy i sól. Wlej mleko, odlaną herbatę (letnią, nie gorącą) i wbij jajko. Wyrabiaj 10 minut, dokładając po kawałku miękkie masło, aż ciasto będzie gładkie i sprężyste. Może się lekko kleić."]},
+  {"timer": 90,
+   "en": ["First rise", "Cover the bowl and leave in a warm place for about 90 minutes, until the dough has doubled. The sugar and spice slow the yeast a little, so go by the size and not by the clock."],
+   "pl": ["Odstaw do wyrośnięcia", "Przykryj miskę i zostaw w ciepłym miejscu na około 90 minut, aż ciasto podwoi objętość. Cukier i przyprawy trochę spowalniają drożdże, więc patrz na ciasto, a nie na zegarek."]},
+  {"timer": null,
+   "en": ["Fold in the fruit", "Press the dough out on a lightly floured worktop into a rectangle about 2 cm thick. Scatter over the drained fruit and the candied peel, roll up, then knead gently for a minute until evenly spread. Push stray raisins back in, as they burn on the outside."],
+   "pl": ["Wgnieć bakalie", "Na lekko podsypanym blacie rozpłaszcz ciasto na prostokąt o grubości około 2 cm. Rozsyp na nim rodzynki i skórkę pomarańczową, zwiń w rulon i zagniataj delikatnie przez minutę, aż bakalie się rozłożą. Te, które wystają, wepchnij do środka, bo na wierzchu się przypalą."]},
+  {"timer": 45,
+   "en": ["Shape and prove", "Shape into a tight ball and put it seam side down in a buttered round tin, 23 cm across. Flatten the top slightly, cover and leave for about 45 minutes, until the dough has risen well and springs back slowly when pressed. Heat the oven to 170°C fan towards the end."],
+   "pl": ["Uformuj bochenek", "Zwiń ciasto w ciasną kulę i włóż złączeniem w dół do wysmarowanej masłem tortownicy o średnicy 23 cm. Lekko spłaszcz, przykryj i odstaw na około 45 minut. Ma wyraźnie urosnąć, a po naciśnięciu palcem powoli wracać do kształtu. Pod koniec nagrzej piekarnik do 170°C z termoobiegiem."]},
+  {"timer": 45,
+   "en": ["Bake the brack", "Bake on the lower-middle shelf for 40–45 minutes. Cover loosely with foil after 25 minutes if the top is already dark. The loaf is done when it sounds hollow underneath, or reads 94°C in the centre."],
+   "pl": ["Upiecz", "Piecz 40–45 minut na półce tuż poniżej środka piekarnika. Jeśli po 25 minutach wierzch jest już ciemny, przykryj go luźno folią aluminiową. Upieczony chlebek wydaje głuchy odgłos, gdy postukasz go od spodu, a w środku ma 94°C."]},
+  {"timer": 60,
+   "en": ["Glaze and slice", "Warm the honey until runny and brush it over the hot loaf. Turn out onto a rack and leave for at least 60 minutes, until completely cool, or the crumb will be gummy. Cut into slices and spread with the salted butter."],
+   "pl": ["Posmaruj miodem", "Podgrzej miód, żeby zrobił się płynny, i posmaruj nim gorący chlebek. Wyjmij go z formy i zostaw na kratce na co najmniej 60 minut, aż całkiem wystygnie. Krojony na ciepło będzie się kleił jak zakalec. Pokrój na kromki i podaj z solonym masłem."]}
+ ]
+}

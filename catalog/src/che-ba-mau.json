@@ -1,0 +1,79 @@
+{
+ "slug": "che-ba-mau",
+ "category": "Dessert",
+ "country": "Vietnam",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 60, "rest": 480},
+ "serves": 6,
+ "kcal_est": 410,
+ "en": {
+  "title": "Chè Ba Màu",
+  "subtitle": "Red beans, yellow mung bean paste and green pandan jelly with coconut milk and ice",
+  "cuisine": "Vietnamese",
+  "tags": ["coconut", "beans", "summer", "vegan"],
+  "intro": "The name means \"three-colour chè\": red beans, yellow mung bean paste and green pandan jelly, layered in a tall glass under coconut milk and crushed ice. You stir everything together with a long spoon and eat it before the ice melts. The beans need an overnight soak, but the cooking itself is easy.",
+  "chef_tip": "No pandan leaves? Asian shops also sell pandan extract: a few drops are enough for the whole jelly. To save time, replace the adzuki with a 400 g tin of red kidney beans, rinsed and warmed for 10 minutes with the sugar.",
+  "make_ahead": "Beans, mung bean paste, jelly and coconut sauce keep for 2 days in the fridge in separate boxes. Layer them with the ice just before serving.",
+  "pairing": "Iced jasmine tea without sugar.",
+  "inspired_by": "Chè stalls of southern Vietnam"
+ },
+ "pl": {
+  "title": "Chè ba màu",
+  "subtitle": "Deser z czerwonej fasoli, pasty z fasoli mung i galaretki pandanowej z mleczkiem kokosowym",
+  "cuisine": "wietnamska",
+  "tags": ["kokos", "strączki", "lato", "wegańskie"],
+  "intro": "Nazwa znaczy „chè w trzech kolorach”: na dole czerwona fasola, wyżej żółta pasta z fasoli mung i zielona galaretka, a na wierzchu kruszony lód i mleczko kokosowe. Wszystko miesza się długą łyżeczką i zjada, zanim lód się roztopi. Słodka fasola w deserze może dziwić, ale w upał smakuje świetnie.",
+  "chef_tip": "Mrożone liście pandanu kupisz w sklepach azjatyckich. Zamiast nich wystarczy kilka kropli ekstraktu z pandanu. Jeśli się spieszysz, weź puszkę (400 g) czerwonej fasoli zamiast adzuki: przepłucz ją i podgrzewaj z cukrem 10 minut.",
+  "make_ahead": "Fasola, pasta, galaretka i sos wytrzymają w lodówce 2 dni, każde w osobnym pojemniku. Warstwy ułóż i dodaj lód tuż przed podaniem.",
+  "pairing": "Mrożona herbata jaśminowa bez cukru.",
+  "inspired_by": "stragany z chè na południu Wietnamu"
+ },
+ "ingredients": [
+  {"en": "For the red beans", "pl": "Czerwona fasola", "items": [
+   [120, "g", "dried adzuki beans", "", "sucha fasola adzuki", ""],
+   [1000, "ml", "water", "for cooking", "woda", "do gotowania"],
+   [60, "g", "white sugar", "", "cukier", ""]
+  ]},
+  {"en": "For the mung bean paste", "pl": "Pasta z fasoli mung", "items": [
+   [120, "g", "split yellow mung beans", "hulled", "łuskana fasola mung", "żółte połówki"],
+   [300, "ml", "water", "for cooking", "woda", "do gotowania"],
+   [50, "g", "white sugar", "", "cukier", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the pandan jelly", "pl": "Galaretka pandanowa", "items": [
+   [400, "ml", "water", "", "woda", ""],
+   [3, "", "pandan leaves", "cut into pieces", "liście pandanu", "pokrojone na kawałki"],
+   [4, "g", "agar-agar", "powder, about 2 level teaspoons", "agar", "w proszku, ok. 2 płaskie łyżeczki"],
+   [30, "g", "white sugar", "", "cukier", ""]
+  ]},
+  {"en": "For the coconut sauce and to serve", "pl": "Sos kokosowy i lód", "items": [
+   [400, "ml", "coconut milk", "full fat", "mleczko kokosowe", "pełnotłuste"],
+   [40, "g", "white sugar", "", "cukier", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tbsp", "rice flour", "", "mąka ryżowa", ""],
+   [60, "ml", "water", "", "woda", ""],
+   [null, "", "crushed shaved ice", "to serve", "kruszony lód", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 480,
+   "en": ["Soak the beans", "Put the adzuki and the mung beans in separate bowls, cover both with plenty of cold water and leave to soak overnight, about 8 hours. Drain and rinse."],
+   "pl": ["Namocz fasolę", "Wsyp fasolę adzuki i fasolę mung do osobnych misek, zalej dużą ilością zimnej wody i zostaw na noc, na ok. 8 godzin. Odcedź i przepłucz."]},
+  {"timer": 45,
+   "en": ["Cook the red beans", "Put the adzuki in a saucepan with 1000 ml of water and simmer for 40–45 minutes, until soft but whole. Pour off most of the liquid, leaving a few spoonfuls. Add 60 g of sugar and cook gently for another 5 minutes, until the beans are glossy. Leave to cool."],
+   "pl": ["Ugotuj czerwoną fasolę", "Zalej fasolę adzuki 1000 ml wody i gotuj na małym ogniu 40–45 minut, aż będzie miękka, ale jeszcze cała. Odlej wodę, zostawiając kilka łyżek. Dodaj 60 g cukru i podgrzewaj jeszcze 5 minut, aż fasola zacznie się błyszczeć. Ostudź."]},
+  {"timer": 20,
+   "en": ["Make the mung bean paste", "Meanwhile put the mung beans in a small pan with 300 ml of water. Cover and simmer over a low heat for about 20 minutes, until the beans fall apart and the water has gone. Mash them with 50 g of sugar and the pinch of salt and leave to cool; the paste thickens as it cools."],
+   "pl": ["Zrób pastę z fasoli mung", "W tym samym czasie zalej fasolę mung 300 ml wody i gotuj pod przykryciem na małym ogniu ok. 20 minut, aż się rozpadnie i wchłonie całą wodę. Rozgnieć ją z 50 g cukru i szczyptą soli. Ostudź, pasta jeszcze zgęstnieje."]},
+  {"timer": 40,
+   "en": ["Set the pandan jelly", "Blend the pandan leaves with 400 ml of water and strain through a fine sieve, pressing hard. Whisk the agar and 30 g of sugar into the green water, bring to the boil and boil for 2 minutes, stirring. Pour into a flat dish to a depth of about 1 cm and chill for 40 minutes, then cut into thin strips or small cubes."],
+   "pl": ["Zrób galaretkę pandanową", "Zmiksuj liście pandanu z 400 ml wody i przecedź przez gęste sito, mocno wyciskając. Do zielonej wody wsyp agar i 30 g cukru, wymieszaj trzepaczką, zagotuj i gotuj 2 minuty, cały czas mieszając. Wylej do płaskiego naczynia na wysokość ok. 1 cm i wstaw na 40 minut do lodówki. Pokrój w cienkie paski albo drobną kostkę."]},
+  {"timer": null,
+   "en": ["Cook the coconut sauce", "Stir the rice flour into 60 ml of cold water until smooth. Warm the coconut milk with 40 g of sugar and the salt, pour in the flour mixture and simmer for 2–3 minutes, stirring, until it is as thick as single cream. Cool and chill."],
+   "pl": ["Ugotuj sos kokosowy", "Rozmieszaj mąkę ryżową w 60 ml zimnej wody, żeby nie było grudek. Podgrzej mleczko kokosowe z 40 g cukru i solą, wlej mąkę z wodą i gotuj na małym ogniu 2–3 minuty, mieszając, aż sos będzie miał gęstość śmietanki. Ostudź i wstaw do lodówki."]},
+  {"timer": null,
+   "en": ["Layer and serve", "Divide the red beans between 6 tall glasses, then add the mung bean paste and the jelly. Top with crushed ice, pour over the coconut sauce and serve at once with long spoons."],
+   "pl": ["Ułóż warstwy i podaj", "Rozłóż czerwoną fasolę do 6 wysokich szklanek, na nią daj pastę z fasoli mung i galaretkę. Dosyp kruszonego lodu, polej sosem kokosowym i od razu podaj z długimi łyżeczkami."]}
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "slug": "pork-souvlaki",
+ "category": "Main",
+ "country": "Greece",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 35, "cook": 20, "rest": 120},
+ "serves": 4,
+ "kcal_est": 900,
+ "en": {
+  "title": "Pork Souvlaki with Pita",
+  "subtitle": "Grilled pork skewers with lemon and oregano, warm pita, tzatziki and tomato",
+  "cuisine": "Greek",
+  "tags": ["skewers", "grill", "pork", "street food"],
+  "intro": "In Athens you order souvlaki by the skewer at a counter and eat it standing up. The meat is almost always pork, cut small, seasoned with little more than oregano, lemon, garlic and salt, and grilled hard and fast so the edges char while the middle stays juicy. Wrapped in warm pita with tzatziki, tomato and raw onion, it makes a whole meal.",
+  "chef_tip": "Choose neck rather than loin: its thin seams of fat keep small cubes juicy. If you only have loin, marinate it for no more than 2 hours and take it off the heat a minute or two earlier.",
+  "make_ahead": "The pork can marinate for up to 24 hours. Tzatziki tastes better after an hour in the fridge and keeps for 2 days.",
+  "pairing": "Cold lager, or a chilled retsina if you like its taste of resin.",
+  "inspired_by": "Athenian souvlaki shops"
+ },
+ "pl": {
+  "title": "Souvlaki z wieprzowiny",
+  "subtitle": "Grillowane szaszłyki z karkówki z cytryną i oregano, do tego ciepła pita, tzatziki i pomidory",
+  "cuisine": "grecka",
+  "tags": ["szaszłyki", "z grilla", "wieprzowina", "street food"],
+  "intro": "W Atenach souvlaki zamawia się na sztuki przy ladzie i zjada na stojąco. Mięso to prawie zawsze wieprzowina, pokrojona drobno i doprawiona samym oregano, cytryną, czosnkiem i solą. Grilluje się ją krótko na dużym ogniu, żeby brzegi się przypiekły, a środek został soczysty. Zawinięta w ciepłą pitę, z tzatziki, pomidorem i cebulą, wystarczy za cały obiad.",
+  "chef_tip": "Weź karkówkę, nie schab, bo dzięki cienkim żyłkom tłuszczu małe kawałki nie wysychają. Schab też się uda, ale marynuj go najwyżej 2 godziny i zdejmij z rusztu minutę lub dwie wcześniej.",
+  "make_ahead": "Mięso może leżeć w marynacie do 24 godzin. Tzatziki są najlepsze po godzinie w lodówce i zachowują świeżość przez 2 dni.",
+  "pairing": "Zimne jasne piwo albo schłodzona retsina, jeśli lubisz jej żywiczny smak.",
+  "inspired_by": "ateńskie budki z souvlaki"
+ },
+ "ingredients": [
+  {"en": "For the skewers", "pl": "Szaszłyki", "items": [
+   [800, "g", "pork neck", "in 2.5 cm cubes", "karkówka wieprzowa", "w kostkach po 2,5 cm"],
+   [4, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [3, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [1, "tbsp", "dried oregano", "", "suszone oregano", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [8, "", "bamboo skewers", "soaked in water for 30 minutes", "patyczków do szaszłyków", "namoczonych przez 30 minut w wodzie"]
+  ]},
+  {"en": "For the tzatziki", "pl": "Tzatziki", "items": [
+   [300, "g", "Greek yoghurt", "10% fat", "jogurt grecki", "10% tłuszczu"],
+   [2, "", "small cucumbers", "about 80 g each", "ogórki gruntowe", "po ok. 80 g"],
+   [1, "", "garlic clove", "finely grated", "ząbek czosnku", "drobno starty"],
+   [1, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [2, "tsp", "red wine vinegar", "", "ocet z czerwonego wina", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "", "pitta breads", "Greek style, without a pocket, about 80 g each", "chlebki pita", "greckie, bez kieszonki, po ok. 80 g"],
+   [250, "g", "tomatoes", "sliced", "pomidory", "w plasterkach"],
+   [1, "", "red onion", "about 100 g, thinly sliced", "czerwona cebula", "ok. 100 g, w cienkich piórkach"],
+   [1, "", "lemon", "cut into 4 wedges", "cytryna", "pokrojona na 4 cząstki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Marinate the pork", "Mix the olive oil, lemon juice, garlic, oregano, salt and pepper in a bowl. Add the pork and rub it in well with your hands. Cover and chill for 2 hours; take it out 20 minutes before grilling."],
+   "pl": ["Zamarynuj karkówkę", "Wymieszaj w misce oliwę, sok z cytryny, czosnek, oregano, sól i pieprz. Włóż mięso i dokładnie natrzyj je marynatą. Przykryj i wstaw do lodówki na 2 godziny. Wyjmij 20 minut przed grillowaniem."]},
+  {"timer": 10,
+   "en": ["Make the tzatziki", "Grate the cucumbers coarsely, mix with the salt and leave for 10 minutes, then squeeze out the water in your fist. Stir into the yoghurt with the garlic, olive oil and vinegar. Keep in the fridge."],
+   "pl": ["Zrób tzatziki", "Zetrzyj ogórki na grubych oczkach, wymieszaj z solą i odstaw na 10 minut, a potem mocno odciśnij w dłoni. Połącz z jogurtem, czosnkiem, oliwą i octem. Trzymaj w lodówce."]},
+  {"timer": null,
+   "en": ["Thread the skewers", "Divide the pork among the 8 skewers, about 100 g on each. Push the cubes together so they just touch; packed tightly they stay juicy, but if you squash them the middle cooks too slowly."],
+   "pl": ["Przygotuj szaszłyki", "Nabij mięso na 8 patyczków, po około 100 g na każdy. Kawałki powinny się lekko stykać: wtedy nie wyschną. Nie ściskaj ich jednak za mocno, bo środek nie zdąży dojść."]},
+  {"timer": 10,
+   "en": ["Grill over high heat", "Heat a charcoal grill or a ridged pan until very hot. Grill the skewers for 8–10 minutes, turning every 2 minutes, until charred at the edges and 68–70°C in the middle. In a pan, cook them in two batches."],
+   "pl": ["Grilluj na dużym ogniu", "Mocno rozgrzej grill węglowy albo patelnię grillową. Piecz szaszłyki 8–10 minut, obracając co 2 minuty, aż brzegi się przypieką, a w środku będzie 68–70°C. Na patelni rób to w dwóch partiach."]},
+  {"timer": 2,
+   "en": ["Warm the pita", "Wipe the pitta breads over the juices in the pan, or brush them with the juices from the cooked meat, and grill for about 1 minute on each side. They should be hot and soft enough to fold, not crisp."],
+   "pl": ["Podgrzej pity", "Przetrzyj chlebki pita tłuszczem, który został na patelni albo wyciekł z upieczonego mięsa, i grilluj po około 1 minucie z każdej strony. Mają być gorące i miękkie, żeby dały się zwinąć, a nie chrupiące."]},
+  {"timer": null,
+   "en": ["Fill and wrap", "Spread each pita with tzatziki and add tomato and onion. Lay 2 skewers on top, hold the meat with the bread and pull out the sticks. Squeeze over a wedge of lemon, wrap in paper and eat at once, or serve everything on a plate."],
+   "pl": ["Nałóż dodatki i zwiń", "Każdą pitę posmaruj tzatziki, połóż na niej pomidory i cebulę, a na wierzch 2 szaszłyki. Przytrzymaj mięso chlebkiem i wyciągnij patyczki. Skrop sokiem z cząstki cytryny, zwiń w papier i jedz od razu. Możesz też podać wszystko osobno na talerzu."]}
+ ]
+}

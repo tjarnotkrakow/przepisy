@@ -1,0 +1,89 @@
+{
+ "slug": "bibimbap",
+ "category": "Main",
+ "country": "South Korea",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 45, "rest": 30},
+ "serves": 4,
+ "kcal_est": 640,
+ "en": {
+  "title": "Dolsot Bibimbap",
+  "subtitle": "Rice in a hot stone bowl with vegetables, fried egg and gochujang sauce",
+  "cuisine": "Korean",
+  "tags": ["rice", "vegetables", "eggs", "spicy"],
+  "intro": "Bibimbap means mixed rice, and the mixing is up to you: vegetables, egg and chilli sauce arrive in neat sections and are stirred together at the table. In the dolsot version the bowl is stone and blazing hot, so the rice at the bottom fries to a golden crust called nurungji. Scrape it up as you eat; it is the best part.",
+  "chef_tip": "No stone bowls, or an induction hob? Use a cast-iron frying pan: oil it, press in the rice, fry for 5–6 minutes without stirring and serve the whole thing from the middle of the table.",
+  "make_ahead": "The vegetables and the sauce can be made a day ahead and kept in the fridge. Take the vegetables out early, so that they do not cool the rice.",
+  "pairing": "Roasted barley tea (boricha), or makgeolli, Korean rice wine.",
+  "inspired_by": "Korean home cooking"
+ },
+ "pl": {
+  "title": "Dolsot bibimbap",
+  "subtitle": "Ryż w gorącej kamiennej misce z warzywami, jajkiem sadzonym i ostrym sosem gochujang",
+  "cuisine": "koreańska",
+  "tags": ["ryż", "warzywa", "jajka", "ostre"],
+  "intro": "Bibimbap znaczy tyle co „wymieszany ryż”. Warzywa i jajko układa się na ryżu osobno, a z ostrym sosem miesza się je dopiero przy stole. W wersji dolsot miska jest kamienna i bardzo gorąca, więc ryż na dnie przypieka się na złotą skorupkę zwaną nurungji. Zeskrob ją łyżką, jest najlepsza.",
+  "chef_tip": "Nie masz kamiennych misek albo gotujesz na indukcji? Wystarczy żeliwna patelnia. Natłuść ją, rozłóż ryż, lekko dociśnij, smaż 5–6 minut bez mieszania i postaw na środku stołu. Gochujang kupisz w sklepach azjatyckich i w większych supermarketach.",
+  "make_ahead": "Warzywa i sos możesz przygotować dzień wcześniej i trzymać w lodówce. Warzywa wyjmij odpowiednio wcześnie, żeby nie wystudziły ryżu.",
+  "pairing": "Herbata z prażonego jęczmienia (boricha) albo makgeolli, koreańskie wino ryżowe.",
+  "inspired_by": "koreańska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [320, "g", "short-grain rice", "such as sushi rice", "ryż krótkoziarnisty", "np. do sushi"],
+   [400, "ml", "cold water", "", "zimna woda", ""]
+  ]},
+  {"en": "For the vegetables", "pl": "Warzywa", "items": [
+   [200, "g", "bean sprouts", "", "kiełki fasoli mung", ""],
+   [200, "g", "spinach", "", "świeży szpinak", ""],
+   [200, "g", "shiitake mushrooms", "stems removed, sliced", "grzyby shiitake", "bez nóżek, pokrojone w paski"],
+   [1, "", "carrot", "cut into thin matchsticks", "marchewka", "pokrojona w cienkie słupki"],
+   [150, "g", "courgette", "cut into thin matchsticks", "cukinia", "pokrojona w cienkie słupki"],
+   [1, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [2, "tsp", "toasted sesame oil", "", "prażony olej sezamowy", ""],
+   [1, "tbsp", "neutral oil", "", "olej rzepakowy", ""],
+   [null, "", "fine sea salt", "to taste", "sól", "do smaku"]
+  ]},
+  {"en": "For the gochujang sauce", "pl": "Sos gochujang", "items": [
+   [3, "tbsp", "gochujang", "Korean chilli paste", "gochujang", "koreańska pasta chili"],
+   [1, "tbsp", "rice vinegar", "", "ocet ryżowy", ""],
+   [1, "tbsp", "honey", "or rice syrup", "miód", "lub syrop ryżowy"],
+   [1, "tbsp", "toasted sesame oil", "", "prażony olej sezamowy", ""],
+   [1, "", "garlic clove", "crushed", "ząbek czosnku", "przeciśnięty przez praskę"]
+  ]},
+  {"en": "To finish", "pl": "Do podania", "items": [
+   [4, "tsp", "toasted sesame oil", "for the bowls", "prażony olej sezamowy", "do misek"],
+   [4, "", "eggs", "", "jajka", ""],
+   [1, "tbsp", "neutral oil", "for the eggs", "olej rzepakowy", "do jajek"],
+   [2, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone"],
+   [2, "tbsp", "toasted sesame seeds", "", "prażony sezam", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the rice", "Rinse the rice in several changes of cold water until the water is almost clear. Cover with fresh water, leave for 30 minutes and drain well."],
+   "pl": ["Namocz ryż", "Płucz ryż w zimnej wodzie, kilka razy ją zmieniając, aż woda będzie prawie przejrzysta. Zalej świeżą wodą, odstaw na 30 minut i dobrze odcedź."]},
+  {"timer": 24,
+   "en": ["Cook the rice", "Put the rice and 400 ml cold water in a pan with a tight lid. Bring to the boil, cover and cook over the lowest heat for 14 minutes. Take off the heat and leave for 10 minutes without lifting the lid."],
+   "pl": ["Ugotuj ryż", "Włóż ryż do garnka ze szczelną pokrywką i wlej 400 ml zimnej wody. Zagotuj, przykryj i gotuj na najmniejszym ogniu 14 minut. Zdejmij z ognia i zostaw na 10 minut, nie podnosząc pokrywki."]},
+  {"timer": null,
+   "en": ["Mix the sauce", "Stir the gochujang with the rice vinegar, honey, 1 tbsp sesame oil and the garlic until smooth. If it is very thick, add a spoonful of water."],
+   "pl": ["Zrób sos", "Wymieszaj na gładko gochujang, ocet ryżowy, miód, 1 łyżkę oleju sezamowego i czosnek. Jeśli sos jest bardzo gęsty, dodaj łyżkę wody."]},
+  {"timer": 3,
+   "en": ["Blanch the sprouts and spinach", "Cook the bean sprouts in boiling salted water for 2 minutes and lift out with a slotted spoon. Drop the spinach into the same water for 30 seconds, drain and rinse with cold water. Squeeze both well and season each with 1 tsp soy sauce and 1 tsp sesame oil."],
+   "pl": ["Obgotuj kiełki i szpinak", "Wrzuć kiełki na osolony wrzątek na 2 minuty i wyjmij łyżką cedzakową. Do tej samej wody włóż na 30 sekund szpinak, odcedź i przelej zimną wodą. Dobrze odciśnij. Kiełki i szpinak dopraw osobno, każde 1 łyżeczką sosu sojowego i 1 łyżeczką oleju sezamowego."]},
+  {"timer": 9,
+   "en": ["Fry the other vegetables", "Heat 1 tbsp neutral oil in a frying pan over medium-high heat. Fry the carrot and then the courgette for 2 minutes each, with a pinch of salt, and take them out. Fry the shiitake for 4–5 minutes, until browned, and finish with 1 tsp soy sauce."],
+   "pl": ["Usmaż pozostałe warzywa", "Na patelni rozgrzej 1 łyżkę oleju rzepakowego na dość dużym ogniu. Smaż po 2 minuty najpierw marchewkę, potem cukinię, ze szczyptą soli, i wyjmij. Na koniec smaż shiitake 4–5 minut, aż się zrumienią, i wlej 1 łyżeczkę sosu sojowego."]},
+  {"timer": 6,
+   "en": ["Crisp the rice in the bowls", "Brush each stone bowl with 1 tsp sesame oil, add the hot rice and press it lightly against the bottom and sides. Set over medium heat for 5–6 minutes, until you hear steady crackling and the rice at the edge is golden. Do not stir."],
+   "pl": ["Przypiecz ryż w miskach", "Każdą kamienną miskę posmaruj 1 łyżeczką oleju sezamowego, włóż gorący ryż i lekko dociśnij do dna i ścianek. Postaw na średnim ogniu na 5–6 minut, aż ryż zacznie równo skwierczeć i zrumieni się przy brzegu. Nie mieszaj."]},
+  {"timer": 3,
+   "en": ["Fry the eggs", "Meanwhile, heat 1 tbsp neutral oil in a frying pan and fry the eggs for about 3 minutes, until the whites are set and the yolks still runny."],
+   "pl": ["Usmaż jajka", "W tym czasie rozgrzej na patelni 1 łyżkę oleju rzepakowego i usmaż jajka sadzone, około 3 minut, aż białka się zetną, a żółtka zostaną płynne."]},
+  {"timer": null,
+   "en": ["Assemble and serve", "Arrange the vegetables on the rice in separate sections, put an egg in the middle and scatter with spring onions and sesame seeds. Serve with the sauce on the side and mix everything at the table. Warn your guests that the bowls are scorching hot."],
+   "pl": ["Ułóż warzywa i podaj", "Ułóż na ryżu warzywa, każde osobno, na środek połóż jajko, posyp dymką i sezamem. Sos podaj osobno w miseczce, wszystko miesza się dopiero przy stole. Uprzedź gości, że kamienne miski parzą."]}
+ ]
+}

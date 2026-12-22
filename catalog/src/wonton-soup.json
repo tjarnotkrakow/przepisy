@@ -1,0 +1,76 @@
+{
+ "slug": "wonton-soup",
+ "category": "Soup",
+ "country": "China",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 30, "rest": 0},
+ "serves": 4,
+ "kcal_est": 430,
+ "en": {
+  "title": "Wonton Soup",
+  "subtitle": "Thin-skinned pork and prawn dumplings in clear chicken broth with pak choi",
+  "cuisine": "Chinese",
+  "tags": ["dumplings", "clear soup", "pork", "seafood"],
+  "intro": "The wontons are thin, soft and slippery, with a springy filling of pork and prawns, and the broth is clear, with ginger and a drop of sesame oil. In southern China people eat this for lunch, for supper or as a quick bowl between errands. Folding 32 dumplings takes about half an hour, and it goes much faster with two at the table.",
+  "chef_tip": "Look for wonton wrappers in the freezer of an Asian shop and thaw them overnight in the fridge. Beat the filling in one direction until it is sticky: that is what makes it springy rather than crumbly.",
+  "make_ahead": "Freeze raw wontons on a tray lined with baking parchment, then move them to a bag, where they keep for 2 months. Cook from frozen, about 2 minutes longer.",
+  "pairing": "Jasmine tea or lightly chilled oolong.",
+  "inspired_by": "Cantonese home cooking"
+ },
+ "pl": {
+  "title": "Zupa wonton",
+  "subtitle": "Klarowny rosół z pak choi i pierożkami z wieprzowiną i krewetkami",
+  "cuisine": "chińska",
+  "tags": ["pierożki", "zupa czysta", "wieprzowina", "owoce morza"],
+  "intro": "Wontony mają cienkie, śliskie ciasto i sprężysty farsz z wieprzowiny i krewetek, a pływają w klarownym rosole z imbirem i kroplą oleju sezamowego. Na południu Chin je się tę zupę na obiad, na kolację albo w biegu, między jednym a drugim zajęciem. Ulepienie 32 pierożków zajmuje około pół godziny, a we dwoje idzie dużo szybciej.",
+  "chef_tip": "Ciasta na wontony szukaj w zamrażarce sklepu azjatyckiego i rozmrażaj je przez noc w lodówce. Farsz mieszaj w jedną stronę, aż zacznie się kleić – wtedy będzie sprężysty, a nie sypki.",
+  "make_ahead": "Surowe pierożki zamroź na tacy wyłożonej papierem do pieczenia, a potem przesyp do woreczka – wytrzymają 2 miesiące. Gotuj je bez rozmrażania, około 2 minut dłużej.",
+  "pairing": "Herbata jaśminowa albo lekko schłodzony oolong.",
+  "inspired_by": "kantońska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [200, "g", "pork mince", "from the shoulder, not too lean", "mielona wieprzowina", "z łopatki, niezbyt chuda"],
+   [120, "g", "raw prawns", "peeled weight, finely chopped", "surowe krewetki obrane", "drobno posiekane"],
+   [1, "tbsp", "Shaoxing wine", "or dry sherry", "wino shaoxing", "lub wytrawne sherry"],
+   [2, "tsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [1, "tsp", "toasted sesame oil", "", "prażony olej sezamowy", ""],
+   [0.5, "tsp", "granulated sugar", "", "cukier", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.25, "tsp", "ground white pepper", "", "biały pieprz mielony", ""],
+   [1, "tsp", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [1, "", "spring onion", "finely chopped", "dymka", "drobno posiekana"],
+   [32, "", "wonton wrappers", "square, thawed if frozen", "płaty na wontony", "kwadratowe; mrożone wcześniej rozmroź"]
+  ]},
+  {"en": "For the broth", "pl": "Rosół", "items": [
+   [1500, "ml", "chicken stock", "good quality, lightly salted", "bulion drobiowy", "najlepiej domowy rosół, lekko solony"],
+   [20, "g", "fresh ginger", "cut into thick slices", "świeży imbir", "w grubych plastrach"],
+   [3, "", "spring onions", "white parts bruised, green parts thinly sliced", "dymki", "białe części zgniecione, zielone cienko pokrojone"],
+   [1, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [1, "tsp", "toasted sesame oil", "", "prażony olej sezamowy", ""],
+   [4, "", "pak choi", "small heads, halved lengthways", "główki pak choi", "małe główki, przekrojone wzdłuż na pół"],
+   [null, "", "water", "for sealing and boiling the wontons", "woda", "do sklejania i gotowania pierożków"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the filling", "Put the pork and prawns in a bowl with the Shaoxing wine, 2 tsp soy sauce, 1 tsp sesame oil, the sugar, salt, white pepper, grated ginger and chopped spring onion. Beat in one direction for 2–3 minutes, until the mixture is sticky. Chill until needed."],
+   "pl": ["Wyrób farsz", "Włóż do miski mięso i krewetki, dodaj wino shaoxing, 2 łyżeczki sosu sojowego, 1 łyżeczkę oleju sezamowego, cukier, sól, biały pieprz, starty imbir i posiekaną dymkę. Mieszaj energicznie w jedną stronę 2–3 minuty, aż masa zacznie się kleić. Wstaw do lodówki."]},
+  {"timer": 15,
+   "en": ["Flavour the broth", "Heat the stock with the sliced ginger and the bruised white parts of the spring onions. Keep it at a very gentle simmer for 15 minutes, because hard boiling makes it cloudy. Strain, add 1 tbsp soy sauce and keep hot."],
+   "pl": ["Dopraw rosół", "Podgrzej rosół z plastrami imbiru i zgniecionymi białymi częściami dymki. Trzymaj na małym ogniu 15 minut, tak żeby tylko pyrkał, bo od mocnego gotowania zmętnieje. Przecedź, dodaj 1 łyżkę sosu sojowego i trzymaj na ciepło."]},
+  {"timer": null,
+   "en": ["Fold the wontons", "Keep the wrappers under a damp cloth. Put 2 tsp of filling in the middle of each one, moisten two edges with water and fold into a triangle, pressing out the air. Bring the two corners of the long side together, moisten them and pinch. Set them on baking parchment."],
+   "pl": ["Ulep wontony", "Trzymaj ciasto pod wilgotną ściereczką. Na środek każdego płata nałóż 2 łyżeczki farszu, zwilż dwa brzegi wodą i złóż ciasto w trójkąt, wyciskając powietrze. Połącz ze sobą dwa rogi przy dłuższym boku, zwilż je i zlep. Odkładaj pierożki na papier do pieczenia."]},
+  {"timer": 1,
+   "en": ["Blanch the pak choi", "Bring a large pan of water to a boil. Drop in the pak choi for 1 minute, until the leaves turn bright green, then lift out with a slotted spoon. Keep the water for the wontons."],
+   "pl": ["Zblanszuj pak choi", "Zagotuj wodę w dużym garnku. Wrzuć pak choi na 1 minutę, aż liście zrobią się intensywnie zielone, i wyjmij łyżką cedzakową. Wody nie wylewaj, ugotujesz w niej pierożki."]},
+  {"timer": 5,
+   "en": ["Boil the wontons", "Cook the wontons in the boiling water in two batches, 4–5 minutes each, stirring gently at the start so they do not stick. When they float, give them 1 minute more. Cut one open to check: the filling should be firm, with no pink meat."],
+   "pl": ["Ugotuj wontony", "Wrzuć pierożki na wrzątek w dwóch partiach i gotuj każdą 4–5 minut. Na początku delikatnie zamieszaj, żeby nie przywarły do dna. Gdy wypłyną, gotuj je jeszcze 1 minutę. Przekrój jeden na próbę: farsz ma być ścięty, a mięso nie może być różowe."]},
+  {"timer": null,
+   "en": ["Fill the bowls", "With a slotted spoon put 8 wontons in each bowl, add 2 pak choi halves and ladle over the hot broth. Add a few drops of the remaining sesame oil and the green parts of the spring onions. Serve at once, before the wrappers go soggy."],
+   "pl": ["Napełnij miski", "Łyżką cedzakową przełóż do każdej miski 8 wontonów, dodaj 2 połówki pak choi i zalej gorącym rosołem. Dodaj kilka kropli pozostałego oleju sezamowego i zielone części dymki. Podawaj od razu, zanim ciasto rozmięknie."]}
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "chicken-tagine",
+ "category": "Main",
+ "country": "Morocco",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 75, "rest": 0},
+ "serves": 4,
+ "kcal_est": 700,
+ "en": {
+  "title": "Chicken Tagine with Preserved Lemon",
+  "subtitle": "Chicken thighs braised with onion, saffron, green olives and preserved lemon",
+  "cuisine": "Moroccan",
+  "tags": ["one pot", "chicken", "citrus", "family dinner"],
+  "intro": "One of the best-known tagines in Morocco, and one of the simplest. Chicken cooks slowly with onion, ginger and saffron; olives and preserved lemon go in towards the end and make the sauce salty and sharp. An ordinary heavy pot with a lid works just as well as a clay tagine.",
+  "chef_tip": "Preserved lemons are sold in jars in larger supermarkets and Middle Eastern shops. Use only the rind, rinsed, and add salt at the very end, because the olives are salty too.",
+  "make_ahead": "The tagine is even better the next day. Keep it in the fridge for up to 3 days and reheat it slowly, with the lid on.",
+  "pairing": "Green tea with fresh mint or a dry rosé.",
+  "inspired_by": "Moroccan home cooking"
+ },
+ "pl": {
+  "title": "Tadżin z kurczaka z kiszoną cytryną i oliwkami",
+  "subtitle": "Udka z kurczaka duszone z cebulą, szafranem, zielonymi oliwkami i kiszoną cytryną",
+  "cuisine": "marokańska",
+  "tags": ["z jednego garnka", "kurczak", "cytrusy", "rodzinny obiad"],
+  "intro": "To jeden z najbardziej znanych marokańskich tadżinów i jeden z najprostszych. Kurczak dusi się powoli z cebulą, imbirem i szafranem, a pod koniec dochodzą oliwki i kiszona cytryna, dzięki którym sos jest słony i przyjemnie kwaśny. Gliniane naczynie nie jest konieczne, wystarczy zwykły garnek z grubym dnem i pokrywką.",
+  "chef_tip": "Kiszone cytryny w słoikach kupisz w większych supermarketach i sklepach z orientalną żywnością. Używa się samej skórki, opłukanej z soli. Danie dosól dopiero na końcu, bo oliwki też są słone.",
+  "make_ahead": "Następnego dnia tadżin jest jeszcze lepszy. W lodówce postoi do 3 dni. Podgrzewaj go powoli, pod przykryciem.",
+  "pairing": "Zielona herbata ze świeżą miętą albo wytrawne różowe wino.",
+  "inspired_by": "marokańska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [8, "", "bone-in chicken thighs", "skin on, about 150 g each", "udek z kurczaka z kością", "ze skórą, bez pałek, po ok. 150 g"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "freshly ground black pepper", "", "świeżo mielony czarny pieprz", ""],
+   [1, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [2, "", "onions", "thinly sliced", "cebule", "cienko pokrojone"],
+   [3, "", "garlic cloves", "chopped", "ząbki czosnku", "posiekane"],
+   [1, "tsp", "ground ginger", "", "mielony imbir", ""],
+   [1, "tsp", "ground cumin", "", "mielony kmin rzymski", ""],
+   [0.5, "tsp", "ground cinnamon", "", "mielony cynamon", ""]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [1, "pinch", "saffron threads", "a generous one", "szafran w nitkach", "spora"],
+   [300, "ml", "chicken stock", "hot, unsalted or lightly salted", "bulion drobiowy", "gorący, niesolony lub lekko osolony"],
+   [1, "", "preserved lemon", "rind only, rinsed, cut into strips", "kiszona cytryna", "sama skórka, opłukana, pokrojona w paski"],
+   [150, "g", "green olives", "", "zielone oliwki", ""],
+   [1, "tbsp", "fresh lemon juice", "", "świeży sok z cytryny", ""],
+   [15, "g", "coriander leaves", "chopped", "listki kolendry", "posiekane"],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "crusty white bread", "for the sauce", "chrupiący biały chleb", "do maczania w sosie"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Brown the chicken", "Crumble the saffron into the hot stock and set aside. Pat the chicken dry and rub it with the salt and pepper. Heat the oil in a wide, heavy pot over medium-high heat and brown the chicken skin-side down for 8 minutes, then for 4 minutes on the other side. Lift it out onto a plate."],
+   "pl": ["Obsmaż kurczaka", "Rozkrusz szafran do gorącego bulionu i odstaw. Kurczaka osusz i natrzyj solą i pieprzem. W szerokim garnku z grubym dnem rozgrzej oliwę na dość dużym ogniu i smaż udka 8 minut skórą do dołu, a potem 4 minuty z drugiej strony. Przełóż na talerz."]},
+  {"timer": 9,
+   "en": ["Soften the onions", "Leave about 1 tbsp fat in the pot and pour off the rest. Fry the onions over medium heat for 8 minutes, until soft. Add the garlic, ginger, cumin and cinnamon and stir for 1 minute."],
+   "pl": ["Zeszklij cebulę", "W garnku zostaw około 1 łyżki tłuszczu, resztę odlej. Smaż cebulę na średnim ogniu 8 minut, aż zmięknie. Dodaj czosnek, imbir, kmin i cynamon i mieszaj 1 minutę."]},
+  {"timer": 40,
+   "en": ["Braise the chicken", "Pour in the saffron stock and scrape up everything stuck to the bottom. Return the chicken to the pot, skin-side up, with its juices. Cover and cook over low heat for 40 minutes."],
+   "pl": ["Duś pod przykryciem", "Wlej bulion z szafranem i łyżką zeskrob z dna wszystko, co przywarło. Włóż udka skórą do góry i dolej sok z talerza. Przykryj i duś na małym ogniu 40 minut."]},
+  {"timer": 12,
+   "en": ["Add the lemon and olives", "Tuck the preserved lemon and olives in between the pieces of chicken. Cook uncovered for 10–12 minutes, until the sauce thickens slightly and the meat comes away from the bone easily, well above 74°C inside."],
+   "pl": ["Dodaj cytrynę i oliwki", "Między kawałki kurczaka włóż kiszoną cytrynę i oliwki. Duś bez przykrycia 10–12 minut, aż sos lekko zgęstnieje, a mięso będzie łatwo odchodzić od kości. W środku powinno mieć sporo ponad 74°C."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Stir the lemon juice and most of the coriander and parsley into the sauce. Taste, and only now add salt if it is needed. Scatter with the remaining herbs and serve with bread for mopping up the sauce."],
+   "pl": ["Dopraw i podaj", "Do sosu wmieszaj sok z cytryny i większość kolendry i natki. Spróbuj i dopiero teraz w razie potrzeby dosól. Posyp resztą ziół i podaj z chlebem do maczania w sosie."]}
+ ]
+}

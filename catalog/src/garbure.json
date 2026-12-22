@@ -1,0 +1,77 @@
+{
+ "slug": "garbure",
+ "category": "Soup",
+ "country": "France",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 35, "cook": 170, "rest": 720},
+ "serves": 8,
+ "kcal_est": 470,
+ "en": {
+  "title": "Garbure",
+  "subtitle": "Thick Gascon soup of savoy cabbage, beans, ham hock and confit duck",
+  "cuisine": "French",
+  "tags": ["one pot", "duck", "winter", "slow-cooked"],
+  "intro": "A spoon should stand up in a proper garbure, or so they say in Gascony. It is a farmhouse pot in which cabbage, beans and roots cook with a ham hock and whatever duck confit is left in the jar. Old hands finish by pouring a little red wine into the last of the broth and drinking it straight from the plate; this is called faire chabrot.",
+  "chef_tip": "Hocks differ a lot in saltiness. Taste the water after the first 20 minutes: if it is already sharply salty, pour it away and go on with fresh hot water. Add salt only at the very end, if at all.",
+  "make_ahead": "Better on the second day. Keeps for 3 days in the fridge; bring it slowly to the boil and loosen it with a little water.",
+  "pairing": "A dark, tannic red such as Madiran, or a glass of dry cider.",
+  "inspired_by": "farmhouse cooking in Gascony and Béarn"
+ },
+ "pl": {
+  "title": "Garbure",
+  "subtitle": "Gęsta gaskońska zupa z kapustą włoską, fasolą, golonką i kaczką confit",
+  "cuisine": "francuska",
+  "tags": ["z jednego garnka", "kaczka", "zima", "długo gotowane"],
+  "intro": "W Gaskonii mówią, że w dobrej garbure łyżka stoi. To wiejska zupa z kapusty, fasoli i warzyw korzeniowych, a gotuje się ją na golonce i na tym, co zostało w słoju z kaczką confit. Starsi gospodarze na koniec dolewają do resztki wywaru trochę czerwonego wina i wypijają go prosto z talerza. Nazywa się to faire chabrot.",
+  "chef_tip": "Jedna golonka jest słona, a druga bardzo słona. Spróbuj wody po pierwszych 20 minutach i jeśli już wtedy jest ostro słona, wylej ją i wlej świeżą, gorącą. Sól dodawaj dopiero na końcu, o ile w ogóle będzie potrzebna.",
+  "make_ahead": "Następnego dnia jest jeszcze lepsza. W lodówce wytrzyma 3 dni. Podgrzewaj ją powoli do zagotowania i rozrzedź odrobiną wody.",
+  "pairing": "Ciemne, taniczne czerwone wino, np. madiran, albo szklanka wytrawnego cydru.",
+  "inspired_by": "wiejska kuchnia Gaskonii i Bearnu"
+ },
+ "ingredients": [
+  {"en": "For the pot", "pl": "Zupa", "items": [
+   [150, "g", "dried white beans", "soaked overnight", "biała fasola sucha", "namoczona przez noc"],
+   [900, "g", "pork knuckle", "1 smoked or cured ham hock, bone in", "golonka wieprzowa", "1 sztuka, wędzona albo peklowana, z kością"],
+   [3000, "ml", "cold water", "plus more for soaking", "zimna woda", "i więcej do namoczenia fasoli"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "thyme sprigs", "", "gałązki tymianku", ""],
+   [2, "", "confit duck legs", "about 200 g each, from a jar, tin or vacuum pack", "udka z kaczki confit", "po ok. 200 g, ze słoika, puszki lub pakowane próżniowo"],
+   [1, "", "onion", "about 150 g, chopped", "cebula", "ok. 150 g, posiekana"],
+   [1, "", "leek", "about 200 g, sliced", "por", "ok. 200 g, w plasterkach"],
+   [4, "", "garlic cloves", "sliced", "ząbki czosnku", "w plasterkach"],
+   [3, "", "carrots", "about 300 g in total, thickly sliced", "marchewki", "razem ok. 300 g, w grubych plastrach"],
+   [250, "g", "turnips", "or swede, in 2 cm cubes", "rzepa biała", "albo brukiew, w kostce 2 cm"],
+   [400, "g", "waxy potatoes", "in 3 cm chunks", "ziemniaki sałatkowe", "w kawałkach po 3 cm"],
+   [500, "g", "savoy cabbage", "about half a head, cut into 2 cm ribbons", "kapusta włoska", "ok. pół główki, w paskach szerokości 2 cm"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"],
+   [null, "", "fine sea salt", "to taste, if needed", "drobna sól morska", "do smaku, jeśli będzie potrzebna"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [400, "g", "country bread", "in 8 thick slices, toasted", "chleb wiejski", "8 grubych kromek, opieczonych"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the beans", "Cover the beans generously with cold water and leave for 12 hours. Drain and rinse them before cooking."],
+   "pl": ["Namocz fasolę", "Zalej fasolę dużą ilością zimnej wody i zostaw na 12 godzin. Przed gotowaniem odcedź ją i opłucz."]},
+  {"timer": 90,
+   "en": ["Start the hock and beans", "Put the pork knuckle (the hock) and beans in a pot of at least 7 litres with the 3000 ml of cold water, the bay leaves and thyme. Bring to the boil, let it bubble for 10 minutes and skim. Lower the heat and simmer, partly covered, for about 80 minutes, until the beans are nearly tender."],
+   "pl": ["Nastaw golonkę z fasolą", "Do garnka o pojemności co najmniej 7 litrów włóż golonkę i fasolę, wlej 3000 ml zimnej wody, dodaj liście laurowe i tymianek. Zagotuj, trzymaj na mocnym ogniu 10 minut i zbierz szumowiny. Zmniejsz ogień i gotuj pod uchyloną pokrywką ok. 80 minut, aż fasola będzie prawie miękka."]},
+  {"timer": 12,
+   "en": ["Soften the onion and leek", "Scrape the fat off the confit duck legs. Heat 2 tablespoons of it in a frying pan and soften the onion, leek and garlic over a medium heat for 12 minutes, without browning. Keep the rest of the fat for roasting potatoes."],
+   "pl": ["Zeszklij cebulę i pora", "Zbierz z udek confit tłuszcz, w którym się przechowywały. Rozgrzej 2 łyżki na patelni i duś cebulę, pora i czosnek na średnim ogniu 12 minut, tak żeby się nie zrumieniły. Reszta tłuszczu przyda się do pieczenia ziemniaków."]},
+  {"timer": 20,
+   "en": ["Add the roots", "Tip the onion mixture into the pot together with the carrots and turnips. Simmer for 20 minutes."],
+   "pl": ["Dodaj warzywa korzeniowe", "Przełóż zawartość patelni do garnka, dorzuć marchewki i rzepę. Gotuj 20 minut na małym ogniu."]},
+  {"timer": 35,
+   "en": ["Add the cabbage and potatoes", "Leave the hock in the pot. Add the potatoes and the cabbage, pushing the cabbage under as it wilts, and simmer for 35 minutes, until everything is soft and the broth has thickened. The hock is done when the meat comes away from the bone."],
+   "pl": ["Dołóż kapustę i ziemniaki", "Golonkę zostaw w garnku. Dorzuć ziemniaki i kapustę; gdy kapusta zacznie opadać, wciśnij ją pod powierzchnię. Gotuj 35 minut, aż wszystko zmięknie, a wywar zgęstnieje. Mięso golonki powinno już odchodzić od kości."]},
+  {"timer": 15,
+   "en": ["Pull the hock and warm the duck", "Lift out the hock and lay the duck legs on top of the soup. Cover and heat gently for 15 minutes. Meanwhile pull the hock meat into large pieces and throw away the skin and bone. Take the legs out, pull their meat from the bones and stir both meats into the soup."],
+   "pl": ["Obierz golonkę i podgrzej kaczkę", "Wyjmij golonkę, a na wierzchu zupy połóż udka z kaczki. Przykryj i grzej 15 minut na małym ogniu. Tymczasem podziel mięso z golonki na duże kawałki, skórę i kość wyrzuć. Wyjmij udka, oddziel mięso od kości i razem z golonką wmieszaj do zupy."]},
+  {"timer": null,
+   "en": ["Season and serve", "Crush a few potatoes and beans against the side of the pot if you want the soup thicker. Add plenty of pepper, and salt only if it needs it. Put a slice of toasted bread in each bowl and ladle the garbure over it."],
+   "pl": ["Dopraw i podaj", "Jeśli zupa ma być gęstsza, rozgnieć o ścianę garnka kilka ziemniaków i trochę fasoli. Dodaj sporo pieprzu, a sól tylko wtedy, gdy jej brakuje. Do każdego talerza włóż opieczoną kromkę chleba i zalej ją gorącą zupą."]}
+ ]
+}

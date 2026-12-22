@@ -1,0 +1,72 @@
+{
+ "slug": "musakhan",
+ "category": "Main",
+ "country": "Palestine",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 70, "rest": 30},
+ "serves": 4,
+ "kcal_est": 1230,
+ "en": {
+  "title": "Musakhan",
+  "subtitle": "Roast chicken on flatbread with soft sumac onions, olive oil and toasted nuts",
+  "cuisine": "Palestinian",
+  "tags": ["chicken", "roast", "autumn", "sharing"],
+  "intro": "Palestinian families make musakhan after the olive harvest, when there is fresh oil to taste and no reason to be careful with it. A kilo of onions cooks down slowly until sweet, sumac turns them purple and sour, and the bread below drinks up the oil and chicken juices. Everyone tears off a piece and eats with their hands.",
+  "chef_tip": "Sumac should be dark red and smell sour; old brown sumac tastes of dust. Taboon bread is thick and dimpled, so choose large naan breads or thick Turkish flatbreads, not thin wraps, which fall apart under the onions.",
+  "make_ahead": "The onions keep for 4 days in the fridge, and the chicken can sit in its spices overnight. Put the breads together just before the last ten minutes in the oven.",
+  "pairing": "Plain yoghurt and a chopped cucumber and tomato salad, with ayran or mint tea.",
+  "inspired_by": "the olive harvest in Palestinian villages"
+ },
+ "pl": {
+  "title": "Musakhan",
+  "subtitle": "Pieczony kurczak na chlebku z cebulą duszoną na oliwie, sumakiem i orzeszkami",
+  "cuisine": "palestyńska",
+  "tags": ["kurczak", "pieczeń", "jesień", "do dzielenia się"],
+  "intro": "Musakhan robi się po zbiorach oliwek, kiedy jest świeża oliwa i nikt jej nie wydziela łyżeczką. Kilogram cebuli dusi się w niej powoli, aż będzie słodka, a sumak dodaje kwasu i barwi ją na fioletowo. Chleb pod spodem wciąga oliwę i sok z kurczaka, dlatego znika z półmiska pierwszy. Je się rękami, odrywając kawałek po kawałku.",
+  "chef_tip": "Dobry sumak jest ciemnoczerwony i pachnie kwaśno, a stary i zbrązowiały smakuje jak kurz. Chleb taboon jest gruby, dlatego zastąp go dużym chlebkiem naan albo grubym chlebkiem tureckim. Cienki rozmięknie pod cebulą.",
+  "make_ahead": "Cebula postoi w lodówce 4 dni, a kurczak może leżeć w przyprawach przez noc. Chlebki składaj dopiero przed ostatnimi dziesięcioma minutami pieczenia.",
+  "pairing": "Jogurt naturalny i sałatka z ogórka i pomidorów, do picia ajran albo herbata miętowa.",
+  "inspired_by": "zbiory oliwek w palestyńskich wsiach"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [1200, "g", "chicken legs", "4 pieces, about 300 g each", "ćwiartki z kurczaka", "4 sztuki, po ok. 300 g"],
+   [1, "tsp", "ground allspice", "", "ziele angielskie mielone", ""],
+   [0.5, "tsp", "ground cardamom", "", "kardamon mielony", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [2.5, "tsp", "fine sea salt", "for the whole recipe", "drobna sól morska", "na cały przepis"]
+  ]},
+  {"en": "For the onions", "pl": "Cebula", "items": [
+   [6, "", "onions", "about 1000 g in total, sliced 5 mm thick", "cebul", "razem ok. 1000 g, w piórkach grubości 5 mm"],
+   [120, "ml", "extra virgin olive oil", "for the onions and the chicken", "oliwa z oliwek extra virgin", "do cebuli i kurczaka"],
+   [4, "tbsp", "sumac", "", "sumak", ""]
+  ]},
+  {"en": "For the bread and topping", "pl": "Chlebki i dodatki", "items": [
+   [4, "", "flatbreads", "thick, taboon type, about 100 g each", "podpłomyki (płaskie chlebki)", "grube, w typie taboon, po ok. 100 g"],
+   [30, "g", "pine nuts", "", "orzeszki piniowe", ""],
+   [40, "g", "blanched almonds", "", "migdały blanszowane", ""],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Season the chicken", "Rub the chicken with 2 tbsp of the olive oil, 1 tbsp of the sumac, the allspice, cardamom, pepper and 1.5 tsp of the salt. Leave for 30 minutes at room temperature."],
+   "pl": ["Przypraw kurczaka", "Natrzyj ćwiartki 2 łyżkami oliwy, 1 łyżką sumaku, zielem angielskim, kardamonem, pieprzem i 1,5 łyżeczki soli. Odstaw na 30 minut w temperaturze pokojowej."]},
+  {"timer": 50,
+   "en": ["Roast the chicken", "Heat the oven to 190°C fan. Roast the chicken skin side up in a deep tin for about 50 minutes, until the skin is brown and the thickest part of the thigh reaches at least 74°C. Keep the juices in the tin."],
+   "pl": ["Upiecz kurczaka", "Rozgrzej piekarnik do 190°C z termoobiegiem. Ułóż ćwiartki skórą do góry w głębokiej blasze i piecz ok. 50 minut. Skórka ma się zrumienić, a mięso w najgrubszym miejscu udka osiągnąć co najmniej 74°C. Sosu z blachy nie wylewaj."]},
+  {"timer": 40,
+   "en": ["Cook the onions slowly", "Meanwhile warm the remaining olive oil in a wide pan. Add the onions and the remaining salt, cover and cook over a low heat for 20 minutes, then uncover and cook for 20 minutes more. They should be very soft and sweet but not brown."],
+   "pl": ["Uduś cebulę", "Kiedy kurczak się piecze, podgrzej resztę oliwy na szerokiej patelni. Wrzuć cebulę, dodaj resztę soli i duś pod przykryciem na małym ogniu 20 minut, a potem jeszcze 20 minut bez pokrywki. Cebula ma być bardzo miękka i słodka, ale nie brązowa."]},
+  {"timer": 4,
+   "en": ["Add sumac, toast the nuts", "Take the onions off the heat and stir in the remaining 3 tbsp of sumac. Toast the almonds in a dry pan for 2 minutes, add the pine nuts and stir for another 2 minutes, until golden."],
+   "pl": ["Dodaj sumak, upraż orzechy", "Zdejmij cebulę z ognia i wmieszaj pozostałe 3 łyżki sumaku. Na suchej patelni praż migdały 2 minuty, dorzuć orzeszki piniowe i mieszaj jeszcze 2 minuty, aż wszystko się zezłoci."]},
+  {"timer": 10,
+   "en": ["Bake the breads", "Drag the top of each flatbread through the juices in the tin and lay them on two baking trays. Spread with the onions and their oil, right to the edges, and set a chicken leg on each. Bake for about 10 minutes, until the rims are crisp."],
+   "pl": ["Zapiecz chlebki", "Chlebki przeciągnij wierzchem po sosie z pieczenia i rozłóż na dwóch blachach. Rozłóż na nich cebulę z oliwą, aż po same brzegi, a na wierzch połóż po jednej ćwiartce. Zapiekaj ok. 10 minut, aż brzegi zrobią się chrupiące."]},
+  {"timer": null,
+   "en": ["Serve hot", "Scatter with the almonds, pine nuts and parsley and spoon over any juices left in the tin. Serve straight away, one bread per person, or stack them on a big platter for everyone to tear."],
+   "pl": ["Podaj od razu", "Posyp migdałami, orzeszkami i natką, polej resztką sosu z blachy. Podawaj gorące, po jednym chlebku na osobę, albo ułóż wszystkie na dużym półmisku, niech każdy rwie sam."]}
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "slug": "brotchan-foltchep",
+ "category": "Soup",
+ "country": "Ireland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 260,
+ "en": {
+  "title": "Brotchán Foltchep",
+  "subtitle": "Irish leek soup with milk, thickened with toasted oats and left unblended",
+  "cuisine": "Irish",
+  "tags": ["light", "vegetables", "budget", "one pot"],
+  "intro": "Long before potatoes reached Ireland, soups there were thickened with oats, and this is one of the old ones: leeks, oatmeal, milk and little else. The oats cook down to a light, creamy broth while the leeks stay in soft rings. It tastes mild and slightly sweet, with butter and nutmeg behind it.",
+  "chef_tip": "Pinhead oatmeal gives a chewier soup and is the older choice: use the same weight, but simmer it for 35–40 minutes and add more stock. In Poland rolled oats (płatki owsiane górskie) are the easiest to find; instant ones turn to glue.",
+  "make_ahead": "It keeps for 2 days in the fridge but thickens to a porridge. Loosen it with milk or stock and warm it slowly without boiling.",
+  "pairing": "Brown soda bread with salted butter, and a glass of dry cider or buttermilk.",
+  "inspired_by": "old Irish country kitchens"
+ },
+ "pl": {
+  "title": "Brotchán foltchep",
+  "subtitle": "Irlandzka zupa z porów na mleku, zagęszczona płatkami owsianymi",
+  "cuisine": "irlandzka",
+  "tags": ["lekkie", "warzywa", "tanie", "z jednego garnka"],
+  "intro": "Zanim do Irlandii trafiły ziemniaki, zupy zagęszczało się owsem. Ta jest właśnie z tamtych czasów: pory, płatki, mleko i prawie nic więcej. Owies się rozgotowuje i zupa robi się lekko kremowa, a pory zostają w miękkich krążkach, bo zupy się nie miksuje. Smakuje łagodnie i trochę słodko, a gałka muszkatołowa przyjemnie ją rozgrzewa.",
+  "chef_tip": "Weź płatki owsiane górskie, bo z błyskawicznych zrobi się klej. Najstarsza wersja jest na krojonym owsie (steel cut): daj go tyle samo, ale gotuj 35–40 minut i dolej więcej bulionu.",
+  "make_ahead": "W lodówce wytrzyma 2 dni, tyle że zgęstnieje jak owsianka. Rozrzedź ją mlekiem lub bulionem i podgrzewaj powoli, nie doprowadzając do wrzenia.",
+  "pairing": "Ciemny chleb sodowy ze słonym masłem i szklanka maślanki albo wytrawny cydr.",
+  "inspired_by": "dawna kuchnia irlandzkiej wsi"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [3, "", "leeks", "about 750 g in total, 500 g once trimmed", "pory", "łącznie ok. 750 g, 500 g po oczyszczeniu"],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [50, "g", "rolled oats", "not instant", "płatki owsiane", "górskie, nie błyskawiczne"],
+   [700, "ml", "vegetable stock", "hot", "bulion warzywny", "gorący"],
+   [400, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [null, "", "water", "to thin the soup if needed", "woda", "do rozrzedzenia, jeśli trzeba"],
+   [0.5, "tsp", "fine sea salt", "less if the stock is salty", "drobna sól morska", "mniej, jeśli bulion jest słony"],
+   [0.25, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [0.25, "tsp", "ground white pepper", "", "biały pieprz mielony", ""],
+   [15, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Clean and slice the leeks", "Cut off the roots and the tough dark tops. Slit the leeks lengthwise down to the white part, rinse out the grit under running water and slice them 1 cm thick, keeping the tender green."],
+   "pl": ["Oczyść i pokrój pory", "Odetnij korzonki i twarde, ciemnozielone liście. Natnij pory wzdłuż aż do białej części, wypłucz piasek pod bieżącą wodą i pokrój w plasterki grubości 1 cm. Delikatną zieloną część też wykorzystaj."]},
+  {"timer": 10,
+   "en": ["Sweat the leeks", "Melt the butter in a heavy pot over a low heat. Add the leeks with half of the salt, cover and cook for 10 minutes, stirring twice, until they are soft and glossy. They must not brown."],
+   "pl": ["Uduś pory", "W garnku z grubym dnem rozpuść masło na małym ogniu. Wrzuć pory, dodaj połowę soli i duś 10 minut pod przykryciem. Zamieszaj ze dwa razy i pilnuj, żeby się nie zrumieniły, bo zgorzknieją."]},
+  {"timer": 3,
+   "en": ["Toast the oats", "Sprinkle in the oats, raise the heat to medium and stir for 3 minutes, until they are coated in butter and smell nutty. Toasting keeps them from clumping in the liquid."],
+   "pl": ["Podpraż płatki", "Wsyp płatki, zwiększ ogień do średniego i mieszaj przez 3 minuty. Mają wchłonąć masło i zapachnieć orzechami. Dzięki temu nie zbiją się potem w grudki."]},
+  {"timer": 20,
+   "en": ["Simmer gently", "Pour in the hot stock and the milk, stirring. Bring just to the boil, then simmer over a low heat, partly covered, for 20 minutes. Stir from time to time, because oats and milk like to catch on the bottom."],
+   "pl": ["Gotuj na małym ogniu", "Mieszając, wlej gorący bulion i mleko. Zagotuj, od razu zmniejsz ogień i gotuj 20 minut pod uchyloną pokrywką. Co jakiś czas zamieszaj od dna, bo mleko z owsem lubi się przypalić."]},
+  {"timer": null,
+   "en": ["Season and serve", "The soup should be as thick as single cream; add a little water if it has gone further. Season with the nutmeg, white pepper and as much of the remaining salt as it needs. Stir in most of the parsley and scatter the rest over the bowls."],
+   "pl": ["Dopraw i podaj", "Zupa powinna mieć gęstość płynnej śmietanki, a jeśli jest gęstsza, dolej trochę wody. Dodaj gałkę, biały pieprz i tyle z reszty soli, ile trzeba. Wmieszaj większość natki, pozostałą posyp zupę w miskach."]}
+ ]
+}

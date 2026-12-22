@@ -1,0 +1,68 @@
+{
+ "slug": "caldo-verde",
+ "category": "Soup",
+ "country": "Portugal",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 400,
+ "en": {
+  "title": "Caldo Verde",
+  "subtitle": "Potato soup with finely shredded greens and smoked sausage",
+  "cuisine": "Portuguese",
+  "tags": ["comfort food", "budget", "potatoes", "autumn"],
+  "intro": "A smooth potato soup, plenty of greens cut as fine as grass and a few slices of smoky sausage. Caldo verde comes from the Minho in the north of Portugal, but the whole country eats it, at home and late at night after parties. It needs no stock, because the sausage simmers with the potatoes and flavours the water.",
+  "chef_tip": "Outside Portugal, use mild Spanish cooking chorizo, or any good smoked pork sausage with half a teaspoon of smoked paprika. Kale stands in for the Portuguese couve galega; spring greens are even closer.",
+  "make_ahead": "The potato base keeps for 2 days in the fridge. Add the kale only when you reheat it, or it will lose its colour.",
+  "pairing": "Cornbread or a thick slice of country bread, and a glass of vinho verde.",
+  "inspired_by": "home cooking of the Minho"
+ },
+ "pl": {
+  "title": "Caldo verde",
+  "subtitle": "Portugalska zupa ziemniaczana z jarmużem i wędzoną kiełbasą",
+  "cuisine": "portugalska",
+  "tags": ["comfort food", "tanie", "ziemniaki", "jesień"],
+  "intro": "Gładka zupa ziemniaczana, dużo jarmużu pokrojonego cienko jak trawa i kilka plasterków kiełbasy z wędzoną papryką. Caldo verde pochodzi z regionu Minho na północy Portugalii, ale jada się ją w całym kraju, w domu i nad ranem, po imprezie. Nie potrzebuje bulionu, bo kiełbasa gotuje się razem z ziemniakami i oddaje smak wodzie.",
+  "chef_tip": "Chouriço zastąpisz łagodnym hiszpańskim chorizo do gotowania albo dobrą polską kiełbasą wędzoną: dodaj wtedy do zupy pół łyżeczki wędzonej papryki. Jarmuż zastępuje tu portugalską kapustę couve galega, a latem możesz wziąć liście młodej kapusty.",
+  "make_ahead": "Zupę bez jarmużu możesz ugotować 2 dni wcześniej i trzymać w lodówce. Jarmuż dodaj dopiero po odgrzaniu, żeby nie stracił koloru.",
+  "pairing": "Chleb kukurydziany albo gruba kromka wiejskiego, a do tego kieliszek vinho verde.",
+  "inspired_by": "kuchnia domowa regionu Minho"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [3, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "onion", "chopped", "cebula", "posiekana"],
+   [3, "", "garlic cloves", "sliced", "ząbki czosnku", "pokrojone w plasterki"],
+   [600, "g", "floury potatoes", "peeled and diced", "ziemniaki mączyste", "obrane, pokrojone w kostkę"],
+   [150, "g", "chouriço", "in one piece", "chouriço", "portugalska wędzona kiełbasa z papryką, w kawałku"],
+   [1200, "ml", "water", "", "woda", ""],
+   [200, "g", "curly kale", "weighed without the stems", "jarmuż", "waga bez łodyg"],
+   [1, "tsp", "fine sea salt", "", "sól", ""],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "tbsp", "extra virgin olive oil", "for drizzling", "oliwa z oliwek extra virgin", "do skropienia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 7,
+   "en": ["Soften the onion", "Heat 3 tbsp olive oil in a large pan and cook the onion over medium heat for 5–6 minutes, until translucent. Add the garlic and cook for another minute."],
+   "pl": ["Zeszklij cebulę", "W dużym garnku rozgrzej 3 łyżki oliwy i smaż cebulę 5–6 minut na średnim ogniu, aż się zeszkli. Dodaj czosnek i smaż jeszcze minutę."]},
+  {"timer": 20,
+   "en": ["Boil the potatoes and sausage", "Add the potatoes, the whole piece of chouriço, the water and 1 tsp salt. Bring to the boil and simmer over low heat for about 20 minutes, until the potatoes fall apart when pressed."],
+   "pl": ["Ugotuj ziemniaki z kiełbasą", "Dodaj ziemniaki i chouriço w całości, wlej wodę i wsyp 1 łyżeczkę soli. Zagotuj, zmniejsz ogień i gotuj około 20 minut, aż ziemniaki zaczną się rozpadać pod naciskiem łyżki."]},
+  {"timer": null,
+   "en": ["Shred the kale", "Meanwhile, stack the kale leaves a few at a time, roll them up tightly and slice across as thinly as you can, 1–2 mm. Thin shreds cook in minutes and are easy to eat with a spoon."],
+   "pl": ["Poszatkuj jarmuż", "W tym czasie składaj po kilka liści jarmużu, zwijaj w ciasny rulon i krój w poprzek najcieniej, jak potrafisz, na paseczki szerokości 1–2 mm. Tak cienko pokrojony zmięknie w kilka minut i łatwo go nabrać łyżką."]},
+  {"timer": null,
+   "en": ["Blend the soup", "Take out the sausage and slice it thinly. Blend the soup until smooth. It should be like thin cream; add a little hot water if it is too thick."],
+   "pl": ["Zmiksuj zupę", "Wyjmij kiełbasę i pokrój w cienkie plasterki. Zupę zmiksuj na gładko. Ma mieć konsystencję rzadkiej śmietanki, więc jeśli wyszła za gęsta, dolej trochę gorącej wody."]},
+  {"timer": 5,
+   "en": ["Cook the kale", "Bring the soup back to the boil, stir in the kale and cook uncovered for 3–5 minutes, until tender but still bright green. Season with pepper and more salt if needed."],
+   "pl": ["Dodaj jarmuż", "Ponownie zagotuj zupę, wsyp jarmuż i gotuj bez przykrycia 3–5 minut, aż zmięknie, ale nie straci żywej zieleni. Dopraw pieprzem i w razie potrzeby solą."]},
+  {"timer": null,
+   "en": ["Serve", "Put a few slices of chouriço in each bowl, ladle over the soup and drizzle with 1 tbsp extra virgin olive oil, shared between the bowls."],
+   "pl": ["Podaj", "Do każdej miski włóż kilka plasterków chouriço, wlej zupę i skrop oliwą extra virgin (1 łyżka na wszystkie porcje)."]}
+ ]
+}

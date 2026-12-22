@@ -1,0 +1,69 @@
+{
+ "slug": "nauryz-kozhe",
+ "category": "Soup",
+ "country": "Kazakhstan",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 150, "rest": 570},
+ "serves": 8,
+ "kcal_est": 250,
+ "en": {
+  "title": "Nauryz Kozhe",
+  "subtitle": "Cool, tangy new year soup of beef, four grains and kefir",
+  "cuisine": "Kazakh",
+  "tags": ["cold soup", "beef", "new year", "spring"],
+  "intro": "Kazakhs cook a big pot of this pale soup for Nauryz, the spring new year on 22 March, and offer a bowl to everyone who calls. By custom it has seven ingredients; here they are beef, wheat, barley, millet, rice, kefir and salt, with water not counted. It tastes sour and milky, with chewy grains and soft pieces of meat.",
+  "chef_tip": "Let the pot cool until you can hold your hand against it before the kefir goes in, otherwise the kefir curdles into grains. Kazakh cooks often keep the soup until the next day, when it is thicker and more sour.",
+  "make_ahead": "It keeps for 3 days in the fridge. The grains go on drinking up liquid, so thin it with cold kefir or water and check the salt again.",
+  "pairing": "Warm baursak and black tea with milk.",
+  "inspired_by": "the Nauryz spring festival"
+ },
+ "pl": {
+  "title": "Nauryz-koże",
+  "subtitle": "Chłodna, kwaskowa zupa noworoczna z wołowiną, czterema zbożami i kefirem",
+  "cuisine": "kazachska",
+  "tags": ["chłodnik", "wołowina", "Nowy Rok", "wiosna"],
+  "intro": "22 marca Kazachowie świętują Nauryz, wiosenny nowy rok. Gotują wtedy wielki garnek tej jasnej zupy i częstują nią każdego, kto zajrzy. Składników według zwyczaju jest siedem. Tu są to wołowina, pszenica, jęczmień, kasza jaglana, ryż, kefir i sól, a wody się nie liczy. Smakuje trochę jak chłodnik, tylko z mięsem i sprężystymi ziarnami.",
+  "chef_tip": "Kefir wlej dopiero wtedy, gdy możesz spokojnie przyłożyć dłoń do garnka. W gorącej zupie się zetnie i zrobią się grudki. W Kazachstanie zupę często zostawia się do następnego dnia, bo wtedy jest gęstsza i kwaśniejsza.",
+  "make_ahead": "W lodówce postoi 3 dni. Ziarna wciąż chłoną płyn, więc przed podaniem rozrzedź ją zimnym kefirem albo wodą i sprawdź, czy nie brakuje soli.",
+  "pairing": "Ciepłe baursaki i czarna herbata z mlekiem.",
+  "inspired_by": "wiosenne święto Nauryz"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [80, "g", "wheat berries", "", "pszenica (ziarno)", ""],
+   [500, "g", "beef shin", "in one piece", "pręga wołowa", "w jednym kawałku"],
+   [2200, "ml", "cold water", "", "zimna woda", ""],
+   [60, "g", "pearl barley", "", "kasza jęczmienna perłowa", ""],
+   [60, "g", "millet", "", "kasza jaglana", ""],
+   [50, "g", "short-grain rice", "", "ryż krótkoziarnisty", ""],
+   [2.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To finish", "pl": "Do zabielenia", "items": [
+   [1000, "ml", "kefir", "full-fat, or thick ayran", "kefir", "jak najtłustszy; może być gęsty ajran"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 480,
+   "en": ["Soak the wheat", "Cover the wheat berries with cold water and leave for 8 hours or overnight. Drain."],
+   "pl": ["Namocz pszenicę", "Zalej pszenicę zimną wodą i zostaw na 8 godzin albo na całą noc. Odcedź."]},
+  {"timer": 90,
+   "en": ["Simmer the beef", "Put the beef in a large pot with 2200 ml of cold water. Bring slowly to the boil, skim off all the foam, add 1 1/2 teaspoons of salt and simmer over low heat for 90 minutes, partly covered."],
+   "pl": ["Ugotuj wołowinę", "Włóż wołowinę do dużego garnka i zalej 2200 ml zimnej wody. Powoli zagotuj, starannie zbierz pianę i wsyp 1 1/2 łyżeczki soli. Gotuj 90 minut na małym ogniu, z uchyloną pokrywką."]},
+  {"timer": 35,
+   "en": ["Add wheat and barley", "Add the soaked wheat and the rinsed barley to the pot, still with the meat in it, and simmer for 35 minutes. Stir from time to time, as barley likes to stick."],
+   "pl": ["Dodaj pszenicę i jęczmień", "Do garnka z mięsem wsyp namoczoną pszenicę i opłukaną kaszę jęczmienną. Gotuj 35 minut i co jakiś czas zamieszaj, bo kasza lubi przywierać do dna."]},
+  {"timer": 20,
+   "en": ["Add millet and rice", "Rinse the millet in a sieve under very hot running water to take away its bitterness, and rinse the rice too. Add both to the soup and cook for 20 minutes, until all the grains are soft."],
+   "pl": ["Dosyp kaszę jaglaną i ryż", "Wypłucz kaszę jaglaną na sicie pod bardzo gorącą wodą, żeby straciła goryczkę. Ryż też opłucz. Wsyp jedno i drugie do zupy i gotuj 20 minut, aż wszystkie ziarna będą miękkie."]},
+  {"timer": 90,
+   "en": ["Dice the meat and cool", "Take out the beef, cut it into small dice and return it to the pot. Stir in the remaining teaspoon of salt. Let the soup cool for about 90 minutes, to below 40°C; stand the pot in cold water to speed this up."],
+   "pl": ["Pokrój mięso i wystudź", "Wyjmij wołowinę, pokrój w drobną kostkę i włóż z powrotem. Wsyp pozostałą łyżeczkę soli. Studź zupę około 90 minut, aż będzie miała mniej niż 40°C. Szybciej pójdzie, jeśli wstawisz garnek do zimnej wody."]},
+  {"timer": null,
+   "en": ["Stir in the kefir", "Whisk the kefir until smooth and loosen it with two ladles of the lukewarm soup. Pour it into the pot in a thin stream, stirring. The soup should be as thick as pouring cream; add a little cold water if it is heavier."],
+   "pl": ["Wlej kefir", "Rozmieszaj kefir trzepaczką na gładko i rozprowadź dwiema chochlami letniej zupy. Wlewaj do garnka cienkim strumieniem, cały czas mieszając. Zupa ma mieć gęstość śmietanki. Jeśli jest gęstsza, dolej trochę zimnej wody."]},
+  {"timer": null,
+   "en": ["Taste and serve", "Taste once more: the soup should be clearly sour and well salted. Serve lukewarm or cool, in small deep bowls, with some meat in every portion."],
+   "pl": ["Spróbuj i podaj", "Spróbuj jeszcze raz. Powinna być wyraźnie kwaśna i dobrze posolona. Podawaj letnią albo schłodzoną, w małych głębokich miseczkach, tak żeby w każdej znalazło się mięso."]}
+ ]
+}

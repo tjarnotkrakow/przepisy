@@ -1,0 +1,68 @@
+{
+ "slug": "daifuku",
+ "category": "Dessert",
+ "country": "Japan",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 25, "rest": 20},
+ "serves": 10,
+ "kcal_est": 170,
+ "en": {
+  "title": "Strawberry Daifuku",
+  "subtitle": "Soft mochi filled with sweet red bean paste and a whole strawberry",
+  "cuisine": "Japanese",
+  "tags": ["fruit", "steamed", "snack", "spring"],
+  "intro": "In Japan strawberry daifuku, or ichigo daifuku, appears in sweet shops in late winter and spring, when strawberries are in season. Under the soft, stretchy rice dough there is a layer of sweet bean paste and then a cold, juicy, slightly sharp strawberry. Eat them on the day you make them, while the mochi is soft.",
+  "chef_tip": "Glutinous rice flour is sold in Asian shops and online; ordinary rice flour will not work, because the dough will not stretch. Dust the worktop and your hands generously with potato starch, as warm mochi sticks to everything.",
+  "make_ahead": "Daifuku are at their best within a few hours. Do not put them in the fridge, where the mochi goes hard; keep them covered in a cool place and eat them the same day. The strawberries can be wrapped in bean paste a few hours ahead.",
+  "pairing": "Green tea, ideally a bowl of matcha: its bitterness balances the sweet filling.",
+  "inspired_by": "Japanese wagashi sweets"
+ },
+ "pl": {
+  "title": "Daifuku z truskawkami",
+  "subtitle": "Miękkie mochi ze słodką pastą z czerwonej fasoli i całą truskawką w środku",
+  "cuisine": "japońska",
+  "tags": ["owoce", "na parze", "przekąska", "wiosna"],
+  "intro": "Daifuku z truskawkami, czyli ichigo daifuku, pojawiają się w japońskich cukierniach pod koniec zimy i wiosną, gdy jest tam sezon na truskawki. Pod miękkim, ciągnącym się ciastem ryżowym kryje się warstwa słodkiej pasty z fasoli, a w niej chłodna, soczysta, lekko kwaśna truskawka. Zjedz je tego samego dnia, póki mochi jest miękkie.",
+  "chef_tip": "Mąkę z ryżu kleistego kupisz w sklepie azjatyckim albo online. Zwykła mąka ryżowa się nie nada, bo ciasto nie będzie się ciągnąć. Blat i dłonie obficie oprósz mąką ziemniaczaną, bo ciepłe mochi klei się do wszystkiego.",
+  "make_ahead": "Daifuku są najlepsze w ciągu kilku godzin. Nie wkładaj ich do lodówki, bo mochi twardnieje. Trzymaj je pod przykryciem w chłodnym miejscu i zjedz tego samego dnia. Truskawki możesz oblepić pastą kilka godzin wcześniej.",
+  "pairing": "Zielona herbata, najlepiej matcha, której goryczka równoważy słodkie nadzienie.",
+  "inspired_by": "japońskie słodycze wagashi"
+ },
+ "ingredients": [
+  {"en": "For the mochi", "pl": "Mochi", "items": [
+   [150, "g", "glutinous rice flour", "shiratamako or mochiko", "mąka z ryżu kleistego", "shiratamako lub mochiko"],
+   [60, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [200, "ml", "water", "", "woda", ""],
+   [null, "", "pink food colouring gel", "a tiny drop, optional", "różowy barwnik spożywczy w żelu", "odrobina, można pominąć"],
+   [50, "g", "potato starch", "for dusting", "skrobia ziemniaczana", "czyli mąka ziemniaczana, do podsypywania"]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [300, "g", "sweet red bean paste (koshian)", "smooth, chilled", "słodka pasta z czerwonej fasoli (koshian)", "gładka, schłodzona"],
+   [10, "", "strawberries", "small, about 15 g each", "truskawek", "małych, po około 15 g"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the strawberries", "Choose small, ripe strawberries of a similar size. Wash them briefly, dry them thoroughly with kitchen paper and only then remove the hulls. Any water left on them would make the filling slippery."],
+   "pl": ["Przygotuj truskawki", "Wybierz małe, dojrzałe truskawki podobnej wielkości. Szybko je opłucz, dokładnie osusz papierowym ręcznikiem i dopiero wtedy usuń szypułki. Muszą być suche, inaczej pasta będzie się z nich ześlizgiwać."]},
+  {"timer": null,
+   "en": ["Wrap them in bean paste", "Divide the red bean paste into 10 portions of about 30 g. Flatten each one on your palm, put a strawberry in the middle and close the paste around it, leaving just the tip uncovered. Put in the fridge while you make the mochi."],
+   "pl": ["Oblep truskawki pastą", "Podziel pastę z fasoli na 10 porcji po około 30 g. Każdą rozpłaszcz na dłoni, na środku połóż truskawkę i oblep ją pastą tak, żeby wystawał tylko czubek. Wstaw do lodówki na czas robienia mochi."]},
+  {"timer": null,
+   "en": ["Mix the batter", "Whisk the glutinous rice flour with the sugar in a bowl. Add the water gradually, whisking until smooth. If you are using pink colouring, add the tiniest drop: the batter should be very pale."],
+   "pl": ["Wymieszaj ciasto", "W misce wymieszaj mąkę z ryżu kleistego z cukrem. Stopniowo wlewaj wodę, mieszając trzepaczką, aż masa będzie gładka. Jeśli używasz barwnika, dodaj go dosłownie odrobinę, bo ciasto ma być bladoróżowe."]},
+  {"timer": 25,
+   "en": ["Steam the mochi", "Pour the batter into a shallow heatproof dish and set it in a steamer over boiling water. Wrap the lid in a tea towel to catch the drips and steam for 20–25 minutes, stirring once with a wet spatula halfway through. The dough is ready when it is sticky and translucent, with no white patches."],
+   "pl": ["Ugotuj mochi na parze", "Przelej masę do płytkiego żaroodpornego naczynia i wstaw do parowaru nad wrzącą wodę. Pokrywkę owiń ściereczką, żeby woda nie kapała na ciasto. Gotuj na parze 20–25 minut, w połowie czasu raz zamieszaj mokrą szpatułką. Ciasto jest gotowe, gdy jest klejące i półprzezroczyste, bez białych plam."]},
+  {"timer": null,
+   "en": ["Divide the dough", "Dust the worktop generously with potato starch and tip the hot mochi onto it. Dust the top as well and leave for a few minutes until you can touch it. Fold it over several times until smooth, then cut into 10 pieces of about 40 g."],
+   "pl": ["Podziel ciasto", "Obficie oprósz blat mąką ziemniaczaną i wyłóż na niego gorące mochi. Posyp je też z wierzchu i odczekaj kilka minut, aż da się go dotknąć. Złóż ciasto kilka razy, żeby było gładkie, i podziel na 10 kawałków po około 40 g."]},
+  {"timer": null,
+   "en": ["Wrap the strawberries", "Flatten each piece of warm mochi into a disc about 9 cm across, a little thinner at the edges, and brush off any excess starch. Put a wrapped strawberry on it, tip down. Pull the dough up around it, pinch the edges together firmly and turn it seam side down."],
+   "pl": ["Zawiń truskawki w mochi", "Każdy kawałek ciepłego mochi rozpłaszcz na krążek o średnicy około 9 cm, trochę cieńszy przy brzegach, i strzep nadmiar mąki. Połóż na nim truskawkę w paście, czubkiem do dołu. Naciągnij ciasto dookoła, mocno zlep brzegi i odwróć zlepieniem do spodu."]},
+  {"timer": 20,
+   "en": ["Shape and rest", "Roll each daifuku lightly between your palms to even out the shape and dust with a little more starch. Leave at room temperature for 20 minutes, until completely cool, and serve the same day."],
+   "pl": ["Uformuj i odstaw", "Każde daifuku delikatnie obtocz w dłoniach, żeby było równe, i lekko oprósz mąką ziemniaczaną. Zostaw w temperaturze pokojowej na 20 minut, aż całkiem ostygną. Podaj tego samego dnia."]}
+ ]
+}

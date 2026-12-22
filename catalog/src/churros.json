@@ -1,0 +1,72 @@
+{
+ "slug": "churros",
+ "category": "Dessert",
+ "country": "Spain",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 40, "rest": 10},
+ "serves": 4,
+ "kcal_est": 560,
+ "en": {
+  "title": "Churros con chocolate",
+  "subtitle": "Fried dough sticks in cinnamon sugar with thick hot chocolate for dipping",
+  "cuisine": "Spanish",
+  "tags": ["fried", "chocolate", "breakfast", "street food"],
+  "intro": "In Spain churros are breakfast, an afternoon snack or the last stop after a long night out. The dough is only flour, boiling water, salt and a little oil, so everything depends on hot fat and good timing: crisp ridges outside, soft inside. The chocolate is for dipping as much as for drinking and should cling to the churro.",
+  "chef_tip": "Always use a star nozzle. The ridges are not just for looks: a smooth, thick piece of dough can burst in the hot oil. In Madrid churros usually come with plain sugar or none at all, so leave out the cinnamon if you like.",
+  "make_ahead": "The chocolate can be made up to 2 days ahead and reheated with a splash of milk. Churros cannot wait: they are at their best in the first ten minutes.",
+  "pairing": "Black coffee or café con leche; with the chocolate, a glass of cold water.",
+  "inspired_by": "the churrerías of Madrid"
+ },
+ "pl": {
+  "title": "Churros z czekoladą",
+  "subtitle": "Smażone paluszki z parzonego ciasta, obtoczone w cukrze z cynamonem, z gęstą czekoladą do maczania",
+  "cuisine": "hiszpańska",
+  "tags": ["smażone", "czekolada", "na śniadanie", "street food"],
+  "intro": "W Hiszpanii churros je się na śniadanie, na podwieczorek albo nad ranem, w drodze z imprezy. Ciasto to tylko mąka, wrzątek, sól i odrobina oliwy, więc wszystko zależy od smażenia: z wierzchu mają być chrupiące, w środku miękkie. Czekolada jest tak gęsta, że bardziej się w niej macza, niż ją pije.",
+  "chef_tip": "Zawsze używaj tylki w kształcie gwiazdki. Rowki nie są tylko dla ozdoby: gładki, gruby wałek ciasta może pęknąć i prysnąć gorącym olejem. W Madrycie churros najczęściej posypuje się samym cukrem albo niczym, więc cynamon możesz pominąć.",
+  "make_ahead": "Czekoladę możesz zrobić do 2 dni wcześniej i podgrzać z odrobiną mleka. Churros nie mogą czekać, najlepsze są przez pierwsze dziesięć minut.",
+  "pairing": "Czarna kawa albo kawa z mlekiem, a do czekolady szklanka zimnej wody.",
+  "inspired_by": "madryckie churrerías"
+ },
+ "ingredients": [
+  {"en": "For the churros", "pl": "Churros", "items": [
+   [250, "ml", "water", "", "woda", ""],
+   [200, "g", "plain flour", "sifted", "mąka pszenna", "przesiana"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [null, "", "sunflower oil", "for deep-frying", "olej słonecznikowy", "do głębokiego smażenia"]
+  ]},
+  {"en": "For the cinnamon sugar", "pl": "Cukier cynamonowy", "items": [
+   [3, "tbsp", "caster sugar", "", "drobny cukier", ""],
+   [1, "tsp", "ground cinnamon", "", "mielony cynamon", ""]
+  ]},
+  {"en": "For the hot chocolate", "pl": "Gorąca czekolada", "items": [
+   [400, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [15, "g", "dark cocoa powder", "unsweetened", "ciemne kakao", "niesłodzone"],
+   [15, "g", "cornflour", "", "skrobia kukurydziana", ""],
+   [120, "g", "dark chocolate", "60–70% cocoa, finely chopped", "gorzka czekolada", "60–70% kakao, drobno posiekana"],
+   [1, "tbsp", "caster sugar", "or to taste", "drobny cukier", "lub do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Make the dough", "Bring the water, salt and olive oil to a full boil. Take off the heat, tip in all the flour at once and beat hard with a wooden spoon until you have a smooth, stiff ball with no dry flour. Leave to cool for 10 minutes, until just warm."],
+   "pl": ["Zaparz ciasto", "Zagotuj wodę z solą i oliwą. Kiedy mocno zawrze, zdejmij garnek z ognia, wsyp naraz całą mąkę i energicznie mieszaj drewnianą łyżką, aż powstanie gładka, zwarta kula bez śladów mąki. Odstaw na 10 minut, żeby ciasto przestygło; powinno być jeszcze ciepłe."]},
+  {"timer": 8,
+   "en": ["Make the hot chocolate", "In a saucepan, whisk the cocoa and cornflour into the cold milk until smooth. Heat gently, whisking all the time, for 6–8 minutes, until the milk starts to bubble and thicken. Take off the heat and stir in the chocolate and 1 tbsp of sugar until melted. Keep warm."],
+   "pl": ["Zrób czekoladę", "W rondelku rozmieszaj trzepaczką kakao i skrobię w zimnym mleku, żeby nie było grudek. Podgrzewaj na małym ogniu 6–8 minut, cały czas mieszając, aż mleko zacznie bulgotać i zgęstnieje. Zdejmij z ognia, dodaj czekoladę i 1 łyżkę cukru i mieszaj, aż się rozpuszczą. Trzymaj w cieple."]},
+  {"timer": null,
+   "en": ["Heat the oil", "Pour sunflower oil into a deep, heavy pan to a depth of about 5 cm, filling it no more than halfway, and heat to 180°C. Without a thermometer, drop in a scrap of dough: it should rise at once and turn golden in about a minute. Mix the 3 tbsp of sugar with the cinnamon on a plate."],
+   "pl": ["Rozgrzej olej", "Do głębokiego garnka z grubym dnem wlej olej na wysokość około 5 cm, najwyżej do połowy garnka, i rozgrzej do 180°C. Jeśli nie masz termometru, wrzuć kawałek ciasta: powinien od razu wypłynąć i zezłocić się w około minutę. Na talerzu wymieszaj 3 łyżki cukru z cynamonem."]},
+  {"timer": null,
+   "en": ["Pipe the churros", "Spoon the dough into a strong piping bag fitted with a 1 cm star nozzle and press out any air pockets. Pipe 12 cm lengths onto baking parchment, or straight into the oil, cutting them off with scissors. You should have about 24."],
+   "pl": ["Wyciśnij churros", "Przełóż ciasto do mocnego rękawa cukierniczego z tylką w kształcie gwiazdki o średnicy 1 cm i wyciśnij z niego pęcherze powietrza. Wyciskaj paski długości 12 cm na papier do pieczenia albo prosto do oleju, odcinając je nożyczkami. Wyjdą około 24 sztuki."]},
+  {"timer": 4,
+   "en": ["Fry in batches", "Fry 5–6 churros at a time for 3–4 minutes, turning once, until golden and crisp. Let the oil return to 180°C before the next batch. Drain on kitchen paper."],
+   "pl": ["Usmaż partiami", "Smaż po 5–6 sztuk przez 3–4 minuty, raz odwracając, aż będą złote i chrupiące. Przed następną partią poczekaj, aż olej znów będzie miał 180°C. Odsącz na ręczniku papierowym."]},
+  {"timer": null,
+   "en": ["Coat and serve", "Roll the churros in the cinnamon sugar while they are still hot. Pour the chocolate into cups, loosening it with a little milk if it is too thick, and serve at once."],
+   "pl": ["Obtocz i podaj", "Jeszcze gorące churros obtocz w cukrze z cynamonem. Czekoladę rozlej do filiżanek; jeśli za bardzo zgęstniała, rozrzedź ją odrobiną mleka. Podaj od razu."]}
+ ]
+}

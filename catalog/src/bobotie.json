@@ -1,0 +1,84 @@
+{
+ "slug": "bobotie",
+ "category": "Main",
+ "country": "South Africa",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 60, "rest": 5},
+ "serves": 6,
+ "kcal_est": 860,
+ "en": {
+  "title": "Bobotie",
+  "subtitle": "Curried beef mince with apricot jam and raisins, baked under a savoury egg custard",
+  "cuisine": "South African",
+  "tags": ["beef", "oven", "family dinner", "eggs"],
+  "intro": "Bobotie comes from the Cape Malay kitchens of Cape Town, where spice, dried fruit and vinegar meet in the same pot. The mince is mild rather than hot, sweet from apricot jam and raisins, and soft because of the bread soaked in milk. On top sets a thin golden layer of egg custard with bay leaves standing in it, and yellow rice goes alongside.",
+  "chef_tip": "Season the mince a little more boldly than seems right, with salt and vinegar as well as spice; the custard and the rice will tone it down.",
+  "make_ahead": "The cooked mince can wait in its dish in the fridge for 2 days. Pour on the custard just before baking and give it 10 minutes longer in the oven.",
+  "pairing": "Rooibos tea with lemon, hot or iced, or an alcohol-free ginger beer.",
+  "inspired_by": "Cape Malay home cooking"
+ },
+ "pl": {
+  "title": "Bobotie",
+  "subtitle": "Zapiekanka z mielonej wołowiny z curry, dżemem morelowym i rodzynkami, pod masą z jajek i mleka",
+  "cuisine": "południowoafrykańska",
+  "tags": ["wołowina", "z piekarnika", "rodzinny obiad", "jajka"],
+  "intro": "Mielone, dżem morelowy i curry w jednym naczyniu – brzmi dziwnie, a w Republice Południowej Afryki to klasyk rodzinnego obiadu. Bobotie wywodzi się z kuchni kapsztadzkich Malajów: jest łagodne, słodko-kwaśne i bardzo delikatne dzięki chlebowi namoczonemu w mleku. Na wierzchu zapieka się cienka warstwa jajek z mlekiem, w którą wtyka się liście laurowe.",
+  "chef_tip": "Dopraw mięso odrobinę mocniej, niż podpowiada rozsądek, także solą i octem. Masa jajeczna i ryż złagodzą smak.",
+  "make_ahead": "Usmażone mięso może poczekać w naczyniu w lodówce 2 dni. Masą jajeczną zalej je tuż przed pieczeniem i trzymaj w piekarniku o 10 minut dłużej.",
+  "pairing": "Rooibos z cytryną, na gorąco albo z lodem, ewentualnie bezalkoholowe piwo imbirowe.",
+  "inspired_by": "domowa kuchnia kapsztadzkich Malajów"
+ },
+ "ingredients": [
+  {"en": "For the mince", "pl": "Mięso", "items": [
+   [80, "g", "white bread", "2 slices, crusts removed", "chleb pszenny", "2 kromki bez skórki"],
+   [350, "ml", "whole milk", "also used for the custard", "mleko 3,2%", "także do masy jajecznej"],
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [2, "", "onions", "finely chopped", "cebule", "drobno posiekane"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [2, "tbsp", "curry powder", "medium", "curry w proszku", "średnio ostre"],
+   [900, "g", "beef mince", "", "mielona wołowina", ""],
+   [3, "tbsp", "apricot jam", "", "dżem morelowy", ""],
+   [3, "tbsp", "apple cider vinegar", "", "ocet jabłkowy", ""],
+   [60, "g", "raisins", "", "rodzynki", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the custard", "pl": "Masa jajeczna", "items": [
+   [3, "", "eggs", "", "jajka", ""],
+   [6, "", "bay leaves", "", "liści laurowych", ""]
+  ]},
+  {"en": "For the yellow rice", "pl": "Żółty ryż", "items": [
+   [400, "g", "long-grain rice", "", "ryż długoziarnisty", ""],
+   [800, "ml", "water", "", "woda", ""],
+   [2, "tsp", "ground turmeric", "1 tsp for the rice, 1 tsp for the meat", "kurkuma", "1 łyżeczka do ryżu, 1 do mięsa"],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [20, "g", "unsalted butter", "", "masło", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [120, "g", "mango chutney", "", "chutney z mango", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Soak the bread", "Lay the bread in the milk and leave it for 10 minutes. Squeeze it out over the bowl and mash it with a fork. Keep the milk, about 280 ml, for the custard. Heat the oven to 160°C fan."],
+   "pl": ["Namocz chleb", "Włóż chleb do mleka i odczekaj 10 minut. Odciśnij go nad miską i rozgnieć widelcem. Mleko, które zostanie, około 280 ml, zachowaj do masy jajecznej. Rozgrzej piekarnik do 160°C z termoobiegiem."]},
+  {"timer": 10,
+   "en": ["Fry the onions and spices", "Heat the oil in a wide pan and cook the onions over medium heat for 8 minutes, until soft and golden. Add the garlic, curry powder and 1 teaspoon of turmeric and stir for 1–2 minutes, so the spices lose their raw taste."],
+   "pl": ["Podsmaż cebulę z przyprawami", "Rozgrzej olej na szerokiej patelni i smaż cebulę na średnim ogniu 8 minut, aż będzie miękka i złota. Dodaj czosnek, curry i 1 łyżeczkę kurkumy. Mieszaj 1–2 minuty, żeby przyprawy straciły surowy smak."]},
+  {"timer": 10,
+   "en": ["Cook the mince", "Add the beef and break it up with a spoon. Fry for 8–10 minutes, until no pink is left and most of the liquid has gone. You want loose, fine mince, not a hard brown crust."],
+   "pl": ["Usmaż mięso", "Dodaj wołowinę i rozdrabniaj ją łyżką. Smaż 8–10 minut, aż przestanie być różowa, a większość soku odparuje. Mięso ma pozostać miękkie i sypkie, nie rumień go mocno."]},
+  {"timer": null,
+   "en": ["Season and fill the dish", "Take the pan off the heat and mix in the mashed bread, apricot jam, vinegar, raisins and 1½ teaspoons of the salt. Taste: it should be sweet, sour and well salted. Press the mince evenly into an ovenproof dish of about 20 × 30 cm."],
+   "pl": ["Dopraw i przełóż do formy", "Zdejmij patelnię z ognia. Wmieszaj rozgnieciony chleb, dżem, ocet, rodzynki i 1½ łyżeczki soli. Spróbuj: farsz ma być słodki, kwaśny i porządnie słony. Wyłóż go równo do naczynia żaroodpornego o wymiarach około 20 × 30 cm i lekko dociśnij."]},
+  {"timer": 35,
+   "en": ["Pour on the custard and bake", "Beat the eggs with the reserved milk and a pinch of the remaining salt. Pour over the mince and stand the bay leaves in it. Bake for 30–35 minutes, until the custard is set and golden in patches."],
+   "pl": ["Zalej jajkami i zapiecz", "Roztrzep jajka z odłożonym mlekiem i szczyptą pozostałej soli. Zalej mięso i wetknij w nie liście laurowe. Piecz 30–35 minut, aż masa się zetnie i miejscami zezłoci."]},
+  {"timer": 25,
+   "en": ["Cook the yellow rice", "Meanwhile, bring the water to the boil with the other teaspoon of turmeric, the cinnamon stick, butter and the rest of the salt. Add the rinsed rice, cover and cook over the lowest heat for 15 minutes. Leave covered off the heat for 10 minutes."],
+   "pl": ["Ugotuj żółty ryż", "Gdy bobotie się piecze, zagotuj wodę z drugą łyżeczką kurkumy, cynamonem, masłem i resztą soli. Wsyp opłukany ryż, przykryj i gotuj 15 minut na najmniejszym ogniu. Zdejmij z ognia i zostaw pod przykryciem na 10 minut."]},
+  {"timer": 5,
+   "en": ["Rest and serve", "Let the bobotie stand for 5 minutes so that it cuts neatly into squares. Serve with the yellow rice and a spoonful of mango chutney. The bay leaves are only there for flavour, so leave them on the side of the plate."],
+   "pl": ["Odczekaj i podaj", "Zostaw bobotie na 5 minut, żeby dało się równo pokroić na kwadraty. Podawaj z żółtym ryżem i łyżką chutneya z mango. Liści laurowych się nie je, więc odłóż je na brzeg talerza."]}
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "slug": "corn-chaff",
+ "category": "Main",
+ "country": "Cameroon",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 110, "rest": 600},
+ "serves": 6,
+ "kcal_est": 440,
+ "en": {
+  "title": "Corn Chaff",
+  "subtitle": "White maize and red kidney beans stewed in red palm oil with tomato and leek",
+  "cuisine": "Cameroonian",
+  "tags": ["beans", "vegan", "budget", "one pot"],
+  "intro": "Maize and beans grow side by side on the cool hills around Bamenda, and they end up in the same pot. The stew is filling and cheap, chewy from the maize and creamy from the beans, with red palm oil for colour and a faint carrot-like taste. Cameroonians eat it for breakfast, lunch or supper, often with nothing else on the plate.",
+  "chef_tip": "Ordinary sweetcorn is too soft and sweet for this. Tinned hominy from Latin American shops has the right chew; dried white maize, soaked overnight and boiled for about 2 hours, is even closer to the original.",
+  "make_ahead": "Corn chaff keeps for 4 days in the fridge and tastes better on the second day. It thickens, so add a few spoonfuls of water when you reheat it.",
+  "pairing": "A sliced avocado on the side, and ginger tea or a cold lager to drink.",
+  "inspired_by": "home cooking in the Bamenda Grassfields"
+ },
+ "pl": {
+  "title": "Corn Chaff",
+  "subtitle": "Biała kukurydza z czerwoną fasolą w sosie z pomidorów, pora i czerwonego oleju palmowego",
+  "cuisine": "kameruńska",
+  "tags": ["strączki", "wegańskie", "tanie", "z jednego garnka"],
+  "intro": "Na chłodnych wzgórzach wokół Bamendy kukurydza i fasola rosną na jednym polu, więc trafiają też do jednego garnka. Wychodzi z tego tani i bardzo sycący gulasz: kukurydza jest sprężysta, fasola kremowa, a czerwony olej palmowy barwi wszystko na pomarańczowo i smakuje trochę jak marchew. W Kamerunie zjada się go na śniadanie, na obiad albo na kolację.",
+  "chef_tip": "Zwykła kukurydza z puszki jest za miękka i za słodka. Szukaj hominy w sklepach z żywnością meksykańską. Jeszcze lepsza będzie suszona biała kukurydza: namocz ją na noc i gotuj około 2 godzin.",
+  "make_ahead": "W lodówce postoi 4 dni, a na drugi dzień smakuje lepiej. Gęstnieje, dlatego przy odgrzewaniu dolej parę łyżek wody.",
+  "pairing": "Plasterki awokado, a do picia herbata z imbirem albo zimne jasne piwo.",
+  "inspired_by": "kuchnia domowa okolic Bamendy"
+ },
+ "ingredients": [
+  {"en": "For the beans and maize", "pl": "Fasola i kukurydza", "items": [
+   [300, "g", "dried red kidney beans", "", "czerwona fasola sucha", ""],
+   [1500, "ml", "water", "for cooking the beans", "woda", "do gotowania fasoli"],
+   [800, "g", "white hominy", "drained weight, or 350 g dried white maize, soaked and boiled", "kukurydza hominy z puszki", "waga po odsączeniu, albo 350 g suszonej białej kukurydzy, namoczonej i ugotowanej"]
+  ]},
+  {"en": "For the stew", "pl": "Sos", "items": [
+   [90, "ml", "red palm oil", "or rapeseed oil with 1 tsp sweet paprika", "czerwony olej palmowy (dendê)", "albo olej rzepakowy z 1 łyżeczką słodkiej papryki"],
+   [2, "", "onions", "finely chopped", "cebule", "drobno posiekane"],
+   [1, "", "leek", "halved lengthways and sliced", "por", "przekrojony wzdłuż i pokrojony"],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "roztarte"],
+   [1, "", "Scotch bonnet chilli", "or habanero, finely chopped", "papryczka scotch bonnet", "albo habanero, drobno posiekana"],
+   [400, "g", "tomatoes", "chopped", "pomidory", "pokrojone"],
+   [400, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "ground white pepper", "", "biały pieprz mielony", ""],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 600,
+   "en": ["Soak the beans", "Cover the kidney beans with plenty of cold water and leave them for 10 hours, or overnight. Drain and rinse; do not cook them in the soaking water."],
+   "pl": ["Namocz fasolę", "Fasolę zalej dużą ilością zimnej wody i zostaw na 10 godzin, najwygodniej na noc. Odcedź i opłucz. Wody z moczenia nie używaj do gotowania."]},
+  {"timer": 70,
+   "en": ["Boil the beans", "Put the beans in a pot with the 1500 ml of fresh water. Boil hard for 10 minutes, which destroys the toxin in raw kidney beans, then lower the heat and simmer half-covered for about 60 minutes, until creamy inside. Drain."],
+   "pl": ["Ugotuj fasolę", "Wsyp fasolę do garnka i zalej 1500 ml świeżej wody. Przez pierwsze 10 minut gotuj ją na dużym ogniu, bo surowa zawiera toksynę, którą niszczy dopiero mocne wrzenie. Potem zmniejsz ogień i gotuj pod uchyloną pokrywką około 60 minut, aż będzie kremowa w środku. Odcedź."]},
+  {"timer": 10,
+   "en": ["Soften the onion and leek", "Warm the palm oil in a large heavy pot over a medium heat until it is liquid and clear, but not smoking. Add the onions and leek and cook for 10 minutes, until soft. Stir in the garlic and Scotch bonnet for the last minute."],
+   "pl": ["Zeszklij cebulę z porem", "W dużym garnku z grubym dnem rozgrzej olej palmowy na średnim ogniu. Ma być płynny i przejrzysty, ale nie może dymić. Wrzuć cebulę i por, smaż 10 minut do miękkości, a na ostatnią minutę dodaj czosnek i papryczkę scotch bonnet."]},
+  {"timer": 8,
+   "en": ["Add the tomatoes", "Tip in the tomatoes with the salt and white pepper. Cook for 8 minutes, stirring, until they collapse and the red oil separates at the edges."],
+   "pl": ["Dodaj pomidory", "Dorzuć pomidory, sól i biały pieprz. Smaż 8 minut, mieszając, aż pomidory się rozpadną, a przy ściankach garnka zbierze się czerwony olej."]},
+  {"timer": 20,
+   "en": ["Simmer together", "Add the drained hominy, the beans and the stock. Simmer uncovered for 20 minutes over a low heat, stirring now and then. Crush a few spoonfuls of beans against the side of the pot, so that the liquid turns into a thick sauce that clings to the maize."],
+   "pl": ["Gotuj wszystko razem", "Dodaj odsączoną kukurydzę hominy i fasolę, wlej bulion. Gotuj bez przykrycia na małym ogniu 20 minut, od czasu do czasu mieszając. Kilka łyżek fasoli rozgnieć o ściankę garnka, wtedy sos zgęstnieje i oblepi kukurydzę."]},
+  {"timer": 5,
+   "en": ["Rest and serve", "Stir in the parsley, taste for salt and let the pot stand for 5 minutes off the heat. Serve in deep bowls."],
+   "pl": ["Odstaw i podaj", "Wmieszaj natkę, sprawdź sól i zostaw garnek na 5 minut poza ogniem. Podawaj w głębokich miskach."]}
+ ]
+}

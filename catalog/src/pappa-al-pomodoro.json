@@ -1,0 +1,68 @@
+{
+ "slug": "pappa-al-pomodoro",
+ "category": "Soup",
+ "country": "Italy",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 40, "rest": 15},
+ "serves": 4,
+ "kcal_est": 430,
+ "en": {
+  "title": "Pappa al Pomodoro",
+  "subtitle": "Tuscan soup of tomatoes, stale bread, garlic, basil and olive oil",
+  "cuisine": "Italian",
+  "tags": ["chowder", "vegan", "summer", "budget"],
+  "intro": "Pappa is the Italian word for baby food, and the soup is just as soft: old bread collapses in tomatoes and stock until the two can no longer be told apart. Tuscans make it with their saltless loaf and eat it hot, lukewarm or, in August, at room temperature. Good olive oil goes in at the start and again at the table.",
+  "chef_tip": "The bread must be properly stale and have a firm crumb; soft sliced bread turns to glue. In summer use 1000 g of ripe plum tomatoes instead of tinned, scalded, peeled and chopped.",
+  "make_ahead": "It keeps for 3 days in the fridge. Loosen it with a little stock when you reheat it, and add fresh basil and oil at the end.",
+  "pairing": "A light Tuscan red such as a young Chianti, slightly chilled in summer.",
+  "inspired_by": "Home cooking of Florence and Siena"
+ },
+ "pl": {
+  "title": "Pappa al pomodoro",
+  "subtitle": "Toskańska zupa z pomidorów i czerstwego chleba z czosnkiem, bazylią i oliwą",
+  "cuisine": "włoska",
+  "tags": ["gęsta zupa", "wegańskie", "lato", "tanie"],
+  "intro": "„Pappa” to po włosku papka dla małego dziecka i zupa właśnie taka jest: miękka, gęsta, do jedzenia samą łyżką. Czerstwy chleb rozgotowuje się w pomidorach z bulionem, aż nie da się odróżnić jednego od drugiego. Toskańczycy jedzą ją gorącą albo letnią, w sierpniu nawet w temperaturze pokojowej, zawsze z oliwą na wierzchu.",
+  "chef_tip": "Chleb musi być naprawdę czerstwy i zwarty, z miękkiego tostowego zrobi się klej. W sezonie zamiast pomidorów z puszki weź 1000 g dojrzałych podłużnych: sparz je, obierz i posiekaj.",
+  "make_ahead": "W lodówce postoi 3 dni. Przy odgrzewaniu rozrzedź ją odrobiną bulionu, a świeżą bazylię i oliwę dodaj na samym końcu.",
+  "pairing": "Lekkie czerwone wino z Toskanii, na przykład młode chianti, latem trochę schłodzone.",
+  "inspired_by": "domowa kuchnia Florencji i Sieny"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [4, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [4, "", "garlic cloves", "thinly sliced", "ząbki czosnku", "pokrojone w cienkie plasterki"],
+   [800, "g", "tinned plum tomatoes", "good ones, 2 tins", "pomidory całe z puszki", "dobrej jakości, 2 puszki"],
+   [700, "ml", "vegetable stock", "hot, lightly salted", "bulion warzywny", "gorący, lekko osolony"],
+   [300, "g", "Tuscan bread", "2–3 days old; or a plain wheat sourdough loaf", "chleb toskański", "sprzed 2–3 dni; może być zwykły pszenny na zakwasie"],
+   [20, "g", "basil", "leaves only", "świeża bazylia", "same listki"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "granulated sugar", "only if the tomatoes are sharp", "cukier", "tylko jeśli pomidory są kwaśne"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the bread", "Cut off the crust if it is very hard and tear the bread into pieces of about 3 cm. If it is still soft inside, dry the pieces in the oven at 120°C fan for 15 minutes while you make the tomato base."],
+   "pl": ["Przygotuj chleb", "Bardzo twardą skórkę odkrój, a resztę porwij na kawałki wielkości około 3 cm. Jeśli środek jest jeszcze miękki, podsusz kawałki przez 15 minut w piekarniku nagrzanym do 120°C z termoobiegiem i w tym czasie zajmij się pomidorami."]},
+  {"timer": 2,
+   "en": ["Warm the garlic", "Put 4 tablespoons of oil and the garlic in a cold, wide pot and heat gently for about 2 minutes, until the garlic is fragrant and only just turning gold at the edges. Brown garlic would make the soup bitter."],
+   "pl": ["Podgrzej czosnek w oliwie", "Do zimnego, szerokiego garnka wlej 4 łyżki oliwy, dodaj czosnek i podgrzewaj na małym ogniu około 2 minut, aż zacznie pachnieć i ledwie zezłoci się na brzegach. Jeśli zbrązowieje, zupa będzie gorzka."]},
+  {"timer": 15,
+   "en": ["Cook the tomatoes", "Add the tomatoes with their juice, crushing them with a spoon, then the salt and half of the basil. Simmer uncovered for 15 minutes. Taste, and add the sugar if the tomatoes are sharp."],
+   "pl": ["Ugotuj pomidory", "Dodaj pomidory z sokiem i rozgnieć je łyżką. Wsyp sól i dorzuć połowę bazylii. Gotuj na małym ogniu 15 minut bez przykrycia, potem spróbuj. Kwaśne pomidory złagodzi łyżeczka cukru."]},
+  {"timer": 20,
+   "en": ["Add stock and bread", "Pour in the hot stock, bring to the boil and stir in the bread. Cook for 20 minutes on a low heat, stirring from time to time, until the bread has swollen and is falling apart."],
+   "pl": ["Wlej bulion i dodaj chleb", "Dolej gorący bulion, zagotuj i wrzuć chleb. Gotuj 20 minut na małym ogniu, co jakiś czas mieszając, aż kawałki napęcznieją i zaczną się rozpadać."]},
+  {"timer": 15,
+   "en": ["Leave it to stand", "Take the pot off the heat, cover it and leave for 15 minutes. Then beat the soup hard with a whisk, until it is thick and even, with a few soft lumps left. Do not use a blender."],
+   "pl": ["Odstaw i rozbij trzepaczką", "Zdejmij garnek z ognia, przykryj i odstaw na 15 minut. Potem energicznie rozbij zupę trzepaczką, tak żeby była gęsta i w miarę jednolita. Kilka miękkich grudek ma prawo zostać, dlatego nie używaj blendera."]},
+  {"timer": null,
+   "en": ["Finish with basil and oil", "Tear in the rest of the basil and adjust the salt. Serve warm rather than scalding, with 2 tablespoons of olive oil shared between the bowls and freshly ground pepper on top."],
+   "pl": ["Dodaj bazylię i oliwę", "Porwij resztę bazylii, wmieszaj ją do zupy i w razie potrzeby dosól. Podawaj ciepłą, ale nie wrzącą. Porcje polej 2 łyżkami oliwy i posyp świeżo zmielonym pieprzem."]}
+ ]
+}

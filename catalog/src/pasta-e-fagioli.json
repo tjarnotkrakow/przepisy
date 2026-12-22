@@ -1,0 +1,71 @@
+{
+ "slug": "pasta-e-fagioli",
+ "category": "Soup",
+ "country": "Italy",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 55, "rest": 10},
+ "serves": 4,
+ "kcal_est": 500,
+ "en": {
+  "title": "Pasta e Fagioli",
+  "subtitle": "Thick borlotti bean soup with ditalini, tomato and rosemary",
+  "cuisine": "Italian",
+  "tags": ["chowder", "beans", "vegan", "budget"],
+  "intro": "Every Italian region cooks pasta and beans together, and they agree on one thing: the soup must be thick. Here half of the borlotti are puréed, so the broth turns creamy without any cream, and the ditalini cook in the soup itself. After ten minutes off the heat a spoon should almost stand up in the bowl.",
+  "chef_tip": "Dried borlotti are even better: soak 200 g overnight, boil them for 60–90 minutes until soft, and use their cooking water in place of some of the stock. If you cannot find borlotti, take pinto or white beans.",
+  "make_ahead": "Cook the soup up to the end of step 4 and keep it in the fridge for 3 days or in the freezer for 3 months. Boil the pasta in it only when you reheat it, otherwise it swells up.",
+  "pairing": "A simple young Chianti or a glass of Valpolicella. Grated Parmesan is welcome if the soup does not have to be vegan.",
+  "inspired_by": "Home cooking of northern and central Italy"
+ },
+ "pl": {
+  "title": "Pasta e fagioli",
+  "subtitle": "Gęsta zupa z fasoli borlotti z drobnym makaronem, pomidorami i rozmarynem",
+  "cuisine": "włoska",
+  "tags": ["gęsta zupa", "strączki", "wegańskie", "tanie"],
+  "intro": "Makaron z fasolą gotuje się w całych Włoszech, w każdym regionie trochę inaczej, ale wszędzie na gęsto. Tutaj połowę fasoli się miksuje, więc zupa jest kremowa bez kropli śmietanki, a makaron gotuje się od razu w niej i dodatkowo ją zagęszcza. Tania, sycąca, w sam raz na listopadowy wieczór.",
+  "chef_tip": "Jeszcze lepsza wychodzi z suchej fasoli: namocz 200 g na noc, gotuj do miękkości 60–90 minut, a wodą z gotowania zastąp część bulionu. Nie masz borlotti? Weź fasolę pinto albo zwykłą białą.",
+  "make_ahead": "Zupę bez makaronu, czyli do końca kroku 4, możesz trzymać 3 dni w lodówce albo 3 miesiące w zamrażarce. Makaron ugotuj w niej dopiero przy odgrzewaniu, bo inaczej napęcznieje i rozmięknie.",
+  "pairing": "Proste, młode chianti albo valpolicella. Jeśli zupa nie musi być wegańska, posyp ją parmezanem.",
+  "inspired_by": "domowa kuchnia północnych i środkowych Włoch"
+ },
+ "ingredients": [
+  {"en": "For the base", "pl": "Baza", "items": [
+   [5, "tbsp", "extra virgin olive oil", "3 for frying, 2 to finish", "oliwa z oliwek extra virgin", "3 do smażenia, 2 na koniec"],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [1, "", "carrot", "finely diced", "marchewka", "pokrojona w drobną kostkę"],
+   [1, "", "celery stick", "finely diced", "łodyga selera naciowego", "pokrojona w drobną kostkę"],
+   [2, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [2, "", "rosemary sprigs", "", "gałązki rozmarynu", ""],
+   [1, "pinch", "chilli flakes", "", "płatki chili", ""],
+   [200, "g", "tinned plum tomatoes", "crushed by hand", "pomidory całe z puszki", "rozgniecione w dłoniach"]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [480, "g", "tinned borlotti beans", "drained weight, 2 tins", "fasola borlotti z puszki", "waga po odsączeniu, 2 puszki"],
+   [1200, "ml", "vegetable stock", "lightly salted", "bulion warzywny", "lekko osolony"],
+   [160, "g", "small soup pasta", "ditalini or small tubes", "drobny makaron do zupy", "ditalini albo inne małe rurki"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [null, "", "black pepper", "freshly ground, to taste", "czarny pieprz mielony", "świeżo mielony, do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Soften the vegetables", "Heat 3 tablespoons of the olive oil in a heavy pot over medium-low heat. Add the onion, carrot, celery and the salt and cook for 12 minutes, stirring now and then, until everything is soft and smells sweet. It should not brown."],
+   "pl": ["Zeszklij warzywa", "Rozgrzej 3 łyżki oliwy w garnku z grubym dnem na średnio małym ogniu. Dodaj cebulę, marchewkę, seler naciowy i sól. Smaż 12 minut, mieszając od czasu do czasu, aż warzywa zmiękną. Nie powinny się zrumienić."]},
+  {"timer": 5,
+   "en": ["Add garlic, rosemary and tomatoes", "Stir in the garlic, the whole rosemary sprigs and the chilli flakes and fry for 1 minute. Add the crushed tomatoes with their juice and cook for 5 minutes, until most of the liquid has gone."],
+   "pl": ["Dodaj czosnek, rozmaryn i pomidory", "Wrzuć czosnek, całe gałązki rozmarynu i płatki chili, smaż 1 minutę. Dodaj rozgniecione pomidory z sokiem i gotuj 5 minut, aż większość płynu odparuje."]},
+  {"timer": 20,
+   "en": ["Simmer the beans", "Tip in the borlotti beans, pour over the stock and bring to the boil. Lower the heat and simmer for 20 minutes with the lid ajar, so that the beans take on the flavour of the rosemary."],
+   "pl": ["Gotuj fasolę", "Wsyp fasolę, wlej bulion i zagotuj. Zmniejsz ogień i gotuj 20 minut pod lekko uchyloną pokrywką, żeby fasola przeszła smakiem rozmarynu."]},
+  {"timer": null,
+   "en": ["Purée half of the beans", "Fish out the rosemary stalks. Lift out about half of the beans with a slotted spoon, add a ladleful of the liquid and blend until smooth. Stir the purée back into the pot."],
+   "pl": ["Zmiksuj połowę fasoli", "Wyłów łodyżki rozmarynu. Łyżką cedzakową wyjmij mniej więcej połowę fasoli, dolej do niej chochlę zupy i zmiksuj na gładko. Wlej z powrotem do garnka i wymieszaj."]},
+  {"timer": 10,
+   "en": ["Cook the pasta in the soup", "Bring the soup back to the boil, add the pasta and cook for 8–10 minutes, until just tender. Stir often and scrape the bottom, because a thick soup catches easily. Add a little hot water if it gets too stiff."],
+   "pl": ["Ugotuj makaron w zupie", "Zagotuj zupę ponownie, wsyp makaron i gotuj 8–10 minut, aż będzie al dente. Mieszaj często, sięgając łyżką do dna, bo gęsta zupa łatwo się przypala. Gdyby zrobiła się za gęsta, dolej trochę gorącej wody."]},
+  {"timer": 10,
+   "en": ["Rest and serve", "Take the pot off the heat and leave for 10 minutes; it thickens and cools to a pleasant eating temperature. Taste for salt, ladle into bowls and finish with the remaining 2 tablespoons of oil and plenty of black pepper."],
+   "pl": ["Odstaw i podaj", "Zdejmij garnek z ognia i odczekaj 10 minut, aż zupa zgęstnieje i trochę przestygnie. Sprawdź, czy nie trzeba jej dosolić, rozlej do misek, polej pozostałymi 2 łyżkami oliwy i posyp dużą ilością pieprzu."]}
+ ]
+}

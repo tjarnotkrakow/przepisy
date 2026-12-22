@@ -1,0 +1,88 @@
+{
+ "slug": "kapsalon",
+ "category": "Main",
+ "country": "Netherlands",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 50, "rest": 30},
+ "serves": 4,
+ "kcal_est": 880,
+ "en": {
+  "title": "Kapsalon",
+  "subtitle": "Rotterdam chips with chicken shawarma, melted Gouda, salad and garlic sauce",
+  "cuisine": "Dutch",
+  "tags": ["street food", "chicken", "cheese", "party"],
+  "intro": "The name means hairdresser's: in 2003 the Rotterdam barber Nathaniël Gomes kept ordering all his favourite things in one tray from the shawarma shop near his salon, and other customers began asking for the same. The order of layers matters. Chips go at the bottom, meat and cheese under the grill, then cold crisp salad, garlic sauce and as much sambal as you can take.",
+  "chef_tip": "Dry the potatoes thoroughly and spread them over two trays; crowded chips steam instead of browning. Put the salad on only when everybody is at the table, because it wilts on hot cheese within minutes.",
+  "make_ahead": "The chicken can marinate overnight and the garlic sauce keeps for 2 days in the fridge. The chips and the assembled dish cannot wait.",
+  "pairing": "Ayran, cola or a very cold lager.",
+  "inspired_by": "Rotterdam shawarma shops"
+ },
+ "pl": {
+  "title": "Kapsalon",
+  "subtitle": "Frytki z shoarmą z kurczaka, roztopioną goudą, sałatą i sosem czosnkowym",
+  "cuisine": "holenderska",
+  "tags": ["street food", "kurczak", "ser", "na imprezę"],
+  "intro": "Kapsalon to po niderlandzku salon fryzjerski. W 2003 roku rotterdamski fryzjer Nathaniël Gomes zamawiał w pobliskim barze z shoarmą wszystko, co lubi, na jednej tacce, a po jakimś czasie zaczęli o to prosić inni klienci. Ważna jest kolejność: na dole frytki, potem mięso i ser, który topi się pod grillem, a na wierzchu zimna sałata, sos czosnkowy i sambal.",
+  "chef_tip": "Porządnie osusz ziemniaki i rozłóż je na dwóch blachach, bo stłoczone będą się dusić zamiast rumienić. Sałatę dodaj dopiero wtedy, gdy wszyscy siedzą przy stole – na gorącym serze więdnie w kilka minut.",
+  "make_ahead": "Kurczak może się marynować całą noc, a sos czosnkowy postoi w lodówce 2 dni. Frytki i gotowe danie trzeba zjeść od razu.",
+  "pairing": "Ajran, cola albo bardzo zimne jasne piwo.",
+  "inspired_by": "rotterdamskie bary z shoarmą"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [600, "g", "boneless chicken thighs", "skinless, in thin strips", "filety z udek kurczaka", "bez skóry, w cienkich paskach"],
+   [2, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [2, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [2, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [1, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [0.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [0.25, "tsp", "ground cinnamon", "", "cynamon mielony", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the chips", "pl": "Frytki", "items": [
+   [2000, "ml", "water", "for parboiling", "woda", "do obgotowania"],
+   [1000, "g", "floury potatoes", "cut into 1 cm sticks", "ziemniaki mączyste", "pokrojone w słupki grubości 1 cm"],
+   [3, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the garlic sauce", "pl": "Sos czosnkowy", "items": [
+   [200, "g", "Greek yoghurt", "", "jogurt grecki", ""],
+   [50, "g", "mayonnaise", "", "majonez", ""],
+   [2, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [10, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the layers", "pl": "Dodatki", "items": [
+   [200, "g", "Gouda", "young, coarsely grated", "gouda", "młoda, grubo starta"],
+   [200, "g", "iceberg lettuce", "finely shredded", "sałata lodowa", "drobno poszatkowana"],
+   [200, "g", "tomatoes", "diced", "pomidory", "pokrojone w kostkę"],
+   [150, "g", "cucumber", "diced", "ogórek szklarniowy", "pokrojony w kostkę"],
+   [2, "tbsp", "sambal oelek", "", "sambal oelek", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Marinate the chicken", "Mix the chicken strips with 2 tablespoons of sunflower oil, the lemon juice, cumin, paprika, coriander, turmeric, cinnamon and 1 teaspoon of salt. Cover and leave in the fridge for at least 30 minutes."],
+   "pl": ["Zamarynuj kurczaka", "Paski kurczaka wymieszaj z 2 łyżkami oleju, sokiem z cytryny, kuminem, papryką, kolendrą, kurkumą, cynamonem i 1 łyżeczką soli. Przykryj i wstaw do lodówki co najmniej na 30 minut."]},
+  {"timer": 5,
+   "en": ["Parboil the potatoes", "Heat the oven to 200°C fan with two baking trays inside. Boil the potato sticks for 4–5 minutes in the water, drain, spread out on a clean cloth and pat dry. They should be soft at the edges but still hold their shape."],
+   "pl": ["Obgotuj ziemniaki", "Rozgrzej piekarnik do 200°C z termoobiegiem, od razu z dwiema blachami w środku. Słupki ziemniaków wrzuć do wrzącej wody i gotuj 4–5 minut, potem odcedź, rozłóż na czystej ściereczce i osusz. Mają zmięknąć na brzegach, ale się nie rozpadać."]},
+  {"timer": 35,
+   "en": ["Bake the chips", "Toss the potatoes with 3 tablespoons of oil and spread them on the hot trays in one layer. Bake for 30–35 minutes, turning them once and swapping the trays, until brown and crisp. Season with ½ teaspoon of salt."],
+   "pl": ["Upiecz frytki", "Wymieszaj ziemniaki z 3 łyżkami oleju i rozłóż na gorących blachach w jednej warstwie. Piecz 30–35 minut, aż będą rumiane i chrupiące; w połowie obróć je i zamień blachy miejscami. Posyp połową łyżeczki soli."]},
+  {"timer": null,
+   "en": ["Mix the sauce, cut the salad", "Stir the yoghurt with the mayonnaise, garlic, parsley and a pinch of salt, and thin with a spoonful of water if it is too stiff to drizzle. Keep the sauce and the cut lettuce, tomatoes and cucumber in the fridge."],
+   "pl": ["Przygotuj sos i warzywa", "Jogurt wymieszaj z majonezem, czosnkiem, natką i szczyptą soli. Jeśli sos jest za gęsty do polewania, dodaj łyżkę wody. Wstaw go do lodówki razem z pokrojoną sałatą, pomidorami i ogórkiem."]},
+  {"timer": 9,
+   "en": ["Fry the chicken", "Shortly before the chips are done, heat a wide frying pan until very hot. Fry the chicken in two batches, 4 minutes each, without adding more oil, until brown at the edges and cooked through (74°C)."],
+   "pl": ["Usmaż kurczaka", "Na krótko przed końcem pieczenia mocno rozgrzej szeroką patelnię. Smaż kurczaka w dwóch partiach po 4 minuty, już bez dodatkowego oleju, aż zrumieni się na brzegach i dojdzie w środku (74°C)."]},
+  {"timer": 4,
+   "en": ["Melt the cheese", "Divide the chips between 4 ovenproof dishes or pile them all into one. Top with the chicken and the grated Gouda and put under a hot grill for 3–4 minutes, until the cheese melts and starts to bubble."],
+   "pl": ["Roztop ser", "Rozłóż frytki do 4 naczyń żaroodpornych albo do jednego dużego. Na wierzchu rozłóż kurczaka i startą goudę, a potem wstaw pod rozgrzany grill na 3–4 minuty, aż ser się roztopi i pojawią się na nim bąble."]},
+  {"timer": null,
+   "en": ["Add the cold layers", "Cover the hot cheese with the lettuce, tomatoes and cucumber. Drizzle with the garlic sauce, dot with the sambal and eat immediately, while the bottom is hot and the top is cold."],
+   "pl": ["Dołóż zimne warstwy", "Na gorący ser wyłóż sałatę, pomidory i ogórka. Polej sosem czosnkowym, dodaj po trochu sambalu i jedz od razu, póki spód jest gorący, a góra zimna."]}
+ ]
+}

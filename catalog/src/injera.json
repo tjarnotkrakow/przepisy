@@ -1,0 +1,63 @@
+{
+ "slug": "injera",
+ "category": "Starter",
+ "country": "Ethiopia",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 20, "cook": 40, "rest": 4380},
+ "serves": 8,
+ "kcal_est": 230,
+ "en": {
+  "title": "Injera",
+  "subtitle": "Large, sour, spongy flatbread of fermented teff flour",
+  "cuisine": "Ethiopian",
+  "tags": ["flatbread", "vegan", "make ahead"],
+  "intro": "In Ethiopia injera is plate, fork and bread at once: stews are spooned onto it and everyone tears off pieces to eat with. It is made from teff, a tiny grain with no gluten, in a batter left to ferment for three days until it is properly sour. Only the underside touches the pan. The top cooks in steam and opens into hundreds of small holes, the \"eyes\", which soak up sauce.",
+  "chef_tip": "If few eyes appear, the batter is too thick or the pan too cool. Add a spoonful or two of water and wait until a drop of water dances on the pan. Beginners can replace a third of the teff with plain wheat flour, which makes the bread easier to lift but no longer gluten-free.",
+  "make_ahead": "Stacked and wrapped in a cloth inside a bag, injera keeps for 2 days at room temperature. Save 3 tablespoons of the fermented batter in the fridge and use it instead of yeast next time.",
+  "pairing": "Any wat: red lentils, chicken or cabbage. To drink, tej (honey wine) or black tea.",
+  "inspired_by": "Ethiopian highland home baking"
+ },
+ "pl": {
+  "title": "Indżera",
+  "subtitle": "Duży, kwaśny i gąbczasty placek z fermentowanej mąki teff",
+  "cuisine": "etiopska",
+  "tags": ["placki", "wegańskie", "do zrobienia wcześniej"],
+  "intro": "Talerz, sztućce i chleb w jednym. W Etiopii gulasze nakłada się prosto na indżerę, a potem odrywa kawałki i nabiera nimi jedzenie. Ciasto z teffu, drobniutkiego zboża bez glutenu, fermentuje trzy dni, aż porządnie skwaśnieje. Placek smaży się tylko od spodu. Wierzch dochodzi w parze i pokrywa się setkami dziurek, które Etiopczycy nazywają oczami; to w nie wsiąka sos.",
+  "chef_tip": "Mało dziurek oznacza, że ciasto jest za gęste albo patelnia za zimna. Dolej łyżkę lub dwie wody i poczekaj, aż kropla wody zacznie tańczyć po patelni. Mąkę teff kupisz w sklepach ze zdrową żywnością i online. Na początek możesz jedną trzecią zastąpić mąką pszenną: placki łatwiej zdjąć, ale mają już gluten.",
+  "make_ahead": "Ułożone w stos i zawinięte w ściereczkę, a potem w worek, placki wytrzymają 2 dni w temperaturze pokojowej. Odłóż do lodówki 3 łyżki sfermentowanego ciasta; następnym razem zastąpi drożdże.",
+  "pairing": "Każdy etiopski gulasz: z czerwonej soczewicy, kurczaka albo kapusty. Do picia tedż, czyli tamtejszy miód pitny, lub czarna herbata.",
+  "inspired_by": "domowe wypieki z Wyżyny Abisyńskiej"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [500, "g", "teff flour", "brown or ivory", "mąka teff", "ciemna albo jasna"],
+   [0.25, "tsp", "instant dried yeast", "or 3 tbsp batter from the last batch", "drożdże instant", "albo 3 łyżki ciasta z poprzedniego razu"],
+   [850, "ml", "warm water", "about 30°C", "ciepła woda", "ok. 30°C"]
+  ]},
+  {"en": "To finish the batter", "pl": "Zaparka i smażenie", "items": [
+   [300, "ml", "water", "200 ml for the cooked starter, the rest for thinning", "woda", "200 ml na zaparkę, reszta do rozrzedzenia"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the batter", "Mix the teff flour with the yeast in a large glass or ceramic bowl; it should be no more than half full. Pour in the warm water gradually, whisking until the batter is smooth and as thin as single cream."],
+   "pl": ["Rozrób ciasto", "W dużej szklanej lub ceramicznej misce wymieszaj mąkę teff z drożdżami. Naczynie ma być pełne najwyżej do połowy. Stopniowo wlewaj ciepłą wodę i mieszaj trzepaczką, aż ciasto będzie gładkie i rzadkie jak śmietanka."]},
+  {"timer": 4320,
+   "en": ["Ferment for 3 days", "Cover the bowl with a cloth and leave at room temperature for 3 days, without stirring. It will bubble, rise a little and then settle, with a layer of dark liquid on top. It should smell clean and sour, like yoghurt or sourdough. Throw it away if you see coloured or furry mould."],
+   "pl": ["Zostaw na 3 dni", "Przykryj miskę ściereczką i zostaw w temperaturze pokojowej na 3 dni. Nie mieszaj. Ciasto zacznie bąbelkować, trochę urośnie, a potem opadnie i na wierzchu zbierze się ciemny płyn. Powinno pachnieć czysto i kwaśno, jak jogurt albo zakwas. Jeśli pojawi się kolorowa lub włochata pleśń, wyrzuć je."]},
+  {"timer": 5,
+   "en": ["Cook the absit", "Pour off the dark liquid and stir the batter. Bring 200 ml of the water to the boil in a small pan, whisk in 120 ml of the batter and cook for 3–5 minutes, stirring, until it thickens to a glossy paste. This is absit; it helps the holes to form. Cool until just warm."],
+   "pl": ["Ugotuj zaparkę", "Zlej ciemny płyn i zamieszaj ciasto. W małym rondlu zagotuj 200 ml wody, wmieszaj trzepaczką 120 ml ciasta i gotuj 3–5 minut, cały czas mieszając, aż powstanie gęsta, błyszcząca papka. To absit, dzięki któremu na placku zrobią się dziurki. Ostudź go, żeby był tylko ciepły."]},
+  {"timer": 60,
+   "en": ["Add the absit and wait", "Whisk the absit and the salt into the batter until smooth. Cover and leave for 1 hour, until the surface is foamy. Then stir in enough of the remaining water to make it as thin as pancake batter."],
+   "pl": ["Dodaj zaparkę i odstaw", "Wmieszaj trzepaczką absit i sól, tak żeby nie było grudek. Przykryj i odstaw na 1 godzinę, aż powierzchnia się spieni. Potem dolej tyle z pozostałej wody, żeby ciasto było rzadkie jak na naleśniki."]},
+  {"timer": 3,
+   "en": ["Pour the spiral", "Heat a dry non-stick pan, 28–30 cm wide, over a medium-high heat. Take about 190 ml of batter in a jug and pour it in a thin stream in a spiral, from the edge to the centre; tilt the pan to close the gaps. Wait about 1 minute until holes cover the whole surface. Put on the lid and steam for 2 minutes. Do not turn it."],
+   "pl": ["Wylej spiralę", "Suchą patelnię z nieprzywierającą powłoką, o średnicy 28–30 cm, rozgrzej na dość dużym ogniu. Odmierz do dzbanka około 190 ml ciasta i lej cienkim strumieniem po spirali, od brzegu do środka. Przechyl patelnię, żeby ciasto wypełniło luki. Odczekaj około 1 minuty, aż cały wierzch pokryje się dziurkami, przykryj i trzymaj pod pokrywką 2 minuty. Placka nie odwracaj."]},
+  {"timer": null,
+   "en": ["Lift and cool", "The injera is done when the top is dry and the edge curls away from the pan. Slide it onto a clean cloth and let it cool; stack the breads only when cold, or they will stick together. Wipe the pan and cook the rest in the same way, 8 in all. Serve them flat under the stews or rolled up on the side."],
+   "pl": ["Zdejmij i wystudź", "Indżera jest gotowa, gdy wierzch jest suchy, a brzeg sam odstaje od patelni. Zsuń ją na czystą ściereczkę i ostudź. Układaj w stos dopiero zimne placki, bo ciepłe się skleją. Wycieraj patelnię i smaż następne; wyjdzie ich 8. Podawaj rozłożone pod gulaszem albo zwinięte w rulony."]}
+ ]
+}

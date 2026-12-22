@@ -1,0 +1,76 @@
+{
+ "slug": "jamaican-red-peas-soup",
+ "category": "Soup",
+ "country": "Jamaica",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 120, "rest": 600},
+ "serves": 6,
+ "kcal_est": 500,
+ "en": {
+  "title": "Jamaican Red Peas Soup",
+  "subtitle": "Kidney beans and coconut milk with yam, carrots, thyme and rolled flour dumplings",
+  "cuisine": "Jamaican",
+  "tags": ["beans", "vegan", "one pot", "chowder"],
+  "intro": "Jamaicans call kidney beans peas, so there is not a single green pea in this pot. The soup is thick enough to be a meal, with chunks of yam and small dumplings called spinners, named after the way they are spun between the palms. Most cooks add salted meat; this is the Rastafarian Ital version, with coconut milk and thyme instead.",
+  "chef_tip": "The Scotch bonnet goes in whole, with its stalk on, and comes out whole. It gives perfume and only a little heat, but if it bursts the soup will be fiery, so stir gently.",
+  "make_ahead": "It keeps for 4 days in the fridge and thickens as it stands; thin it with a little water when you reheat it. Freeze it without the dumplings and roll fresh ones.",
+  "pairing": "A wedge of lime and a glass of cold ginger beer or hibiscus drink.",
+  "inspired_by": "Rastafarian Ital cooking"
+ },
+ "pl": {
+  "title": "Jamajska zupa z czerwonej fasoli",
+  "subtitle": "Czerwona fasola w mleczku kokosowym z pochrzynem, marchewką, tymiankiem i kluseczkami",
+  "cuisine": "jamajska",
+  "tags": ["strączki", "wegańskie", "z jednego garnka", "gęsta zupa"],
+  "intro": "W nazwie jest groszek (red peas), a w garnku fasola, bo Jamajczycy tak na nią mówią. Zupa jest gęsta i syta, z kawałkami pochrzynu i podłużnymi kluseczkami, które kręci się w dłoniach, stąd ich nazwa: spinners. Zwykle gotuje się ją na solonym mięsie, ale rastafarianie robią wersję ital: bez mięsa, na mleczku kokosowym i tymianku.",
+  "chef_tip": "Papryczkę wrzuć całą, z ogonkiem, i całą wyjmij. Odda aromat i tylko trochę ostrości. Mieszaj delikatnie, bo jeśli pęknie, mało kto da radę tę zupę zjeść.",
+  "make_ahead": "W lodówce postoi 4 dni, ale zgęstnieje – przy odgrzewaniu dolej trochę wody. Mroź ją bez kluseczek i zrób je na świeżo.",
+  "pairing": "Ćwiartka limonki do wyciśnięcia, a do picia zimne piwo imbirowe albo napar z hibiskusa.",
+  "inspired_by": "kuchnia ital jamajskich rastafarian"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [300, "g", "dried red kidney beans", "", "czerwona fasola sucha", ""],
+   [2000, "ml", "water", "plus more for soaking", "woda", "plus dodatkowa do namoczenia fasoli"],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "zmiażdżone"],
+   [8, "", "allspice berries", "", "ziaren ziela angielskiego", ""],
+   [400, "ml", "coconut milk", "1 tin, full-fat", "mleczko kokosowe", "1 puszka, pełnotłuste"],
+   [1, "", "onion", "about 150 g, chopped", "cebula", "ok. 150 g, posiekana"],
+   [3, "", "carrots", "about 80 g each, thickly sliced", "marchewki", "po ok. 80 g, w grubych plasterkach"],
+   [300, "g", "yam", "peeled, cut into 3 cm chunks; or floury potatoes", "pochrzyn (jam)", "obrany, w kawałkach po 3 cm; albo mączyste ziemniaki"],
+   [4, "", "spring onions", "left whole, lightly crushed", "dymki", "w całości, lekko zgniecione"],
+   [6, "", "thyme sprigs", "", "gałązek tymianku", ""],
+   [1, "", "Scotch bonnet chilli", "or habanero, left whole", "papryczka scotch bonnet", "albo habanero, w całości"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the spinners", "pl": "Kluseczki", "items": [
+   [150, "g", "plain flour", "", "mąka pszenna", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [75, "ml", "water", "", "woda", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 600,
+   "en": ["Soak the beans", "Cover the beans with plenty of cold water and leave for 10 hours or overnight. Drain and rinse them."],
+   "pl": ["Namocz fasolę", "Zalej fasolę dużą ilością zimnej wody i zostaw na 10 godzin, najwygodniej na noc. Odcedź ją i przepłucz."]},
+  {"timer": 10,
+   "en": ["Boil hard for 10 minutes", "Put the beans in a large pot with 2000 ml of fresh water. Bring to the boil and boil hard for 10 minutes, skimming off the foam. Do not skip this: raw kidney beans contain a toxin that only vigorous boiling destroys."],
+   "pl": ["Gotuj mocno przez 10 minut", "Przełóż fasolę do dużego garnka, wlej 2000 ml świeżej wody i zagotuj. Gotuj na dużym ogniu 10 minut, zbierając pianę. Nie skracaj tego etapu, bo surowa czerwona fasola zawiera toksynę, którą niszczy dopiero porządne gotowanie."]},
+  {"timer": 70,
+   "en": ["Simmer until nearly soft", "Turn down the heat and add the garlic and allspice berries. Simmer with the lid ajar for about 70 minutes, until the beans are almost tender. Old beans can take half an hour longer."],
+   "pl": ["Gotuj, aż fasola prawie zmięknie", "Zmniejsz ogień, dorzuć czosnek i ziele angielskie. Gotuj pod uchyloną pokrywką około 70 minut, aż fasola będzie prawie miękka. Stara potrzebuje czasem pół godziny więcej."]},
+  {"timer": null,
+   "en": ["Roll the spinners", "Mix the flour with 0.25 tsp of salt and 75 ml of water and knead for 3 minutes into a firm, smooth dough. Pinch off 18 pieces and roll each between your palms into a thin dumpling about 6 cm long with pointed ends."],
+   "pl": ["Zroluj kluseczki", "Wymieszaj mąkę z 0,25 łyżeczki soli i 75 ml wody, potem zagniataj 3 minuty, aż ciasto będzie zwarte i gładkie. Podziel je na 18 kawałków i każdy zroluj w dłoniach w cienki wałeczek długości około 6 cm, ze szpiczastymi końcami."]},
+  {"timer": 15,
+   "en": ["Add coconut milk and vegetables", "Stir in the coconut milk, onion, carrots, yam, spring onions, thyme and 2 tsp of salt, and float the whole Scotch bonnet on top. Simmer over low heat for 15 minutes."],
+   "pl": ["Dodaj mleczko i warzywa", "Wlej mleczko kokosowe, dodaj cebulę, marchewkę, pochrzyn, dymkę, tymianek i 2 łyżeczki soli. Na wierzchu połóż całą papryczkę i gotuj 15 minut na małym ogniu."]},
+  {"timer": 15,
+   "en": ["Cook the dumplings", "Drop in the spinners one at a time so that they do not stick together. Simmer for another 15 minutes, until they are cooked through and the yam is soft. Crush a few beans against the side of the pot to thicken the soup."],
+   "pl": ["Ugotuj kluseczki", "Wrzucaj kluseczki po jednej, żeby się nie posklejały. Gotuj następne 15 minut, aż będą ugotowane w środku, a pochrzyn zmięknie. Rozgnieć trochę fasoli o ściankę garnka – zupa zgęstnieje."]},
+  {"timer": null,
+   "en": ["Remove the chilli and serve", "Take out the Scotch bonnet, the thyme stalks and the spring onions and taste for salt. Ladle into deep bowls with 3 spinners in each."],
+   "pl": ["Wyjmij papryczkę i podaj", "Wyłów papryczkę, gałązki tymianku i dymkę. Sprawdź, czy nie trzeba dosolić, i rozlej zupę do głębokich talerzy, po 3 kluseczki na porcję."]}
+ ]
+}

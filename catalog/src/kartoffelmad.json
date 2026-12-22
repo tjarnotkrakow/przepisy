@@ -1,0 +1,73 @@
+{
+ "slug": "kartoffelmad",
+ "category": "Starter",
+ "country": "Denmark",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 30, "rest": 120},
+ "serves": 4,
+ "kcal_est": 490,
+ "en": {
+  "title": "Kartoffelmad",
+  "subtitle": "Buttered rye bread with cold new potatoes, mayonnaise, chives and crisp onions",
+  "cuisine": "Danish",
+  "tags": ["sandwich", "potatoes", "summer", "budget"],
+  "intro": "Potatoes on bread sounds like a joke until you try it in June, when the first small Danish potatoes arrive. They are sliced cold, so they stay firm and taste of nuts and earth against sour rye. It began as a thrifty way with leftovers and now has a place on every smørrebrød menu.",
+  "chef_tip": "Use waxy potatoes and chill them completely, or they will break up under the knife. Shop-bought crisp fried onions are what most Danes use; you need about 40 g.",
+  "make_ahead": "Boil the potatoes the day before and keep them covered in the fridge. The onions stay crisp in a closed jar for 2 days. Assemble just before eating.",
+  "pairing": "A cold pilsner, or buttermilk with a pinch of salt.",
+  "inspired_by": "Copenhagen lunch restaurants"
+ },
+ "pl": {
+  "title": "Kartoffelmad",
+  "subtitle": "Duńska kanapka na chlebie żytnim z zimnymi młodymi ziemniakami, majonezem i chrupiącą cebulką",
+  "cuisine": "duńska",
+  "tags": ["kanapka", "ziemniaki", "lato", "tanie"],
+  "intro": "Kanapka z ziemniakami? W Danii nikogo to nie dziwi, zwłaszcza w czerwcu, gdy pojawiają się pierwsze młode kartofle. Kroi się je na zimno i układa na zakładkę, jak dachówki, na chlebie żytnim z grubą warstwą masła. Zaczęło się od oszczędności, bo był to sposób na ziemniaki z wczorajszego obiadu. Najlepsza jest wtedy, gdy na miękkim ziemniaku chrupie prażona cebulka.",
+  "chef_tip": "Wybierz ziemniaki sałatkowe i porządnie je schłodź, bo ciepłe rozpadają się pod nożem. Nie chce ci się smażyć cebuli? Weź 40 g gotowej prażonej, Duńczycy zwykle tak robią.",
+  "make_ahead": "Ziemniaki ugotuj dzień wcześniej i trzymaj pod przykryciem w lodówce. Cebulka w zakręconym słoiku chrupie jeszcze przez 2 dni. Kanapki składaj tuż przed jedzeniem.",
+  "pairing": "Zimny pils albo maślanka ze szczyptą soli.",
+  "inspired_by": "kopenhaskie bary z kanapkami"
+ },
+ "ingredients": [
+  {"en": "For the potatoes", "pl": "Ziemniaki", "items": [
+   [500, "g", "new potatoes", "small and waxy", "młode ziemniaki", "małe, sałatkowe"],
+   [1000, "ml", "cold water", "", "zimna woda", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the crisp onions", "pl": "Chrupiąca cebulka", "items": [
+   [1, "", "onion", "about 120 g", "cebula", "około 120 g"],
+   [1, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [200, "ml", "rapeseed oil", "for frying", "olej rzepakowy", "do smażenia"]
+  ]},
+  {"en": "For the sandwiches", "pl": "Kanapki", "items": [
+   [200, "g", "rye bread", "4 slices, dense and dark", "chleb żytni", "4 kromki, ciemny i zbity"],
+   [40, "g", "salted butter", "soft", "masło solone", "miękkie"],
+   [80, "g", "mayonnaise", "", "majonez", ""],
+   [4, "", "radishes", "thinly sliced", "rzodkiewki", "w cienkich plasterkach"],
+   [15, "g", "chives", "finely snipped", "szczypiorek", "drobno posiekany"],
+   [0.5, "tsp", "flaky sea salt", "", "sól morska w płatkach", ""],
+   [0.25, "tsp", "black pepper", "freshly ground", "czarny pieprz mielony", "świeżo zmielony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Boil the potatoes", "Scrub the potatoes, cover them with the cold water and add the fine salt. Bring to the boil and simmer for 12–18 minutes, depending on size, until just tender. A minute too long and they will not slice neatly."],
+   "pl": ["Ugotuj ziemniaki", "Wyszoruj ziemniaki, zalej zimną wodą i dodaj drobną sól. Zagotuj, a potem gotuj na małym ogniu 12–18 minut, zależnie od wielkości. Mają być miękkie, ale zwarte, bo z rozgotowanych nie zrobisz równych plasterków."]},
+  {"timer": 120,
+   "en": ["Cool and chill", "Drain the potatoes and let the steam escape. When they are cool, put them in the fridge for at least 2 hours, until cold all the way through."],
+   "pl": ["Schłodź ziemniaki", "Odcedź je i zostaw, żeby odparowały. Gdy ostygną, wstaw je do lodówki na co najmniej 2 godziny, żeby były zimne aż do środka."]},
+  {"timer": null,
+   "en": ["Fry the onions", "Slice the onion into very thin rings, dry them and toss with the flour. Heat the rapeseed oil to 160°C in a small, deep pan and fry the rings in two batches for 3–5 minutes, stirring, until golden. Lift them out just before they look done, as they darken off the heat. Drain on kitchen paper."],
+   "pl": ["Usmaż cebulkę", "Pokrój cebulę w bardzo cienkie krążki, osusz i wymieszaj z mąką. W małym, głębokim rondlu rozgrzej olej do 160°C i smaż cebulę w dwóch partiach po 3–5 minut, mieszając, aż się zezłoci. Wyjmij ją chwilę wcześniej, niż podpowiada oko, bo jeszcze ściemnieje. Osącz na papierze."]},
+  {"timer": null,
+   "en": ["Butter the bread", "Spread each slice of rye bread with 10 g of butter, right up to the crust. The butter adds flavour and also stops the bread from going damp under the potatoes."],
+   "pl": ["Posmaruj chleb", "Na każdą kromkę daj 10 g masła i rozsmaruj je aż po skórkę. Nie chodzi tylko o smak: pod warstwą masła chleb nie nasiąknie."]},
+  {"timer": null,
+   "en": ["Arrange the potatoes", "Cut the cold potatoes into slices 5 mm thick; the thin skins can stay on. Lay them on the bread in overlapping rows, so no bread shows. Sprinkle with the flaky salt and pepper."],
+   "pl": ["Ułóż ziemniaki", "Pokrój zimne ziemniaki w plasterki grubości 5 mm; cienkiej skórki nie trzeba obierać. Układaj je na chlebie rzędami, na zakładkę, aż przykryją całą kromkę. Posyp solą w płatkach i pieprzem."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Pipe or spoon a line of mayonnaise, about 20 g, down the middle of each sandwich. Scatter with radishes, plenty of chives and, last of all, the crisp onions. Eat with a knife and fork."],
+   "pl": ["Wykończ i podaj", "Przez środek każdej kanapki poprowadź pasek majonezu, około 20 g. Posyp rzodkiewką, szczypiorkiem (nie żałuj go), a na samym końcu cebulką. Jedz nożem i widelcem."]}
+ ]
+}

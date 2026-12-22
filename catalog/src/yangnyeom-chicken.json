@@ -1,0 +1,86 @@
+{
+ "slug": "yangnyeom-chicken",
+ "category": "Main",
+ "country": "South Korea",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 50, "rest": 120},
+ "serves": 4,
+ "kcal_est": 1050,
+ "en": {
+  "title": "Yangnyeom Chicken",
+  "subtitle": "Double-fried wings and drumsticks in a sticky gochujang sauce, with pickled radish",
+  "cuisine": "Korean",
+  "tags": ["chicken", "fried", "spicy", "sharing"],
+  "intro": "Koreans order this for a football match, for a night with friends or simply because it is Friday, almost always with beer. Two rounds in hot oil drive the water out of the potato starch crust, so it stays crisp even under a thick coat of sauce. That sauce is sweet first, then garlicky, and the chilli arrives last; cold cubes of pickled radish cool things down between pieces.",
+  "chef_tip": "The second frying is what makes the crust crisp, so do not skip it. Toss the chicken in the sauce at the very last minute; if you like both kinds, leave half plain, as Korean chicken shops do.",
+  "make_ahead": "The radish needs at least 2 hours and keeps for 2 weeks in the fridge, the sauce for a week. The first frying can be done up to 3 hours ahead; chill the chicken and fry it again just before serving.",
+  "pairing": "Cold lager: Koreans call the pair chimaek, from chikin (fried chicken) and maekju (beer).",
+  "inspired_by": "Korean fried chicken shops"
+ },
+ "pl": {
+  "title": "Kurczak yangnyeom",
+  "subtitle": "Dwa razy smażone skrzydełka i pałki w lepkim sosie z gochujang, z marynowaną rzodkwią",
+  "cuisine": "koreańska",
+  "tags": ["kurczak", "smażone", "ostre", "do dzielenia się"],
+  "intro": "W Korei zamawia się go na mecz, na wieczór ze znajomymi albo po prostu dlatego, że jest piątek, i prawie zawsze do piwa. Kurczak smaży się dwa razy, żeby panierka ze skrobi oddała całą wodę i chrupała nawet pod grubą warstwą sosu. Sos jest najpierw słodki, potem czosnkowy, a na końcu ostry. Dlatego obok stoi miseczka zimnej marynowanej rzodkwi, która chłodzi między jednym skrzydełkiem a drugim.",
+  "chef_tip": "Nie rezygnuj z drugiego smażenia, bo to ono daje chrupkość. Kurczaka wrzucaj do sosu w ostatniej chwili. Możesz też połowę zostawić bez sosu – koreańskie smażalnie sprzedają takie porcje pół na pół.",
+  "make_ahead": "Rzodkiew musi postać co najmniej 2 godziny, a wytrzyma w lodówce 2 tygodnie. Sos postoi tydzień. Pierwszy raz możesz usmażyć kurczaka do 3 godzin wcześniej i schować do lodówki, drugi raz smaż tuż przed podaniem.",
+  "pairing": "Zimny lager. Koreańczycy mają na ten zestaw osobne słowo, chimaek, złożone z kurczaka (chikin) i piwa (maekju).",
+  "inspired_by": "koreańskie smażalnie kurczaka"
+ },
+ "ingredients": [
+  {"en": "For the pickled radish", "pl": "Marynowana rzodkiew", "items": [
+   [400, "g", "daikon", "peeled, cut into 1.5 cm cubes", "rzodkiew daikon", "obrana, pokrojona w kostkę 1,5 cm"],
+   [150, "ml", "water", "", "woda", ""],
+   [100, "ml", "rice vinegar", "", "ocet ryżowy", ""],
+   [70, "g", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [800, "g", "chicken drumsticks", "8 medium", "podudzia kurczaka (pałki)", "8 średnich"],
+   [500, "g", "chicken wings", "cut at the joints, tips removed", "skrzydełka kurczaka", "przecięte w stawie, bez końcówek"],
+   [2, "tbsp", "sake", "or dry white wine", "sake", "albo wytrawne białe wino"],
+   [10, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1, "", "egg", "", "jajko", ""],
+   [130, "g", "potato starch", "", "skrobia ziemniaczana", ""],
+   [1200, "ml", "rapeseed oil", "for deep-frying", "olej rzepakowy", "do głębokiego smażenia"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [1, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [5, "", "garlic cloves", "finely grated", "ząbków czosnku", "drobno startych"],
+   [3, "tbsp", "gochujang", "", "gochujang", ""],
+   [4, "tbsp", "tomato ketchup", "", "ketchup", ""],
+   [100, "g", "rice syrup", "or runny honey", "syrop ryżowy", "albo płynny miód"],
+   [2, "tbsp", "soy sauce", "", "sos sojowy", ""],
+   [1, "tbsp", "gochugaru", "less for a milder sauce", "gochugaru", "mniej, jeśli ma być łagodniej"],
+   [3, "tbsp", "water", "", "woda", ""],
+   [1, "tbsp", "sesame seeds", "toasted", "sezam", "uprażony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Pickle the radish", "Stir the 150 ml water with the rice vinegar, sugar and 1 teaspoon of salt until dissolved; there is no need to heat it. Pour over the daikon cubes in a jar and chill for at least 120 minutes. The next day it is better still."],
+   "pl": ["Zamarynuj rzodkiew", "Wymieszaj 150 ml wody z octem ryżowym, cukrem i 1 łyżeczką soli, aż wszystko się rozpuści. Podgrzewać nie trzeba. Włóż kostki daikonu do słoika, zalej i wstaw do lodówki na co najmniej 120 minut. Następnego dnia będzie jeszcze lepsza."]},
+  {"timer": 20,
+   "en": ["Season the chicken", "Pat the drumsticks and wings very dry. Cut two slashes to the bone in each drumstick so that they cook evenly. Rub with the sake, ginger, 1½ teaspoons of salt and the pepper and leave for 20 minutes while the radish pickles."],
+   "pl": ["Przypraw kurczaka", "Dobrze osusz pałki i skrzydełka. Każdą pałkę natnij w dwóch miejscach do kości, żeby równo się usmażyła. Natrzyj mięso sake, imbirem, 1½ łyżeczki soli i pieprzem i zostaw na 20 minut, a rzodkiew niech się tymczasem marynuje."]},
+  {"timer": null,
+   "en": ["Coat with starch", "Beat the egg and mix it with the chicken until every piece is wet. Add the potato starch and turn the pieces, pressing it on, until they are covered in a thick, slightly patchy coat. Shake off what is loose."],
+   "pl": ["Obtocz w skrobi", "Roztrzep jajko i wymieszaj z kurczakiem, tak żeby każdy kawałek był mokry. Wsyp skrobię i obracaj w niej mięso, dociskając, aż pokryje się grubą, trochę nierówną warstwą. Strząśnij nadmiar."]},
+  {"timer": 33,
+   "en": ["Fry for the first time", "Heat the 1200 ml rapeseed oil in a deep, narrow pan to 165°C; it should fill no more than half of it. Fry the drumsticks in two batches for 12 minutes each and then the wings for 9 minutes, until pale gold and at least 74°C by the bone. Drain on a rack."],
+   "pl": ["Usmaż pierwszy raz", "W głębokim, niezbyt szerokim garnku rozgrzej 1200 ml oleju do 165°C; olej może sięgać najwyżej do połowy wysokości. Smaż pałki w dwóch partiach po 12 minut, a potem skrzydełka 9 minut, aż będą jasnozłote i osiągną przy kości co najmniej 74°C. Odsącz na kratce."]},
+  {"timer": 5,
+   "en": ["Cook the sauce", "Warm the tablespoon of oil in a wide pan and fry the garlic over low heat for 1 minute, without browning. Add the gochujang, ketchup, rice syrup, soy sauce, gochugaru and the 3 tablespoons of water. Simmer for 3–4 minutes, stirring, until the sauce is shiny and drops slowly from the spoon."],
+   "pl": ["Ugotuj sos", "Na szerokiej patelni rozgrzej łyżkę oleju i smaż czosnek 1 minutę na małym ogniu, żeby nie zbrązowiał. Dodaj gochujang, ketchup, syrop ryżowy, sos sojowy, gochugaru i 3 łyżki wody. Gotuj 3–4 minuty, mieszając, aż sos będzie lśniący i zacznie powoli spływać z łyżki."]},
+  {"timer": 8,
+   "en": ["Fry for the second time", "Heat the oil to 180°C. Fry the chicken again in two batches, 4 minutes each, until deep golden. The crust should sound hollow and hard when you tap it. Drain for a minute."],
+   "pl": ["Usmaż drugi raz", "Podgrzej olej do 180°C. Smaż kurczaka ponownie w dwóch partiach, po 4 minuty, na ciemnozłoty kolor. Panierka ma być twarda i głucho stukać pod łyżką. Odsącz przez minutę."]},
+  {"timer": null,
+   "en": ["Toss and serve", "Warm the sauce, tip in the chicken and turn it quickly until every piece is coated. Pile onto a large plate, scatter with the sesame seeds and serve at once with the cold drained radish."],
+   "pl": ["Obtocz w sosie i podaj", "Podgrzej sos, wrzuć kurczaka i szybko obracaj, aż każdy kawałek będzie oblepiony. Wyłóż na duży talerz, posyp sezamem i podaj od razu, z zimną, odsączoną z zalewy rzodkwią."]}
+ ]
+}

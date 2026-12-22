@@ -1,0 +1,69 @@
+{
+ "slug": "kumara-soup",
+ "category": "Soup",
+ "country": "New Zealand",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 50, "rest": 0},
+ "serves": 4,
+ "kcal_est": 355,
+ "en": {
+  "title": "Kūmara Soup",
+  "subtitle": "Smooth roasted sweet potato soup with ginger, cumin, coconut milk and lime",
+  "cuisine": "New Zealand",
+  "tags": ["creamy soup", "vegan", "light", "autumn"],
+  "intro": "Kūmara is the Māori name for the sweet potato, and New Zealanders use it whatever language they are speaking. Pumpkin soup is its closest relative, but this one is thicker and sweeter. Roasting browns the edges and drives off water, so the soup needs no flour or cream; ginger and lime keep it from tasting like pudding.",
+  "chef_tip": "Use ordinary orange-fleshed sweet potatoes, the kind every supermarket sells. White or purple ones are drier and starchier, so allow another 150 ml of stock.",
+  "make_ahead": "Keeps for 4 days in the fridge and 3 months in the freezer. It thickens as it stands; loosen it with a little water when you reheat it, and add the lime at the end.",
+  "pairing": "Toasted sourdough, with ginger beer or a dry Riesling.",
+  "inspired_by": "New Zealand café and home cooking"
+ },
+ "pl": {
+  "title": "Zupa krem z kūmary",
+  "subtitle": "Gładka zupa z pieczonych batatów z imbirem, kuminem, mleczkiem kokosowym i limonką",
+  "cuisine": "nowozelandzka",
+  "tags": ["zupa krem", "wegańskie", "lekkie", "jesień"],
+  "intro": "Kūmara to po maorysku batat i tak nazywają go w Nowej Zelandii wszyscy, także w sklepie. Zupa przypomina krem z dyni, tylko jest gęstsza i słodsza. Warzywa najpierw się piecze, żeby odparowała z nich woda i przyrumieniły się brzegi, dlatego nie trzeba ani śmietany, ani mąki. Imbir i limonka pilnują, żeby nie zrobił się z tego deser.",
+  "chef_tip": "Kup zwykłe bataty z pomarańczowym miąższem. Białe i fioletowe są suchsze i bardziej mączne, więc przygotuj do nich o 150 ml bulionu więcej.",
+  "make_ahead": "W lodówce postoi 4 dni, w zamrażarce 3 miesiące. Z czasem gęstnieje, dlatego przy podgrzewaniu dolej trochę wody, a sok z limonki dodaj na końcu.",
+  "pairing": "Grzanki z chleba na zakwasie i piwo imbirowe albo wytrawny riesling.",
+  "inspired_by": "nowozelandzkie kawiarnie i kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "Roasted vegetables", "pl": "Pieczone warzywa", "items": [
+   [900, "g", "sweet potatoes", "orange-fleshed; peeled, in 3 cm chunks", "bataty", "pomarańczowe, obrane, w kawałkach po 3 cm"],
+   [1, "", "onion", "cut into 8 wedges", "cebula", "pokrojona na 8 cząstek"],
+   [4, "", "garlic cloves", "unpeeled", "ząbki czosnku", "w łupinach"],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1.5, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "Soup", "pl": "Zupa", "items": [
+   [20, "g", "fresh ginger", "peeled, finely grated", "świeży imbir", "obrany, drobno starty"],
+   [900, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [150, "ml", "coconut milk", "", "mleczko kokosowe", ""],
+   [2, "tbsp", "lime juice", "", "sok z limonki", ""],
+   [10, "g", "fresh coriander", "leaves picked", "świeża kolendra", "same listki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Season the vegetables", "Heat the oven to 200°C fan and line a large tray with baking paper. Toss the sweet potatoes, onion and garlic with the olive oil, cumin and salt. Spread out in one layer; crowded vegetables steam instead of browning."],
+   "pl": ["Przypraw warzywa", "Nagrzej piekarnik do 200°C z termoobiegiem i wyłóż dużą blachę papierem do pieczenia. Wymieszaj bataty, cebulę i czosnek z oliwą, kuminem i solą. Rozłóż je w jednej warstwie, bo stłoczone będą się dusić zamiast rumienić."]},
+  {"timer": 35,
+   "en": ["Roast until soft", "Roast for 35 minutes, turning the pieces once, until they are soft right through and brown at the edges."],
+   "pl": ["Upiecz do miękkości", "Piecz 35 minut i raz w tym czasie przewróć warzywa. Bataty powinny być całkiem miękkie i rumiane na brzegach."]},
+  {"timer": 10,
+   "en": ["Simmer with the ginger", "Squeeze the garlic out of its skins into a large pot. Add the sweet potatoes, onion, ginger and vegetable stock, scraping in the brown bits from the paper. Bring to the boil and simmer over a low heat for 10 minutes."],
+   "pl": ["Zagotuj z imbirem", "Do dużego garnka wyciśnij czosnek z łupin. Dodaj bataty, cebulę, imbir i bulion, zeskrob też z papieru to, co się przyrumieniło. Doprowadź do wrzenia i gotuj na małym ogniu 10 minut."]},
+  {"timer": null,
+   "en": ["Blend until smooth", "Take the pot off the heat and blend for 2 minutes with a stick blender, until there are no fibres left. The soup should pour slowly from the ladle; add a splash of water if it is too thick."],
+   "pl": ["Zmiksuj", "Zdejmij garnek z ognia i miksuj blenderem ręcznym 2 minuty, aż znikną wszystkie włókna. Zupa ma powoli spływać z chochli. Za gęstą rozrzedź odrobiną wody."]},
+  {"timer": 3,
+   "en": ["Finish with coconut and lime", "Set aside 4 tablespoons of the coconut milk and stir the rest into the soup. Warm through for 3 minutes without boiling, then add the lime juice and taste for salt."],
+   "pl": ["Dodaj mleczko i limonkę", "Odłóż 4 łyżki mleczka kokosowego, resztę wmieszaj do zupy. Podgrzewaj 3 minuty, ale nie zagotuj. Wlej sok z limonki i sprawdź, czy nie brakuje soli."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle into 4 bowls, swirl a tablespoon of the reserved coconut milk into each and scatter over the coriander leaves."],
+   "pl": ["Podaj", "Rozlej zupę do 4 misek, do każdej wlej łyżkę odłożonego mleczka kokosowego i posyp listkami kolendry."]}
+ ]
+}

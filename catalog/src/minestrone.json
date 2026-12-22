@@ -1,0 +1,84 @@
+{
+ "slug": "minestrone",
+ "category": "Soup",
+ "country": "Italy",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 75, "rest": 0},
+ "serves": 6,
+ "kcal_est": 380,
+ "en": {
+  "title": "Minestrone alla Genovese",
+  "subtitle": "Ligurian vegetable soup with borlotti beans, small pasta and basil pesto",
+  "cuisine": "Italian",
+  "tags": ["vegetables", "beans", "pasta", "one pot"],
+  "intro": "What sets the Genoese minestrone apart is the pesto stirred in at the very end: it melts into the hot soup and fills the kitchen with basil. The rest is whatever the garden offers, cooked slowly until thick. In Liguria it is just as often eaten lukewarm in summer as hot in winter.",
+  "chef_tip": "For a quick homemade pesto, crush 30 g of basil with half a garlic clove and a pinch of salt, then work in 2 tbsp of grated Parmesan and 3 tbsp of olive oil. If you buy a jar, choose one made with olive oil rather than sunflower oil.",
+  "make_ahead": "Cook the soup without the pasta and peas up to 2 days ahead. Reheat it and add them just before serving, because pasta left in the soup swells and soaks up the broth.",
+  "pairing": "A Vermentino from Liguria or a dry rosé.",
+  "inspired_by": "Ligurian home cooking"
+ },
+ "pl": {
+  "title": "Minestrone alla genovese",
+  "subtitle": "Liguryjska zupa warzywna z fasolą borlotti, drobnym makaronem i pesto z bazylii",
+  "cuisine": "włoska",
+  "tags": ["warzywa", "strączki", "makaron", "z jednego garnka"],
+  "intro": "Minestrone z Genui wyróżnia pesto dodawane na samym końcu: rozpuszcza się w gorącej zupie i cała kuchnia pachnie bazylią. Reszta to warzywa, jakie akurat są pod ręką, gotowane powoli, aż zupa zgęstnieje. W Ligurii zimą je się ją gorącą, a latem często ledwie ciepłą.",
+  "chef_tip": "Szybkie domowe pesto: utrzyj 30 g bazylii z połową ząbka czosnku i szczyptą soli, a potem wmieszaj 2 łyżki startego parmezanu i 3 łyżki oliwy. Jeśli kupujesz gotowe, wybierz takie na oliwie, a nie na oleju słonecznikowym.",
+  "make_ahead": "Zupę bez makaronu i groszku możesz ugotować do 2 dni wcześniej. Dodaj je dopiero po podgrzaniu, tuż przed podaniem, bo makaron zostawiony w zupie pęcznieje i wypija cały bulion.",
+  "pairing": "Vermentino z Ligurii albo wytrawne wino różowe.",
+  "inspired_by": "liguryjska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the base", "pl": "Baza", "items": [
+   [4, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [1, "", "onion", "finely diced", "cebula", "drobno pokrojona"],
+   [4, "", "carrots", "peeled and diced 1 cm", "marchewki", "obrane, pokrojone w kostkę 1 cm"],
+   [3, "", "celery sticks", "diced", "łodygi selera naciowego", "pokrojone w kostkę"],
+   [2, "", "courgettes", "diced 1 cm", "cukinie", "pokrojone w kostkę 1 cm"],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1500, "ml", "vegetable stock", "lightly salted", "bulion warzywny", "lekko osolony"],
+   [1, "", "potato", "waxy, diced 1 cm", "ziemniak", "pokrojony w kostkę 1 cm"],
+   [400, "g", "tinned borlotti beans", "or other tinned beans; drained, liquid reserved", "fasola borlotti z puszki", "albo inna fasola z puszki; odsączona, zalewę zachowaj"],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [150, "g", "green beans", "trimmed, cut into 2 cm lengths", "fasolka szparagowa", "bez końcówek, pokrojona na kawałki 2 cm"],
+   [100, "g", "small pasta shapes", "ditalini or stelline", "drobny makaron", "np. ditalini albo gwiazdki"],
+   [100, "g", "green peas", "fresh or frozen", "zielony groszek", "świeży lub mrożony"],
+   [null, "", "flaky sea salt", "to taste", "sól morska w płatkach", "do smaku"],
+   [null, "", "black pepper", "freshly ground, to taste", "czarny pieprz", "świeżo mielony, do smaku"]
+  ]},
+  {"en": "To finish", "pl": "Do podania", "items": [
+   [3, "tbsp", "basil pesto", "homemade or from a jar", "pesto z bazylii", "domowe lub ze słoika"],
+   [30, "g", "Parmesan", "finely grated, or Pecorino", "parmezan", "drobno starty, może być pecorino"],
+   [10, "g", "basil leaves", "", "liście bazylii", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Soften the vegetables", "Warm the olive oil in a heavy pot over medium heat. Add the onion, carrots, celery and a good pinch of salt and cook gently for about 10 minutes, stirring now and then, until the onion is soft. Do not let the vegetables brown."],
+   "pl": ["Podduś warzywa", "W garnku z grubym dnem rozgrzej oliwę na średnim ogniu. Dodaj cebulę, marchewki, seler naciowy i sporą szczyptę soli. Duś około 10 minut, od czasu do czasu mieszając, aż cebula zmięknie. Warzywa nie powinny się zrumienić."]},
+  {"timer": 3,
+   "en": ["Add the courgettes and tomato purée", "Stir in the courgettes and cook for 3 minutes until they begin to soften. Push the vegetables to one side, fry the tomato purée in the clear space for 1 minute, then stir everything together."],
+   "pl": ["Dodaj cukinię i koncentrat", "Wrzuć cukinię i smaż 3 minuty, aż zacznie mięknąć. Odsuń warzywa na bok, w wolnym miejscu przez 1 minutę podsmaż koncentrat pomidorowy, a potem wszystko wymieszaj."]},
+  {"timer": null,
+   "en": ["Pour in the stock", "Add the vegetable stock, potato, bay leaf and the drained borlotti beans with a splash of their liquid. Bring to the boil, then turn the heat down to low."],
+   "pl": ["Wlej bulion", "Dodaj bulion, ziemniaka, liść laurowy i odsączoną fasolę borlotti z odrobiną zalewy. Zagotuj, po czym zmniejsz ogień do małego."]},
+  {"timer": 30,
+   "en": ["Simmer until tender", "Simmer gently, uncovered, for 30 minutes, skimming off any foam. The potato should be soft and the soup slightly thickened. If you like it thicker, crush some of the beans against the side of the pot."],
+   "pl": ["Gotuj do miękkości", "Gotuj bez przykrycia 30 minut na małym ogniu, tak żeby zupa tylko pyrkała, i zbieraj pianę. Ziemniak ma być miękki, a zupa lekko gęsta. Jeśli lubisz gęstszą, rozgnieć część fasoli o ściankę garnka."]},
+  {"timer": 15,
+   "en": ["Add the green beans", "Stir in the green beans and simmer for another 15 minutes, until they are tender but not falling apart."],
+   "pl": ["Dodaj fasolkę szparagową", "Wrzuć fasolkę szparagową i gotuj jeszcze 15 minut. Ma być miękka, ale nie może się rozpadać."]},
+  {"timer": 8,
+   "en": ["Cook the pasta", "Add the small pasta and cook for 6–8 minutes, or according to the packet, until almost al dente. Stir now and then so that it does not stick to the bottom. Add a little hot water if the soup gets too thick."],
+   "pl": ["Ugotuj makaron", "Wsyp makaron i gotuj 6–8 minut albo tyle, ile podano na opakowaniu, aż będzie prawie al dente. Od czasu do czasu zamieszaj, żeby nie przywarł do dna. Gdyby zupa była za gęsta, dolej trochę wrzątku."]},
+  {"timer": 2,
+   "en": ["Add the peas", "Add the peas and cook for 2 minutes, just long enough to heat them through and keep them green. Take out the bay leaf and season with salt and black pepper."],
+   "pl": ["Dodaj groszek", "Wsyp groszek i gotuj 2 minuty, tylko tyle, żeby się zagrzał i nie stracił koloru. Wyjmij liść laurowy, dopraw zupę solą i pieprzem."]},
+  {"timer": null,
+   "en": ["Serve with pesto", "Ladle the soup into warm bowls. Top each one with half a tablespoon of pesto, some grated Parmesan and a few basil leaves. Do not boil the soup once the pesto is in, or the basil loses its aroma and colour."],
+   "pl": ["Podaj z pesto", "Nalej zupę do podgrzanych talerzy. Do każdego dodaj pół łyżki pesto, trochę startego parmezanu i kilka listków bazylii. Zupy z pesto już nie gotuj, bo bazylia straci aromat i kolor."]}
+ ]
+}

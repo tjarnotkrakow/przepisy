@@ -1,0 +1,68 @@
+{
+ "slug": "zito-sa-slagom",
+ "category": "Dessert",
+ "country": "Serbia",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 80, "rest": 840},
+ "serves": 8,
+ "kcal_est": 480,
+ "en": {
+  "title": "Žito sa šlagom",
+  "subtitle": "Minced boiled wheat with walnuts, raisins and nutmeg, served in glasses with whipped cream",
+  "cuisine": "Serbian",
+  "tags": ["pudding", "nuts", "festive", "make ahead"],
+  "intro": "Boiled sweet wheat, or žito, has a ritual role in Serbia: it is blessed at the family slava and offered at memorials. Belgrade's old-fashioned cake shops put the same wheat in a glass under a cap of whipped cream and sell it as an everyday dessert. It tastes of walnuts and nutmeg, and is slightly chewy, a little like a loose, unbaked marzipan.",
+  "chef_tip": "Dry the wheat properly before mincing it. Wet grains turn to glue, while dry ones come out of the mincer as a light, crumbly mass. Hulled wheat, such as the kind sold for Polish kutia, cooks faster, so start checking it after 40 minutes.",
+  "make_ahead": "Cooked wheat sours quickly, so keep the mixture in the fridge and eat it within 2 days. The dried, unminced grains can also be frozen for a month. Whip the cream at the last minute.",
+  "pairing": "Black coffee, or a glass of sour cherry juice.",
+  "inspired_by": "Belgrade's old cake shops"
+ },
+ "pl": {
+  "title": "Žito sa šlagom",
+  "subtitle": "Mielona gotowana pszenica z orzechami, rodzynkami i gałką, podana w pucharkach z bitą śmietaną",
+  "cuisine": "serbska",
+  "tags": ["pudding", "orzechy", "na święta", "do zrobienia wcześniej"],
+  "intro": "Kto lubi kutię, polubi i žito. Pszenicę gotuje się podobnie, ale potem mieli i zamiast z makiem i miodem miesza z orzechami, cukrem pudrem i gałką muszkatołową. W Serbii poświęcone žito stawia się na stole podczas slavy, święta patrona rodziny, i częstuje się nim, wspominając zmarłych, a belgradzkie cukiernie podają je na co dzień w pucharkach, pod czapą bitej śmietany.",
+  "chef_tip": "Dobrze wysusz ugotowaną pszenicę. Z mokrej zrobi się w maszynce klej, z suchej wyjdzie lekka, sypka masa. Kup zwykłą pszenicę na kutię; obłuskana gotuje się krócej, więc zacznij ją sprawdzać już po 40 minutach.",
+  "make_ahead": "Gotowana pszenica szybko kwaśnieje, dlatego trzymaj masę w lodówce i zjedz ją w ciągu 2 dni. Osuszone, niezmielone ziarno możesz zamrozić na miesiąc. Śmietankę ubij tuż przed podaniem.",
+  "pairing": "Czarna kawa albo szklanka soku z wiśni.",
+  "inspired_by": "stare belgradzkie cukiernie"
+ },
+ "ingredients": [
+  {"en": "For the wheat", "pl": "Pszenica", "items": [
+   [250, "g", "wheat berries", "pearled if you can find it", "pszenica (ziarno)", "np. na kutię"],
+   [1500, "ml", "water", "for cooking, plus more for soaking", "woda", "do gotowania oraz dodatkowo do namaczania"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [150, "g", "walnuts", "", "orzechy włoskie", ""],
+   [60, "g", "raisins", "", "rodzynki", ""],
+   [130, "g", "icing sugar", "", "cukier puder", ""],
+   [16, "g", "vanilla sugar", "", "cukier wanilinowy", ""],
+   [0.25, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"]
+  ]},
+  {"en": "For the topping", "pl": "Na wierzch", "items": [
+   [400, "ml", "whipping cream", "well chilled", "śmietanka 30%", "dobrze schłodzona"],
+   [1, "tbsp", "icing sugar", "", "cukier puder", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the wheat", "Rinse the wheat, cover it with plenty of cold water and leave overnight, about 12 hours. In a warm kitchen put the bowl in the fridge so that the grain does not start to ferment."],
+   "pl": ["Namocz pszenicę", "Opłucz pszenicę, zalej dużą ilością zimnej wody i zostaw na noc, na około 12 godzin. Jeśli w kuchni jest ciepło, wstaw miskę do lodówki, żeby ziarno nie zaczęło fermentować."]},
+  {"timer": 75,
+   "en": ["Cook until soft", "Drain the wheat, add 1500 ml of fresh water and the salt and bring to the boil. Simmer over low heat, partly covered, for 60–90 minutes, topping up with hot water if needed. The grains are ready when they have split and are soft right through."],
+   "pl": ["Ugotuj do miękkości", "Odcedź pszenicę, wlej 1500 ml świeżej wody, dodaj sól i zagotuj. Gotuj na małym ogniu, pod uchyloną pokrywką, 60–90 minut; w razie potrzeby dolej gorącej wody. Ziarna są gotowe, gdy popękają i będą całkiem miękkie."]},
+  {"timer": 60,
+   "en": ["Dry the grains", "Drain the wheat, rinse it with cold water and shake off as much as you can. Spread it in a thin layer on a clean tea towel, cover with a second one and leave for 60 minutes, rubbing it dry from time to time."],
+   "pl": ["Osusz ziarno", "Odcedź pszenicę, przelej zimną wodą i dobrze otrząśnij na durszlaku. Rozłóż cienką warstwą na czystej ściereczce, przykryj drugą i zostaw na 60 minut. Od czasu do czasu przetrzyj ziarna, żeby szybciej wyschły."]},
+  {"timer": 5,
+   "en": ["Toast the nuts, soften the raisins", "Toast the walnuts in a dry pan for 5 minutes, until fragrant, and let them cool. Put aside 8 halves for the top and grind the rest finely. Cover the raisins with hot water for 10 minutes, then drain and pat dry."],
+   "pl": ["Przygotuj orzechy i rodzynki", "Praż orzechy 5 minut na suchej patelni, aż zaczną pachnieć, i ostudź. Odłóż 8 połówek do dekoracji, resztę drobno zmiel. Rodzynki zalej gorącą wodą na 10 minut, odcedź i osusz."]},
+  {"timer": 60,
+   "en": ["Mince and mix", "Pass the wheat through a mincer with a fine plate, or pulse it in a food processor in short bursts until crumbly. Mix with the ground walnuts, 130 g of icing sugar, the vanilla sugar, nutmeg and raisins. Knead briefly with your hand, cover and chill for 60 minutes."],
+   "pl": ["Zmiel i wymieszaj", "Przepuść pszenicę przez maszynkę z drobnym sitkiem albo rozdrobnij ją w malakserze, włączając go tylko na krótko, aż powstanie sypka masa. Dodaj zmielone orzechy, 130 g cukru pudru, cukier wanilinowy, gałkę i rodzynki. Krótko wyrób ręką, przykryj i wstaw do lodówki na 60 minut."]},
+  {"timer": null,
+   "en": ["Whip the cream and serve", "Whip the cold cream with 1 tablespoon of icing sugar to soft peaks. Loosen the wheat with a fork and spoon it into 8 glasses without pressing it down. Top with the cream, the reserved walnut halves and, if you like, a little more nutmeg."],
+   "pl": ["Ubij śmietankę i podaj", "Zimną śmietankę ubij z 1 łyżką cukru pudru, tak żeby była miękka i puszysta. Spulchnij pszenicę widelcem i nałóż do 8 pucharków, nie ugniatając. Na wierzch nałóż bitą śmietanę, dodaj odłożone połówki orzechów i, jeśli lubisz, jeszcze odrobinę gałki."]}
+ ]
+}

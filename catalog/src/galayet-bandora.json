@@ -1,0 +1,62 @@
+{
+ "slug": "galayet-bandora",
+ "category": "Starter",
+ "country": "Jordan",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 465,
+ "en": {
+  "title": "Galayet bandora",
+  "subtitle": "Tomatoes fried down with garlic and green chilli, topped with pine nuts",
+  "cuisine": "Jordanian",
+  "tags": ["vegan", "one pot", "budget", "summer"],
+  "intro": "A pan, a fire and a kilo of tomatoes: this is what Jordanians cook on picnics, on the farm and on evenings when nobody has been shopping. There is no onion and no spice, so the taste depends on ripe fruit, good oil and patience. When the juice has gone and the oil shows at the edges, it is ready.",
+  "chef_tip": "In winter, use 800 g of tinned plum tomatoes and a pinch of sugar. For something more filling, brown 200 g of minced lamb or beef in the pan first, as many Jordanian cooks do.",
+  "make_ahead": "It keeps for 4 days in the fridge and is good cold. Warm it in a pan with a spoonful of water and fry the pine nuts fresh.",
+  "pairing": "Sweet black tea with sage or mint, the usual drink with it in Jordan.",
+  "inspired_by": "Jordanian picnic and campfire cooking"
+ },
+ "pl": {
+  "title": "Galayet bandora",
+  "subtitle": "Pomidory smażone na gęsto z czosnkiem i zieloną papryczką, z orzeszkami piniowymi",
+  "cuisine": "jordańska",
+  "tags": ["wegańskie", "z jednego garnka", "tanie", "lato"],
+  "intro": "Patelnia, ogień i kilogram pomidorów. Jordańczycy robią galayet na pikniku, w polu i wieczorem, kiedy nikomu nie chce się iść po zakupy. Nie ma tu cebuli ani przypraw poza solą, więc wszystko zależy od dojrzałych pomidorów, dobrej oliwy i cierpliwości. Sierpniowe malinowe nadają się świetnie.",
+  "chef_tip": "Zimą weź 800 g całych pomidorów z puszki i szczyptę cukru. Na bardziej sycącą wersję najpierw zrumień na patelni 200 g mielonej jagnięciny albo wołowiny. W Jordanii często się tak robi.",
+  "make_ahead": "W lodówce wytrzyma 4 dni i smakuje też na zimno. Odgrzewaj na patelni z łyżką wody, a orzeszki usmaż na świeżo.",
+  "pairing": "Słodka czarna herbata z szałwią albo miętą, tak jak w Jordanii.",
+  "inspired_by": "jordańskie pikniki i gotowanie na ognisku"
+ },
+ "ingredients": [
+  {"en": "For the tomatoes", "pl": "Pomidory", "items": [
+   [1000, "g", "tomatoes", "ripe and fleshy", "pomidory", "dojrzałe, mięsiste"],
+   [5, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [6, "", "garlic cloves", "sliced", "ząbków czosnku", "w plasterkach"],
+   [2, "", "green chillies", "sliced", "zielone papryczki chili", "w plasterkach"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [30, "g", "pine nuts", "", "orzeszki piniowe", ""],
+   [4, "", "flatbreads", "about 70 g each, warmed", "podpłomyki (płaskie chlebki)", "po ok. 70 g, podgrzane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 1,
+   "en": ["Peel the tomatoes", "Cut a cross in the base of each tomato, cover with boiling water for 1 minute and slip off the skins. Cut out the cores and chop the flesh into chunks of about 2 cm. Keep all the juice."],
+   "pl": ["Obierz pomidory", "Natnij pomidory na krzyż od spodu, zalej wrzątkiem na 1 minutę i ściągnij skórkę. Wytnij twarde środki, a miąższ pokrój w kawałki wielkości ok. 2 cm. Zachowaj cały sok."]},
+  {"timer": 2,
+   "en": ["Fry the pine nuts", "Heat the olive oil in a wide, heavy frying pan over a medium heat. Fry the pine nuts for about 2 minutes, stirring, until golden. Lift them out with a slotted spoon at once, because they burn quickly."],
+   "pl": ["Zrumień orzeszki", "Rozgrzej oliwę na szerokiej patelni z grubym dnem. Smaż orzeszki piniowe na średnim ogniu ok. 2 minut, cały czas mieszając. Gdy się zezłocą, od razu wyjmij je łyżką cedzakową, bo szybko się palą."]},
+  {"timer": 2,
+   "en": ["Soften the garlic and chilli", "Put the garlic and green chillies into the same oil and fry gently for about 2 minutes. The garlic should smell sweet and be only just coloured; if it browns, it turns bitter."],
+   "pl": ["Podsmaż czosnek i papryczki", "Do tej samej oliwy wrzuć czosnek i papryczki. Smaż na małym ogniu ok. 2 minut, aż czosnek zacznie pachnieć i ledwie się zezłoci. Zbrązowiały będzie gorzki."]},
+  {"timer": 30,
+   "en": ["Fry down the tomatoes", "Add the tomatoes with their juice and the salt. Cook uncovered over a medium heat for about 30 minutes, stirring now and then and more often towards the end. The sauce is ready when it is thick and jammy and a spoon leaves a clear trail across the pan."],
+   "pl": ["Odparuj pomidory", "Dodaj pomidory z sokiem i sól. Smaż bez przykrycia na średnim ogniu ok. 30 minut. Mieszaj od czasu do czasu, a pod koniec częściej. Sos jest gotowy, gdy ma gęstość powideł, a łyżka zostawia na dnie patelni wyraźny ślad."]},
+  {"timer": null,
+   "en": ["Serve from the pan", "Taste for salt and scatter with the pine nuts. Put the pan in the middle of the table and scoop up the tomatoes with pieces of warm flatbread, hot or lukewarm."],
+   "pl": ["Podaj na patelni", "Spróbuj, czy nie trzeba dosolić, i posyp orzeszkami. Postaw patelnię na środku stołu i nabieraj pomidory kawałkami ciepłego chlebka. Dobre są i gorące, i letnie."]}
+ ]
+}

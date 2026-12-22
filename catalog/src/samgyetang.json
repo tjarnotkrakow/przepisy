@@ -1,0 +1,74 @@
+{
+ "slug": "samgyetang",
+ "category": "Soup",
+ "country": "South Korea",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 90, "rest": 60},
+ "serves": 2,
+ "kcal_est": 1000,
+ "en": {
+  "title": "Samgyetang",
+  "subtitle": "Whole young chicken in broth, stuffed with sticky rice, garlic and jujubes",
+  "cuisine": "Korean",
+  "tags": ["chicken", "clear soup", "rice", "summer"],
+  "intro": "Koreans eat this soup on the hottest days of summer, when it is supposed to give back the strength lost to the heat. Each person gets a whole small chicken stuffed with sticky rice. The broth is mild, slightly bitter from the ginseng and slightly sweet from the jujubes; everyone salts it at the table.",
+  "chef_tip": "No poussins? Use one small chicken of 1000–1200 g with all the rice and simmer it for about 90 minutes. The ginseng and jujubes come from an Asian grocer or online; the soup is good without the ginseng too, only milder.",
+  "make_ahead": "Best freshly cooked. The rice can soak overnight in the fridge. Take the rice out of any leftover birds, chill everything quickly and eat within a day.",
+  "pairing": "A small glass of ginseng liqueur or soju, or cold barley tea.",
+  "inspired_by": "Korean summer cooking"
+ },
+ "pl": {
+  "title": "Samgyetang",
+  "subtitle": "Rosół z całym młodym kurczakiem nadziewanym kleistym ryżem, czosnkiem i jujubą",
+  "cuisine": "koreańska",
+  "tags": ["kurczak", "zupa czysta", "ryż", "lato"],
+  "intro": "Koreańczycy jedzą tę zupę w największe letnie upały, bo ma przywracać siły. Każdy dostaje całego małego kurczaka nadzianego kleistym ryżem. Rosół jest łagodny, lekko gorzkawy od żeń-szenia i lekko słodki od jujuby, a soli się go dopiero przy stole.",
+  "chef_tip": "Jeśli nie kupisz kogucików, weź jednego małego kurczaka 1000–1200 g, nadziej go całym ryżem i gotuj około 90 minut. Żeń-szeń i suszoną jujubę znajdziesz w sklepie azjatyckim albo w internecie. Bez żeń-szenia zupa też jest dobra, tylko łagodniejsza.",
+  "make_ahead": "Najlepsza jest świeżo ugotowana. Ryż możesz namoczyć na noc w lodówce. Jeśli coś zostanie, wyjmij ryż z kurczaka, szybko wszystko schłodź i zjedz następnego dnia.",
+  "pairing": "Mały kieliszek nalewki z żeń-szenia albo soju, a bez alkoholu zimna herbata jęczmienna.",
+  "inspired_by": "koreańska kuchnia letnia"
+ },
+ "ingredients": [
+  {"en": "For the stuffing", "pl": "Farsz", "items": [
+   [80, "g", "sticky rice", "rinsed", "ryż kleisty", "przepłukany"],
+   [2, "", "garlic cloves", "peeled, whole", "ząbki czosnku", "obrane, w całości"],
+   [4, "", "dried jujubes", "Korean red dates", "suszone owoce jujuby", "czerwone daktyle koreańskie"]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [2, "", "poussins", "about 500 g each, giblets removed", "młode kurczaki (koguciki)", "po około 500 g, wypatroszone"],
+   [2000, "ml", "cold water", "", "zimna woda", ""],
+   [1, "", "Korean red ginseng root", "dried, about 10 g, or 2 small fresh roots", "korzeń czerwonego żeń-szenia koreańskiego", "suszony, około 10 g, albo 2 małe świeże korzenie"],
+   [4, "", "garlic cloves", "peeled, whole", "ząbki czosnku", "obrane, w całości"],
+   [4, "", "dried jujubes", "", "suszone owoce jujuby", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "ground white pepper", "to taste", "mielony biały pieprz", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Soak the rice", "Cover the rice with plenty of cold water and leave for at least 1 hour. Drain well. Unsoaked rice would still be hard when the chicken is done."],
+   "pl": ["Namocz ryż", "Zalej ryż dużą ilością zimnej wody i odstaw co najmniej na 1 godzinę. Dobrze odcedź. Niemoczony ryż byłby jeszcze twardy, kiedy kurczak będzie już gotowy."]},
+  {"timer": null,
+   "en": ["Stuff the birds", "Trim off any excess fat around the openings of the poussins. Spoon half the rice into each bird with 1 garlic clove and 2 jujubes. Fill no more than two thirds of the space, because the rice swells."],
+   "pl": ["Nadziej kurczaki", "Odetnij nadmiar tłuszczu przy otworach. Do każdego kurczaka włóż połowę ryżu, 1 ząbek czosnku i 2 owoce jujuby. Wypełnij najwyżej dwie trzecie wnętrza, bo ryż napęcznieje."]},
+  {"timer": null,
+   "en": ["Close them up", "Cut a small slit in the loose skin beside one leg, push the end of the other leg through it so that the legs cross, or simply tie them with kitchen string. Close any gap with a cocktail stick."],
+   "pl": ["Zamknij otwory", "Natnij luźną skórę przy jednej nodze i przełóż przez nacięcie koniec drugiej, tak żeby nogi się skrzyżowały. Możesz też po prostu związać je nicią kuchenną. Jeśli została szpara, zepnij ją wykałaczką."]},
+  {"timer": 15,
+   "en": ["Start the broth", "Put the birds side by side in a pan that fits them snugly and pour over the 2000 ml of cold water. Bring slowly to the boil, about 15 minutes, skimming off the foam as it rises."],
+   "pl": ["Zagotuj rosół", "Ułóż kurczaki obok siebie w niezbyt dużym garnku i zalej 2000 ml zimnej wody. Powoli doprowadź do wrzenia, przez około 15 minut, na bieżąco zbierając szumowiny."]},
+  {"timer": 70,
+   "en": ["Simmer gently", "Add the ginseng, 4 garlic cloves and 4 jujubes. Half-cover and simmer very gently for 70 minutes, turning the birds once. Top up with hot water if they are no longer mostly covered."],
+   "pl": ["Gotuj na małym ogniu", "Dodaj żeń-szeń, 4 ząbki czosnku i 4 owoce jujuby. Przykryj, zostawiając szparę, i gotuj 70 minut na bardzo małym ogniu, tak żeby rosół tylko pyrkał. Raz odwróć kurczaki. Jeśli zaczną mocno wystawać z rosołu, dolej gorącej wody."]},
+  {"timer": null,
+   "en": ["Check for doneness", "The birds are ready when a leg comes away with a gentle pull and the rice inside is soft and hot right through, at least 74°C. If the rice is still firm, give them another 10–15 minutes."],
+   "pl": ["Sprawdź, czy są gotowe", "Kurczaki są gotowe, kiedy udko łatwo daje się oderwać, a ryż w środku jest miękki i ma co najmniej 74°C. Jeśli ryż jest jeszcze twardy, gotuj dalej 10–15 minut."]},
+  {"timer": null,
+   "en": ["Serve", "Remove the string or cocktail sticks and lift each bird into a deep, warmed bowl. Ladle over the broth and scatter with the spring onions. Put salt and white pepper on the table: everyone seasons their own broth and dips the meat in a little of the mixture."],
+   "pl": ["Podaj", "Usuń nić lub wykałaczki i przełóż każdego kurczaka do głębokiej, podgrzanej miski. Zalej rosołem i posyp dymką. Na stole postaw sól i biały pieprz – każdy sam doprawia rosół, a mięso macza w soli z pieprzem."]}
+ ]
+}

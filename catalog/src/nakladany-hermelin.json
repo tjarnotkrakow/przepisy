@@ -1,0 +1,73 @@
+{
+ "slug": "nakladany-hermelin",
+ "category": "Starter",
+ "country": "Czechia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 0, "rest": 10110},
+ "serves": 4,
+ "kcal_est": 710,
+ "en": {
+  "title": "Nakládaný hermelín",
+  "subtitle": "Small Camembert-type cheeses marinated for a week in oil with onion, garlic and paprika",
+  "cuisine": "Czech",
+  "tags": ["cheese", "no-cook", "make ahead", "snack"],
+  "intro": "On the snack list of almost any Czech pub, between the pickled sausage and the beer cheese, you will find this one. A week in oil turns a firm white-rinded cheese soft all the way through and fills it with garlic, onion and paprika. It is eaten slowly, with bread and beer.",
+  "chef_tip": "Buy young, firm cheeses. A ripe Camembert is already soft and will collapse in the jar before the seasoning has soaked in.",
+  "make_ahead": "The cheeses are best between day 7 and day 10; eat them within 2 weeks and keep the jar in the fridge the whole time. Take them out with a clean fork and make sure the rest stays under the oil.",
+  "pairing": "A cold Czech pilsner or a semi-dark lager; without alcohol, a malty kvass.",
+  "inspired_by": "the snack menu of Czech pubs"
+ },
+ "pl": {
+  "title": "Nakládaný hermelín",
+  "subtitle": "Czeskie serki typu camembert marynowane przez tydzień w oleju z cebulą, czosnkiem i papryką",
+  "cuisine": "czeska",
+  "tags": ["ser", "bez gotowania", "do zrobienia wcześniej", "przekąska"],
+  "intro": "Kto choć raz siedział wieczorem w czeskiej gospodzie, ten zna go z karty przekąsek „k pivu”. Zwykły serek z białą pleśnią po tygodniu w oleju mięknie aż do środka i przechodzi czosnkiem, cebulą i papryką. Gotowania nie ma tu wcale, za to trzeba poczekać.",
+  "chef_tip": "Wybierz serki młode i twarde, z odległym terminem ważności. Dojrzały camembert już jest miękki i rozpadnie się w słoiku, zanim przejdzie przyprawami.",
+  "make_ahead": "Najlepsze są między 7. a 10. dniem. Zjedz je w ciągu 2 tygodni i cały czas trzymaj słoik w lodówce. Wyjmuj serki czystym widelcem i pilnuj, żeby reszta była przykryta olejem.",
+  "pairing": "Zimny czeski pilzner albo piwo półciemne, a w wersji bez alkoholu kwas chlebowy.",
+  "inspired_by": "przekąski z czeskich gospód"
+ },
+ "ingredients": [
+  {"en": "For the cheeses", "pl": "Serki", "items": [
+   [480, "g", "Camembert", "4 small, firm cheeses, 120 g each; Czech hermelín if you can find it", "camembert", "4 małe, twarde serki po 120 g; w czeskich sklepach szukaj hermelína"],
+   [4, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tbsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [1, "tsp", "hot paprika", "", "papryka ostra mielona", ""],
+   [0.5, "tsp", "black pepper", "coarsely ground", "czarny pieprz mielony", "grubo mielony"]
+  ]},
+  {"en": "For the jar", "pl": "Marynata", "items": [
+   [2, "", "onions", "in thin rings", "cebule", "w cienkich krążkach"],
+   [3, "", "dried red chillies", "", "suszone czerwone papryczki chili", ""],
+   [4, "", "bay leaves", "", "liście laurowe", ""],
+   [6, "", "allspice berries", "", "ziaren ziela angielskiego", ""],
+   [1, "tsp", "black peppercorns", "", "ziarna czarnego pieprzu", ""],
+   [500, "ml", "sunflower oil", "most of it stays in the jar; once the cheeses are gone, use it for frying potatoes, never raw", "olej słonecznikowy", "większość zostanie w słoiku; gdy zjesz serki, usmaż na nim ziemniaki, ale nie używaj go na surowo"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "rye bread", "sliced", "chleb żytni", "w kromkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the seasoning paste", "Chop the garlic, sprinkle it with the salt and crush it to a paste with the flat of a knife. Mix with the sweet paprika, hot paprika and ground pepper."],
+   "pl": ["Przygotuj pastę", "Posiekaj czosnek, posyp solą i rozetrzyj płaską stroną noża na gładką pastę. Wymieszaj ją z obiema paprykami i mielonym pieprzem."]},
+  {"timer": null,
+   "en": ["Fill the cheeses", "Cut each Camembert in half horizontally, like a sponge cake. Spread the paste over the bottom halves, lay a few onion rings on top, cover with the other halves and press together gently."],
+   "pl": ["Nadziej serki", "Każdy serek przekrój w poziomie na dwa krążki, jak biszkopt na tort. Dolne połówki posmaruj pastą, połóż na nich po kilka krążków cebuli, przykryj górnymi i lekko dociśnij."]},
+  {"timer": null,
+   "en": ["Layer the jar", "Scald a wide-mouthed jar of about 1.5 litres and dry it completely. Pack in the cheeses, one on top of another, with the rest of the onion, the chillies, bay leaves, allspice and peppercorns between them."],
+   "pl": ["Ułóż wszystko w słoiku", "Słoik z szerokim otworem, o pojemności około 1,5 litra, wyparz i dokładnie osusz. Układaj serki jeden na drugim, a między nie wkładaj resztę cebuli, papryczki, liście laurowe, ziele angielskie i ziarna pieprzu."]},
+  {"timer": null,
+   "en": ["Cover with oil", "Pour in the sunflower oil slowly and tap the jar on the worktop to let the air bubbles out. The cheeses and onion must be completely covered; anything that sticks out can go mouldy. Top up with a little more oil if necessary, then close the jar."],
+   "pl": ["Zalej olejem", "Powoli wlej olej i postukaj słoikiem o blat, żeby uciekły pęcherzyki powietrza. Serki i cebula muszą być całe zanurzone, bo to, co wystaje, może spleśnieć. W razie potrzeby dolej jeszcze trochę oleju i zakręć słoik."]},
+  {"timer": null,
+   "en": ["Marinate for a week", "Leave for 7 days in the coldest part of the fridge, at no more than 5°C. Do not keep the jar at room temperature: raw garlic under oil is not safe there. The oil may turn cloudy or set in the cold, which is normal, and it clears again as it warms up."],
+   "pl": ["Marynuj tydzień", "Wstaw słoik na 7 dni w najzimniejsze miejsce lodówki, gdzie jest najwyżej 5°C. Nie trzymaj go w temperaturze pokojowej, bo surowy czosnek w oleju nie jest tam bezpieczny. Z zimna olej może zmętnieć albo zgęstnieć. To normalne, po ogrzaniu znów będzie klarowny."]},
+  {"timer": 30,
+   "en": ["Bring to temperature and serve", "Lift the cheeses out, let the oil drip off and leave them on a plate for 30 minutes, so that they soften. Serve one per person with some of the marinated onion, a spoonful of the red oil and slices of rye bread."],
+   "pl": ["Wyjmij wcześniej i podaj", "Wyjmij serki ze słoika, odsącz z oleju i zostaw na talerzu na 30 minut, żeby zmiękły. Podawaj po jednym na osobę, z marynowaną cebulą, łyżką czerwonego oleju ze słoika i kromkami żytniego chleba."]}
+ ]
+}

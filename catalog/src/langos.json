@@ -1,0 +1,74 @@
+{
+ "slug": "langos",
+ "category": "Starter",
+ "country": "Hungary",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 40, "rest": 75},
+ "serves": 6,
+ "kcal_est": 600,
+ "en": {
+  "title": "Lángos",
+  "subtitle": "Hungarian fried yeast dough with garlic water, sour cream and grated cheese",
+  "cuisine": "Hungarian",
+  "tags": ["street food", "fried", "cheese", "party"],
+  "intro": "Most Hungarian markets and lakeside beaches have a lángos stall, often with a queue. The dough is a plain yeast one, soft and a little sticky, stretched by hand so that the rim puffs up while the middle stays thin and crisp. Garlic, sour cream and cheese are the classic topping.",
+  "chef_tip": "Keep the oil at 170–180°C. If it is cooler, the dough soaks up fat and turns heavy; without a thermometer, check with a scrap of dough, which should rise and sizzle at once.",
+  "make_ahead": "After the first rise the dough can spend the night in the fridge, covered. Take it out 1 hour before shaping. Fried lángos do not keep, so fry only as many as you will eat.",
+  "pairing": "A cold lager, a dry Furmint or sparkling water with lemon.",
+  "inspired_by": "Hungarian market stalls"
+ },
+ "pl": {
+  "title": "Langosz",
+  "subtitle": "Węgierski placek drożdżowy z głębokiego tłuszczu, z czosnkiem, śmietaną i tartym serem",
+  "cuisine": "węgierska",
+  "tags": ["street food", "smażone", "ser", "na imprezę"],
+  "intro": "Budki z langoszami stoją na większości węgierskich targów i przy plażach nad Balatonem, często z kolejką. To zwykłe ciasto drożdżowe, miękkie i trochę klejące, które rozciąga się w dłoniach tak, żeby brzeg urósł, a środek został cienki i chrupiący. Czosnek, śmietana i żółty ser to klasyka.",
+  "chef_tip": "Pilnuj, żeby olej miał 170–180°C. W chłodniejszym placki nasiąkną tłuszczem i będą ciężkie. Jeśli nie masz termometru, wrzuć kawałek ciasta: powinien od razu wypłynąć i skwierczeć.",
+  "make_ahead": "Po pierwszym wyrastaniu ciasto może spędzić noc w lodówce, pod przykryciem. Wyjmij je 1 godzinę przed formowaniem. Usmażone langosze trzeba zjeść od razu, więc smaż tylko tyle, ile potrzebujesz.",
+  "pairing": "Zimny lager, wytrawny furmint albo woda gazowana z cytryną.",
+  "inspired_by": "budki na węgierskich targach"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "strong white flour", "or plain flour, plus a little for dusting", "mąka pszenna chlebowa", "albo typ 550, i trochę do podsypania"],
+   [7, "g", "instant dried yeast", "1 sachet", "drożdże instant", "1 saszetka"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "caster sugar", "", "drobny cukier", ""],
+   [350, "ml", "lukewarm water", "", "letnia woda", ""]
+  ]},
+  {"en": "For frying", "pl": "Do smażenia", "items": [
+   [1000, "ml", "sunflower oil", "or rapeseed oil", "olej słonecznikowy", "albo rzepakowy"]
+  ]},
+  {"en": "For the topping", "pl": "Na wierzch", "items": [
+   [3, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [4, "tbsp", "water", "", "woda", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [300, "g", "sour cream", "at room temperature", "śmietana 18%", "w temperaturze pokojowej"],
+   [150, "g", "hard cheese", "such as gouda or edam, grated", "żółty ser", "np. gouda lub edam, starty"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Mix and knead the dough", "Mix the flour, yeast, 1.5 tsp of salt and the sugar in a large bowl. Pour in the lukewarm water, stir with a spoon and then knead for 8–10 minutes, until smooth and elastic. The dough should stay soft and slightly sticky, so do not add more flour."],
+   "pl": ["Zagnieć ciasto", "W dużej misce wymieszaj mąkę, drożdże, 1,5 łyżeczki soli i cukier. Wlej letnią wodę, zamieszaj łyżką, a potem wyrabiaj 8–10 minut, aż ciasto będzie gładkie i elastyczne. Ma pozostać miękkie i lekko klejące, więc nie dosypuj mąki."]},
+  {"timer": 60,
+   "en": ["Leave to rise", "Cover the bowl with a cloth and leave in a warm place for about 60 minutes, until the dough has doubled in size."],
+   "pl": ["Odstaw do wyrośnięcia", "Przykryj miskę ściereczką i odstaw w ciepłe miejsce na około 60 minut, aż ciasto podwoi objętość."]},
+  {"timer": 15,
+   "en": ["Shape into balls", "Turn the dough onto a lightly floured surface and divide it into 6 pieces of about 140 g. Shape them into balls, cover and rest for 15 minutes, so that they are easier to stretch."],
+   "pl": ["Podziel na kulki", "Wyłóż ciasto na lekko podsypany mąką blat i podziel na 6 części po około 140 g. Uformuj kulki, przykryj i odstaw na 15 minut, żeby dały się łatwo rozciągnąć."]},
+  {"timer": null,
+   "en": ["Prepare the garlic water", "Mix the grated garlic with 4 tbsp of water and a pinch of salt. Set aside so that the water takes on the flavour."],
+   "pl": ["Zrób wodę czosnkową", "Wymieszaj starty czosnek z 4 łyżkami wody i szczyptą soli. Odstaw, żeby woda przeszła czosnkiem."]},
+  {"timer": 10,
+   "en": ["Heat the oil", "Pour the sunflower oil into a deep, wide pan, about 24 cm across; it should be about 2 cm deep. Heat it to 180°C, which takes about 10 minutes."],
+   "pl": ["Rozgrzej olej", "Wlej olej do głębokiej patelni albo szerokiego garnka o średnicy około 24 cm; powinien mieć mniej więcej 2 cm głębokości. Rozgrzewaj około 10 minut, do 180°C."]},
+  {"timer": 5,
+   "en": ["Stretch and fry", "With oiled hands, stretch one ball into a round of 18–20 cm, thinner in the middle than at the edge. Slide it into the oil and fry for 2 minutes on each side, until golden and puffed up. Drain on kitchen paper and repeat with the rest."],
+   "pl": ["Rozciągnij i usmaż", "Natłuszczonymi dłońmi rozciągnij kulkę w placek o średnicy 18–20 cm, cieńszy w środku niż na brzegach. Ostrożnie wsuń go do oleju i smaż po 2 minuty z każdej strony, aż będzie złoty i napuszony. Odsącz na ręczniku papierowym. Tak samo usmaż pozostałe."]},
+  {"timer": null,
+   "en": ["Top and serve", "Brush the hot lángos with the garlic water, spread with sour cream and scatter with grated cheese. Eat at once, while the rim is still crisp."],
+   "pl": ["Dodaj czosnek, śmietanę i ser", "Gorące langosze posmaruj wodą czosnkową, potem śmietaną i posyp tartym serem. Jedz od razu, póki brzegi chrupią."]}
+ ]
+}

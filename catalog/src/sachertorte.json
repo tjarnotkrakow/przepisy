@@ -1,0 +1,80 @@
+{
+ "slug": "sachertorte",
+ "category": "Dessert",
+ "country": "Austria",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 50, "cook": 65, "rest": 300},
+ "serves": 12,
+ "kcal_est": 565,
+ "en": {
+  "title": "Sachertorte",
+  "subtitle": "Viennese chocolate cake with apricot jam and a shiny boiled chocolate glaze",
+  "cuisine": "Austrian",
+  "tags": ["cake", "chocolate", "for guests", "make ahead"],
+  "intro": "Franz Sacher is said to have been a sixteen-year-old apprentice when he made this cake for Prince Metternich in 1832. It is a dense, not very sweet chocolate sponge with a thin layer of apricot jam and a glaze of chocolate and sugar syrup, not cream. The sponge is on the dry side, which is why it always comes with whipped cream.",
+  "chef_tip": "Pour the glaze over in one go and spread it with as few strokes as possible, because it sets within a minute. If it thickens too soon in the pan, stir in a spoonful of hot water.",
+  "make_ahead": "The cake is best on the second day and keeps for 4 days under a cover at room temperature. Do not put it in the fridge, where the glaze turns dull and sweats.",
+  "pairing": "A large coffee with milk, or black tea. Always serve it with unsweetened whipped cream.",
+  "inspired_by": "Viennese patisserie"
+ },
+ "pl": {
+  "title": "Tort Sachera",
+  "subtitle": "Wiedeński tort czekoladowy z dżemem morelowym i lśniącą czekoladową polewą",
+  "cuisine": "austriacka",
+  "tags": ["ciasto", "czekolada", "dla gości", "do zrobienia wcześniej"],
+  "intro": "Podobno w 1832 roku przygotował ten tort dla księcia Metternicha szesnastoletni praktykant Franz Sacher. To zwarte, niezbyt słodkie ciasto czekoladowe z cienką warstwą dżemu morelowego i polewą z czekolady i syropu cukrowego, bez śmietanki. Samo ciasto jest dość suche, dlatego zawsze podaje się do niego bitą śmietanę.",
+  "chef_tip": "Polewę wylej na tort od razu całą i rozprowadź kilkoma ruchami, bo zastyga w minutę. Jeśli zgęstnieje jeszcze w garnku, wmieszaj łyżkę gorącej wody.",
+  "make_ahead": "Najlepszy jest na drugi dzień, a pod kloszem w temperaturze pokojowej wytrzyma 4 dni. Nie wstawiaj go do lodówki, bo polewa zmatowieje i zwilgotnieje.",
+  "pairing": "Duża kawa z mlekiem albo czarna herbata. Do tortu obowiązkowo niesłodzona bita śmietana.",
+  "inspired_by": "cukiernie Wiednia"
+ },
+ "ingredients": [
+  {"en": "For the cake", "pl": "Ciasto", "items": [
+   [150, "g", "dark chocolate", "about 60% cocoa, chopped", "gorzka czekolada", "około 60% kakao, posiekana"],
+   [150, "g", "unsalted butter", "soft, plus a little for the tin", "masło", "miękkie, i trochę do formy"],
+   [100, "g", "icing sugar", "", "cukier puder", ""],
+   [6, "", "eggs", "separated, at room temperature", "jajka", "osobno żółtka i białka, w temperaturze pokojowej"],
+   [100, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [150, "g", "plain flour", "plus a little for the tin", "mąka pszenna", "typ 450, i trochę do formy"]
+  ]},
+  {"en": "For the filling", "pl": "Przełożenie", "items": [
+   [200, "g", "apricot jam", "", "dżem morelowy", ""]
+  ]},
+  {"en": "For the glaze", "pl": "Polewa", "items": [
+   [200, "g", "granulated sugar", "", "cukier", ""],
+   [125, "ml", "water", "", "woda", ""],
+   [150, "g", "dark chocolate", "about 60% cocoa, finely chopped", "gorzka czekolada", "około 60% kakao, drobno posiekana"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [250, "ml", "double cream", "cold", "śmietanka 36%", "zimna"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the tin and the chocolate", "Heat the oven to 160°C fan. Line the base of a 23 cm springform tin with baking paper, then butter and flour the sides. Melt the chocolate for the cake over a pan of barely simmering water and leave it to cool until lukewarm."],
+   "pl": ["Przygotuj formę i czekoladę", "Nagrzej piekarnik do 160°C z termoobiegiem. Dno tortownicy o średnicy 23 cm wyłóż papierem do pieczenia, a boki posmaruj masłem i oprósz mąką. Czekoladę na ciasto rozpuść w kąpieli wodnej i odstaw, żeby przestygła."]},
+  {"timer": null,
+   "en": ["Beat the butter and yolks", "Beat the soft butter with the icing sugar for 5 minutes, until pale and fluffy. Beat in the egg yolks one at a time, then stir in the lukewarm chocolate."],
+   "pl": ["Utrzyj masło z żółtkami", "Miękkie masło ucieraj z cukrem pudrem 5 minut, aż będzie jasne i puszyste. Dodawaj po jednym żółtku, cały czas ucierając, a na koniec wmieszaj letnią czekoladę."]},
+  {"timer": null,
+   "en": ["Whisk the whites and fold", "Whisk the egg whites with the salt until foamy, add the caster sugar bit by bit and whisk to a firm, glossy meringue. Fold a third into the chocolate mixture, then add the rest together with the sifted flour. Fold gently with a spatula until no streaks remain."],
+   "pl": ["Ubij białka i połącz masy", "Ubij białka z solą, a gdy się spienią, wsypuj po trochu drobny cukier i ubijaj na sztywną, lśniącą pianę. Jedną trzecią wmieszaj do masy czekoladowej, potem dodaj resztę razem z przesianą mąką. Mieszaj delikatnie szpatułką, aż znikną smugi."]},
+  {"timer": 50,
+   "en": ["Bake the cake", "Spoon the mixture into the tin and smooth the top. Bake for 50–55 minutes, until a skewer comes out clean. Leave in the tin for 15 minutes, then turn out upside down on a wire rack and cool completely, for about 2 hours."],
+   "pl": ["Upiecz ciasto", "Przełóż masę do formy i wyrównaj wierzch. Piecz 50–55 minut, do suchego patyczka. Zostaw w formie na 15 minut, potem wyjmij, odwróć do góry dnem na kratkę i studź około 2 godzin, aż będzie zupełnie zimne."]},
+  {"timer": null,
+   "en": ["Fill with apricot jam", "Cut the cake horizontally into two layers. Warm the jam and press it through a sieve. Spread half on the bottom layer, put the other layer on top and brush the top and sides with the rest. Stand the cake on the rack over a tray."],
+   "pl": ["Przełóż dżemem", "Przekrój ciasto poziomo na dwa blaty. Podgrzej dżem i przetrzyj go przez sito. Połową posmaruj dolny blat, przykryj drugim, a resztą posmaruj wierzch i boki. Ustaw tort na kratce nad blachą."]},
+  {"timer": 5,
+   "en": ["Cook the glaze", "Boil the sugar with the water over a high heat for 5 minutes, then take the pan off the heat and wait until the bubbles are gone. Add the chocolate a little at a time and stir until the glaze is smooth and coats the spoon thickly."],
+   "pl": ["Ugotuj polewę", "Cukier z wodą gotuj na dużym ogniu 5 minut, zdejmij garnek z ognia i poczekaj, aż bąbelki znikną. Dodawaj po trochu czekoladę i mieszaj, aż polewa będzie gładka i grubo oblepi łyżkę."]},
+  {"timer": 180,
+   "en": ["Glaze the cake", "Pour all the glaze onto the middle of the cake and spread it over the top and sides with two or three strokes of a palette knife. Leave to set at room temperature for 3 hours."],
+   "pl": ["Oblej tort polewą", "Wylej całą polewę na środek tortu i dwoma lub trzema ruchami długiego noża rozprowadź ją po wierzchu i bokach. Zostaw na 3 godziny w temperaturze pokojowej, żeby zastygła."]},
+  {"timer": null,
+   "en": ["Slice and serve", "Whip the cold cream to soft peaks, without sugar. Cut the cake with a knife dipped in hot water and wiped dry, and serve each slice with a spoonful of cream."],
+   "pl": ["Pokrój i podaj", "Zimną śmietankę ubij bez cukru, nie całkiem na sztywno. Krój tort nożem zanurzonym w gorącej wodzie i wytartym do sucha, a do każdego kawałka dodaj łyżkę bitej śmietany."]}
+ ]
+}

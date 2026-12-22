@@ -1,0 +1,64 @@
+{
+ "slug": "dango",
+ "category": "Starter",
+ "country": "United Arab Emirates",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 85, "rest": 720},
+ "serves": 6,
+ "kcal_est": 250,
+ "en": {
+  "title": "Dango",
+  "subtitle": "Whole chickpeas simmered with dried chilli, garlic and dried lime, served warm",
+  "cuisine": "Emirati",
+  "tags": ["vegan", "beans", "snack", "budget"],
+  "intro": "This has nothing to do with the Japanese rice dumplings of the same name. In the Emirates, dango (or dengo) is a bowl of warm chickpeas, boiled in their skins with dried chillies and garlic and eaten with the fingers, like peanuts. You will find it at street stalls, at family gatherings and on the Ramadan table. The heat sits in the cooking water, so the chickpeas come out spicy all the way through.",
+  "chef_tip": "Break the chillies open for a hot dango or leave them whole for a mild one. Old chickpeas can take half an hour longer, so trust your teeth and not the clock.",
+  "make_ahead": "Keep the chickpeas in their cooking liquid in the fridge for up to 4 days; they get hotter as they stand. Reheat in the liquid and drain just before serving.",
+  "pairing": "Karak, the strong Gulf tea boiled with milk and cardamom, or water with ice and lemon.",
+  "inspired_by": "Street stalls and family evenings in the Emirates"
+ },
+ "pl": {
+  "title": "Dango",
+  "subtitle": "Ciepła ciecierzyca gotowana z suszonym chili, czosnkiem i suszoną limonką",
+  "cuisine": "emiracka",
+  "tags": ["wegańskie", "strączki", "przekąska", "tanie"],
+  "intro": "Z japońskimi kulkami ryżowymi łączy je tylko nazwa. Emirackie dango, zwane też dengo, to miseczka ciepłej ciecierzycy ugotowanej w skórkach z suszonym chili i czosnkiem. Podjada się ją palcami, tak jak u nas bób: przy ulicznym straganie, na rodzinnym spotkaniu, w ramadanowy wieczór. Ostry jest sam wywar, więc ziarna są pikantne w środku, a nie tylko z wierzchu.",
+  "chef_tip": "Połamane papryczki dają ostre dango, całe – łagodne. Stara ciecierzyca potrafi gotować się pół godziny dłużej, dlatego patrz na ziarna, a nie na zegarek.",
+  "make_ahead": "Ciecierzyca w swoim wywarze postoi w lodówce do 4 dni i z każdym dniem będzie ostrzejsza. Podgrzej ją w wywarze, a odcedź tuż przed podaniem.",
+  "pairing": "Karak, czyli mocna herbata gotowana z mlekiem i kardamonem, albo woda z lodem i cytryną.",
+  "inspired_by": "uliczne stragany i rodzinne wieczory w Emiratach"
+ },
+ "ingredients": [
+  {"en": "For the chickpeas", "pl": "Ciecierzyca", "items": [
+   [400, "g", "dried chickpeas", "", "sucha ciecierzyca", ""],
+   [2000, "ml", "water", "plus more for soaking", "woda", "i więcej do namoczenia"],
+   [5, "", "dried red chillies", "", "suszonych czerwonych papryczek chili", ""],
+   [5, "", "garlic cloves", "lightly crushed", "ząbków czosnku", "lekko zgniecionych"],
+   [2, "", "dried limes", "pierced a few times", "suszone limonki", "nakłute w kilku miejscach"],
+   [1.5, "tsp", "cumin seeds", "whole", "kmin rzymski (kumin)", "w ziarnach"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To finish", "pl": "Do podania", "items": [
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [0.5, "tsp", "chilli flakes", "", "płatki chili", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the chickpeas", "Cover the chickpeas with plenty of cold water, at least three times their volume, and leave for 12 hours. Drain and rinse. Leave the skins on: they hold the chickpeas together and carry the spice."],
+   "pl": ["Namocz ciecierzycę", "Zalej ciecierzycę zimną wodą i zostaw na 12 godzin. Wody daj co najmniej trzy razy tyle co ziaren, bo mocno napęcznieją. Odcedź i opłucz. Skórek nie zdejmuj, dzięki nim ciecierzyca się nie rozpadnie."]},
+  {"timer": 10,
+   "en": ["Boil and skim", "Put the chickpeas in a large pot with the 2000 ml of water. Bring to the boil and cook briskly for 10 minutes, spooning off the foam."],
+   "pl": ["Zagotuj i odszumuj", "Przełóż ciecierzycę do dużego garnka i wlej 2000 ml wody. Zagotuj i trzymaj na większym ogniu 10 minut, zbierając pianę łyżką."]},
+  {"timer": 60,
+   "en": ["Simmer with the spices", "Snap 3 of the dried chillies in half and leave 2 whole. Add them to the pot with the garlic, dried limes and cumin seeds. Cover, leaving a small gap, and simmer over low heat for 60 minutes. The chickpeas should always be under water, so top up with boiling water if needed."],
+   "pl": ["Gotuj z przyprawami", "Przełam na pół 3 suszone papryczki, a 2 zostaw w całości. Wrzuć je do garnka razem z czosnkiem, suszonymi limonkami i kuminem. Gotuj pod uchyloną pokrywką na małym ogniu 60 minut. Woda musi cały czas zakrywać ziarna, w razie potrzeby dolej wrzątku."]},
+  {"timer": 15,
+   "en": ["Add the salt", "Stir in the salt and simmer for another 15 minutes. A chickpea is ready when it squashes easily between two fingers but still has its shape. Turn off the heat and leave the pot to stand while you get the bowls out."],
+   "pl": ["Posól", "Wsyp sól i gotuj jeszcze 15 minut. Dobre ziarno daje się łatwo rozgnieść w palcach, ale trzyma kształt. Wyłącz ogień i nie odcedzaj, dopóki nie przygotujesz miseczek."]},
+  {"timer": null,
+   "en": ["Drain and serve warm", "Drain the chickpeas, saving a cupful of the liquid, and throw away the limes. Moisten with a few spoonfuls of the liquid and toss with the lemon juice and chilli flakes. Taste for salt and serve warm in small bowls, with the soft garlic cloves and chillies left in."],
+   "pl": ["Odcedź i podaj na ciepło", "Odcedź ciecierzycę, ale zachowaj szklankę wywaru. Limonki wyrzuć. Podlej ziarna kilkoma łyżkami wywaru, wymieszaj z sokiem z cytryny i płatkami chili, sprawdź, czy nie brakuje soli. Podawaj ciepłe, w małych miseczkach, razem z miękkim czosnkiem i papryczkami."]}
+ ]
+}

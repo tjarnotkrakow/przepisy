@@ -1,0 +1,61 @@
+{
+ "slug": "cacio-e-pepe",
+ "category": "Main",
+ "country": "Italy",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 5, "cook": 15, "rest": 0},
+ "serves": 2,
+ "kcal_est": 560,
+ "en": {
+  "title": "Cacio e Pepe",
+  "subtitle": "Roman pasta with pecorino and toasted black pepper",
+  "cuisine": "Italian",
+  "tags": ["pasta", "quick", "cheese"],
+  "intro": "Pasta, pecorino, pepper and the water the pasta cooked in: that is the whole recipe, with no cream and no butter. The difficulty is in the sauce, because pecorino turns into lumps when it gets too hot. Mixing the cheese to a paste with cold water first, and adding it away from the heat, solves the problem.",
+  "chef_tip": "Grate the pecorino as finely as you can, almost to a powder; ready-grated cheese will not melt smoothly. Pecorino Romano is made with animal rennet, so strict vegetarians should look for a similar hard cheese made with microbial rennet.",
+  "make_ahead": "This one cannot wait: the sauce sets as it cools. You can toast the pepper and grate the cheese a few hours ahead.",
+  "pairing": "A glass of Frascati or sparkling water with lemon.",
+  "inspired_by": "Roman trattorias"
+ },
+ "pl": {
+  "title": "Cacio e pepe",
+  "subtitle": "Rzymski makaron z pecorino i prażonym czarnym pieprzem",
+  "cuisine": "włoska",
+  "tags": ["makaron", "szybkie", "ser"],
+  "intro": "Makaron, pecorino, pieprz i woda z gotowania – to cały przepis, bez śmietanki i bez masła. Najtrudniejszy jest sos, bo w zbyt wysokiej temperaturze pecorino zbija się w grudki. Dlatego ser najpierw rozciera się z zimną wodą na pastę i dodaje dopiero po zdjęciu patelni z ognia.",
+  "chef_tip": "Zetrzyj pecorino jak najdrobniej, prawie na pył. Kupiony już starty ser nie rozpuści się gładko. Pecorino romano robi się na podpuszczce zwierzęcej, więc jeśli gotujesz dla wegetarian, poszukaj podobnego twardego sera na podpuszczce mikrobiologicznej.",
+  "make_ahead": "To danie nie może czekać, bo stygnący sos szybko tężeje. Kilka godzin wcześniej możesz najwyżej uprażyć pieprz i zetrzeć ser.",
+  "pairing": "Kieliszek frascati albo woda gazowana z cytryną.",
+  "inspired_by": "rzymskie trattorie"
+ },
+ "ingredients": [
+  {"en": "For the pasta", "pl": "Makaron", "items": [
+   [200, "g", "tonnarelli", "or spaghetti", "tonnarelli", "albo spaghetti"],
+   [100, "g", "Pecorino Romano", "very finely grated", "pecorino romano", "bardzo drobno starte"],
+   [4, "tbsp", "cold water", "for the cheese paste", "zimna woda", "do roztarcia sera"],
+   [2, "tsp", "black peppercorns", "", "ziarna czarnego pieprzu", ""],
+   [1, "tsp", "fine sea salt", "for the pasta water", "drobna sól morska", "do wody na makaron"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 2,
+   "en": ["Toast the pepper", "Toast the peppercorns in a large dry frying pan over a medium heat for 2 minutes, until fragrant. Crush them coarsely in a mortar or under a heavy pan. Set aside a third to sprinkle on at the end."],
+   "pl": ["Upraż pieprz", "Ziarna pieprzu praż na dużej suchej patelni na średnim ogniu przez 2 minuty, aż zaczną pachnieć. Rozgnieć je grubo w moździerzu albo dnem ciężkiego garnka. Jedną trzecią odłóż do posypania na koniec."]},
+  {"timer": null,
+   "en": ["Make the cheese paste", "Set aside 1 tbsp of the pecorino to serve. Mix the rest with the cold water, a spoonful at a time, to a thick, smooth paste."],
+   "pl": ["Zrób pastę z sera", "Odłóż 1 łyżkę pecorino do posypania. Resztę rozetrzyj z zimną wodą, dodawaną po łyżce, na gęstą, gładką pastę."]},
+  {"timer": 8,
+   "en": ["Cook the pasta", "Bring 2 litres of water to the boil with the salt; it is less than usual because the cheese is salty, and the small amount of water makes it starchier. Cook the tonnarelli 2 minutes less than the packet says, about 8 minutes for dried. Before draining, save 250 ml of the cooking water."],
+   "pl": ["Ugotuj makaron", "Zagotuj 2 litry wody z solą. Soli jest mniej niż zwykle, bo ser jest słony. Wody też jest mało, żeby zostało w niej więcej skrobi, która zagęści sos. Gotuj tonnarelli 2 minuty krócej, niż podano na opakowaniu (suszone około 8 minut). Przed odcedzeniem odlej 250 ml wody."]},
+  {"timer": 2,
+   "en": ["Finish in the pan", "Put the rest of the crushed pepper in the frying pan with 100 ml of the cooking water and bring to the boil. Add the drained pasta and toss for 1–2 minutes, until most of the water has been absorbed."],
+   "pl": ["Dokończ makaron na patelni", "Na patelnię wsyp resztę pieprzu, wlej 100 ml wody z makaronu i zagotuj. Dodaj odcedzony makaron i mieszaj 1–2 minuty, aż wchłonie większość wody."]},
+  {"timer": null,
+   "en": ["Add the cheese off the heat", "Take the pan off the heat and wait 1 minute; above about 65°C the cheese goes lumpy. Add the cheese paste and toss quickly, adding the cooking water 1 tbsp at a time, until the sauce is creamy and coats the pasta."],
+   "pl": ["Zdejmij z ognia i dodaj ser", "Zdejmij patelnię z ognia i odczekaj 1 minutę, bo powyżej około 65°C ser zbija się w grudki. Dodaj pastę z pecorino i energicznie mieszaj, dolewając wodę z makaronu po 1 łyżce, aż sos będzie kremowy i oblepi makaron."]},
+  {"timer": null,
+   "en": ["Serve", "Divide between 2 warmed plates, sprinkle with the reserved pepper and pecorino and eat immediately, before the sauce sets."],
+   "pl": ["Podaj", "Rozłóż makaron na 2 podgrzane talerze, posyp odłożonym pieprzem i pecorino. Jedz od razu, zanim sos stężeje."]}
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "slug": "kwati",
+ "category": "Soup",
+ "country": "Nepal",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 80, "rest": 2880},
+ "serves": 6,
+ "kcal_est": 270,
+ "en": {
+  "title": "Kwati",
+  "subtitle": "Nepali festival soup of nine sprouted beans and pulses with ghee and ajwain",
+  "cuisine": "Nepali",
+  "tags": ["beans", "festive", "high protein", "one pot"],
+  "intro": "On the August full moon, as the monsoon planting ends, Newar families in Nepal sit down to a pot of nine different pulses that have been soaking and sprouting in the kitchen for days. Sprouting makes them sweeter and quicker to cook. The broth is thin and gingery, and ajwain, with its scent of thyme, is added because beans are, after all, beans.",
+  "chef_tip": "Supermarket pulses sprout well if they are not too old. Tiny white tails are enough, and any that stay hard or smell off should go in the bin. Always boil the kidney beans hard for 10 minutes: sprouting does not make them safe to eat raw.",
+  "make_ahead": "Sprouted pulses keep for 2 days in the fridge. The finished soup lasts 4 days and freezes well; add the ajwain and ghee when you reheat it.",
+  "pairing": "Steamed rice or rice flatbread, and hot ginger tea.",
+  "inspired_by": "the Newar festival table at Gun Punhi"
+ },
+ "pl": {
+  "title": "Kwati",
+  "subtitle": "Świąteczna zupa z Nepalu: dziewięć rodzajów skiełkowanych strączków, ghee i ajwan",
+  "cuisine": "nepalska",
+  "tags": ["strączki", "na święta", "dużo białka", "z jednego garnka"],
+  "intro": "W sierpniową pełnię, kiedy kończy się sadzenie ryżu, newarskie rodziny w Nepalu gotują zupę z dziewięciu rodzajów strączków. Ziarna przez kilka dni moczą się i kiełkują w kuchni, dzięki czemu są słodsze i szybciej miękną. Wywar jest rzadki i mocno imbirowy, a pachnący tymiankiem ajwan dodaje się z tego samego powodu, z którego u nas do fasoli trafia majeranek.",
+  "chef_tip": "Strączki ze zwykłego sklepu dobrze kiełkują, jeśli nie są zbyt stare. Wystarczą krótkie białe ogonki, a ziarna, które zostały twarde lub brzydko pachną, wyrzuć. Czerwoną fasolę trzeba gotować 10 minut na dużym ogniu, bo na surowo jest trująca, nawet po skiełkowaniu.",
+  "make_ahead": "Skiełkowane ziarna postoją w lodówce 2 dni. Gotowa zupa wytrzyma 4 dni i dobrze się mrozi. Jeśli gotujesz ją na zapas, ajwan z ghee dodaj dopiero po odgrzaniu.",
+  "pairing": "Ryż albo ryżowe placki, do tego gorąca herbata z imbirem.",
+  "inspired_by": "newarskie święto Gun Punhi"
+ },
+ "ingredients": [
+  {"en": "For the pulses", "pl": "Strączki", "items": [
+   [50, "g", "mung beans", "", "fasola mung", ""],
+   [40, "g", "dried chickpeas", "", "sucha ciecierzyca", ""],
+   [40, "g", "black-eyed beans", "", "fasolka czarne oczko", ""],
+   [40, "g", "whole dried peas", "", "groch cały", ""],
+   [40, "g", "black lentils", "whole urad or beluga", "czarna soczewica (beluga, urad)", "w całych ziarnach"],
+   [30, "g", "dried red kidney beans", "", "czerwona fasola sucha", ""],
+   [30, "g", "dried white beans", "small", "biała fasola sucha", "drobna"],
+   [30, "g", "adzuki beans", "", "fasola adzuki", ""],
+   [20, "g", "dried soya beans", "", "ziarno soi", ""]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [2, "tbsp", "ghee", "", "ghee", ""],
+   [1, "", "onion", "about 150 g, finely chopped", "cebula", "ok. 150 g, drobno posiekana"],
+   [30, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [5, "", "garlic cloves", "finely grated", "ząbków czosnku", "drobno startych"],
+   [1, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [2, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [2, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [1, "tsp", "chilli powder", "", "chili mielone", ""],
+   [250, "g", "tomatoes", "chopped", "pomidory", "pokrojone w kostkę"],
+   [1700, "ml", "water", "plus more for soaking", "woda", "oraz dodatkowa do namaczania"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [1, "tbsp", "ghee", "", "ghee", ""],
+   [1, "tsp", "ajwain", "", "ajwan", ""],
+   [2, "", "dried red chillies", "", "suszone czerwone papryczki chili", ""],
+   [15, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the pulses", "Rinse all nine kinds: mung beans, chickpeas, black-eyed beans, peas, black lentils, kidney beans, white beans, adzuki and soya beans. Cover with three times their volume of cold water and leave for 12 hours."],
+   "pl": ["Namocz strączki", "Przepłucz wszystkie dziewięć rodzajów: fasolę mung, ciecierzycę, czarne oczko, groch, czarną soczewicę, fasolę czerwoną, białą i adzuki oraz soję. Zalej trzykrotnie większą ilością zimnej wody i odstaw na 12 godzin."]},
+  {"timer": 2160,
+   "en": ["Let them sprout", "Drain and rinse, then spread the pulses in a colander or a wide sieve and cover with a damp cloth. Leave at room temperature for about 36 hours, rinsing and draining them every morning and evening, until most have a white tail 3–5 mm long."],
+   "pl": ["Poczekaj, aż skiełkują", "Odcedź ziarna, przepłucz, rozłóż w durszlaku albo na szerokim sicie i przykryj wilgotną ściereczką. Trzymaj w temperaturze pokojowej około 36 godzin. Rano i wieczorem płucz je i dobrze odsączaj, aż większość wypuści białe ogonki długości 3–5 mm."]},
+  {"timer": 8,
+   "en": ["Fry the onion", "Heat 2 tablespoons of ghee in a large pot and fry the onion for 6–8 minutes, until golden. Add the ginger and garlic and stir for 1 minute, until they stop smelling raw."],
+   "pl": ["Podsmaż cebulę", "W dużym garnku rozgrzej 2 łyżki ghee i smaż cebulę 6–8 minut na złoto. Dodaj imbir i czosnek i mieszaj 1 minutę, aż stracą surowy zapach."]},
+  {"timer": 6,
+   "en": ["Add spices and tomatoes", "Stir in the turmeric, cumin, ground coriander and chilli powder, and after half a minute the tomatoes and salt. Cook for about 6 minutes, until the tomatoes break down and the ghee shows at the edges. Add the sprouted pulses and turn them in the spices."],
+   "pl": ["Dodaj przyprawy i pomidory", "Wsyp kurkumę, kumin, mieloną kolendrę i chili, a po pół minuty dołóż pomidory i sól. Smaż około 6 minut, aż pomidory się rozpadną, a przy brzegach pokaże się ghee. Wsyp skiełkowane ziarna i wymieszaj je z przyprawami."]},
+  {"timer": 10,
+   "en": ["Boil hard", "Pour in the 1700 ml of water and bring to a full, rolling boil. Keep it there for 10 minutes and skim off the foam. Do not shorten this step: it is what makes the kidney beans safe."],
+   "pl": ["Gotuj na dużym ogniu", "Wlej 1700 ml wody i doprowadź do mocnego wrzenia. Gotuj tak 10 minut, zbierając pianę. Nie skracaj tego etapu, bo dopiero wtedy czerwona fasola staje się bezpieczna."]},
+  {"timer": 50,
+   "en": ["Simmer until tender", "Lower the heat, half-cover the pot and simmer for about 50 minutes, until the chickpeas and soya beans are soft all the way through. The smallest pulses will fall apart and thicken the soup a little. Top up with hot water if needed; it should stay brothy."],
+   "pl": ["Gotuj do miękkości", "Zmniejsz ogień, uchyl pokrywkę i gotuj około 50 minut, aż ciecierzyca i soja będą całkiem miękkie. Najdrobniejsze ziarna się rozpadną i trochę zagęszczą zupę. W razie potrzeby dolej gorącej wody, bo wywaru ma być dużo."]},
+  {"timer": 1,
+   "en": ["Temper with ajwain", "Heat the last tablespoon of ghee in a small pan. Fry the dried chillies and ajwain for 20–30 seconds, until fragrant, and pour over the soup. Stir, scatter with fresh coriander and ladle into bowls."],
+   "pl": ["Dodaj ajwan z ghee", "Na małej patelni rozgrzej ostatnią łyżkę ghee. Smaż suszone papryczki i ajwan przez 20–30 sekund, aż zapachną, i wlej wszystko do zupy. Zamieszaj, posyp świeżą kolendrą i rozlej do misek."]}
+ ]
+}

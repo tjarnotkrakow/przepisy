@@ -1,0 +1,74 @@
+{
+ "slug": "chicken-choila",
+ "category": "Starter",
+ "country": "Nepal",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 20, "rest": 40},
+ "serves": 4,
+ "kcal_est": 470,
+ "en": {
+  "title": "Chicken Choila",
+  "subtitle": "Smoky grilled chicken dressed with mustard oil, fenugreek and timur pepper",
+  "cuisine": "Nepali",
+  "tags": ["chicken", "grill", "spicy", "high protein"],
+  "intro": "The Newars of the Kathmandu Valley make choila from buffalo seared over burning straw, though chicken is common too. The charred meat is cut small, rubbed with raw ginger, garlic and chilli, then dressed with smoking mustard oil and dark fenugreek seeds. It is eaten at room temperature with dry, crackly beaten rice, and it is seriously hot.",
+  "chef_tip": "Let the chicken char in places, because choila without smoke is just spicy chicken. A charcoal grill is best, a ridged pan second. Beaten rice is sold in Indian shops as poha; choose the thick kind.",
+  "make_ahead": "Dressed choila keeps for 2 days in the fridge. Take it out 30 minutes before eating and add the spring onions and a squeeze of lemon then.",
+  "pairing": "In Kathmandu it would be home-brewed rice beer; a cold wheat beer or a salted lassi does well here.",
+  "inspired_by": "Newari feasts in the Kathmandu Valley"
+ },
+ "pl": {
+  "title": "Choila z kurczaka",
+  "subtitle": "Grillowany kurczak na ostro, z olejem musztardowym, kozieradką i pieprzem timur",
+  "cuisine": "nepalska",
+  "tags": ["kurczak", "z grilla", "ostre", "dużo białka"],
+  "intro": "Newarowie z Doliny Katmandu robią choilę z mięsa bawołu opalanego nad płonącą słomą, ale często biorą też kurczaka. Przypieczone mięso kroi się drobno, naciera surowym imbirem, czosnkiem i chili, a na koniec polewa dymiącym olejem z ciemną kozieradką. Podaje się je w temperaturze pokojowej, z suchymi, chrupiącymi płatkami ryżowymi. Jest naprawdę ostre.",
+  "chef_tip": "Kurczak powinien się miejscami przypalić, bo bez dymu to już nie choila. Najlepszy jest grill węglowy, a zaraz po nim żeliwna patelnia grillowa. Płatki ryżowe kupisz w sklepach indyjskich pod nazwą poha, wybierz te grube.",
+  "make_ahead": "Przyprawione mięso wytrzyma w lodówce 2 dni. Wyjmij je 30 minut przed jedzeniem i dopiero wtedy dodaj dymkę i trochę soku z cytryny.",
+  "pairing": "W Katmandu byłoby to domowe piwo ryżowe, u nas zimne pszeniczne albo słone lassi.",
+  "inspired_by": "newarskie uczty w Dolinie Katmandu"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [700, "g", "boneless chicken thighs", "", "filety z udek kurczaka", ""],
+   [4, "tbsp", "mustard oil", "", "olej musztardowy", ""],
+   [1, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the dressing", "pl": "Przyprawy", "items": [
+   [20, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [4, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [2, "tsp", "chilli powder", "", "chili mielone", ""],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1, "tsp", "Sichuan peppercorns", "or Nepali timur, crushed", "pieprz syczuański", "albo nepalski timur, roztarty"],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [4, "", "spring onions", "sliced, green part included", "dymki", "pokrojone razem ze szczypiorem"],
+   [1, "tsp", "fenugreek seeds", "", "nasiona kozieradki", ""],
+   [15, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [160, "g", "beaten rice", "thick poha", "płatki ryżowe (poha)", "grube"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Season the chicken", "Rub the chicken with 1 tablespoon of the mustard oil, half the turmeric and 1 teaspoon of the salt. Leave for 20 minutes while you heat a charcoal grill or a ridged cast-iron pan until very hot."],
+   "pl": ["Przypraw kurczaka", "Natrzyj mięso 1 łyżką oleju musztardowego, połową kurkumy i 1 łyżeczką soli. Odstaw na 20 minut, a tymczasem mocno rozgrzej grill węglowy albo żeliwną patelnię grillową."]},
+  {"timer": 15,
+   "en": ["Grill until charred", "Cook the thighs for 6–8 minutes on each side, pressing them flat, until there are black marks on the outside and the thickest part reaches 74°C. Rest for 5 minutes on a board."],
+   "pl": ["Przypiecz mięso", "Grilluj filety po 6–8 minut z każdej strony, dociskając je do rusztu, aż pojawią się czarne pręgi, a najgrubsze miejsce osiągnie 74°C. Odłóż na deskę na 5 minut."]},
+  {"timer": 3,
+   "en": ["Toast the beaten rice", "Stir the beaten rice in a dry frying pan over a medium heat for 2–3 minutes, until it is crisp and just starting to colour. Tip it into a bowl, or it will go on browning in the pan."],
+   "pl": ["Upraż płatki ryżowe", "Wsyp płatki ryżowe na suchą patelnię i praż na średnim ogniu 2–3 minuty, mieszając, aż będą chrupiące i lekko się zarumienią. Od razu przesyp je do miski, bo na gorącej patelni dalej by ciemniały."]},
+  {"timer": null,
+   "en": ["Dress the meat", "Cut the chicken into 1.5 cm cubes and put them in a bowl with their juices. Add the ginger, garlic, chilli powder, cumin, crushed pepper, lemon juice and the remaining ½ teaspoon of salt. Mix with your hands, wearing gloves, so that the spices get into the meat."],
+   "pl": ["Wymieszaj z przyprawami", "Pokrój kurczaka w kostkę o boku 1,5 cm i przełóż do miski razem z sokiem. Dodaj imbir, czosnek, chili, kumin, roztarty pieprz, sok z cytryny i pozostałe ½ łyżeczki soli. Włóż rękawiczki i wymieszaj rękami, żeby przyprawy dobrze weszły w mięso."]},
+  {"timer": 2,
+   "en": ["Pour on the hot oil", "Heat the other 3 tablespoons of mustard oil in a small pan until it smokes lightly. Add the fenugreek seeds and fry for 20–30 seconds, until dark brown. Take off the heat, stir in the rest of the turmeric and pour straight over the chicken. It should hiss."],
+   "pl": ["Polej gorącym olejem", "Na małej patelni rozgrzej pozostałe 3 łyżki oleju musztardowego, aż zacznie lekko dymić. Wsyp nasiona kozieradki i smaż 20–30 sekund, aż zrobią się ciemnobrązowe. Zdejmij z ognia, wmieszaj resztę kurkumy i od razu wlej na mięso. Ma zasyczeć."]},
+  {"timer": 20,
+   "en": ["Let it stand and serve", "Toss well and leave for 20 minutes at room temperature. Stir in the spring onions and coriander, check the salt and lemon, and serve with a heap of the beaten rice on each plate."],
+   "pl": ["Odstaw i podaj", "Dobrze wymieszaj i zostaw na 20 minut w temperaturze pokojowej. Dorzuć dymkę i kolendrę, sprawdź, czy nie brakuje soli albo cytryny, i podawaj z kopczykiem płatków ryżowych na każdym talerzu."]}
+ ]
+}

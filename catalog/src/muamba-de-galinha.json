@@ -1,0 +1,76 @@
+{
+ "slug": "muamba-de-galinha",
+ "category": "Main",
+ "country": "Angola",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 75, "rest": 60},
+ "serves": 4,
+ "kcal_est": 960,
+ "en": {
+  "title": "Muamba de Galinha",
+  "subtitle": "Angolan chicken stew with red palm oil, squash and okra, served with cassava funge",
+  "cuisine": "Angolan",
+  "tags": ["chicken", "stew", "family dinner", "spicy"],
+  "intro": "If Angola has a national Sunday lunch, this is it: chicken in an orange sauce of palm oil, garlic and tomato, with soft squash and whole okra. Gindungo, the small fierce local chilli, gives the heat and lemon keeps the oil in check. It comes with funge, a smooth, stretchy cassava porridge that is swallowed rather than chewed.",
+  "chef_tip": "Beat the funge hard and without stopping, like choux pastry; that is what makes it smooth. If you cannot get cassava flour, use fine white cornmeal and cook it for 15 minutes over a low heat.",
+  "make_ahead": "Without the okra the stew keeps for 3 days in the fridge. Add the okra when you reheat it. Funge sets firm within minutes, so make it at the very end.",
+  "pairing": "A cold lager, or a young red from the Portuguese Alentejo.",
+  "inspired_by": "family lunches in Luanda"
+ },
+ "pl": {
+  "title": "Muamba de Galinha",
+  "subtitle": "Kurczak duszony w czerwonym oleju palmowym z dynią piżmową i okrą, do tego funge z manioku",
+  "cuisine": "angolska",
+  "tags": ["kurczak", "gulasz", "rodzinny obiad", "ostre"],
+  "intro": "W Angoli to niedzielny obiad, trochę tak jak u nas rosół i schabowy. Kurczak dusi się w pomarańczowym sosie z oleju palmowego, czosnku i pomidorów, razem z miękką dynią i całymi strączkami okry. Ostrość daje gindungo, mała i zawzięta miejscowa papryczka, a cytryna równoważy tłustość. Obok leży funge, gładka i ciągnąca się papka z manioku, którą się połyka, a nie gryzie.",
+  "chef_tip": "Funge trzeba ubijać mocno i bez przerwy, jak ciasto parzone na ptysie, bo inaczej będą grudki. Mąkę z manioku zastąpi drobna biała mąka kukurydziana, tylko gotuj ją 15 minut na małym ogniu.",
+  "make_ahead": "Gulasz bez okry postoi w lodówce 3 dni, okrę dodaj przy odgrzewaniu. Funge rób na sam koniec, bo po kilku minutach tężeje.",
+  "pairing": "Zimne jasne piwo albo młode czerwone wino z portugalskiego Alentejo.",
+  "inspired_by": "rodzinne obiady w Luandzie"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [1, "", "whole chicken", "about 1400 g, cut into 8 pieces", "kurczak (cały)", "ok. 1400 g, podzielony na 8 kawałków"],
+   [3, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "roztarte"],
+   [2, "", "bird's eye chillies", "finely chopped, in place of gindungo", "papryczki chili bird's eye", "drobno posiekane, zamiast gindungo"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the stew", "pl": "Sos i warzywa", "items": [
+   [70, "ml", "red palm oil", "", "czerwony olej palmowy (dendê)", ""],
+   [2, "", "onions", "finely chopped", "cebule", "drobno posiekane"],
+   [300, "g", "tomatoes", "chopped", "pomidory", "pokrojone"],
+   [400, "ml", "water", "", "woda", ""],
+   [400, "g", "butternut squash", "peeled weight, in 3 cm chunks", "dynia piżmowa", "waga po obraniu, w kawałkach po 3 cm"],
+   [200, "g", "okra", "stalks trimmed, left whole", "okra", "bez ogonków, w całości"]
+  ]},
+  {"en": "For the funge", "pl": "Funge", "items": [
+   [250, "g", "cassava flour", "fuba de bombó", "mąka z manioku", "fuba de bombó"],
+   [1000, "ml", "water", "", "woda", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Marinate the chicken", "Rub the chicken with the lemon juice, garlic, chillies and 1½ teaspoons of the salt. Cover and refrigerate for 60 minutes."],
+   "pl": ["Zamarynuj kurczaka", "Wymieszaj sok z cytryny, czosnek, papryczki i 1½ łyżeczki soli. Natrzyj tym kawałki kurczaka, przykryj i wstaw do lodówki na 60 minut."]},
+  {"timer": 12,
+   "en": ["Brown in palm oil", "Warm the palm oil in a wide, heavy pot over a medium heat until liquid; do not let it smoke. Lift the chicken out of the marinade, keeping the juices, and colour it for about 6 minutes on each side. Move it to a plate."],
+   "pl": ["Obsmaż na oleju palmowym", "Olej palmowy rozgrzej w szerokim garnku z grubym dnem na średnim ogniu, tak żeby nie zaczął dymić. Wyjmij kurczaka z marynaty (płyn zachowaj) i obsmażaj po około 6 minut z każdej strony. Przełóż na talerz."]},
+  {"timer": 13,
+   "en": ["Build the sauce", "Cook the onions in the same oil for 8 minutes, until soft. Add the tomatoes and the remaining ½ teaspoon of salt and cook for 5 minutes, scraping up the brown bits from the bottom."],
+   "pl": ["Zacznij sos", "Na tym samym tłuszczu smaż cebulę 8 minut, aż będzie miękka. Dodaj pomidory i pozostałe ½ łyżeczki soli, smaż jeszcze 5 minut i zeskrob łyżką to, co przywarło do dna."]},
+  {"timer": 20,
+   "en": ["Stew the chicken", "Return the chicken with the kept marinade and pour in the 400 ml of water. Bring to the boil, cover and simmer over a low heat for 20 minutes."],
+   "pl": ["Duś kurczaka", "Włóż mięso z powrotem do garnka, wlej marynatę i 400 ml wody. Zagotuj, przykryj i duś na małym ogniu 20 minut."]},
+  {"timer": 22,
+   "en": ["Add squash and okra", "Add the squash and cook covered for 12 minutes. Lay the okra on top and cook for 10 minutes more, until everything is tender and the chicken reaches 74°C at the bone. Shake the pot instead of stirring, so that the okra stays whole and does not turn slimy."],
+   "pl": ["Dodaj dynię i okrę", "Wrzuć dynię i gotuj pod przykryciem 12 minut. Na wierzchu ułóż okrę i duś kolejne 10 minut, aż warzywa będą miękkie, a mięso przy kości osiągnie 74°C. Zamiast mieszać, potrząsaj garnkiem, wtedy okra zostanie cała i nie puści śluzu."]},
+  {"timer": 8,
+   "en": ["Beat the funge", "Whisk the cassava flour with 400 ml of cold water until no lumps remain. Boil the other 600 ml in a heavy saucepan, pour in the slurry and turn the heat to low. Beat hard with a wooden spoon for 6–8 minutes, until the porridge changes from white to greyish and translucent and pulls away from the pan."],
+   "pl": ["Ubij funge", "Mąkę z manioku rozmieszaj z 400 ml zimnej wody, żeby nie było grudek. W rondlu z grubym dnem zagotuj pozostałe 600 ml, wlej zawiesinę i zmniejsz ogień. Ubijaj mocno drewnianą łyżką 6–8 minut, aż biała papka zrobi się szarawa i półprzezroczysta i zacznie odchodzić od ścianek."]},
+  {"timer": null,
+   "en": ["Serve", "Wet a small bowl, scoop in a quarter of the funge, swirl it into a ball and turn it out onto a plate. Repeat for the other plates. Spoon the chicken, vegetables and plenty of orange sauce alongside."],
+   "pl": ["Podaj", "Zwilż miseczkę wodą, włóż ćwiartkę funge, zakręć nią, żeby powstała kula, i wyłóż na talerz. Tak samo zrób pozostałe porcje. Obok nałóż kurczaka z warzywami i nie żałuj pomarańczowego sosu."]}
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "katsu-curry",
+ "category": "Main",
+ "country": "Japan",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 45, "rest": 0},
+ "serves": 4,
+ "kcal_est": 1020,
+ "en": {
+  "title": "Chicken Katsu Curry",
+  "subtitle": "Crisp panko-coated chicken with rice and a thick, mild Japanese curry sauce",
+  "cuisine": "Japanese",
+  "tags": ["chicken", "curry", "rice", "fried"],
+  "intro": "Curry reached Japan by way of the British in the nineteenth century, which is why it is thickened with a flour roux and tastes so different from Indian curry: mild, slightly sweet and thick. Pour it over rice next to a crisp chicken cutlet and you have a favourite of Japanese canteens and family tables.",
+  "chef_tip": "Curry powder for Japanese dishes, such as S&B, is sold in Asian shops; a mild Madras will do instead. For a rounder sauce, simmer half a grated apple with the vegetables, or melt in a square of dark chocolate at the end.",
+  "make_ahead": "The sauce keeps for 2 days in the fridge and tastes better the next day; thin it with a little water when reheating. Fry the chicken just before serving.",
+  "pairing": "A cold lager or iced barley tea (mugicha).",
+  "inspired_by": "Japanese home cooking"
+ },
+ "pl": {
+  "title": "Katsu curry z kurczakiem",
+  "subtitle": "Chrupiący kurczak w panierce panko z ryżem i gęstym, łagodnym japońskim sosem curry",
+  "cuisine": "japońska",
+  "tags": ["kurczak", "curry", "ryż", "smażone"],
+  "intro": "Curry trafiło do Japonii w XIX wieku za pośrednictwem Brytyjczyków. Dlatego zagęszcza się je zasmażką i smakuje zupełnie inaczej niż indyjskie: jest łagodne, lekko słodkie i gęste. Z ryżem i chrupiącym kotletem jada się je w Japonii i w stołówkach, i w domu. A kto wychował się na schabowym, od razu poczuje się jak u siebie.",
+  "chef_tip": "Japońskie curry w proszku, na przykład marki S&B, znajdziesz w sklepach azjatyckich, a w razie czego wystarczy łagodne curry z supermarketu. Sos będzie pełniejszy w smaku, jeśli ugotujesz w nim pół startego jabłka albo na koniec rozpuścisz kostkę gorzkiej czekolady.",
+  "make_ahead": "Sos wytrzyma 2 dni w lodówce, a następnego dnia jest nawet lepszy. Przy podgrzewaniu rozrzedź go odrobiną wody. Kotlety usmaż dopiero przed podaniem.",
+  "pairing": "Zimny lager albo mrożona herbata jęczmienna (mugicha).",
+  "inspired_by": "japońska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the curry sauce", "pl": "Sos curry", "items": [
+   [1, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "", "onion", "finely diced", "cebula", "drobno pokrojona"],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [2, "tbsp", "curry powder", "mild, Japanese-style", "curry w proszku", "łagodne, najlepiej japońskie"],
+   [1, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [0.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [800, "ml", "chicken stock", "lightly salted", "bulion drobiowy", "lekko osolony"],
+   [2, "", "carrots", "peeled, cut into 1.5 cm dice", "marchewki", "obrane, pokrojone w kostkę 1,5 cm"],
+   [1, "", "potato", "large, peeled, cut into 1.5 cm dice", "ziemniak", "duży, obrany, pokrojony w kostkę 1,5 cm"],
+   [1, "tbsp", "soy sauce", "", "sos sojowy", ""],
+   [1, "tsp", "honey", "", "miód", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "freshly ground, to taste", "czarny pieprz", "świeżo mielony, do smaku"]
+  ]},
+  {"en": "For the chicken katsu", "pl": "Kotlety", "items": [
+   [4, "", "chicken breast fillets", "about 150 g each", "filety z piersi kurczaka", "po około 150 g"],
+   [50, "g", "plain flour", "for coating", "mąka pszenna", "do panierowania"],
+   [2, "", "eggs", "beaten", "jajka", "roztrzepane"],
+   [100, "g", "panko breadcrumbs", "", "panierka panko", ""],
+   [500, "ml", "neutral oil", "for shallow frying", "olej o neutralnym smaku", "do smażenia kotletów"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "short-grain rice", "sushi rice", "ryż krótkoziarnisty", "taki jak do sushi"],
+   [360, "ml", "water", "for the rice", "woda", "do ryżu"],
+   [2, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone"],
+   [null, "", "Japanese pickles", "such as takuan or fukujinzuke, or gherkins", "japońskie pikle (tsukemono)", "np. takuan lub fukujinzuke, w ostateczności korniszony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 7,
+   "en": ["Start the curry sauce", "Heat 1 tbsp of oil in a saucepan over medium heat and cook the onion for about 5 minutes until soft. Add the butter, let it melt, then stir in 40 g of flour, the curry powder, cumin and turmeric. Cook for 2 minutes, stirring all the time, until fragrant."],
+   "pl": ["Zrób zasmażkę z curry", "W rondlu na średnim ogniu rozgrzej 1 łyżkę oleju i około 5 minut smaż cebulę, aż zmięknie. Dodaj masło, a gdy się rozpuści, wsyp 40 g mąki, curry, kumin i kurkumę. Smaż 2 minuty, cały czas mieszając, aż przyprawy zaczną pachnieć."]},
+  {"timer": 20,
+   "en": ["Simmer the sauce", "Pour in the chicken stock a little at a time, whisking so that no lumps form. Add the carrots and potato, bring to the boil and simmer over low heat for 20 minutes, stirring now and then, until the vegetables are tender and the sauce is thick. Season with the soy sauce, honey, salt and pepper."],
+   "pl": ["Ugotuj sos", "Wlewaj po trochu bulion, mieszając trzepaczką, żeby nie było grudek. Dodaj marchewki i ziemniaka, zagotuj, a potem gotuj na małym ogniu 20 minut, od czasu do czasu mieszając. Warzywa powinny być miękkie, a sos gęsty. Dopraw sosem sojowym, miodem, solą i pieprzem."]},
+  {"timer": 22,
+   "en": ["Cook the rice", "Meanwhile, rinse the rice in several changes of cold water until it runs almost clear. Put it in a saucepan with 360 ml of water, bring to the boil, cover tightly and cook over the lowest heat for 12 minutes. Take off the heat and leave covered for another 10 minutes."],
+   "pl": ["Ugotuj ryż", "W tym czasie kilka razy opłucz ryż w zimnej wodzie, aż będzie prawie przejrzysta. Wsyp go do rondla, wlej 360 ml wody, zagotuj, szczelnie przykryj i gotuj 12 minut na najmniejszym ogniu. Zdejmij z ognia i zostaw pod przykryciem jeszcze na 10 minut."]},
+  {"timer": null,
+   "en": ["Pound the chicken", "Put the chicken fillets between two sheets of cling film and pound them to an even thickness of 1 cm. Season with salt and black pepper on both sides."],
+   "pl": ["Rozbij kurczaka", "Filety z kurczaka połóż między dwoma kawałkami folii spożywczej i rozbij tłuczkiem na równą grubość 1 cm. Dopraw z obu stron solą i pieprzem."]},
+  {"timer": null,
+   "en": ["Coat in panko", "Put 50 g of flour, the beaten eggs and the panko in three shallow bowls. Turn each fillet in the flour and shake off the excess, dip it in the egg, then press it into the panko on both sides."],
+   "pl": ["Obtocz w panko", "Przygotuj trzy głębokie talerze: z 50 g mąki, z roztrzepanymi jajkami i z panko. Każdy filet obtocz w mące, strzepnij nadmiar, zanurz w jajku, a na końcu w panko, mocno dociskając z obu stron."]},
+  {"timer": 5,
+   "en": ["Fry the cutlets", "Heat 500 ml of oil in a wide frying pan to 175°C; it should be about 1 cm deep. Fry the cutlets two at a time for 4–5 minutes, turning once, until golden brown and 74°C in the middle. Drain on a wire rack and leave for 2 minutes before cutting."],
+   "pl": ["Usmaż kotlety", "Na szerokiej patelni rozgrzej 500 ml oleju do 175°C. Warstwa oleju powinna mieć około 1 cm. Smaż po dwa kotlety przez 4–5 minut, raz odwracając, aż będą złotobrązowe, a w środku osiągną 74°C. Odsącz na kratce i odczekaj 2 minuty przed krojeniem."]},
+  {"timer": null,
+   "en": ["Slice and serve", "Cut the cutlets into strips 1.5 cm wide. Spoon the rice onto four plates, lay the chicken on top and pour the curry sauce around it, so that the coating stays crisp. Scatter with spring onions and serve with the pickles."],
+   "pl": ["Pokrój i podaj", "Kotlety pokrój w paski szerokości 1,5 cm. Rozłóż ryż na cztery talerze, ułóż na nim kurczaka, a sos curry nalej dookoła, żeby panierka nie rozmiękła. Posyp dymką i podaj z piklami."]}
+ ]
+}

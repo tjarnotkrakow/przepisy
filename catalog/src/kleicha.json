@@ -1,0 +1,78 @@
+{
+ "slug": "kleicha",
+ "category": "Dessert",
+ "country": "Iraq",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 55, "cook": 30, "rest": 60},
+ "serves": 24,
+ "kcal_est": 220,
+ "en": {
+  "title": "Kleicha",
+  "subtitle": "Date and cardamom pinwheels in a buttery yeast dough with nigella seeds",
+  "cuisine": "Iraqi",
+  "tags": ["biscuits", "fruit", "festive", "make ahead"],
+  "intro": "In the last days of Ramadan, Iraqi kitchens smell of cardamom and hot dates, because no Eid visitor may leave without kleicha. Iraqi Christians bake them at Christmas. The dough has yeast but hardly rises: it bakes into something between a biscuit and a soft bun, with nigella seeds to balance the sweet filling.",
+  "chef_tip": "Roll the date paste between two sheets of baking paper; it is far too sticky for a bare rolling pin. If the log is too soft to cut cleanly, put it in the freezer for 10 minutes.",
+  "make_ahead": "They keep for 10 days in a tin and soften a little after the first day. You can also freeze the unbaked logs for 2 months, then slice them half-thawed and bake.",
+  "pairing": "Black tea with cardamom, or cardamom coffee without sugar.",
+  "inspired_by": "Eid baking in Iraqi homes"
+ },
+ "pl": {
+  "title": "Kleicha",
+  "subtitle": "Maślane ślimaczki drożdżowe z daktylami, kardamonem i czarnuszką",
+  "cuisine": "iracka",
+  "tags": ["ciasteczka", "owoce", "na święta", "do zrobienia wcześniej"],
+  "intro": "Pod koniec ramadanu w irackich domach pachnie kardamonem i ciepłymi daktylami, bo na Id al-Fitr każdy gość musi dostać kleichę. Iraccy chrześcijanie pieką ją na Boże Narodzenie. W cieście są drożdże, ale prawie nie rośnie, więc wychodzi coś między kruchym ciastkiem a miękką bułeczką. Czarnuszka pilnuje, żeby nie było za słodko.",
+  "chef_tip": "Masę daktylową rozwałkuj między dwoma arkuszami papieru do pieczenia, bo do gołego wałka przyklei się na dobre. Jeśli rulon jest za miękki i przy krojeniu się gniecie, włóż go na 10 minut do zamrażarki.",
+  "make_ahead": "Ciastka wytrzymają w puszce 10 dni, a po pierwszym dniu trochę zmiękną. Surowe rulony można też zamrozić na 2 miesiące, a potem pokroić, zanim całkiem odtają, i upiec.",
+  "pairing": "Czarna herbata z kardamonem albo gorzka kawa z kardamonem.",
+  "inspired_by": "świąteczne wypieki z irackich domów"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "plain flour", "", "mąka pszenna", ""],
+   [5, "g", "instant dried yeast", "", "drożdże instant", ""],
+   [50, "g", "granulated sugar", "", "cukier", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "ground cardamom", "", "kardamon mielony", ""],
+   [2, "tsp", "nigella seeds", "", "czarnuszka", ""],
+   [200, "g", "unsalted butter", "melted and cooled", "masło", "roztopione i przestudzone"],
+   [150, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [500, "g", "dried dates", "pitted, chopped", "suszone daktyle", "bez pestek, posiekane"],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [100, "ml", "water", "", "woda", ""],
+   [1, "tsp", "ground cardamom", "", "kardamon mielony", ""],
+   [1, "tbsp", "rose water", "", "woda różana", ""]
+  ]},
+  {"en": "For the glaze", "pl": "Do posmarowania", "items": [
+   [1, "", "egg", "", "jajko", ""],
+   [1, "tbsp", "whole milk", "", "mleko 3,2%", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the dough", "Combine the flour, yeast, sugar, salt, 1 teaspoon of cardamom and the nigella seeds. Pour in the 200 g of melted butter and rub it in with your fingers until every grain is coated. Add the 150 ml of milk and knead for 3–4 minutes to a soft, smooth dough."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę, drożdże, cukier, sól, 1 łyżeczkę kardamonu i czarnuszkę. Wlej 200 g roztopionego masła i rozcieraj palcami, aż cała mąka się nim pokryje. Dolej 150 ml mleka i zagniataj 3–4 minuty na miękkie, gładkie ciasto."]},
+  {"timer": 60,
+   "en": ["Let it rest", "Cover the bowl and leave in a warm place for 60 minutes. The dough will only puff up a little; what matters is that it becomes easy to roll."],
+   "pl": ["Odstaw ciasto", "Przykryj miskę i postaw w cieple na 60 minut. Ciasto urośnie tylko trochę i tak ma być. Chodzi o to, żeby potem łatwo się wałkowało."]},
+  {"timer": 8,
+   "en": ["Cook the dates", "Put the dates, 30 g of butter and the water in a pan over low heat. Stir and mash for 6–8 minutes, until you have a thick, smooth paste that leaves the sides of the pan. Take off the heat, stir in the second teaspoon of cardamom and the rose water, and cool."],
+   "pl": ["Zrób masę daktylową", "Daktyle, 30 g masła i wodę włóż do garnka i postaw na małym ogniu. Mieszaj i rozgniataj 6–8 minut, aż powstanie gęsta, gładka masa, która odchodzi od ścianek. Zdejmij z ognia, dodaj drugą łyżeczkę kardamonu i wodę różaną, ostudź."]},
+  {"timer": null,
+   "en": ["Roll up the logs", "Divide the dough and the date paste into 4. Roll one piece of dough into a 20 × 30 cm rectangle, about 3 mm thick. Roll a quarter of the dates to the same size between two sheets of baking paper, peel off the top sheet and flip it onto the dough. Roll up tightly from a long side. Repeat."],
+   "pl": ["Zwiń rulony", "Ciasto i masę podziel na 4 części. Jedną część ciasta rozwałkuj na prostokąt 20 × 30 cm, gruby na 3 mm. Ćwiartkę masy rozwałkuj na taki sam prostokąt między dwoma arkuszami papieru, zdejmij wierzchni i przełóż masę na ciasto. Ciasno zwiń od dłuższego boku. Powtórz z resztą."]},
+  {"timer": null,
+   "en": ["Slice and glaze", "Heat the oven to 170°C fan. Put the logs seam side down, trim the ends and cut each into 12 slices about 2.5 cm wide. Set them on two lined trays, 24 on each, spiral upwards and 2 cm apart. Beat the egg with the tablespoon of milk and brush the tops."],
+   "pl": ["Pokrój i posmaruj", "Rozgrzej piekarnik do 170°C z termoobiegiem. Rulony połóż złączeniem do dołu, wyrównaj końce i każdy pokrój na 12 plastrów szerokości około 2,5 cm. Ułóż je ślimakiem do góry na dwóch blachach z papierem, po 24 sztuki, co 2 cm. Jajko roztrzep z łyżką mleka i posmaruj wierzch."]},
+  {"timer": 22,
+   "en": ["Bake until golden", "Bake both trays together for 20–22 minutes, swapping them halfway, until the biscuits are golden on top and lightly browned underneath. Do not wait for a dark crust, or they will be dry."],
+   "pl": ["Upiecz na złoto", "Piecz obie blachy naraz 20–22 minuty, a w połowie zamień je miejscami. Wierzch ma być złoty, spód lekko brązowy. Nie czekaj, aż mocno ściemnieją, bo będą suche."]},
+  {"timer": null,
+   "en": ["Cool before eating", "Leave the biscuits on the trays for 10 minutes, as the dates are scalding hot, then move them to a rack. Serve two per person with tea. Pack them in a tin only when they are completely cold."],
+   "pl": ["Ostudź", "Zostaw ciastka na blachach na 10 minut, bo daktyle potrafią porządnie oparzyć, a potem przełóż na kratkę. Podawaj po dwa na osobę, do herbaty. Do puszki chowaj dopiero całkiem zimne."]}
+ ]
+}

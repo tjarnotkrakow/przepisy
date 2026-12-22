@@ -1,0 +1,74 @@
+{
+ "slug": "gravlax",
+ "category": "Starter",
+ "country": "Sweden",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 0, "rest": 2880},
+ "serves": 8,
+ "kcal_est": 390,
+ "en": {
+  "title": "Gravlax",
+  "subtitle": "Salmon cured in salt, sugar and dill, with Swedish mustard sauce",
+  "cuisine": "Swedish",
+  "tags": ["fish", "for guests", "make ahead", "no-cook"],
+  "intro": "Salt, sugar, dill and two days in the fridge: the salmon cures by itself, without heat or smoke. The name means “buried salmon”, because fish used to be salted and buried in the ground to keep. In Sweden it is on the table at Christmas, Easter and midsummer, always with sweet mustard and dill sauce.",
+  "chef_tip": "Ask for very fresh farmed salmon, fit for eating raw. If you are not sure about it, freeze the fillet for a few days and thaw it in the fridge before curing.",
+  "make_ahead": "Cured salmon keeps for 5 days in the fridge, well wrapped. The sauce can be made 2 days ahead.",
+  "pairing": "Ice-cold aquavit, a dry sparkling wine or a pale lager.",
+  "inspired_by": "Traditional Swedish home curing"
+ },
+ "pl": {
+  "title": "Gravlax",
+  "subtitle": "Łosoś marynowany w soli, cukrze i koperku, ze szwedzkim sosem musztardowym",
+  "cuisine": "szwedzka",
+  "tags": ["ryby", "dla gości", "do zrobienia wcześniej", "bez gotowania"],
+  "intro": "Sól, cukier, koperek i dwa dni w lodówce – łosoś robi się sam, bez gotowania i wędzenia. Nazwa znaczy „zakopany łosoś”, bo dawniej soloną rybę zakopywano w ziemi, żeby się nie zepsuła. W Szwecji podaje się go na Boże Narodzenie, Wielkanoc i Midsommar, zawsze ze słodkim sosem z musztardy i koperku.",
+  "chef_tip": "Poproś w sklepie rybnym o bardzo świeżego łososia hodowlanego, takiego, który nadaje się na sushi. Jeśli nie masz pewności, zamroź filet na kilka dni i przed marynowaniem rozmroź go w lodówce.",
+  "make_ahead": "Zamarynowany łosoś, dobrze zawinięty, wytrzyma w lodówce 5 dni. Sos możesz zrobić 2 dni wcześniej.",
+  "pairing": "Lodowaty akvavit (skandynawska wódka kminkowa), wytrawne wino musujące albo jasny lager.",
+  "inspired_by": "szwedzka kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the salmon", "pl": "Łosoś", "items": [
+   [800, "g", "salmon fillet", "centre cut, skin on, pin bones removed", "filet z łososia", "środkowa część, ze skórą, bez ości"],
+   [60, "g", "coarse sea salt", "", "gruba sól morska", ""],
+   [60, "g", "caster sugar", "", "cukier", ""],
+   [1, "tbsp", "black peppercorns", "coarsely crushed", "ziarna czarnego pieprzu", "grubo utłuczone"],
+   [60, "g", "fresh dill", "with the stalks, roughly chopped", "koperek", "z łodygami, grubo posiekany"]
+  ]},
+  {"en": "For the mustard sauce (hovmästarsås)", "pl": "Sos musztardowy (hovmästarsås)", "items": [
+   [3, "tbsp", "Dijon mustard", "", "musztarda dijon", ""],
+   [2, "tbsp", "caster sugar", "", "cukier", ""],
+   [1, "tbsp", "white wine vinegar", "", "ocet z białego wina", ""],
+   [100, "ml", "neutral oil", "such as rapeseed", "olej rzepakowy", "rafinowany"],
+   [3, "tbsp", "fresh dill", "finely chopped", "koperek", "drobno posiekany"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [8, "", "rye crispbread", "or slices of dark rye bread", "kromek pieczywa chrupkiego", "żytniego; może być ciemny chleb"],
+   [1, "", "lemon", "cut into wedges", "cytryna", "pokrojona w cząstki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the cure", "Run your fingers over the salmon and pull out any remaining bones with tweezers. Cut the fillet across into two equal pieces. Mix the coarse salt, sugar and crushed peppercorns."],
+   "pl": ["Przygotuj marynatę", "Przesuń palcami po filecie i wyciągnij pęsetą pozostałe ości. Przekrój łososia w poprzek na dwa równe kawałki. Wymieszaj grubą sól, cukier i utłuczony pieprz."]},
+  {"timer": null,
+   "en": ["Pack the salmon", "Lay one piece skin side down on a large sheet of cling film. Rub the cure into the flesh of both pieces, cover the first with the dill and lay the second on top, flesh to flesh. Wrap tightly and put in a deep dish, as the fish will release liquid."],
+   "pl": ["Obłóż łososia", "Na dużym arkuszu folii spożywczej połóż jeden kawałek skórą do dołu. Natrzyj marynatą mięso obu kawałków, na pierwszym rozłóż koperek i przykryj drugim, mięsem do mięsa. Zawiń ciasno i włóż do głębszego naczynia, bo ryba puści sok."]},
+  {"timer": 2880,
+   "en": ["Weight and cure", "Put a small board and a couple of tins on top and refrigerate for 48 hours, turning the parcel every 12 hours. The salmon is ready when the flesh is firm, darker and slightly translucent."],
+   "pl": ["Obciąż i odstaw", "Połóż na wierzchu deseczkę i dwie puszki, wstaw do lodówki na 48 godzin. Co 12 godzin obróć paczkę na drugą stronę. Łosoś jest gotowy, gdy mięso stanie się zwarte, ciemniejsze i lekko szkliste."]},
+  {"timer": null,
+   "en": ["Make the sauce", "Stir the mustard with the sugar and vinegar until the sugar dissolves. Add the oil in a thin stream, whisking all the time, until the sauce is thick and glossy. Stir in the finely chopped dill and season with fine salt and pepper."],
+   "pl": ["Zrób sos", "Wymieszaj musztardę z cukrem i octem, aż cukier się rozpuści. Cały czas ubijając trzepaczką, wlewaj olej cienką strużką, aż sos będzie gęsty i błyszczący. Dodaj drobno posiekany koperek, dopraw drobną solą i pieprzem."]},
+  {"timer": null,
+   "en": ["Clean and slice", "Unwrap the salmon, scrape off the dill and most of the pepper and pat dry with kitchen paper. With a long, sharp knife held almost flat, cut thin slices, about 2–3 mm, sliding the blade off the skin."],
+   "pl": ["Oczyść i pokrój", "Rozwiń łososia, zgarnij koperek i większość pieprzu, osusz ręcznikiem papierowym. Długim, ostrym nożem, trzymanym prawie płasko, krój łososia na cienkie plastry, około 2–3 mm, odcinając je od skóry."]},
+  {"timer": null,
+   "en": ["Serve", "Arrange the salmon on a platter with the lemon wedges, the crispbread and a bowl of the mustard sauce."],
+   "pl": ["Podaj", "Ułóż łososia na półmisku, obok połóż cząstki cytryny i pieczywo. Sos musztardowy podaj w miseczce."]}
+ ]
+}

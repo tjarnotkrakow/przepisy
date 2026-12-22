@@ -1,0 +1,62 @@
+{
+ "slug": "nkate-cake",
+ "category": "Dessert",
+ "country": "Ghana",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 10, "cook": 20, "rest": 30},
+ "serves": 10,
+ "kcal_est": 230,
+ "en": {
+  "title": "Nkate Cake",
+  "subtitle": "Thin peanut brittle, rolled out hot and cut into diamonds",
+  "cuisine": "Ghanaian",
+  "tags": ["nuts", "caramel", "street food", "vegan"],
+  "intro": "It is called a cake, but it snaps like glass. Nkate is the Twi word for peanut, and peanuts make up more than half of this sweet; caramel only holds them together. Children in Ghana buy it by the piece on the way to school, wrapped in clear plastic, and it keeps well enough to travel in a lunchbox or a parcel.",
+  "chef_tip": "Get everything ready before the sugar goes on the stove, because the caramel gives you about two minutes for rolling. If it sets too early, put the slab in the oven at 150°C for 2–3 minutes and carry on.",
+  "make_ahead": "In an airtight tin, with paper between the layers, it stays crisp for 2 weeks. Do not put it in the fridge, where it turns sticky.",
+  "pairing": "Black coffee or strong ginger tea.",
+  "inspired_by": "Street sweet sellers in Ghana"
+ },
+ "pl": {
+  "title": "Nkate cake",
+  "subtitle": "Cienki kruchy karmel z orzeszkami ziemnymi, wałkowany na gorąco i krojony w romby",
+  "cuisine": "ghańska",
+  "tags": ["orzechy", "karmel", "street food", "wegańskie"],
+  "intro": "Z ciastem nie ma nic wspólnego poza nazwą, bliżej mu do naszego sezamka. „Nkate” w języku twi to orzeszki ziemne i to ich jest tu najwięcej, karmel tylko je skleja. Ghańskie dzieci kupują nkate cake na sztuki w drodze do szkoły. Łamie się z trzaskiem i dobrze znosi podróż w pudełku.",
+  "chef_tip": "Zanim postawisz cukier na ogniu, przygotuj papier i wałek, bo na rozwałkowanie masz jakieś dwie minuty. Gdyby masa zastygła za wcześnie, wstaw ją na 2–3 minuty do piekarnika nagrzanego do 150°C i wałkuj dalej.",
+  "make_ahead": "W szczelnej puszce, przełożony papierem, zostanie chrupiący przez 2 tygodnie. Nie trzymaj go w lodówce, bo zrobi się lepki.",
+  "pairing": "Czarna kawa albo mocna herbata z imbirem.",
+  "inspired_by": "uliczne stragany ze słodyczami w Ghanie"
+ },
+ "ingredients": [
+  {"en": "For the brittle", "pl": "Karmel z orzeszkami", "items": [
+   [250, "g", "peanuts", "roasted, skinned, unsalted", "orzeszki ziemne niesolone", "prażone, bez skórek"],
+   [200, "g", "granulated sugar", "", "cukier", ""],
+   [60, "ml", "water", "", "woda", ""],
+   [1, "tsp", "lemon juice", "", "sok z cytryny", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tsp", "rapeseed oil", "for the paper, rolling pin and knife", "olej rzepakowy", "do papieru, wałka i noża"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Warm the peanuts", "Heat the oven to 150°C fan. Crush about half of the peanuts coarsely and leave the rest whole. Spread them all on a tray and warm for 8 minutes: cold nuts would set the caramel at once."],
+   "pl": ["Podgrzej orzeszki", "Rozgrzej piekarnik do 150°C z termoobiegiem. Mniej więcej połowę orzeszków grubo potłucz, resztę zostaw w całości. Rozsyp wszystkie na blaszce i podgrzewaj 8 minut, bo od zimnych karmel natychmiast by stężał."]},
+  {"timer": null,
+   "en": ["Prepare the paper", "Lay a sheet of baking paper on a heatproof board. Brush it lightly with the rapeseed oil, along with a second sheet, a rolling pin and the blade of a large knife. Keep everything within reach."],
+   "pl": ["Przygotuj papier", "Na desce odpornej na gorąco połóż arkusz papieru do pieczenia. Posmaruj cienko olejem ten arkusz, drugi taki sam, wałek i ostrze dużego noża. Wszystko trzymaj pod ręką."]},
+  {"timer": 10,
+   "en": ["Cook the caramel", "Put the sugar, water and lemon juice in a wide, light-coloured pan. Stir over low heat until the sugar dissolves, then boil over medium heat for 8–10 minutes without stirring, only swirling the pan, until the caramel is amber (about 170°C)."],
+   "pl": ["Zrób karmel", "Do szerokiego, jasnego rondla wsyp cukier, wlej wodę i sok z cytryny. Mieszaj na małym ogniu, aż cukier się rozpuści. Potem gotuj na średnim ogniu 8–10 minut, już bez mieszania, tylko poruszając rondlem, aż karmel będzie bursztynowy (ok. 170°C)."]},
+  {"timer": null,
+   "en": ["Stir in the peanuts", "Take the pan off the heat, add the salt and the warm peanuts and stir quickly with a wooden spoon until every nut is coated. Work fast and keep your fingers away: caramel burns badly."],
+   "pl": ["Wmieszaj orzeszki", "Zdejmij rondel z ognia, dodaj sól i ciepłe orzeszki. Szybko mieszaj drewnianą łyżką, aż karmel oblepi każdy z nich. Uważaj na palce, bo gorący karmel mocno parzy."]},
+  {"timer": 2,
+   "en": ["Roll it thin", "Tip the mixture onto the oiled paper, cover with the second sheet and roll out at once to a slab about 6 mm thick. Peel off the top sheet after 1–2 minutes."],
+   "pl": ["Rozwałkuj na gorąco", "Wyłóż masę na natłuszczony papier, przykryj drugim arkuszem i od razu rozwałkuj na placek grubości ok. 6 mm. Po 1–2 minutach zdejmij wierzchni papier."]},
+  {"timer": 30,
+   "en": ["Cut and cool", "While the slab is still warm and bends slightly, press the oiled knife straight down to cut about 20 diamonds. Leave for 30 minutes, until cold and hard, then snap the pieces apart. Two make a portion."],
+   "pl": ["Potnij i ostudź", "Póki placek jest ciepły i lekko się ugina, potnij go natłuszczonym nożem na ok. 20 rombów. Dociskaj ostrze z góry, nie piłuj. Po 30 minutach, gdy karmel jest zimny i twardy, rozłam kawałki. Porcja to dwa romby."]}
+ ]
+}

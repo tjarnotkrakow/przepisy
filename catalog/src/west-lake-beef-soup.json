@@ -1,0 +1,76 @@
+{
+ "slug": "west-lake-beef-soup",
+ "category": "Soup",
+ "country": "China",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 15, "rest": 0},
+ "serves": 4,
+ "kcal_est": 260,
+ "en": {
+  "title": "West Lake Beef Soup",
+  "subtitle": "Lightly thickened clear soup with chopped beef, silken tofu and wisps of egg white",
+  "cuisine": "Chinese",
+  "tags": ["light", "beef", "tofu", "clear soup"],
+  "intro": "The soup is named after the lake in Hangzhou, and the ribbons of egg white are meant to look like ripples on the water. It belongs to the family of geng, soups thickened until they just coat the spoon. The flavours are gentle: beef, mushrooms, plenty of fresh coriander and white pepper that you notice a second later.",
+  "chef_tip": "Chop the beef by hand with a heavy knife. Shop mince is too coarse and clumps together in the pan; if you do use it, run the knife through it a few more times.",
+  "make_ahead": "Chop the beef, mushrooms and tofu in the morning and keep them in the fridge. Once thickened, the soup is best eaten at once, because it turns thin when reheated for long.",
+  "pairing": "Longjing, the green tea grown in the hills around the lake, or any mild green tea.",
+  "inspired_by": "Hangzhou restaurant cooking"
+ },
+ "pl": {
+  "title": "Zupa wołowa znad Jeziora Zachodniego",
+  "subtitle": "Lekko zagęszczona zupa z siekaną wołowiną, jedwabistym tofu i strzępkami białka",
+  "cuisine": "chińska",
+  "tags": ["lekkie", "wołowina", "tofu", "zupa czysta"],
+  "intro": "Jezioro Zachodnie leży w Hangzhou, a białe smużki jajka mają przypominać fale na jego wodzie. Po chińsku taka zupa to geng: bulion zagęszczony skrobią tylko tyle, żeby lekko oblepiał łyżkę. Smak jest łagodny: wołowina, grzyby i dużo kolendry, a biały pieprz czuć dopiero po chwili.",
+  "chef_tip": "Wołowinę posiekaj sam, ciężkim nożem. Sklepowa mielona jest za gruba i zbija się w grudki, więc jeśli już po nią sięgasz, przesiekaj ją jeszcze kilka razy na desce.",
+  "make_ahead": "Mięso, grzyby i tofu możesz pokroić rano i trzymać w lodówce. Gotową zupę zjedz od razu, bo przy dłuższym odgrzewaniu znów robi się rzadka.",
+  "pairing": "Zielona herbata longjing, która rośnie na wzgórzach nad tym jeziorem, albo inna łagodna zielona.",
+  "inspired_by": "restauracje w Hangzhou"
+ },
+ "ingredients": [
+  {"en": "For the beef", "pl": "Wołowina", "items": [
+   [200, "g", "beef topside", "well chilled", "zrazowa wołowa", "dobrze schłodzona"],
+   [1, "tbsp", "Shaoxing wine", "or dry sherry", "wino shaoxing", "albo wytrawne sherry"],
+   [1, "tsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [1, "tsp", "potato starch", "", "skrobia ziemniaczana", ""],
+   [500, "ml", "water", "for blanching", "woda", "do sparzenia mięsa"]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1200, "ml", "chicken stock", "clear, lightly salted", "bulion drobiowy", "klarowny, lekko solony"],
+   [10, "g", "fresh ginger", "3 thin slices", "świeży imbir", "3 cienkie plasterki"],
+   [80, "g", "shiitake mushrooms", "caps only, finely diced", "świeże grzyby shiitake", "same kapelusze, drobno pokrojone"],
+   [200, "g", "silken tofu", "cut into 5 mm cubes", "tofu jedwabiste", "pokrojone w kostkę 5 mm"],
+   [1, "tsp", "fine sea salt", "or less, if the stock is salty", "drobna sól morska", "mniej, jeśli bulion jest słony"],
+   [3, "tbsp", "potato starch", "", "skrobia ziemniaczana", ""],
+   [100, "ml", "cold water", "", "zimna woda", ""],
+   [2, "", "egg whites", "from large eggs", "białka jaj", "z dużych jajek"]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [0.5, "tsp", "ground white pepper", "freshly ground", "biały pieprz mielony", "świeżo zmielony"],
+   [1, "tsp", "toasted sesame oil", "", "prażony olej sezamowy", ""],
+   [25, "g", "fresh coriander", "leaves and thin stalks, finely chopped", "świeża kolendra", "listki i cienkie łodyżki, drobno posiekane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Chop the beef", "Slice the beef thinly, cut it into strips and then chop it with a heavy knife into bits no bigger than a grain of rice. Mix with the Shaoxing wine, soy sauce and 1 teaspoon of starch and leave for 10 minutes."],
+   "pl": ["Posiekaj wołowinę", "Mięso pokrój w cienkie plastry, potem w paski, a na koniec posiekaj ciężkim nożem na kawałeczki nie większe niż ziarnko ryżu. Wymieszaj z winem shaoxing, sosem sojowym i 1 łyżeczką skrobi, odstaw na 10 minut."]},
+  {"timer": null,
+   "en": ["Blanch the beef", "Bring the 500 ml water to the boil, add the beef and stir with chopsticks to break it up. After 30 seconds, when it has lost its pink colour, tip it into a fine sieve and rinse with hot water. The grey foam stays behind and the soup will be clear."],
+   "pl": ["Sparz mięso", "Zagotuj 500 ml wody, wrzuć wołowinę i rozdziel ją pałeczkami. Po 30 sekundach, gdy straci różowy kolor, odcedź ją na gęstym sitku i przelej gorącą wodą. Szara piana spłynie, a zupa zostanie klarowna."]},
+  {"timer": 5,
+   "en": ["Simmer the stock", "Heat the stock with the ginger and shiitake and simmer gently for 5 minutes. Fish out the ginger. Add the beef and salt, then slide in the tofu and bring back to a simmer, stirring with the back of the ladle so that the cubes stay whole."],
+   "pl": ["Zagotuj bulion", "Podgrzej bulion z imbirem i grzybami shiitake i gotuj 5 minut na małym ogniu. Wyjmij imbir. Dodaj wołowinę i sól, zsuń do garnka tofu i znów doprowadź do lekkiego wrzenia. Mieszaj spodem chochli, żeby kostki się nie porozpadały."]},
+  {"timer": 1,
+   "en": ["Thicken the soup", "Stir the 3 tablespoons of starch into the cold water until smooth. Pour it into the simmering soup in a thin stream, stirring all the time, and cook for 1 minute. The soup should turn glossy and lightly coat the spoon."],
+   "pl": ["Zagęść zupę", "Rozmieszaj 3 łyżki skrobi w zimnej wodzie. Wlewaj cienkim strumieniem do gotującej się zupy, cały czas mieszając, i pogotuj 1 minutę. Zupa powinna nabrać połysku i lekko oblepiać łyżkę."]},
+  {"timer": null,
+   "en": ["Pour in the egg whites", "Loosen the egg whites with a fork without making them frothy. Turn the heat down until the surface barely moves and pour them in from a height in a thread-like stream, moving in circles. Count to 10, then stir once, slowly, to draw out the ribbons."],
+   "pl": ["Wlej białka", "Białka rozbełtaj widelcem, ale ich nie spieniaj. Zmniejsz ogień, tak żeby zupa ledwo się ruszała, i wlewaj je z góry cieniutką strużką, zataczając kółka. Policz do 10 i zamieszaj raz, powoli, żeby powstały długie smużki."]},
+  {"timer": null,
+   "en": ["Season and serve", "Take the pan off the heat and stir in the white pepper, sesame oil and most of the coriander. Taste for salt. Ladle into bowls, scatter over the rest of the coriander and serve very hot."],
+   "pl": ["Dopraw i podaj", "Zdejmij garnek z ognia, dodaj biały pieprz, olej sezamowy i większość kolendry. Spróbuj, czy nie brakuje soli. Rozlej do miseczek, posyp resztą kolendry i podawaj bardzo gorącą."]}
+ ]
+}

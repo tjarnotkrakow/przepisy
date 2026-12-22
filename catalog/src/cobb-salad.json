@@ -1,0 +1,75 @@
+{
+ "slug": "cobb-salad",
+ "category": "Starter",
+ "country": "United States",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 30, "rest": 5},
+ "serves": 4,
+ "kcal_est": 610,
+ "en": {
+  "title": "Cobb Salad",
+  "subtitle": "Chicken, bacon, avocado, egg and blue cheese in rows over chopped lettuce",
+  "cuisine": "American",
+  "tags": ["salad", "chicken", "high protein", "summer"],
+  "intro": "Robert Cobb owned the Brown Derby in Hollywood, and in the 1930s this salad became the restaurant's best-known dish. Everything is cut to about the size of a hazelnut, so each forkful holds some bacon, some avocado and some blue cheese. It arrives in tidy stripes and is tossed at the table. As a starter it is generous; for two it makes supper.",
+  "chef_tip": "Dry the leaves properly in a salad spinner. Wet lettuce will not hold the vinaigrette, and all the taste ends up at the bottom of the dish.",
+  "make_ahead": "Cook the chicken, eggs and bacon the day before and keep them in the fridge. Cut the avocado and dress the leaves at the last minute.",
+  "pairing": "Californian Chardonnay or iced tea with lemon.",
+  "inspired_by": "the Brown Derby in Hollywood"
+ },
+ "pl": {
+  "title": "Sałatka Cobb",
+  "subtitle": "Kurczak, boczek, awokado, jajka i ser pleśniowy ułożone w paski na siekanej sałacie",
+  "cuisine": "amerykańska",
+  "tags": ["sałatka", "kurczak", "dużo białka", "lato"],
+  "intro": "Nazwę ma po Robercie Cobbie, właścicielu hollywoodzkiej restauracji Brown Derby. W latach 30. XX wieku była tam najsłynniejszym daniem w karcie. Wszystko kroi się w kostkę wielkości orzecha laskowego, żeby na widelec trafiło naraz trochę boczku, awokado i sera. Na stół wjeżdża w równych paskach, a miesza się ją dopiero przy gościach. Dla dwóch osób to cała kolacja.",
+  "chef_tip": "Porządnie wysusz sałatę w wirówce. Do mokrych liści sos nie przylgnie i cały spłynie na dno półmiska.",
+  "make_ahead": "Kurczaka, jajka i boczek przygotuj dzień wcześniej i trzymaj w lodówce. Awokado pokrój, a sałatę wymieszaj z sosem w ostatniej chwili.",
+  "pairing": "Kalifornijskie chardonnay albo mrożona herbata z cytryną.",
+  "inspired_by": "restauracja Brown Derby w Hollywood"
+ },
+ "ingredients": [
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [4, "", "eggs", "", "jajka", ""],
+   [null, "", "water", "for boiling and cooling the eggs", "woda", "do gotowania i studzenia jajek"],
+   [120, "g", "smoked bacon", "in thin rashers", "wędzony boczek", "w cienkich plastrach"],
+   [300, "g", "chicken breast", "1 large or 2 small", "filet z piersi kurczaka", "1 duży lub 2 małe"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "", "romaine lettuce", "about 300 g", "sałata rzymska", "około 300 g"],
+   [50, "g", "watercress", "or rocket", "rukiew wodna", "albo rukola"],
+   [250, "g", "tomatoes", "firm, deseeded and diced", "pomidory", "twarde, bez pestek, w kostce"],
+   [1, "", "avocado", "ripe, about 200 g", "awokado", "dojrzałe, około 200 g"],
+   [80, "g", "blue cheese", "Roquefort type, crumbled", "ser pleśniowy niebieski", "typu roquefort, pokruszony"],
+   [10, "g", "chives", "snipped", "szczypiorek", "posiekany"]
+  ]},
+  {"en": "For the vinaigrette", "pl": "Winegret", "items": [
+   [2, "tbsp", "red wine vinegar", "", "ocet z czerwonego wina", ""],
+   [2, "tsp", "Dijon mustard", "", "musztarda dijon", ""],
+   [1, "tsp", "Worcestershire sauce", "", "sos Worcestershire", ""],
+   [1, "", "garlic clove", "small, finely grated", "ząbek czosnku", "mały, drobno starty"],
+   [0.25, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [5, "tbsp", "olive oil", "", "oliwa z oliwek", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 9,
+   "en": ["Boil the eggs", "Lower the eggs into boiling water and cook for 9 minutes, so that the yolks set but stay creamy. Cool them in cold water, peel and chop."],
+   "pl": ["Ugotuj jajka", "Włóż jajka do wrzątku i gotuj 9 minut, żeby żółtka się ścięły, ale zostały kremowe. Przełóż do zimnej wody, ostudź, obierz i posiekaj."]},
+  {"timer": 8,
+   "en": ["Crisp the bacon", "Lay the bacon in a cold frying pan and set it over a medium heat. Fry for about 8 minutes, turning, until brown and brittle. Drain on kitchen paper and crumble, leaving a tablespoon of fat in the pan."],
+   "pl": ["Wysmaż boczek", "Ułóż plastry boczku na zimnej patelni i dopiero wtedy włącz średni ogień. Smaż około 8 minut, przewracając, aż będą rumiane i kruche. Odsącz na papierowym ręczniku i pokrusz. Na patelni zostaw łyżkę tłuszczu."]},
+  {"timer": 12,
+   "en": ["Cook the chicken", "Slice the chicken breast horizontally into pieces about 1.5 cm thick and season with half the salt. Fry in the bacon fat over a medium heat for 5–6 minutes on each side, until golden and 74°C inside. Rest for 5 minutes, then dice."],
+   "pl": ["Usmaż kurczaka", "Przekrój filet w poziomie na płaty o grubości około 1,5 cm i posól połową soli. Smaż na tłuszczu z boczku, na średnim ogniu, po 5–6 minut z każdej strony, aż się zezłoci i osiągnie w środku 74°C. Odstaw na 5 minut i pokrój w kostkę."]},
+  {"timer": null,
+   "en": ["Shake the vinaigrette", "Put the vinegar, mustard, Worcestershire sauce, garlic, pepper and the rest of the salt in a jar. Add the olive oil, close and shake hard until thick and cloudy."],
+   "pl": ["Wymieszaj winegret", "Włóż do słoika ocet, musztardę, sos Worcestershire, czosnek, pieprz i resztę soli. Wlej oliwę, zakręć i mocno wstrząsaj, aż sos zmętnieje i zgęstnieje."]},
+  {"timer": null,
+   "en": ["Lay the green base", "Chop the washed and dried romaine and watercress into small pieces. Toss with a third of the vinaigrette and spread over a wide, flat dish. Halve the avocado, remove the stone, scoop out the flesh and dice it."],
+   "pl": ["Przygotuj zieloną bazę", "Umytą i osuszoną sałatę rzymską oraz rukiew drobno posiekaj. Wymieszaj z jedną trzecią sosu i rozłóż na szerokim, płaskim półmisku. Awokado przekrój, wyjmij pestkę, wyjmij miąższ łyżką i pokrój go w kostkę."]},
+  {"timer": null,
+   "en": ["Arrange the rows", "Set out the chicken, bacon, eggs, tomatoes, avocado and blue cheese in neat parallel stripes on top of the leaves. Scatter over the chives and spoon on a little more vinaigrette. Toss at the table and pass the rest round."],
+   "pl": ["Ułóż paski", "Na sałacie ułóż obok siebie w równych paskach kurczaka, boczek, jajka, pomidory, awokado i ser. Posyp szczypiorkiem i skrop odrobiną sosu. Wymieszaj przy stole, a resztę winegretu podaj w dzbanuszku."]}
+ ]
+}

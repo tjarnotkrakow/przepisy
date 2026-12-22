@@ -1,0 +1,74 @@
+{
+ "slug": "krupnik",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 90, "rest": 20},
+ "serves": 6,
+ "kcal_est": 330,
+ "en": {
+  "title": "Krupnik",
+  "subtitle": "Pearl barley soup with chicken, potatoes, root vegetables and dried mushrooms",
+  "cuisine": "Polish",
+  "tags": ["chowder", "chicken", "budget", "family dinner"],
+  "intro": "Krupnik takes its name from krupa, an old word for groats, and pearl barley is what makes it so filling. It starts with a simple chicken stock; the meat, potatoes, carrots and a few dried mushrooms then turn it into a whole meal. It asks for very little attention and costs next to nothing.",
+  "chef_tip": "Barley goes on drinking up liquid in the fridge, so the next day the soup may be almost solid. Thin it with hot water or stock and season it again.",
+  "make_ahead": "It keeps for 3 days in the fridge. If you want to freeze it, leave out the potatoes and add freshly boiled ones when you reheat the soup.",
+  "pairing": "Rye bread and butter, with tea or apple juice.",
+  "inspired_by": "Polish everyday cooking"
+ },
+ "pl": {
+  "title": "Krupnik",
+  "subtitle": "Gęsta zupa z kaszą jęczmienną, kurczakiem, ziemniakami i suszonymi grzybami",
+  "cuisine": "polska",
+  "tags": ["gęsta zupa", "kurczak", "tanie", "rodzinny obiad"],
+  "intro": "Gęsty, treściwy i tani krupnik to dobry obiad na chłodny dzień. Zaczyna się od prostego wywaru z kurczaka, potem do garnka trafiają kasza, włoszczyzna, ziemniaki i mięso obrane z kości. Kilka suszonych grzybów wystarczy, żeby wywar nabrał wyrazistego smaku.",
+  "chef_tip": "Kasza chłonie wywar także w lodówce, więc na drugi dzień zupa bywa tak gęsta, że łyżka w niej stoi. Rozrzedź ją gorącą wodą lub bulionem i jeszcze raz dopraw.",
+  "make_ahead": "W lodówce wytrzyma 3 dni. Krupnik do zamrożenia ugotuj bez ziemniaków, a świeżo ugotowane dodaj dopiero przy odgrzewaniu.",
+  "pairing": "Chleb żytni z masłem, do picia herbata albo sok jabłkowy.",
+  "inspired_by": "polska kuchnia codzienna"
+ },
+ "ingredients": [
+  {"en": "For the stock", "pl": "Wywar", "items": [
+   [600, "g", "chicken legs", "2 pieces", "ćwiartki z kurczaka", "2 sztuki"],
+   [2200, "ml", "cold water", "", "zimna woda", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [1, "tsp", "fine sea salt", "plus more to taste", "drobna sól morska", "i więcej do smaku"]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [15, "g", "dried porcini", "or mixed dried wild mushrooms", "suszone borowiki", "lub podgrzybki"],
+   [200, "ml", "water", "hot, for soaking the mushrooms", "woda", "gorąca, do namoczenia grzybów"],
+   [120, "g", "pearl barley", "rinsed", "kasza jęczmienna perłowa", "przepłukana"],
+   [2, "tbsp", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "finely diced", "cebula", "drobno posiekana"],
+   [2, "", "carrots", "sliced", "marchewki", "pokrojone w plasterki"],
+   [80, "g", "parsley root", "or parsnip, diced", "korzeń pietruszki", "pokrojony w kostkę"],
+   [100, "g", "celeriac", "diced", "seler korzeniowy", "pokrojony w kostkę"],
+   [300, "g", "potatoes", "diced", "ziemniaki", "pokrojone w kostkę"],
+   [3, "tbsp", "fresh dill", "chopped", "koperek", "posiekany"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 40,
+   "en": ["Make the stock", "Put the chicken in a large pot with the cold water. Bring slowly to a simmer and skim off the foam. Add the bay leaves, allspice and 1 tsp of salt and simmer gently, partly covered, for 40 minutes."],
+   "pl": ["Ugotuj wywar", "Włóż ćwiartki do dużego garnka i zalej zimną wodą. Powoli doprowadź do wrzenia i zbierz pianę. Dodaj liście laurowe, ziele angielskie i 1 łyżeczkę soli. Gotuj 40 minut na małym ogniu, pod uchyloną pokrywką."]},
+  {"timer": 20,
+   "en": ["Soak the mushrooms", "Meanwhile, pour 200 ml of hot water over the mushrooms and leave for 20 minutes. Lift them out and chop. Strain the liquid through a fine sieve or coffee filter."],
+   "pl": ["Namocz grzyby", "W tym czasie zalej grzyby 200 ml gorącej wody i odstaw na 20 minut. Wyjmij je i posiekaj, a wodę przecedź przez gęste sitko lub filtr do kawy."]},
+  {"timer": 8,
+   "en": ["Soften the vegetables", "Melt the butter in a frying pan and cook the onion, carrots, parsley root and celeriac over medium heat for about 8 minutes, until they begin to soften but do not brown."],
+   "pl": ["Podsmaż warzywa", "Rozpuść na patelni masło. Dodaj cebulę, marchewki, pietruszkę i seler i smaż na średnim ogniu około 8 minut, aż warzywa zaczną mięknąć, ale jeszcze się nie zrumienią."]},
+  {"timer": 30,
+   "en": ["Cook the barley", "Lift the chicken out of the pot. Add the barley, vegetables, chopped mushrooms and their liquid to the stock. Simmer over low heat for 30 minutes, stirring from time to time, as barley likes to stick to the bottom."],
+   "pl": ["Ugotuj kaszę", "Wyjmij kurczaka z garnka. Do wywaru wsyp kaszę, dodaj warzywa i posiekane grzyby, wlej wodę z ich moczenia. Gotuj 30 minut na małym ogniu i od czasu do czasu zamieszaj, bo kasza lubi przywierać do dna."]},
+  {"timer": 15,
+   "en": ["Add potatoes and chicken", "Add the potatoes and cook for 15 minutes, until they and the barley are soft. Pull the chicken meat off the bones, tear it into pieces and return it to the soup."],
+   "pl": ["Dodaj ziemniaki i mięso", "Dorzuć ziemniaki i gotuj jeszcze 15 minut, aż razem z kaszą będą miękkie. Mięso obierz z kości i skóry, podziel na kawałki i włóż z powrotem do zupy."]},
+  {"timer": null,
+   "en": ["Season and serve", "Take out the bay leaves and season with pepper and more salt if needed. If the soup is too thick, add a little hot water. Stir in the dill just before serving."],
+   "pl": ["Dopraw i podaj", "Wyjmij liście laurowe, dopraw zupę pieprzem i w razie potrzeby solą. Za gęstą rozrzedź gorącą wodą. Koperek wsyp tuż przed podaniem."]}
+ ]
+}

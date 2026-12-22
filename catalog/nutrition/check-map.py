@@ -7,6 +7,8 @@ bad = 0
 for mp in sys.argv[1:]:
     mp = pathlib.Path(mp); n = re.search(r"map-(\d+)", mp.name).group(1)
     names = {e["name"]: e for e in json.load(open(here / f"names-{n}.json"))}
+    prod = {k: e for k, e in names.items() if "product" in e.get("need", [])}   # names-10 and up also ask for a shopping product
+    names = {k: e for k, e in names.items() if "nutrition" in e.get("need", ["nutrition"])}
     m = json.load(open(mp)); errs = []
     for k in names:
         if k not in m: errs.append(f"{k}: missing")
@@ -30,6 +32,20 @@ for mp in sys.argv[1:]:
                 if not isinstance(x, (int, float)) or not (lo <= x <= hi): errs.append(f"{k}: {key}={x} (unit {u} used; range {lo}-{hi})")
         ea = v.get("eaten", 1)
         if not isinstance(ea, (int, float)) or not 0 <= ea <= 1: errs.append(f"{k}: eaten={ea}")
+    if prod:
+        items = json.load(open(here.parent / "shopping" / "items.json")); extra = here.parent / "shopping" / f"new-items-{n}.json"
+        if extra.exists(): items.update(json.load(open(extra)))
+        f = here.parent / "shopping" / f"names-{n}.json"; pm = json.load(open(f)) if f.exists() else {}
+        for k in prod:
+            v = pm.get(k)
+            if not v: errs.append(f"{k}: no product in shopping/names-{n}.json"); continue
+            it = items.get(v.get("item"))
+            if not it: errs.append(f"{k}: unknown product {v.get('item')!r}"); continue
+            x = v.get("g_per_pc")
+            if x is not None and (it["unit"] != "pc" or not 0.1 <= x <= 5000): errs.append(f"{k}: g_per_pc {x} for a product counted in {it['unit']!r}")
+            if it["unit"] == "pc" and "piece" not in prod[k]["units"] and x is None and not it.get("g_per_pc"): errs.append(f"{k}: needs g_per_pc")
+        for k in pm:
+            if k not in prod: errs.append(f"{k}: product not asked for")
     for x in errs: print(f"{mp.name} {x}")
     bad += len(errs); print(f"{mp.name}: {len(m)}/{len(names)} names, {len(errs)} problems")
 print("OK" if not bad else f"{bad} problems")

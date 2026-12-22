@@ -1,0 +1,72 @@
+{
+ "slug": "plokkfiskur",
+ "category": "Main",
+ "country": "Iceland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 45, "rest": 0},
+ "serves": 4,
+ "kcal_est": 670,
+ "en": {
+  "title": "Plokkfiskur",
+  "subtitle": "Icelandic cod and potato hash in white sauce, with buttered rye bread",
+  "cuisine": "Icelandic",
+  "tags": ["fish", "potatoes", "comfort food", "budget"],
+  "intro": "Plokkfiskur began as a way to use up yesterday's boiled fish and potatoes, and today Icelanders cook both on purpose to make it. The fish is pulled into large flakes and folded into a thick white sauce with onion and roughly broken potatoes. It is soft and peppery, and it needs the sweet dark rye bread that always comes with it.",
+  "chef_tip": "Be generous with the white pepper: the dish has few seasonings and should have a clear peppery warmth. Fold gently, because a good plokkfiskur still has flakes of fish and lumps of potato, not a purée.",
+  "make_ahead": "It keeps for a day in the fridge. Reheat it in a dish in the oven at 170°C, with a little milk stirred in and a handful of grated cheese on top if you like.",
+  "pairing": "A cold lager or a glass of milk; both suit the sweet rye bread.",
+  "inspired_by": "Icelandic home cooking"
+ },
+ "pl": {
+  "title": "Plokkfiskur",
+  "subtitle": "Islandzki dorsz z ziemniakami w gęstym białym sosie, podawany z żytnim chlebem i masłem",
+  "cuisine": "islandzka",
+  "tags": ["ryby", "ziemniaki", "comfort food", "tanie"],
+  "intro": "Dawniej robiło się to z ryby i ziemniaków, które zostały z wczorajszego obiadu. Dziś Islandczycy gotują jedno i drugie specjalnie po to, żeby zrobić plokkfiskur. Dorsz w dużych płatkach i z grubsza rozgniecione ziemniaki trafiają do gęstego białego sosu z cebulą i sporą ilością białego pieprzu. Je się to z ciemnym, słodkawym chlebem żytnim.",
+  "chef_tip": "Nie żałuj białego pieprzu, to główna przyprawa i powinien być wyraźnie wyczuwalny. Mieszaj ostrożnie: mają zostać płatki ryby i kawałki ziemniaków, a nie purée.",
+  "make_ahead": "W lodówce wytrzyma jeden dzień. Odgrzej w naczyniu żaroodpornym w 170°C z odrobiną mleka; można posypać tartym serem.",
+  "pairing": "Zimny lager albo szklanka mleka – jedno i drugie pasuje do słodkawego chleba.",
+  "inspired_by": "islandzka kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the fish and potatoes", "pl": "Ryba i ziemniaki", "items": [
+   [600, "g", "potatoes", "peeled, in large pieces", "ziemniaki", "obrane, w dużych kawałkach"],
+   [600, "g", "cod fillet", "or haddock, skinless and boneless", "filet z dorsza", "albo z łupacza, bez skóry i ości"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [500, "ml", "water", "for poaching the fish", "woda", "do gotowania ryby"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [60, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "about 150 g, finely chopped", "cebula", "ok. 150 g, drobno posiekana"],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [300, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [0.5, "tsp", "ground white pepper", "or more to taste", "biały pieprz mielony", "albo więcej, do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [10, "g", "chives", "finely sliced", "szczypiorek", "drobno posiekany"],
+   [240, "g", "rye bread", "dark and slightly sweet, 8 slices", "chleb żytni", "ciemny, lekko słodki, 8 kromek"],
+   [40, "g", "salted butter", "soft", "masło solone", "miękkie"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Boil the potatoes", "Put the potatoes in a pan, cover with cold water, add 1 teaspoon of the salt and boil for about 20 minutes, until a knife slides in easily. Drain and leave them to steam dry in the pan."],
+   "pl": ["Ugotuj ziemniaki", "Zalej ziemniaki zimną wodą, dodaj 1 łyżeczkę soli i gotuj około 20 minut, aż nóż będzie wchodził bez oporu. Odcedź i zostaw w garnku, żeby odparowały."]},
+  {"timer": 7,
+   "en": ["Poach the fish", "Bring the 500 ml of water to a simmer with the remaining salt in a wide pan. Lower in the cod and poach over a low heat for 6–7 minutes, until it turns opaque and flakes when pressed. Lift it out and keep 150 ml of the cooking liquid."],
+   "pl": ["Ugotuj rybę", "W szerokim rondlu zagotuj 500 ml wody z resztą soli. Włóż dorsza i trzymaj na małym ogniu 6–7 minut, aż mięso zbieleje i zacznie się rozdzielać na płatki. Wyjmij rybę, a 150 ml wywaru zachowaj."]},
+  {"timer": 7,
+   "en": ["Soften the onion", "Melt the unsalted butter in a large heavy pan over a low heat. Cook the onion for 6–7 minutes, until soft and see-through. Do not let it brown: the sauce should stay pale and mild."],
+   "pl": ["Zeszklij cebulę", "W dużym garnku z grubym dnem rozpuść niesolone masło. Na małym ogniu szklij cebulę 6–7 minut, aż będzie miękka i przezroczysta. Nie rumień jej, sos ma pozostać jasny i łagodny."]},
+  {"timer": 6,
+   "en": ["Make the sauce", "Stir in the flour and cook for 1 minute. Add the milk a little at a time, whisking, then the reserved 150 ml of cooking liquid. Simmer for 5 minutes, stirring, until thick enough to hold a trail from the spoon. Season with the white pepper."],
+   "pl": ["Zrób sos", "Wsyp mąkę i smaż 1 minutę, mieszając. Małymi porcjami wlewaj mleko, cały czas mieszając trzepaczką, a na koniec 150 ml wywaru z ryby. Gotuj 5 minut na małym ogniu, aż sos zgęstnieje tak, że łyżka zostawia w nim ślad. Dopraw białym pieprzem."]},
+  {"timer": 3,
+   "en": ["Fold everything together", "Break the potatoes into rough pieces with a fork and add them to the sauce. Flake in the cod in large pieces and fold it through with a wooden spoon. Warm for 2–3 minutes and taste for salt and pepper."],
+   "pl": ["Połącz składniki", "Rozgnieć ziemniaki widelcem na nierówne kawałki i włóż do sosu. Dodaj dorsza podzielonego na duże płatki i delikatnie wymieszaj drewnianą łyżką. Podgrzewaj 2–3 minuty, potem spróbuj, czy nie trzeba soli i pieprzu."]},
+  {"timer": null,
+   "en": ["Serve with rye bread", "Spoon into warm bowls and scatter with the chives. Spread the rye bread with the salted butter and serve 2 slices with each portion."],
+   "pl": ["Podaj z chlebem", "Przełóż do podgrzanych miseczek i posyp szczypiorkiem. Chleb żytni posmaruj solonym masłem i podaj po 2 kromki na osobę."]}
+ ]
+}

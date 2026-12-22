@@ -1,0 +1,78 @@
+{
+ "slug": "melktert",
+ "category": "Dessert",
+ "country": "South Africa",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 40, "rest": 210},
+ "serves": 10,
+ "kcal_est": 340,
+ "en": {
+  "title": "Melktert",
+  "subtitle": "Afrikaans milk tart: sweet shortcrust, soft milk custard and a thick dusting of cinnamon",
+  "cuisine": "South African",
+  "tags": ["pie", "custard", "make ahead", "for guests"],
+  "intro": "Melktert simply means milk tart, and milk is what it tastes of. The filling has far fewer eggs than a French custard tart, so it stays pale, light and just firm enough to slice. A real layer of cinnamon goes on top, not a pinch. South Africans bring it to church fêtes and family teas, and usually eat it cold.",
+  "chef_tip": "Work the whisk right into the corners of the pan and let it bubble for a full minute. Undercooked starch tastes floury, and the filling will not set properly.",
+  "make_ahead": "The tart is best on the day it is made or the day after; it keeps for 2 days in the fridge. Dust with fresh cinnamon just before serving, as the first layer turns damp.",
+  "pairing": "Rooibos tea or a milky coffee.",
+  "inspired_by": "Afrikaans home baking"
+ },
+ "pl": {
+  "title": "Melktert",
+  "subtitle": "Afrykanerska tarta mleczna: kruchy spód, delikatny krem i gruba warstwa cynamonu",
+  "cuisine": "południowoafrykańska",
+  "tags": ["tarta i pieróg", "krem", "do zrobienia wcześniej", "dla gości"],
+  "intro": "Najważniejsze w tej tarcie jest mleko, od niego wzięła się też nazwa. Jajek jest dużo mniej niż we francuskich tartach z kremem, więc nadzienie wychodzi jasne, lekkie i tylko na tyle zwarte, żeby dało się je kroić. Cynamonu nie żałuj, ma przykryć cały wierzch. W RPA melktert piecze się na parafialne kiermasze i rodzinne podwieczorki, a je zwykle na zimno.",
+  "chef_tip": "Podczas mieszania zgarniaj krem także z dna i ścianek garnka, a gdy zabulgocze, gotuj go jeszcze całą minutę. Niedogotowana skrobia smakuje mąką, a nadzienie nie stężeje jak trzeba.",
+  "make_ahead": "Tarta jest najlepsza w dniu pieczenia i nazajutrz, w lodówce wytrzyma 2 dni. Tuż przed podaniem oprósz ją świeżym cynamonem, bo pierwsza warstwa zwilgotnieje.",
+  "pairing": "Rooibos albo kawa z mlekiem.",
+  "inspired_by": "domowe wypieki Afrykanerów"
+ },
+ "ingredients": [
+  {"en": "For the pastry", "pl": "Kruche ciasto", "items": [
+   [220, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "i trochę do podsypania"],
+   [70, "g", "icing sugar", "", "cukier puder", ""],
+   [1, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [110, "g", "unsalted butter", "cold, diced", "masło", "zimne, pokrojone w kostkę"],
+   [1, "", "egg", "", "jajko", ""]
+  ]},
+  {"en": "For the milk custard", "pl": "Krem mleczny", "items": [
+   [750, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [3, "", "eggs", "", "jajka", ""],
+   [100, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [30, "g", "cornflour", "", "skrobia kukurydziana", ""],
+   [30, "g", "plain flour", "", "mąka pszenna", ""],
+   [25, "g", "unsalted butter", "", "masło", ""],
+   [2, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [2, "tsp", "ground cinnamon", "", "cynamon mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the pastry", "Mix 220 g flour with the icing sugar, baking powder and salt. Rub in the cold butter until it looks like breadcrumbs, then add 1 egg and bring together quickly into a soft dough. Do not knead it."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj 220 g mąki z cukrem pudrem, proszkiem do pieczenia i solą. Rozetrzyj z zimnym masłem na kruszonkę, dodaj 1 jajko i szybko zagnieć miękkie ciasto. Nie wyrabiaj go dłużej, niż trzeba."]},
+  {"timer": 30,
+   "en": ["Line the tin and chill", "Roll the dough out on a floured surface to a circle of about 32 cm. Line a 24 cm loose-bottomed tart tin, 3.5 cm deep, with it; patch any tears with offcuts. Prick the base with a fork and chill for 30 minutes."],
+   "pl": ["Wyłóż formę i schłodź", "Na podsypanym mąką blacie rozwałkuj ciasto na koło o średnicy około 32 cm. Wyłóż nim formę do tarty z wyjmowanym dnem o średnicy 24 cm i wysokości 3,5 cm, a pęknięcia zalep skrawkami. Nakłuj spód widelcem i wstaw na 30 minut do lodówki."]},
+  {"timer": 27,
+   "en": ["Bake the shell", "Heat the oven to 170°C fan. Cover the pastry with baking paper, fill with dried beans and bake for 15 minutes. Take out the paper and beans and bake for another 10–12 minutes, until golden and dry all over: the filling will not be baked, so the shell must be done now."],
+   "pl": ["Upiecz spód", "Rozgrzej piekarnik do 170°C z termoobiegiem. Przykryj ciasto papierem do pieczenia, obciąż suchą fasolą i piecz 15 minut. Zdejmij papier z fasolą i dopiekaj 10–12 minut, aż spód będzie złoty i suchy. Krem nie idzie już do piekarnika, więc ciasto musi być gotowe teraz."]},
+  {"timer": 10,
+   "en": ["Infuse the milk", "While the shell bakes, heat the milk with the cinnamon stick until it starts to steam. Take it off the heat, cover and leave for 10 minutes. Remove the cinnamon stick."],
+   "pl": ["Podgrzej mleko z cynamonem", "Gdy spód się piecze, podgrzej mleko z laską cynamonu, aż zacznie parować. Zdejmij z ognia, przykryj i zostaw na 10 minut. Wyjmij cynamon."]},
+  {"timer": null,
+   "en": ["Cook the custard", "Whisk 3 eggs with the caster sugar, cornflour and 30 g flour until smooth. Whisk in a ladle of hot milk, then the rest. Pour back into the pan and stir over a medium heat for 5–7 minutes, until thick. Once it bubbles, cook for 1 minute more. Off the heat, stir in the butter and vanilla."],
+   "pl": ["Ugotuj krem", "Rozmieszaj trzepaczką 3 jajka z drobnym cukrem, skrobią i 30 g mąki, tak żeby nie było grudek. Wlej chochlę gorącego mleka, wymieszaj i dodaj resztę. Przelej do garnka i mieszaj na średnim ogniu 5–7 minut, aż krem zgęstnieje. Kiedy zabulgocze, gotuj jeszcze 1 minutę. Zdejmij z ognia i wmieszaj masło oraz wanilię."]},
+  {"timer": 180,
+   "en": ["Fill and set", "Press the hot custard through a sieve into the baked shell and smooth the top. Leave until it stops steaming, then chill for at least 3 hours, until the filling trembles but holds its shape when cut."],
+   "pl": ["Wypełnij tartę i schłodź", "Przetrzyj gorący krem przez sitko na upieczony spód i wyrównaj wierzch. Gdy przestanie parować, wstaw tartę do lodówki na co najmniej 3 godziny. Krem ma lekko drżeć, ale po przekrojeniu trzymać kształt."]},
+  {"timer": null,
+   "en": ["Dust with cinnamon", "Put the ground cinnamon in a small sieve and dust the whole surface evenly until hardly any custard shows. Slice into 10 pieces with a wet knife and serve cold."],
+   "pl": ["Oprósz cynamonem", "Wsyp mielony cynamon do małego sitka i równo oprósz całą tartę, aż prawie nie będzie widać kremu. Pokrój zwilżonym nożem na 10 kawałków i podawaj na zimno."]}
+ ]
+}

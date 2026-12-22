@@ -1,0 +1,78 @@
+{
+ "slug": "kurcze-po-polsku",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 85, "rest": 10},
+ "serves": 4,
+ "kcal_est": 980,
+ "en": {
+  "title": "Kurczę po Polsku",
+  "subtitle": "Roast chicken with a dill, bread and liver stuffing, served with new potatoes",
+  "cuisine": "Polish",
+  "tags": ["chicken", "roast", "family dinner", "spring"],
+  "intro": "Dill does here what sage and thyme do in an English roast. It goes into a soft stuffing of soaked roll, butter and a few chicken livers, and as the bird roasts the whole kitchen smells green and buttery. Pre-war Polish cookbooks give this recipe for spring chickens, small enough to serve one each; a small whole chicken for four works just as well.",
+  "chef_tip": "Loosen the skin over the breast and push a third of the stuffing under it. The butter in the stuffing bastes the white meat, and the slices come with a green stripe of dill.",
+  "make_ahead": "The stuffing can be mixed a few hours ahead and kept in the fridge, but without the egg white. Whisk that, fold it in and fill the chicken just before roasting.",
+  "pairing": "A glass of dry Riesling, or homemade rhubarb kompot.",
+  "inspired_by": "pre-war Polish cookbooks"
+ },
+ "pl": {
+  "title": "Kurczę po polsku",
+  "subtitle": "Pieczone z nadzieniem z bułki, wątróbki i koperku, z młodymi ziemniakami",
+  "cuisine": "polska",
+  "tags": ["kurczak", "pieczeń", "rodzinny obiad", "wiosna"],
+  "intro": "Cała różnica między zwykłym pieczonym kurczakiem a kurczęciem po polsku siedzi w środku: namoczona bułka, masło, wątróbka i dużo koperku. Przedwojenne książki kucharskie kazały nadziewać małe wiosenne kurczęta, po jednym na osobę. Dziś łatwiej kupić jednego niedużego kurczaka i podzielić go na cztery porcje. Najlepszy jest w maju i w czerwcu, z młodymi ziemniakami i mizerią.",
+  "chef_tip": "Podważ palcami skórę na piersi i wsuń pod nią jedną trzecią nadzienia. Masło będzie nawilżało białe mięso, a na każdym kawałku zostanie zielony pasek koperku.",
+  "make_ahead": "Nadzienie możesz wymieszać kilka godzin wcześniej i trzymać w lodówce, ale bez białka. Pianę ubij i dodaj tuż przed pieczeniem, a potem od razu nadziej kurczaka.",
+  "pairing": "Kieliszek wytrawnego rieslinga albo kompot z rabarbaru.",
+  "inspired_by": "przedwojenne polskie książki kucharskie"
+ },
+ "ingredients": [
+  {"en": "For the stuffing", "pl": "Nadzienie", "items": [
+   [2, "", "white rolls", "stale, about 50 g each", "kajzerki", "czerstwe, po ok. 50 g"],
+   [150, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [50, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [1, "", "egg", "separated", "jajko", "osobno białko i żółtko"],
+   [150, "g", "chicken livers", "trimmed, finely chopped", "wątróbka drobiowa", "oczyszczona, drobno posiekana"],
+   [20, "g", "fresh dill", "finely chopped", "koperek", "drobno posiekany"],
+   [10, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [2, "tbsp", "breadcrumbs", "", "bułka tarta", ""],
+   [0.25, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.25, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [1, "", "whole chicken", "about 1400 g", "kurczak (cały)", "ok. 1400 g"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [40, "g", "unsalted butter", "melted", "masło", "roztopione"],
+   [150, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1000, "g", "new potatoes", "scrubbed", "młode ziemniaki", "wyszorowane"],
+   [20, "g", "unsalted butter", "", "masło", ""],
+   [10, "g", "fresh dill", "chopped", "koperek", "posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Soak the rolls", "Tear the rolls into pieces, pour over the milk and leave for 10 minutes, until soft all the way through. Squeeze out firmly and mash with a fork."],
+   "pl": ["Namocz bułki", "Porwij kajzerki na kawałki, zalej mlekiem i zostaw na 10 minut, aż całkiem zmiękną. Mocno je odciśnij i rozgnieć widelcem."]},
+  {"timer": null,
+   "en": ["Make the stuffing", "Beat the 50 g of soft butter with the egg yolk until pale. Stir in the bread, livers, dill, parsley, breadcrumbs, nutmeg, salt and pepper. Whisk the egg white to soft peaks and fold it in; the stuffing will be loose but should not run."],
+   "pl": ["Przygotuj nadzienie", "Utrzyj 50 g miękkiego masła z żółtkiem na jasny krem. Dodaj bułkę, wątróbkę, koperek, natkę, bułkę tartą, gałkę, sól i pieprz. Ubij białko na miękką pianę i delikatnie wmieszaj. Nadzienie będzie luźne, ale nie powinno się lać."]},
+  {"timer": null,
+   "en": ["Fill the chicken", "Heat the oven to 180°C fan. Dry the chicken inside and out and rub it with the 1.5 teaspoons of salt. Spoon the stuffing into the cavity, leaving some room, as it swells. Close the opening with cocktail sticks and tie the legs together."],
+   "pl": ["Nadziej kurczaka", "Rozgrzej piekarnik do 180°C z termoobiegiem. Kurczaka osusz w środku i z wierzchu, natrzyj 1,5 łyżeczki soli. Włóż nadzienie, ale nie do pełna, bo urośnie. Otwór zepnij wykałaczkami, a nogi zwiąż nicią kuchenną."]},
+  {"timer": 80,
+   "en": ["Roast and baste", "Put the chicken in a roasting tin, brush with the 40 g of melted butter and pour the water into the tin. Roast for 75–80 minutes, basting every 20 minutes. Both the thickest part of the thigh and the middle of the stuffing must reach 74°C, and the juices should run clear."],
+   "pl": ["Upiecz, polewając", "Ułóż kurczaka w brytfannie, posmaruj 40 g roztopionego masła, na dno wlej wodę. Piecz 75–80 minut i co 20 minut polewaj wytopionym sosem. Najgrubsza część uda i środek nadzienia muszą mieć 74°C, a sok po nakłuciu ma być przejrzysty."]},
+  {"timer": 20,
+   "en": ["Boil the potatoes", "About 30 minutes before the end, put the potatoes in boiling salted water and cook for 15–20 minutes, until tender. Drain and toss with the 20 g of butter and the 10 g of dill."],
+   "pl": ["Ugotuj ziemniaki", "Mniej więcej 30 minut przed końcem pieczenia wrzuć ziemniaki do osolonego wrzątku i gotuj 15–20 minut do miękkości. Odcedź, dodaj 20 g masła i 10 g koperku, potrząśnij garnkiem."]},
+  {"timer": 10,
+   "en": ["Rest, carve and serve", "Let the chicken rest for 10 minutes. Cut it into quarters, put a spoonful of stuffing beside each portion and pour over the buttery juices from the tin. Serve with the potatoes."],
+   "pl": ["Podziel i podaj", "Odstaw kurczaka na 10 minut. Potem podziel go na ćwiartki, do każdej dołóż łyżkę nadzienia i polej maślanym sosem z brytfanny. Podaj z ziemniakami."]}
+ ]
+}

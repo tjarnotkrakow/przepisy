@@ -1,0 +1,72 @@
+{
+ "slug": "karalahana-corbasi",
+ "category": "Soup",
+ "country": "Turkey",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 110, "rest": 480},
+ "serves": 6,
+ "kcal_est": 270,
+ "en": {
+  "title": "Karalahana Çorbası",
+  "subtitle": "Thick Black Sea soup of dark kale, white beans, maize and potato with chilli butter",
+  "cuisine": "Turkish",
+  "tags": ["vegetables", "beans", "winter", "budget"],
+  "intro": "On Turkey's wet Black Sea coast, maize grows better than wheat and dark-leaved cabbage stands in almost every garden. This soup uses both. Cracked maize and maize flour make it properly thick, beans make it a meal, and hot butter with chilli goes on just before eating.",
+  "chef_tip": "Cut the kale into really narrow ribbons, no wider than 5 mm; long pieces hang off the spoon. Cavolo nero is closest to the Turkish leaf, but ordinary curly kale works well. The brief blanching takes away its bitterness.",
+  "make_ahead": "It keeps for 3 days in the fridge and thickens a great deal, so thin it with hot water when reheating. Fry the chilli butter fresh.",
+  "pairing": "Cornbread, pickled peppers and a glass of ayran.",
+  "inspired_by": "home cooking around Trabzon and Rize"
+ },
+ "pl": {
+  "title": "Karalahana çorbası",
+  "subtitle": "Gęsta zupa znad Morza Czarnego: jarmuż, biała fasola, kukurydza, ziemniaki i masło z chili",
+  "cuisine": "turecka",
+  "tags": ["warzywa", "strączki", "zima", "tanie"],
+  "intro": "Tureckie wybrzeże Morza Czarnego jest deszczowe i zielone. Pszenica rośnie tam słabo, za to kukurydza i ciemna kapusta liściasta świetnie, i z nich właśnie gotuje się tę zupę. Z fasolą i ziemniakami wystarczy za cały obiad, a na koniec polewa się ją gorącym masłem z chili.",
+  "chef_tip": "Jarmuż pokrój naprawdę wąsko, w paseczki do 5 mm, bo dłuższe zwisają z łyżki. Najbliższy tureckiej kapuście jest jarmuż toskański, ale zwykły, kędzierzawy też się sprawdzi. Nie pomijaj obgotowania: dzięki niemu zupa nie jest gorzka.",
+  "make_ahead": "W lodówce postoi 3 dni, ale mocno zgęstnieje – przy odgrzewaniu dolej gorącej wody. Masło z chili zrób świeże, tuż przed podaniem.",
+  "pairing": "Chleb kukurydziany, marynowane papryczki i szklanka ajranu.",
+  "inspired_by": "kuchnia domowa okolic Trabzonu i Rize"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [150, "g", "dried white beans", "", "biała fasola sucha", ""],
+   [3000, "ml", "water", "for soaking and boiling the beans, plus more for the kale", "woda", "do moczenia i gotowania fasoli, oraz dodatkowo do obgotowania jarmużu"],
+   [300, "g", "cavolo nero", "or curly kale, weighed without the stalks", "jarmuż toskański (cavolo nero)", "lub kędzierzawy, waga bez łodyg"],
+   [20, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "about 150 g, finely chopped", "cebula", "ok. 150 g, drobno posiekana"],
+   [2, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1500, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [60, "g", "polenta", "coarse; stands in for Turkish cracked maize", "kasza kukurydziana (polenta)", "gruboziarnista, zamiast tureckiej łamanej kukurydzy"],
+   [250, "g", "potatoes", "peeled, in 1 cm cubes", "ziemniaki", "obrane, w kostce 1 cm"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [30, "g", "cornmeal", "", "mąka kukurydziana", ""],
+   [100, "ml", "cold water", "", "zimna woda", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [2, "tsp", "chilli flakes", "medium-hot, ideally Turkish pul biber", "płatki chili", "średnio ostre, najlepiej tureckie pul biber"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Cook the beans", "Soak the beans for at least 8 hours in half the water. Drain, cover with the other half and bring to the boil. Simmer for about 60 minutes, until soft but still whole, then drain."],
+   "pl": ["Ugotuj fasolę", "Namocz fasolę w połowie wody na co najmniej 8 godzin. Odcedź, zalej drugą połową i zagotuj. Gotuj na małym ogniu około 60 minut. Ziarna mają być miękkie, ale całe. Odcedź."]},
+  {"timer": 3,
+   "en": ["Blanch the kale", "While the beans cook, bring a second pan of water to the boil. Slice the cavolo nero leaves into ribbons no wider than 5 mm, boil them for 3 minutes, drain and rinse with cold water. Squeeze lightly."],
+   "pl": ["Obgotuj jarmuż", "Gdy fasola się gotuje, zagotuj wodę w drugim garnku. Liście jarmużu pokrój w paseczki szerokości najwyżej 5 mm, wrzuć do wrzątku na 3 minuty, odcedź i przelej zimną wodą. Lekko odciśnij."]},
+  {"timer": 8,
+   "en": ["Soften the onion", "Melt 20 g of butter in a large heavy pan over a medium heat. Cook the onion for 8 minutes, until soft and just turning golden, then stir in the garlic for the last minute."],
+   "pl": ["Zeszklij cebulę", "W dużym garnku z grubym dnem roztop 20 g masła. Smaż cebulę na średnim ogniu 8 minut, aż zmięknie i zacznie się złocić. Czosnek dorzuć na ostatnią minutę."]},
+  {"timer": 25,
+   "en": ["Simmer the soup", "Pour in the stock and bring to the boil. Sprinkle in the polenta while stirring, then add the kale, potatoes, beans and salt. Half-cover and simmer for 25 minutes, stirring now and then, because the maize likes to settle on the bottom."],
+   "pl": ["Gotuj zupę", "Wlej bulion i zagotuj. Cały czas mieszając, wsyp kaszę kukurydzianą, potem dodaj jarmuż, ziemniaki, fasolę i sól. Gotuj 25 minut na małym ogniu, pod uchyloną pokrywką. Od czasu do czasu zamieszaj, bo kasza lubi osiadać na dnie."]},
+  {"timer": 10,
+   "en": ["Thicken with cornmeal", "Whisk the cornmeal with 100 ml of cold water until smooth and pour it into the soup in a thin stream, stirring. Cook for another 10 minutes, until thick. Taste for salt, and add a splash of hot water if it is too thick."],
+   "pl": ["Zagęść mąką kukurydzianą", "Rozmieszaj mąkę kukurydzianą w 100 ml zimnej wody, tak żeby nie było grudek, i wlej cienkim strumieniem do zupy, mieszając. Gotuj jeszcze 10 minut, aż zgęstnieje. Sprawdź, czy nie brakuje soli. Gdyby zupa wyszła za gęsta, dolej trochę gorącej wody."]},
+  {"timer": null,
+   "en": ["Pour over the chilli butter", "Melt the remaining 30 g of butter in a small pan until it foams. Take it off the heat, stir in the chilli flakes and let them sizzle for a few seconds. Ladle the soup into bowls and pour a little red butter over each."],
+   "pl": ["Polej masłem z chili", "Na małej patelni rozgrzej pozostałe 30 g masła, aż się spieni. Zdejmij z ognia, wsyp płatki chili i pozwól im chwilę poskwierczeć. Rozlej zupę do misek i każdą porcję polej czerwonym masłem."]}
+ ]
+}

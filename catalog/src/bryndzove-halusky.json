@@ -1,0 +1,69 @@
+{
+ "slug": "bryndzove-halusky",
+ "category": "Main",
+ "country": "Slovakia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 30, "rest": 0},
+ "serves": 4,
+ "kcal_est": 780,
+ "en": {
+  "title": "Bryndzové halušky",
+  "subtitle": "Small potato dumplings with bryndza sheep's cheese, crisp smoked bacon and its fat",
+  "cuisine": "Slovak",
+  "tags": ["potatoes", "cheese", "pork", "comfort food"],
+  "intro": "This is the national dish of Slovakia, and it stands or falls with the bryndza: soft, salty, slightly sharp cheese from sheep's milk. A loose batter of raw grated potato and flour is scraped into boiling water, and the little dumplings go straight from the pot into the cheese. Bacon fried until crisp is spooned over, fat and all.",
+  "chef_tip": "Slovak kitchens have a special sieve with large holes for halušky. A spätzle press or a coarse colander does the job; so does a wet chopping board, from which you scrape small pieces with a knife.",
+  "make_ahead": "Do not grate the potatoes in advance, because the batter turns grey and watery. You can fry the bacon a day ahead. Fry any leftover halušky in a pan the next day.",
+  "pairing": "A glass of soured milk, buttermilk or kefir, as in Slovak mountain inns, or a light lager.",
+  "inspired_by": "mountain inns in northern Slovakia"
+ },
+ "pl": {
+  "title": "Bryndzové halušky",
+  "subtitle": "Słowackie kluseczki ziemniaczane z bryndzą i chrupiącymi skwarkami z wędzonego boczku",
+  "cuisine": "słowacka",
+  "tags": ["ziemniaki", "ser", "wieprzowina", "comfort food"],
+  "intro": "Zjesz je w każdym schronisku i w każdej karczmie po słowackiej stronie Tatr. Luźne ciasto z surowych tartych ziemniaków przeciera się przez sito do wrzątku, a gorące kluseczki od razu miesza ze słoną, lekko ostrą bryndzą. Na wierzch idą skwarki razem z tłuszczem. To konkretne jedzenie, w sam raz po całym dniu w górach.",
+  "chef_tip": "Słowacy mają do halušek osobne sito z dużymi otworami. Sprawdzi się też praska do szpecli, durszlak o grubych oczkach albo mokra deska, z której zsuwa się małe kluski nożem.",
+  "make_ahead": "Ziemniaków nie ścieraj wcześniej, bo ciasto zszarzeje i puści wodę. Boczek możesz usmażyć dzień wcześniej. Halušky, które zostaną, następnego dnia odsmaż na patelni.",
+  "pairing": "Szklanka zsiadłego mleka, maślanki albo kefiru, tak jak w słowackich karczmach. Może być też lekki lager.",
+  "inspired_by": "górskie karczmy północnej Słowacji"
+ },
+ "ingredients": [
+  {"en": "For the dumplings", "pl": "Kluseczki", "items": [
+   [700, "g", "floury potatoes", "weighed after peeling", "ziemniaki mączyste", "waga po obraniu"],
+   [300, "g", "plain flour", "a coarser one if possible", "mąka pszenna", "typ 500 albo krupczatka"],
+   [1, "", "egg", "", "jajko", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For boiling", "pl": "Gotowanie", "items": [
+   [3000, "ml", "water", "", "woda", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the cheese and bacon", "pl": "Bryndza i boczek", "items": [
+   [250, "g", "bryndza", "at room temperature; failing that, 200 g feta mashed with 50 g sour cream", "bryndza", "w temperaturze pokojowej; jeśli jej nie dostaniesz, 200 g fety rozgniecionej z 50 g śmietany"],
+   [200, "g", "smoked bacon", "a fatty piece, in 1 cm cubes", "wędzony boczek", "tłusty kawałek, w kostce 1 cm"],
+   [10, "g", "chives", "finely snipped", "szczypiorek", "drobno posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Render the bacon", "Put the bacon in a cold frying pan and set it over medium-low heat. Cook for 10–12 minutes, stirring now and then, until the fat has run out and the cubes are crisp. Keep the bacon warm in its fat."],
+   "pl": ["Wytop boczek", "Włóż boczek na zimną patelnię i postaw ją na niezbyt dużym ogniu. Smaż 10–12 minut, od czasu do czasu mieszając, aż tłuszcz się wytopi, a kostki będą chrupiące. Zostaw boczek w tłuszczu, w cieple."]},
+  {"timer": null,
+   "en": ["Boil the water", "Bring the water to the boil in a wide pot with 2 teaspoons of salt. Do this before you touch the potatoes: once the batter is mixed, it should be cooked straight away."],
+   "pl": ["Zagotuj wodę", "W szerokim garnku zagotuj wodę z 2 łyżeczkami soli. Zrób to, zanim weźmiesz się za ziemniaki, bo gotowe ciasto nie może czekać."]},
+  {"timer": null,
+   "en": ["Mix the batter", "Grate the potatoes on the fine holes of a grater and pour off any juice that collects on top. Stir in the egg, 1 teaspoon of salt and the flour. The batter should be thick and sticky and drop slowly off the spoon; add a spoonful of flour if it is runny, or a little water if it is stiff."],
+   "pl": ["Wymieszaj ciasto", "Zetrzyj ziemniaki na drobnych oczkach i odlej sok, który zbierze się na wierzchu. Dodaj jajko, 1 łyżeczkę soli i mąkę, wymieszaj. Ciasto ma być gęste, klejące i powoli spadać z łyżki. Do za rzadkiego dosyp łyżkę mąki, za gęste rozrzedź odrobiną wody."]},
+  {"timer": 4,
+   "en": ["Cook the halušky", "Work in 3 batches. Push the batter through the holes of a halušky sieve or coarse colander into the boiling water, or scrape it in small pieces off a wet board. Stir once so that nothing sticks to the bottom. Cook for 3–4 minutes, until the dumplings float and are firm all the way through."],
+   "pl": ["Ugotuj halušky", "Gotuj w 3 partiach. Przecieraj ciasto przez sito do halušek albo durszlak o grubych oczkach prosto do wrzątku lub zsuwaj małe kawałki nożem z mokrej deski. Zamieszaj raz, żeby nic nie przywarło do dna. Gotuj 3–4 minuty, aż kluseczki wypłyną i będą jędrne także w środku."]},
+  {"timer": null,
+   "en": ["Stir in the bryndza", "In a large warm bowl loosen the bryndza with 4 tablespoons of the cooking water until creamy. Lift the dumplings out with a slotted spoon, let them drain for a moment and stir them into the cheese batch by batch. Do not put the bowl over the heat, or the cheese will turn grainy."],
+   "pl": ["Wymieszaj z bryndzą", "W dużej, ogrzanej misce rozetrzyj bryndzę z 4 łyżkami wody z gotowania na krem. Każdą partię klusek wyjmij łyżką cedzakową, chwilę odsącz i wmieszaj do sera. Nie podgrzewaj już miski, bo bryndza się zwarzy."]},
+  {"timer": null,
+   "en": ["Top and serve", "Divide between 4 warm plates. Spoon the bacon and its hot fat over the top, scatter with chives and eat straight away, because halušky stiffen as they cool."],
+   "pl": ["Dodaj skwarki i podaj", "Rozłóż na 4 podgrzane talerze. Polej gorącym tłuszczem ze skwarkami, posyp szczypiorkiem i jedz od razu, bo stygnące halušky szybko tężeją."]}
+ ]
+}

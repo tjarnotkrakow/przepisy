@@ -1,0 +1,88 @@
+{
+ "slug": "trinidad-chicken-pelau",
+ "category": "Main",
+ "country": "Trinidad and Tobago",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 75, "rest": 240},
+ "serves": 6,
+ "kcal_est": 770,
+ "en": {
+  "title": "Trinidadian Chicken Pelau",
+  "subtitle": "Chicken browned in burnt sugar, cooked in one pot with rice, pigeon peas and coconut",
+  "cuisine": "Trinidadian",
+  "tags": ["chicken", "rice", "one pot", "picnic"],
+  "intro": "Trinidadians take pelau to the beach in the pot it was cooked in, wrapped in a towel. Its colour comes from sugar burnt in oil until it is almost black, into which the seasoned chicken is dropped. The rice cooks in the same juices with coconut milk, pigeon peas and pumpkin, and ends up moist, brown and faintly bitter-sweet.",
+  "chef_tip": "Have the chicken ready next to the hob before you start the sugar. It goes from mahogany to burnt in seconds; if it turns black and smells acrid, throw it out and begin again.",
+  "make_ahead": "The chicken can marinate for up to 24 hours. Leftovers should go into the fridge within an hour and keep for 2 days; reheat until steaming hot, with a splash of water.",
+  "pairing": "Coleslaw, sliced avocado and pepper sauce, with a cold lager or lime juice.",
+  "inspired_by": "beach days on Trinidad's north coast"
+ },
+ "pl": {
+  "title": "Pelau z kurczakiem",
+  "subtitle": "Trynidadzki ryż z jednego garnka z kurczakiem w karmelu, grochem gołębim i kokosem",
+  "cuisine": "trynidadzka",
+  "tags": ["kurczak", "ryż", "z jednego garnka", "na piknik"],
+  "intro": "Pelau jedzie na plażę w tym samym garnku, w którym się ugotowało, owiniętym w ręcznik. Mięso obsmaża się w cukrze przypalonym na oleju prawie na czarno i to on barwi całe danie na brązowo. Ryż dochodzi w tych samych sokach, z mleczkiem kokosowym, grochem i dynią. Jest wilgotny, trochę słodki i leciutko gorzkawy.",
+  "chef_tip": "Zanim nasypiesz cukier, postaw miskę z mięsem przy kuchence. Karmel przypala się w kilka sekund. Jeśli zrobi się czarny i gryzący, wyrzuć go i zacznij od nowa.",
+  "make_ahead": "Kurczak może się marynować do 24 godzin. To, co zostanie z obiadu, schowaj do lodówki w ciągu godziny i zjedz w ciągu 2 dni. Odgrzewaj z odrobiną wody, aż będzie parować.",
+  "pairing": "Surówka coleslaw, plasterki awokado i ostry sos, do picia zimny lager albo woda z limonką.",
+  "inspired_by": "pikniki na plażach północnego Trynidadu"
+ },
+ "ingredients": [
+  {"en": "For the chicken and green seasoning", "pl": "Kurczak i zielona marynata", "items": [
+   [1500, "g", "chicken legs", "6 legs, skinned, cut into thighs and drumsticks", "ćwiartki z kurczaka", "6 sztuk, bez skóry, podzielonych na udka i podudzia"],
+   [20, "g", "culantro", "or fresh coriander", "kolendra długolistna (culantro)", "albo zwykła świeża kolendra"],
+   [15, "g", "flat-leaf parsley", "", "natka pietruszki", ""],
+   [4, "", "thyme sprigs", "leaves only", "gałązki tymianku", "same listki"],
+   [3, "", "spring onions", "roughly chopped", "dymki", "grubo pokrojone"],
+   [5, "", "garlic cloves", "peeled", "ząbków czosnku", "obranych"],
+   [2, "tbsp", "lime juice", "", "sok z limonki", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the pelau", "pl": "Pelau", "items": [
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [3, "tbsp", "dark brown sugar", "", "ciemny brązowy cukier", ""],
+   [1, "", "onion", "about 150 g, chopped", "cebula", "ok. 150 g, posiekana"],
+   [2, "", "carrots", "about 80 g each, diced", "marchewki", "po ok. 80 g, w kostce"],
+   [350, "g", "long-grain rice", "parboiled, rinsed and drained", "ryż długoziarnisty", "parboiled, przepłukany i odsączony"],
+   [240, "g", "tinned pigeon peas", "drained weight; or tinned black-eyed beans", "groch gołębi z puszki", "waga po odsączeniu; albo fasolka czarne oczko z puszki"],
+   [250, "g", "pumpkin", "peeled, cut into 2 cm cubes", "dynia", "obrana, w kostce 2 cm"],
+   [400, "ml", "coconut milk", "1 tin", "mleczko kokosowe", "1 puszka"],
+   [400, "ml", "water", "hot", "woda", "gorąca"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "", "Scotch bonnet chilli", "or habanero, left whole", "papryczka scotch bonnet", "albo habanero, w całości"]
+  ]},
+  {"en": "For the coleslaw", "pl": "Coleslaw", "items": [
+   [300, "g", "white cabbage", "finely shredded", "biała kapusta", "cienko poszatkowana"],
+   [1, "", "carrot", "about 80 g, grated", "marchewka", "ok. 80 g, starta"],
+   [60, "g", "mayonnaise", "", "majonez", ""],
+   [1, "tbsp", "lime juice", "", "sok z limonki", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 240,
+   "en": ["Marinate the chicken", "Blend the culantro, parsley, thyme, spring onions, garlic, 2 tablespoons of lime juice, 1.5 tsp of salt and the pepper to a green paste. Rub it all over the chicken pieces, cover and chill for 4 hours."],
+   "pl": ["Zamarynuj kurczaka", "Zmiksuj na zieloną pastę kolendrę, natkę, tymianek, dymkę, czosnek, 2 łyżki soku z limonki, 1,5 łyżeczki soli i pieprz. Natrzyj nią kawałki kurczaka, przykryj i wstaw do lodówki na 4 godziny."]},
+  {"timer": 4,
+   "en": ["Burn the sugar", "Heat the oil in a wide heavy pot over medium-high heat and sprinkle in the brown sugar. Let it melt without stirring for 3–4 minutes, until it froths and turns the colour of dark mahogany."],
+   "pl": ["Przypal cukier", "W szerokim garnku z grubym dnem rozgrzej olej na średnio dużym ogniu i wsyp brązowy cukier. Nie mieszaj. Po 3–4 minutach roztopi się, spieni i zrobi ciemnobrązowy jak mahoń."]},
+  {"timer": 10,
+   "en": ["Coat the chicken", "Add the chicken at once, taking care because it spits. Turn the pieces for about 10 minutes, until they are brown on all sides and coated in caramel."],
+   "pl": ["Obsmaż kurczaka w karmelu", "Od razu włóż kurczaka, ostrożnie, bo karmel pryska. Obracaj kawałki przez około 10 minut, aż zbrązowieją ze wszystkich stron i obkleją się karmelem."]},
+  {"timer": 15,
+   "en": ["Stew in its own juices", "Stir in the onion and diced carrots, cover and cook over medium heat for 15 minutes. The chicken will release enough liquid; add a splash of water only if the pot is dry."],
+   "pl": ["Uduś we własnym sosie", "Dodaj cebulę i marchewkę w kostce, przykryj i duś 15 minut na średnim ogniu. Kurczak puści dość soku, a trochę wody dolej tylko wtedy, gdy w garnku zrobi się sucho."]},
+  {"timer": 25,
+   "en": ["Add rice, peas and coconut", "Stir in the rice, pigeon peas and pumpkin, then the coconut milk, hot water and 1 tsp of salt. Bring to the boil, lay the whole Scotch bonnet on top, cover tightly and cook over very low heat for 25 minutes, until the rice is tender and the chicken has reached at least 74°C."],
+   "pl": ["Dodaj ryż, groch i kokos", "Wmieszaj ryż, groch gołębi i dynię, wlej mleczko kokosowe i gorącą wodę, dodaj 1 łyżeczkę soli. Zagotuj, połóż na wierzchu całą papryczkę i szczelnie przykryj. Gotuj 25 minut na bardzo małym ogniu, aż ryż zmięknie, a kurczak będzie miał w środku co najmniej 74°C."]},
+  {"timer": null,
+   "en": ["Mix the coleslaw", "While the rice cooks, toss the cabbage and grated carrot with the mayonnaise, 1 tablespoon of lime juice and a pinch of salt. Keep it in the fridge until serving."],
+   "pl": ["Wymieszaj coleslaw", "Kiedy ryż się gotuje, połącz kapustę i startą marchewkę z majonezem, 1 łyżką soku z limonki i szczyptą soli. Trzymaj surówkę w lodówce, aż pelau będzie gotowe."]},
+  {"timer": 10,
+   "en": ["Rest and serve", "Take the pot off the heat and leave it covered for 10 minutes. Remove the Scotch bonnet and turn the rice over gently with a spoon; it should be moist, not fluffy. Serve 2 pieces of chicken per person with the cold coleslaw."],
+   "pl": ["Odstaw i podaj", "Zdejmij garnek z ognia i zostaw pod przykryciem na 10 minut. Wyjmij papryczkę i delikatnie przemieszaj ryż łyżką. Ma być wilgotny, nie sypki. Podawaj po 2 kawałki kurczaka na osobę, z zimnym coleslawem."]}
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "slug": "shiro",
+ "category": "Main",
+ "country": "Ethiopia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 290,
+ "en": {
+  "title": "Shiro",
+  "subtitle": "Smooth chickpea flour stew with berbere, garlic and tomatoes",
+  "cuisine": "Ethiopian",
+  "tags": ["beans", "stew", "quick", "budget"],
+  "intro": "Shiro is thickened with nothing but chickpea flour and is on the table in under an hour, which is why it is everyday food in Ethiopia. It is also a standby on fasting days, when it is made with oil instead of butter. The result is thick, smooth and spicy, and it is eaten hot, straight from the pot, with injera.",
+  "chef_tip": "Shiro powder is sold by African food shops and online. Ordinary chickpea flour works too: toast it in a dry pan for 5 minutes until it smells nutty, then add an extra teaspoon of berbere, because the Ethiopian powder is usually already spiced.",
+  "make_ahead": "Keeps for 2 days in the fridge. It sets firm when cold, so whisk in some hot water as you reheat it.",
+  "pairing": "Tella, the Ethiopian home-brewed barley beer, is traditional; a crisp pilsner is the easy choice.",
+  "inspired_by": "Ethiopian home cooking"
+ },
+ "pl": {
+  "title": "Shiro",
+  "subtitle": "Gęsty, gładki gulasz na mące z ciecierzycy, z berbere, czosnkiem i pomidorami",
+  "cuisine": "etiopska",
+  "tags": ["strączki", "gulasz", "szybkie", "tanie"],
+  "intro": "Shiro zagęszcza sama mąka z ciecierzycy, a całość jest gotowa w niecałą godzinę, dlatego w Etiopii gotuje się je na co dzień. Ratuje też obiad w dni postne, tyle że wtedy robi się je na oleju, bez masła. Jest gładkie i pikantne, a na stół trafia gorące, prosto w garnku, z injerą.",
+  "chef_tip": "Proszek shiro kupisz w sklepach z afrykańską żywnością i online. Zwykła mąka z ciecierzycy też się nada: praż ją 5 minut na suchej patelni, aż zapachnie orzechami, i dodaj łyżeczkę berbere więcej, bo etiopski proszek zwykle jest już przyprawiony.",
+  "make_ahead": "Możesz je trzymać w lodówce 2 dni. Na zimno mocno tężeje, więc przy odgrzewaniu wmieszaj trzepaczką trochę gorącej wody.",
+  "pairing": "W Etiopii pije się do niego tellę, domowe piwo jęczmienne. U nas najprościej o dobrze schłodzony pils.",
+  "inspired_by": "etiopska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the shiro", "pl": "Shiro", "items": [
+   [2, "tbsp", "niter kibbeh", "Ethiopian spiced clarified butter; or plain clarified butter", "niter kibbeh", "etiopskie masło klarowane z przyprawami; może być zwykłe klarowane"],
+   [1, "tbsp", "vegetable oil", "", "olej roślinny", ""],
+   [300, "g", "onions", "finely diced", "cebula", "drobno posiekana"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "tsp", "ground ginger", "", "imbir mielony", ""],
+   [2, "tbsp", "berbere spice blend", "mild or medium", "mieszanka przypraw berbere", "łagodna lub średnio ostra"],
+   [1, "tsp", "ground cumin", "", "kumin mielony", ""],
+   [120, "g", "shiro powder", "or chickpea flour, see the tip", "proszek shiro", "albo mąka z ciecierzycy, patrz porada"],
+   [400, "g", "tinned cherry tomatoes", "", "pomidorki koktajlowe z puszki", ""],
+   [600, "ml", "vegetable stock", "warm, not boiling", "bulion warzywny", "ciepły, nie wrzący"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "injera", "to serve; flatbread or crusty bread also works", "injera", "do podania; może być też inny płaski chlebek albo chrupiące pieczywo"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Soften the onions", "Warm the niter kibbeh and oil in a heavy-based pot over medium heat. Add the onions and a pinch of salt and cook for 6–8 minutes, stirring now and then, until very soft and translucent but not browned."],
+   "pl": ["Zeszklij cebulę", "W garnku z grubym dnem rozgrzej na średnim ogniu niter kibbeh z olejem. Dodaj cebulę i szczyptę soli. Smaż 6–8 minut, od czasu do czasu mieszając, aż będzie szklista i bardzo miękka, ale jeszcze niezrumieniona."]},
+  {"timer": 3,
+   "en": ["Fry the spices", "Add the garlic and ginger and stir for 1 minute. Add the berbere and cumin and fry for another 2 minutes, stirring all the time, until the paste is dark and fragrant."],
+   "pl": ["Podsmaż przyprawy", "Dodaj czosnek oraz imbir i mieszaj 1 minutę. Wsyp berbere i kumin, smaż jeszcze 2 minuty, cały czas mieszając, aż powstanie ciemna, pachnąca pasta."]},
+  {"timer": 2,
+   "en": ["Stir in the shiro powder", "Sprinkle in the shiro powder and stir hard for 2 minutes, breaking up any lumps. The flour will soak up the fat and start to smell of roasted nuts."],
+   "pl": ["Wsyp proszek shiro", "Wsyp proszek shiro i energicznie mieszaj 2 minuty, rozbijając grudki. Mąka wchłonie tłuszcz i zacznie pachnieć prażonymi orzechami."]},
+  {"timer": null,
+   "en": ["Whisk in the liquid", "Pour in about 500 ml of the stock in several additions, whisking each one smooth before adding the next. Add the tomatoes with their juice, crush them with a wooden spoon and bring to a gentle simmer, stirring."],
+   "pl": ["Wlej bulion i pomidory", "Wlewaj partiami około 500 ml bulionu i za każdym razem rozprowadzaj go trzepaczką na gładko. Dodaj pomidorki z sokiem, rozgnieć je drewnianą łyżką i mieszając, doprowadź całość do lekkiego wrzenia."]},
+  {"timer": 15,
+   "en": ["Simmer until thick", "Simmer uncovered over a low heat for 12–15 minutes, stirring every couple of minutes and scraping the bottom, until the stew is glossy and no longer tastes of raw flour. It should be as thick as porridge but still drop easily from the spoon; loosen it with the remaining stock."],
+   "pl": ["Gotuj, aż zgęstnieje", "Gotuj bez przykrycia na małym ogniu 12–15 minut. Często mieszaj, sięgając łyżką do dna. Shiro jest gotowe, gdy błyszczy i nie czuć w nim surowej mąki. Ma być gęste jak owsianka, ale swobodnie spadać z łyżki. W razie potrzeby rozrzedź je resztą bulionu."]},
+  {"timer": null,
+   "en": ["Season and serve", "Season with salt and pepper, and with an extra pinch of berbere if you like it hotter. Serve bubbling hot, with injera for scooping."],
+   "pl": ["Dopraw i podaj", "Dopraw solą i pieprzem, a jeśli lubisz ostrzej, dorzuć szczyptę berbere. Podawaj bardzo gorące, z injerą do nabierania."]}
+ ]
+}

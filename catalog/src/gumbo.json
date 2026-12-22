@@ -1,0 +1,85 @@
+{
+ "slug": "gumbo",
+ "category": "Main",
+ "country": "United States",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 35, "cook": 160, "rest": 0},
+ "serves": 6,
+ "kcal_est": 1000,
+ "en": {
+  "title": "Chicken and Andouille Gumbo",
+  "subtitle": "Louisiana stew with a dark roux, smoked sausage, okra and rice",
+  "cuisine": "American",
+  "tags": ["chicken", "stew", "one pot", "make ahead"],
+  "intro": "Everything in a gumbo depends on the roux, flour and oil stirred over the heat until they are the colour of dark chocolate. It takes about 40 minutes and you cannot leave it, but no stock cube will give you that toasted, slightly smoky taste. After that the pot looks after itself. This version, with tomatoes and okra, follows the Creole style of New Orleans.",
+  "chef_tip": "If black specks appear in the roux or it smells burnt, throw it away and start again, because the bitterness will spoil the whole pot. Have the vegetables chopped before you begin: they go in the moment the roux is ready and stop it cooking.",
+  "make_ahead": "Gumbo is better on the second day and keeps for 3 days in the fridge. Reheat it gently with a splash of stock, and cook the rice fresh.",
+  "pairing": "A cold amber ale or lager; without alcohol, iced tea with lemon.",
+  "inspired_by": "Creole home cooking of Louisiana"
+ },
+ "pl": {
+  "title": "Gumbo z kurczakiem i kiełbasą",
+  "subtitle": "Gęsty gulasz z Luizjany na ciemnej zasmażce, z wędzoną kiełbasą, okrą i ryżem",
+  "cuisine": "amerykańska",
+  "tags": ["kurczak", "gulasz", "z jednego garnka", "do zrobienia wcześniej"],
+  "intro": "W gumbo wszystko zależy od zasmażki. Mąkę z olejem miesza się na ogniu tak długo, aż będzie miała kolor gorzkiej czekolady. Trwa to około 40 minut i nie można odejść od garnka, ale takiego smaku, prażonego i lekko dymnego, nie da żadna kostka rosołowa. Potem wszystko gotuje się już samo. Ta wersja, z pomidorami i okrą, to gumbo kreolskie, takie jak w Nowym Orleanie.",
+  "chef_tip": "Jeśli w zasmażce pojawią się czarne drobinki albo poczujesz spaleniznę, wyrzuć ją i zacznij od nowa, bo całe gumbo będzie gorzkie. Zamiast andouille weź mocno wędzoną polską kiełbasę, na przykład myśliwską, i dodaj szczyptę cayenne więcej. Okrę najłatwiej kupić mrożoną, w sklepach azjatyckich.",
+  "make_ahead": "Gumbo jest najlepsze następnego dnia, a w lodówce wytrzyma 3 dni. Podgrzewaj je powoli z odrobiną bulionu, a ryż ugotuj świeży.",
+  "pairing": "Zimne bursztynowe ale albo lager, a bez alkoholu mrożona herbata z cytryną.",
+  "inspired_by": "kreolska kuchnia domowa Luizjany"
+ },
+ "ingredients": [
+  {"en": "For the meat and roux", "pl": "Mięso i zasmażka", "items": [
+   [1000, "g", "bone-in chicken thighs", "6 pieces, skin on", "udka kurczaka z kością i skórą", "6 sztuk"],
+   [300, "g", "andouille sausage", "cut into thick slices", "kiełbasa andouille", "pokrojona w grube plasterki"],
+   [120, "ml", "vegetable oil", "", "olej rzepakowy", ""],
+   [120, "g", "plain flour", "", "mąka pszenna", ""]
+  ]},
+  {"en": "For the gumbo", "pl": "Gumbo", "items": [
+   [1, "", "onion", "finely diced", "cebula", "drobno pokrojona"],
+   [3, "", "celery sticks", "finely diced", "łodygi selera naciowego", "drobno pokrojone"],
+   [1, "", "green pepper", "finely diced", "zielona papryka", "drobno pokrojona"],
+   [4, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1800, "ml", "chicken stock", "warm, lightly salted", "bulion drobiowy", "ciepły, lekko solony"],
+   [400, "g", "tinned plum tomatoes", "crushed by hand", "pomidory całe z puszki", "rozgniecione ręką"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [1, "tsp", "dried thyme", "", "suszony tymianek", ""],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [0.5, "tsp", "cayenne pepper", "", "pieprz cayenne", ""],
+   [300, "g", "okra", "fresh or frozen, sliced", "okra", "świeża lub mrożona, pokrojona w plasterki"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "freshly ground, to taste", "czarny pieprz", "świeżo mielony, do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "long-grain rice", "", "ryż długoziarnisty", ""],
+   [480, "ml", "water", "for the rice", "woda", "do ryżu"],
+   [2, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone"],
+   [null, "", "filé powder", "optional, to sprinkle at the table", "proszek filé (sasafras)", "opcjonalnie, do posypania na talerzu"],
+   [null, "", "hot pepper sauce", "to taste", "ostry sos paprykowy", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Brown the chicken and sausage", "Season the chicken with salt and pepper. Heat 1 tbsp of the oil in a heavy pot that holds at least 6 litres over medium-high heat and brown the thighs for 5–6 minutes on each side. Lift them out, then fry the sausage for 3 minutes until browned and set it aside with the chicken."],
+   "pl": ["Obsmaż kurczaka i kiełbasę", "Kurczaka posól i popieprz. W garnku z grubym dnem o pojemności co najmniej 6 litrów rozgrzej 1 łyżkę oleju na średnio dużym ogniu i smaż udka po 5–6 minut z każdej strony, aż się zrumienią. Wyjmij je, a w tym samym garnku przez 3 minuty podsmaż kiełbasę. Odłóż ją do kurczaka."]},
+  {"timer": 40,
+   "en": ["Cook the roux", "Pour the fat out of the pot, but leave the browned bits, unless any have burnt. Add the remaining oil, whisk in the flour and turn the heat to medium-low. Cook for 35–40 minutes, stirring constantly with a flat wooden spoon and scraping the bottom, until the roux is the colour of dark chocolate and smells of toasted nuts."],
+   "pl": ["Zrób ciemną zasmażkę", "Zlej tłuszcz z garnka, ale zostaw to, co przywarło do dna, chyba że się przypaliło. Wlej resztę oleju, wmieszaj trzepaczką mąkę i zmniejsz ogień. Smaż 35–40 minut, bez przerwy mieszając płaską drewnianą łyżką i zeskrobując dno, aż zasmażka będzie w kolorze gorzkiej czekolady i zacznie pachnieć prażonymi orzechami."]},
+  {"timer": 8,
+   "en": ["Add the vegetables", "Tip the onion, celery and green pepper straight into the hot roux; take care, it will steam and spit. Cook for 7 minutes, stirring, until soft. Add the garlic and cook for 1 minute more."],
+   "pl": ["Dodaj warzywa", "Do gorącej zasmażki od razu wrzuć cebulę, seler naciowy i zieloną paprykę. Uważaj, bo będzie parować i pryskać. Smaż 7 minut, mieszając, aż warzywa zmiękną. Dodaj czosnek i smaż jeszcze 1 minutę."]},
+  {"timer": 60,
+   "en": ["Simmer the gumbo", "Pour in the warm stock a ladleful at a time, stirring until smooth. Add the tomatoes, bay leaves, thyme, paprika and cayenne, then the chicken and sausage. Bring to the boil and simmer uncovered over low heat for 1 hour, skimming off the fat."],
+   "pl": ["Gotuj na małym ogniu", "Wlewaj ciepły bulion chochla po chochli, mieszając, żeby nie było grudek. Dodaj pomidory, liście laurowe, tymianek, paprykę i cayenne, a potem kurczaka i kiełbasę. Zagotuj i gotuj bez przykrycia na małym ogniu 1 godzinę, zbierając tłuszcz z powierzchni."]},
+  {"timer": 30,
+   "en": ["Add the okra", "Lift out the chicken and add the okra. Simmer for another 30 minutes, until the okra is soft and has thickened the gumbo. Meanwhile, pull the chicken off the bones, discard the skin and return the meat to the pot."],
+   "pl": ["Dodaj okrę", "Wyjmij kurczaka i wrzuć okrę. Gotuj jeszcze 30 minut, aż okra zmięknie i zagęści gumbo. W tym czasie obierz mięso z kości, wyrzuć skórę i włóż kurczaka z powrotem do garnka."]},
+  {"timer": 15,
+   "en": ["Cook the rice", "While the okra cooks, rinse the rice. Put it in a saucepan with 480 ml of water and a pinch of salt, bring to the boil, cover and cook over the lowest heat for 15 minutes. Leave covered for 10 minutes, then fluff with a fork."],
+   "pl": ["Ugotuj ryż", "Kiedy okra się gotuje, opłucz ryż. Wsyp go do rondla, wlej 480 ml wody, dodaj szczyptę soli i zagotuj. Przykryj i gotuj 15 minut na najmniejszym ogniu. Zostaw pod przykryciem na 10 minut, potem spulchnij widelcem."]},
+  {"timer": null,
+   "en": ["Season and serve", "Remove the bay leaves and season the gumbo boldly with salt and pepper, as the rice will soften the taste. Put a mound of rice in each bowl, ladle the gumbo around it and scatter with spring onions. Offer filé powder and hot sauce at the table."],
+   "pl": ["Dopraw i podaj", "Wyjmij liście laurowe. Gumbo dopraw solą i pieprzem dość mocno, bo ryż złagodzi smak. Do każdej miski nałóż kopczyk ryżu, dookoła nalej gumbo i posyp dymką. Filé i ostry sos postaw na stole, niech każdy doprawi po swojemu."]}
+ ]
+}

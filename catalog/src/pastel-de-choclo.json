@@ -1,0 +1,82 @@
+{
+ "slug": "pastel-de-choclo",
+ "category": "Main",
+ "country": "Chile",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 105, "rest": 0},
+ "serves": 6,
+ "kcal_est": 620,
+ "en": {
+  "title": "Pastel de Choclo",
+  "subtitle": "Beef and onion filling with chicken, egg and olives under a sweetcorn crust",
+  "cuisine": "Chilean",
+  "tags": ["beef", "chicken", "oven", "summer"],
+  "intro": "Chileans make this at the height of summer, when fresh corn is cheap, and bake it in individual clay bowls. Underneath is pino, the same soft mix of beef, onion and cumin that goes into empanadas; on top is a thick purée of corn and basil, sprinkled with sugar and baked until it browns. Sweet and salty meet in every spoonful, and that contrast is the whole idea.",
+  "chef_tip": "Chilean corn is starchy and thickens by itself. Ours is sweet and watery, so the purée needs cornmeal and has to be cooked until a spoon leaves a trail, otherwise it sinks into the meat. Do not cut down on the onion: it keeps the pino juicy.",
+  "make_ahead": "The pino tastes better made a day ahead. You can also assemble the bowls and chill them for up to 24 hours. Take them out 30 minutes before baking, so that the cold clay does not crack in the oven, and bake for 10 minutes longer.",
+  "pairing": "A tomato and onion salad, and a glass of Chilean carmenère.",
+  "inspired_by": "Chilean summer family lunches"
+ },
+ "pl": {
+  "title": "Pastel de choclo",
+  "subtitle": "Zapiekanka z wołowiną, kurczakiem, jajkiem i oliwkami pod kukurydzianą skorupką",
+  "cuisine": "chilijska",
+  "tags": ["wołowina", "kurczak", "z piekarnika", "lato"],
+  "intro": "Chilijska zapiekanka na środek lata, kiedy świeża kukurydza jest najtańsza. Na dnie glinianej miseczki leży pino, czyli wołowina uduszona z dużą ilością cebuli i kuminu, taka sama jak w empanadach. Przykrywa ją gęste purée z kukurydzy z bazylią, posypane cukrem i mocno przypieczone. Słodkie i słone na jednej łyżce, z oliwką i rodzynkami w środku: tak ma być.",
+  "chef_tip": "W Chile kukurydza ma dużo skrobi i gęstnieje sama. Nasza jest słodka i wodnista, dlatego do purée trzeba dodać mąki kukurydzianej i gotować je, aż łyżka zostawi wyraźny ślad. Rzadkie wsiąknie w mięso. Nie żałuj cebuli, bo to dzięki niej pino jest soczyste.",
+  "make_ahead": "Pino zrobione dzień wcześniej jest jeszcze lepsze. Można też przygotować całe miseczki i trzymać je w lodówce do 24 godzin. Wyjmij je 30 minut przed pieczeniem, żeby zimna glina nie pękła w piekarniku, i piecz o 10 minut dłużej.",
+  "pairing": "Sałatka z pomidorów i cebuli, do tego kieliszek chilijskiego carmenère.",
+  "inspired_by": "letnie obiady rodzinne w Chile"
+ },
+ "ingredients": [
+  {"en": "For the chicken and pino", "pl": "Kurczak i pino", "items": [
+   [400, "g", "boneless chicken thighs", "6 small pieces", "filety z udek kurczaka", "6 małych kawałków"],
+   [500, "ml", "chicken stock", "", "bulion drobiowy", ""],
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [500, "g", "onions", "about 3 large, finely chopped", "cebule", "ok. 3 duże, drobno posiekane"],
+   [500, "g", "beef mince", "", "mielona wołowina", ""],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [2, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [2, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1, "tsp", "dried oregano", "", "suszone oregano", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [50, "g", "raisins", "", "rodzynki", ""],
+   [3, "", "eggs", "to be hard-boiled", "jajka", "do ugotowania na twardo"],
+   [12, "", "black olives", "about 45 g in total", "czarnych oliwek", "razem ok. 45 g"]
+  ]},
+  {"en": "For the corn crust", "pl": "Kukurydziany wierzch", "items": [
+   [900, "g", "tinned sweetcorn", "drained weight; or kernels from 6–7 fresh cobs", "kukurydza z puszki", "waga po odsączeniu; albo ziarna z 6–7 świeżych kolb"],
+   [250, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [15, "g", "basil", "leaves only", "świeża bazylia", "same listki"],
+   [60, "g", "cornmeal", "finely ground", "mąka kukurydziana", "drobno zmielona"],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tbsp", "granulated sugar", "", "cukier", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Cook the chicken and eggs", "Put the chicken in a small pan with the stock, bring to the boil and simmer gently for 20 minutes, until cooked through (74°C). Lift it out and keep 200 ml of the stock for the beef. In another pan, boil the eggs for 10 minutes, then cool, peel and halve them."],
+   "pl": ["Ugotuj kurczaka i jajka", "Włóż kurczaka do małego garnka, zalej bulionem i zagotuj. Gotuj na małym ogniu 20 minut, aż dojdzie w środku (74°C). Wyjmij go, a 200 ml bulionu zachowaj do wołowiny. W drugim garnku ugotuj jajka na twardo (10 minut), ostudź, obierz i przekrój na pół."]},
+  {"timer": 18,
+   "en": ["Start the pino", "Meanwhile, heat the oil in a wide pan and cook the onions over medium heat for 12 minutes, until soft and translucent. Add the garlic, paprika, cumin and oregano and stir for 1 minute. Add the beef, turn up the heat and fry for 5 minutes, breaking up the lumps."],
+   "pl": ["Podsmaż cebulę i mięso", "W tym czasie rozgrzej olej na szerokiej patelni i smaż cebulę na średnim ogniu 12 minut, aż będzie miękka i szklista. Dodaj czosnek, paprykę, kumin i oregano i mieszaj 1 minutę. Dorzuć wołowinę, zwiększ ogień i smaż 5 minut, rozdrabniając grudki."]},
+  {"timer": 15,
+   "en": ["Simmer the pino", "Add the reserved 200 ml of stock, 1.5 tsp of salt, the pepper and the raisins. Simmer for 15 minutes over low heat. The mixture should be moist, but with no puddle of liquid at the bottom of the pan."],
+   "pl": ["Uduś pino", "Wlej zachowane 200 ml bulionu, dodaj 1,5 łyżeczki soli, pieprz i rodzynki. Duś na małym ogniu 15 minut. Farsz ma być wilgotny, ale na dnie patelni nie powinien stać płyn."]},
+  {"timer": null,
+   "en": ["Blend the corn", "Blend the sweetcorn with the milk, basil and cornmeal for about 1 minute. Leave it slightly coarse, like wet semolina, because a little bite is right here."],
+   "pl": ["Zmiksuj kukurydzę", "Kukurydzę miksuj z mlekiem, bazylią i mąką kukurydzianą przez około 1 minutę. Nie musi być idealnie gładka. Purée ma przypominać gęstą kaszę mannę, z wyczuwalnymi drobinkami."]},
+  {"timer": 10,
+   "en": ["Thicken the corn", "Melt the butter in a heavy pan, pour in the corn and add 0.5 tsp of salt. Cook over medium-low heat for 8–10 minutes, stirring all the time, until it is thick and bubbles heavily. It spits, so use a long spoon."],
+   "pl": ["Zagęść purée", "W garnku z grubym dnem rozpuść masło, wlej kukurydzę i dodaj 0,5 łyżeczki soli. Gotuj na małym lub średnim ogniu 8–10 minut, cały czas mieszając, aż masa zgęstnieje i zacznie ciężko bulgotać. Weź długą łyżkę, bo pryska."]},
+  {"timer": null,
+   "en": ["Assemble", "Heat the oven to 200°C fan. Divide the pino between 6 ovenproof bowls of about 500 ml, or put it all in one 30 × 20 cm dish. Place a piece of chicken, half an egg and 2 olives on each portion. Spread the corn over the top right to the edge and sprinkle with the sugar."],
+   "pl": ["Ułóż warstwy", "Rozgrzej piekarnik do 200°C z termoobiegiem. Rozłóż pino do 6 żaroodpornych misek o pojemności około 500 ml albo do jednej formy 30 × 20 cm. Na każdej porcji połóż kawałek kurczaka, pół jajka i 2 oliwki. Przykryj purée z kukurydzy aż po same brzegi i posyp cukrem."]},
+  {"timer": 35,
+   "en": ["Bake until brown", "Bake for 30–35 minutes, until the filling bubbles at the edge and the crust has dark golden patches. If it stays pale, put it under the grill for 2–3 minutes. Leave for 10 minutes before serving; the corn holds its heat for a long time."],
+   "pl": ["Zapiecz na złoto", "Piecz 30–35 minut, aż sos zacznie bulgotać przy brzegach, a wierzch pokryją ciemnozłote plamy. Jeśli jest blady, włącz grill na 2–3 minuty. Odczekaj 10 minut, zanim podasz, bo kukurydza długo trzyma ciepło."]}
+ ]
+}

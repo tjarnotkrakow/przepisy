@@ -1,0 +1,79 @@
+{
+ "slug": "torta-della-nonna",
+ "category": "Dessert",
+ "country": "Italy",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 60, "rest": 240},
+ "serves": 10,
+ "kcal_est": 500,
+ "en": {
+  "title": "Torta della Nonna",
+  "subtitle": "Closed shortcrust tart with lemon custard and pine nuts",
+  "cuisine": "Italian",
+  "tags": ["pie", "custard", "nuts", "for guests"],
+  "intro": "Grandmother's cake is on the menu of nearly every trattoria in Tuscany: two rounds of crumbly pastry with a thick, lemony custard between them, pine nuts and icing sugar on top. It is not very sweet and it needs time to set, which makes it the ideal thing to bake in the morning for the evening.",
+  "chef_tip": "Both the pastry and the custard must be cold when you put the tart together, otherwise the butter melts and the lid slides off. If pine nuts are too expensive, use flaked almonds.",
+  "make_ahead": "The pastry can wait in the fridge for 2 days and the custard for 1. The finished tart keeps for 3 days in the fridge; take it out half an hour before serving.",
+  "pairing": "Espresso or a small glass of vin santo.",
+  "inspired_by": "Tuscan trattorias"
+ },
+ "pl": {
+  "title": "Torta della nonna",
+  "subtitle": "Zamknięta tarta z kruchego ciasta z cytrynowym kremem i orzeszkami piniowymi",
+  "cuisine": "włoska",
+  "tags": ["tarta i pieróg", "krem", "orzechy", "dla gości"],
+  "intro": "„Ciasto babci” ma w karcie prawie każda toskańska trattoria. Między dwoma płatami kruchego ciasta jest gęsty krem budyniowy ze skórką cytrynową, a na wierzchu orzeszki piniowe i cukier puder. Nie jest bardzo słodkie i musi porządnie wystygnąć, więc upiecz je rano, jeśli goście przychodzą wieczorem.",
+  "chef_tip": "Przy składaniu i ciasto, i krem muszą być zimne, inaczej masło się roztopi, a wierzch się zsunie. Orzeszki piniowe są drogie; z płatkami migdałów też będzie dobrze.",
+  "make_ahead": "Surowe ciasto może poczekać w lodówce 2 dni, a krem 1 dzień. Upieczona tarta postoi 3 dni w lodówce; wyjmij ją pół godziny przed podaniem.",
+  "pairing": "Espresso albo mały kieliszek vin santo.",
+  "inspired_by": "toskańskie trattorie"
+ },
+ "ingredients": [
+  {"en": "For the pastry", "pl": "Kruche ciasto", "items": [
+   [350, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "tortowa, plus trochę do podsypywania"],
+   [120, "g", "icing sugar", "", "cukier puder", ""],
+   [0.5, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [175, "g", "unsalted butter", "cold, diced, plus a little for the tin", "masło", "zimne, pokrojone w kostkę, plus trochę do formy"],
+   [1, "", "egg", "", "jajko", ""],
+   [1, "", "egg yolk", "keep the white for the top", "żółtko", "białko zachowaj do posmarowania"]
+  ]},
+  {"en": "For the custard", "pl": "Krem", "items": [
+   [600, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [1, "", "lemon", "unwaxed, zest only", "cytryna", "niewoskowana, sama skórka"],
+   [6, "", "egg yolks", "", "żółtek", ""],
+   [130, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [50, "g", "cornflour", "", "skrobia kukurydziana", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""]
+  ]},
+  {"en": "For the top", "pl": "Na wierzch", "items": [
+   [1, "", "egg white", "left over from the pastry", "białko", "to, które zostało z ciasta"],
+   [50, "g", "pine nuts", "", "orzeszki piniowe", ""],
+   [1, "tbsp", "icing sugar", "for dusting", "cukier puder", "do oprószenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Make the pastry", "Mix the flour, 120 g of icing sugar, baking powder and salt. Rub in the cold butter until you have crumbs, add the egg and the single yolk and press together quickly into a smooth dough. Divide it into two discs, one of about 430 g and one of about 280 g, wrap and chill for 60 minutes."],
+   "pl": ["Zagnieć kruche ciasto", "Wymieszaj mąkę, 120 g cukru pudru, proszek do pieczenia i sól. Rozetrzyj z zimnym masłem na kruszonkę, dodaj całe jajko i jedno żółtko, po czym szybko zagnieć na gładko. Podziel na dwa krążki, jeden około 430 g, drugi około 280 g, zawiń i wstaw do lodówki na 60 minut."]},
+  {"timer": 10,
+   "en": ["Cook the custard", "Heat the milk with wide strips of lemon zest almost to the boil. Whisk the 6 yolks with the caster sugar, cornflour and vanilla until pale. Pour in the hot milk through a sieve, whisking, return to the pan and stir over medium heat until it thickens. Let it bubble for 1 minute, still stirring."],
+   "pl": ["Ugotuj krem", "Podgrzej mleko z szerokimi paskami skórki z cytryny, prawie do wrzenia. Utrzyj 6 żółtek z drobnym cukrem, skrobią i wanilią na jasną masę. Wlej przez sitko gorące mleko, cały czas mieszając trzepaczką, i przelej z powrotem do garnka. Mieszaj na średnim ogniu, aż zgęstnieje, a potem gotuj jeszcze 1 minutę."]},
+  {"timer": null,
+   "en": ["Cool the custard", "Spread the custard in a shallow dish and press cling film straight onto the surface so that no skin forms. Cool to room temperature, then put in the fridge while the pastry rests."],
+   "pl": ["Wystudź krem", "Rozprowadź krem w płaskim naczyniu i połóż folię spożywczą bezpośrednio na powierzchni, żeby nie zrobił się kożuch. Gdy przestygnie, wstaw go do lodówki, do czasu aż schłodzi się ciasto."]},
+  {"timer": null,
+   "en": ["Line the tin", "Heat the oven to 170°C fan. On a floured worktop roll out the larger disc to a circle of about 32 cm and line a buttered loose-bottomed tin, 24 cm across and 3.5 cm deep. Prick the base with a fork and spread the cold custard over it."],
+   "pl": ["Wyłóż formę", "Rozgrzej piekarnik do 170°C z termoobiegiem. Na oprószonym mąką blacie rozwałkuj większy krążek na koło o średnicy około 32 cm. Wyłóż nim wysmarowaną masłem formę z wyjmowanym dnem, o średnicy 24 cm i wysokości 3,5 cm. Nakłuj spód widelcem i rozsmaruj zimny krem."]},
+  {"timer": null,
+   "en": ["Close the tart", "Roll out the second disc to 25 cm and lay it over the custard. Press the edges together and trim them. Brush the lid with a little lightly beaten egg white, scatter with the pine nuts, press them in gently and make a few holes with a skewer."],
+   "pl": ["Zamknij tartę", "Drugi krążek rozwałkuj na 25 cm i przykryj nim krem. Zlep brzegi i odetnij nadmiar. Posmaruj wierzch odrobiną roztrzepanego białka, posyp orzeszkami, lekko je wciśnij i w kilku miejscach nakłuj ciasto patyczkiem."]},
+  {"timer": 45,
+   "en": ["Bake", "Bake on the lower shelf for 45 minutes, until the lid is deep golden. If the pine nuts brown too fast, cover the tart loosely with foil for the last 10 minutes."],
+   "pl": ["Upiecz", "Piecz 45 minut na dolnej półce, aż wierzch będzie mocno złoty. Jeśli orzeszki rumienią się za szybko, na ostatnie 10 minut przykryj tartę luźno folią aluminiową."]},
+  {"timer": 180,
+   "en": ["Cool and dust", "Leave the tart in its tin for 3 hours, until quite cold: the custard is runny while warm and sets only as it cools. Dust with 1 tablespoon of icing sugar just before slicing."],
+   "pl": ["Wystudź i oprósz cukrem", "Zostaw tartę w formie na 3 godziny, do całkowitego wystygnięcia. Ciepły krem jest płynny i tężeje dopiero, gdy wystygnie. Tuż przed krojeniem oprósz ją 1 łyżką cukru pudru."]}
+ ]
+}

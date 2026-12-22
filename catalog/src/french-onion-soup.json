@@ -1,0 +1,70 @@
+{
+ "slug": "french-onion-soup",
+ "category": "Soup",
+ "country": "France",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 120, "rest": 0},
+ "serves": 4,
+ "kcal_est": 560,
+ "en": {
+  "title": "French Onion Soup",
+  "subtitle": "Slowly caramelised onions in beef stock under a gruyère crust",
+  "cuisine": "French",
+  "tags": ["cheese", "winter", "slow-cooked", "oven"],
+  "intro": "Onions, butter, stock, bread and cheese: the shopping is quick, the cooking is not. The onions need well over an hour to turn a deep brown, and that is where the soup gets its colour and its sweetness. The reward is a hot bowl with stretchy gruyère on top, just right for a cold evening.",
+  "chef_tip": "Onions that are merely golden give a pale, bland soup, so wait until they are truly brown. If you have no ovenproof bowls, bake the cheese toasts on a tray and lay them on the hot soup.",
+  "make_ahead": "The soup without the toast keeps for 3 days in the fridge and freezes well. Bring it to the boil before topping it with the bread and cheese.",
+  "pairing": "A dry white such as the one in the soup, or a dry cider.",
+  "inspired_by": "French bistro cooking"
+ },
+ "pl": {
+  "title": "Francuska zupa cebulowa",
+  "subtitle": "Długo smażona cebula, bulion wołowy i grzanki zapieczone z gruyère’em",
+  "cuisine": "francuska",
+  "tags": ["ser", "zima", "długo gotowane", "z piekarnika"],
+  "intro": "Cebula, masło, bulion, bagietka i ser: zakupy zrobisz w kwadrans, za to przy kuchence spędzisz ponad godzinę. Tyle potrzebuje cebula, żeby porządnie zbrązowieć, a to od niej zupa ma kolor i słodycz. Potem już tylko grzanka i ciągnący się gruyère, w sam raz na zimny wieczór.",
+  "chef_tip": "Jeśli cebula będzie tylko złota, zupa wyjdzie blada i mdła, więc poczekaj, aż naprawdę zbrązowieje. Kto nie ma miseczek do zapiekania, może zapiec grzanki z serem na blasze i położyć je na gorącej zupie.",
+  "make_ahead": "Zupa bez grzanek wytrzyma 3 dni w lodówce, można ją też zamrozić. Zanim położysz na niej grzanki z serem, doprowadź ją do wrzenia.",
+  "pairing": "Wytrawne białe wino, to samo co w zupie, albo wytrawny cydr.",
+  "inspired_by": "francuska kuchnia bistro"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1000, "g", "yellow onions", "about 6, thinly sliced", "cebula", "ok. 6 sztuk, pokrojona w cienkie piórka"],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [1, "tbsp", "olive oil", "", "oliwa", ""],
+   [1, "tsp", "fine sea salt", "plus more to taste", "drobna sól morska", "i więcej do smaku"],
+   [150, "ml", "dry white wine", "such as Sauvignon Blanc", "wytrawne białe wino", "np. sauvignon blanc"],
+   [30, "ml", "cognac", "optional", "koniak", "można pominąć"],
+   [1300, "ml", "beef stock", "hot, not too salty", "bulion wołowy", "gorący, niezbyt słony"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [3, "", "sprigs of thyme", "", "gałązki tymianku", ""],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "For the cheese toasts", "pl": "Grzanki z serem", "items": [
+   [160, "g", "baguette", "in 8 thick slices", "bagietka", "pokrojona na 8 grubych kromek"],
+   [160, "g", "gruyère", "or comté, coarsely grated", "gruyère", "lub comté, starty na grubych oczkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Soften the onions", "Melt the butter with the oil in a wide, heavy-based pot over a low heat. Add the onions and 1 tsp salt and cook for about 15 minutes, stirring now and then, until soft and translucent."],
+   "pl": ["Zeszklij cebulę", "W szerokim garnku z grubym dnem rozpuść na małym ogniu masło z oliwą. Wrzuć cebulę, dodaj 1 łyżeczkę soli i smaż około 15 minut, od czasu do czasu mieszając, aż będzie miękka i szklista."]},
+  {"timer": 55,
+   "en": ["Caramelise slowly", "Raise the heat to medium-low and cook for another 50–60 minutes, stirring every few minutes and more often towards the end. The onions will shrink to a jammy, deep brown heap. Whenever they start to catch, add a spoonful of the stock and scrape the bottom."],
+   "pl": ["Skarmelizuj cebulę", "Lekko zwiększ ogień i smaż jeszcze 50–60 minut. Mieszaj co kilka minut, a pod koniec częściej. Cebula mocno się skurczy, zrobi się ciemnobrązowa i miękka jak konfitura. Gdy zacznie przywierać, wlej łyżkę bulionu i zeskrob osad z dna."]},
+  {"timer": 3,
+   "en": ["Add the wine", "Pour in the wine and the cognac, if using. Scrape everything off the bottom and boil for 3 minutes, until almost all the liquid has gone."],
+   "pl": ["Wlej wino", "Wlej wino i koniak, jeśli go używasz. Zeskrob wszystko z dna i gotuj 3 minuty, aż płyn prawie całkiem odparuje."]},
+  {"timer": 30,
+   "en": ["Simmer with the stock", "Add the stock, bay leaves and thyme. Simmer half-covered over a low heat for 30 minutes. Remove the herbs and season with pepper and, if needed, more salt."],
+   "pl": ["Gotuj z bulionem", "Dodaj bulion, liście laurowe i tymianek. Gotuj 30 minut na małym ogniu, pod uchyloną pokrywką. Wyjmij zioła, dopraw zupę pieprzem i w razie potrzeby solą."]},
+  {"timer": 8,
+   "en": ["Toast the bread", "While the soup simmers, heat the oven to 200°C fan. Bake the baguette slices on a tray for about 8 minutes, until completely dry and golden, so they do not go soggy at once. Then turn the oven up to 220°C fan."],
+   "pl": ["Zrób grzanki", "Gdy zupa się gotuje, nagrzej piekarnik do 200°C z termoobiegiem. Piecz kromki bagietki na blasze około 8 minut, aż będą złote i całkiem suche, wtedy nie rozmokną od razu w zupie. Potem podkręć piekarnik do 220°C z termoobiegiem."]},
+  {"timer": 6,
+   "en": ["Bake with the cheese", "Ladle the boiling-hot soup into four ovenproof bowls set on a baking tray. Lay 2 slices of toast on each and cover with the gruyère. Bake for 5–7 minutes, until the cheese bubbles and browns in spots. The bowls will be very hot."],
+   "pl": ["Zapiecz z serem", "Ustaw na blasze cztery miseczki do zapiekania i rozlej do nich wrzącą zupę. Na każdej połóż 2 grzanki i zasyp je gruyère’em. Zapiekaj 5–7 minut, aż ser zacznie bulgotać i miejscami się zrumieni. Podając, uważaj, bo naczynia są bardzo gorące."]}
+ ]
+}

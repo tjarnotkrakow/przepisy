@@ -1,0 +1,70 @@
+{
+ "slug": "tok-dal",
+ "category": "Soup",
+ "country": "Bangladesh",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 40, "rest": 0},
+ "serves": 4,
+ "kcal_est": 270,
+ "en": {
+  "title": "Tok Dal with Green Mango",
+  "subtitle": "Thin red lentil soup soured with unripe mango, with garlic and spices in mustard oil",
+  "cuisine": "Bangladeshi",
+  "tags": ["lentils", "vegan", "summer", "budget"],
+  "intro": "Tok means sour. When the first hard green mangoes fall in the April heat, Bengali cooks drop them into the lentil pot, and the everyday dal turns into something cooling and sharp. It is kept deliberately thin, so that it can be poured over plain rice or drunk from the bowl.",
+  "chef_tip": "The mango must be rock hard and white inside; an ordinary under-ripe one is already too sweet. If you cannot find one in an Asian shop, use a tart cooking apple and finish the soup with 2 tablespoons of lemon juice.",
+  "make_ahead": "The soup keeps for 3 days in the fridge and thickens as it stands, so loosen it with hot water. Make the tempering fresh, just before serving.",
+  "pairing": "Plain rice and a wedge of lime on the side, with cold water or unsweetened iced tea to drink.",
+  "inspired_by": "Bengali summer home cooking"
+ },
+ "pl": {
+  "title": "Tok dal z zielonym mango",
+  "subtitle": "Rzadka, kwaśna zupa z czerwonej soczewicy z czosnkiem i przyprawami smażonymi w oleju musztardowym",
+  "cuisine": "bangladeska",
+  "tags": ["soczewica", "wegańskie", "lato", "tanie"],
+  "intro": "„Tok” znaczy po bengalsku „kwaśny”. W kwietniu, kiedy przychodzą upały, a z drzew spadają pierwsze twarde, zielone mango, wrzuca się je do garnka z soczewicą i codzienny dal zamienia się w zupę na gorące dni. Celowo jest rzadka: polewa się nią ryż albo pije prosto z miseczki.",
+  "chef_tip": "Mango musi być twarde jak kamień i białe w środku. Zwykłe, tylko trochę niedojrzałe, jest już za słodkie. Jeśli nie znajdziesz zielonego w sklepie azjatyckim, weź szarą renetę, a na koniec dodaj 2 łyżki soku z cytryny.",
+  "make_ahead": "Zupa postoi w lodówce 3 dni. Z czasem gęstnieje, więc przy podgrzewaniu dolej gorącej wody. Czosnek z przyprawami usmaż dopiero przed podaniem.",
+  "pairing": "Biały ryż i cząstka limonki, a do picia zimna woda albo niesłodzona mrożona herbata.",
+  "inspired_by": "letnia kuchnia domowa Bengalu"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [200, "g", "red lentils", "", "czerwona soczewica", ""],
+   [1300, "ml", "water", "", "woda", ""],
+   [0.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [3, "", "green chillies", "slit lengthways", "zielone papryczki chili", "nacięte wzdłuż"],
+   [1, "", "green mango", "hard and unripe, about 250 g", "zielone mango", "twarde, niedojrzałe, ok. 250 g"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""]
+  ]},
+  {"en": "For the tempering", "pl": "Przyprawy smażone w oleju", "items": [
+   [2, "tbsp", "mustard oil", "", "olej musztardowy", ""],
+   [2, "", "dried red chillies", "", "suszone czerwone papryczki chili", ""],
+   [1, "tsp", "panch phoron", "Bengali five-seed mix", "panch phoron", "bengalska mieszanka pięciu nasion"],
+   [4, "", "garlic cloves", "thinly sliced", "ząbki czosnku", "w cienkich plasterkach"],
+   [10, "g", "fresh coriander", "chopped, to serve", "świeża kolendra", "posiekana, do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Boil the lentils", "Rinse the lentils in several changes of water until it runs clear. Put them in a pot with the 1300 ml of water and the turmeric, bring to the boil and skim off the foam. Simmer half-covered for about 20 minutes, until the lentils collapse."],
+   "pl": ["Ugotuj soczewicę", "Płucz soczewicę kilka razy, aż woda przestanie być mętna. Wsyp ją do garnka, wlej 1300 ml wody, dodaj kurkumę, zagotuj i zbierz pianę. Gotuj pod uchyloną pokrywką na małym ogniu około 20 minut, aż ziarna się rozpadną."]},
+  {"timer": null,
+   "en": ["Cut the mango", "While the lentils cook, peel the mango and cut the flesh off the stone in finger-thick wedges. If the stone is still soft enough to cut through, slice straight across it and throw the kernel away."],
+   "pl": ["Pokrój mango", "Kiedy soczewica się gotuje, obierz mango i odkrój miąższ od pestki w kawałkach grubości palca. Jeśli pestka jest jeszcze miękka, możesz pokroić owoc razem z nią, trzeba tylko wyrzucić nasiono ze środka."]},
+  {"timer": null,
+   "en": ["Whisk the lentils smooth", "Beat the lentils with a hand whisk for a few seconds, until the soup is even and cloudy. It should run off the spoon like thin cream; add a little hot water if it is thicker than that."],
+   "pl": ["Rozbij soczewicę", "Przez chwilę ubijaj soczewicę trzepaczką prosto w garnku, aż zupa będzie jednolita i mętna. Powinna spływać z łyżki jak rzadka śmietanka. Jeśli jest gęstsza, dolej odrobinę gorącej wody."]},
+  {"timer": 12,
+   "en": ["Sour the soup", "Add the mango, green chillies, salt and sugar. Simmer for 10–12 minutes, until the mango is soft and its edges start to dissolve. Taste: the soup should be clearly sour, and the sugar is there only to round it off."],
+   "pl": ["Zakwaś zupę", "Dodaj mango, zielone chili, sól i cukier. Gotuj 10–12 minut na małym ogniu, aż mango zmięknie i zacznie się rozpadać na brzegach. Spróbuj: zupa ma być wyraźnie kwaśna, cukier tylko trochę ją łagodzi."]},
+  {"timer": 2,
+   "en": ["Sizzle the spices", "Heat the mustard oil in a small pan until it shimmers and loses its raw, pungent smell. Add the dried chillies and panch phoron; when the seeds crackle, after a few seconds, add the garlic and fry for 1–2 minutes, until golden brown."],
+   "pl": ["Usmaż przyprawy", "Na małej patelni mocno rozgrzej olej musztardowy, aż straci surowy, gryzący zapach. Wrzuć suszone papryczki i panch phoron. Po kilku sekundach, gdy nasiona zaczną strzelać, dodaj czosnek i smaż 1–2 minuty, aż się zezłoci."]},
+  {"timer": 2,
+   "en": ["Pour and cover", "Tip the oil with everything in it into the soup, standing back because it will spit. Cover at once and leave for 2 minutes to trap the aroma. Scatter with the coriander and serve hot or barely warm."],
+   "pl": ["Wlej olej do zupy", "Przelej olej ze wszystkimi dodatkami do garnka. Odsuń się, bo będzie pryskać. Od razu przykryj zupę i zostaw na 2 minuty, żeby zapach nie uciekł. Posyp kolendrą i podawaj gorącą albo ledwie ciepłą."]}
+ ]
+}

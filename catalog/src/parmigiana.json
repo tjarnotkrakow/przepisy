@@ -1,0 +1,77 @@
+{
+ "slug": "parmigiana",
+ "category": "Main",
+ "country": "Italy",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 85, "rest": 30},
+ "serves": 6,
+ "kcal_est": 390,
+ "en": {
+  "title": "Melanzane alla Parmigiana",
+  "subtitle": "Fried aubergine baked with tomato sauce, mozzarella and Parmigiano",
+  "cuisine": "Italian",
+  "tags": ["vegetables", "cheese", "oven", "make ahead"],
+  "intro": "Naples and Sicily both claim parmigiana, and every family there has its own way with it. This one is the classic: aubergine fried without batter, a thick tomato sauce, mozzarella, Parmigiano and a lot of basil. It tastes better warm than piping hot, and better still the next day.",
+  "chef_tip": "Tear the mozzarella and leave it in a sieve for half an hour, or the whey will make the bake watery. In Poland any mozzarella made from cow's milk will do, including the drier block sold for pizza. If you cook for strict vegetarians, choose a hard cheese made with microbial rennet instead of Parmigiano.",
+  "make_ahead": "Assemble up to 24 hours ahead, cover and keep in the fridge. Bake straight from cold, adding 10 minutes. Leftovers are good at room temperature or in a sandwich.",
+  "pairing": "A chilled white from Campania, such as Falanghina or Greco di Tufo.",
+  "inspired_by": "Home cooking of Campania"
+ },
+ "pl": {
+  "title": "Parmigiana di melanzane",
+  "subtitle": "Smażony bakłażan zapiekany z sosem pomidorowym, mozzarellą i parmezanem",
+  "cuisine": "włoska",
+  "tags": ["warzywa", "ser", "z piekarnika", "do zrobienia wcześniej"],
+  "intro": "Do parmigiany przyznają się i Neapol, i Sycylia, a każda rodzina robi ją tam trochę po swojemu. Ta jest klasyczna: bakłażan smażony bez panierki, gęsty sos pomidorowy, mozzarella, parmezan i dużo bazylii. Lepiej smakuje ciepła niż prosto z pieca, a najlepiej następnego dnia.",
+  "chef_tip": "Mozzarellę porwij i zostaw na sitku na pół godziny, bo inaczej puści wodę do zapiekanki. Wystarczy zwykła, z mleka krowiego, może być też ta w bloku do pizzy. Jeśli gotujesz dla ścisłych wegetarian, zamiast parmezanu wybierz twardy ser na podpuszczce mikrobiologicznej.",
+  "make_ahead": "Zapiekankę możesz złożyć do 24 godzin wcześniej i trzymać pod przykryciem w lodówce. Piecz ją prosto z lodówki, o 10 minut dłużej. Resztki są dobre na zimno, także w kanapce.",
+  "pairing": "Schłodzone białe wino z Kampanii, na przykład falanghina albo greco di tufo.",
+  "inspired_by": "kuchnia domowa Kampanii"
+ },
+ "ingredients": [
+  {"en": "For the aubergine", "pl": "Bakłażan", "items": [
+   [1000, "g", "aubergines", "sliced lengthwise 8 mm thick", "bakłażany", "pokrojone wzdłuż w plastry grubości 8 mm"],
+   [null, "", "fine sea salt", "for salting the slices", "drobna sól morska", "do posypania plastrów"],
+   [200, "ml", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"]
+  ]},
+  {"en": "For the tomato sauce", "pl": "Sos pomidorowy", "items": [
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "onion", "medium, finely diced", "cebula", "średnia, drobno pokrojona"],
+   [3, "", "garlic cloves", "thinly sliced", "ząbki czosnku", "cienko pokrojone"],
+   [800, "g", "tinned plum tomatoes", "", "pomidory całe z puszki", ""],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "freshly ground, to taste", "czarny pieprz", "świeżo mielony, do smaku"]
+  ]},
+  {"en": "To assemble", "pl": "Do przełożenia", "items": [
+   [250, "g", "fior di latte mozzarella", "torn and well drained", "mozzarella z mleka krowiego", "porwana i dobrze odsączona"],
+   [120, "g", "Parmigiano-Reggiano", "finely grated", "parmigiano reggiano", "drobno starty"],
+   [30, "g", "fresh basil leaves", "", "świeże liście bazylii", ""],
+   [2, "tbsp", "olive oil", "for the dish and for the top", "oliwa z oliwek", "do naczynia i na wierzch"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Salt the aubergine", "Layer the aubergine slices in a colander set over a bowl, sprinkling each layer with fine sea salt, about 1 tbsp in all. Put a plate and something heavy on top and leave for 30 minutes. Salted aubergine gives up some of its water, browns better and soaks up less oil."],
+   "pl": ["Posól bakłażany", "Ułóż plastry bakłażana warstwami w durszlaku ustawionym nad miską i każdą warstwę posyp solą, w sumie zużyj około 1 łyżki. Przykryj talerzem, obciąż i zostaw na 30 minut. Plastry puszczą wodę, dzięki czemu lepiej się zrumienią i wchłoną mniej oleju."]},
+  {"timer": 25,
+   "en": ["Make the tomato sauce", "Meanwhile, warm 2 tbsp of olive oil in a wide saucepan and soften the onion and garlic for about 4 minutes. Add the tomatoes, crush them with a spoon, then add the bay leaf, salt and pepper. Simmer uncovered for 25 minutes until thick. Take out the bay leaf and tear in a few of the basil leaves."],
+   "pl": ["Ugotuj sos pomidorowy", "W tym czasie rozgrzej w szerokim rondlu 2 łyżki oliwy i przez około 4 minuty zeszklij cebulę z czosnkiem. Dodaj pomidory, rozgnieć je łyżką, dorzuć liść laurowy, sól i pieprz. Gotuj bez przykrycia 25 minut, aż sos zgęstnieje. Wyjmij liść laurowy i dodaj kilka porwanych listków bazylii."]},
+  {"timer": null,
+   "en": ["Fry the aubergine", "Rinse the aubergine and press it dry between clean tea towels. Heat the sunflower oil in a large heavy frying pan to 175°C; a cube of bread should start sizzling at once. Fry the slices in batches for 2–3 minutes on each side until golden brown, then drain on a wire rack."],
+   "pl": ["Usmaż bakłażany", "Opłucz plastry bakłażana i dokładnie osusz, dociskając je między czystymi ściereczkami. Na dużej patelni z grubym dnem rozgrzej olej do 175°C. Wrzucona kostka chleba powinna od razu zaskwierczeć. Smaż partiami po 2–3 minuty z każdej strony na złotobrązowy kolor. Odsącz na kratce."]},
+  {"timer": null,
+   "en": ["Start layering", "Heat the oven to 190°C fan. Brush a 24 × 20 cm baking dish with a little of the remaining olive oil and spread a thin layer of tomato sauce over the base. Cover with a third of the aubergine, slightly overlapping, then add a layer of sauce and a third of the mozzarella, Parmigiano and basil."],
+   "pl": ["Ułóż pierwszą warstwę", "Nagrzej piekarnik do 190°C z termoobiegiem. Naczynie o wymiarach 24 × 20 cm posmaruj odrobiną pozostałej oliwy i rozprowadź na dnie cienką warstwę sosu. Ułóż na zakładkę jedną trzecią bakłażana, na nim sos oraz po jednej trzeciej mozzarelli, parmezanu i bazylii."]},
+  {"timer": null,
+   "en": ["Build the remaining layers", "Make two more layers in the same way, pressing each one down gently. Finish with tomato sauce and the last of the Parmigiano rather than basil, which would burn. Drizzle with the rest of the olive oil."],
+   "pl": ["Ułóż kolejne warstwy", "Tak samo ułóż jeszcze dwie warstwy, każdą lekko dociskając. Ostatnią przykryj sosem i resztą parmezanu, a bazylię schowaj pod spodem, bo na wierzchu by się przypaliła. Skrop resztą oliwy."]},
+  {"timer": 35,
+   "en": ["Bake", "Bake for 35 minutes until the sauce is bubbling and the top is browned in patches. For a darker crust, switch on the grill for the last 3 minutes and keep an eye on it."],
+   "pl": ["Upiecz", "Piecz 35 minut, aż sos zacznie bulgotać, a wierzch miejscami się zrumieni. Jeśli lubisz mocniej przypieczoną skórkę, na ostatnie 3 minuty włącz grill i pilnuj, żeby nic się nie przypaliło."]},
+  {"timer": 30,
+   "en": ["Rest before serving", "Leave the parmigiana to stand for 20–30 minutes. Straight from the oven it falls apart; once it has cooled a little it cuts into neat pieces and tastes of more than just hot cheese."],
+   "pl": ["Odstaw przed podaniem", "Zostaw parmigianę na 20–30 minut. Prosto z piekarnika się rozpada, a gdy trochę przestygnie, daje się równo pokroić i lepiej smakuje."]}
+ ]
+}

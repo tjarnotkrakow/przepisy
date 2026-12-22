@@ -1,0 +1,75 @@
+{
+ "slug": "glamorgan-sausages",
+ "category": "Main",
+ "country": "United Kingdom",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 22, "rest": 45},
+ "serves": 4,
+ "kcal_est": 550,
+ "en": {
+  "title": "Glamorgan Sausages",
+  "subtitle": "Crisp Welsh sausages made with cheese and leeks instead of meat",
+  "cuisine": "British",
+  "tags": ["cheese", "vegetables", "fried"],
+  "intro": "There is no meat in these sausages from south Wales: they are made of crumbly Caerphilly cheese, soft leeks and breadcrumbs, with a little mustard for bite. Outside they are as crisp as a good croquette, inside they are soft and slightly tangy. Serve them for supper with tomato chutney and a green salad.",
+  "chef_tip": "Caerphilly is a young, crumbly, lemony cheese. If you cannot find it, use Cheshire or Wensleydale, or 150 g of mild Cheddar mixed with 50 g of feta. With feta, leave the salt out of the mixture.",
+  "make_ahead": "The coated sausages keep in the fridge for up to 24 hours. Fry them just before serving.",
+  "pairing": "A dry cider or a pale ale; without alcohol, sparkling water with lemon or a sharp apple juice.",
+  "inspired_by": "Welsh home cooking"
+ },
+ "pl": {
+  "title": "Kiełbaski z Glamorgan",
+  "subtitle": "Chrupiące walijskie kiełbaski bez mięsa, z sera i duszonego pora",
+  "cuisine": "brytyjska",
+  "tags": ["ser", "warzywa", "smażone"],
+  "intro": "W tych kiełbaskach z południowej Walii nie ma ani grama mięsa. Robi się je z kruchego sera caerphilly, miękkiego pora i bułki tartej, a odrobina musztardy dodaje im ostrości. Z wierzchu chrupią jak dobry krokiet, w środku są miękkie i lekko kwaskowe. Podane z chutneyem pomidorowym i zieloną sałatą wystarczą za cały obiad.",
+  "chef_tip": "Caerphilly to młody, kruchy ser o lekko cytrynowym smaku, w Polsce trudno dostępny. Zastąp go mieszanką 150 g łagodnego cheddara i 50 g fety, ale wtedy nie dodawaj już soli do masy.",
+  "make_ahead": "Opanierowane kiełbaski mogą czekać w lodówce do 24 godzin. Usmaż je tuż przed podaniem.",
+  "pairing": "Wytrawny cydr albo jasne ale, a bez alkoholu woda gazowana z cytryną lub kwaśny sok jabłkowy.",
+  "inspired_by": "walijska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the sausages", "pl": "Kiełbaski", "items": [
+   [2, "", "leeks", "white and pale green parts only, about 250 g in total", "pory", "tylko białe i jasnozielone części, łącznie około 250 g"],
+   [1, "tbsp", "sunflower oil", "for the leeks", "olej słonecznikowy", "do pora"],
+   [200, "g", "Caerphilly cheese", "coarsely grated", "ser caerphilly", "starty na grubych oczkach"],
+   [80, "g", "breadcrumbs", "fine, dried", "bułka tarta", "drobna, sucha"],
+   [1, "", "egg", "beaten", "jajko", "roztrzepane"],
+   [2, "tbsp", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [1, "tsp", "English mustard", "or another hot mustard", "musztarda angielska", "albo inna ostra"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [null, "", "black pepper", "freshly ground, to taste", "czarny pieprz", "świeżo mielony, do smaku"]
+  ]},
+  {"en": "For coating and frying", "pl": "Panierka i smażenie", "items": [
+   [3, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [1, "", "egg", "beaten", "jajko", "roztrzepane"],
+   [60, "g", "breadcrumbs", "dried, for coating", "bułka tarta", "do panierowania"],
+   [200, "ml", "sunflower oil", "for shallow frying", "olej słonecznikowy", "do smażenia"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "tbsp", "tomato chutney", "", "chutney pomidorowy", ""],
+   [100, "g", "mixed salad leaves", "", "mieszanka sałat", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Soften the leeks", "Halve the leeks lengthways, rinse out any grit and slice them finely. Heat 1 tbsp of oil in a frying pan over low heat and cook the leeks with a pinch of the salt for 10–12 minutes, stirring, until completely soft but not coloured. Tip onto a plate and leave to cool for 15 minutes."],
+   "pl": ["Podduś pory", "Pory przekrój wzdłuż, dokładnie wypłucz z nich piasek i drobno pokrój. Na patelni na małym ogniu rozgrzej 1 łyżkę oleju, dodaj pory i szczyptę z odmierzonej soli. Duś 10–12 minut, mieszając, aż będą zupełnie miękkie, ale się nie zrumienią. Przełóż na talerz i studź 15 minut."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Squeeze any liquid out of the leeks. In a bowl, mix them with the cheese, 80 g of breadcrumbs, one beaten egg, the parsley, mustard, the rest of the salt and plenty of black pepper. The mixture should hold together when you press it; if it is too wet, add another spoonful of breadcrumbs."],
+   "pl": ["Wymieszaj masę", "Pory odciśnij z płynu. W misce wymieszaj je z serem, 80 g bułki tartej, jednym jajkiem, natką, musztardą, resztą soli i sporą ilością pieprzu. Masa powinna się kleić, gdy ściśniesz ją w dłoni. Jeśli jest zbyt mokra, dosyp łyżkę bułki."]},
+  {"timer": 30,
+   "en": ["Shape and chill", "With damp hands, shape the mixture into 8 sausages, about 9 cm long and 3 cm thick. Lay them on a tray and chill for 30 minutes, so that they keep their shape in the pan."],
+   "pl": ["Uformuj i schłodź", "Zwilżonymi dłońmi uformuj z masy 8 kiełbasek długości około 9 cm i grubości 3 cm. Ułóż je na tacy i wstaw na 30 minut do lodówki. Schłodzone nie rozpadną się na patelni."]},
+  {"timer": null,
+   "en": ["Coat the sausages", "Put the flour, the second beaten egg and 60 g of breadcrumbs in three shallow dishes. Roll each sausage in the flour, then in the egg and finally in the breadcrumbs, pressing them on lightly."],
+   "pl": ["Opanieruj", "Do trzech płytkich talerzy wsyp mąkę, wlej drugie roztrzepane jajko i wsyp 60 g bułki tartej. Każdą kiełbaskę obtocz kolejno w mące, jajku i bułce, lekko dociskając panierkę."]},
+  {"timer": 10,
+   "en": ["Fry until golden", "Heat 200 ml of oil in a frying pan to about 170°C: a breadcrumb dropped in should sizzle at once. Fry the sausages in two batches for about 5 minutes each, turning them gently, until golden brown on all sides. Drain on a wire rack."],
+   "pl": ["Usmaż na złoto", "Na patelni rozgrzej 200 ml oleju do około 170°C. Wrzucony okruszek bułki powinien od razu zaskwierczeć. Smaż kiełbaski w dwóch partiach, każdą około 5 minut, delikatnie obracając, aż zrumienią się ze wszystkich stron. Odsącz na kratce."]},
+  {"timer": null,
+   "en": ["Serve hot", "Serve two sausages per person straight away, with a spoonful of tomato chutney and a handful of salad leaves."],
+   "pl": ["Podaj od razu", "Podawaj gorące, po dwie kiełbaski na osobę, z łyżką chutneya pomidorowego i garścią sałaty."]}
+ ]
+}

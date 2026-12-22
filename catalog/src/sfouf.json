@@ -1,0 +1,69 @@
+{
+ "slug": "sfouf",
+ "category": "Dessert",
+ "country": "Lebanon",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 35, "rest": 60},
+ "serves": 12,
+ "kcal_est": 365,
+ "en": {
+  "title": "Sfouf",
+  "subtitle": "Yellow semolina cake with turmeric, aniseed and pine nuts, made without eggs",
+  "cuisine": "Lebanese",
+  "tags": ["cake", "nuts", "picnic", "budget"],
+  "intro": "The colour comes from turmeric, and plenty of it, though in the finished cake you mostly taste aniseed and the sesame from the tin. Sfouf has no eggs, no butter and no syrup. It is an everyday tray cake, a little crumbly, sold by the diamond in bakeries and brought out at home when somebody drops in for coffee.",
+  "chef_tip": "Tahini in place of butter on the tin is not just for show: it stops the cake sticking and leaves a thin sesame crust underneath. Use fine semolina, not the coarse kind for couscous. Turmeric stains, so keep the batter away from wooden boards and light cloths.",
+  "make_ahead": "In a closed tin it stays soft for 4 days, and it is better on the second. It freezes for 2 months, cut into pieces.",
+  "pairing": "Strong Arabic coffee with cardamom, or a glass of cold milk.",
+  "inspired_by": "home baking in Lebanon"
+ },
+ "pl": {
+  "title": "Sfouf",
+  "subtitle": "Żółte ciasto z kaszy manny z kurkumą, anyżem i orzeszkami piniowymi, bez jajek",
+  "cuisine": "libańska",
+  "tags": ["ciasto", "orzechy", "na piknik", "tanie"],
+  "intro": "Kolor daje kurkuma. Idzie jej tu cała łyżka, a mimo to po upieczeniu czuć głównie anyż i sezam z formy. W sfouf nie ma jajek, masła ani syropu. To zwyczajne ciasto z blachy, lekko kruche, na co dzień. W Libanie piekarnie sprzedają je w rombach, a w domu wyciąga się je, kiedy ktoś wpadnie na kawę.",
+  "chef_tip": "Formę smaruje się tahini, a nie masłem. Dzięki temu ciasto nie przywiera, a od spodu ma cienką sezamową skórkę. Kup zwykłą, drobną kaszę mannę. Kurkuma mocno barwi, więc uważaj na drewniane deski i jasne ściereczki.",
+  "make_ahead": "W zamkniętym pudełku będzie miękkie przez 4 dni, a najlepsze jest na drugi dzień. Pokrojone można zamrozić na 2 miesiące.",
+  "pairing": "Mocna kawa po arabsku z kardamonem albo szklanka zimnego mleka.",
+  "inspired_by": "domowe wypieki z Libanu"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [280, "g", "semolina", "fine", "kasza manna", "drobna"],
+   [160, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "tbsp", "ground turmeric", "level", "kurkuma", "płaska łyżka"],
+   [1, "tbsp", "aniseed", "ground", "anyż", "zmielony"],
+   [2.5, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [250, "g", "granulated sugar", "", "cukier", ""],
+   [330, "ml", "whole milk", "at room temperature", "mleko 3,2%", "w temperaturze pokojowej"],
+   [160, "ml", "sunflower oil", "", "olej słonecznikowy", ""]
+  ]},
+  {"en": "For the tin and the top", "pl": "Forma i wierzch", "items": [
+   [1.5, "tbsp", "tahini", "", "tahini", ""],
+   [30, "g", "pine nuts", "", "orzeszki piniowe", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the tin", "Heat the oven to 170°C fan. Spread the tahini over the base and sides of a 20 × 30 cm tin with a brush or your fingers, in a thin, even layer."],
+   "pl": ["Przygotuj formę", "Rozgrzej piekarnik do 170°C z termoobiegiem. Blaszkę o wymiarach 20 × 30 cm wysmaruj tahini, spód i boki, cienko i równo. Najłatwiej zrobić to pędzelkiem albo palcami."]},
+  {"timer": null,
+   "en": ["Mix the dry ingredients", "Whisk the semolina, flour, turmeric, aniseed, baking powder and salt in a large bowl until the colour is even, with no orange streaks of turmeric."],
+   "pl": ["Wymieszaj suche składniki", "Do dużej miski wsyp kaszę mannę, mąkę, kurkumę, anyż, proszek do pieczenia i sól. Mieszaj trzepaczką, aż kolor będzie jednolity, bez pomarańczowych smug kurkumy."]},
+  {"timer": 3,
+   "en": ["Dissolve the sugar", "In a second bowl stir the sugar into the milk for 2–3 minutes, until you no longer feel grains at the bottom. Whisk in the sunflower oil."],
+   "pl": ["Rozpuść cukier", "W drugiej misce mieszaj mleko z cukrem 2–3 minuty, aż na dnie nie będzie czuć kryształków. Wlej olej i roztrzep."]},
+  {"timer": 5,
+   "en": ["Make the batter", "Pour the wet mixture into the dry one and whisk just until smooth. The batter is quite runny. Pour it into the tin and leave for 5 minutes, so the semolina begins to swell and the pine nuts will not sink."],
+   "pl": ["Połącz składniki", "Wlej płynne składniki do suchych i wymieszaj tylko do połączenia, żeby nie było grudek. Ciasto będzie dość rzadkie. Przelej je do formy i odczekaj 5 minut. Kasza zacznie pęcznieć i orzeszki nie opadną na dno."]},
+  {"timer": 35,
+   "en": ["Bake the cake", "Scatter the pine nuts over the top, or set one where the middle of each diamond will be. Bake for 30–35 minutes, until the edges are golden brown and a skewer comes out dry."],
+   "pl": ["Upiecz ciasto", "Rozsyp orzeszki piniowe po wierzchu albo ułóż po jednym tam, gdzie wypadnie środek każdego rombu. Piecz 30–35 minut, aż brzegi się zrumienią, a patyczek wyjęty z ciasta będzie suchy."]},
+  {"timer": 55,
+   "en": ["Cool and cut", "Leave the cake in the tin for about 55 minutes, until barely warm; cut hot, it crumbles. Cut it into about 24 small diamonds and serve 2 to each person."],
+   "pl": ["Wystudź i pokrój", "Zostaw ciasto w formie na około 55 minut, aż będzie ledwie ciepłe. Krojone na gorąco się kruszy. Pokrój na mniej więcej 24 małe romby i podawaj po 2 na osobę."]}
+ ]
+}

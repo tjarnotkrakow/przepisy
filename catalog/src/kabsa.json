@@ -1,0 +1,93 @@
+{
+ "slug": "kabsa",
+ "category": "Main",
+ "country": "Saudi Arabia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 85, "rest": 10},
+ "serves": 6,
+ "kcal_est": 990,
+ "en": {
+  "title": "Kabsa",
+  "subtitle": "Chicken and basmati rice cooked in spiced tomato broth, with almonds and raisins",
+  "cuisine": "Saudi",
+  "tags": ["chicken", "rice", "sharing", "for guests"],
+  "intro": "Friday lunch in Saudi Arabia usually means a tray of kabsa in the middle and everyone sitting round it, eating with the right hand. The rice is cooked in the chicken broth, so each grain tastes of tomato, cardamom and dried lime. Daqqus, a sharp tomato and chilli sauce, is passed round separately.",
+  "chef_tip": "Measure the broth before the rice goes in: 750 ml for 500 g of soaked basmati gives separate grains. Dried black limes come from Middle Eastern shops; two strips of lemon zest and a squeeze of juice will do instead.",
+  "make_ahead": "Daqqus keeps for 4 days in the fridge. The chicken can be simmered the day before and chilled in its broth, which leaves only the rice and the browning. Chill leftover rice quickly and eat it within a day.",
+  "pairing": "Cold laban or kefir and a cucumber salad; cardamom coffee and dates afterwards.",
+  "inspired_by": "Saudi family Friday lunch"
+ },
+ "pl": {
+  "title": "Kabsa",
+  "subtitle": "Kurczak i ryż basmati gotowane w pomidorowym wywarze z przyprawami, z migdałami i rodzynkami",
+  "cuisine": "saudyjska",
+  "tags": ["kurczak", "ryż", "do dzielenia się", "dla gości"],
+  "intro": "W piątek w południe saudyjska rodzina siada wokół wielkiej tacy kabsy i wszyscy jedzą z niej razem, prawą ręką. Ryż nie jest tu dodatkiem do kurczaka. Gotuje się w jego wywarze i przechodzi smakiem pomidorów, kardamonu i suszonej limonki. Osobno krąży miseczka z daqqusem, ostrym sosem z pomidorów i chili.",
+  "chef_tip": "Zmierz wywar, zanim wsypiesz ryż: na 500 g namoczonego basmati potrzeba 750 ml, wtedy wyjdzie sypki. Czarne suszone limonki kupisz w sklepach arabskich, a zastąpią je dwa paski skórki z cytryny i trochę soku.",
+  "make_ahead": "Daqqus wytrzyma w lodówce 4 dni. Kurczaka możesz ugotować dzień wcześniej i schłodzić w wywarze, wtedy zostanie tylko ryż i rumienienie. Resztki ryżu szybko schłodź i zjedz najdalej następnego dnia.",
+  "pairing": "Zimny laban albo kefir i sałatka z ogórka, a na koniec kawa z kardamonem i daktyle.",
+  "inspired_by": "piątkowy obiad w saudyjskim domu"
+ },
+ "ingredients": [
+  {"en": "For the chicken and broth", "pl": "Kurczak i wywar", "items": [
+   [1800, "g", "chicken legs", "6 pieces, about 300 g each", "ćwiartki z kurczaka", "6 sztuk po ok. 300 g"],
+   [2, "tbsp", "ghee", "", "ghee", ""],
+   [2, "", "onions", "about 150 g each, thinly sliced", "cebule", "po ok. 150 g, w cienkich piórkach"],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [300, "g", "tomatoes", "chopped", "pomidory", "pokrojone w kostkę"],
+   [2, "", "carrots", "about 100 g each, coarsely grated", "marchewki", "po ok. 100 g, starte na grubych oczkach"],
+   [1200, "ml", "water", "", "woda", ""],
+   [2.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the spices", "pl": "Przyprawy", "items": [
+   [2, "", "dried limes", "black, pierced a few times", "suszone limonki", "czarne, nakłute w kilku miejscach"],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [6, "", "green cardamom pods", "lightly crushed", "strąków zielonego kardamonu", "lekko zgniecionych"],
+   [4, "", "cloves", "", "goździki", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [1.5, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1.5, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [500, "g", "basmati rice", "", "ryż basmati", ""],
+   [1, "tbsp", "ghee", "", "ghee", ""],
+   [60, "g", "blanched almonds", "", "migdały blanszowane", ""],
+   [50, "g", "raisins", "", "rodzynki", ""]
+  ]},
+  {"en": "For the daqqus", "pl": "Sos daqqus", "items": [
+   [1, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [2, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [2, "", "green chillies", "finely chopped", "zielone papryczki chili", "drobno posiekane"],
+   [300, "g", "tomatoes", "grated, skins discarded", "pomidory", "starte, bez skórki"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [10, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Fry the base", "Melt 2 tablespoons of ghee in a wide, heavy pot and fry the onions for 12 minutes, until deep golden. Add the 4 garlic cloves, tomato purée, dried limes, cinnamon stick, cardamom pods, cloves, bay leaves, cumin, ground coriander and black pepper. Stir for 2 minutes, until fragrant."],
+   "pl": ["Usmaż cebulę z przyprawami", "W szerokim garnku z grubym dnem rozgrzej 2 łyżki ghee i smaż cebulę 12 minut, aż będzie mocno złota. Dodaj 4 ząbki czosnku, koncentrat, suszone limonki, cynamon, strąki kardamonu, goździki, liście laurowe, kumin, mieloną kolendrę i pieprz. Mieszaj 2 minuty, aż przyprawy mocno zapachną."]},
+  {"timer": 35,
+   "en": ["Simmer the chicken", "Add the chopped tomatoes, carrots, chicken legs, water and 2½ teaspoons of salt. Bring to the boil, skim, then cover and simmer for 35 minutes, until the chicken is tender. Meanwhile rinse the rice well and soak it in cold water for 30 minutes."],
+   "pl": ["Ugotuj kurczaka", "Włóż pokrojone pomidory, marchewkę i kurczaka, wlej wodę i wsyp 2½ łyżeczki soli. Zagotuj, zbierz szumowiny i gotuj pod przykryciem na małym ogniu 35 minut, aż mięso zmięknie. W tym czasie dobrze wypłucz ryż i namocz go na 30 minut w zimnej wodzie."]},
+  {"timer": 15,
+   "en": ["Brown the skin", "Heat the oven to 220°C fan. Lift out the chicken, lay it skin side up on a tray and roast for 12–15 minutes, until the skin is brown and the thickest part is at least 74°C inside. Cover loosely with foil and keep warm."],
+   "pl": ["Zrumień skórkę", "Rozgrzej piekarnik do 220°C z termoobiegiem. Wyjmij kurczaka z wywaru, ułóż na blasze skórą do góry i piecz 12–15 minut, aż skórka zbrązowieje, a mięso w najgrubszym miejscu będzie miało co najmniej 74°C. Przykryj luźno folią, żeby kurczak nie wystygł."]},
+  {"timer": 17,
+   "en": ["Cook the rice", "Measure the broth: you need 750 ml of liquid, with the vegetables and spices left in the pot. Set any extra aside. Bring back to the boil, add the drained rice and cook uncovered for 5 minutes, until little holes appear. Cover tightly and cook on the lowest heat for 12 minutes."],
+   "pl": ["Ugotuj ryż", "Zmierz wywar: potrzebujesz 750 ml płynu, a warzywa i przyprawy zostają w garnku. Nadmiar odlej. Zagotuj, wsyp odcedzony ryż i gotuj bez przykrycia 5 minut, aż na powierzchni pojawią się dziurki. Szczelnie przykryj i trzymaj 12 minut na najmniejszym ogniu."]},
+  {"timer": 10,
+   "en": ["Let it stand", "Take the pot off the heat and leave it covered for 10 minutes. Meanwhile fry the almonds in 1 tablespoon of ghee until golden, add the raisins and take them off the heat as soon as they puff up."],
+   "pl": ["Odstaw ryż", "Zdejmij garnek z ognia i nie odkrywaj przez 10 minut. Na 1 łyżce ghee zrumień migdały, dorzuć rodzynki i od razu zdejmij z ognia, gdy tylko spęcznieją."]},
+  {"timer": 10,
+   "en": ["Make the daqqus", "Warm the olive oil and fry the 2 garlic cloves and the green chillies for 1 minute. Add the grated tomatoes and ½ teaspoon of salt and simmer for 8–9 minutes, until thick. Finish with the lemon juice and coriander."],
+   "pl": ["Zrób daqqus", "Na oliwie smaż przez 1 minutę 2 ząbki czosnku i zielone chili. Dodaj starte pomidory i ½ łyżeczki soli, gotuj 8–9 minut, aż sos zgęstnieje. Na koniec wlej sok z cytryny i wsyp kolendrę."]},
+  {"timer": null,
+   "en": ["Pile it on a platter", "Fluff the rice with a fork and turn it onto a large platter, picking out the whole spices you can see. Put the chicken on top, scatter with the almonds and raisins and serve the daqqus on the side."],
+   "pl": ["Wyłóż na półmisek", "Spulchnij ryż widelcem i wyłóż na duży półmisek, wybierając po drodze całe przyprawy. Na wierzchu ułóż kurczaka, posyp migdałami i rodzynkami. Daqqus podaj w osobnej miseczce."]}
+ ]
+}

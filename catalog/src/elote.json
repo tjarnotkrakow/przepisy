@@ -1,0 +1,61 @@
+{
+ "slug": "elote",
+ "category": "Starter",
+ "country": "Mexico",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 15, "rest": 0},
+ "serves": 4,
+ "kcal_est": 375,
+ "en": {
+  "title": "Elote",
+  "subtitle": "Grilled corn on the cob with chilli and lime mayonnaise and salty cheese",
+  "cuisine": "Mexican",
+  "tags": ["street food", "grill", "summer", "cheese"],
+  "intro": "In Mexico you buy elote from a street cart: hot corn on a stick, spread with mayonnaise and cream, rolled in salty cheese and dusted with chilli. The sweet kernels can take all of it. Have napkins ready, because there is no tidy way to eat it.",
+  "chef_tip": "Out of season, use the vacuum-packed cooked cobs sold in most Polish supermarkets. Pat them dry and grill for about 5 minutes, only until they get brown spots.",
+  "make_ahead": "The sauce keeps for 2 days in the fridge and the cheese can be crumbled in advance. Grill the corn just before eating.",
+  "pairing": "Cold lager with lime or watermelon blended with water and ice.",
+  "inspired_by": "street food carts of Mexico City"
+ },
+ "pl": {
+  "title": "Elote",
+  "subtitle": "Kukurydza z grilla z majonezem, chili, limonką i słonym serem",
+  "cuisine": "meksykańska",
+  "tags": ["street food", "z grilla", "lato", "ser"],
+  "intro": "Elote kupuje się w Meksyku prosto z ulicznego wózka: gorącą kolbę na patyku smaruje się majonezem ze śmietaną, obtacza w słonym serze i posypuje chili. Słodka kukurydza dobrze znosi tyle dodatków. Przygotuj serwetki, bo elegancko zjeść się tego nie da.",
+  "chef_tip": "Poza sezonem kup ugotowane kolby pakowane próżniowo, bez trudu znajdziesz je w supermarkecie. Osusz je i grilluj około 5 minut, tylko do zrumienienia.",
+  "make_ahead": "Sos postoi w lodówce 2 dni, a ser też można pokruszyć wcześniej. Kukurydzę grilluj tuż przed jedzeniem.",
+  "pairing": "Zimny lager z limonką albo arbuz zmiksowany z wodą i lodem.",
+  "inspired_by": "uliczne wózki z jedzeniem w mieście Meksyk"
+ },
+ "ingredients": [
+  {"en": "For the corn", "pl": "Kukurydza", "items": [
+   [4, "", "corn cobs", "husks removed", "kolby kukurydzy", "obrane z liści"],
+   [2, "tbsp", "vegetable oil", "", "olej roślinny", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the sauce and topping", "pl": "Sos i dodatki", "items": [
+   [4, "tbsp", "mayonnaise", "", "majonez", ""],
+   [3, "tbsp", "crème fraîche", "or thick sour cream", "crème fraîche", "lub gęsta śmietana 18%"],
+   [2, "", "limes", "", "limonki", ""],
+   [80, "g", "cotija cheese", "or feta, finely crumbled", "ser cotija", "lub feta, drobno pokruszony"],
+   [1, "tsp", "chilli powder", "mild, such as ancho", "chili mielone", "łagodne, np. ancho"],
+   [10, "g", "coriander leaves", "chopped", "listki kolendry", "posiekane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the sauce", "Stir together the mayonnaise, crème fraîche, the juice of half a lime and half the chilli powder. Cut the rest of the limes into wedges. Spread the crumbled cheese on a large plate."],
+   "pl": ["Wymieszaj sos", "Wymieszaj majonez z crème fraîche, sokiem z połowy limonki i połową chili. Resztę limonek pokrój w cząstki. Pokruszony ser rozsyp na dużym talerzu."]},
+  {"timer": null,
+   "en": ["Heat the grill", "Heat a barbecue or a cast-iron griddle pan until very hot. Pat the corn dry, brush it with the oil and sprinkle with the salt."],
+   "pl": ["Rozgrzej grill", "Mocno rozgrzej grill albo żeliwną patelnię grillową. Kukurydzę osusz, posmaruj olejem i posyp solą."]},
+  {"timer": 15,
+   "en": ["Grill the corn", "Lay the cobs on the grill and cook for 12–15 minutes, turning every 2–3 minutes. The kernels should be tender, with dark brown spots on all sides."],
+   "pl": ["Upiecz kukurydzę", "Ułóż kolby na grillu i piecz 12–15 minut, obracając co 2–3 minuty. Ziarna mają być miękkie i ze wszystkich stron mocno przyrumienione."]},
+  {"timer": null,
+   "en": ["Coat and serve", "Brush the hot corn with the sauce straight away and roll it in the cheese, pressing lightly. Sprinkle with the rest of the chilli powder and the coriander. Serve at once, with lime wedges to squeeze over."],
+   "pl": ["Posmaruj i podaj", "Jeszcze gorące kolby posmaruj sosem i obtocz w serze, lekko dociskając. Posyp resztą chili i kolendrą. Podaj od razu, z cząstkami limonki do wyciśnięcia."]}
+ ]
+}

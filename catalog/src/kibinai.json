@@ -1,0 +1,71 @@
+{
+ "slug": "kibinai",
+ "category": "Starter",
+ "country": "Lithuania",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 60, "cook": 35, "rest": 70},
+ "serves": 10,
+ "kcal_est": 450,
+ "en": {
+  "title": "Kibinai",
+  "subtitle": "Karaim pasties from Trakai with chopped lamb and onion in soured cream shortcrust",
+  "cuisine": "Lithuanian",
+  "tags": ["pastry", "lamb", "picnic", "make ahead"],
+  "intro": "The Karaim came to Trakai from Crimea in the time of Grand Duke Vytautas, and their half-moon pasties are still what everyone eats after walking around the island castle. The meat is chopped with a knife, never minced, and goes in raw, so it cooks in its own juice and the onion’s inside the pastry. Hold a kibinas upright and bite the top off first, or the juice will run down your sleeve.",
+  "chef_tip": "Choose lamb with some fat on it, or add 50 g of lamb fat to very lean meat. Half-freezing the shoulder for 30 minutes makes it much easier to cut into tiny cubes.",
+  "make_ahead": "Freeze the shaped, unglazed kibinai on a tray and bake from frozen at 170°C fan for about 45 minutes. Baked ones keep for 2 days in the fridge and warm up well in the oven.",
+  "pairing": "A cup of hot clear broth, as in Trakai, or bread kvass.",
+  "inspired_by": "the Karaim kitchens of Trakai"
+ },
+ "pl": {
+  "title": "Kibiny",
+  "subtitle": "Karaimskie pieczone pierogi z Trok z siekaną jagnięciną i cebulą",
+  "cuisine": "litewska",
+  "tags": ["wypieki", "jagnięcina", "na piknik", "do zrobienia wcześniej"],
+  "intro": "Kto był w Trokach, ten po spacerze wokół zamku jadł kibiny. Przywędrowały tam z Karaimami, których z Krymu sprowadził wielki książę Witold. Mięso kroi się nożem, nie miele, i zawija na surowo, więc dusi się we własnym sosie razem z cebulą. Trzymaj kibin pionowo i zacznij od góry, inaczej sok poleci po rękawie.",
+  "chef_tip": "Najlepsza jest łopatka z odrobiną tłuszczu. Do bardzo chudego mięsa dodaj 50 g jagnięcego łoju. Włóż łopatkę na 30 minut do zamrażarki, a pokroisz ją w drobną kostkę bez męki.",
+  "make_ahead": "Ulepione, jeszcze nieposmarowane kibiny zamroź na tacy i piecz bez rozmrażania około 45 minut w 170°C z termoobiegiem. Upieczone wytrzymają w lodówce 2 dni, odgrzewaj je w piekarniku.",
+  "pairing": "Filiżanka gorącego bulionu, tak jak podają w Trokach, albo kwas chlebowy.",
+  "inspired_by": "kuchnia Karaimów z Trok"
+ },
+ "ingredients": [
+  {"en": "For the pastry", "pl": "Ciasto", "items": [
+   [400, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "typ 500, i trochę do podsypania"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [200, "g", "unsalted butter", "cold, cubed", "masło", "zimne, pokrojone w kostkę"],
+   [150, "g", "sour cream", "cold", "kwaśna śmietana 18%", "zimna"],
+   [1, "", "egg", "", "jajko", ""]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [500, "g", "lamb shoulder", "boneless; mutton is traditional too", "łopatka jagnięca", "bez kości; równie tradycyjna jest baranina"],
+   [2, "", "onions", "about 100 g each", "cebule", "po ok. 100 g"],
+   [80, "ml", "lamb stock", "cold; beef stock also works", "bulion jagnięcy", "zimny; może być wołowy"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "coarsely ground", "czarny pieprz mielony", "grubo zmielony"]
+  ]},
+  {"en": "For the glaze", "pl": "Do posmarowania", "items": [
+   [1, "", "egg", "beaten", "jajko", "rozbełtane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Make the pastry", "Mix the flour with 1 teaspoon of salt and rub in the butter until only pea-sized pieces are left. Add the soured cream and 1 egg and bring together quickly into a soft dough. Do not knead it for long. Wrap and chill for 1 hour."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z 1 łyżeczką soli i posiekaj z masłem, aż zostaną grudki wielkości ziaren grochu. Dodaj śmietanę i 1 jajko, po czym szybko zlep miękkie ciasto. Nie wyrabiaj go długo. Zawiń i włóż do lodówki na 1 godzinę."]},
+  {"timer": null,
+   "en": ["Chop the filling", "Cut the lamb into cubes of about 5 mm with a sharp knife. Chop the onions just as finely. Mix both with the 1.5 teaspoons of salt, the pepper and the cold stock, and stir until the meat has taken up the liquid. Keep in the fridge."],
+   "pl": ["Posiekaj farsz", "Ostrym nożem pokrój jagnięcinę w kostkę około 5 mm. Równie drobno posiekaj cebulę. Dodaj 1,5 łyżeczki soli, pieprz i zimny bulion i mieszaj, aż mięso wciągnie płyn. Trzymaj w lodówce."]},
+  {"timer": null,
+   "en": ["Roll out the rounds", "Heat the oven to 180°C fan and line two trays with baking paper. Divide the dough into 10 pieces of about 80 g, shape into balls and roll each one on a floured board into a 14 cm round, slightly thinner at the edges than in the middle."],
+   "pl": ["Rozwałkuj krążki", "Nagrzej piekarnik do 180°C z termoobiegiem, dwie blachy wyłóż papierem. Podziel ciasto na 10 kawałków po około 80 g i uformuj kulki. Każdą rozwałkuj na podsypanej mąką stolnicy na krążek o średnicy 14 cm, na brzegach odrobinę cieńszy niż pośrodku."]},
+  {"timer": null,
+   "en": ["Fill and braid", "Put about 75 g of filling on one half of each round and fold the other half over. Press the edges together firmly. Starting at one corner, fold the edge over itself in small overlapping pleats, so that it looks like a rope. This braid is what keeps the juice in."],
+   "pl": ["Nałóż farsz i zapleć", "Na połowę każdego krążka nałóż około 75 g farszu, przykryj drugą połową i mocno sklej brzegi. Zacznij od rogu i zawijaj brzeg w małe zakładki, jedną na drugą, aż powstanie warkoczyk podobny do sznurka. To on zatrzymuje sok w środku."]},
+  {"timer": 35,
+   "en": ["Glaze and bake", "Set the kibinai on the trays, brush with the beaten egg and prick the top of each once with a fork. Bake for 30–35 minutes, swapping the trays halfway, until the pastry is deep golden and the filling has reached 74°C."],
+   "pl": ["Posmaruj i upiecz", "Ułóż kibiny na blachach, posmaruj rozbełtanym jajkiem i nakłuj z wierzchu widelcem, każdy tylko raz. Piecz 30–35 minut, w połowie zamieniając blachy miejscami. Ciasto ma się mocno zezłocić, a farsz osiągnąć w środku 74°C."]},
+  {"timer": 10,
+   "en": ["Cool briefly and serve", "Leave on the tray for 10 minutes, because the juice inside is scalding. Serve warm, in the hand, with no sauce."],
+   "pl": ["Przestudź i podaj", "Zostaw kibiny na blasze na 10 minut, bo sok w środku parzy. Podawaj ciepłe, do ręki, bez żadnego sosu."]}
+ ]
+}

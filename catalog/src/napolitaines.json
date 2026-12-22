@@ -1,0 +1,65 @@
+{
+ "slug": "napolitaines",
+ "category": "Dessert",
+ "country": "Mauritius",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 20, "rest": 180},
+ "serves": 12,
+ "kcal_est": 315,
+ "en": {
+  "title": "Napolitaines",
+  "subtitle": "Pale shortbread rounds sandwiched with raspberry jam and coated in pink icing",
+  "cuisine": "Mauritian",
+  "tags": ["biscuits", "party", "make ahead"],
+  "intro": "Pastry shops all over Mauritius sell these small pink cakes by the tray. The shortbread is made with nothing but flour, butter and a little salt, so it is short and crumbly and not sweet at all; the sugar comes from the jam and the icing. Despite the name, nobody in Naples makes them.",
+  "chef_tip": "Colour the icing with beetroot juice drop by drop: you want a pale, milky pink. The taste disappears under the sugar. In summer, strained raspberry juice does the same job.",
+  "make_ahead": "The plain shortbreads keep for a week in a tin. Once iced, the napolitaines stay good for 3 days at room temperature; do not chill them, or the icing will sweat.",
+  "pairing": "Mauritian vanilla tea, with or without milk.",
+  "inspired_by": "the pastry shops of Mauritius"
+ },
+ "pl": {
+  "title": "Napolitaines",
+  "subtitle": "Kruche ciastka przekładane dżemem malinowym, w różowym lukrze",
+  "cuisine": "maurytyjska",
+  "tags": ["ciasteczka", "na imprezę", "do zrobienia wcześniej"],
+  "intro": "Różowe, okrągłe i gładkie – na Mauritiusie sprzedaje je niemal każda cukiernia. Ciasto to tylko mąka, masło i szczypta soli, więc jest bardzo kruche i wcale niesłodkie. Cały cukier siedzi w dżemie i lukrze. Z Neapolem łączy te ciastka wyłącznie nazwa.",
+  "chef_tip": "Sok z buraka dodawaj po kropli, aż lukier zrobi się bladoróżowy. Buraka w smaku nie poczujesz. Latem możesz użyć soku z przetartych malin.",
+  "make_ahead": "Upieczone krążki bez lukru wytrzymają tydzień w puszce. Polukrowane ciastka są dobre przez 3 dni. Trzymaj je w temperaturze pokojowej, bo w lodówce lukier zwilgotnieje.",
+  "pairing": "Herbata waniliowa, z mlekiem lub bez.",
+  "inspired_by": "cukiernie na Mauritiusie"
+ },
+ "ingredients": [
+  {"en": "For the shortbread", "pl": "Ciasto", "items": [
+   [250, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "typ 450, plus trochę do wałkowania"],
+   [170, "g", "unsalted butter", "soft but still cool", "masło", "miękkie, ale jeszcze chłodne"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the filling and icing", "pl": "Przełożenie i lukier", "items": [
+   [100, "g", "raspberry jam", "thick, ideally seedless; strawberry is fine too", "dżem malinowy", "gęsty, najlepiej bez pestek; może być truskawkowy"],
+   [50, "g", "beetroot", "raw, peeled", "buraki", "surowy kawałek, obrany"],
+   [350, "g", "icing sugar", "sifted", "cukier puder", "przesiany"],
+   [4, "tbsp", "warm water", "", "ciepła woda", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the dough", "Work the butter into the flour and salt with your fingertips until it looks like damp sand, then press it together into a smooth ball. Do not add water and stop as soon as it holds. Flatten, wrap and chill for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Rozetrzyj palcami masło z mąką i solą, aż powstanie coś w rodzaju mokrego piasku, a potem zlep wszystko w gładką kulę. Nie dolewaj wody i nie wyrabiaj dłużej niż trzeba. Spłaszcz ciasto, zawiń i wstaw do lodówki na 30 minut."]},
+  {"timer": null,
+   "en": ["Cut out the rounds", "Heat the oven to 150°C fan and line a tray with baking paper. On a lightly floured surface roll the dough 7 mm thick. Cut out 24 rounds of 5 cm, pressing the scraps together and rolling them again. If the dough cracks, let it warm up for a few minutes."],
+   "pl": ["Wytnij krążki", "Rozgrzej piekarnik do 150°C z termoobiegiem i wyłóż blaszkę papierem do pieczenia. Rozwałkuj ciasto na lekko oprószonym mąką blacie na grubość 7 mm. Wytnij 24 krążki o średnicy 5 cm, skrawki zlep i rozwałkuj ponownie. Jeśli ciasto pęka, daj mu kilka minut, żeby się ociepliło."]},
+  {"timer": 20,
+   "en": ["Bake without colour", "Bake for 18–20 minutes, until the rounds are dry and firm at the edges but still pale; only the undersides may turn light gold. They are fragile while hot, so let them cool on the tray for 30 minutes."],
+   "pl": ["Upiecz na jasno", "Piecz 18–20 minut. Krążki mają być suche i twarde na brzegach, ale nadal jasne, najwyżej spody mogą się lekko zezłocić. Gorące łatwo się łamią, więc zostaw je na blaszce na 30 minut do wystygnięcia."]},
+  {"timer": null,
+   "en": ["Sandwich with jam", "Turn half of the rounds upside down and spread each with about 1 heaped teaspoon (8 g) of jam, stopping just short of the edge. Cover with the other rounds, flat side down, and wipe away any jam that comes out. Set the 12 sandwiches on a rack over a tray."],
+   "pl": ["Przełóż dżemem", "Połowę krążków odwróć spodem do góry i na każdym rozsmaruj 1 czubatą łyżeczkę (około 8 g) dżemu, zostawiając wolny brzeg. Przykryj pozostałymi, płaską stroną do dołu, a dżem, który wypłynie, zetrzyj. Ustaw 12 ciastek na kratce nad blaszką."]},
+  {"timer": null,
+   "en": ["Mix the pink icing", "Grate the beetroot finely and squeeze out its juice through a cloth. Stir the icing sugar with 3 tablespoons of the water, then add beetroot juice by the half teaspoon until it is pale pink. It should run off the spoon in a thick ribbon; loosen it with the rest of the water if needed."],
+   "pl": ["Ukręć lukier", "Zetrzyj buraka na drobnej tarce i wyciśnij sok przez ściereczkę. Utrzyj cukier puder z 3 łyżkami wody, a potem dolewaj sok po pół łyżeczki, aż lukier będzie bladoróżowy. Ma spływać z łyżki grubą wstążką. Jeśli jest za gęsty, dodaj resztę wody."]},
+  {"timer": 120,
+   "en": ["Ice and leave to set", "Spoon the icing over each sandwich so that it runs down and covers the sides, and patch bare spots with a small knife. Scrape up the icing from the tray and use it again. Leave uncovered for 2 hours, until the surface is dry and matt."],
+   "pl": ["Polukruj i zostaw do zastygnięcia", "Polewaj ciastka lukrem tak, żeby spłynął i zakrył też boki, a puste miejsca wygładź nożykiem. Lukier, który skapnął na blaszkę, zbierz i zużyj ponownie. Zostaw bez przykrycia na 2 godziny, aż wierzch będzie suchy i matowy."]}
+ ]
+}

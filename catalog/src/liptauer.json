@@ -1,0 +1,68 @@
+{
+ "slug": "liptauer",
+ "category": "Starter",
+ "country": "Austria",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 0, "rest": 80},
+ "serves": 6,
+ "kcal_est": 320,
+ "en": {
+  "title": "Liptauer",
+  "subtitle": "Paprika and quark spread with capers, gherkins, onion and caraway",
+  "cuisine": "Austrian",
+  "tags": ["dip", "cheese", "party", "no-cook"],
+  "intro": "An orange-pink spread for dark bread, served in wine taverns all over Vienna. The name comes from Liptov in Slovakia, Liptau in German, and its sheep's cheese; in Austria it is usually made with quark and butter. Paprika gives the colour, while capers, gherkins and mustard make it sharp enough for a glass of young wine.",
+  "chef_tip": "For a stronger taste, closer to the Slovak original, replace 100 g of the quark with bryndza sheep's cheese and leave out the salt.",
+  "make_ahead": "Liptauer tastes best the next day and keeps for 3 days in the fridge in a closed container. Stir it before serving.",
+  "pairing": "A glass of young white wine, preferably with sparkling water, or a light lager.",
+  "inspired_by": "Viennese wine taverns, the Heurigen"
+ },
+ "pl": {
+  "title": "Liptauer",
+  "subtitle": "Pasta z twarogu i masła z papryką, kaparami, korniszonami i kminkiem",
+  "cuisine": "austriacka",
+  "tags": ["pasta i dip", "ser", "na imprezę", "bez gotowania"],
+  "intro": "Pomarańczowa pasta do ciemnego chleba, którą podają winiarnie w całym Wiedniu. Nazwa pochodzi od słowackiego Liptowa (po niemiecku Liptau) i tamtejszego owczego sera, ale w Austrii robi się ją zwykle z twarogu i masła. Papryka daje kolor, a kapary, korniszony i musztarda – ostry, kwaskowaty smak, w sam raz do młodego wina.",
+  "chef_tip": "Jeśli lubisz wyraźniejszy smak, bliższy słowackiemu oryginałowi, zastąp 100 g twarogu bryndzą i nie dodawaj soli.",
+  "make_ahead": "Liptauer najlepszy jest następnego dnia, a w zamkniętym pojemniku w lodówce wytrzyma 3 dni. Przed podaniem go zamieszaj.",
+  "pairing": "Młode białe wino, najlepiej z wodą gazowaną jako szprycer, albo lekki lager.",
+  "inspired_by": "wiedeńskie winiarnie zwane heurigerami"
+ },
+ "ingredients": [
+  {"en": "For the spread", "pl": "Pasta", "items": [
+   [300, "g", "full-fat quark", "at room temperature", "twaróg sernikowy z wiaderka", "jak najtłustszy, w temperaturze pokojowej"],
+   [80, "g", "unsalted butter", "very soft", "masło", "bardzo miękkie"],
+   [1, "", "small onion", "very finely chopped", "mała cebula", "bardzo drobno posiekana"],
+   [1, "tbsp", "capers", "drained and chopped", "kapary", "odsączone i posiekane"],
+   [40, "g", "cornichons", "finely chopped", "korniszony", "drobno posiekane"],
+   [2, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [0.5, "tsp", "hot paprika", "", "papryka ostra mielona", ""],
+   [0.5, "tsp", "caraway seeds", "crushed", "kminek", "roztarty w moździerzu"],
+   [1, "tsp", "Dijon mustard", "", "musztarda dijon", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "tbsp", "chives", "finely snipped", "szczypiorek", "drobno posiekany"],
+   [12, "", "dark rye bread slices", "", "kromek ciemnego chleba żytniego", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Take out the quark and butter", "Take the quark and butter out of the fridge at least 20 minutes before you start. If they are cold, the butter will stay in lumps."],
+   "pl": ["Wyjmij twaróg i masło", "Wyjmij twaróg i masło z lodówki co najmniej 20 minut wcześniej. Jeśli będą zimne, masło zbije się w grudki."]},
+  {"timer": null,
+   "en": ["Beat the base", "Beat the butter with a hand mixer until creamy, then add the quark a few spoonfuls at a time and beat until smooth."],
+   "pl": ["Utrzyj masło z twarogiem", "Utrzyj masło mikserem na puszystą masę, a potem dodawaj po kilka łyżek twarogu i miksuj, aż pasta będzie gładka."]},
+  {"timer": null,
+   "en": ["Add the seasoning", "Stir in both kinds of paprika, the caraway and the mustard. Fold in the onion, capers and cornichons with a spoon, so that small pieces remain in the spread."],
+   "pl": ["Dodaj przyprawy", "Wmieszaj obie papryki, kminek i musztardę. Cebulę, kapary i korniszony wmieszaj już łyżką, nie mikserem, żeby w paście zostały małe kawałki."]},
+  {"timer": 60,
+   "en": ["Season and chill", "Season with pepper and only then with salt, because the capers and cornichons are salty. Cover and chill for at least 1 hour."],
+   "pl": ["Dopraw i schłódź", "Dopraw pieprzem, a dopiero potem solą, bo kapary i korniszony są słone. Przykryj i wstaw do lodówki na co najmniej 1 godzinę."]},
+  {"timer": null,
+   "en": ["Serve on dark bread", "Stir the spread, scatter with the chives and serve with slices of dark rye bread."],
+   "pl": ["Podaj z ciemnym chlebem", "Zamieszaj pastę, posyp szczypiorkiem i podawaj z kromkami ciemnego chleba."]}
+ ]
+}

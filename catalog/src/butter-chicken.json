@@ -1,0 +1,87 @@
+{
+ "slug": "butter-chicken",
+ "category": "Main",
+ "country": "India",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 60, "rest": 30},
+ "serves": 4,
+ "kcal_est": 560,
+ "en": {
+  "title": "Butter Chicken",
+  "subtitle": "Charred yoghurt-marinated chicken in a mild tomato, butter and cream sauce with fenugreek",
+  "cuisine": "Indian",
+  "tags": ["curry", "chicken", "comfort food", "for guests"],
+  "intro": "Murgh makhani comes from the restaurants of Delhi, where cooks began to serve tandoori chicken in a sauce of tomatoes, butter and cream. It is mild, slightly sweet and a little smoky. Two things give it its restaurant taste: chicken with properly dark edges and a pinch of dried fenugreek leaves at the end.",
+  "chef_tip": "Dried fenugreek leaves are sold as kasuri methi in Indian shops and online. Ground fenugreek seed is much more bitter, so if you use it instead, 0.25 tsp is enough.",
+  "make_ahead": "The sauce without the chicken keeps for 3 days in the fridge and freezes well. The chicken can marinate overnight; fry it just before serving.",
+  "pairing": "An off-dry Riesling, a wheat beer or salted lassi.",
+  "inspired_by": "Delhi restaurants"
+ },
+ "pl": {
+  "title": "Butter chicken",
+  "subtitle": "Kurczak marynowany w jogurcie, w łagodnym sosie z pomidorów, masła i śmietanki",
+  "cuisine": "indyjska",
+  "tags": ["curry", "kurczak", "comfort food", "dla gości"],
+  "intro": "Murgh makhani, bo tak brzmi indyjska nazwa, pochodzi z restauracji w Delhi, gdzie kurczaka z pieca tandoor zaczęto podawać w sosie z pomidorów, masła i śmietanki. Danie jest łagodne, lekko słodkie i trochę dymne. O smaku jak z restauracji decydują dwie rzeczy: mocno przypieczone brzegi mięsa i szczypta suszonej kozieradki na koniec.",
+  "chef_tip": "Suszonych liści kozieradki szukaj pod nazwą kasuri methi w sklepach indyjskich i w internecie. Mielone nasiona, które kupisz w zwykłym sklepie, są dużo bardziej gorzkie: wystarczy ich 0,25 łyżeczki.",
+  "make_ahead": "Sos bez mięsa postoi w lodówce 3 dni, można go też zamrozić. Kurczak może się marynować całą noc, ale usmaż go tuż przed podaniem.",
+  "pairing": "Półwytrawny riesling, piwo pszeniczne albo słone lassi.",
+  "inspired_by": "restauracje w Delhi"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [700, "g", "boneless chicken thigh", "cut into large pieces", "filety z udek kurczaka", "pokrojone w duże kawałki"],
+   [150, "g", "natural yoghurt", "full fat, thick", "jogurt naturalny", "gęsty, pełnotłusty"],
+   [1, "tbsp", "ginger garlic paste", "or equal parts grated ginger and garlic", "pasta imbirowo-czosnkowa", "albo starty imbir i czosnek pół na pół"],
+   [1, "tsp", "ground cumin", "", "mielony kmin rzymski", ""],
+   [1, "tsp", "ground coriander", "", "mielona kolendra", ""],
+   [0.5, "tsp", "ground turmeric", "", "mielona kurkuma", ""],
+   [1, "tsp", "kashmiri chilli powder", "or sweet paprika with a pinch of chilli", "chili kaszmirskie w proszku", "albo słodka papryka ze szczyptą chili"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tbsp", "ghee", "or neutral oil, for frying", "ghee", "albo olej, do smażenia"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [60, "g", "butter", "", "masło", ""],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [1, "tbsp", "ginger garlic paste", "", "pasta imbirowo-czosnkowa", ""],
+   [1, "tsp", "ground cumin", "", "mielony kmin rzymski", ""],
+   [1, "tsp", "ground coriander", "", "mielona kolendra", ""],
+   [1, "tsp", "kashmiri chilli powder", "", "chili kaszmirskie w proszku", ""],
+   [400, "g", "tinned plum tomatoes", "1 tin", "pomidory z puszki", "całe, 1 puszka"],
+   [150, "ml", "water", "", "woda", ""],
+   [1, "tsp", "sugar", "", "cukier", ""],
+   [120, "ml", "double cream", "", "śmietanka 36%", ""],
+   [1, "tbsp", "dried fenugreek leaves (kasuri methi)", "", "suszone liście kozieradki (kasuri methi)", ""],
+   [1, "tsp", "garam masala", "", "garam masala", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [10, "g", "coriander leaves", "", "liście kolendry", ""],
+   [null, "", "basmati rice", "steamed, or warm naan", "ryż basmati", "ugotowany, albo ciepły naan"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Marinate the chicken", "In a large bowl, mix the yoghurt, ginger garlic paste, cumin, coriander, turmeric, chilli powder and 1 tsp of salt. Add the chicken and turn to coat. Cover and chill for at least 30 minutes, or up to 12 hours."],
+   "pl": ["Zamarynuj kurczaka", "W dużej misce wymieszaj jogurt, pastę imbirowo-czosnkową, kmin, mieloną kolendrę, kurkumę, chili i 1 łyżeczkę soli. Dodaj kurczaka i dobrze obtocz go w marynacie. Przykryj i wstaw do lodówki na co najmniej 30 minut, najdłużej na 12 godzin."]},
+  {"timer": 12,
+   "en": ["Char the chicken", "Heat the ghee in a large, heavy pan over a high heat. Shake the excess marinade off the chicken and fry it in two batches, about 3 minutes on each side, until dark brown at the edges. It does not have to be cooked through yet. Lift onto a plate."],
+   "pl": ["Mocno obsmaż kurczaka", "Na dużej patelni z grubym dnem mocno rozgrzej ghee. Strząśnij z kurczaka nadmiar marynaty i smaż go w dwóch partiach, po około 3 minuty z każdej strony, aż brzegi mocno zbrązowieją. W środku może być jeszcze surowy. Odłóż na talerz."]},
+  {"timer": 9,
+   "en": ["Fry the onion and spices", "Lower the heat to medium and melt the butter in the same pan. Fry the onion for 8 minutes until golden. Add the ginger garlic paste, cumin, coriander and chilli powder and stir for 1 minute."],
+   "pl": ["Podsmaż cebulę z przyprawami", "Zmniejsz ogień do średniego i na tej samej patelni rozpuść masło. Smaż cebulę 8 minut, aż się zezłoci. Dodaj pastę imbirowo-czosnkową, kmin, mieloną kolendrę i chili i mieszaj 1 minutę."]},
+  {"timer": 20,
+   "en": ["Simmer the sauce", "Add the tomatoes, the water, the sugar and a pinch of salt and crush the tomatoes with a spoon. Simmer over a low heat for 20 minutes, until the sauce is thick and the fat starts to separate at the edges."],
+   "pl": ["Ugotuj sos", "Dodaj pomidory, wodę, cukier i szczyptę soli, a pomidory rozgnieć łyżką. Gotuj na małym ogniu 20 minut, aż sos zgęstnieje, a na brzegach zacznie się oddzielać tłuszcz."]},
+  {"timer": null,
+   "en": ["Blend until smooth", "Take the pan off the heat and blend the sauce with a stick blender until completely smooth. If it is very thick, add a few spoonfuls of water."],
+   "pl": ["Zmiksuj sos", "Zdejmij patelnię z ognia i zmiksuj sos blenderem ręcznym na gładko. Jeśli jest bardzo gęsty, dolej kilka łyżek wody."]},
+  {"timer": 10,
+   "en": ["Finish with chicken and cream", "Return the chicken and its juices to the sauce, stir in the cream and simmer gently for 10 minutes, until the chicken is cooked through (74°C inside). Rub the fenugreek leaves between your palms over the pan, add the garam masala and season with salt."],
+   "pl": ["Dodaj kurczaka i śmietankę", "Włóż kurczaka razem z sokiem do sosu, wlej śmietankę i gotuj na małym ogniu 10 minut, aż mięso będzie gotowe (74°C w środku). Rozetrzyj nad patelnią liście kozieradki, dodaj garam masalę i dopraw solą."]},
+  {"timer": null,
+   "en": ["Serve", "Scatter with coriander leaves and serve with basmati rice or warm naan, which is ideal for scooping up the sauce."],
+   "pl": ["Podaj", "Posyp liśćmi kolendry i podaj z ryżem basmati albo ciepłym naanem, którym najlepiej wybiera się sos."]}
+ ]
+}

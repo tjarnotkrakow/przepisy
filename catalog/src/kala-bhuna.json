@@ -1,0 +1,82 @@
+{
+ "slug": "kala-bhuna",
+ "category": "Main",
+ "country": "Bangladesh",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 185, "rest": 60},
+ "serves": 6,
+ "kcal_est": 820,
+ "en": {
+  "title": "Chittagong Beef Kala Bhuna",
+  "subtitle": "Beef cooked in its own juices and fried down with spices until almost black",
+  "cuisine": "Bangladeshi",
+  "tags": ["beef", "slow-cooked", "spicy", "for guests"],
+  "intro": "Kala means black, bhuna means fried down, and the name is the whole method. The port city of Chittagong serves this beef at weddings and at mezban, its big community feasts. There is hardly any sauce: the meat stews in its own juices, then fries in the fat and spices that are left until it turns very dark and tastes of pepper, roasted onion and clove.",
+  "chef_tip": "The colour comes from patience, not from burning. In the last hour add water a splash at a time and scrape up the dark layer each time it forms; if it smells acrid, the heat is too high.",
+  "make_ahead": "Better on the second day. It keeps for 4 days in the fridge and 3 months in the freezer; reheat it in a frying pan with a spoonful of water.",
+  "pairing": "Borhani, the spiced mint yoghurt drink of Bangladeshi weddings, or plain salted lassi.",
+  "inspired_by": "the mezban feasts of Chittagong"
+ },
+ "pl": {
+  "title": "Kala bhuna z Chittagong",
+  "subtitle": "Wołowina duszona we własnym sosie i smażona z przyprawami, aż zrobi się prawie czarna",
+  "cuisine": "bangladeska",
+  "tags": ["wołowina", "długo gotowane", "ostre", "dla gości"],
+  "intro": "„Kala” to „czarny”, „bhuna” – „smażony, aż odparuje sos”, więc właściwie cały przepis mieści się w nazwie. W portowym Chittagong taką wołowinę podaje się na weselach i na mezbanie, wielkiej uczcie dla całej okolicy. Sosu prawie nie ma. Mięso najpierw dusi się we własnym soku, a potem smaży w tym, co zostało, aż mocno ściemnieje i przejdzie smakiem pieprzu, goździków i smażonej cebuli.",
+  "chef_tip": "Ciemny kolor bierze się z cierpliwości, a nie z przypalenia. W ostatniej godzinie dolewaj wodę po trochu i za każdym razem zeskrobuj z dna to, co przywarło. Gdy poczujesz gryzący zapach, zmniejsz ogień.",
+  "make_ahead": "Na drugi dzień jest jeszcze lepsza. W lodówce wytrzyma 4 dni, w zamrażarce 3 miesiące. Odgrzewaj ją na patelni z łyżką wody.",
+  "pairing": "Borhani, czyli korzenny napój jogurtowy z miętą, który pije się na weselach w Bangladeszu, albo zwykłe słone lassi.",
+  "inspired_by": "uczty mezban w Chittagong"
+ },
+ "ingredients": [
+  {"en": "For the beef", "pl": "Wołowina", "items": [
+   [1200, "g", "beef chuck", "in 3 cm cubes", "łopatka wołowa", "w kostce o boku 3 cm"],
+   [4, "", "onions", "about 500 g in total, thinly sliced", "cebule", "łącznie ok. 500 g, w cienkich piórkach"],
+   [100, "ml", "mustard oil", "for frying the onions and beef", "olej musztardowy", "do smażenia cebuli i mięsa"],
+   [100, "g", "plain yoghurt", "", "jogurt naturalny", ""],
+   [40, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [10, "", "garlic cloves", "6 grated, 4 sliced", "ząbków czosnku", "6 startych, 4 w plasterkach"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [300, "ml", "boiling water", "", "wrzątek", ""]
+  ]},
+  {"en": "For the spices", "pl": "Przyprawy", "items": [
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [6, "", "green cardamom pods", "", "kardamon zielony (strąki)", ""],
+   [8, "", "cloves", "", "goździków", ""],
+   [2, "tsp", "black peppercorns", "", "ziarna czarnego pieprzu", ""],
+   [1, "tbsp", "cumin seeds", "whole", "kmin rzymski (kumin)", "w ziarnach"],
+   [1, "tbsp", "Kashmiri chilli powder", "", "chili kaszmirskie mielone", ""],
+   [1, "tbsp", "ground coriander", "", "kolendra mielona", ""],
+   [1, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [3, "", "dried red chillies", "", "suszone czerwone papryczki chili", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [12, "", "roti", "about 40 g each, warm", "roti (chapati)", "ok. 40 g każde, ciepłe"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Fry half the onions", "Heat the mustard oil in a wide heavy pot until it just starts to smoke, then lower the heat to medium. Fry half the onions for about 15 minutes, stirring more and more often, until evenly brown. Lift them out onto a plate, where they will crisp up. Pour 2 tablespoons of the oil into a cup and leave the rest in the pot."],
+   "pl": ["Usmaż połowę cebuli", "W szerokim garnku z grubym dnem rozgrzej olej musztardowy, aż zacznie lekko dymić, i zmniejsz ogień do średniego. Smaż połowę cebuli około 15 minut, pod koniec prawie bez przerwy mieszając, aż równo zbrązowieje. Wyłóż ją na talerz, tam stanie się chrupiąca. Odlej 2 łyżki oleju do filiżanki, resztę zostaw w garnku."]},
+  {"timer": 3,
+   "en": ["Grind the whole spices", "Toast the cinnamon, cardamom, cloves, peppercorns and cumin seeds in a dry pan for 2–3 minutes, until they smell strongly. Grind them to a powder. Half goes into the marinade, half is kept for the end."],
+   "pl": ["Zmiel przyprawy", "Cynamon, kardamon, goździki, pieprz i kumin praż na suchej patelni 2–3 minuty, aż zaczną mocno pachnieć, i zmiel na proszek. Połowa trafi do marynaty, połowę zostaw na koniec."]},
+  {"timer": 60,
+   "en": ["Marinate the beef", "Tip the beef into the cooled pot with its oil. Add the raw onions, half of the fried ones crushed in your hand, the yoghurt, ginger, grated garlic, salt, chilli powder, ground coriander, turmeric and half the ground spices. Work it all into the meat with your hands and leave for 1 hour."],
+   "pl": ["Zamarynuj mięso", "Do przestudzonego garnka z olejem włóż mięso i surową cebulę. Dodaj połowę usmażonej, pokruszoną w dłoni, do tego jogurt, imbir, starty czosnek, sól, chili kaszmirskie, mieloną kolendrę, kurkumę i połowę zmielonych przypraw. Porządnie wetrzyj wszystko w mięso rękami i odstaw na 1 godzinę."]},
+  {"timer": 90,
+   "en": ["Stew in its own juices", "Add the bay leaves and set the pot over a medium heat until the meat begins to release liquid. Cover tightly, turn the heat right down and cook for 90 minutes, stirring now and then. Do not add water: the beef and onions will give plenty."],
+   "pl": ["Uduś mięso we własnym soku", "Wrzuć liście laurowe i postaw garnek na średnim ogniu. Gdy mięso zacznie puszczać sok, przykryj szczelnie, zmniejsz ogień do minimum i duś 90 minut, co jakiś czas mieszając. Nie dolewaj wody, mięso i cebula dadzą jej dosyć."]},
+  {"timer": 65,
+   "en": ["Fry it down", "Take off the lid and raise the heat to medium. Once the liquid has gone, after about 15 minutes, keep frying for about 50 minutes, stirring and scraping the bottom. Whenever the meat sticks, add 2–3 tablespoons of the boiling water; you will use about 300 ml in all. The beef should turn dark brown, then nearly black, and be tender enough to break with a spoon."],
+   "pl": ["Smaż, aż mięso ściemnieje", "Zdejmij pokrywkę i zwiększ ogień do średniego. Kiedy płyn odparuje, czyli po jakichś 15 minutach, smaż mięso jeszcze około 50 minut, mieszając i skrobiąc po dnie. Za każdym razem, gdy przywiera, dolej 2–3 łyżki wrzątku, w sumie pójdzie około 300 ml. Wołowina ma najpierw zbrązowieć, potem niemal sczernieć i dać się rozdzielić łyżką."]},
+  {"timer": 3,
+   "en": ["Temper the last spices", "Heat the reserved oil in a small pan. Fry the sliced garlic and dried chillies for 1–2 minutes, until the garlic is golden, and tip everything over the beef. Add the rest of the ground spices and the remaining fried onions, stir for a minute more and taste for salt."],
+   "pl": ["Dodaj resztę przypraw", "Na małej patelni rozgrzej odlany olej. Smaż w nim plasterki czosnku i suszone papryczki przez 1–2 minuty, aż czosnek się zezłoci, i wlej wszystko do mięsa. Dorzuć resztę zmielonych przypraw i smażonej cebuli. Mieszaj jeszcze minutę i sprawdź, czy nie brakuje soli."]},
+  {"timer": 10,
+   "en": ["Rest and serve", "Cover the pot, take it off the heat and leave for 10 minutes. Fish out the bay leaves and serve the beef with warm roti, 2 per person, tearing off pieces to pick up the meat."],
+   "pl": ["Odstaw i podaj", "Zdejmij garnek z ognia i zostaw pod przykryciem na 10 minut. Wyjmij liście laurowe. Podawaj z ciepłymi roti, po 2 na osobę: odrywa się kawałek i chwyta nim mięso."]}
+ ]
+}

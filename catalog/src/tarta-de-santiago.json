@@ -1,0 +1,65 @@
+{
+ "slug": "tarta-de-santiago",
+ "category": "Dessert",
+ "country": "Spain",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 35, "rest": 60},
+ "serves": 8,
+ "kcal_est": 370,
+ "en": {
+  "title": "Tarta de Santiago",
+  "subtitle": "Flat Galician almond cake without flour, dusted with sugar around a St James cross",
+  "cuisine": "Spanish",
+  "tags": ["cake", "nuts", "make ahead"],
+  "intro": "Pilgrims who reach Santiago de Compostela see this cake in every bakery window, marked with the sword-shaped cross of St James. Equal weights of almonds and sugar, a few eggs and some lemon zest are all it takes; there is no flour and no raising agent. The result is low, moist and slightly chewy, and tastes of almonds more than of anything else.",
+  "chef_tip": "Grind whole blanched almonds yourself in short bursts for a coarser, more traditional crumb, and stop before they turn oily. For the cross, print a picture about 12 cm tall, cut it out of thick paper and stick a loop of tape on top so that it lifts off cleanly.",
+  "make_ahead": "The cake is better on the second day and keeps for 5 days, wrapped, at room temperature. Add the icing sugar just before serving, because it dissolves on the moist surface.",
+  "pairing": "A small glass of sweet Pedro Ximénez sherry, or a strong espresso.",
+  "inspired_by": "Bakeries of Santiago de Compostela"
+ },
+ "pl": {
+  "title": "Tarta de Santiago",
+  "subtitle": "Galicyjskie ciasto migdałowe bez mąki, z krzyżem św. Jakuba z cukru pudru",
+  "cuisine": "hiszpańska",
+  "tags": ["ciasto", "orzechy", "do zrobienia wcześniej"],
+  "intro": "Pielgrzymi kończą drogę w Santiago de Compostela i widzą to ciasto w każdej witrynie: niskie, okrągłe, z krzyżem św. Jakuba na wierzchu. Mąki w nim nie ma, proszku do pieczenia też nie. Są migdały i cukier pół na pół, jajka i trochę skórki z cytryny. Ciasto wychodzi wilgotne, zwarte i mocno migdałowe, naturalnie bezglutenowe.",
+  "chef_tip": "Jeśli masz czas, zmiel blanszowane migdały samodzielnie, krótkimi impulsami, żeby nie puściły tłuszczu. Ciasto będzie bardziej ziarniste, takie jak w Galicji. Szablon krzyża o wysokości ok. 12 cm wydrukuj i wytnij z grubego papieru, a na wierzchu przyklej pętelkę z taśmy, za którą łatwo go podniesiesz.",
+  "make_ahead": "Najlepsze jest drugiego dnia. Zawinięte postoi 5 dni w temperaturze pokojowej. Cukrem pudrem oprósz je dopiero przed podaniem, bo na wilgotnym cieście szybko się rozpuszcza.",
+  "pairing": "Kieliszek słodkiej sherry Pedro Ximénez albo mocne espresso.",
+  "inspired_by": "cukiernie Santiago de Compostela"
+ },
+ "ingredients": [
+  {"en": "For the cake", "pl": "Ciasto", "items": [
+   [10, "g", "unsalted butter", "for the tin", "masło", "do formy"],
+   [250, "g", "ground almonds", "from blanched almonds", "migdały mielone", "z migdałów bez skórki"],
+   [250, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [5, "", "eggs", "large, at room temperature", "jajek", "dużych, w temperaturze pokojowej"],
+   [2, "tsp", "lemon zest", "from 1 large lemon", "skórka otarta z cytryny", "z 1 dużej cytryny"],
+   [0.5, "tsp", "ground cinnamon", "", "cynamon mielony", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [2, "tbsp", "icing sugar", "", "cukier puder", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the tin", "Heat the oven to 165°C fan. Butter a 24 cm springform tin and line the base with baking paper; do not dust it with flour, so that the cake stays gluten-free. Rub any lumps out of the ground almonds."],
+   "pl": ["Przygotuj formę", "Nagrzej piekarnik do 165°C z termoobiegiem. Tortownicę o średnicy 24 cm posmaruj masłem, a dno wyłóż papierem do pieczenia. Nie obsypuj jej mąką, bo ciasto przestanie być bezglutenowe. Rozetrzyj palcami grudki w zmielonych migdałach."]},
+  {"timer": 3,
+   "en": ["Beat the eggs and sugar", "Whisk the eggs with the caster sugar for about 3 minutes, until pale and slightly frothy with most of the sugar dissolved. You are not making a sponge: a stiff foam would rise in the oven and then collapse in the middle."],
+   "pl": ["Ubij jajka z cukrem", "Ubijaj jajka z drobnym cukrem około 3 minut, aż masa zjaśnieje i lekko się spieni, a cukier prawie się rozpuści. To nie biszkopt. Zbyt mocno napowietrzone ciasto wyrośnie, a potem zapadnie się na środku."]},
+  {"timer": null,
+   "en": ["Fold in the almonds", "Add the ground almonds, lemon zest and cinnamon. Fold with a spatula until no dry patches are left. The batter should be thick but pourable. Scrape it into the tin and level the top."],
+   "pl": ["Dodaj migdały", "Wsyp migdały, skórkę z cytryny i cynamon i wymieszaj szpatułką, tylko do połączenia. Masa powinna być gęsta, ale lejąca. Przełóż ją do tortownicy i wyrównaj wierzch."]},
+  {"timer": 32,
+   "en": ["Bake until golden", "Bake for 30–35 minutes, until the top is golden brown and springs back lightly and a skewer comes out with a few moist crumbs but no raw batter. If it darkens too fast, cover it loosely with foil."],
+   "pl": ["Upiecz", "Piecz 30–35 minut, aż wierzch będzie złotobrązowy i sprężysty. Patyczek wbity w środek może być lekko wilgotny, ale bez śladów surowej masy. Gdyby ciasto rumieniło się za szybko, przykryj je luźno folią aluminiową."]},
+  {"timer": 60,
+   "en": ["Cool in the tin", "Run a thin knife around the edge and leave the cake in its tin for 1 hour. It is fragile while warm and firms up as it cools. Remove the ring and slide the cake onto a flat plate."],
+   "pl": ["Ostudź w formie", "Obkrój brzegi cienkim nożem i zostaw ciasto w tortownicy na 1 godzinę. Ciepłe łatwo się łamie, po ostygnięciu stężeje. Zdejmij obręcz i przesuń ciasto na płaski talerz."]},
+  {"timer": null,
+   "en": ["Dust around the cross", "Lay the paper cross in the centre and sift the icing sugar evenly over the whole cake. Lift the paper straight up, so that a clean brown cross is left in the white sugar. Cut into 8 slices."],
+   "pl": ["Zrób krzyż", "Połóż na środku papierowy krzyż i równo oprósz całe ciasto cukrem pudrem przez sitko. Podnieś szablon pionowo do góry, żeby w białym cukrze został wyraźny brązowy wzór. Pokrój na 8 kawałków."]}
+ ]
+}

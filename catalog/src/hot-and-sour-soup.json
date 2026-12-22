@@ -1,0 +1,80 @@
+{
+ "slug": "hot-and-sour-soup",
+ "category": "Soup",
+ "country": "China",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 20, "rest": 30},
+ "serves": 4,
+ "kcal_est": 270,
+ "en": {
+  "title": "Hot and Sour Soup",
+  "subtitle": "Peppery, vinegary soup with tofu, pork, wood ear mushrooms and egg",
+  "cuisine": "Chinese",
+  "tags": ["spicy", "tofu", "mushrooms", "winter"],
+  "intro": "The heat in this soup comes from white pepper rather than chilli, and the sourness from dark rice vinegar. Both go in at the very end, because long boiling dulls them. The rest is about texture: soft tofu, crunchy wood ears and bamboo shoots, thin strips of pork and wisps of egg in a lightly thickened stock. A bowl of it warms you up in no time on a cold day.",
+  "chef_tip": "Grind the white pepper just before you need it: the ready-ground sort loses its aroma quickly and smells musty. For a vegetarian soup leave out the pork, use vegetable stock and add more shiitake.",
+  "make_ahead": "Soak the mushrooms and chop everything the day before. The finished soup can be reheated gently, but it will need fresh pepper and a splash of vinegar.",
+  "pairing": "Hot jasmine tea or a cold light lager.",
+  "inspired_by": "Chinese home cooking and restaurant classics"
+ },
+ "pl": {
+  "title": "Zupa ostro-kwaśna",
+  "subtitle": "Chińska zupa z tofu, wieprzowiną, grzybami mun i jajkiem, mocno pieprzna",
+  "cuisine": "chińska",
+  "tags": ["ostre", "tofu", "grzyby", "zima"],
+  "intro": "Ostrość tej zupy pochodzi od białego pieprzu, a nie od chili, kwaśny smak zaś od ciemnego octu ryżowego. Jedno i drugie dodaje się na samym końcu, bo podczas gotowania tracą moc. W lekko zagęszczonym bulionie pływają miękkie tofu, chrupiące grzyby mun i pędy bambusa, cienkie paski mięsa i strzępki jajka. W zimny dzień rozgrzewa od pierwszych łyżek.",
+  "chef_tip": "Biały pieprz zmiel tuż przed użyciem, bo kupiony mielony szybko wietrzeje i pachnie stęchlizną. Wersja wegetariańska: pomiń mięso, weź bulion warzywny i dodaj więcej shiitake.",
+  "make_ahead": "Grzyby namocz, a resztę składników pokrój dzień wcześniej. Gotową zupę można ostrożnie odgrzać, ale trzeba ją na nowo doprawić pieprzem i odrobiną octu.",
+  "pairing": "Gorąca herbata jaśminowa albo zimny jasny lager.",
+  "inspired_by": "chińska kuchnia domowa i klasyka chińskich restauracji"
+ },
+ "ingredients": [
+  {"en": "For the pork", "pl": "Mięso", "items": [
+   [150, "g", "pork tenderloin", "cut into thin strips", "polędwiczka wieprzowa", "pokrojona w cienkie paski"],
+   [1, "tbsp", "Shaoxing wine", "or dry sherry", "wino shaoxing", "lub wytrawne sherry"],
+   [1, "tsp", "cornflour", "", "skrobia kukurydziana", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [15, "g", "dried wood ear mushrooms", "", "suszone grzyby mun", ""],
+   [1200, "ml", "chicken stock", "lightly salted", "bulion drobiowy", "lekko solony"],
+   [80, "g", "shiitake mushrooms", "thinly sliced", "świeże grzyby shiitake", "cienko pokrojone"],
+   [80, "g", "tinned bamboo shoots", "drained, cut into strips", "pędy bambusa z puszki", "odsączone, pokrojone w paski"],
+   [300, "g", "silken tofu", "cut into 1 cm strips", "tofu jedwabiste", "pokrojone w paski o szerokości 1 cm"],
+   [3, "tbsp", "cornflour", "", "skrobia kukurydziana", ""],
+   [5, "tbsp", "cold water", "", "zimna woda", ""],
+   [2, "", "eggs", "lightly beaten", "jajka", "roztrzepane"]
+  ]},
+  {"en": "To season", "pl": "Do doprawienia", "items": [
+   [2, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [4, "tbsp", "Chinese black vinegar", "", "czarny ocet ryżowy (Chinkiang)", ""],
+   [1.5, "tsp", "ground white pepper", "freshly ground, plus extra to serve", "biały pieprz mielony", "świeżo zmielony, plus trochę do podania"],
+   [1, "tsp", "toasted sesame oil", "", "prażony olej sezamowy", ""],
+   [3, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the wood ears", "Cover the dried mushrooms with plenty of warm water and leave for 30 minutes; they will swell to several times their size. Rinse, cut away the hard bits and slice into thin strips."],
+   "pl": ["Namocz grzyby mun", "Zalej suszone grzyby dużą ilością ciepłej wody i zostaw na 30 minut – kilkakrotnie zwiększą objętość. Opłucz je, odetnij twarde kawałki i pokrój w cienkie paski."]},
+  {"timer": null,
+   "en": ["Marinate the pork", "Mix the pork strips with the Shaoxing wine, 1 tsp cornflour and the salt. Leave them while you chop the other ingredients. The thin coating of starch keeps the meat tender."],
+   "pl": ["Zamarynuj mięso", "Wymieszaj paski mięsa z winem shaoxing, 1 łyżeczką skrobi i solą. Odstaw na czas krojenia pozostałych składników. Dzięki cienkiej warstwie skrobi mięso zostanie miękkie."]},
+  {"timer": 5,
+   "en": ["Start the soup", "Bring the stock to a boil in a large saucepan. Add the wood ears, shiitake and bamboo shoots and cook over a low heat for 5 minutes."],
+   "pl": ["Zacznij gotować zupę", "Zagotuj bulion w dużym garnku. Wrzuć grzyby mun, shiitake i pędy bambusa i gotuj na małym ogniu 5 minut."]},
+  {"timer": 3,
+   "en": ["Add the pork and tofu", "Drop in the pork strips a few at a time, stirring so they do not stick together, and cook for 2 minutes, until pale all the way through. Slide in the tofu, add the soy sauce and heat for 1 minute."],
+   "pl": ["Dodaj mięso i tofu", "Wrzucaj mięso po kilka pasków, mieszając, żeby się nie posklejały. Gotuj 2 minuty, aż w środku nie będzie różowe. Zsuń do zupy tofu, wlej sos sojowy i podgrzewaj 1 minutę."]},
+  {"timer": 2,
+   "en": ["Thicken the soup", "Mix 3 tbsp cornflour with the cold water. Pour it into the simmering soup in a thin stream, stirring gently, and cook for 1–2 minutes. The soup should be slightly thick and glossy, but still pourable."],
+   "pl": ["Zagęść zupę", "Rozmieszaj 3 łyżki skrobi w zimnej wodzie. Wlewaj cienkim strumieniem do gotującej się zupy, delikatnie mieszając, i gotuj 1–2 minuty. Zupa ma być lekko gęsta i błyszcząca, ale nadal płynna."]},
+  {"timer": null,
+   "en": ["Pour in the egg", "Turn the heat to its lowest setting. Pour the beaten eggs in a thin stream over the surface, wait 10 seconds, then stir once or twice. The egg will set in thin wisps."],
+   "pl": ["Wlej jajka", "Zmniejsz ogień do minimum. Wlej jajka cienką strużką po całej powierzchni zupy, odczekaj 10 sekund i zamieszaj raz albo dwa razy. Jajko zetnie się w cienkie strzępki."]},
+  {"timer": null,
+   "en": ["Season and serve", "Take the pan off the heat and stir in the vinegar, white pepper and sesame oil. Taste: the soup should be clearly sour and peppery. Ladle into bowls, scatter over the spring onions and put extra vinegar and pepper on the table."],
+   "pl": ["Dopraw i podaj", "Zdejmij garnek z ognia i dodaj ocet, biały pieprz i olej sezamowy. Spróbuj: zupa ma być wyraźnie kwaśna i pieprzna. Rozlej do misek, posyp dymką, a ocet i pieprz postaw na stole, żeby każdy mógł sobie dodać."]}
+ ]
+}

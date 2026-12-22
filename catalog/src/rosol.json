@@ -1,0 +1,74 @@
+{
+ "slug": "rosol",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 185, "rest": 0},
+ "serves": 6,
+ "kcal_est": 410,
+ "en": {
+  "title": "Rosół",
+  "subtitle": "Clear chicken and beef broth with carrots, lovage and thin egg noodles",
+  "cuisine": "Polish",
+  "tags": ["clear soup", "chicken", "beef", "family dinner"],
+  "intro": "Rosół is what many Polish families eat on Sunday before the main course, and what you are given when you have a cold. It needs decent meat, root vegetables, lovage and three hours of barely visible simmering. The broth should be clear and golden, with small circles of fat on the surface.",
+  "chef_tip": "Do not stir it and never let it boil hard, or it will turn cloudy; one or two bubbles at a time are enough. If you have a hen rather than a chicken, start it together with the beef, as it needs the full time.",
+  "make_ahead": "The broth keeps for 3 days in the fridge or 3 months in the freezer. Cook the noodles fresh. What is left over makes excellent tomato soup.",
+  "pairing": "The boiled meat with horseradish as a second course, and kompot to drink.",
+  "inspired_by": "Polish Sunday lunch"
+ },
+ "pl": {
+  "title": "Rosół",
+  "subtitle": "Klarowny rosół drobiowo-wołowy z marchewką, lubczykiem i cienkim makaronem",
+  "cuisine": "polska",
+  "tags": ["zupa czysta", "kurczak", "wołowina", "rodzinny obiad"],
+  "intro": "Na niedzielę, na przeziębienie, na drugi dzień do pomidorowej. Dobry rosół potrzebuje porządnego mięsa, włoszczyzny, lubczyku i trzech godzin na najmniejszym ogniu. Ma być złocisty i przejrzysty, z drobnymi oczkami tłuszczu na wierzchu.",
+  "chef_tip": "Nie mieszaj i nie dopuść, żeby rosół mocno zawrzał, bo zmętnieje; ma tylko lekko mrugać. Jeśli masz prawdziwą kurę zamiast kurczaka, wstaw ją od razu z wołowiną, bo potrzebuje całych trzech godzin.",
+  "make_ahead": "W lodówce wytrzyma 3 dni, w zamrażarce 3 miesiące. Makaron gotuj zawsze świeży, a z tego, co zostanie, zrób pomidorową.",
+  "pairing": "Na drugie mięso z rosołu z chrzanem, do picia kompot.",
+  "inspired_by": "polski obiad niedzielny"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Rosół", "items": [
+   [400, "g", "beef shin", "in one piece", "pręga wołowa", "w jednym kawałku, może być też szponder"],
+   [600, "g", "chicken legs", "2 pieces", "ćwiartki z kurczaka", "2 sztuki"],
+   [3000, "ml", "cold water", "", "zimna woda", ""],
+   [1, "", "onion", "halved, skin on", "cebula", "przekrojona na pół, w łupinie"],
+   [3, "", "carrots", "peeled", "marchewki", "obrane"],
+   [150, "g", "parsley root", "or parsnip, peeled", "korzeń pietruszki", "obrany"],
+   [100, "g", "celeriac", "peeled", "seler korzeniowy", "obrany"],
+   [1, "", "leek", "small, white and pale green part", "por", "mały, biała i jasnozielona część"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [8, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""],
+   [1, "tbsp", "lovage", "chopped, or 1 tsp dried", "świeży lubczyk", "posiekany, lub 1 łyżeczka suszonego"],
+   [2, "tsp", "fine sea salt", "plus more to taste", "drobna sól morska", "i więcej do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [200, "g", "egg noodles", "thin", "makaron jajeczny", "cienki, tzw. nitki"],
+   [2, "tbsp", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Start with the beef", "Put the beef in a large pot, pour over the cold water and heat slowly for about 20 minutes, until it barely simmers. Skim off the foam as it rises."],
+   "pl": ["Zacznij od wołowiny", "Włóż wołowinę do dużego garnka, zalej zimną wodą i podgrzewaj powoli, około 20 minut, aż woda zacznie lekko pyrkać. Na bieżąco zbieraj pianę."]},
+  {"timer": 60,
+   "en": ["Simmer the beef", "Turn the heat down as low as it will go and simmer for 60 minutes, uncovered. Meanwhile, char the onion halves cut side down in a dry pan until almost black; they give the broth its golden colour."],
+   "pl": ["Gotuj wołowinę", "Zmniejsz ogień do minimum i gotuj 60 minut bez przykrycia. W tym czasie opal połówki cebuli na suchej patelni, przecięciem do dołu, aż prawie sczernieją. To od nich rosół będzie złoty."]},
+  {"timer": 90,
+   "en": ["Add chicken and vegetables", "Add the chicken and skim again when it comes back to a simmer. Add the onion, carrots, parsley root, celeriac, leek, bay leaves, allspice, peppercorns and 2 tsp of salt. Simmer very gently for 90 minutes without stirring."],
+   "pl": ["Dodaj kurczaka i warzywa", "Włóż ćwiartki i gdy rosół znów zacznie pyrkać, jeszcze raz zbierz pianę. Dodaj cebulę, marchewki, pietruszkę, seler, por, liście laurowe, ziele angielskie, pieprz i 2 łyżeczki soli. Gotuj 90 minut na najmniejszym ogniu, nie mieszając."]},
+  {"timer": 10,
+   "en": ["Add the lovage", "Add the lovage and simmer for 10 minutes more. Taste and add salt: rosół needs more than you might expect."],
+   "pl": ["Dodaj lubczyk", "Dorzuć lubczyk i gotuj jeszcze 10 minut. Spróbuj i dosól – rosół potrzebuje więcej soli, niż się wydaje."]},
+  {"timer": null,
+   "en": ["Strain the broth", "Lift out the meat and carrots and strain the broth through a fine sieve into a clean pot. Slice the carrots, take the chicken off the bones and cut up the beef. Discard the other vegetables and spices. Keep the broth hot."],
+   "pl": ["Przecedź rosół", "Wyjmij mięso i marchewki, a rosół przecedź przez gęste sitko do czystego garnka. Marchewki pokrój w plasterki, kurczaka obierz z kości, a wołowinę podziel na kawałki. Resztę warzyw i przyprawy wyrzuć. Rosół trzymaj na małym ogniu, żeby nie wystygł."]},
+  {"timer": 3,
+   "en": ["Cook the noodles and serve", "Boil the noodles in a separate pan of salted water, usually 2–3 minutes, and drain. Divide them between bowls with the carrots and some of the meat, pour over the hot broth and finish with parsley and pepper."],
+   "pl": ["Ugotuj makaron i podaj", "Ugotuj makaron w osobnym garnku, w osolonej wodzie, zwykle 2–3 minuty, i odcedź. Rozłóż go na talerze razem z marchewką i kawałkami mięsa, zalej gorącym rosołem, posyp natką i pieprzem."]}
+ ]
+}

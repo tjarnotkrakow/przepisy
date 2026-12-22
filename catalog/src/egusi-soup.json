@@ -1,0 +1,76 @@
+{
+ "slug": "egusi-soup",
+ "category": "Soup",
+ "country": "Nigeria",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 150, "rest": 0},
+ "serves": 6,
+ "kcal_est": 770,
+ "en": {
+  "title": "Egusi Soup",
+  "subtitle": "Thick melon-seed soup with beef, smoked fish and spinach, with pounded yam",
+  "cuisine": "Nigerian",
+  "tags": ["beef", "fish", "family dinner", "slow-cooked"],
+  "intro": "Egusi are the seeds of a West African melon. Ground and dropped into hot pepper sauce, they set into soft curds a little like scrambled egg, and give the soup a nutty taste. You will need no spoon: tear off a piece of pounded yam, roll it into a ball, make a dent with your thumb and scoop.",
+  "chef_tip": "Ground egusi is sold in African shops and online. Hulled pumpkin seeds, ground in short bursts so that they do not turn to butter, are the best substitute; the soup will be greener and just as thick. Taste before you add the last of the salt, as smoked fish and crayfish are salty.",
+  "make_ahead": "Boil the beef a day ahead and keep it in its stock. The finished soup keeps for 3 days in the fridge and freezes for 2 months. Make the yam fresh.",
+  "pairing": "Cold lager, malt drink or water with lime.",
+  "inspired_by": "Yoruba and Igbo home cooking"
+ },
+ "pl": {
+  "title": "Zupa egusi",
+  "subtitle": "Gęsta zupa z mielonych pestek melona z wołowiną, wędzoną rybą i szpinakiem, podawana z puree z jamu",
+  "cuisine": "nigeryjska",
+  "tags": ["wołowina", "ryby", "rodzinny obiad", "długo gotowane"],
+  "intro": "Egusi to pestki zachodnioafrykańskiego melona. Zmielone i wrzucone do gorącego sosu paprykowego ścinają się w miękkie grudki, trochę jak jajecznica, i dają zupie orzechowy smak. Łyżka jest zbędna: odrywa się kawałek kleistego puree z jamu, toczy w dłoni kulkę, robi kciukiem dołek i nabiera nim zupę.",
+  "chef_tip": "Mielone egusi sprzedają sklepy afrykańskie, także internetowe. Najlepszy zamiennik to łuskane pestki dyni, zmielone krótkimi seriami, żeby nie zrobiło się z nich masło. Zupa będzie wtedy bardziej zielona, ale tak samo gęsta. Z resztą soli poczekaj do końca, bo wędzona ryba i mielone raki są słone.",
+  "make_ahead": "Wołowinę ugotuj dzień wcześniej i zostaw w wywarze. Gotową zupę możesz trzymać 3 dni w lodówce albo 2 miesiące w zamrażarce. Puree z jamu rób zawsze świeże.",
+  "pairing": "Zimny lager, bezalkoholowy napój słodowy albo woda z limonką.",
+  "inspired_by": "domowa kuchnia Jorubów i Igbo"
+ },
+ "ingredients": [
+  {"en": "For the beef and stock", "pl": "Wołowina i wywar", "items": [
+   [600, "g", "beef shin", "boneless, in 3 cm cubes", "pręga wołowa", "bez kości, w kostce 3 cm"],
+   [3, "", "onions", "about 400 g in total", "cebule", "razem ok. 400 g"],
+   [1500, "ml", "water", "", "woda", ""],
+   [1.5, "tsp", "fine sea salt", "1 tsp for the stock, the rest to taste at the end", "drobna sól morska", "1 łyżeczka do wywaru, reszta do smaku na koniec"]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [200, "g", "egusi seeds", "ground; or ground hulled pumpkin seeds", "pestki melona (egusi)", "zmielone; można zastąpić zmielonymi łuskanymi pestkami dyni"],
+   [2, "", "red peppers", "about 350 g in total, deseeded", "czerwone papryki", "razem ok. 350 g, bez gniazd nasiennych"],
+   [2, "", "Scotch bonnet chillies", "stalks removed; use 1 for a milder soup", "papryczki scotch bonnet", "bez ogonków; na łagodniejszą zupę wystarczy 1"],
+   [80, "ml", "red palm oil", "unrefined", "czerwony olej palmowy (dendê)", "nierafinowany"],
+   [200, "g", "smoked mackerel", "skinned and boned, in large flakes; stands in for smoked catfish", "wędzona makrela", "bez skóry i ości, w dużych kawałkach; zastępuje wędzonego suma"],
+   [2, "tbsp", "ground dried crayfish", "or dried shrimp, ground", "mielone suszone raki (krewetki afrykańskie)", "albo zmielone suszone krewetki"],
+   [400, "g", "spinach", "washed, coarsely shredded", "szpinak", "umyty, grubo pokrojony"]
+  ]},
+  {"en": "For the pounded yam", "pl": "Puree z jamu", "items": [
+   [360, "g", "yam flour", "the white kind for pounded yam, sold as poundo; or semolina", "mąka z pochrzynu", "czyli z jamu; biała, sprzedawana jako poundo; może być kasza manna"],
+   [1000, "ml", "water", "", "woda", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 90,
+   "en": ["Cook the beef", "Chop one onion and put it in a pot with the beef, 1500 ml water and 1 teaspoon of the salt. Bring to the boil, skim, cover and simmer for 90 minutes, until a fork goes in easily. Lift out the meat and measure 800 ml of the stock, adding water if there is less."],
+   "pl": ["Ugotuj wołowinę", "Jedną cebulę posiekaj i włóż do garnka z mięsem, wlej 1500 ml wody, dodaj 1 łyżeczkę soli. Zagotuj, zbierz pianę i gotuj pod przykryciem na małym ogniu 90 minut, aż widelec łatwo wejdzie w mięso. Wyjmij wołowinę, a wywaru odmierz 800 ml. Jeśli jest go mniej, uzupełnij wodą."]},
+  {"timer": null,
+   "en": ["Make two pastes", "Blend the red peppers, chillies and the second onion with 100 ml of the stock until smooth. In a bowl, finely grate the third onion, add the ground egusi and 100 ml of cooled stock and mix to a stiff paste that clings to the spoon."],
+   "pl": ["Przygotuj dwie pasty", "Paprykę, papryczki i drugą cebulę zmiksuj ze 100 ml wywaru na gładko. Trzecią cebulę zetrzyj drobno do miski, dodaj zmielone egusi i 100 ml przestudzonego wywaru. Wymieszaj na sztywną pastę, która trzyma się łyżki."]},
+  {"timer": 15,
+   "en": ["Fry the pepper sauce", "Warm the palm oil in a wide, heavy pot over medium heat for 2 minutes; do not let it smoke. Pour in the blended peppers and fry for 12–15 minutes, stirring, until thick and dark, with oil around the edges."],
+   "pl": ["Usmaż sos paprykowy", "W szerokim garnku z grubym dnem podgrzewaj olej palmowy 2 minuty na średnim ogniu, ale nie dopuść, żeby dymił. Wlej zmiksowaną paprykę i smaż 12–15 minut, mieszając, aż sos zgęstnieje i ściemnieje, a przy brzegach pokaże się olej."]},
+  {"timer": 12,
+   "en": ["Set the egusi curds", "Pour in the remaining 600 ml of stock and bring to the boil. Drop in the egusi paste in small lumps, a teaspoon at a time. Turn the heat to low, cover and leave for 12 minutes without stirring, so that the lumps set."],
+   "pl": ["Ugotuj grudki egusi", "Dolej pozostałe 600 ml wywaru i zagotuj. Pastę z egusi wkładaj małymi porcjami, po łyżeczce. Zmniejsz ogień, przykryj i zostaw na 12 minut bez mieszania, żeby grudki się ścięły."]},
+  {"timer": 10,
+   "en": ["Add beef and fish", "Stir gently, breaking the lumps into curds of the size you like. Add the beef, smoked mackerel and ground crayfish and simmer for 10 minutes over low heat. Stir the bottom now and then, as egusi catches easily."],
+   "pl": ["Dodaj mięso i rybę", "Zamieszaj ostrożnie i rozbij grudki na mniejsze, takie, jakie lubisz. Dorzuć wołowinę, wędzoną makrelę i mielone raki, gotuj 10 minut na małym ogniu. Co jakiś czas przejedź łyżką po dnie, bo egusi łatwo przywiera."]},
+  {"timer": 3,
+   "en": ["Wilt the spinach", "Stir in the spinach in two or three handfuls and cook uncovered for 3 minutes, until just wilted. Taste and add up to 1/2 teaspoon more salt. The soup should be thick enough to sit on the yam, not run off it."],
+   "pl": ["Dorzuć szpinak", "Wmieszaj szpinak w dwóch lub trzech partiach i gotuj bez przykrycia 3 minuty, tylko żeby zwiądł. Spróbuj i w razie potrzeby dodaj resztę soli, najwyżej 1/2 łyżeczki. Zupa ma być tak gęsta, żeby nie spływała z puree."]},
+  {"timer": 5,
+   "en": ["Beat the yam", "Bring 1000 ml water to the boil in a large pot. Take it off the heat, rain in the yam flour and beat hard with a wooden spoon until smooth and stretchy. Return to low heat for 3–5 minutes, turning and pressing the mass. Shape into 6 balls with wet hands and serve with the soup."],
+   "pl": ["Wyrób puree z jamu", "W dużym garnku zagotuj 1000 ml wody. Zdejmij z ognia, wsypuj stopniowo mąkę z jamu i mocno ucieraj drewnianą łyżką, aż masa będzie gładka i ciągnąca. Postaw z powrotem na małym ogniu na 3–5 minut, cały czas ją obracając i dociskając. Mokrymi dłońmi uformuj 6 kul i podaj do zupy."]}
+ ]
+}

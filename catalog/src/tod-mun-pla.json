@@ -1,0 +1,74 @@
+{
+ "slug": "tod-mun-pla",
+ "category": "Starter",
+ "country": "Thailand",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 25, "rest": 30},
+ "serves": 4,
+ "kcal_est": 330,
+ "en": {
+  "title": "Tod Mun Pla",
+  "subtitle": "Springy Thai fish cakes with red curry paste and sweet and sour cucumber",
+  "cuisine": "Thai",
+  "tags": ["fish", "fried", "spicy", "snack"],
+  "intro": "These fish cakes contain no potato and no breadcrumbs. White fish is worked with red curry paste until it turns sticky, and that is what makes them springy after frying. Finely sliced beans and lime leaves go into the mixture, and the cakes are served with ajat, cucumber in a sweet vinegar syrup.",
+  "chef_tip": "Keep the fish very cold: 20 minutes in the freezer before blending makes the paste stickier and the cakes springier. Cod, pollock and zander all work, but thawed fillets must be squeezed dry first.",
+  "make_ahead": "The mixture keeps for a day in the fridge. You can also freeze shaped cakes between sheets of baking paper for a month; thaw them in the fridge before frying.",
+  "pairing": "A cold lager or a dry cider.",
+  "inspired_by": "Market stalls of central Thailand"
+ },
+ "pl": {
+  "title": "Tod mun pla",
+  "subtitle": "Sprężyste kotleciki rybne z czerwoną pastą curry i słodko-kwaśnym ogórkiem",
+  "cuisine": "tajska",
+  "tags": ["ryby", "smażone", "ostre", "przekąska"],
+  "intro": "W tych kotlecikach nie ma ani ziemniaków, ani bułki tartej. Białą rybę wyrabia się z czerwoną pastą curry, aż masa zacznie się kleić, i to dzięki temu po usmażeniu są sprężyste. Do środka trafiają cieniutko pokrojona fasolka i liście limonki, a do kotlecików podaje się ajat, czyli ogórek w słodkiej zalewie octowej.",
+  "chef_tip": "Ryba musi być bardzo zimna. Włóż ją na 20 minut do zamrażarki, zanim zaczniesz miksować, a masa będzie bardziej kleista i kotleciki wyjdą sprężyste. Nadaje się dorsz, mintaj i sandacz, ale rozmrożone filety najpierw dobrze odciśnij z wody.",
+  "make_ahead": "Masa wytrzyma w lodówce jeden dzień. Uformowane kotleciki możesz też zamrozić na miesiąc, przełożone papierem do pieczenia. Przed smażeniem rozmroź je w lodówce.",
+  "pairing": "Zimne jasne piwo albo wytrawny cydr.",
+  "inspired_by": "targowe stoiska środkowej Tajlandii"
+ },
+ "ingredients": [
+  {"en": "For the fish cakes", "pl": "Kotleciki", "items": [
+   [400, "g", "white fish fillet", "skinless and boneless, such as cod, pollock or zander", "filet z białej ryby", "bez skóry i ości, np. dorsz, mintaj lub sandacz"],
+   [2, "tbsp", "red curry paste", "", "czerwona pasta curry", ""],
+   [1, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [0.5, "tsp", "white pepper", "ground", "biały pieprz", "mielony"],
+   [2, "tbsp", "cornflour", "", "skrobia kukurydziana", ""],
+   [4, "", "long beans", "very thinly sliced, or 50 g green beans", "strąki fasolki chińskiej długiej", "bardzo cienko pokrojone, albo 50 g fasolki szparagowej"],
+   [6, "", "kaffir lime leaves", "central rib removed, very finely shredded", "liści limonki kaffir", "bez środkowego nerwu, bardzo drobno posiekanych"],
+   [500, "ml", "vegetable oil", "for frying", "olej roślinny", "do smażenia"]
+  ]},
+  {"en": "For the cucumber", "pl": "Ogórek w zalewie", "items": [
+   [80, "ml", "rice vinegar", "", "ocet ryżowy", ""],
+   [50, "g", "sugar", "", "cukier", ""],
+   [3, "tbsp", "water", "", "woda", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "", "cucumber", "small, about 200 g, diced", "ogórek szklarniowy", "mały, około 200 g, pokrojony w drobną kostkę"],
+   [1, "", "shallot", "thinly sliced", "szalotka", "cienko pokrojona"],
+   [1, "", "bird's eye chilli", "thinly sliced", "papryczka chili bird's eye", "cienko pokrojona"],
+   [20, "g", "roasted unsalted peanuts", "chopped", "prażone orzeszki ziemne niesolone", "posiekane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the cucumber sauce", "Heat the vinegar, sugar, water and salt in a small pan until the sugar dissolves, then simmer for 2 minutes and leave to cool. Keep the cucumber, shallot, chilli and peanuts ready to add just before serving."],
+   "pl": ["Przygotuj zalewę", "Podgrzej w rondelku ocet, cukier, wodę i sól, aż cukier się rozpuści. Gotuj jeszcze 2 minuty i odstaw do ostygnięcia. Ogórek, szalotkę, chili i orzeszki dodasz tuż przed podaniem."]},
+  {"timer": null,
+   "en": ["Blend the fish", "Pat the fish dry and cut it into chunks. Blend in short bursts with the curry paste, fish sauce, white pepper and cornflour until you have a smooth, sticky paste. Do not run the machine for long, or the fish will warm up."],
+   "pl": ["Zmiksuj rybę", "Osusz rybę i pokrój na kawałki. Miksuj pulsacyjnie z pastą curry, sosem rybnym, białym pieprzem i skrobią, aż powstanie gładka, kleista masa. Nie miksuj długo bez przerwy, bo ryba się zagrzeje."]},
+  {"timer": 30,
+   "en": ["Knead and chill", "Move the paste to a bowl, add the beans and lime leaves and knead with a wet hand for 2–3 minutes, slapping it against the side of the bowl, until it feels elastic. Cover and chill for 30 minutes."],
+   "pl": ["Wyrób i schłodź masę", "Przełóż masę do miski, dodaj fasolkę i liście limonki. Wyrabiaj mokrą dłonią 2–3 minuty, uderzając masą o ścianki miski, aż zrobi się sprężysta. Przykryj i wstaw do lodówki na 30 minut."]},
+  {"timer": null,
+   "en": ["Shape the cakes", "With wet hands, shape the mixture into 16 flat cakes about 6 cm across and 1 cm thick. Lay them on an oiled plate or on baking paper."],
+   "pl": ["Uformuj kotleciki", "Mokrymi dłońmi uformuj 16 płaskich kotlecików o średnicy około 6 cm i grubości 1 cm. Układaj je na natłuszczonym talerzu albo na papierze do pieczenia."]},
+  {"timer": null,
+   "en": ["Fry the cakes", "Pour the vegetable oil into a small, deep pan so that it is 2–3 cm deep and heat it to 170°C. Fry the cakes in batches of 4 for 3–4 minutes, turning once, until deep golden and cooked through. They puff up in the oil and flatten again as they cool."],
+   "pl": ["Usmaż kotleciki", "Wlej olej do niewielkiego, głębokiego garnka, tak żeby sięgał na 2–3 cm, i rozgrzej do 170°C. Smaż po 4 kotleciki naraz, 3–4 minuty, raz obracając, aż będą mocno złote i ścięte w środku. W oleju urosną, a stygnąc, znowu opadną."]},
+  {"timer": null,
+   "en": ["Serve", "Drain the cakes on kitchen paper. Stir the cucumber, shallot, chilli and peanuts into the cold syrup and serve it in small bowls next to the hot fish cakes."],
+   "pl": ["Podaj", "Odsącz kotleciki na ręczniku papierowym. Do zimnej zalewy wrzuć ogórek, szalotkę, chili i orzeszki. Podaj ją w miseczkach obok gorących kotlecików."]}
+ ]
+}

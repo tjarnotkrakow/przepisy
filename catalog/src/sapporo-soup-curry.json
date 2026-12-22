@@ -1,0 +1,86 @@
+{
+ "slug": "sapporo-soup-curry",
+ "category": "Soup",
+ "country": "Japan",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 80, "rest": 0},
+ "serves": 4,
+ "kcal_est": 1020,
+ "en": {
+  "title": "Sapporo Soup Curry",
+  "subtitle": "Chicken legs in a thin, spicy curry broth with roasted vegetables, egg and rice on the side",
+  "cuisine": "Japanese",
+  "tags": ["curry", "chicken", "vegetables", "spicy"],
+  "intro": "Forget the thick brown sauce of an ordinary Japanese curry: this one, from Sapporo on snowy Hokkaido, is a loose broth without a grain of flour. The chicken simmers until it slips off the bone, while the vegetables are cooked on their own and stay in big, separate pieces. You eat it with a spoonful of rice dipped into the bowl.",
+  "chef_tip": "Fry the curry powder for half a minute only and keep it moving, because burnt spice turns the whole pot bitter. For more heat add chilli to the individual bowls; in Sapporo you order your curry by number, from mild upwards.",
+  "make_ahead": "The broth with the chicken keeps for 3 days in the fridge and tastes better on the second. Roast the vegetables and cook the rice just before eating.",
+  "pairing": "A cold Sapporo-style lager, or a yoghurt lassi against the spice.",
+  "inspired_by": "Sapporo's soup curry cafés"
+ },
+ "pl": {
+  "title": "Zupa curry z Sapporo",
+  "subtitle": "Kurczak w rzadkim, ostrym bulionie curry, z pieczonymi warzywami, jajkiem i ryżem",
+  "cuisine": "japońska",
+  "tags": ["curry", "kurczak", "warzywa", "ostre"],
+  "intro": "Zwykłe japońskie curry jest gęste i brązowe od zasmażki. To z Sapporo, stolicy mroźnego Hokkaido, nie ma w sobie ani grama mąki: jest korzennym, pikantnym bulionem, w którym kurczak gotuje się tak długo, aż sam odchodzi od kości. Warzywa przygotowuje się osobno i dokłada w dużych kawałkach. Ryż podaje się na oddzielnym talerzu: nabiera się go na łyżkę i zanurza w zupie.",
+  "chef_tip": "Curry w proszku smaż tylko pół minuty i cały czas mieszaj, bo spalone zrobi się gorzkie i popsuje cały garnek. Kto lubi ostrzej, niech dosypie chili do własnej miski. W Sapporo ostrość zamawia się po prostu numerem.",
+  "make_ahead": "Bulion z kurczakiem postoi w lodówce 3 dni, a drugiego dnia jest nawet lepszy. Warzywa upiecz i ryż ugotuj tuż przed jedzeniem.",
+  "pairing": "Zimny lager, a na złagodzenie ostrości jogurtowe lassi.",
+  "inspired_by": "bary z zupą curry w Sapporo"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Bulion", "items": [
+   [4, "", "chicken legs", "about 240 g each", "ćwiartki z kurczaka", "po około 240 g"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [1, "tsp", "cumin seeds", "", "kmin rzymski (kumin)", ""],
+   [2, "", "onions", "finely chopped", "cebule", "drobno posiekane"],
+   [4, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [25, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [2, "tbsp", "curry powder", "medium hot", "curry w proszku", "średnio ostre"],
+   [200, "g", "tinned chopped tomatoes", "", "pomidory krojone z puszki", ""],
+   [1200, "ml", "chicken stock", "lightly salted", "bulion drobiowy", "mało słony"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [1, "tbsp", "soy sauce", "", "sos sojowy", ""],
+   [1, "tsp", "garam masala", "", "garam masala", ""]
+  ]},
+  {"en": "For the vegetables", "pl": "Warzywa", "items": [
+   [400, "g", "waxy potatoes", "4 medium, halved", "ziemniaki sałatkowe", "4 średnie, przekrojone na pół"],
+   [2, "", "carrots", "about 200 g in total, halved lengthways", "marchewki", "razem około 200 g, przekrojone wzdłuż"],
+   [300, "g", "Hokkaido squash", "unpeeled, deseeded, cut into 8 wedges", "dynia hokkaido", "ze skórką, bez pestek, pokrojona na 8 cząstek"],
+   [1, "", "aubergine", "about 300 g, quartered lengthways and halved", "bakłażan", "około 300 g, pokrojony na 8 kawałków"],
+   [100, "g", "okra", "about 8 pods, fresh or frozen; or green beans", "okra", "około 8 strąków, świeżych lub mrożonych; albo fasolka szparagowa"],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [240, "g", "short-grain rice", "", "ryż krótkoziarnisty", ""],
+   [320, "ml", "water", "", "woda", ""],
+   [4, "", "eggs", "", "jajka", ""],
+   [1000, "ml", "water", "for the eggs", "woda", "do jajek"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Brown the chicken", "Rub the chicken legs with 1 teaspoon of the salt. Heat the rapeseed oil in a wide, heavy pot over medium-high heat and brown the legs for about 8 minutes, mostly skin side down. Lift them out and leave the fat in the pot."],
+   "pl": ["Obsmaż kurczaka", "Natrzyj ćwiartki 1 łyżeczką soli. W szerokim garnku z grubym dnem rozgrzej olej na dość dużym ogniu i obsmażaj mięso około 8 minut, głównie od strony skóry. Wyjmij je na talerz, a tłuszcz zostaw w garnku."]},
+  {"timer": 10,
+   "en": ["Fry the onions and spices", "Sizzle the cumin seeds in the fat for a few seconds. Add the onions and fry over medium heat for 8 minutes, until golden brown, then stir in the garlic and ginger for 1 minute. Add the curry powder and stir for 30 seconds."],
+   "pl": ["Podsmaż cebulę z przyprawami", "Wrzuć kumin na gorący tłuszcz na kilka sekund, aż zacznie pachnieć. Dodaj cebulę i smaż na średnim ogniu 8 minut, aż się zezłoci. Dorzuć czosnek z imbirem na 1 minutę, a na koniec wsyp curry i mieszaj 30 sekund."]},
+  {"timer": 45,
+   "en": ["Simmer the chicken", "Add the tomatoes, stock, bay leaves and soy sauce and scrape up the brown bits from the bottom. Return the chicken, bring to the boil, then half-cover and simmer gently for 45 minutes, until the meat comes away from the bone easily (at least 74°C)."],
+   "pl": ["Ugotuj bulion", "Dodaj pomidory, bulion, liście laurowe i sos sojowy, zdrap łyżką to, co przywarło do dna. Włóż kurczaka, zagotuj, przykryj, zostawiając szparę, i gotuj na małym ogniu 45 minut. Mięso ma łatwo odchodzić od kości (w środku co najmniej 74°C)."]},
+  {"timer": 35,
+   "en": ["Roast the vegetables", "Meanwhile heat the oven to 200°C fan. Toss the potatoes and carrots with half the olive oil and ½ teaspoon of the salt and roast for 15 minutes. Toss the squash, aubergine and okra with the rest of the olive oil, add to the tray and roast for 20 minutes more, until everything is browned at the edges and tender."],
+   "pl": ["Upiecz warzywa", "Tymczasem rozgrzej piekarnik do 200°C z termoobiegiem. Ziemniaki i marchewki wymieszaj z połową oliwy i ½ łyżeczki soli, wstaw na 15 minut. Dynię, bakłażana i okrę wymieszaj z resztą oliwy, dołóż na blachę i piecz jeszcze 20 minut, aż wszystko będzie miękkie i przyrumienione na brzegach."]},
+  {"timer": 22,
+   "en": ["Cook the rice", "Rinse the rice until the water runs almost clear and drain. Bring to the boil with the 320 ml water, cover, and cook over the lowest heat for 12 minutes. Leave to stand, covered, for 10 minutes."],
+   "pl": ["Ugotuj ryż", "Płucz ryż, aż woda będzie prawie przejrzysta, i odcedź. Zalej 320 ml wody, zagotuj, przykryj i trzymaj na najmniejszym ogniu 12 minut. Odstaw pod pokrywką na 10 minut."]},
+  {"timer": 7,
+   "en": ["Boil the eggs", "Bring the 1000 ml water to the boil, lower in the eggs and cook for 7 minutes, so that the yolks are just set at the edge and soft inside. Cool in cold water, peel and halve."],
+   "pl": ["Ugotuj jajka", "Zagotuj 1000 ml wody, włóż jajka i gotuj 7 minut: żółtko zetnie się przy brzegu, a w środku zostanie miękkie. Ostudź w zimnej wodzie, obierz i przekrój na pół."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Take out the bay leaves, stir the garam masala into the broth and add the last ½ teaspoon of salt if it needs it. Put a chicken leg in each of four deep bowls, pour the broth around it and arrange the vegetables and egg on top. Serve the rice on separate plates."],
+   "pl": ["Dopraw i podaj", "Wyjmij liście laurowe, wsyp garam masala, spróbuj i w razie potrzeby dodaj ostatnie ½ łyżeczki soli. Do czterech głębokich misek włóż po ćwiartce kurczaka, wlej bulion, a na wierzchu ułóż warzywa i jajko. Ryż podaj na osobnych talerzach."]}
+ ]
+}

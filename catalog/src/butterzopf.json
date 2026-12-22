@@ -1,0 +1,68 @@
+{
+ "slug": "butterzopf",
+ "category": "Starter",
+ "country": "Switzerland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 35, "rest": 225},
+ "serves": 10,
+ "kcal_est": 310,
+ "en": {
+  "title": "Butterzopf",
+  "subtitle": "Glossy plaited Swiss white loaf made with milk and butter",
+  "cuisine": "Swiss",
+  "tags": ["bread", "breakfast", "brunch", "sharing"],
+  "intro": "Zopf is the Swiss Sunday bread: bought or baked on Saturday, it goes on the breakfast table the next morning. It looks like challah, but it is made with milk and butter and has hardly any sugar, so it goes with jam and honey as well as with cheese and ham. The crumb pulls away in long, soft threads.",
+  "chef_tip": "Do not hurry the dough with warmth: butter starts to leak out above about 28°C. Two coats of egg, one before the last rise and one just before baking, give the deep brown shine.",
+  "make_ahead": "Plait the loaf in the evening, cover it and leave it in the fridge overnight; bake it in the morning straight from the cold, adding 5 minutes. Baked, it freezes well for 1 month.",
+  "pairing": "Milky coffee or hot chocolate.",
+  "inspired_by": "the Swiss Sunday breakfast"
+ },
+ "pl": {
+  "title": "Butterzopf",
+  "subtitle": "Szwajcarska chałka na mleku i maśle, prawie bez cukru",
+  "cuisine": "szwajcarska",
+  "tags": ["pieczywo", "na śniadanie", "na brunch", "do dzielenia się"],
+  "intro": "W wielu szwajcarskich domach niedzielne śniadanie zaczyna się od zopfu, kupionego albo upieczonego w sobotę. Przypomina naszą chałkę, ale w cieście jest sporo masła i tylko łyżeczka cukru, dlatego pasuje i do miodu, i do sera z szynką. Miąższ odrywa się długimi, miękkimi pasmami.",
+  "chef_tip": "Nie przyspieszaj wyrastania na kaloryferze, bo powyżej mniej więcej 28°C z ciasta zaczyna wyciekać masło. Ciemny połysk bierze się z dwukrotnego smarowania jajkiem: przed ostatnim wyrastaniem i tuż przed pieczeniem.",
+  "make_ahead": "Zapleć chałkę wieczorem, przykryj i zostaw na noc w lodówce. Rano wstaw ją zimną do piekarnika i piecz 5 minut dłużej. Upieczoną można zamrozić na 1 miesiąc.",
+  "pairing": "Kawa z mlekiem albo gorąca czekolada.",
+  "inspired_by": "szwajcarskie niedzielne śniadanie"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "plain flour", "or strong white flour", "mąka pszenna", "typ 550 albo 650"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [20, "g", "fresh yeast", "or 7 g instant dried yeast, mixed into the flour", "świeże drożdże", "albo 7 g drożdży instant, wymieszanych z mąką"],
+   [300, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [75, "g", "unsalted butter", "soft, in pieces", "masło", "miękkie, w kawałkach"]
+  ]},
+  {"en": "For the glaze", "pl": "Do posmarowania", "items": [
+   [1, "", "egg", "beaten with a pinch of salt", "jajko", "roztrzepane ze szczyptą soli"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [80, "g", "unsalted butter", "", "masło", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Knead the dough", "Mix the flour and salt in a bowl. Dissolve the yeast and sugar in the lukewarm milk and pour it in. Knead for 2 minutes, then work in 75 g of butter piece by piece and knead for another 10 minutes, until the dough is smooth, elastic and no longer sticks to your hands."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj w misce mąkę z solą. Drożdże i cukier rozpuść w letnim mleku i wlej do mąki. Wyrabiaj 2 minuty, potem dodawaj po kawałku 75 g masła i zagniataj jeszcze 10 minut, aż ciasto będzie gładkie, sprężyste i przestanie kleić się do rąk."]},
+  {"timer": 120,
+   "en": ["Let it rise", "Shape the dough into a ball, cover the bowl and leave at room temperature for about 2 hours, until doubled. A slow rise gives a better flavour and finer threads."],
+   "pl": ["Odstaw do wyrośnięcia", "Uformuj kulę, przykryj miskę i zostaw w temperaturze pokojowej na około 2 godziny, żeby ciasto podwoiło objętość. Im spokojniej rośnie, tym lepszy ma smak i ładniejsze pasma w środku."]},
+  {"timer": null,
+   "en": ["Roll two strands", "Divide the dough in two without knocking all the air out. Roll each piece into a strand 70 cm long, thicker in the middle and tapering at the ends. If the dough springs back, let it rest for 5 minutes and carry on."],
+   "pl": ["Uformuj dwa wałki", "Podziel ciasto na dwie części, ale nie wygniataj z niego całego powietrza. Z każdej utocz wałek długości 70 cm, grubszy pośrodku i zwężający się ku końcom. Jeśli ciasto się kurczy, daj mu 5 minut odpocząć i tocz dalej."]},
+  {"timer": null,
+   "en": ["Plait the loaf", "Lay one strand across the other to make a cross. Take the two ends of the lower strand and lay them over the upper one, so that they swap sides. Do the same with the ends of the other strand and keep alternating, pulling gently, until the dough is used up. Pinch the ends, tuck them under and lift the loaf onto a lined tray."],
+   "pl": ["Zapleć chałkę", "Połóż wałki jeden na drugim, na krzyż. Chwyć oba końce dolnego wałka i przełóż je nad górnym, tak żeby zamieniły się stronami. To samo zrób z końcami drugiego i zaplataj na przemian, lekko naciągając, aż ciasto się skończy. Końce sklej, podwiń pod spód i przenieś chałkę na blachę z papierem do pieczenia."]},
+  {"timer": 60,
+   "en": ["Glaze and prove", "Brush the loaf thinly with the beaten egg and leave it uncovered for 50–60 minutes, until visibly puffed up. Towards the end, heat the oven to 180°C fan with a shelf in the lower half."],
+   "pl": ["Posmaruj i zostaw do wyrośnięcia", "Posmaruj chałkę cienko jajkiem i odstaw bez przykrycia na 50–60 minut, aż wyraźnie podrośnie. Pod koniec rozgrzej piekarnik do 180°C z termoobiegiem, z kratką w dolnej połowie."]},
+  {"timer": 35,
+   "en": ["Bake and cool", "Brush with egg once more and bake for 32–35 minutes, until deep brown; the base should sound hollow when tapped (94°C inside). Cover loosely with foil if it darkens too soon. Cool on a rack for at least 45 minutes, then slice and serve with the 80 g of butter."],
+   "pl": ["Upiecz i wystudź", "Jeszcze raz posmaruj jajkiem i piecz 32–35 minut na ciemnozłoty kolor. Upieczona chałka postukana od spodu wydaje głuchy odgłos, a w środku ma 94°C. Jeśli rumieni się za szybko, przykryj ją luźno folią aluminiową. Studź na kratce co najmniej 45 minut, pokrój i podaj z 80 g masła."]}
+ ]
+}

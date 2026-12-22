@@ -1,0 +1,84 @@
+{
+ "slug": "fish-amok",
+ "category": "Main",
+ "country": "Cambodia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 40, "rest": 0},
+ "serves": 4,
+ "kcal_est": 790,
+ "en": {
+  "title": "Fish Amok",
+  "subtitle": "White fish steamed in lemongrass coconut custard, in banana-leaf cups, with rice",
+  "cuisine": "Cambodian",
+  "tags": ["fish", "steamed", "coconut", "for guests"],
+  "intro": "Amok is a curry that sets. Fish and coconut milk are bound with egg and steamed in cups of banana leaf until they hold together like a soft mousse. The flavour comes from kroeung, the Khmer paste of lemongrass, galangal, turmeric and lime leaf, which tastes more of citrus than of chilli. A spoonful of thick coconut cream goes on top.",
+  "chef_tip": "If you have no banana leaves, steam the amok in four ramekins or small bowls of about 400 ml. Cambodians line the cups with noni leaves; spinach is the usual stand-in and soaks up the juice from the fish.",
+  "make_ahead": "The paste keeps for 5 days in the fridge or 3 months in the freezer. Fill the cups just before steaming, because the salt draws water out of the fish.",
+  "pairing": "Jasmine tea, a light lager or an off-dry riesling.",
+  "inspired_by": "Khmer cooking around Tonle Sap lake"
+ },
+ "pl": {
+  "title": "Amok z ryby",
+  "subtitle": "Biała ryba na parze w kokosowym musie z trawą cytrynową, w miseczkach z liści bananowca",
+  "cuisine": "kambodżańska",
+  "tags": ["ryby", "na parze", "kokos", "dla gości"],
+  "intro": "Wyobraź sobie curry, które się ścina. Rybę miesza się z mleczkiem kokosowym i jajkiem, nakłada do miseczek z liści bananowca i gotuje na parze, aż powstanie delikatny mus. Pachnie cytrusami, bo podstawą jest kroeung, khmerska pasta z trawy cytrynowej, galangalu, kurkumy i liści limonki. Ostrości jest w nim niewiele, więc zasmakuje też tym, którzy boją się chili.",
+  "chef_tip": "Nie masz liści bananowca? Użyj czterech kokilek albo miseczek o pojemności około 400 ml. Kambodżanie wykładają dno liśćmi noni, u nas zastąpi je szpinak, który wchłonie sok z ryby. Trawę cytrynową, galangal i liście limonki kupisz mrożone w sklepie azjatyckim.",
+  "make_ahead": "Pastę kroeung możesz trzymać 5 dni w lodówce albo 3 miesiące w zamrażarce. Miseczki napełnij tuż przed gotowaniem, bo sól wyciąga z ryby wodę.",
+  "pairing": "Herbata jaśminowa, lekki lager albo półwytrawny riesling.",
+  "inspired_by": "khmerska kuchnia znad jeziora Tonle Sap"
+ },
+ "ingredients": [
+  {"en": "For the kroeung paste", "pl": "Pasta kroeung", "items": [
+   [3, "", "dried red chillies", "large and mild, deseeded", "suszone czerwone papryczki chili", "duże i łagodne, bez pestek"],
+   [3, "", "lemongrass stalks", "tender lower part, thinly sliced", "łodygi trawy cytrynowej", "miękka dolna część, cienko pokrojona"],
+   [20, "g", "galangal", "peeled and chopped; or fresh ginger", "galangal", "obrany i posiekany; albo świeży imbir"],
+   [1, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [5, "", "makrut lime leaves", "central rib removed, finely shredded", "liści limonki kaffir", "bez środkowego nerwu, cienko pokrojonych"],
+   [4, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [2, "", "shallots", "about 60 g in total, chopped", "szalotki", "łącznie ok. 60 g, posiekane"],
+   [1, "tsp", "shrimp paste", "", "pasta krewetkowa", ""]
+  ]},
+  {"en": "For the amok", "pl": "Amok", "items": [
+   [600, "g", "white fish fillet", "cod or catfish, skinless, in 2 cm pieces", "filet z białej ryby", "dorsz albo sum, bez skóry, w kawałkach 2 cm"],
+   [1, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [350, "ml", "coconut milk", "full fat", "mleczko kokosowe", "pełnotłuste"],
+   [2, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [1, "tbsp", "palm sugar", "chopped, or light brown sugar", "cukier palmowy", "posiekany, albo jasny brązowy cukier"],
+   [2, "", "eggs", "lightly beaten", "jajka", "lekko roztrzepane"],
+   [60, "g", "spinach", "", "szpinak", ""],
+   [2, "", "banana leaves", "large pieces, thawed", "liście bananowca", "duże kawałki, rozmrożone"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch i do podania", "items": [
+   [100, "ml", "coconut cream", "", "śmietanka kokosowa", ""],
+   [1, "tsp", "rice flour", "", "mąka ryżowa", ""],
+   [1, "", "red chilli", "cut into fine strips", "czerwona papryczka chili", "pokrojona w cienkie paseczki"],
+   [300, "g", "jasmine rice", "", "ryż jaśminowy", ""],
+   [450, "ml", "water", "for the rice", "woda", "do ryżu"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Make the paste", "Soak the dried chillies in hot water from the kettle for 15 minutes and drain. Blend them with the lemongrass, galangal, turmeric, garlic, shallots, shrimp paste and two thirds of the lime leaves to a fine paste, adding a spoonful of the coconut milk if the blades get stuck."],
+   "pl": ["Przygotuj pastę", "Zalej suszone chili gorącą wodą z czajnika, po 15 minutach odcedź. Zmiksuj je na gładko z trawą cytrynową, galangalem, kurkumą, czosnkiem, szalotkami, pastą krewetkową i dwiema trzecimi liści limonki. Jeśli blender staje, dodaj łyżkę mleczka kokosowego."]},
+  {"timer": null,
+   "en": ["Shape the cups", "Pass the banana leaves over a flame or hot pan until pliable and wipe them. Cut out 8 circles, 22 cm across. Put them together in pairs, shiny sides outwards, and fold up the edge at four points, fixing each fold with a toothpick. Line the 4 cups with the spinach."],
+   "pl": ["Zrób miseczki", "Przeciągnij liście bananowca nad płomieniem albo po gorącej patelni, aż zmiękną, i przetrzyj. Wytnij 8 kół o średnicy 22 cm i złóż po dwa, błyszczącą stroną na zewnątrz. Zagnij brzeg w czterech miejscach i każdą zakładkę zepnij wykałaczką. Na dnie 4 miseczek ułóż szpinak."]},
+  {"timer": 6,
+   "en": ["Fry the paste", "Heat the oil in a saucepan over medium heat and fry the paste for 3–4 minutes, stirring, until fragrant and a shade darker. Pour in the coconut milk, add the fish sauce and palm sugar and warm for 2 minutes. Leave to cool until lukewarm, or the eggs will scramble."],
+   "pl": ["Podsmaż pastę", "Rozgrzej olej w rondlu na średnim ogniu i smaż pastę 3–4 minuty, mieszając, aż mocno zapachnie i lekko ściemnieje. Wlej mleczko kokosowe, dodaj sos rybny i cukier palmowy, podgrzewaj 2 minuty. Przestudź, tak żeby było ledwo ciepłe, inaczej jajka się zetną."]},
+  {"timer": null,
+   "en": ["Mix in the fish", "Whisk the eggs into the lukewarm coconut mixture. Add the fish and stir in one direction for about 2 minutes, until the sauce thickens a little and clings to the pieces. Spoon into the cups."],
+   "pl": ["Dodaj rybę", "Do letniego mleczka wmieszaj jajka. Włóż rybę i mieszaj w jedną stronę około 2 minut, aż sos lekko zgęstnieje i oblepi kawałki. Rozłóż masę do miseczek."]},
+  {"timer": 25,
+   "en": ["Steam", "Stand the cups in a steamer over simmering water, cover and steam over medium heat for 22–25 minutes. The custard should be set with a slight wobble, and the fish should flake. Hard boiling makes it full of holes."],
+   "pl": ["Gotuj na parze", "Ustaw miseczki w parowarze nad pyrkającą wodą, przykryj i gotuj 22–25 minut na średnim ogniu. Mus ma być ścięty, ale lekko drżący, a ryba rozdzielać się na płatki. Przy gwałtownym wrzeniu zrobią się w nim dziury."]},
+  {"timer": 25,
+   "en": ["Cook the rice", "While the amok steams, rinse the rice and bring it to the boil with 450 ml of water. Cover, cook over the lowest heat for 12 minutes and leave to stand for 10 minutes off the heat."],
+   "pl": ["Ugotuj ryż", "Gdy amok jest na parze, opłucz ryż i zagotuj go w 450 ml wody. Przykryj, gotuj 12 minut na najmniejszym ogniu i odstaw na 10 minut pod przykryciem."]},
+  {"timer": 2,
+   "en": ["Top and serve", "Stir the coconut cream with the rice flour in a small pan and heat for 1–2 minutes, until thick. Spoon it over the amok and scatter with the red chilli and the remaining lime leaves. Serve in the cups, with the rice."],
+   "pl": ["Wykończ i podaj", "W małym rondelku wymieszaj śmietankę kokosową z mąką ryżową i podgrzewaj 1–2 minuty, aż zgęstnieje. Polej nią amok, posyp papryczką chili i resztą liści limonki. Podawaj w miseczkach z liści, z ryżem obok."]}
+ ]
+}

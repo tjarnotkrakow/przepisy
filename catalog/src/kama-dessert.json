@@ -1,0 +1,63 @@
+{
+ "slug": "kama-dessert",
+ "category": "Dessert",
+ "country": "Estonia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 0, "rest": 70},
+ "serves": 6,
+ "kcal_est": 320,
+ "en": {
+  "title": "Kama Cream with Berries",
+  "subtitle": "No-cook cream of roasted grain flour, kefir and curd cheese, topped with berries",
+  "cuisine": "Estonian",
+  "tags": ["no-cook", "summer", "fruit", "quick"],
+  "intro": "Kama is a fine brown flour of roasted barley, rye, oats and peas that Estonians stir into sour milk and eat with a spoon. Farm workers once took it to the fields because it needs no cooking. It tastes of toast, nuts and a little of coffee, and folded into whipped cream and curd cheese it turns into a dessert that is hardly sweet at all.",
+  "chef_tip": "Kama is sold online and in Baltic food shops. To make your own, toast 25 g each of barley, rye, oat and pea flour in a dry pan for 8–10 minutes, stirring, until nut-brown and fragrant, then let it cool. Raw flour will not do.",
+  "make_ahead": "The cream keeps for a day in the fridge and thickens as it stands; loosen it with a spoonful of kefir. Add the berries and the last of the kama just before serving.",
+  "pairing": "Filter coffee, or a glass of cold birch sap.",
+  "inspired_by": "Estonian summer desserts"
+ },
+ "pl": {
+  "title": "Krem z kamy z owocami",
+  "subtitle": "Estoński deser z prażonej mąki zbożowej, kefiru i twarogu, z borówkami i malinami",
+  "cuisine": "estońska",
+  "tags": ["bez gotowania", "lato", "owoce", "szybkie"],
+  "intro": "Kama to brązowa mąka z prażonego jęczmienia, żyta, owsa i grochu. Estończycy mieszają ją z kwaśnym mlekiem i jedzą łyżką, a dawniej zabierali w pole, bo nie trzeba jej gotować. Pachnie przypieczonym chlebem, orzechami i trochę kawą. Wymieszana z twarogiem i bitą śmietaną daje krem mało słodki, w sam raz do letnich owoców.",
+  "chef_tip": "Kamę kupisz przez internet albo w sklepie z produktami z krajów bałtyckich. Możesz też zrobić ją w domu: po 25 g mąki jęczmiennej, żytniej, owsianej i grochowej praż na suchej patelni 8–10 minut, cały czas mieszając, aż mieszanka zbrązowieje i zacznie pachnieć. Ostudź ją przed użyciem. Surowa mąka się nie nadaje.",
+  "make_ahead": "Krem może stać w lodówce przez dobę. Z czasem gęstnieje, wtedy rozrzedź go łyżką kefiru. Owoce i resztę kamy dodaj tuż przed podaniem.",
+  "pairing": "Kawa z ekspresu przelewowego albo szklanka zimnego soku z brzozy.",
+  "inspired_by": "estońskie letnie desery"
+ },
+ "ingredients": [
+  {"en": "For the cream", "pl": "Krem", "items": [
+   [100, "g", "kama flour", "Estonian roasted grain and pea flour", "mąka kama", "estońska prażona mąka zbożowo-grochowa"],
+   [300, "ml", "kefir", "thick, well chilled", "kefir", "gęsty, mocno schłodzony"],
+   [250, "g", "creamy twaróg", "or quark, chilled", "twaróg sernikowy z wiaderka", "schłodzony"],
+   [80, "g", "honey", "runny", "miód", "płynny"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [200, "ml", "double cream", "well chilled", "śmietanka 36%", "mocno schłodzona"]
+  ]},
+  {"en": "For the top", "pl": "Na wierzch", "items": [
+   [150, "g", "blueberries", "or bilberries", "borówki amerykańskie", "albo jagody leśne"],
+   [150, "g", "raspberries", "", "maliny", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Soak the kama", "Set aside 1 tablespoon of the kama. Whisk the rest into the kefir with the salt until there are no lumps and leave for 10 minutes. The flour swells and the mixture thickens to a loose porridge."],
+   "pl": ["Namocz kamę", "Odłóż 1 łyżkę kamy. Resztę wymieszaj trzepaczką z kefirem i solą, żeby nie było grudek, i zostaw na 10 minut. Mąka napęcznieje, a masa zgęstnieje jak rzadka owsianka."]},
+  {"timer": null,
+   "en": ["Add the curd cheese", "Stir in the twaróg and 60 g of the honey. Taste it: the cream should be only lightly sweet, because the rest of the honey goes over the berries."],
+   "pl": ["Dodaj twaróg", "Wmieszaj twaróg i 60 g miodu. Spróbuj: krem ma być tylko lekko słodki, bo reszta miodu trafi na owoce."]},
+  {"timer": null,
+   "en": ["Fold in the cream", "Whip the cold cream to soft peaks. Stir a third of it into the kama mixture to loosen it, then fold in the rest with a spatula, in wide strokes, so that it stays airy."],
+   "pl": ["Wmieszaj śmietankę", "Zimną śmietankę ubij, ale nie na sztywno. Jedną trzecią wymieszaj z masą, żeby ją rozluźnić, a resztę wmieszaj delikatnie szpatułką, szerokimi ruchami. Krem powinien zostać puszysty."]},
+  {"timer": 60,
+   "en": ["Chill", "Spoon the cream into six glasses, cover and chill for 1 hour. It will firm up enough to hold a spoon upright."],
+   "pl": ["Schłódź", "Rozłóż krem do sześciu szklanek, przykryj i wstaw do lodówki na 1 godzinę. Stężeje na tyle, że łyżeczka będzie w nim stała."]},
+  {"timer": null,
+   "en": ["Add the berries", "Divide the blueberries and raspberries between the glasses. Drizzle with the remaining 20 g of honey, dust with the reserved spoonful of kama and serve cold."],
+   "pl": ["Dodaj owoce", "Rozłóż na kremie borówki i maliny. Polej je pozostałymi 20 g miodu, oprósz odłożoną kamą i podaj, póki krem jest zimny."]}
+ ]
+}

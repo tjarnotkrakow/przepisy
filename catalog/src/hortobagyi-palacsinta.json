@@ -1,0 +1,82 @@
+{
+ "slug": "hortobagyi-palacsinta",
+ "category": "Starter",
+ "country": "Hungary",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 45, "cook": 105, "rest": 0},
+ "serves": 8,
+ "kcal_est": 340,
+ "en": {
+  "title": "Hortobágyi Palacsinta",
+  "subtitle": "Pancakes filled with finely chopped veal pörkölt and baked under a paprika cream sauce",
+  "cuisine": "Hungarian",
+  "tags": ["pancakes", "veal", "for guests", "make ahead"],
+  "intro": "Two Hungarian classics in one dish: a proper veal pörkölt and thin pancakes to wrap it in. The meat is chopped finely for the filling, while its red cooking juices are mixed with sour cream to make the sauce. One pancake each is a starter; two make a main course.",
+  "chef_tip": "Veal can be replaced with 500 g of boneless chicken thigh, as many Hungarian cooks do. It needs only about 35 minutes of simmering, so cut the stock to 250 ml.",
+  "make_ahead": "The pörkölt and the pancakes can both be made a day ahead. Fill the pancakes, cover with sauce and bake just before serving, allowing 5 minutes longer if everything comes from the fridge.",
+  "pairing": "A light Hungarian red with soft tannins, such as Kadarka, or a dry rosé.",
+  "inspired_by": "Hungarian restaurant cooking"
+ },
+ "pl": {
+  "title": "Hortobágyi palacsinta",
+  "subtitle": "Naleśniki z drobno siekanym gulaszem cielęcym, zapiekane w sosie paprykowo-śmietanowym",
+  "cuisine": "węgierska",
+  "tags": ["naleśniki", "cielęcina", "dla gości", "do zrobienia wcześniej"],
+  "intro": "Dwa węgierskie klasyki w jednym daniu: porządny pörkölt, czyli gęsty gulasz cielęcy, i cienkie naleśniki. Mięso sieka się drobno na farsz, a czerwony sos spod gulaszu miesza ze śmietaną i polewa nim naleśniki. Jeden naleśnik to przystawka, dwa wystarczą na obiad.",
+  "chef_tip": "Cielęcinę możesz zastąpić 500 g filetów z udek kurczaka, wielu Węgrów tak robi. Wystarczy je dusić około 35 minut, a bulionu wlej wtedy tylko 250 ml.",
+  "make_ahead": "Gulasz i naleśniki możesz zrobić dzień wcześniej. Zawiń farsz, polej naleśniki sosem i zapiecz dopiero przed podaniem; jeśli wszystko jest prosto z lodówki, piecz 5 minut dłużej.",
+  "pairing": "Lekkie węgierskie czerwone wino, na przykład kadarka, albo wytrawne różowe.",
+  "inspired_by": "kuchnia węgierskich restauracji"
+ },
+ "ingredients": [
+  {"en": "For the veal pörkölt", "pl": "Pörkölt", "items": [
+   [500, "g", "veal shoulder", "cut into 2 cm cubes", "łopatka cielęca", "pokrojona w kostkę 2 cm"],
+   [2, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [2, "", "onions", "finely chopped", "cebule", "drobno posiekane"],
+   [2, "", "garlic cloves", "finely sliced", "ząbki czosnku", "cienko pokrojone"],
+   [2, "tbsp", "sweet paprika", "good Hungarian", "słodka papryka mielona", "dobra węgierska"],
+   [1, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [350, "ml", "chicken stock", "or veal stock", "bulion drobiowy", "albo cielęcy"],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "For the pancakes", "pl": "Naleśniki", "items": [
+   [130, "g", "plain flour", "", "mąka pszenna", ""],
+   [2, "", "eggs", "", "jajka", ""],
+   [200, "ml", "whole milk", "", "mleko pełne", ""],
+   [100, "ml", "sparkling water", "or still water", "woda gazowana", "może być zwykła"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tbsp", "sunflower oil", "1 tbsp for the batter, 1 tbsp for frying", "olej słonecznikowy", "1 łyżka do ciasta, 1 łyżka do smażenia"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [250, "g", "sour cream", "full fat, at room temperature", "śmietana 18%", "w temperaturze pokojowej"],
+   [1, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Start the pörkölt", "Heat 2 tbsp of sunflower oil in a heavy pan over a medium heat. Add the onions and cook for 8–10 minutes, stirring now and then, until soft and golden. Add the garlic for the last minute."],
+   "pl": ["Zacznij od cebuli", "W garnku z grubym dnem rozgrzej 2 łyżki oleju na średnim ogniu. Smaż cebulę 8–10 minut, mieszając od czasu do czasu, aż będzie miękka i złota. Na ostatnią minutę dodaj czosnek."]},
+  {"timer": null,
+   "en": ["Add the paprika and veal", "Take the pan off the heat and stir in the paprika and tomato purée. Add the veal at once and turn it in the red fat. Return to the heat and stir for a few minutes, until the meat is no longer pink on the outside."],
+   "pl": ["Dodaj paprykę i cielęcinę", "Zdejmij garnek z ognia, wmieszaj mieloną paprykę i koncentrat. Od razu dodaj cielęcinę i obtocz ją w czerwonym tłuszczu. Postaw garnek na ogniu i mieszaj kilka minut, aż mięso straci surowy kolor."]},
+  {"timer": 60,
+   "en": ["Simmer", "Add the stock, bay leaf and 1 tsp of salt. Cover and simmer over a low heat for 60 minutes, until the veal is very tender. There should be plenty of sauce left; if not, add a little water."],
+   "pl": ["Uduś mięso", "Wlej bulion, dodaj liść laurowy i 1 łyżeczkę soli. Duś pod przykryciem na małym ogniu 60 minut, aż cielęcina będzie bardzo miękka. W garnku powinno zostać sporo sosu; jeśli jest go mało, dolej trochę wody."]},
+  {"timer": null,
+   "en": ["Make the batter", "While the meat simmers, whisk 130 g of flour with the eggs, a pinch of salt and half the milk until smooth. Whisk in the rest of the milk, the sparkling water and 1 tbsp of oil. Leave the batter to stand for at least 20 minutes."],
+   "pl": ["Przygotuj ciasto naleśnikowe", "Gdy mięso się dusi, wymieszaj na gładko 130 g mąki, jajka, szczyptę soli i połowę mleka. Wlej resztę mleka, wodę gazowaną i 1 łyżkę oleju. Odstaw ciasto na co najmniej 20 minut."]},
+  {"timer": 15,
+   "en": ["Fry the pancakes", "Heat a 22–24 cm frying pan and wipe it with a little of the remaining oil. Pour in a thin layer of batter, about 65 ml, and fry for 1 minute; turn and fry for another 30 seconds. Make 8 pancakes and stack them on a plate."],
+   "pl": ["Usmaż naleśniki", "Rozgrzej patelnię o średnicy 22–24 cm i posmaruj ją odrobiną pozostałego oleju. Wlej cienką warstwę ciasta, około 65 ml, smaż 1 minutę, odwróć i smaż jeszcze 30 sekund. Usmaż 8 naleśników i układaj je na talerzu jeden na drugim."]},
+  {"timer": null,
+   "en": ["Make the filling and sauce", "Heat the oven to 180°C fan. Lift out the veal, chop it finely and moisten with 4 tbsp of the cooking sauce. Remove the bay leaf. Whisk the sour cream with 1 tbsp of flour, stir in a ladleful of hot sauce, then pour everything back into the pan. Simmer very gently for 3 minutes, until smooth and lightly thickened. Season with pepper."],
+   "pl": ["Zrób farsz i sos", "Rozgrzej piekarnik do 180°C z termoobiegiem. Wyjmij mięso, drobno je posiekaj i wymieszaj z 4 łyżkami sosu z garnka. Wyrzuć liść laurowy. Śmietanę wymieszaj z 1 łyżką mąki, zahartuj chochlą gorącego sosu i wlej do garnka. Podgrzewaj 3 minuty na bardzo małym ogniu, aż sos będzie gładki i lekko gęsty. Dopraw pieprzem."]},
+  {"timer": 10,
+   "en": ["Fill and bake", "Divide the filling between the pancakes, roll them up and lay them seam-side down in a large ovenproof dish. Pour over the sauce and bake for 10 minutes, until hot all the way through. Sprinkle with parsley and serve straight away."],
+   "pl": ["Zwiń i zapiecz", "Rozłóż farsz na naleśnikach, zwiń je i ułóż łączeniem do dołu w dużym naczyniu żaroodpornym. Polej sosem i zapiekaj 10 minut, aż będą gorące także w środku. Posyp natką i od razu podaj."]}
+ ]
+}

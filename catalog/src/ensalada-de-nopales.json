@@ -1,0 +1,65 @@
+{
+ "slug": "ensalada-de-nopales",
+ "category": "Starter",
+ "country": "Mexico",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 10, "rest": 15},
+ "serves": 4,
+ "kcal_est": 350,
+ "en": {
+  "title": "Ensalada de nopales",
+  "subtitle": "Cactus paddles with tomato, onion, lime and white cheese, on baked corn tostadas",
+  "cuisine": "Mexican",
+  "tags": ["salad", "vegetables", "summer", "light"],
+  "intro": "Nopales are the young paddles of the prickly pear, and in Mexico they are sold at every market, already stripped of their spines. They taste like green beans with a squeeze of lemon and have the same slight crunch. This salad is what you eat beside grilled meat, or piled on a tostada with avocado as a first course.",
+  "chef_tip": "Jarred nopales are sold by Mexican online shops; rinse them well, because the brine is salty and a little slippery. If you cannot get them, the salad is good with cooked flat green beans cut into strips.",
+  "make_ahead": "Without the avocado and cheese the salad keeps for 1 day in the fridge. Drain off the juice before serving. The tostadas stay crisp for 2 days in a tin.",
+  "pairing": "A light lager with lime and salt, or cold hibiscus tea.",
+  "inspired_by": "markets of central Mexico"
+ },
+ "pl": {
+  "title": "Ensalada de nopales",
+  "subtitle": "Sałatka z opuncji z pomidorami, cebulą, limonką i białym serem na chrupiącej tortilli",
+  "cuisine": "meksykańska",
+  "tags": ["sałatka", "warzywa", "lato", "lekkie"],
+  "intro": "Tak, z kaktusa. Nopale to młode, płaskie pędy opuncji, które na meksykańskich targach kupuje się już oczyszczone z kolców. Smakują trochę jak fasolka szparagowa skropiona cytryną i podobnie lekko chrupią. Sałatkę podaje się do mięsa z rusztu albo nakłada na chrupiącą tostadę, z awokado i białym serem.",
+  "chef_tip": "Nopale w słoiku sprzedają sklepy internetowe z meksykańską żywnością. Dobrze je opłucz, bo zalewa jest słona i trochę śliska. Nie możesz ich dostać? Weź ugotowaną płaską fasolkę szparagową pokrojoną w paski.",
+  "make_ahead": "Bez awokado i sera sałatka wytrzyma w lodówce 1 dzień. Przed podaniem odlej sok. Tostady w puszce będą chrupkie jeszcze przez 2 dni.",
+  "pairing": "Lekki lager z limonką i solą albo zimny napar z hibiskusa.",
+  "inspired_by": "targi środkowego Meksyku"
+ },
+ "ingredients": [
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [400, "g", "cactus paddles", "jarred strips, drained weight", "nopal (liście opuncji)", "paski ze słoika, waga po odsączeniu"],
+   [300, "g", "tomatoes", "firm, deseeded and diced", "pomidory", "jędrne, bez pestek, w kostce"],
+   [1, "", "white onion", "small, about 80 g, finely chopped", "biała cebula", "mała, około 80 g, drobno posiekana"],
+   [1, "", "jalapeño", "deseeded and finely chopped", "papryczka jalapeño", "bez pestek, drobno posiekana"],
+   [20, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [3, "tbsp", "lime juice", "", "sok z limonki", ""],
+   [1, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [0.5, "tsp", "dried oregano", "Mexican if you have it", "suszone oregano", "najlepiej meksykańskie"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the tostadas and topping", "pl": "Tostady i dodatki", "items": [
+   [8, "", "corn tortillas", "about 12 cm across", "tortilli kukurydzianych", "o średnicy około 12 cm"],
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [100, "g", "queso fresco", "or feta, crumbled", "queso fresco", "lub feta, pokruszony"],
+   [1, "", "avocado", "sliced", "awokado", "w plasterkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Rinse the nopales", "Tip the cactus strips into a colander and rinse under cold running water for about 1 minute, until they no longer feel slippery. Shake off the water and pat dry. Cut long strips into 2–3 cm pieces."],
+   "pl": ["Opłucz nopale", "Przełóż paski opuncji na durszlak i płucz pod zimną bieżącą wodą około 1 minuty, aż przestaną być śliskie. Otrząśnij z wody i osusz. Długie paski pokrój na kawałki 2–3 cm."]},
+  {"timer": 15,
+   "en": ["Mix the salad", "In a bowl mix the nopales, tomatoes, onion, jalapeño and coriander. Add the lime juice, olive oil, oregano and salt, stir and leave in the fridge for 15 minutes, so the onion loses its bite."],
+   "pl": ["Wymieszaj sałatkę", "Połącz w misce nopale, pomidory, cebulę, jalapeño i kolendrę. Dodaj sok z limonki, oliwę, oregano i sól, wymieszaj i wstaw na 15 minut do lodówki. Cebula w tym czasie złagodnieje."]},
+  {"timer": 10,
+   "en": ["Bake the tostadas", "Heat the oven to 180°C fan. Brush the tortillas thinly with the neutral oil on both sides, lay them on trays without overlapping and bake for 8–10 minutes, turning once, until golden and hard. They crisp up further as they cool."],
+   "pl": ["Upiecz tostady", "Rozgrzej piekarnik do 180°C z termoobiegiem. Posmaruj tortille cienko olejem z obu stron i rozłóż na blachach, tak żeby na siebie nie zachodziły. Piecz 8–10 minut, raz odwróć, aż będą złote i twarde. Stygnąc, zrobią się jeszcze bardziej chrupiące."]},
+  {"timer": null,
+   "en": ["Assemble and serve", "Drain any juice from the salad and taste it for salt and lime. Pile it onto the tostadas at the last moment, 2 per person, and top with avocado slices and crumbled queso fresco."],
+   "pl": ["Nałóż na tostady", "Odlej sok, który puściła sałatka, i sprawdź, czy nie brakuje soli albo limonki. Tuż przed podaniem nałóż ją na tostady, po 2 na osobę. Na wierzch daj plasterki awokado i pokruszony ser."]}
+ ]
+}

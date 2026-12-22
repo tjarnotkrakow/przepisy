@@ -1,0 +1,88 @@
+{
+ "slug": "chicken-biryani",
+ "category": "Main",
+ "country": "India",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 50, "cook": 90, "rest": 135},
+ "serves": 6,
+ "kcal_est": 680,
+ "en": {
+  "title": "Hyderabadi Chicken Biryani",
+  "subtitle": "Basmati rice and marinated chicken steamed in layers, with saffron and fried onions",
+  "cuisine": "Indian",
+  "tags": ["rice", "chicken", "festive", "for guests"],
+  "intro": "In Hyderabad the chicken goes into the pot raw, straight from its yoghurt marinade, and is covered with half-cooked rice. The lid is sealed and the two finish cooking together: the meat in its own juices, the rice in the fragrant steam. This method is called dum, and it is why the grains stay separate and taste of saffron, mint and spices.",
+  "chef_tip": "The rice must go in half raw. Bite a grain after 4 minutes: it should be soft outside with a hard white core. Rice boiled for too long turns to mush under the lid.",
+  "make_ahead": "Onions can be fried and the chicken marinated a day ahead. Once cooked, the biryani keeps for 2 days in the fridge; reheat it covered, with a spoonful of water.",
+  "pairing": "Cucumber raita on the side and salted lassi to drink. If you prefer wine, a dry rosé.",
+  "inspired_by": "Hyderabadi dum biryani"
+ },
+ "pl": {
+  "title": "Biryani z kurczakiem",
+  "subtitle": "Ryż basmati i marynowany kurczak duszone warstwami pod szczelną pokrywką, z szafranem i smażoną cebulą",
+  "cuisine": "indyjska",
+  "tags": ["ryż", "kurczak", "na święta", "dla gości"],
+  "intro": "W Hajdarabadzie surowy kurczak trafia do garnka prosto z jogurtowej marynaty, a na nim ląduje na wpół ugotowany ryż. Potem uszczelnia się pokrywkę i wszystko dochodzi razem: mięso we własnym sosie, ryż w aromatycznej parze. Ta metoda nazywa się dum i to dzięki niej ryż jest sypki, a pachnie szafranem, miętą i przyprawami.",
+  "chef_tip": "Ryż musi trafić do garnka na wpół surowy. Po 4 minutach rozgryź ziarenko: powinno być miękkie z wierzchu i twarde w środku. Gotowany dłużej rozklei się pod pokrywką.",
+  "make_ahead": "Cebulę możesz usmażyć, a kurczaka zamarynować dzień wcześniej. Gotowe biryani postoi w lodówce 2 dni; odgrzewaj je pod przykryciem, z łyżką wody.",
+  "pairing": "Raita z ogórkiem, a do picia słone lassi. Jeśli wolisz wino, wybierz wytrawne różowe.",
+  "inspired_by": "biryani dum z Hajdarabadu"
+ },
+ "ingredients": [
+  {"en": "For the fried onions", "pl": "Smażona cebula", "items": [
+   [400, "g", "onions", "thinly sliced", "cebule", "cienko pokrojone"],
+   [250, "ml", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"]
+  ]},
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [1200, "g", "bone-in chicken thighs", "skinless", "udka kurczaka z kością", "górne części, bez skóry"],
+   [250, "g", "thick yoghurt", "full fat", "gęsty jogurt", "pełnotłusty"],
+   [2, "tbsp", "ginger garlic paste", "or equal parts grated ginger and garlic", "pasta imbirowo-czosnkowa", "albo starty imbir i czosnek pół na pół"],
+   [1, "", "lemon", "juice only", "cytryna", "tylko sok"],
+   [2, "tsp", "kashmiri chilli powder", "or sweet paprika with a pinch of chilli", "chili kaszmirskie w proszku", "albo słodka papryka ze szczyptą chili"],
+   [1, "tsp", "ground turmeric", "", "mielona kurkuma", ""],
+   [1, "tsp", "ground cumin", "", "mielony kmin rzymski", ""],
+   [1, "tsp", "ground coriander", "", "mielona kolendra", ""],
+   [2, "tsp", "garam masala", "", "garam masala", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "", "green chillies", "slit lengthwise", "zielone papryczki chili", "nacięte wzdłuż"]
+  ]},
+  {"en": "For the rice and layering", "pl": "Ryż i warstwy", "items": [
+   [500, "g", "aged basmati rice", "", "ryż basmati", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "green cardamom pods", "lightly crushed", "strąki zielonego kardamonu", "lekko rozgniecione"],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [5, "", "cloves", "", "goździków", ""],
+   [2, "tbsp", "coarse salt", "for the cooking water", "gruba sól", "do wody"],
+   [0.5, "tsp", "saffron threads", "", "nitki szafranu", ""],
+   [4, "tbsp", "whole milk", "warm", "mleko pełne", "ciepłe"],
+   [20, "g", "fresh mint leaves", "chopped", "świeże liście mięty", "posiekane"],
+   [20, "g", "fresh coriander leaves", "chopped", "świeże liście kolendry", "posiekane"],
+   [3, "tbsp", "ghee", "melted", "ghee", "roztopione"],
+   [1, "tsp", "rose water", "optional", "woda różana", "opcjonalnie"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Fry the onions", "Heat the oil in a wide pan over a medium heat. Fry the onions in two batches, 12–15 minutes each, until deep golden brown; they darken further once out of the oil. Drain on kitchen paper. Keep 2 tbsp of the oil."],
+   "pl": ["Usmaż cebulę", "W szerokim garnku rozgrzej olej na średnim ogniu. Smaż cebulę w dwóch partiach, każdą 12–15 minut, na ciemnozłoty kolor; po wyjęciu jeszcze ściemnieje. Odsącz na ręczniku papierowym. Zachowaj 2 łyżki oleju."]},
+  {"timer": 120,
+   "en": ["Marinate the chicken", "Mix the yoghurt with the ginger garlic paste, lemon juice, chilli powder, turmeric, cumin, ground coriander, garam masala, fine salt, green chillies and the reserved oil. Crumble in half of the fried onions, add the chicken and turn to coat. Cover and chill for at least 2 hours."],
+   "pl": ["Zamarynuj kurczaka", "Wymieszaj jogurt z pastą imbirowo-czosnkową, sokiem z cytryny, chili, kurkumą, kminem, mieloną kolendrą, garam masalą, drobną solą, zielonymi papryczkami i zachowanym olejem. Dodaj pokruszoną połowę smażonej cebuli i kurczaka i dobrze obtocz mięso. Przykryj i wstaw do lodówki na co najmniej 2 godziny."]},
+  {"timer": 30,
+   "en": ["Soak the rice and saffron", "When the chicken has nearly finished marinating, rinse the rice until the water runs clear and soak it in cold water for 30 minutes. Stir the saffron into the warm milk. Take the chicken out of the fridge."],
+   "pl": ["Namocz ryż i szafran", "Pod koniec marynowania przepłucz ryż, aż woda będzie czysta, i namocz go w zimnej wodzie na 30 minut. Wsyp szafran do ciepłego mleka. Wyjmij kurczaka z lodówki."]},
+  {"timer": 4,
+   "en": ["Half-cook the rice", "Bring about 3 litres of water to the boil in a large pan with the bay leaves, cardamom, cinnamon, cloves and coarse salt. Drain the rice, tip it in and cook for 4 minutes, until the grains are still hard in the middle. Drain straight away."],
+   "pl": ["Podgotuj ryż", "W dużym garnku zagotuj około 3 litrów wody z liśćmi laurowymi, kardamonem, cynamonem, goździkami i grubą solą. Odcedź ryż, wsyp go do wrzątku i gotuj 4 minuty: ziarna mają być jeszcze twarde w środku. Od razu odcedź."]},
+  {"timer": null,
+   "en": ["Build the layers", "Spread the chicken with all its marinade over the bottom of a heavy, wide pot. Sprinkle with half the mint and coriander leaves. Spoon the rice on top without pressing it down. Finish with the rest of the herbs, half of the remaining onions, the saffron milk, the ghee and the rose water."],
+   "pl": ["Ułóż warstwy", "Na dnie szerokiego garnka z grubym dnem rozłóż kurczaka z całą marynatą. Posyp połową mięty i kolendry. Na wierzch nałóż ryż, ale go nie ugniataj. Dodaj resztę ziół i połowę pozostałej cebuli, polej mlekiem z szafranem, ghee i wodą różaną."]},
+  {"timer": 45,
+   "en": ["Cook under a sealed lid", "Cover the pot tightly with foil and put on the lid. Cook over a medium-high heat for 5 minutes until you hear it bubbling, then for 40 minutes over the lowest heat, with a heat diffuser or an old frying pan under the pot. Do not lift the lid."],
+   "pl": ["Duś pod szczelną pokrywką", "Przykryj garnek szczelnie folią aluminiową i dociśnij pokrywką. Trzymaj 5 minut na średnio dużym ogniu, aż usłyszysz bulgotanie, a potem 40 minut na najmniejszym, najlepiej na płytce rozpraszającej ciepło albo na starej patelni. Nie podnoś pokrywki."]},
+  {"timer": 15,
+   "en": ["Rest and serve", "Leave the pot off the heat, still covered, for 15 minutes. Check that the chicken is cooked through (at least 74°C at the bone). Scoop from the bottom up, so that every plate gets both chicken and rice, and scatter with the remaining fried onions."],
+   "pl": ["Odstaw i podaj", "Zdejmij garnek z ognia i zostaw pod przykryciem na 15 minut. Sprawdź, czy kurczak jest gotowy (co najmniej 74°C przy kości). Nabieraj od samego dna, żeby na każdy talerz trafiły i mięso, i ryż. Posyp resztą smażonej cebuli."]}
+ ]
+}

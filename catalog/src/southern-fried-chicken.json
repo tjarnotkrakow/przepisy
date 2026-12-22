@@ -1,0 +1,76 @@
+{
+ "slug": "southern-fried-chicken",
+ "category": "Main",
+ "country": "United States",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 45, "rest": 755},
+ "serves": 4,
+ "kcal_est": 950,
+ "en": {
+  "title": "Southern Fried Chicken",
+  "subtitle": "Buttermilk-marinated chicken on the bone in a craggy, spiced crust, with hot honey",
+  "cuisine": "American",
+  "tags": ["chicken", "fried", "comfort food", "party"],
+  "intro": "A night in salted buttermilk does two things for the chicken: it seasons the meat right down to the bone and keeps it juicy in the hot oil. The crust comes from well-spiced flour, dampened with a little of the marinade so that it fries into rough, crunchy flakes. Hot honey at the end is a newer habit; its sweetness suits the salty, peppery crust.",
+  "chef_tip": "Do not skip rubbing some of the marinade into the flour. The little lumps stick to the skin and turn into the crunchiest part of the crust. No hot honey? Warm ordinary honey with a pinch of chilli flakes.",
+  "make_ahead": "The chicken can sit in the marinade for up to 24 hours. Leftovers are good cold; to make them crisp again, heat for 10–15 minutes at 180°C fan.",
+  "pairing": "A cold lager or sweet iced tea with lemon.",
+  "inspired_by": "African American home cooking of the South"
+ },
+ "pl": {
+  "title": "Smażony kurczak z Południa USA",
+  "subtitle": "Kurczak z kością marynowany w maślance, w chropowatej, chrupiącej panierce, z pikantnym miodem",
+  "cuisine": "amerykańska",
+  "tags": ["kurczak", "smażone", "comfort food", "na imprezę"],
+  "intro": "Noc w osolonej maślance robi dwie rzeczy: mięso jest doprawione aż do kości, a po usmażeniu zostaje soczyste. Panierka to mocno przyprawiona mąka, lekko zwilżona marynatą, dzięki czemu smaży się na nierówną, bardzo chrupiącą skorupkę. Polewanie kurczaka miodem z chili to nowszy zwyczaj, ale jego słodycz pasuje do słonej, pieprznej panierki.",
+  "chef_tip": "Nie pomijaj wcierania marynaty w mąkę. Małe grudki przykleją się do skóry i będą najbardziej chrupiącą częścią panierki. Gotowy miód z chili zastąpisz zwykłym, podgrzanym ze szczyptą płatków chili.",
+  "make_ahead": "Kurczak może leżeć w marynacie do 24 godzin. To, co zostanie, smakuje też na zimno, a żeby panierka znów chrupała, podgrzej kawałki 10–15 minut w 180°C z termoobiegiem.",
+  "pairing": "Zimny lager albo słodka mrożona herbata z cytryną.",
+  "inspired_by": "afroamerykańska kuchnia domowa Południa USA"
+ },
+ "ingredients": [
+  {"en": "For the marinade", "pl": "Marynata", "items": [
+   [600, "g", "bone-in chicken thighs", "4 pieces, skin on", "udka kurczaka z kością i skórą", "4 sztuki"],
+   [500, "g", "chicken drumsticks", "4 pieces, skin on", "podudzia kurczaka (pałki)", "4 sztuki, ze skórą"],
+   [500, "ml", "buttermilk", "", "maślanka", ""],
+   [1, "tbsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "freshly ground", "czarny pieprz", "świeżo mielony"]
+  ]},
+  {"en": "For the seasoned flour", "pl": "Panierka", "items": [
+   [200, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "tbsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [2, "tsp", "garlic powder", "", "czosnek granulowany", ""],
+   [2, "tsp", "onion powder", "", "cebula w proszku", ""],
+   [1, "tsp", "dried thyme", "", "suszony tymianek", ""],
+   [1, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "freshly ground", "czarny pieprz", "świeżo mielony"],
+   [0.5, "tsp", "cayenne pepper", "", "pieprz cayenne", ""]
+  ]},
+  {"en": "For frying and serving", "pl": "Smażenie i podanie", "items": [
+   [1500, "ml", "neutral oil", "for deep frying, such as rapeseed or groundnut", "olej o neutralnym smaku", "do smażenia, na przykład rzepakowy lub arachidowy"],
+   [3, "tbsp", "hot honey", "warmed", "miód z chili", "podgrzany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Marinate the chicken", "Mix the buttermilk with 1 tbsp of salt and 1 tsp of pepper. Add the chicken, turn it so that every piece is covered, cover and leave in the fridge for 12 hours or overnight."],
+   "pl": ["Zamarynuj kurczaka", "Maślankę wymieszaj z 1 łyżką soli i 1 łyżeczką pieprzu. Włóż kurczaka i obróć kawałki, żeby wszystkie były pokryte marynatą. Przykryj i wstaw do lodówki na 12 godzin albo na całą noc."]},
+  {"timer": null,
+   "en": ["Season the flour", "In a wide dish, mix the flour with the paprika, garlic and onion powder, thyme, baking powder, cayenne and the remaining salt and pepper. Drizzle in 3 tbsp of the marinade and rub it in with your fingers until small lumps form."],
+   "pl": ["Przypraw mąkę", "W szerokim naczyniu wymieszaj mąkę z papryką, czosnkiem granulowanym, cebulą w proszku, tymiankiem, proszkiem do pieczenia, cayenne oraz resztą soli i pieprzu. Skrop 3 łyżkami marynaty i rozetrzyj palcami, aż powstaną małe grudki."]},
+  {"timer": 30,
+   "en": ["Coat the chicken", "Lift the chicken out of the marinade one piece at a time, let the excess drip off and press it firmly into the flour on all sides. Lay the pieces on a wire rack and leave for 30 minutes, so that the coating sticks and the meat loses its chill."],
+   "pl": ["Opanieruj", "Wyjmuj kawałki z marynaty po jednym, odczekaj, aż spłynie jej nadmiar, i mocno wciskaj w mąkę z każdej strony. Ułóż na kratce i zostaw na 30 minut. Panierka dobrze przylgnie, a mięso straci chłód z lodówki."]},
+  {"timer": 10,
+   "en": ["Heat the oil", "Pour the oil into a heavy pot about 26 cm wide and at least 12 cm deep; it should come about 3 cm up the sides. Heat to 170°C, checking with a thermometer."],
+   "pl": ["Rozgrzej olej", "Wlej olej do garnka z grubym dnem, szerokiego na około 26 cm i głębokiego na co najmniej 12 cm. Warstwa oleju powinna mieć około 3 cm. Rozgrzej go do 170°C i sprawdź temperaturę termometrem."]},
+  {"timer": 32,
+   "en": ["Fry in two batches", "Fry four pieces at a time for 14–16 minutes, turning every few minutes and keeping the oil between 150 and 165°C. The crust should be deep golden and the meat at least 74°C next to the bone; thighs and drumsticks are more tender at 80°C. Bring the oil back to 170°C before the second batch."],
+   "pl": ["Smaż w dwóch partiach", "Smaż po cztery kawałki przez 14–16 minut, co kilka minut obracając, i pilnuj, żeby olej miał od 150 do 165°C. Panierka ma być ciemnozłota, a mięso przy kości powinno osiągnąć co najmniej 74°C. Udka i pałki będą delikatniejsze, jeśli dojdą do 80°C. Przed drugą partią znów rozgrzej olej do 170°C."]},
+  {"timer": 5,
+   "en": ["Rest and serve", "Leave the chicken on a wire rack for 5 minutes; on kitchen paper the crust would go soft. Drizzle with the warm hot honey and serve at once."],
+   "pl": ["Odsącz i podaj", "Odłóż kurczaka na 5 minut na kratkę, bo na papierowym ręczniku panierka by zmiękła. Polej ciepłym miodem z chili i od razu podawaj."]}
+ ]
+}

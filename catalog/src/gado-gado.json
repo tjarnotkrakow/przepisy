@@ -1,0 +1,84 @@
+{
+ "slug": "gado-gado",
+ "category": "Starter",
+ "country": "Indonesia",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 45, "rest": 0},
+ "serves": 6,
+ "kcal_est": 550,
+ "en": {
+  "title": "Gado-Gado",
+  "subtitle": "Indonesian salad of vegetables, egg, tofu and tempeh with warm peanut sauce",
+  "cuisine": "Indonesian",
+  "tags": ["salad", "tofu", "vegetables", "sharing"],
+  "intro": "In Jakarta gado-gado is sold from carts, where the vendor grinds the peanut sauce to order on a stone slab. The vegetables are only blanched, so they stay crisp under a thick sauce that is sweet, sour and hot at once. Potatoes, egg, tofu and tempeh make it filling enough for a light lunch.",
+  "chef_tip": "Peanut sauce thickens as it stands. Loosen it with hot water, a spoonful at a time, until it pours slowly off the spoon. If you would rather not toast peanuts, use 150 g unsweetened peanut butter instead.",
+  "make_ahead": "The sauce keeps for 4 days in the fridge; warm it gently with a splash of water. The potatoes and eggs can be boiled a day ahead.",
+  "pairing": "Iced tea with lime, or a cold light lager.",
+  "inspired_by": "street food of Jakarta"
+ },
+ "pl": {
+  "title": "Gado-gado",
+  "subtitle": "Indonezyjska sałatka z warzyw, jajek, tofu i tempehu z ciepłym sosem orzechowym",
+  "cuisine": "indonezyjska",
+  "tags": ["sałatka", "tofu", "warzywa", "do dzielenia się"],
+  "intro": "W Dżakarcie gado-gado kupuje się z wózków, a sprzedawca uciera sos orzechowy na kamieniu, na oczach klienta. Warzywa są tylko zblanszowane, więc chrupią pod gęstym sosem, jednocześnie słodkim, kwaśnym i ostrym. Z ziemniakami, jajkiem, tofu i tempehem ta sałatka wystarczy za lekki obiad.",
+  "chef_tip": "Sos orzechowy gęstnieje, kiedy stoi. Dolewaj po łyżce gorącej wody, aż będzie powoli spływał z łyżki. Jeśli nie chcesz prażyć orzeszków, weź 150 g masła orzechowego bez cukru.",
+  "make_ahead": "Sos postoi 4 dni w lodówce; podgrzej go na małym ogniu z odrobiną wody. Ziemniaki i jajka możesz ugotować dzień wcześniej.",
+  "pairing": "Mrożona herbata z limonką albo zimny, lekki lager.",
+  "inspired_by": "jedzenie uliczne Dżakarty"
+ },
+ "ingredients": [
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [300, "g", "waxy potatoes", "small, unpeeled", "ziemniaki sałatkowe", "małe, nieobrane"],
+   [3, "", "eggs", "", "jajka", ""],
+   [250, "g", "green beans", "trimmed and halved", "fasolka szparagowa", "bez końcówek, przekrojona na pół"],
+   [1, "", "carrot", "cut into thin batons", "marchewka", "pokrojona w cienkie słupki"],
+   [150, "g", "white cabbage", "shredded", "biała kapusta", "poszatkowana"],
+   [100, "g", "bean sprouts", "", "kiełki fasoli mung", ""],
+   [200, "g", "firm tofu", "cut into 2 cm cubes", "tofu twarde", "pokrojone w 2-centymetrową kostkę"],
+   [150, "g", "tempeh", "thinly sliced", "tempeh", "pokrojony w cienkie plasterki"],
+   [3, "tbsp", "neutral oil", "2 tbsp for the tofu, 1 tbsp for the sauce", "olej o neutralnym smaku", "2 łyżki do tofu, 1 łyżka do sosu"],
+   [2, "tsp", "fine sea salt", "half for the vegetables, half for the sauce", "drobna sól morska", "połowa do warzyw, połowa do sosu"]
+  ]},
+  {"en": "For the peanut sauce", "pl": "Sos orzechowy", "items": [
+   [150, "g", "peanuts", "raw, skinned", "orzeszki ziemne niesolone", "surowe, bez skórki"],
+   [3, "", "shallots", "about 75 g in total, sliced", "szalotki", "łącznie ok. 75 g, pokrojone w plasterki"],
+   [3, "", "garlic cloves", "sliced", "ząbki czosnku", "pokrojone w plasterki"],
+   [2, "", "bird's eye chillies", "deseeded for less heat", "papryczki chili bird's eye", "bez pestek, jeśli wolisz łagodniej"],
+   [200, "ml", "coconut milk", "", "mleczko kokosowe", ""],
+   [150, "ml", "water", "", "woda", ""],
+   [40, "g", "palm sugar", "or dark brown sugar", "cukier palmowy", "albo ciemny brązowy"],
+   [1, "tbsp", "tamarind paste", "", "pasta z tamaryndowca", ""],
+   [1, "tbsp", "kecap manis", "sweet soy sauce", "kecap manis", "słodki sos sojowy"],
+   [2, "tbsp", "lime juice", "", "sok z limonki", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [3, "tbsp", "fried shallots", "ready-made or your own", "prażona szalotka", "gotowa lub domowa"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Boil the potatoes and eggs", "Cover the potatoes with cold water, bring to the boil and cook for about 20 minutes until tender. Add the eggs for the last 9 minutes. Cool both under cold water, peel, and cut the potatoes into slices and the eggs into halves."],
+   "pl": ["Ugotuj ziemniaki i jajka", "Zalej ziemniaki zimną wodą, zagotuj i gotuj około 20 minut do miękkości. Na ostatnie 9 minut włóż do garnka jajka. Przelej zimną wodą i obierz; ziemniaki pokrój w plastry, a jajka na połówki."]},
+  {"timer": 6,
+   "en": ["Blanch the vegetables", "Bring a large pot of water to the boil with 1 teaspoon of the salt. Cook the green beans and carrot for 5 minutes, add the cabbage for 1 minute more and the bean sprouts for the last 20 seconds. Drain, rinse with cold water and drain again."],
+   "pl": ["Zblanszuj warzywa", "Zagotuj duży garnek wody z 1 łyżeczką soli. Gotuj fasolkę i marchewkę 5 minut, dodaj kapustę na 1 minutę, a na ostatnie 20 sekund wrzuć kiełki. Odcedź, przelej zimną wodą i jeszcze raz dobrze odcedź."]},
+  {"timer": 8,
+   "en": ["Fry the tofu and tempeh", "Pat the tofu dry. Heat 2 tablespoons of the oil in a frying pan and fry the tofu and tempeh for about 8 minutes, turning, until golden and crisp on all sides. Drain on kitchen paper."],
+   "pl": ["Usmaż tofu i tempeh", "Osusz tofu papierowym ręcznikiem. Rozgrzej na patelni 2 łyżki oleju i smaż tofu i tempeh około 8 minut, obracając, aż będą złote i chrupiące ze wszystkich stron. Odsącz na papierowym ręczniku."]},
+  {"timer": 8,
+   "en": ["Toast the peanuts", "Toast the peanuts in a dry pan over medium heat for about 8 minutes, stirring, until golden. Tip them onto a plate, as they go on darkening in a hot pan."],
+   "pl": ["Upraż orzeszki", "Praż orzeszki na suchej patelni na średnim ogniu około 8 minut, mieszając, aż się zezłocą. Od razu przesyp je na talerz, bo na gorącej patelni dalej ciemnieją."]},
+  {"timer": 3,
+   "en": ["Blend the sauce", "Fry the shallots, garlic and chillies in the remaining tablespoon of oil for 3 minutes until soft. Blend them with the peanuts and coconut milk to a thick paste, as smooth or as coarse as you like."],
+   "pl": ["Zmiksuj sos", "Na pozostałej łyżce oleju smaż szalotki, czosnek i papryczki 3 minuty, aż zmiękną. Zmiksuj je z orzeszkami i mleczkiem kokosowym na gęstą pastę, gładką albo z wyczuwalnymi kawałkami orzeszków."]},
+  {"timer": 6,
+   "en": ["Cook the sauce", "Pour the paste into a saucepan with 150 ml of water and add the palm sugar, tamarind paste, kecap manis and the remaining teaspoon of salt. Simmer over low heat for 5–6 minutes, stirring, as it catches easily. Take off the heat and stir in the lime juice."],
+   "pl": ["Ugotuj sos", "Przełóż pastę do rondla, wlej 150 ml wody, dodaj cukier palmowy, pastę z tamaryndowca, kecap manis i pozostałą łyżeczkę soli. Gotuj na małym ogniu 5–6 minut i cały czas mieszaj, bo sos łatwo się przypala. Zdejmij z ognia i wlej sok z limonki."]},
+  {"timer": null,
+   "en": ["Assemble and serve", "Arrange the vegetables, potatoes, tofu, tempeh and eggs on a large platter. Pour over part of the warm sauce, scatter with the fried shallots and serve the rest of the sauce in a bowl."],
+   "pl": ["Ułóż na półmisku i podaj", "Rozłóż na dużym półmisku warzywa, ziemniaki, tofu, tempeh i jajka. Polej częścią ciepłego sosu i posyp prażoną szalotką. Resztę sosu podaj w miseczce."]}
+ ]
+}

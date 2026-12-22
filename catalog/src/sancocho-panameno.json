@@ -1,0 +1,68 @@
+{
+ "slug": "sancocho-panameno",
+ "category": "Soup",
+ "country": "Panama",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 85, "rest": 0},
+ "serves": 6,
+ "kcal_est": 560,
+ "en": {
+  "title": "Sancocho Panameño",
+  "subtitle": "Chicken soup thickened with yam and scented with culantro and oregano",
+  "cuisine": "Panamanian",
+  "tags": ["chicken", "one pot", "family dinner", "budget"],
+  "intro": "Where neighbouring countries fill their sancocho with corn, plantain and several roots, the classic Panamanian pot keeps to chicken, yam and culantro. The yam slowly breaks down at the edges and turns the broth pale and cloudy, with no flour or cream. It is eaten for Sunday lunch, after a long party and, in spite of the tropical heat, in the middle of the day.",
+  "chef_tip": "Look for white yam in African and Asian food shops; it is a large root with rough, bark-like skin, not an orange sweet potato. Taro thickens almost as well. Floury potatoes will do at a pinch, but add them for the last 25 minutes only.",
+  "make_ahead": "The soup keeps for 3 days in the fridge and thickens as it stands, so add a little water when you reheat it. Do not freeze it: the yam turns grainy.",
+  "pairing": "Hot chilli sauce on the table and a glass of cold lime water.",
+  "inspired_by": "Sunday lunch in the Panamanian interior"
+ },
+ "pl": {
+  "title": "Sancocho panameño",
+  "subtitle": "Zupa z kurczaka zagęszczona pochrzynem, z kolendrą i oregano",
+  "cuisine": "panamska",
+  "tags": ["kurczak", "z jednego garnka", "rodzinny obiad", "tanie"],
+  "intro": "U sąsiadów do sancocho trafiają kukurydza, plantany i kilka różnych bulw. W klasycznej wersji z Panamy wystarczą kurczak, pochrzyn i culantro, czyli kolendra długolistna. Pochrzyn powoli rozgotowuje się na brzegach i to od niego zupa robi się jasna, mętna i gęsta, bez mąki i śmietany. Panamczycy jedzą ją w niedzielę, po długiej imprezie i w samo południe, nawet w największy upał.",
+  "chef_tip": "Białego pochrzynu szukaj w sklepach afrykańskich i azjatyckich pod nazwą „yam”. To duża bulwa ze skórą szorstką jak kora, z batatem nie ma nic wspólnego. Prawie tak samo dobrze zagęszcza taro, a w ostateczności mączyste ziemniaki, ale te wrzuć dopiero na ostatnie 25 minut.",
+  "make_ahead": "W lodówce postoi 3 dni. Z czasem gęstnieje, więc przy odgrzewaniu dolej trochę wody. Nie zamrażaj jej, bo pochrzyn zrobi się kaszowaty.",
+  "pairing": "Ostry sos chili na stole, a do picia zimna woda z limonką.",
+  "inspired_by": "niedzielny obiad na panamskiej prowincji"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1500, "g", "chicken legs", "6 pieces, or a jointed free-range chicken", "ćwiartki z kurczaka", "6 sztuk albo wiejski kurczak podzielony na części"],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "zmiażdżone"],
+   [2, "tsp", "dried oregano", "", "suszone oregano", ""],
+   [2, "tsp", "fine sea salt", "plus more to taste", "drobna sól morska", "i więcej do smaku"],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1, "", "onion", "about 150 g, finely diced", "cebula", "ok. 150 g, drobno pokrojona"],
+   [20, "g", "culantro", "chopped; or 40 g fresh coriander with stalks", "kolendra długolistna (culantro)", "posiekana; albo 40 g świeżej kolendry z łodyżkami"],
+   [2000, "ml", "water", "", "woda", ""],
+   [900, "g", "yam", "peeled weight, in 4 cm chunks", "pochrzyn (jam)", "waga po obraniu, w kawałkach po 4 cm"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [600, "g", "cooked rice", "long-grain, hot; from about 220 g raw", "ugotowany ryż", "długoziarnisty, gorący; z ok. 220 g suchego"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Season the chicken", "Pull the skin off the chicken legs and cut each one through the joint into thigh and drumstick. Rub the pieces with the garlic, oregano, 2 teaspoons of salt and the pepper. If you have time, leave them in the fridge for an hour, though it is not essential."],
+   "pl": ["Przypraw kurczaka", "Z ćwiartek zdejmij skórę i przetnij każdą w stawie na udko i podudzie. Natrzyj mięso czosnkiem, oregano, pieprzem i 2 łyżeczkami soli. Jeśli masz czas, włóż je na godzinę do lodówki, ale nie jest to konieczne."]},
+  {"timer": 10,
+   "en": ["Sweat the chicken", "Put the chicken, the onion and half the culantro in a large heavy pot, without any fat. Cover and cook over medium-low heat for 10 minutes, turning the pieces once. The meat should turn white and release its juices rather than brown."],
+   "pl": ["Podduś mięso bez tłuszczu", "Do dużego garnka z grubym dnem włóż kurczaka, cebulę i połowę kolendry, bez oleju ani masła. Przykryj i duś 10 minut na dość małym ogniu, raz obracając kawałki. Mięso ma zbieleć i puścić sok, a nie się zrumienić."]},
+  {"timer": 25,
+   "en": ["Add the water", "Pour in the water and bring it slowly to the boil. Skim off the grey foam, then simmer gently, half covered, for 25 minutes."],
+   "pl": ["Zalej wodą", "Wlej wodę i powoli doprowadź do wrzenia. Zbierz szare szumowiny, a potem gotuj 25 minut na małym ogniu, pod uchyloną pokrywką."]},
+  {"timer": 35,
+   "en": ["Cook the yam", "Peel the yam in gloves, as the raw sap can make your hands itch. Cut it into 4 cm chunks, rinse and add to the pot. Simmer for 30–35 minutes, stirring now and then, until the yam is completely soft, the edges have dissolved and the broth is cloudy. The chicken should come away from the bone."],
+   "pl": ["Ugotuj pochrzyn", "Pochrzyn obierz w rękawiczkach, bo od surowego soku mogą swędzieć ręce. Pokrój go w kawałki po 4 cm, opłucz i wrzuć do zupy. Gotuj 30–35 minut i co jakiś czas zamieszaj. Pochrzyn ma być zupełnie miękki i rozgotowany na brzegach, wywar mętny, a mięso ma łatwo odchodzić od kości."]},
+  {"timer": null,
+   "en": ["Thicken and finish", "If you want a thicker soup, crush 3–4 pieces of yam against the side of the pot and stir them in. Add the rest of the culantro, taste for salt and take the pot off the heat."],
+   "pl": ["Zagęść i dopraw", "Jeśli zupa ma być gęstsza, rozgnieć 3–4 kawałki pochrzynu o ściankę garnka i wymieszaj. Dodaj resztę kolendry, sprawdź, czy nie brakuje soli, i zdejmij garnek z ognia."]},
+  {"timer": null,
+   "en": ["Serve with rice", "Give everyone a thigh and a drumstick, some yam and plenty of broth. Put the rice on the table separately: some people tip it into the bowl, others take a spoonful of rice with each spoonful of soup."],
+   "pl": ["Podaj z ryżem", "Do każdego talerza włóż udko, podudzie i kilka kawałków pochrzynu, po czym nalej sporo wywaru. Ryż postaw osobno. Jedni wsypują go od razu do zupy, inni wolą dobierać po trochu z osobnego talerza."]}
+ ]
+}

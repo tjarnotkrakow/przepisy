@@ -1,0 +1,81 @@
+{
+ "slug": "meen-moilee",
+ "category": "Main",
+ "country": "India",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 25, "rest": 20},
+ "serves": 4,
+ "kcal_est": 660,
+ "en": {
+  "title": "Kerala meen moilee",
+  "subtitle": "White fish poached in mild yellow coconut milk with ginger, green chilli and curry leaves",
+  "cuisine": "Indian",
+  "tags": ["fish", "curry", "coconut", "quick"],
+  "intro": "Most fish curries in Kerala are red, sour and fierce. This one is the gentle exception, common on the tables of the state's Syrian Christian families: pale yellow, a little sweet from the coconut, with ginger and lime for freshness. The chillies are only slit, so they give scent more than heat.",
+  "chef_tip": "Once the fish is in, do not stir. Hold the pan by the handles and swirl it instead, and keep the coconut milk below a boil, or the sauce will split and the cod will fall apart.",
+  "make_ahead": "The sauce, up to the point where the fish goes in, keeps for 2 days in the fridge. Cook the fish just before eating; it does not reheat well.",
+  "pairing": "A dry Riesling, or fresh coconut water.",
+  "inspired_by": "Syrian Christian home cooking in Kerala"
+ },
+ "pl": {
+  "title": "Meen moilee",
+  "subtitle": "Dorsz w łagodnym żółtym sosie z mleczka kokosowego, z imbirem i liśćmi curry",
+  "cuisine": "indyjska",
+  "tags": ["ryby", "curry", "kokos", "szybkie"],
+  "intro": "W Kerali rybne curry jest zwykle czerwone, kwaśne i piekące, a meen moilee to łagodny wyjątek. Gotują je zwłaszcza tamtejsi chrześcijanie obrządku syryjskiego. Sos jest jasnożółty i lekko słodki od mleczka kokosowego, a imbir i limonka go odświeżają. Papryczek chili nie sieka się, tylko nacina, więc dają więcej zapachu niż ostrości.",
+  "chef_tip": "Kiedy ryba jest już w sosie, odłóż łyżkę. Zamiast mieszać, chwyć rondel za uchwyty i lekko nim zakołysz. Pilnuj też, żeby sos się nie zagotował, bo mleczko się zwarzy, a dorsz rozpadnie.",
+  "make_ahead": "Sos bez ryby wytrzyma w lodówce 2 dni. Rybę dodaj tuż przed jedzeniem, bo odgrzewana robi się sucha.",
+  "pairing": "Wytrawny riesling albo woda kokosowa.",
+  "inspired_by": "kuchnia domowa chrześcijan obrządku syryjskiego z Kerali"
+ },
+ "ingredients": [
+  {"en": "For the fish", "pl": "Ryba", "items": [
+   [700, "g", "cod fillet", "thick, skinned, in 5 cm pieces", "filet z dorsza", "gruby, bez skóry, w kawałkach po 5 cm"],
+   [1, "tbsp", "lime juice", "", "sok z limonki", ""],
+   [0.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [2, "tbsp", "coconut oil", "", "olej kokosowy", ""],
+   [0.5, "tsp", "black mustard seeds", "", "gorczyca czarna", ""],
+   [3, "", "green cardamom pods", "cracked", "kardamon zielony (strąki)", "lekko rozgniecione"],
+   [3, "", "cloves", "", "goździki", ""],
+   [15, "", "curry leaves", "fresh or frozen, from Asian shops", "liści curry", "świeżych lub mrożonych, ze sklepu azjatyckiego"],
+   [1, "", "onion", "thinly sliced, about 150 g", "cebula", "cienko pokrojona, ok. 150 g"],
+   [25, "g", "fresh ginger", "in fine matchsticks", "świeży imbir", "pokrojony w cienkie słupki"],
+   [4, "", "garlic cloves", "thinly sliced", "ząbki czosnku", "w cienkich plasterkach"],
+   [3, "", "green chillies", "slit lengthways", "zielone papryczki chili", "nacięte wzdłuż"],
+   [0.25, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [0.5, "tsp", "black pepper", "coarsely ground", "czarny pieprz mielony", "grubo"],
+   [400, "ml", "coconut milk", "1 can, full-fat", "mleczko kokosowe", "1 puszka, pełnotłuste"],
+   [150, "ml", "water", "", "woda", ""],
+   [0.75, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [150, "g", "tomatoes", "firm, in thick slices", "pomidory", "twarde, w grubych plastrach"],
+   [1, "tbsp", "lime juice", "", "sok z limonki", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [600, "g", "cooked rice", "basmati, hot; from about 200 g raw", "ugotowany ryż", "basmati, gorący; z ok. 200 g suchego"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Season the fish", "Pat the cod dry. Turn it in 1 tablespoon of lime juice, ½ teaspoon of turmeric and ½ teaspoon of salt and leave for 15 minutes. The acid and salt firm up the surface, so the pieces hold together in the sauce."],
+   "pl": ["Przypraw rybę", "Osusz dorsza. Obtocz kawałki w 1 łyżce soku z limonki, ½ łyżeczki kurkumy i ½ łyżeczki soli, po czym odstaw na 15 minut. Od soku i soli ryba trochę stężeje i nie rozpadnie się w sosie."]},
+  {"timer": 8,
+   "en": ["Fry the aromatics", "Heat the coconut oil in a wide, shallow pan over medium heat. Add the mustard seeds and, when they pop, the cardamom, cloves and curry leaves. Add the onion and fry for 6 minutes, until soft but still pale. Stir in the ginger, garlic and chillies and cook for 1–2 minutes."],
+   "pl": ["Podsmaż cebulę z przyprawami", "Rozgrzej olej kokosowy w szerokim, płaskim rondlu na średnim ogniu. Wsyp gorczycę, a gdy zacznie strzelać, dorzuć kardamon, goździki i liście curry. Dodaj cebulę i smaż 6 minut: ma się zeszklić, ale nie zrumienić. Dołóż imbir, czosnek i chili, smaż jeszcze 1–2 minuty."]},
+  {"timer": 5,
+   "en": ["Make a thin coconut broth", "Stir in ¼ teaspoon of turmeric and the pepper, then pour in 150 ml of the coconut milk, 150 ml of water and ¾ teaspoon of salt. Simmer gently for 5 minutes, until the sauce is yellow and smells of ginger."],
+   "pl": ["Zagotuj rzadki sos", "Wsyp ¼ łyżeczki kurkumy i pieprz, wlej 150 ml mleczka kokosowego i 150 ml wody, dodaj ¾ łyżeczki soli. Gotuj 5 minut na małym ogniu, aż sos zrobi się żółty i zacznie pachnieć imbirem."]},
+  {"timer": 6,
+   "en": ["Poach the cod", "Lay the fish in the sauce in one layer. Cover and cook over low heat for 5–6 minutes, swirling the pan once or twice instead of stirring. The cod is ready when it turns opaque and just begins to flake."],
+   "pl": ["Włóż dorsza", "Ułóż rybę w sosie w jednej warstwie. Przykryj i gotuj na małym ogniu 5–6 minut. Nie mieszaj, tylko raz czy dwa porusz całym rondlem. Dorsz jest gotowy, gdy zbieleje i zaczyna rozdzielać się na płatki."]},
+  {"timer": 3,
+   "en": ["Add the rest of the coconut milk", "Slide in the tomato slices and pour the remaining 250 ml of coconut milk around the fish. Warm through for 2–3 minutes, until steam rises, but do not let it boil. The tomatoes should soften and keep their shape."],
+   "pl": ["Dolej resztę mleczka", "Wsuń plastry pomidorów między kawałki ryby i wlej pozostałe 250 ml mleczka kokosowego. Podgrzewaj 2–3 minuty, aż sos zacznie parować, ale go nie zagotuj. Pomidory mają zmięknąć, a nie się rozpaść."]},
+  {"timer": 5,
+   "en": ["Rest and serve", "Take the pan off the heat, spoon in 1 tablespoon of lime juice and swirl. Leave covered for 5 minutes so the fish takes on the flavour, then serve over the hot rice."],
+   "pl": ["Odstaw i podaj", "Zdejmij rondel z ognia, wlej 1 łyżkę soku z limonki i zakołysz naczyniem. Zostaw pod przykryciem na 5 minut, żeby ryba przeszła smakiem sosu. Podawaj z gorącym ryżem."]}
+ ]
+}

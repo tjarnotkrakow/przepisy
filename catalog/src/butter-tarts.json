@@ -1,0 +1,70 @@
+{
+ "slug": "butter-tarts",
+ "category": "Dessert",
+ "country": "Canada",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 17, "rest": 90},
+ "serves": 12,
+ "kcal_est": 295,
+ "en": {
+  "title": "Butter Tarts",
+  "subtitle": "Small shortcrust tarts with a runny filling of butter, brown sugar and maple syrup",
+  "cuisine": "Canadian",
+  "tags": ["pastry", "caramel", "picnic", "for guests"],
+  "intro": "Canadians argue about two things here: raisins or no raisins, and runny or firm. This version has raisins and a filling that trickles out when you bite in, with a crackly top and crisp pastry around it. The taste is close to butterscotch, with maple syrup behind it and a little vinegar to keep the sugar in check.",
+  "chef_tip": "Stir the filling with a spoon, not a whisk: air makes it rise, spill over and glue the tarts to the tin. For a firmer centre, bake them for 2 minutes longer.",
+  "make_ahead": "The pastry keeps for 2 days in the fridge. Baked tarts stay good for 3 days in a box at room temperature and can be frozen for 2 months.",
+  "pairing": "Black tea or coffee without sugar.",
+  "inspired_by": "Ontario bakeries and home kitchens"
+ },
+ "pl": {
+  "title": "Butter tarts",
+  "subtitle": "Kruche babeczki z płynnym nadzieniem z masła, brązowego cukru i syropu klonowego",
+  "cuisine": "kanadyjska",
+  "tags": ["wypieki", "karmel", "na piknik", "dla gości"],
+  "intro": "Z rodzynkami czy bez? Płynne w środku czy ścięte? O te dwie rzeczy Kanadyjczycy potrafią się pokłócić. Tutaj rodzynki są, a nadzienie wypływa po pierwszym ugryzieniu. Smakuje jak krówka z syropem klonowym, a łyżeczka octu równoważy słodycz.",
+  "chef_tip": "Nadzienie mieszaj łyżką, nie trzepaczką. Napowietrzone wyrośnie, wykipi i przyklei babeczki do formy. Jeśli wolisz bardziej ścięty środek, piecz je o 2 minuty dłużej.",
+  "make_ahead": "Ciasto możesz zagnieść 2 dni wcześniej i trzymać w lodówce. Upieczone babeczki są dobre przez 3 dni, w pudełku w temperaturze pokojowej, a zamrożone przez 2 miesiące.",
+  "pairing": "Czarna herbata albo kawa bez cukru.",
+  "inspired_by": "cukiernie i domowe kuchnie Ontario"
+ },
+ "ingredients": [
+  {"en": "Pastry", "pl": "Ciasto", "items": [
+   [250, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "i trochę do podsypania"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [140, "g", "unsalted butter", "cold, diced", "masło", "zimne, pokrojone w kostkę"],
+   [4, "tbsp", "iced water", "", "woda z lodem", ""]
+  ]},
+  {"en": "Filling", "pl": "Nadzienie", "items": [
+   [75, "g", "raisins", "or chopped pecans", "rodzynki", "albo posiekane orzechy pekan"],
+   [150, "g", "light brown sugar", "", "jasny brązowy cukier", ""],
+   [90, "ml", "maple syrup", "", "syrop klonowy", ""],
+   [60, "g", "unsalted butter", "melted and cooled", "masło", "roztopione i ostudzone"],
+   [1, "", "egg", "large, about 60 g", "jajko", "duże, ok. 60 g"],
+   [1, "tsp", "white vinegar", "", "ocet spirytusowy", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the pastry", "Mix the flour with the ½ teaspoon of salt and rub in the cold butter until the largest pieces are the size of peas. Sprinkle over the iced water, stir with a knife and press the dough together quickly. Shape into a flat disc, wrap and chill for 30 minutes."],
+   "pl": ["Zagnieć kruche ciasto", "Wymieszaj mąkę z ½ łyżeczki soli i rozetrzyj z zimnym masłem, aż największe grudki będą wielkości ziaren grochu. Skrop wodą z lodem, zamieszaj nożem i szybko zlep ciasto. Uformuj płaski krążek, zawiń w folię i wstaw do lodówki na 30 minut."]},
+  {"timer": 30,
+   "en": ["Line the tin", "Roll the pastry out on a floured surface to 3 mm and cut out 12 circles, 10 cm across, re-rolling the scraps once. Press them into a 12-hole muffin tin without stretching; they should come about three quarters of the way up. Chill for another 30 minutes."],
+   "pl": ["Wyłóż formę", "Na oprószonym mąką blacie rozwałkuj ciasto na 3 mm i wytnij 12 krążków o średnicy 10 cm; skrawki możesz raz zagnieść i rozwałkować ponownie. Wyłóż nimi formę na 12 muffinek, nie naciągając ciasta. Powinno sięgać do trzech czwartych wysokości. Chłodź kolejne 30 minut."]},
+  {"timer": 10,
+   "en": ["Soak the raisins", "Cover the raisins with hot water, leave for 10 minutes and drain well. Plump raisins stay soft and do not soak up the filling. If you use pecans, skip this step."],
+   "pl": ["Namocz rodzynki", "Zalej rodzynki gorącą wodą, odczekaj 10 minut i dobrze odcedź. Namoczone nie wypiją nadzienia i zostaną miękkie. Jeśli używasz orzechów pekan, pomiń ten krok."]},
+  {"timer": null,
+   "en": ["Stir the filling", "Heat the oven to 200°C fan with a rack in the lowest third. Stir the brown sugar, maple syrup and melted butter with a spoon, then add the egg, vinegar, vanilla and the pinch of salt. Mix gently until smooth, trying not to beat in any air."],
+   "pl": ["Wymieszaj nadzienie", "Nagrzej piekarnik do 200°C z termoobiegiem, z kratką nisko, w dolnej części. Połącz łyżką brązowy cukier, syrop klonowy i roztopione masło, a potem dodaj jajko, ocet, wanilię i szczyptę soli. Mieszaj spokojnie, tylko do uzyskania gładkiej masy, żeby jej nie napowietrzyć."]},
+  {"timer": 17,
+   "en": ["Fill and bake", "Divide the raisins among the pastry cases and pour in the filling, no more than two thirds full. Bake for 15–17 minutes, until the pastry is golden and the filling is bubbling at the edges but still wobbles in the middle."],
+   "pl": ["Napełnij i upiecz", "Podziel rodzynki między babeczki i wlej nadzienie, najwyżej do dwóch trzecich wysokości. Piecz 15–17 minut. Brzegi ciasta mają być złote, a nadzienie powinno bulgotać dookoła i jeszcze drżeć na środku."]},
+  {"timer": 30,
+   "en": ["Cool before eating", "After 5 minutes, run a thin knife around each tart so that spilt caramel does not stick. Leave in the tin until just warm, about 30 minutes in all, then lift out. Straight from the oven the filling burns."],
+   "pl": ["Ostudź", "Po 5 minutach obkrój każdą babeczkę cienkim nożem, żeby karmel nie przykleił jej do formy. Zostaw babeczki w formie, aż będą lekko ciepłe, w sumie na około 30 minut, i dopiero wtedy wyjmij. Prosto z piekarnika nadzienie parzy."]}
+ ]
+}

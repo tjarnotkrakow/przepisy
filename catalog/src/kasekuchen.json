@@ -1,0 +1,74 @@
+{
+ "slug": "kasekuchen",
+ "category": "Dessert",
+ "country": "Germany",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 80, "rest": 270},
+ "serves": 12,
+ "kcal_est": 410,
+ "en": {
+  "title": "Käsekuchen",
+  "subtitle": "German baked quark cheesecake on shortcrust, with lemon",
+  "cuisine": "German",
+  "tags": ["cake", "cheese", "citrus", "make ahead"],
+  "intro": "German cheesecake is made with quark, which is lean, fresh and slightly sour, so the filling comes out lighter and less sweet than an American one made with cream cheese. Underneath is a thin shortcrust case. It is the sort of cake that stands on the kitchen table on a Saturday and is gone by Sunday evening.",
+  "chef_tip": "If the quark is watery, let it drain in a sieve lined with cloth for an hour. Too much moisture keeps the filling from setting and leaves a puddle on the plate.",
+  "make_ahead": "It is best the day after baking and keeps for 4 days in the fridge, covered.",
+  "pairing": "Coffee with milk, or black tea with lemon.",
+  "inspired_by": "German home baking"
+ },
+ "pl": {
+  "title": "Sernik niemiecki",
+  "subtitle": "Käsekuchen, czyli pieczony sernik z chudego twarogu na kruchym spodzie, ze skórką z cytryny",
+  "cuisine": "niemiecka",
+  "tags": ["ciasto", "ser", "cytrusy", "do zrobienia wcześniej"],
+  "intro": "Niemiecki sernik piecze się z quarku, czyli gładkiego, chudego i lekko kwaskowatego twarogu, dlatego jest lżejszy i mniej słodki niż amerykański na serku kremowym. Pod spodem ma cienkie kruche ciasto. W sobotę ląduje na kuchennym stole, a w niedzielę wieczorem już go nie ma.",
+  "chef_tip": "Quark kupisz w wielu dyskontach. Zastąpi go chudy twaróg zmielony trzy razy albo twaróg sernikowy z wiaderka, byle bez dodatku skrobi i cukru. Jeśli ser jest wodnisty, odsącz go przez godzinę na sitku wyłożonym gazą, inaczej masa słabo się zetnie, a sernik puści wodę.",
+  "make_ahead": "Najlepszy jest następnego dnia po upieczeniu. Pod przykryciem postoi w lodówce 4 dni.",
+  "pairing": "Kawa z mlekiem albo czarna herbata z cytryną.",
+  "inspired_by": "niemieckie wypieki domowe"
+ },
+ "ingredients": [
+  {"en": "For the shortcrust", "pl": "Kruche ciasto", "items": [
+   [250, "g", "plain flour", "", "mąka pszenna typ 450", ""],
+   [120, "g", "butter", "cold, cubed", "masło", "zimne, pokrojone w kostkę"],
+   [70, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "", "egg", "", "jajko", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the filling", "pl": "Masa serowa", "items": [
+   [750, "g", "Magerquark", "or other smooth low-fat curd cheese", "chudy twaróg typu quark", "lub chudy twaróg zmielony trzy razy"],
+   [200, "ml", "double cream", "", "śmietanka 36%", ""],
+   [80, "g", "butter", "melted and cooled", "masło", "roztopione i przestudzone"],
+   [140, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [4, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [50, "g", "cornflour", "", "skrobia kukurydziana", ""],
+   [1, "", "lemon", "finely grated zest only", "cytryna", "tylko drobno starta skórka"],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [null, "", "icing sugar", "for dusting", "cukier puder", "do oprószenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the pastry", "Rub the flour, cold butter, 70 g of sugar and the salt together until crumbly. Add the egg and bring the dough together quickly. Flatten it, wrap and chill for 30 minutes."],
+   "pl": ["Zagnieć kruche ciasto", "Posiekaj lub rozetrzyj palcami mąkę z zimnym masłem, 70 g cukru i solą, aż powstaną okruchy. Dodaj jajko i szybko zagnieć. Spłaszcz ciasto, zawiń w folię i wstaw do lodówki na 30 minut."]},
+  {"timer": 20,
+   "en": ["Blind-bake the case", "Heat the oven to 170°C fan. Roll out the pastry and line a 26 cm springform tin, bringing it about 4 cm up the sides. Prick the base, cover with paper and dried beans and bake for 15 minutes. Remove the paper and beans and bake for 5 minutes more."],
+   "pl": ["Podpiecz spód", "Nagrzej piekarnik do 170°C z termoobiegiem. Rozwałkuj ciasto i wyłóż nim tortownicę o średnicy 26 cm, tak żeby boki miały około 4 cm wysokości. Nakłuj spód widelcem, przykryj papierem, obciąż suchą fasolą i piecz 15 minut. Zdejmij papier z fasolą i piecz jeszcze 5 minut."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Turn the oven down to 150°C fan. Whisk the Magerquark with the 140 g of sugar, cornflour, lemon zest and vanilla. Add the eggs one at a time, then the cream and melted butter. Mix only until smooth: air whipped into the filling makes it rise and then sink."],
+   "pl": ["Wymieszaj masę serową", "Zmniejsz temperaturę piekarnika do 150°C z termoobiegiem. Wymieszaj twaróg ze 140 g cukru, skrobią, skórką z cytryny i wanilią. Dodaj po jednym jajka, a potem śmietankę i roztopione masło. Mieszaj krótko, tylko do gładkości – napowietrzona masa urośnie, a potem opadnie."]},
+  {"timer": 60,
+   "en": ["Bake", "Pour the filling into the case and bake for 55–60 minutes. The edge should be set and the middle should still tremble slightly when you nudge the tin. If the top browns too fast, cover it loosely with foil."],
+   "pl": ["Upiecz sernik", "Wylej masę na podpieczony spód i piecz 55–60 minut. Brzegi mają być ścięte, a środek jeszcze lekko drżeć, gdy poruszysz formą. Jeśli wierzch za szybko się rumieni, przykryj go luźno folią aluminiową."]},
+  {"timer": 60,
+   "en": ["Cool in the oven", "Switch the oven off, prop the door ajar with a wooden spoon and leave the cheesecake inside for 1 hour. If it cools slowly, it does not crack."],
+   "pl": ["Studź w piekarniku", "Wyłącz piekarnik, uchyl drzwiczki, wsuwając w nie drewnianą łyżkę, i zostaw sernik w środku na 1 godzinę. Gdy stygnie powoli, nie pęka."]},
+  {"timer": 180,
+   "en": ["Chill and serve", "Leave the cheesecake to cool to room temperature, then chill for at least 3 hours, or overnight. Remove the ring, dust with icing sugar and cut with a knife dipped in hot water."],
+   "pl": ["Schłodź i podaj", "Gdy sernik osiągnie temperaturę pokojową, wstaw go do lodówki co najmniej na 3 godziny, a najlepiej na noc. Zdejmij obręcz, oprósz wierzch cukrem pudrem i krój nożem zanurzonym w gorącej wodzie."]}
+ ]
+}

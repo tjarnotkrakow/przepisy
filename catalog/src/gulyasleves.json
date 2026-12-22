@@ -1,0 +1,82 @@
+{
+ "slug": "gulyasleves",
+ "category": "Soup",
+ "country": "Hungary",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 140, "rest": 0},
+ "serves": 6,
+ "kcal_est": 420,
+ "en": {
+  "title": "Gulyásleves",
+  "subtitle": "Hungarian goulash soup with beef shin, potatoes, paprika and small pinched noodles",
+  "cuisine": "Hungarian",
+  "tags": ["one pot", "slow-cooked", "beef", "winter"],
+  "intro": "In Hungary gulyás is a soup, not a stew: a bright red, brothy bowl of beef, potatoes and carrots, seasoned with paprika and caraway. Beef shin is the cut to choose, because long simmering makes it tender and gives the broth body. The little pinched noodles, csipetke, go straight into the pot at the end.",
+  "chef_tip": "Do not hurry the onions. They should collapse and turn golden before the paprika goes in, as they are what thickens the soup; no flour or roux is needed.",
+  "make_ahead": "The soup without the csipetke keeps for 3 days in the fridge and is better the day after cooking. Boil the noodles in it once you have reheated it.",
+  "pairing": "A glass of Hungarian red, such as Kékfrankos, or a cold lager.",
+  "inspired_by": "Hungarian home cooking"
+ },
+ "pl": {
+  "title": "Węgierska zupa gulaszowa",
+  "subtitle": "Gulyásleves z pręgą wołową, ziemniakami, papryką i szczypanymi kluseczkami csipetke",
+  "cuisine": "węgierska",
+  "tags": ["z jednego garnka", "długo gotowane", "wołowina", "zima"],
+  "intro": "Na Węgrzech gulasz jest zupą: czerwonym od papryki, pachnącym kminkiem wywarem z kawałkami wołowiny, ziemniaków i marchwi. Najlepiej nadaje się pręga, bo po długim gotowaniu robi się krucha, a wywar jest po niej esencjonalny. Na koniec prosto do garnka trafiają csipetke, małe kluseczki szczypane palcami.",
+  "chef_tip": "Nie spiesz się z cebulą. Zanim dodasz paprykę, cebula ma się rozpaść i zezłocić, bo to ona zagęszcza zupę. Zasmażka jest niepotrzebna.",
+  "make_ahead": "Bez kluseczek zupa postoi w lodówce 3 dni, a na drugi dzień jest nawet lepsza. Csipetke ugotuj w niej dopiero po odgrzaniu.",
+  "pairing": "Kieliszek węgierskiego czerwonego wina, na przykład kékfrankos, albo zimny lager.",
+  "inspired_by": "węgierska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [800, "g", "beef shin", "cut into 2 cm cubes", "pręga wołowa", "pokrojona w kostkę 2 cm"],
+   [3, "tbsp", "sunflower oil", "or lard, the traditional choice", "olej słonecznikowy", "albo smalec, jak każe tradycja"],
+   [2, "", "large onions", "finely diced", "duże cebule", "drobno posiekane"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [3, "tbsp", "sweet paprika", "good Hungarian, not smoked", "słodka papryka mielona", "dobra węgierska, nie wędzona"],
+   [1, "tsp", "caraway seeds", "lightly crushed", "kminek", "lekko roztarty"],
+   [2, "", "ripe tomatoes", "diced", "dojrzałe pomidory", "pokrojone w kostkę"],
+   [1, "", "green pepper", "deseeded and diced", "zielona papryka", "bez gniazda nasiennego, pokrojona w kostkę"],
+   [1500, "ml", "beef stock", "or water", "bulion wołowy", "albo woda"],
+   [2, "", "carrots", "sliced", "marchewki", "pokrojone w plasterki"],
+   [1, "", "parsnip", "sliced; parsley root is more usual in Hungary", "pasternak", "pokrojony w plasterki; na Węgrzech częściej korzeń pietruszki"],
+   [500, "g", "waxy potatoes", "peeled and cut into 2 cm cubes", "ziemniaki sałatkowe", "obrane i pokrojone w kostkę 2 cm"],
+   [1.5, "tsp", "fine sea salt", "plus more to taste", "drobna sól morska", "i więcej do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "For the csipetke", "pl": "Csipetke", "items": [
+   [110, "g", "plain flour", "10 g of it for dusting", "mąka pszenna", "z tego 10 g do podsypania"],
+   [1, "", "egg", "", "jajko", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To finish", "pl": "Do podania", "items": [
+   [15, "g", "fresh parsley", "chopped", "świeża natka pietruszki", "posiekana"],
+   [null, "", "crusty white bread", "", "chrupiący biały chleb", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Soften the onions", "Heat the sunflower oil in a large, heavy pan over a medium-low heat. Add the onions and 0.5 tsp of the salt and cook for 15 minutes, stirring often, until very soft and golden. Stir in the garlic and caraway for the last minute."],
+   "pl": ["Zeszklij cebulę", "W dużym garnku z grubym dnem rozgrzej olej na niezbyt dużym ogniu. Dodaj cebulę i 0,5 łyżeczki soli i smaż 15 minut, często mieszając, aż będzie bardzo miękka i złota. Na ostatnią minutę dodaj czosnek i kminek."]},
+  {"timer": 5,
+   "en": ["Add the paprika and beef", "Take the pan off the heat and stir in the paprika, then add the beef at once and turn it in the red fat. Return to a medium heat and stir for 5 minutes, until the meat is no longer pink on the outside. If it starts to catch, add a splash of stock."],
+   "pl": ["Dodaj paprykę i mięso", "Zdejmij garnek z ognia i wmieszaj mieloną paprykę. Od razu dodaj wołowinę i obtocz ją w czerwonym tłuszczu. Postaw garnek na średnim ogniu i mieszaj 5 minut, aż mięso straci surowy kolor. Gdyby zaczęło przywierać, podlej je odrobiną bulionu."]},
+  {"timer": 90,
+   "en": ["Simmer the beef", "Add the tomatoes, green pepper, stock and remaining 1 tsp of salt. Bring to the boil, skim, then cover loosely and simmer over a low heat for 90 minutes, until the beef is almost tender."],
+   "pl": ["Gotuj wołowinę", "Dodaj pomidory, zieloną paprykę, bulion i pozostałą 1 łyżeczkę soli. Zagotuj i zbierz pianę. Przykryj garnek, zostawiając szparę, i gotuj 90 minut na małym ogniu, tak żeby zupa tylko pyrkała, aż mięso będzie prawie miękkie."]},
+  {"timer": 20,
+   "en": ["Add the vegetables", "Add the carrots, parsnip and potatoes and simmer for another 20 minutes, until the vegetables are cooked and the beef is tender enough to cut with a spoon."],
+   "pl": ["Dodaj warzywa", "Wrzuć marchewki, pasternak i ziemniaki i gotuj jeszcze 20 minut, aż warzywa zmiękną, a mięso da się podzielić łyżką."]},
+  {"timer": null,
+   "en": ["Make the csipetke", "Meanwhile, knead 100 g of the flour with the egg and a pinch of salt into a stiff, smooth dough; this takes about 3 minutes. Flatten it to a thickness of 3 mm and pinch off pieces the size of your little fingernail. Dust with the remaining 10 g of flour so that they do not stick."],
+   "pl": ["Zrób csipetke", "Tymczasem zagnieć 100 g mąki z jajkiem i szczyptą soli na twarde, gładkie ciasto; zajmie to około 3 minut. Spłaszcz je na grubość 3 mm i odszczypuj kawałki wielkości paznokcia małego palca. Podsyp je pozostałymi 10 g mąki, żeby się nie skleiły."]},
+  {"timer": 5,
+   "en": ["Cook the csipetke in the soup", "Drop the csipetke into the simmering soup and cook for 4–5 minutes, until they float and are no longer floury in the middle. Season with salt and pepper."],
+   "pl": ["Ugotuj csipetke w zupie", "Wrzuć kluseczki do lekko gotującej się zupy i gotuj 4–5 minut, aż wypłyną i nie będą surowe w środku. Dopraw solą i pieprzem."]},
+  {"timer": null,
+   "en": ["Serve", "Let the soup stand for 5 minutes, then ladle it into deep bowls, sprinkle with parsley and serve with white bread. Hungarians often put something hot on the table to stir in, such as paprika paste, so that everyone can season their own bowl."],
+   "pl": ["Podaj", "Odstaw zupę na 5 minut, rozlej do głębokich talerzy, posyp natką i podaj z białym chlebem. Węgrzy często stawiają obok coś ostrego, na przykład pastę z papryki, żeby każdy doprawił zupę po swojemu."]}
+ ]
+}

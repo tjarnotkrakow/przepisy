@@ -1,0 +1,81 @@
+{
+ "slug": "fesenjan",
+ "category": "Main",
+ "country": "Iran",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 125, "rest": 0},
+ "serves": 6,
+ "kcal_est": 1050,
+ "en": {
+  "title": "Fesenjan",
+  "subtitle": "Chicken legs in a dark walnut and pomegranate sauce, with saffron rice",
+  "cuisine": "Persian",
+  "tags": ["stew", "chicken", "sweet and sour", "for guests"],
+  "intro": "There is no cream and no flour in this sauce, only walnuts, ground fine and simmered until they give up their oil. Pomegranate molasses turns it nearly black, sharp and a little sweet. Iranians cook fesenjan for weddings and winter evenings; in the north, on the Caspian coast, it is often made with duck.",
+  "chef_tip": "Taste a walnut before you start: one rancid handful will spoil the whole pot. Pomegranate molasses varies from very sour to almost sweet, so hold back the second tablespoon of sugar until the end.",
+  "make_ahead": "Better on the second day. It keeps for 3 days in the fridge and thickens a lot, so loosen it with a little water when you reheat it.",
+  "pairing": "Fresh herbs and radishes on the side, and black tea afterwards. A dry red wine such as Saperavi also suits the walnuts.",
+  "inspired_by": "home cooking from Gilan, on the Caspian coast"
+ },
+ "pl": {
+  "title": "Fesenjan",
+  "subtitle": "Ćwiartki z kurczaka w ciemnym sosie z orzechów włoskich i granatu, z ryżem szafranowym",
+  "cuisine": "perska",
+  "tags": ["gulasz", "kurczak", "słodko-kwaśne", "dla gości"],
+  "intro": "Śmietany ani mąki tu nie ma. Sos zagęszczają same orzechy włoskie, drobno zmielone i gotowane tak długo, aż puszczą tłuszcz. Melasa z granatów barwi go prawie na czarno i nadaje mu kwaśny, lekko słodki smak. W Iranie fesenjan gotuje się na wesela i na zimowe wieczory, a na północy, nad Morzem Kaspijskim, często robi się go z kaczką.",
+  "chef_tip": "Zanim zaczniesz, spróbuj orzechów: garść zjełczałych zepsuje cały garnek. Melasa z granatów bywa bardzo kwaśna albo prawie słodka, dlatego drugą łyżkę cukru dodaj dopiero na końcu, do smaku.",
+  "make_ahead": "Na drugi dzień jest jeszcze lepszy. W lodówce postoi 3 dni, ale mocno zgęstnieje, więc przy odgrzewaniu dolej trochę wody.",
+  "pairing": "Na stół połóż świeże zioła i rzodkiewki, a po obiedzie podaj czarną herbatę. Z win pasuje wytrawne czerwone, na przykład saperavi.",
+  "inspired_by": "kuchnia domowa Gilanu nad Morzem Kaspijskim"
+ },
+ "ingredients": [
+  {"en": "For the stew", "pl": "Gulasz", "items": [
+   [250, "g", "walnuts", "fresh, shelled", "orzechy włoskie", "świeże, łuskane"],
+   [700, "ml", "cold water", "", "zimna woda", ""],
+   [1500, "g", "chicken legs", "6 pieces, skin removed", "ćwiartki z kurczaka", "6 sztuk, bez skóry"],
+   [2, "", "onions", "about 300 g in total, finely chopped", "cebule", "razem ok. 300 g, drobno posiekane"],
+   [3, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [0.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [0.5, "tsp", "ground cinnamon", "", "cynamon mielony", ""],
+   [130, "ml", "pomegranate molasses", "", "melasa z granatów", ""],
+   [2, "tbsp", "granulated sugar", "the second one to taste", "cukier", "druga łyżka do smaku"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the saffron rice", "pl": "Ryż szafranowy", "items": [
+   [420, "g", "basmati rice", "", "ryż basmati", ""],
+   [3000, "ml", "water", "plus more for rinsing and soaking", "woda", "i dodatkowo do płukania i namaczania"],
+   [2, "tbsp", "fine sea salt", "for the cooking water", "drobna sól morska", "do gotowania ryżu"],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [1, "pinch", "saffron", "generous, about 0.2 g", "szafran", "spora, ok. 0,2 g"],
+   [3, "tbsp", "boiling water", "", "wrzątek", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "", "pomegranate", "small, seeds only", "granat", "mały, same pestki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Toast and grind the walnuts", "Toast the walnuts in a dry pan over medium-low heat for 5 minutes, shaking often, until they smell nutty but have not darkened. Let them cool, then grind in a food processor until they look like wet sand and start to clump."],
+   "pl": ["Upraż i zmiel orzechy", "Praż orzechy na suchej patelni na niedużym ogniu przez 5 minut, często potrząsając. Mają zacząć pachnieć, ale nie ściemnieć. Przestudź je i zmiel w malakserze, aż będą przypominały mokry piasek i zaczną się zbijać w grudki."]},
+  {"timer": 45,
+   "en": ["Simmer the walnuts", "Put the walnuts and the 700 ml cold water in a wide heavy-based pot and bring slowly to the boil. Simmer uncovered over very low heat for 45 minutes. Stir along the bottom every few minutes, because walnuts catch easily. Rinse the rice until the water is clear and leave it to soak in cold water."],
+   "pl": ["Gotuj orzechy", "Wsyp orzechy do szerokiego garnka z grubym dnem, wlej 700 ml zimnej wody i powoli doprowadź do wrzenia. Gotuj bez przykrycia na najmniejszym ogniu przez 45 minut. Co kilka minut przemieszaj po samym dnie, bo orzechy łatwo przywierają. Ryż wypłucz, aż woda będzie czysta, i zostaw go do namoczenia w zimnej wodzie."]},
+  {"timer": 30,
+   "en": ["Brown the onions and chicken", "While the walnuts simmer, fry the onions in a large frying pan in 2 tablespoons of the oil for 10 minutes, until golden. Stir in the turmeric and scrape them onto a plate. Add the last tablespoon of oil and brown the chicken in 2 batches, 5 minutes on each side."],
+   "pl": ["Zrumień cebulę i kurczaka", "Kiedy orzechy się gotują, smaż cebulę na dużej patelni na 2 łyżkach oleju przez 10 minut, aż się zezłoci. Wmieszaj kurkumę i przełóż cebulę na talerz. Na patelnię wlej ostatnią łyżkę oleju i obsmaż kurczaka w 2 partiach, po 5 minut z każdej strony."]},
+  {"timer": 60,
+   "en": ["Braise the chicken", "Stir the pomegranate molasses, 1 tablespoon of the sugar, the cinnamon, the 2 teaspoons of salt and the pepper into the walnuts. Add the onions and lay the chicken in the sauce. Cover and simmer over low heat for 60 minutes, stirring the bottom now and then, until the meat comes away from the bone easily."],
+   "pl": ["Uduś kurczaka w sosie", "Do orzechów dodaj melasę z granatów, 1 łyżkę cukru, cynamon, 2 łyżeczki soli i pieprz. Dołóż cebulę i zanurz kurczaka w sosie. Duś pod przykryciem na małym ogniu 60 minut, od czasu do czasu mieszając po dnie, aż mięso będzie łatwo odchodziło od kości."]},
+  {"timer": 40,
+   "en": ["Cook the rice", "Bring the 3000 ml water to the boil with the 2 tablespoons of salt. Boil the drained rice for 6 minutes, until soft outside with a firm core, and drain. Melt half the butter in the pot, pile the rice in and dot with the rest. Wrap the lid in a tea towel, cover and steam over very low heat for 30 minutes."],
+   "pl": ["Ugotuj ryż", "Zagotuj 3000 ml wody z 2 łyżkami soli. Wsyp odsączony ryż i gotuj 6 minut: z wierzchu ma być miękki, w środku jeszcze twardy. Odcedź. W garnku stop połowę masła, usyp w nim ryż w kopczyk i rozłóż na nim resztę masła. Owiń pokrywkę ściereczką, przykryj garnek i trzymaj na najmniejszym ogniu 30 minut."]},
+  {"timer": 10,
+   "en": ["Steep the saffron", "Crush the saffron in a small mortar, pour over the 3 tablespoons of boiling water and leave for 10 minutes. Stir 1 tablespoon into the stew. Mix the rest with a few spoonfuls of the cooked rice, so that you have bright yellow grains to scatter over the white ones."],
+   "pl": ["Zaparz szafran", "Rozetrzyj szafran w małym moździerzu, zalej 3 łyżkami wrzątku i odstaw na 10 minut. 1 łyżkę naparu wmieszaj do gulaszu. Resztę wymieszaj z kilkoma łyżkami ugotowanego ryżu. Te żółte ziarna rozsypiesz potem na białym ryżu."]},
+  {"timer": 10,
+   "en": ["Reduce and serve", "Take the lid off the stew and simmer for a final 10 minutes, until the sauce is thick and glossy, with beads of walnut oil on top. Taste and add the second tablespoon of sugar if it is too sharp. Scatter with pomegranate seeds and serve with the rice."],
+   "pl": ["Zredukuj sos i podaj", "Zdejmij pokrywkę i gotuj gulasz jeszcze 10 minut, aż sos będzie gęsty i lśniący, a na wierzchu pojawią się oczka tłuszczu z orzechów. Spróbuj; jeśli jest za kwaśny, dodaj drugą łyżkę cukru. Posyp pestkami granatu i podaj z ryżem."]}
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "slug": "brigadeiros",
+ "category": "Dessert",
+ "country": "Brazil",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 15, "rest": 60},
+ "serves": 12,
+ "kcal_est": 190,
+ "en": {
+  "title": "Brigadeiros",
+  "subtitle": "Soft chocolate fudge balls made from condensed milk and rolled in sprinkles",
+  "cuisine": "Brazilian",
+  "tags": ["chocolate", "party", "make ahead"],
+  "intro": "No birthday in Brazil goes by without a tray of these in small paper cases. Condensed milk is cooked with cocoa and butter until it is as thick as soft fudge, then rolled into balls. The sweet is named after Brigadier Eduardo Gomes, who ran for president in the 1940s.",
+  "chef_tip": "Use sweetened condensed milk, the pale, runny kind, not the ready-made caramel. Stir all the time and take the pan off as soon as the mixture comes away from the base: too short and it will not hold its shape, too long and it turns to toffee.",
+  "make_ahead": "The cooked mixture keeps for 5 days in the fridge, covered. Finished brigadeiros keep for 3 days; take them out half an hour before serving.",
+  "pairing": "Strong, unsweetened coffee.",
+  "inspired_by": "Brazilian birthday parties"
+ },
+ "pl": {
+  "title": "Brigadeiros",
+  "subtitle": "Miękkie kulki z mleka skondensowanego i kakao, obtoczone w czekoladowej posypce",
+  "cuisine": "brazylijska",
+  "tags": ["czekolada", "na imprezę", "do zrobienia wcześniej"],
+  "intro": "W Brazylii nie ma urodzin bez tacy tych kulek w małych papilotkach. Mleko skondensowane gotuje się z kakao i masłem, aż zgęstnieje jak miękka krówka, a potem formuje się z niego kulki. Nazwa pochodzi od brygadiera Eduarda Gomesa, który w latach czterdziestych kandydował na prezydenta kraju.",
+  "chef_tip": "Kup mleko skondensowane słodzone, jasne i lejące, a nie gotową masę krówkową. Mieszaj bez przerwy i zdejmij garnek, gdy tylko masa zacznie odchodzić od dna: gotowana za krótko nie da się uformować, a za długo zrobi się twarda jak toffi.",
+  "make_ahead": "Ugotowana masa wytrzyma pod przykryciem 5 dni w lodówce, a gotowe kulki 3 dni. Wyjmij je z lodówki pół godziny przed podaniem.",
+  "pairing": "Mocna, niesłodzona kawa.",
+  "inspired_by": "brazylijskie przyjęcia urodzinowe"
+ },
+ "ingredients": [
+  {"en": "For the mixture", "pl": "Masa", "items": [
+   [395, "g", "sweetened condensed milk", "1 standard tin", "słodzone mleko skondensowane", "1 mniejsza puszka; z większej (530 g) odważ"],
+   [3, "tbsp", "unsweetened cocoa powder", "sifted", "kakao", "niesłodzone, przesiane"],
+   [50, "g", "dark chocolate", "about 60% cocoa, chopped", "gorzka czekolada", "około 60% kakao, posiekana"],
+   [2, "tbsp", "unsalted butter", "", "masło", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To coat", "pl": "Do obtoczenia", "items": [
+   [100, "g", "chocolate sprinkles", "", "posypka czekoladowa", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the ingredients", "Put the condensed milk, cocoa, salt and 1 tablespoon of butter in a heavy-based saucepan. Stir with a whisk off the heat until no lumps of cocoa remain, then add the chocolate."],
+   "pl": ["Wymieszaj składniki", "Do garnka z grubym dnem wlej mleko skondensowane, dodaj kakao, sól i 1 łyżkę masła. Mieszaj trzepaczką jeszcze poza ogniem, aż znikną grudki kakao, potem wrzuć czekoladę."]},
+  {"timer": 12,
+   "en": ["Cook until thick", "Cook over a low to medium heat for 10–12 minutes, stirring all the time with a spatula and scraping the base. The mixture is ready when a spatula drawn across the base leaves a clear path that stays open for 2–3 seconds."],
+   "pl": ["Gotuj, aż masa zgęstnieje", "Gotuj na małym lub średnim ogniu 10–12 minut, cały czas mieszając szpatułką po dnie. Masa jest gotowa, gdy po przeciągnięciu szpatułką widać dno garnka i ślad zamyka się dopiero po 2–3 sekundach."]},
+  {"timer": 60,
+   "en": ["Cool the mixture", "Grease a plate with a little of the remaining butter, spread the mixture on it, press cling film onto the surface and leave to cool. Then chill until firm, at least 1 hour in all."],
+   "pl": ["Ostudź masę", "Posmaruj talerz odrobiną pozostałego masła, przełóż na niego masę, przykryj folią tak, żeby dotykała powierzchni, i ostudź. Potem schłodź w lodówce, aż stężeje; razem zajmie to co najmniej 1 godzinę."]},
+  {"timer": null,
+   "en": ["Roll into balls", "Butter your hands with the rest of the butter. Take a heaped teaspoon of the mixture at a time and roll it into balls about 3 cm across. You should get 24, two per person."],
+   "pl": ["Uformuj kulki", "Posmaruj dłonie resztą masła. Nabieraj po czubatej łyżeczce masy i formuj kulki o średnicy około 3 cm. Powinny wyjść 24 sztuki, po dwie na osobę."]},
+  {"timer": null,
+   "en": ["Coat in sprinkles", "Roll the balls in the chocolate sprinkles while the surface is still sticky and put them in small paper cases. Serve at room temperature."],
+   "pl": ["Obtocz w posypce", "Obtocz kulki w posypce, póki powierzchnia się klei, i ułóż w małych papilotkach. Podawaj w temperaturze pokojowej."]}
+ ]
+}

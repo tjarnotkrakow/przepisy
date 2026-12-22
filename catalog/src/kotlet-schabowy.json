@@ -1,0 +1,77 @@
+{
+ "slug": "kotlet-schabowy",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 35, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 870,
+ "en": {
+  "title": "Kotlet Schabowy",
+  "subtitle": "Breaded pork loin with creamy cucumber salad and dill potatoes",
+  "cuisine": "Polish",
+  "tags": ["pork", "fried", "family dinner", "potatoes"],
+  "intro": "This is what Sunday lunch smells like in many Polish homes. The pork loin is beaten thin, coated in flour, egg and breadcrumbs and fried in lard or clarified butter until the crust is golden. Cold cucumber mizeria and new potatoes with dill go next to it.",
+  "chef_tip": "For really tender cutlets, leave the pounded meat overnight in the fridge in milk with a few slices of onion. Dry it well before breading, or the crust will slip off.",
+  "make_ahead": "Pound and season the meat up to a day ahead, but bread it just before frying, otherwise the crumbs go soggy. Dress the mizeria at the last minute.",
+  "pairing": "A glass of kompot or a cold pilsner.",
+  "inspired_by": "Polish Sunday lunch"
+ },
+ "pl": {
+  "title": "Kotlet schabowy",
+  "subtitle": "Klasyczny schabowy w panierce, z mizerią i młodymi ziemniakami z koperkiem",
+  "cuisine": "polska",
+  "tags": ["wieprzowina", "smażone", "rodzinny obiad", "ziemniaki"],
+  "intro": "Schabowy, ziemniaki z koperkiem i mizeria to w wielu domach po prostu niedzielny obiad. Rozbij mięso cienko, weź zwykłą bułkę tartą i nie żałuj tłuszczu na patelnię. Panierka wyjdzie złota i chrupiąca, a schab zostanie soczysty.",
+  "chef_tip": "Chcesz, żeby schab był naprawdę miękki? Rozbite kotlety zalej mlekiem, dorzuć kilka krążków cebuli i zostaw na noc w lodówce. Przed panierowaniem dobrze je osusz, bo inaczej panierka odejdzie od mięsa.",
+  "make_ahead": "Mięso możesz rozbić i przyprawić nawet dzień wcześniej, ale panieruj tuż przed smażeniem, bo inaczej bułka rozmięknie. Mizerię wymieszaj ze śmietaną w ostatniej chwili.",
+  "pairing": "Szklanka kompotu albo zimny pils.",
+  "inspired_by": "polski obiad niedzielny"
+ },
+ "ingredients": [
+  {"en": "For the cutlets", "pl": "Kotlety", "items": [
+   [600, "g", "pork loin", "boneless, in 4 slices of about 150 g", "schab bez kości", "4 plastry po około 150 g"],
+   [1, "tsp", "fine sea salt", "plus more for the potatoes", "drobna sól morska", "plus sól do gotowania ziemniaków"],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [4, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [2, "", "eggs", "beaten", "jajka", "roztrzepane"],
+   [80, "g", "breadcrumbs", "fine and dry", "bułka tarta", "drobna"],
+   [5, "tbsp", "clarified butter", "or lard", "masło klarowane", "lub smalec"]
+  ]},
+  {"en": "For the mizeria", "pl": "Mizeria", "items": [
+   [2, "", "cucumbers", "about 600 g in total", "ogórki szklarniowe", "razem około 600 g, latem gruntowe"],
+   [150, "ml", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [2, "tbsp", "fresh dill", "chopped", "koperek", "posiekany"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "For the potatoes", "pl": "Ziemniaki", "items": [
+   [700, "g", "new potatoes", "halved if large", "młode ziemniaki", "większe przekrojone na pół"],
+   [2, "tbsp", "unsalted butter", "", "masło", ""],
+   [2, "tbsp", "fresh dill", "chopped", "koperek", "posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Pound the meat", "Put each slice of pork between two sheets of cling film and pound it to a thickness of about 6 mm. Snip the edge in two or three places so the cutlets do not curl up. Season on both sides with the 1 tsp of salt and the pepper."],
+   "pl": ["Rozbij mięso", "Przykryj plastry schabu folią spożywczą i rozbij tłuczkiem na grubość około 6 mm. Natnij brzeg w dwóch, trzech miejscach, żeby kotlety nie wywijały się na patelni. Oprósz z obu stron 1 łyżeczką soli i pieprzem."]},
+  {"timer": 20,
+   "en": ["Boil the potatoes", "Put the potatoes in cold salted water, bring to the boil and cook for 15–20 minutes, until a knife goes in easily. Drain, add the butter and dill, shake the pan and keep covered."],
+   "pl": ["Ugotuj ziemniaki", "Zalej ziemniaki zimną osoloną wodą, zagotuj i gotuj 15–20 minut, aż nóż wejdzie w nie bez oporu. Odcedź, dodaj masło i koperek, potrząśnij garnkiem i trzymaj pod przykryciem."]},
+  {"timer": 10,
+   "en": ["Make the mizeria", "Peel the cucumbers and slice them as thinly as you can. Sprinkle with a good pinch of salt, leave for 10 minutes and pour off the juice. Mix the sour cream with the lemon juice, sugar, dill and pepper. Stir it into the cucumbers just before serving."],
+   "pl": ["Zrób mizerię", "Obierz ogórki i pokrój w jak najcieńsze plasterki. Posyp sporą szczyptą soli, odstaw na 10 minut i odlej sok. Śmietanę wymieszaj z sokiem z cytryny, cukrem, koperkiem i pieprzem. Połącz z ogórkami tuż przed podaniem."]},
+  {"timer": null,
+   "en": ["Bread the cutlets", "Set out three plates with the flour, the beaten eggs and the breadcrumbs. Coat each cutlet in flour and shake off the excess, dip it in the egg, then lay it in the breadcrumbs and press lightly on both sides."],
+   "pl": ["Opanieruj kotlety", "Przygotuj trzy talerze: z mąką, roztrzepanymi jajkami i bułką tartą. Każdy kotlet obtocz w mące i strzepnij nadmiar, zanurz w jajku, a potem połóż na bułce i lekko dociśnij z obu stron."]},
+  {"timer": null,
+   "en": ["Fry until golden", "Heat half the clarified butter in a large frying pan until a breadcrumb sizzles as soon as it goes in. Fry 2 cutlets over medium heat for 3–4 minutes on each side, until deep golden. Wipe out the pan and fry the other two in the rest of the fat."],
+   "pl": ["Usmaż na złoto", "Rozgrzej na dużej patelni połowę masła klarowanego; wrzucony okruszek bułki powinien od razu zaskwierczeć. Smaż 2 kotlety na średnim ogniu po 3–4 minuty z każdej strony, aż się zezłocą. Wytrzyj patelnię i na reszcie tłuszczu usmaż dwa pozostałe."]},
+  {"timer": null,
+   "en": ["Serve", "Drain the cutlets for a moment on kitchen paper. Serve straight away with the potatoes and mizeria, while the crust is still crisp."],
+   "pl": ["Podaj", "Osącz kotlety przez chwilę na ręczniku papierowym. Podawaj od razu, póki panierka chrupie, z ziemniakami i mizerią."]}
+ ]
+}

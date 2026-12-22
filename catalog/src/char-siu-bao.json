@@ -1,0 +1,85 @@
+{
+ "slug": "char-siu-bao",
+ "category": "Starter",
+ "country": "China",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 60, "rest": 225},
+ "serves": 6,
+ "kcal_est": 530,
+ "en": {
+  "title": "Char Siu Bao",
+  "subtitle": "White steamed buns, split on top, with diced roast pork in a sweet-salty sauce",
+  "cuisine": "Chinese",
+  "tags": ["steamed", "pork", "dumplings", "for guests"],
+  "intro": "On a Cantonese dim sum table these arrive three to a basket, white as paper and burst open at the top so that the dark filling shows. The dough gets two raising agents: yeast for lightness and baking powder for the crack. Inside is char siu, pork roasted with honey, in a thick oyster sauce. As ready-made char siu is hard to find in Poland, you roast your own here.",
+  "chef_tip": "The buns split only in fierce steam. Let the water boil hard before they go in, close the pleats loosely and do not lift the lid while they cook. Low-protein flour keeps the crumb white and soft.",
+  "make_ahead": "Roast the pork and make the filling up to 2 days ahead. Steamed buns freeze well for 2 months; steam them from frozen for 8–10 minutes.",
+  "pairing": "Pu-erh or oolong, as in any dim sum house.",
+  "inspired_by": "Cantonese dim sum houses"
+ },
+ "pl": {
+  "title": "Char siu bao",
+  "subtitle": "Białe bułeczki na parze z pieczoną wieprzowiną w słodko-słonym sosie",
+  "cuisine": "chińska",
+  "tags": ["na parze", "wieprzowina", "pierożki", "dla gości"],
+  "intro": "W kantońskich lokalach z dim sum podaje się je po trzy w bambusowym koszyczku: śnieżnobiałe, pęknięte na czubku, z ciemnym farszem w środku. Za puszystość odpowiadają drożdże, a za pęknięcie proszek do pieczenia. Farsz to char siu, czyli wieprzowina pieczona w miodowej marynacie. W Polsce trudno ją kupić gotową, dlatego najpierw pieczemy karkówkę.",
+  "chef_tip": "Bułeczki pękają tylko w bardzo mocnej parze. Woda musi już porządnie wrzeć, gdy je wstawiasz, a pokrywki nie podnoś do końca gotowania. Brzegi zlep dość luźno. Użyj mąki tortowej, bo z chlebowej wyjdą szare i gumowate.",
+  "make_ahead": "Mięso upiecz i farsz zrób nawet 2 dni wcześniej. Gotowe bułeczki można zamrozić na 2 miesiące, a potem prosto z zamrażarki podgrzać na parze przez 8–10 minut.",
+  "pairing": "Herbata pu-erh albo oolong, jak w każdym lokalu z dim sum.",
+  "inspired_by": "kantońskie lokale z dim sum"
+ },
+ "ingredients": [
+  {"en": "For the roast pork", "pl": "Pieczona wieprzowina", "items": [
+   [350, "g", "pork neck", "cut into strips 4 cm thick", "karkówka wieprzowa", "pokrojona w pasy grubości 4 cm"],
+   [2, "tbsp", "hoisin sauce", "", "sos hoisin", ""],
+   [1, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [1, "tbsp", "honey", "", "miód", ""],
+   [1, "tbsp", "Shaoxing wine", "or dry sherry", "wino shaoxing", "albo wytrawne sherry"],
+   [1, "", "garlic clove", "grated", "ząbek czosnku", "starty"],
+   [0.25, "tsp", "five-spice powder", "", "przyprawa pięciu smaków", ""]
+  ]},
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [280, "g", "cake flour", "plus a little for rolling", "mąka tortowa", "typ 450, plus trochę do wałkowania"],
+   [120, "g", "cornflour", "or wheat starch", "skrobia kukurydziana", "albo pszenna"],
+   [60, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [4, "g", "instant dried yeast", "", "drożdże instant", ""],
+   [170, "ml", "warm water", "35–38°C", "ciepła woda", "35–38°C"],
+   [3, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [2.5, "tsp", "baking powder", "sifted", "proszek do pieczenia", "przesiany"]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [2, "", "shallots", "about 30 g each, finely diced", "szalotki", "ok. 30 g każda, drobno pokrojone"],
+   [1, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [2, "tbsp", "oyster sauce", "", "sos ostrygowy", ""],
+   [1, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1.5, "tbsp", "cornflour", "", "skrobia kukurydziana", ""],
+   [100, "ml", "cold water", "", "zimna woda", ""],
+   [1, "tsp", "toasted sesame oil", "", "prażony olej sezamowy", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Marinate the pork", "Mix the hoisin, 1 tablespoon of soy sauce, honey, Shaoxing wine, garlic and five-spice. Rub it into the pork, cover and leave in the fridge for at least 2 hours, or overnight."],
+   "pl": ["Zamarynuj mięso", "Wymieszaj sos hoisin, 1 łyżkę sosu sojowego, miód, wino shaoxing, czosnek i przyprawę pięciu smaków. Natrzyj karkówkę, przykryj i wstaw do lodówki co najmniej na 2 godziny, a najlepiej na noc."]},
+  {"timer": 90,
+   "en": ["Knead the dough", "Stir the yeast into the warm water. Mix the cake flour, 120 g of cornflour and caster sugar, add the yeast water and 3 tablespoons of oil and knead for 8 minutes, until the dough is smooth and no longer sticky. Cover and leave somewhere warm for 90 minutes, until doubled."],
+   "pl": ["Zagnieć ciasto", "Rozpuść drożdże w ciepłej wodzie. Mąkę tortową wymieszaj ze 120 g skrobi i drobnym cukrem, wlej wodę z drożdżami oraz 3 łyżki oleju i wyrabiaj 8 minut, aż ciasto będzie gładkie i przestanie się kleić. Przykryj i odstaw w ciepłe miejsce na 90 minut, żeby podwoiło objętość."]},
+  {"timer": 30,
+   "en": ["Roast the pork", "While the dough rises, heat the oven to 200°C fan. Put the pork on a rack over a tray with a little water in it and roast for 30 minutes, turning once and brushing with the leftover marinade halfway through. It should be dark at the edges and at least 70°C inside. Cool and cut into 7 mm dice."],
+   "pl": ["Upiecz karkówkę", "Gdy ciasto rośnie, rozgrzej piekarnik do 200°C z termoobiegiem. Ułóż mięso na kratce nad blachą z odrobiną wody i piecz 30 minut. W połowie obróć je i posmaruj resztą marynaty. Brzegi mają ściemnieć, a w środku powinno być co najmniej 70°C. Ostudź i pokrój w kostkę 7 mm."]},
+  {"timer": 5,
+   "en": ["Make the filling", "Soften the shallots in 1 tablespoon of oil for 3 minutes. Whisk the oyster sauce, the second tablespoon of soy sauce, granulated sugar, 1.5 tablespoons of cornflour and cold water, pour in and stir over medium heat for 1–2 minutes, until thick as custard. Add the pork and sesame oil. Cool, then chill until firm."],
+   "pl": ["Zrób farsz", "Zeszklij szalotki na 1 łyżce oleju, zajmie to 3 minuty. Rozmieszaj sos ostrygowy, drugą łyżkę sosu sojowego, zwykły cukier i 1,5 łyżki skrobi w zimnej wodzie, wlej na patelnię i mieszaj na średnim ogniu 1–2 minuty, aż sos zgęstnieje jak budyń. Dodaj mięso i olej sezamowy. Ostudź i wstaw do lodówki, żeby farsz stężał."]},
+  {"timer": 15,
+   "en": ["Add the baking powder", "Flatten the risen dough, sprinkle over the baking powder and knead for 5 minutes, until smooth and evenly white; yellow specks mean undissolved powder. If the dough feels dry, wet your hands. Cover and rest for 15 minutes."],
+   "pl": ["Dodaj proszek do pieczenia", "Rozpłaszcz wyrośnięte ciasto, posyp proszkiem do pieczenia i zagniataj 5 minut, aż znów będzie gładkie i jednolicie białe. Żółte kropki to nierozpuszczony proszek. Jeśli ciasto jest suche, zwilż dłonie wodą. Przykryj i odstaw na 15 minut."]},
+  {"timer": null,
+   "en": ["Fill the buns", "Divide the dough into 12 pieces of about 55 g. Roll each into an 11 cm circle, thinner at the edge than in the middle. Put about 40 g of filling in the centre, gather the edge into pleats and pinch them together loosely. Set each bun, pleats up, on a square of baking paper."],
+   "pl": ["Ulep bułeczki", "Podziel ciasto na 12 kawałków po ok. 55 g. Każdy rozwałkuj na krążek o średnicy 11 cm, cieńszy na brzegu niż pośrodku. Nałóż ok. 40 g farszu, zbierz brzeg w fałdki i lekko je zlep. Postaw bułeczkę zlepieniem do góry na kwadraciku papieru do pieczenia."]},
+  {"timer": 24,
+   "en": ["Steam and serve", "Bring plenty of water to a hard boil under a steamer. Steam 6 buns at a time, 4 cm apart, for 12 minutes over high heat without opening the lid; keep the rest in the fridge meanwhile. Turn off the heat, wait 1 minute and serve hot, 2 buns per person."],
+   "pl": ["Ugotuj na parze", "W garnku pod koszykiem do gotowania na parze zagotuj dużo wody. Gdy mocno wrze, wstaw 6 bułeczek w odstępach 4 cm i gotuj 12 minut na dużym ogniu, nie podnosząc pokrywki. Druga partia niech czeka w lodówce. Wyłącz ogień, odczekaj 1 minutę i podawaj gorące, po 2 bułeczki na osobę."]}
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "slug": "rogan-josh",
+ "category": "Main",
+ "country": "India",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 140, "rest": 0},
+ "serves": 4,
+ "kcal_est": 830,
+ "en": {
+  "title": "Kashmiri rogan josh",
+  "subtitle": "Lamb braised in yoghurt with Kashmiri chilli, fennel and dry ginger, without onion or tomato",
+  "cuisine": "Indian",
+  "tags": ["lamb", "curry", "slow-cooked", "for guests"],
+  "intro": "Restaurants abroad usually build this dish on onions and tomatoes. Kashmiri Pandits use neither, nor garlic: the brick-red colour comes from mild Kashmiri chilli, a gentle tang from yoghurt, and the scent from ground fennel, dry ginger and a pinch of asafoetida. The sauce is thin, warm rather than fiery, with a film of red fat on top.",
+  "chef_tip": "Kashmiri chilli colours strongly but is only mildly hot. If you cannot find it, mix 1 tablespoon of sweet paprika with ½ teaspoon of hot paprika; ordinary chilli powder in this amount would be far too much.",
+  "make_ahead": "Cook it a day ahead: the lamb takes up more of the spices and the fat is easy to lift off. It keeps for 3 days in the fridge and freezes for 3 months.",
+  "pairing": "A Syrah with soft tannins, or Kashmiri green tea with cardamom.",
+  "inspired_by": "Kashmiri Pandit home cooking"
+ },
+ "pl": {
+  "title": "Rogan josh po kaszmirsku",
+  "subtitle": "Jagnięcina duszona w jogurcie z chili kaszmirskim, koprem włoskim i suszonym imbirem",
+  "cuisine": "indyjska",
+  "tags": ["jagnięcina", "curry", "długo gotowane", "dla gości"],
+  "intro": "W europejskich restauracjach rogan josh pływa zwykle w sosie z cebuli i pomidorów. Kaszmirscy pandyci, czyli tamtejsi bramini, nie dodają ani cebuli, ani pomidorów, ani czosnku. Ceglasty kolor daje łagodne chili, lekki kwasek jogurt, a zapach koper włoski, suszony imbir i szczypta asafetydy. Sos jest rzadki, bardziej rozgrzewający niż piekący, z czerwonym tłuszczem na wierzchu.",
+  "chef_tip": "Chili kaszmirskie mocno barwi, ale piecze niewiele. Zamiast niego weź 1 łyżkę słodkiej papryki i ½ łyżeczki ostrej. Zwykłe chili w tej ilości byłoby nie do zjedzenia.",
+  "make_ahead": "Najlepiej ugotować dzień wcześniej: mięso przejdzie przyprawami, a zastygły tłuszcz łatwo zebrać. W lodówce postoi 3 dni, w zamrażarce 3 miesiące.",
+  "pairing": "Syrah o łagodnych taninach albo kaszmirska zielona herbata z kardamonem.",
+  "inspired_by": "kuchnia domowa kaszmirskich pandytów"
+ },
+ "ingredients": [
+  {"en": "For the lamb", "pl": "Jagnięcina", "items": [
+   [800, "g", "lamb shoulder", "boneless, in 4 cm pieces", "łopatka jagnięca", "bez kości, w kawałkach po 4 cm"],
+   [250, "g", "plain yoghurt", "full-fat, at room temperature", "jogurt naturalny", "pełnotłusty, w temperaturze pokojowej"],
+   [3, "tbsp", "ghee", "or clarified butter", "ghee", "albo masło klarowane"],
+   [0.25, "tsp", "asafoetida", "from Indian shops", "asafetyda", "ze sklepu indyjskiego lub online"],
+   [1, "tbsp", "Kashmiri chilli powder", "", "chili kaszmirskie mielone", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [550, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "For the spices", "pl": "Przyprawy", "items": [
+   [2, "", "black cardamom pods", "cracked", "kardamon czarny (strąki)", "lekko rozgniecione"],
+   [6, "", "green cardamom pods", "cracked", "kardamon zielony (strąki)", "lekko rozgniecione"],
+   [6, "", "cloves", "", "goździków", ""],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [1.5, "tbsp", "fennel seeds", "ground to a powder", "nasiona kopru włoskiego", "zmielone na proszek"],
+   [1.5, "tsp", "ground ginger", "", "imbir mielony", ""]
+  ]},
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [300, "g", "basmati rice", "", "ryż basmati", ""],
+   [450, "ml", "water", "", "woda", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Brown the lamb with whole spices", "Pat the lamb dry. Heat the ghee in a heavy pot over medium-high heat and add the asafoetida, both cardamoms, the cloves, cinnamon and bay leaves. After about 20 seconds add the lamb and brown it for 15 minutes, turning, until its juices have cooked away and the pieces are properly brown."],
+   "pl": ["Obsmaż mięso z całymi przyprawami", "Osusz jagnięcinę. W garnku z grubym dnem mocno rozgrzej ghee i wrzuć asafetydę, oba kardamony, goździki, cynamon i liście laurowe. Po około 20 sekundach dodaj mięso. Obsmażaj 15 minut, obracając, aż sok odparuje, a kawałki porządnie zbrązowieją."]},
+  {"timer": null,
+   "en": ["Add the chilli", "Mix the chilli powder with 50 ml of the water. Take the pot off the heat for a moment, pour the mixture over the lamb and stir until the fat turns red. Dry chilli thrown into hot ghee would burn in seconds and taste bitter."],
+   "pl": ["Dodaj chili", "Rozmieszaj chili w 50 ml wody. Zdejmij garnek na chwilę z ognia, polej mięso i mieszaj, aż tłuszcz zrobi się czerwony. Suche chili wsypane na gorące ghee przypaliłoby się w kilka sekund i zgorzkniało."]},
+  {"timer": 10,
+   "en": ["Work in the yoghurt", "Whisk the yoghurt until smooth. Return the pot to low heat and add the yoghurt a spoonful at a time, stirring all the while so that it does not split. Then raise the heat to medium and cook for 8–10 minutes, until thick, with red fat around the edges."],
+   "pl": ["Wmieszaj jogurt", "Jogurt roztrzep na gładko. Postaw garnek z powrotem na małym ogniu i dodawaj jogurt po łyżce, cały czas mieszając, żeby się nie zwarzył. Potem zwiększ ogień do średniego i smaż 8–10 minut, aż sos zgęstnieje, a na brzegach oddzieli się czerwony tłuszcz."]},
+  {"timer": 90,
+   "en": ["Braise the lamb", "Stir in the ground fennel, ginger, 1½ teaspoons of salt and the remaining 500 ml of water. Bring to the boil, cover and cook over very low heat for 90 minutes, stirring from time to time, until the lamb gives way under a spoon."],
+   "pl": ["Duś do miękkości", "Wsyp mielony koper włoski, imbir i 1½ łyżeczki soli, wlej pozostałe 500 ml wody. Zagotuj, przykryj i duś na bardzo małym ogniu 90 minut. Co jakiś czas zamieszaj. Mięso jest gotowe, kiedy rozpada się pod naciskiem łyżki."]},
+  {"timer": 12,
+   "en": ["Cook the rice", "While the lamb braises, rinse the rice until the water is nearly clear and soak it for 20 minutes. Drain, put in a pan with 450 ml of water and ½ teaspoon of salt, bring to the boil, cover and cook over the lowest heat for 12 minutes. Leave covered for 10 minutes, then fluff with a fork."],
+   "pl": ["Ugotuj ryż", "Kiedy mięso się dusi, wypłucz ryż, aż woda będzie prawie przejrzysta, i namocz go przez 20 minut. Odcedź, wsyp do garnka, zalej 450 ml wody i dodaj ½ łyżeczki soli. Zagotuj, przykryj i gotuj na najmniejszym ogniu 12 minut. Zostaw pod przykryciem na 10 minut, a potem spulchnij widelcem."]},
+  {"timer": 10,
+   "en": ["Reduce and serve", "Uncover the pot and simmer for about 10 minutes, until the sauce lightly coats a spoon; it should stay fairly thin. Taste for salt, pick out the cinnamon and bay leaves and serve with the rice."],
+   "pl": ["Odparuj sos i podaj", "Zdejmij pokrywkę i gotuj jeszcze około 10 minut, aż sos zacznie lekko oblepiać łyżkę. Ma zostać dość rzadki. Sprawdź, czy nie brakuje soli, wyjmij cynamon oraz liście laurowe i podaj z ryżem."]}
+ ]
+}

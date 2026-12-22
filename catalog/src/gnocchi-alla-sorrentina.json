@@ -1,0 +1,77 @@
+{
+ "slug": "gnocchi-alla-sorrentina",
+ "category": "Main",
+ "country": "Italy",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 65, "rest": 5},
+ "serves": 4,
+ "kcal_est": 850,
+ "en": {
+  "title": "Gnocchi alla Sorrentina",
+  "subtitle": "Potato gnocchi baked with tomato sauce, mozzarella, Parmesan and basil",
+  "cuisine": "Italian",
+  "tags": ["potatoes", "cheese", "oven", "family dinner"],
+  "intro": "Soft potato dumplings, a plain tomato sauce with basil, and mozzarella that pulls into long strings: around Sorrento this is Sunday lunch, brought to the table bubbling in a clay dish. Homemade gnocchi take less than an hour of work, and the difference from the vacuum-packed kind is easy to taste.",
+  "chef_tip": "Floury potatoes of cooking type C, boiled in their skins, need the least flour, and less flour means lighter gnocchi. Test-boil one: if it falls apart, work in another tablespoon of flour.",
+  "make_ahead": "Freeze raw gnocchi on a floured tray and boil them from frozen. You can also assemble the whole dish in the morning, chill it, and bake it for 10 minutes longer.",
+  "pairing": "A glass of red from Campania, such as a young Aglianico, and a green salad.",
+  "inspired_by": "Sunday lunch in Sorrento"
+ },
+ "pl": {
+  "title": "Gnocchi alla sorrentina",
+  "subtitle": "Ziemniaczane gnocchi zapiekane z sosem pomidorowym, mozzarellą i bazylią",
+  "cuisine": "włoska",
+  "tags": ["ziemniaki", "ser", "z piekarnika", "rodzinny obiad"],
+  "intro": "Kto robi kopytka, ten ma ten przepis właściwie w małym palcu. W okolicach Sorrento takie kluseczki miesza się z prostym sosem pomidorowym, przykrywa mozzarellą i zapieka w glinianym naczyniu na niedzielny obiad. Na stół trafiają prosto z pieca: sos jeszcze bulgocze, a ser ciągnie się za widelcem.",
+  "chef_tip": "Weź mączyste ziemniaki typu C i ugotuj je w mundurkach, bo wtedy ciasto potrzebuje mniej mąki, a gnocchi są lżejsze. Na próbę wrzuć do wrzątku jedną sztukę. Jeśli się rozpadnie, dodaj do ciasta łyżkę mąki.",
+  "make_ahead": "Surowe gnocchi zamroź na oprószonej mąką tacy i gotuj prosto z zamrażarki. Całą zapiekankę możesz też złożyć rano, wstawić do lodówki i piec o 10 minut dłużej.",
+  "pairing": "Czerwone wino z Kampanii, na przykład młode aglianico, i zielona sałata.",
+  "inspired_by": "niedzielny obiad w Sorrento"
+ },
+ "ingredients": [
+  {"en": "For the gnocchi", "pl": "Gnocchi", "items": [
+   [1000, "g", "floury potatoes", "similar in size, unpeeled", "ziemniaki mączyste", "typ C, podobnej wielkości, nieobrane"],
+   [250, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "", "egg", "beaten", "jajko", "roztrzepane"],
+   [1, "tsp", "fine sea salt", "for the dough", "drobna sól morska", "do ciasta"],
+   [4000, "ml", "water", "for boiling", "woda", "do gotowania"],
+   [2, "tbsp", "coarse sea salt", "for the cooking water", "gruba sól morska", "do wody"],
+   [30, "g", "semolina flour", "for dusting; or plain flour", "semola (mąka z pszenicy durum)", "do podsypywania; może być zwykła mąka"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [3, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [2, "", "garlic cloves", "lightly crushed", "ząbki czosnku", "lekko zmiażdżone"],
+   [700, "g", "passata", "", "passata pomidorowa", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [15, "g", "basil", "leaves only", "świeża bazylia", "same listki"]
+  ]},
+  {"en": "For baking", "pl": "Zapiekanie", "items": [
+   [250, "g", "mozzarella", "2 balls, well drained", "mozzarella w zalewie", "2 kulki, dobrze odsączone"],
+   [60, "g", "Parmesan", "finely grated", "parmezan", "drobno starty"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 35,
+   "en": ["Boil the potatoes", "Put the unpeeled potatoes in a pan with 1500 ml of cold water and 1 tablespoon of coarse salt, bring to the boil and cook for about 35 minutes, until a knife goes in easily. Drain, peel while still hot and press through a ricer onto the worktop. Spread out and leave until no longer steaming."],
+   "pl": ["Ugotuj ziemniaki", "Zalej nieobrane ziemniaki 1500 ml zimnej wody, dodaj 1 łyżkę grubej soli, zagotuj i gotuj około 35 minut, aż nóż będzie wchodził bez oporu. Odcedź, obierz jeszcze gorące i od razu przeciśnij przez praskę na blat. Rozłóż cienko i poczekaj, aż przestaną parować."]},
+  {"timer": 20,
+   "en": ["Cook the sauce", "Meanwhile, in a wide pan that will later hold all the gnocchi, warm the olive oil with the garlic over low heat for 2 minutes. Add the passata, 1/2 tsp of salt and half of the basil and simmer for 20 minutes. Fish out the garlic. The sauce should stay fairly loose, because it thickens in the oven."],
+   "pl": ["Ugotuj sos", "Tymczasem w szerokim garnku, w którym zmieszczą się potem wszystkie gnocchi, podgrzewaj oliwę z czosnkiem 2 minuty na małym ogniu. Wlej passatę, dodaj 1/2 łyżeczki soli i połowę bazylii, gotuj 20 minut na małym ogniu. Wyjmij czosnek. Sos ma zostać dość rzadki, bo zgęstnieje w piekarniku."]},
+  {"timer": null,
+   "en": ["Mix the dough", "Sprinkle the potatoes with the flour and 1 tsp of fine salt, make a well and add the egg. Bring everything together quickly with your hands, just until the dough is smooth. The longer you knead, the stickier it becomes."],
+   "pl": ["Zagnieć ciasto", "Posyp ziemniaki mąką i 1 łyżeczką drobnej soli, zrób dołek i wlej jajko. Szybko zagnieć, tylko do połączenia składników. Im dłużej wyrabiasz takie ciasto, tym bardziej się klei i prosi o kolejną garść mąki."]},
+  {"timer": null,
+   "en": ["Shape the gnocchi", "Dust the worktop with semolina flour. Roll pieces of dough into ropes as thick as a finger, about 2 cm, and cut into 2 cm lengths. If you like, roll each one over the back of a fork: the ridges hold the sauce."],
+   "pl": ["Uformuj gnocchi", "Blat podsyp semolą. Z kawałków ciasta utocz wałeczki grubości około 2 cm i pokrój je na odcinki po 2 cm. Możesz jeszcze przetoczyć każdy po zębach widelca, bo w rowkach lepiej trzyma się sos."]},
+  {"timer": 8,
+   "en": ["Boil them in batches", "Heat the oven to 200°C fan. Bring the remaining 2500 ml of water to the boil with the second tablespoon of coarse salt and cook the gnocchi in 3–4 batches. They are done about 30 seconds after they rise to the surface. Lift them out with a slotted spoon straight into the sauce and stir gently."],
+   "pl": ["Gotuj partiami", "Rozgrzej piekarnik do 200°C z termoobiegiem. W drugim szerokim garnku zagotuj pozostałe 2500 ml wody z drugą łyżką grubej soli i gotuj gnocchi w 3–4 partiach. Są gotowe jakieś 30 sekund po wypłynięciu. Wyławiaj je łyżką cedzakową prosto do sosu i delikatnie mieszaj."]},
+  {"timer": 15,
+   "en": ["Bake with the cheese", "Tear the mozzarella into pieces and pat dry. Spoon half of the gnocchi into a 30 × 20 cm baking dish and cover with half of the mozzarella and Parmesan. Repeat with the rest. Bake for 15 minutes, until the sauce bubbles at the edges and the cheese has brown spots."],
+   "pl": ["Zapiecz z serem", "Mozzarellę porwij na kawałki i osusz papierowym ręcznikiem. Do naczynia o wymiarach 30 × 20 cm przełóż połowę gnocchi, posyp połową mozzarelli i parmezanu. Powtórz z resztą. Piecz 15 minut, aż sos zacznie bulgotać przy brzegach, a ser miejscami się zrumieni."]},
+  {"timer": 5,
+   "en": ["Rest and serve", "Leave the dish for 5 minutes, otherwise the first forkful will burn everyone. Scatter with the remaining basil and serve from the dish."],
+   "pl": ["Odczekaj i podaj", "Daj zapiekance postać 5 minut, bo prosto z pieca parzy. Posyp resztą bazylii i nakładaj od razu z naczynia."]}
+ ]
+}

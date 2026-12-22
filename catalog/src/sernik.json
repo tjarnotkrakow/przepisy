@@ -1,0 +1,81 @@
+{
+ "slug": "sernik",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 85, "rest": 375},
+ "serves": 12,
+ "kcal_est": 540,
+ "en": {
+  "title": "Sernik Krakowski",
+  "subtitle": "Baked twaróg cheesecake with raisins, orange zest and a shortcrust lattice",
+  "cuisine": "Polish",
+  "tags": ["cake", "cheese", "christmas", "easter"],
+  "intro": "You can tell a Kraków cheesecake by the shortcrust lattice on top. Under it is a firm, creamy filling of full-fat twaróg with raisins and orange zest, on a thin base of the same pastry. It is less sweet than an American cheesecake, slices cleanly and tastes clearly of fresh cheese.",
+  "chef_tip": "The cheese decides the result. Choose a tub of ready-ground twaróg that is thick and has a short ingredient list; if it looks runny, leave it overnight in a sieve lined with muslin. Twaróg sold in a block has to be put through a mincer or potato ricer two or three times.",
+  "make_ahead": "Bake it a day ahead: it cuts best after a night in the fridge. Covered and chilled, it keeps for 4 days.",
+  "pairing": "Strong black tea with lemon or a small black coffee.",
+  "inspired_by": "Kraków home baking"
+ },
+ "pl": {
+  "title": "Sernik krakowski",
+  "subtitle": "Pieczony sernik na kruchym spodzie, z rodzynkami, skórką pomarańczową i kratką z ciasta",
+  "cuisine": "polska",
+  "tags": ["ciasto", "ser", "Boże Narodzenie", "Wielkanoc"],
+  "intro": "Sernik krakowski poznaje się po kratce z kruchego ciasta. Pod nią jest zwarta, kremowa masa z tłustego twarogu z rodzynkami i skórką pomarańczową, a na dnie cienka warstwa tego samego ciasta. Nie jest przesadnie słodki, równo się kroi i smakuje przede wszystkim serem.",
+  "chef_tip": "Wszystko zależy od sera. Jeśli kupujesz twaróg w wiaderku, wybierz gęsty, z krótkim składem, a rzadki zostaw na noc na sitku wyłożonym gazą. Twaróg w kostce zmiel dwa albo trzy razy w maszynce lub przeciśnij przez praskę do ziemniaków.",
+  "make_ahead": "Upiecz go dzień wcześniej, bo po nocy w lodówce najlepiej się kroi. Pod przykryciem postoi w niej 4 dni.",
+  "pairing": "Mocna herbata z cytryną albo mała czarna kawa.",
+  "inspired_by": "krakowskie wypieki domowe"
+ },
+ "ingredients": [
+  {"en": "For the shortcrust", "pl": "Kruche ciasto", "items": [
+   [250, "g", "plain flour", "soft white flour", "mąka pszenna", "typ 450"],
+   [125, "g", "unsalted butter", "cold, cubed, plus a little for the tin", "masło", "zimne, pokrojone w kostkę, plus trochę do formy"],
+   [60, "g", "icing sugar", "", "cukier puder", ""],
+   [1, "", "egg yolk", "keep the white for the lattice", "żółtko", "białko zostaw do posmarowania kratki"],
+   [1, "tbsp", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the filling", "pl": "Masa serowa", "items": [
+   [1000, "g", "creamy twaróg", "or full-fat block twaróg ground three times; at room temperature", "twaróg sernikowy z wiaderka", "albo tłusty w kostce, trzykrotnie zmielony; w temperaturze pokojowej"],
+   [120, "g", "unsalted butter", "softened", "masło", "miękkie"],
+   [180, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [5, "", "eggs", "at room temperature", "jajek", "w temperaturze pokojowej"],
+   [100, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [60, "g", "semolina", "", "kasza manna", ""],
+   [1, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [1, "tbsp", "orange zest", "from 1 unwaxed orange", "skórka otarta z pomarańczy", "z 1 sparzonego, niewoskowanego owocu"],
+   [80, "g", "raisins", "soaked in warm water for 10 minutes, drained", "rodzynki", "namoczone 10 minut w ciepłej wodzie, odsączone"]
+  ]},
+  {"en": "For the lattice", "pl": "Kratka", "items": [
+   [1, "", "egg white", "lightly beaten, left over from the pastry", "białko", "lekko roztrzepane, zostało z ciasta"],
+   [1, "tbsp", "caster sugar", "for sprinkling", "cukier drobny do wypieków", "do posypania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the shortcrust", "Rub the cold butter into the flour, icing sugar and salt until it looks like coarse breadcrumbs; a food processor does it in a few pulses. Add the egg yolk and 1 tbsp of sour cream and bring the dough together quickly. Wrap one third and two thirds separately and chill for 30 minutes."],
+   "pl": ["Zagnieć kruche ciasto", "Posiekaj zimne masło z mąką, cukrem pudrem i solą, aż powstaną drobne grudki; w malakserze wystarczy kilka impulsów. Dodaj żółtko i 1 łyżkę śmietany i szybko zagnieć. Podziel ciasto na dwie części, jedną dwa razy większą od drugiej, zawiń osobno w folię i schłódź 30 minut w lodówce."]},
+  {"timer": 15,
+   "en": ["Bake the base", "Heat the oven to 180°C fan. Grease a 26 cm springform tin and line the base with baking paper. Roll the larger piece of dough into a circle 4 mm thick and lay it over the base. Prick with a fork and bake for 12–15 minutes, until pale gold. Lower the oven to 160°C."],
+   "pl": ["Podpiecz spód", "Rozgrzej piekarnik do 180°C z termoobiegiem. Tortownicę o średnicy 26 cm natłuść i wyłóż dno papierem do pieczenia. Większą część ciasta rozwałkuj na krążek grubości 4 mm i wylep nim dno. Nakłuj widelcem i piecz 12–15 minut, aż spód lekko się zezłoci. Zmniejsz temperaturę do 160°C."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Beat the soft butter with the 180 g of sugar for 3 minutes, until pale. Beat in the eggs one at a time, adding a spoonful of twaróg after each. Add the rest of the twaróg, the sour cream, semolina, baking powder, vanilla and orange zest and mix on low speed just until smooth: too much air makes the cheesecake rise and then sink. Stir in the raisins."],
+   "pl": ["Przygotuj masę serową", "Utrzyj miękkie masło ze 180 g cukru na jasną masę, około 3 minut. Wbijaj po jednym jajku, a po każdym dodaj łyżkę twarogu. Dołóż resztę twarogu, śmietanę, kaszę mannę, proszek do pieczenia, wanilię i skórkę pomarańczową. Miksuj na wolnych obrotach tylko do połączenia – mocno napowietrzony sernik wyrośnie, a potem opadnie. Na koniec wmieszaj rodzynki."]},
+  {"timer": null,
+   "en": ["Lay the lattice", "Spread the filling over the base and level the top. Roll out the remaining dough and cut it into strips about 1.5 cm wide. Lay them over the filling in a criss-cross pattern, brush with the egg white and sprinkle with 1 tbsp of sugar."],
+   "pl": ["Ułóż kratkę", "Wyłóż masę na spód i wyrównaj wierzch. Resztę ciasta rozwałkuj i pokrój w paski szerokości około 1,5 cm. Ułóż z nich na serze ukośną kratkę, posmaruj białkiem i posyp 1 łyżką cukru."]},
+  {"timer": 70,
+   "en": ["Bake", "Bake at 160°C fan for 60–70 minutes. The lattice should be golden and the edges firm, while the centre still wobbles slightly when you nudge the tin. If the top browns too fast, cover it loosely with foil."],
+   "pl": ["Upiecz sernik", "Piecz 60–70 minut w 160°C z termoobiegiem. Kratka ma być złota, brzegi ścięte, a środek może jeszcze lekko drżeć, gdy poruszysz formą. Jeśli wierzch za szybko się rumieni, przykryj go luźno folią aluminiową."]},
+  {"timer": 45,
+   "en": ["Cool in the oven", "Turn off the oven, open the door slightly and leave the cheesecake inside for 45 minutes so that it does not crack. Then take it out and let it cool completely, which takes about 1 hour more."],
+   "pl": ["Ostudź w piekarniku", "Wyłącz piekarnik, uchyl drzwiczki i zostaw sernik w środku na 45 minut, żeby nie popękał. Potem wyjmij go i całkowicie wystudź; zajmie to jeszcze około 1 godziny."]},
+  {"timer": 240,
+   "en": ["Chill and slice", "Chill for at least 4 hours, ideally overnight. Run a knife around the edge, remove the ring and cut with a knife dipped in hot water."],
+   "pl": ["Schłódź i pokrój", "Wstaw sernik do lodówki na co najmniej 4 godziny, a najlepiej na całą noc. Obkrój brzeg nożem, zdejmij obręcz i krój ostrzem zanurzanym w gorącej wodzie."]}
+ ]
+}

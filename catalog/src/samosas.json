@@ -1,0 +1,88 @@
+{
+ "slug": "samosas",
+ "category": "Starter",
+ "country": "India",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 75, "rest": 30},
+ "serves": 6,
+ "kcal_est": 600,
+ "en": {
+  "title": "Samosas",
+  "subtitle": "Crisp fried pastries filled with spiced potatoes and peas, with sweet-sour tamarind chutney",
+  "cuisine": "Indian",
+  "tags": ["fried", "snack", "party", "street food"],
+  "intro": "The samosa's ancestors came to India from Persia and Central Asia, usually filled with meat; potatoes arrived much later and took over. The North Indian version has thick, short pastry scented with ajwain and a filling sharpened with dried mango powder. Two of these with chutney and a glass of tea will easily stand in for lunch.",
+  "chef_tip": "The pastry stays smooth and crisp if the dough is stiff and the oil only moderately hot. Oil that is too hot makes it blister and brown while the inside is still raw. Amchur is sold in Indian shops; 2 tsp lemon juice will do instead.",
+  "make_ahead": "The filling and the chutney keep for 2 days in the fridge. Shaped raw samosas can be frozen and fried from frozen; allow 3–4 minutes longer.",
+  "pairing": "Hot masala chai, or a cold lager if you serve them as a party snack.",
+  "inspired_by": "North Indian street food"
+ },
+ "pl": {
+  "title": "Samosy z ziemniakami i groszkiem",
+  "subtitle": "Smażone pierożki z ostrym farszem i słodko-kwaśnym chutneyem z tamaryndowca",
+  "cuisine": "indyjska",
+  "tags": ["smażone", "przekąska", "na imprezę", "street food"],
+  "intro": "Przodkowie samos przywędrowali do Indii z Persji i Azji Środkowej, zwykle z mięsem w środku. Ziemniaki pojawiły się dużo później i niemal wyparły mięso. W wersji z północy Indii ciasto jest grube i kruche, pachnie ajwanem, a farsz ma kwaskowy smak od suszonego mango. Dwie sztuki z chutneyem i szklanką herbaty spokojnie zastąpią obiad.",
+  "chef_tip": "Samosy wyjdą gładkie i chrupiące, jeśli ciasto będzie twarde, a olej tylko umiarkowanie gorący. W zbyt gorącym oleju ciasto pokrywa się pęcherzami i ciemnieje, a w środku zostaje surowe. Amchur kupisz w sklepach indyjskich, a w zastępstwie dodaj 2 łyżeczki soku z cytryny.",
+  "make_ahead": "Farsz i chutney postoją w lodówce 2 dni. Ulepione surowe samosy możesz zamrozić i smażyć bez rozmrażania, o 3–4 minuty dłużej.",
+  "pairing": "Gorąca masala chai, a na imprezie – zimny lager.",
+  "inspired_by": "jedzenie uliczne północnych Indii"
+ },
+ "ingredients": [
+  {"en": "For the pastry", "pl": "Ciasto", "items": [
+   [300, "g", "plain flour", "ordinary all-purpose", "mąka pszenna", "typ 500 lub 550"],
+   [60, "g", "ghee", "melted, or oil", "ghee", "roztopione, albo olej"],
+   [1, "tsp", "ajwain", "or caraway", "ajwan", "albo zwykły kminek"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [110, "ml", "cold water", "approximately", "zimna woda", "mniej więcej"]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [500, "g", "potatoes", "unpeeled", "ziemniaki", "nieobrane"],
+   [150, "g", "frozen peas", "or fresh", "groszek mrożony", "albo świeży"],
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "tsp", "cumin seeds", "", "kmin rzymski (kumin)", ""],
+   [1, "tsp", "coriander seeds", "lightly crushed", "kolendra w ziarnach", "lekko utłuczona"],
+   [1, "", "green chilli", "finely chopped", "zielona papryczka chili", "drobno posiekana"],
+   [1, "tbsp", "fresh ginger", "grated", "świeży imbir", "starty"],
+   [0.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [1, "tsp", "Kashmiri chilli powder", "or sweet paprika with a pinch of hot", "chili kaszmirskie mielone", "albo słodka papryka ze szczyptą ostrej"],
+   [1, "tsp", "amchur", "dried mango powder, see the tip", "amchur (mango w proszku)", "zob. wskazówkę"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tbsp", "fresh coriander", "chopped", "świeża kolendra", "posiekana"]
+  ]},
+  {"en": "For the tamarind chutney", "pl": "Chutney z tamaryndowca", "items": [
+   [50, "g", "tamarind block", "", "tamaryndowiec w bloku", ""],
+   [200, "ml", "warm water", "", "ciepła woda", ""],
+   [80, "g", "light brown sugar", "", "jasny brązowy cukier", ""],
+   [0.5, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For frying", "pl": "Do smażenia", "items": [
+   [800, "ml", "neutral oil", "for deep frying", "olej o neutralnym smaku", "np. rzepakowy, do smażenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Boil the potatoes", "Cover the whole potatoes with cold water, bring to the boil and cook for 20–25 minutes until tender. Drain, cool a little, peel and break into rough pieces with your fingers."],
+   "pl": ["Ugotuj ziemniaki", "Zalej całe ziemniaki zimną wodą, zagotuj i gotuj 20–25 minut do miękkości. Odcedź, lekko ostudź, obierz i pokrusz palcami na nierówne kawałki."]},
+  {"timer": 30,
+   "en": ["Make the dough", "Mix the flour, ajwain and salt, then rub in the melted ghee until the mixture holds together when you squeeze it. Add the cold water a spoonful at a time, just enough to make a stiff dough. Knead for 3 minutes, cover with a damp cloth and rest for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z ajwanem i solą. Wlej roztopione ghee i rozcieraj w palcach, aż mieszanka ściśnięta w dłoni przestanie się rozsypywać. Dolewaj po łyżce zimnej wody, tylko tyle, żeby powstało twarde ciasto. Zagniataj 3 minuty, przykryj wilgotną ściereczką i odstaw na 30 minut."]},
+  {"timer": 10,
+   "en": ["Cook the chutney", "Soak the tamarind in the warm water for 15 minutes, mash it and press it through a sieve into a small pan. Add the brown sugar, ground cumin and a pinch of salt and simmer for 8–10 minutes until it coats a spoon. Leave to cool."],
+   "pl": ["Ugotuj chutney", "Namocz tamaryndowiec w ciepłej wodzie przez 15 minut, rozgnieć i przetrzyj przez sitko do małego rondla. Dodaj brązowy cukier, mielony kumin i szczyptę soli. Gotuj na małym ogniu 8–10 minut, aż sos zacznie oblepiać łyżkę. Ostudź."]},
+  {"timer": 6,
+   "en": ["Cook the filling", "Heat 2 tablespoons of the neutral oil in a wide pan and fry the cumin and coriander seeds for 30 seconds. Add the chilli and ginger, a minute later the peas, turmeric and chilli powder, and cook for 3 minutes. Stir in the potatoes, amchur and salt and fry for 2 minutes. Fold in the coriander and cool completely."],
+   "pl": ["Usmaż farsz", "Rozgrzej 2 łyżki oleju na szerokiej patelni i przez 30 sekund smaż kumin z utłuczoną kolendrą. Dodaj papryczkę i imbir, po minucie groszek, kurkumę i chili kaszmirskie i smaż 3 minuty. Dorzuć ziemniaki, amchur i sól, smaż jeszcze 2 minuty. Wmieszaj posiekaną kolendrę i całkowicie ostudź."]},
+  {"timer": null,
+   "en": ["Shape the samosas", "Divide the dough into 6 balls. Roll each into an oval about 20 cm long and cut it in half across the middle. Moisten half of the straight edge with water, bring the two halves of that edge together into a cone and press to seal. Fill with about 2 heaped tablespoons, moisten the rim and pinch it shut. You should have 12 samosas."],
+   "pl": ["Ulep samosy", "Podziel ciasto na 6 kulek. Każdą rozwałkuj na owal długości około 20 cm i przetnij w poprzek na pół. Połowę prostego brzegu zwilż wodą, zwiń ciasto w rożek i dociśnij złączenie. Włóż około 2 czubatych łyżek farszu, zwilż górny brzeg i mocno go zlep. Powinno wyjść 12 samos."]},
+  {"timer": 12,
+   "en": ["Fry the samosas", "Heat the frying oil in a deep, heavy pot to 160°C; a scrap of dough should rise slowly, with small bubbles. Fry the samosas 4 at a time for 10–12 minutes, turning them often, until evenly golden and crisp. Drain on kitchen paper."],
+   "pl": ["Usmaż samosy", "Rozgrzej olej do smażenia w głębokim garnku z grubym dnem do 160°C. Skrawek ciasta powinien wypływać powoli, otoczony drobnymi bąbelkami. Smaż po 4 samosy przez 10–12 minut, często obracając, aż będą równo złote i chrupiące. Odsącz na papierowym ręczniku."]},
+  {"timer": null,
+   "en": ["Serve", "Let the samosas cool for a few minutes, as the filling stays very hot. Serve warm with the tamarind chutney."],
+   "pl": ["Podaj", "Odczekaj kilka minut, bo farsz długo trzyma ciepło i łatwo się nim poparzyć. Podawaj ciepłe, z chutneyem z tamaryndowca."]}
+ ]
+}

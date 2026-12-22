@@ -1,0 +1,65 @@
+{
+ "slug": "proja",
+ "category": "Starter",
+ "country": "Serbia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 35, "rest": 25},
+ "serves": 8,
+ "kcal_est": 390,
+ "en": {
+  "title": "Proja",
+  "subtitle": "Savoury cornbread with white cheese and yoghurt, baked in a tray and cut into squares",
+  "cuisine": "Serbian",
+  "tags": ["bread", "breakfast", "cheese", "budget"],
+  "intro": "Proja was once plain maize bread, baked from cornmeal, water and salt when wheat flour was too dear. Today's version is richer and lighter: eggs, yoghurt and crumbled cheese go in, and sparkling water gives the coarse meal some lift. Serbs eat it warm for breakfast with yoghurt, or put it on the table with sauerkraut and roast meat.",
+  "chef_tip": "Heat the oiled tin in the oven before the batter goes in. The edges start to fry at once, and the crisp brown border is the part people fight over.",
+  "make_ahead": "It is best on the day it is baked. The next day, warm the squares for 5 minutes at 160°C; they also freeze well for up to 2 months.",
+  "pairing": "A glass of cold drinking yoghurt or kefir, as in Serbia.",
+  "inspired_by": "breakfasts in rural Šumadija"
+ },
+ "pl": {
+  "title": "Proja",
+  "subtitle": "Chleb kukurydziany z białym serem i jogurtem, pieczony na blaszce i krojony w kwadraty",
+  "cuisine": "serbska",
+  "tags": ["pieczywo", "na śniadanie", "ser", "tanie"],
+  "intro": "Kiedyś proja była chlebem biedaków: mąka kukurydziana, woda, sól i nic więcej. Dziś dodaje się jajka, jogurt i pokruszony ser, a gazowana woda sprawia, że ciasto nie wychodzi zbite. Na śniadanie je się ją na ciepło i popija jogurtem, na obiad podaje do kiszonej kapusty i pieczonego mięsa.",
+  "chef_tip": "Natłuszczoną blaszkę rozgrzej w piekarniku, zanim wlejesz ciasto. Brzegi od razu zaczną się smażyć i powstanie chrupiąca, brązowa skórka, o którą przy stole toczą się boje.",
+  "make_ahead": "Najlepsza jest w dniu pieczenia. Nazajutrz podgrzej kawałki przez 5 minut w 160°C. Można ją też zamrozić, nawet na 2 miesiące.",
+  "pairing": "Szklanka zimnego jogurtu pitnego albo kefiru, tak jak w Serbii.",
+  "inspired_by": "wiejskie śniadania w Szumadii"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [250, "g", "cornmeal", "medium or fine, not polenta", "mąka kukurydziana", "zwykła, nie kaszka"],
+   [100, "g", "plain flour", "", "mąka pszenna", ""],
+   [2.5, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [250, "g", "plain yoghurt", "", "jogurt naturalny", ""],
+   [100, "ml", "sunflower oil", "", "olej słonecznikowy", ""],
+   [250, "g", "Balkan white cheese", "or feta, crumbled", "ser bałkański sałatkowy", "albo feta, pokruszony"],
+   [120, "ml", "sparkling water", "freshly opened", "woda gazowana", "ze świeżo otwartej butelki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the dry ingredients", "Heat the oven to 190°C fan. In a large bowl whisk the cornmeal with the flour, baking powder and salt, breaking up any lumps."],
+   "pl": ["Wymieszaj suche składniki", "Nastaw piekarnik na 190°C z termoobiegiem. W dużej misce wymieszaj trzepaczką obie mąki, proszek do pieczenia i sól. Rozbij grudki."]},
+  {"timer": 10,
+   "en": ["Make the batter", "Beat the eggs with the yoghurt and 80 ml of the sunflower oil in a second bowl. Pour into the dry ingredients, stir until smooth and leave for 10 minutes, so that the cornmeal softens and does not crunch in the finished bread."],
+   "pl": ["Zrób ciasto", "W drugiej misce ubij jajka z jogurtem i 80 ml oleju. Wlej do suchych składników, wymieszaj na gładko i zostaw na 10 minut. Mąka kukurydziana w tym czasie napęcznieje i nie będzie potem chrzęścić w zębach."]},
+  {"timer": 5,
+   "en": ["Heat the tin", "Pour the remaining 20 ml of oil into a metal baking tin of about 20 × 30 cm and brush it up the sides. Put the tin in the hot oven for 5 minutes."],
+   "pl": ["Rozgrzej blaszkę", "Pozostałe 20 ml oleju wlej do metalowej blaszki około 20 × 30 cm i rozprowadź pędzlem także po bokach. Wstaw ją na 5 minut do gorącego piekarnika."]},
+  {"timer": null,
+   "en": ["Add cheese and fizz", "Set aside a handful of cheese for the top and fold the rest into the batter. Pour in the sparkling water and stir only until it disappears; the batter should be loose enough to pour slowly from a spoon."],
+   "pl": ["Dodaj ser i wodę", "Odłóż garść sera na wierzch, a resztę wmieszaj w ciasto. Wlej gazowaną wodę i mieszaj krótko, tylko do połączenia. Ciasto ma być na tyle luźne, żeby powoli spływało z łyżki."]},
+  {"timer": 30,
+   "en": ["Bake until golden", "Tip the batter into the hot tin, where it should sizzle at the edges, and scatter the reserved cheese on top. Bake for about 30 minutes, until risen, golden and firm in the middle; a skewer should come out clean."],
+   "pl": ["Upiecz na złoto", "Przelej ciasto do gorącej blaszki – przy brzegach powinno zaskwierczeć – i posyp odłożonym serem. Piecz około 30 minut, aż wyrośnie, zezłoci się i będzie sprężyste na środku. Patyczek ma wyjść suchy."]},
+  {"timer": 15,
+   "en": ["Cool and cut", "Leave the proja in the tin for 15 minutes, otherwise it will crumble under the knife. Cut into 16 pieces and serve warm, 2 per person."],
+   "pl": ["Przestudź i pokrój", "Zostaw proję w blaszce na 15 minut, bo gorąca kruszy się pod nożem. Pokrój na 16 kawałków i podawaj na ciepło, po 2 na osobę."]}
+ ]
+}

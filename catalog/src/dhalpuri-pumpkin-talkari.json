@@ -1,0 +1,88 @@
+{
+ "slug": "dhalpuri-pumpkin-talkari",
+ "category": "Main",
+ "country": "Trinidad and Tobago",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 90, "rest": 45},
+ "serves": 4,
+ "kcal_est": 980,
+ "en": {
+  "title": "Dhalpuri Roti with Pumpkin Talkari",
+  "subtitle": "Soft flatbreads filled with ground split peas, served with spiced mashed pumpkin",
+  "cuisine": "Trinidadian",
+  "tags": ["flatbread", "vegan", "vegetables", "street food"],
+  "intro": "Indian indentured workers brought roti to Trinidad in the nineteenth century, and it has long been everyday food for the whole island. A dhalpuri hides a thin, dry layer of ground yellow split peas and roasted cumin inside the dough. You tear off a piece and scoop up the pumpkin, which is cooked with garlic and Scotch bonnet until it falls apart: sweet, hot and a little smoky.",
+  "chef_tip": "The peas must be cooked but still whole, and dry to the touch before you grind them. Wet filling turns to paste and tears the dough. If a roti does burst, dust the hole with flour and carry on; it will taste the same.",
+  "make_ahead": "The filling keeps for 2 days in the fridge and the talkari for 3. Cooked roti can be frozen with baking paper between them. Warm them in a dry pan, then wrap them in a cloth so that they soften.",
+  "pairing": "Mango chutney or hot pepper sauce on the side, and cold ginger beer or sorrel, the island's hibiscus drink.",
+  "inspired_by": "Trinidad's roti shops"
+ },
+ "pl": {
+  "title": "Dhalpuri z talkari z dyni",
+  "subtitle": "Miękkie placki roti nadziane mielonym grochem, podane z dynią duszoną z czosnkiem i kuminem",
+  "cuisine": "trynidadzka",
+  "tags": ["placki", "wegańskie", "warzywa", "street food"],
+  "intro": "Roti trafiło na Trynidad w XIX wieku, razem z robotnikami z Indii, a dziś jada się je na całej wyspie. W dhalpuri między dwiema warstwami miękkiego ciasta kryje się sypki farsz z żółtego grochu i prażonego kuminu. Kawałkiem placka nabiera się dynię, tak długo duszoną z czosnkiem i papryczką scotch bonnet, aż się rozpadnie. Jest słodka, ostra i lekko przypieczona.",
+  "chef_tip": "Groch ma być ugotowany, ale cały, a przed mieleniem naprawdę suchy. Z mokrego zrobi się pasta, która rozerwie ciasto. Jeśli placek mimo wszystko pęknie, posyp dziurę mąką i wałkuj dalej. W smaku nie będzie różnicy.",
+  "make_ahead": "Farsz przechowasz w lodówce 2 dni, a dynię 3 dni. Usmażone placki można zamrozić, przełożone papierem do pieczenia. Odgrzewaj je na suchej patelni, a potem zawiń w ściereczkę, żeby zmiękły.",
+  "pairing": "Do tego chutney z mango albo ostry sos paprykowy, a do picia zimne piwo imbirowe lub napar z hibiskusa.",
+  "inspired_by": "trynidadzkie bary z roti"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [200, "g", "yellow split peas", "", "żółty groch łuskany", ""],
+   [1500, "ml", "water", "", "woda", ""],
+   [0.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [2, "", "garlic cloves", "peeled", "ząbki czosnku", "obrane"],
+   [1, "", "red chilli", "deseeded", "czerwona papryczka chili", "bez pestek"],
+   [1.5, "tsp", "cumin seeds", "", "kmin rzymski (kumin)", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "typ 500 lub 550, plus trochę do podsypania"],
+   [2, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [320, "ml", "warm water", "", "ciepła woda", ""],
+   [5, "tbsp", "neutral oil", "1 for the dough, 4 for the griddle", "olej o neutralnym smaku", "1 do ciasta, 4 do smarowania placków"]
+  ]},
+  {"en": "For the pumpkin talkari", "pl": "Talkari z dyni", "items": [
+   [3, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "tsp", "black mustard seeds", "", "gorczyca czarna", ""],
+   [1, "tsp", "cumin seeds", "", "kmin rzymski (kumin)", ""],
+   [1, "", "onion", "about 120 g, sliced", "cebula", "ok. 120 g, w piórkach"],
+   [4, "", "garlic cloves", "chopped", "ząbki czosnku", "posiekane"],
+   [1, "", "Scotch bonnet chilli", "whole, or 1 hot red chilli", "papryczka scotch bonnet", "cała; można zastąpić habanero"],
+   [1000, "g", "pumpkin", "peeled weight, in 2 cm cubes", "dynia", "waga po obraniu, w kostce 2 cm"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "light brown sugar", "", "jasny brązowy cukier", ""],
+   [15, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Boil the split peas", "Bring the 1500 ml of water to the boil with the turmeric. Add the rinsed peas and simmer for about 30 minutes, until one breaks between your fingers without turning to mush. Drain very well and spread on a cloth to cool and dry."],
+   "pl": ["Ugotuj groch", "Zagotuj 1500 ml wody z kurkumą, wsyp opłukany groch i gotuj na małym ogniu około 30 minut. Ziarno ma się łatwo łamać w palcach, ale nie rozpadać na papkę. Odcedź bardzo dokładnie i rozłóż na ściereczce, żeby ostygło i obeschło."]},
+  {"timer": 30,
+   "en": ["Make the dough", "Mix the flour, baking powder and 1 tsp of salt. Pour in the warm water and 1 tablespoon of oil and work into a soft, slightly tacky dough; 3–4 minutes of kneading is enough. Cover and leave to rest for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z proszkiem do pieczenia i 1 łyżeczką soli. Wlej ciepłą wodę i 1 łyżkę oleju, zagnieć miękkie, lekko klejące ciasto. Wystarczą 3–4 minuty. Przykryj i odstaw na 30 minut."]},
+  {"timer": null,
+   "en": ["Grind the filling", "Toast 1.5 tsp of cumin seeds in a dry pan for 1–2 minutes, until dark and fragrant, then crush them. Blitz the cooled peas with the 2 whole garlic cloves, the red chilli, the cumin and 1 tsp of salt to a loose, sandy crumb. It should just hold when squeezed."],
+   "pl": ["Zmiel farsz", "Upraż 1,5 łyżeczki kuminu na suchej patelni, 1–2 minuty, aż ściemnieje i zacznie pachnieć, po czym utłucz go w moździerzu. Zmiel wystudzony groch z 2 obranymi ząbkami czosnku, papryczką chili, kuminem i 1 łyżeczką soli. Farsz ma być sypki jak wilgotny piasek i trzymać się dopiero po ściśnięciu."]},
+  {"timer": 15,
+   "en": ["Fill the dough", "Divide the dough into 8 balls. Flatten each into a cup in your palm, press in a heaped 3 tablespoons of filling, then gather the edges and pinch them shut. Put them seam side down on a floured board, cover and rest for 15 minutes."],
+   "pl": ["Nadziej kulki", "Podziel ciasto na 8 kulek. Każdą rozpłaszcz na dłoni w miseczkę, włóż 3 czubate łyżki farszu, lekko go dociśnij, zbierz brzegi do góry i mocno zlep. Połóż kulki złączeniem do dołu na oprószonym mąką blacie, przykryj i zostaw na 15 minut."]},
+  {"timer": 25,
+   "en": ["Cook the pumpkin", "Heat 3 tablespoons of oil in a wide pan and add the mustard and cumin seeds. When they pop, add the onion and chopped garlic and fry for 5 minutes. Add the pumpkin, whole Scotch bonnet, salt and sugar, cover and cook on a low heat for 25 minutes, until collapsing."],
+   "pl": ["Uduś dynię", "W szerokim garnku rozgrzej 3 łyżki oleju i wrzuć gorczycę z kuminem. Kiedy zaczną strzelać, dodaj cebulę i posiekany czosnek, smaż 5 minut. Dorzuć dynię, całą papryczkę scotch bonnet, sól i cukier. Duś pod przykryciem na małym ogniu 25 minut, aż dynia zacznie się rozpadać."]},
+  {"timer": 5,
+   "en": ["Mash and dry it", "Lift out the Scotch bonnet. Mash the pumpkin roughly with a wooden spoon and cook uncovered for 5 minutes more, letting it catch slightly on the bottom before you stir. Add the coriander and keep warm."],
+   "pl": ["Rozgnieć i odparuj", "Wyjmij papryczkę. Rozgnieć dynię drewnianą łyżką, niezbyt dokładnie, i smaż bez przykrycia jeszcze 5 minut. Niech lekko przywrze do dna, zanim ją zamieszasz, bo dzięki temu nabierze przypieczonego smaku. Dodaj kolendrę i trzymaj w cieple."]},
+  {"timer": 24,
+   "en": ["Roll and griddle the roti", "Roll each ball gently into a 24 cm round on a floured board. Cook in a hot, dry, heavy pan for 1 minute, turn, brush with oil, turn again and oil the other side, about 3 minutes in all. The 4 tablespoons of oil should cover all 8 roti."],
+   "pl": ["Rozwałkuj i usmaż placki", "Każdą kulkę rozwałkuj delikatnie na placek o średnicy 24 cm. Kładź na mocno rozgrzaną, suchą patelnię z grubym dnem. Po 1 minucie odwróć, posmaruj olejem, znów odwróć i posmaruj drugą stronę. Jeden placek smaży się około 3 minut, a 4 łyżki oleju wystarczą na wszystkie 8."]},
+  {"timer": null,
+   "en": ["Wrap and serve", "Stack the roti in a clean cloth as they are done, so that the steam keeps them soft. Fold each one in four and serve 2 per person, with a generous spoonful of pumpkin."],
+   "pl": ["Zawiń i podaj", "Gotowe placki od razu układaj jeden na drugim w czystej ściereczce, żeby zmiękły od pary. Składaj je na cztery i podawaj po 2 na osobę, z dużą porcją dyni."]}
+ ]
+}

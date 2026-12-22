@@ -1,0 +1,86 @@
+{
+ "slug": "barbecue-pulled-pork",
+ "category": "Main",
+ "country": "United States",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 360, "rest": 765},
+ "serves": 8,
+ "kcal_est": 890,
+ "en": {
+  "title": "Barbecue Pulled Pork",
+  "subtitle": "Spice-rubbed pork shoulder, slow-roasted, shredded and served in buns with slaw",
+  "cuisine": "American",
+  "tags": ["pork", "slow-cooked", "party", "smoky"],
+  "intro": "In the Carolinas this is a whole day beside a wood smoker. A home oven gets close if you give it six hours at a low temperature and let smoked paprika stand in for the hickory. The sauce is thin and sharp with vinegar, because fatty shoulder needs acid far more than it needs sugar.",
+  "chef_tip": "Go by the thermometer. At 80°C pork is cooked but still tough; only at about 95°C has the collagen melted enough for the meat to come apart with two forks.",
+  "make_ahead": "The shredded meat keeps for 3 days in the fridge or 3 months in the freezer, with its juices. Reheat it covered at 150°C with a splash of water. Dress the slaw just before serving.",
+  "pairing": "Iced tea with lemon, or an amber ale.",
+  "inspired_by": "North Carolina barbecue joints"
+ },
+ "pl": {
+  "title": "Pulled pork",
+  "subtitle": "Szarpana łopatka wieprzowa, pieczona 6 godzin, w bułce z surówką coleslaw",
+  "cuisine": "amerykańska",
+  "tags": ["wieprzowina", "długo gotowane", "na imprezę", "z nutą dymu"],
+  "intro": "Pulled pork z Karoliny Północnej i Południowej przez cały dzień dochodzi w wędzarni opalanej drewnem. W domu wystarczy piekarnik ustawiony na niską temperaturę i sześć godzin cierpliwości, a za dym robi wędzona papryka. Sos jest rzadki i octowy, bo tłustej wieprzowinie kwas służy dużo bardziej niż cukier.",
+  "chef_tip": "Zaufaj termometrowi. Przy 80°C mięso jest upieczone, ale twarde. Dopiero koło 95°C kolagen rozpuszcza się na tyle, że łopatkę można rozerwać dwoma widelcami.",
+  "make_ahead": "Poszarpane mięso razem z sosem z pieczenia przechowasz 3 dni w lodówce albo 3 miesiące w zamrażarce. Odgrzewaj je pod przykryciem w 150°C, z odrobiną wody. Surówkę wymieszaj z sosem tuż przed podaniem.",
+  "pairing": "Mrożona herbata z cytryną albo piwo amber ale.",
+  "inspired_by": "bary z barbecue w Karolinie Północnej"
+ },
+ "ingredients": [
+  {"en": "For the pork and rub", "pl": "Mięso i przyprawy", "items": [
+   [1800, "g", "pork shoulder", "boneless, in one piece, with its fat", "łopatka wieprzowa", "bez kości, w jednym kawałku, z tłuszczem"],
+   [2, "tbsp", "Dijon mustard", "or yellow mustard", "musztarda dijon", "albo sarepska"],
+   [3, "tbsp", "smoked paprika", "", "papryka wędzona mielona", ""],
+   [40, "g", "dark brown sugar", "", "ciemny brązowy cukier", ""],
+   [1, "tbsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tsp", "garlic powder", "", "czosnek granulowany", ""],
+   [2, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [2, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [0.5, "tsp", "cayenne pepper", "", "pieprz cayenne", ""],
+   [200, "ml", "water", "for the roasting tin", "woda", "do brytfanny"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos barbecue", "items": [
+   [200, "g", "tomato ketchup", "", "ketchup", ""],
+   [120, "ml", "apple cider vinegar", "", "ocet jabłkowy", ""],
+   [30, "g", "dark brown sugar", "", "ciemny brązowy cukier", ""],
+   [1, "tbsp", "Worcestershire sauce", "", "sos Worcestershire", ""],
+   [0.5, "tsp", "chilli flakes", "", "płatki chili", ""]
+  ]},
+  {"en": "For the slaw", "pl": "Surówka coleslaw", "items": [
+   [500, "g", "white cabbage", "finely shredded", "biała kapusta", "cienko poszatkowana"],
+   [1, "", "carrot", "about 100 g, coarsely grated", "marchewka", "około 100 g, starta na grubych oczkach"],
+   [80, "g", "mayonnaise", "", "majonez", ""],
+   [2, "tbsp", "apple cider vinegar", "", "ocet jabłkowy", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [8, "", "burger buns", "soft, about 70 g each", "bułek do hamburgerów", "miękkich, po około 70 g"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Rub the pork", "Mix the smoked paprika, the 40 g of sugar, the tablespoon of salt, garlic powder, cumin, black pepper and cayenne. Pat the pork dry, brush it with the mustard and press the spices on from all sides. Cover and chill overnight, for about 12 hours."],
+   "pl": ["Natrzyj mięso", "Wymieszaj wędzoną paprykę, 40 g cukru, łyżkę soli, czosnek, kumin, pieprz i cayenne. Osusz łopatkę, posmaruj ją musztardą i obtocz w przyprawach, mocno je dociskając. Przykryj i wstaw na noc do lodówki, na około 12 godzin."]},
+  {"timer": 120,
+   "en": ["Start uncovered", "Heat the oven to 140°C fan. Set the pork on a rack in a roasting tin, fat side up, and pour the water underneath. Roast uncovered for 2 hours, so that the spices dry into a dark, almost black crust."],
+   "pl": ["Piecz bez przykrycia", "Nagrzej piekarnik do 140°C z termoobiegiem. Połóż łopatkę na ruszcie w brytfannie, tłuszczem do góry, a na dno wlej wodę. Piecz 2 godziny bez przykrycia, aż przyprawy zaschną w ciemną, prawie czarną skorupkę."]},
+  {"timer": 240,
+   "en": ["Cover and cook until soft", "If the tin has dried out, add another splash of water. Seal it tightly with a double layer of foil and roast for about 4 hours more. The meat is ready at 93–95°C in the centre, when a fork turns in it with no effort. If it still resists, give it another 30 minutes."],
+   "pl": ["Przykryj i piecz do miękkości", "Jeśli woda z dna wyparowała, dolej trochę nowej. Przykryj brytfannę szczelnie podwójną folią aluminiową i piecz jeszcze około 4 godzin. Mięso jest gotowe, gdy w środku ma 93–95°C, a wbity widelec obraca się w nim bez oporu. Jeśli nie, piecz 30 minut dłużej."]},
+  {"timer": 45,
+   "en": ["Rest the meat", "Take the tin out of the oven and leave the pork in its foil for 45 minutes. The juices settle and the meat cools enough to handle. Pour the liquid from the tin into a jug and spoon the fat off the top."],
+   "pl": ["Daj mięsu odpocząć", "Wyjmij brytfannę i zostaw łopatkę w folii na 45 minut, żeby soki się rozeszły, a mięso trochę przestygło. Płyn z dna przelej do dzbanka i zbierz z niego tłuszcz łyżką."]},
+  {"timer": 10,
+   "en": ["Simmer the sauce", "Put the ketchup, 120 ml of vinegar, the remaining 30 g of sugar, Worcestershire sauce and chilli flakes in a small pan. Simmer over a low heat for 10 minutes, stirring, until glossy but still pourable."],
+   "pl": ["Ugotuj sos", "Do rondelka włóż ketchup, 120 ml octu, pozostałe 30 g cukru, sos Worcestershire i płatki chili. Gotuj 10 minut na małym ogniu, mieszając. Sos ma być lśniący, ale nadal lejący."]},
+  {"timer": null,
+   "en": ["Dress the slaw", "Rub the cabbage with the ½ teaspoon of salt for a minute, until it softens slightly. Add the carrot, mayonnaise and 2 tablespoons of vinegar and toss. It should be crunchy and quite sour."],
+   "pl": ["Zrób surówkę", "Posyp kapustę ½ łyżeczki soli i ugniataj ją minutę, aż trochę zmięknie. Dodaj marchewkę, majonez i 2 łyżki octu i wymieszaj. Surówka ma zostać chrupiąca i dość kwaśna."]},
+  {"timer": null,
+   "en": ["Shred and serve", "Pull the pork apart with two forks and throw away any large lumps of fat. Moisten with about 150 ml of the roasting juices and half the sauce, mixing in the dark crust. Pile into the warmed buns with the slaw on top and pass the rest of the sauce round."],
+   "pl": ["Poszarp i podaj", "Rozerwij mięso dwoma widelcami i wyrzuć większe kawałki tłuszczu. Wlej około 150 ml płynu z pieczenia i połowę sosu, po czym wymieszaj razem z ciemną skorupką. Nałóż do podgrzanych bułek, na wierzch daj surówkę, a resztę sosu podaj osobno."]}
+ ]
+}

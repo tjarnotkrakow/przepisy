@@ -1,0 +1,69 @@
+{
+ "slug": "torrijas",
+ "category": "Dessert",
+ "country": "Spain",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 30, "rest": 35},
+ "serves": 8,
+ "kcal_est": 310,
+ "en": {
+  "title": "Torrijas",
+  "subtitle": "Milk-soaked bread fried in olive oil and rolled in cinnamon sugar",
+  "cuisine": "Spanish",
+  "tags": ["easter", "budget", "fried"],
+  "intro": "In Holy Week Spanish bakeries fill their trays with torrijas, and at home they are the best use for a loaf that has gone hard. Unlike French toast, the bread first drinks its fill of milk infused with cinnamon and lemon, and only then goes into the egg. Under the thin fried coat the inside is as soft as custard.",
+  "chef_tip": "The bread decides everything. It should be close-textured, unsliced and a day or two old, because a fluffy loaf falls apart in the milk. A Vienna loaf from a bakery or challah works well. For the honey version, warm 150 g honey with 3 tablespoons of water and pour it over instead of the cinnamon sugar.",
+  "make_ahead": "Torrijas are just as good cold and keep for 2 days in a covered box in the fridge. Take them out half an hour before serving.",
+  "pairing": "Coffee with milk, or a glass of sweet Málaga wine.",
+  "inspired_by": "Spanish home cooking in Holy Week"
+ },
+ "pl": {
+  "title": "Torrijas",
+  "subtitle": "Kromki chleba moczone w mleku z cynamonem i cytryną, smażone na oliwie",
+  "cuisine": "hiszpańska",
+  "tags": ["Wielkanoc", "tanie", "smażone"],
+  "intro": "Hiszpanie smażą torrijas w Wielkim Tygodniu, często z chleba, który został z poprzednich dni. Przypominają nasz chleb w jajku, ale kromki są grube i najpierw długo nasiąkają mlekiem podgrzanym z cynamonem i skórką cytrynową. Dopiero potem trafiają do jajek i na patelnię. Z wierzchu są rumiane, w środku miękkie jak budyń.",
+  "chef_tip": "Najważniejszy jest chleb: zwarty, niekrojony, jedno- lub dwudniowy. Zbyt puszysty rozpadnie się w mleku. Dobrze sprawdza się bułka wrocławska z piekarni albo chałka. W wersji z miodem podgrzej 150 g miodu z 3 łyżkami wody i polej nim torrijas zamiast obtaczać je w cukrze.",
+  "make_ahead": "Na zimno smakują równie dobrze. Przykryte wytrzymają w lodówce 2 dni; wyjmij je pół godziny przed podaniem.",
+  "pairing": "Kawa z mlekiem albo kieliszek słodkiego wina z Malagi.",
+  "inspired_by": "hiszpańska kuchnia domowa Wielkiego Tygodnia"
+ },
+ "ingredients": [
+  {"en": "For soaking", "pl": "Moczenie", "items": [
+   [400, "g", "white bread", "unsliced, 1–2 days old", "chleb pszenny", "w całości, 1–2-dniowy"],
+   [700, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [60, "g", "granulated sugar", "", "cukier", ""],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [1, "", "lemon", "unwaxed; only the peel, in wide strips", "cytryna", "niewoskowana; tylko skórka, w szerokich paskach"]
+  ]},
+  {"en": "For frying", "pl": "Smażenie", "items": [
+   [3, "", "eggs", "beaten", "jajka", "roztrzepane"],
+   [250, "ml", "olive oil", "mild, for frying", "oliwa z oliwek", "łagodna, do smażenia"]
+  ]},
+  {"en": "For coating", "pl": "Na wierzch", "items": [
+   [70, "g", "granulated sugar", "", "cukier", ""],
+   [2, "tsp", "ground cinnamon", "", "cynamon mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Infuse the milk", "Bring the milk to a simmer with 60 g of sugar, the cinnamon stick and the strips of lemon peel, stirring until the sugar dissolves. Keep it just below the boil for 5 minutes."],
+   "pl": ["Podgrzej mleko z cynamonem", "Wlej mleko do garnka i podgrzej z 60 g cukru, laską cynamonu i paskami skórki z cytryny. Mieszaj, aż cukier się rozpuści. Trzymaj na małym ogniu 5 minut, ale nie dopuść do wrzenia."]},
+  {"timer": 20,
+   "en": ["Let it cool", "Take the milk off the heat and leave for 20 minutes, until lukewarm. Hot milk would make the bread collapse. Strain it into a wide dish. Cut the bread into 8 slices about 2.5 cm thick, roughly 50 g each."],
+   "pl": ["Ostudź mleko", "Zdejmij mleko z ognia i zostaw na 20 minut, żeby było letnie, bo w gorącym chleb się rozpadnie. Przecedź je do szerokiego naczynia. Chleb pokrój na 8 kromek o grubości około 2,5 cm, mniej więcej po 50 g."]},
+  {"timer": 15,
+   "en": ["Soak the bread", "Lay the slices in the milk and leave for 15 minutes, turning them once. They should be heavy and wet to the centre but still hold their shape. Lift them onto a rack with a wide spatula and let the excess drip off."],
+   "pl": ["Namocz kromki", "Ułóż chleb w mleku i zostaw na 15 minut, w połowie odwróć. Kromki mają nasiąknąć aż do środka, ale trzymać kształt. Szeroką łopatką przełóż je na kratkę, żeby nadmiar mleka spłynął."]},
+  {"timer": null,
+   "en": ["Mix the cinnamon sugar", "Stir 70 g of sugar with the ground cinnamon in a shallow dish. Put the beaten eggs in another dish next to the hob. Line a tray with kitchen paper."],
+   "pl": ["Przygotuj cukier i jajka", "W płaskiej misce wymieszaj 70 g cukru z mielonym cynamonem. Roztrzepane jajka postaw w drugim naczyniu obok kuchenki. Przygotuj też tacę z ręcznikiem papierowym."]},
+  {"timer": 5,
+   "en": ["Fry until golden", "Heat the olive oil in a deep frying pan to 170°C. Turn 2 or 3 slices in the egg, let it drip off and fry for 2–3 minutes on each side, until deep golden. Fry the rest in the same way, skimming off any bits of egg between batches."],
+   "pl": ["Usmaż na złoto", "W głębokiej patelni rozgrzej oliwę do 170°C. Obtocz w jajku 2 lub 3 kromki, odczekaj, aż nadmiar spłynie, i smaż po 2–3 minuty z każdej strony na ciemnozłoty kolor. Resztę smaż tak samo. Między partiami wyławiaj z oliwy kawałki jajka."]},
+  {"timer": null,
+   "en": ["Coat and serve", "Drain the torrijas on the paper for a minute, then turn them in the cinnamon sugar while they are still hot, so that it sticks. Serve warm, or let them cool to room temperature; one slice per person is plenty."],
+   "pl": ["Obtocz i podaj", "Odsącz torrijas przez chwilę na papierze i jeszcze gorące obtocz w cukrze z cynamonem, wtedy dobrze się przyklei. Podawaj ciepłe albo w temperaturze pokojowej. Jedna kromka na osobę w zupełności wystarczy."]}
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "yassa-poulet",
+ "category": "Main",
+ "country": "Senegal",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 65, "rest": 240},
+ "serves": 6,
+ "kcal_est": 870,
+ "en": {
+  "title": "Yassa Poulet",
+  "subtitle": "Grilled chicken legs braised in lemon, mustard and a kilo of soft onions",
+  "cuisine": "Senegalese",
+  "tags": ["chicken", "sweet and sour", "family dinner", "grill"],
+  "intro": "A kilo of onions for six people sounds like a mistake, but in yassa they are the sauce. They sit in lemon juice and mustard with the chicken, then cook down until sweet and sharp at once. The dish comes from Casamance in the south of Senegal and is now cooked all over the country.",
+  "chef_tip": "Get real colour on the chicken before it goes into the onions; the charred skin gives the sauce its smoky taste. A barbecue does this best. Fry the onions patiently too, because rushed ones stay hard and sour.",
+  "make_ahead": "Marinate the chicken overnight if you can, up to 24 hours. The finished yassa reheats well for 3 days; cook the rice fresh.",
+  "pairing": "Bissap (cold hibiscus drink), ginger beer or a light lager.",
+  "inspired_by": "Diola cooking in Casamance"
+ },
+ "pl": {
+  "title": "Yassa poulet",
+  "subtitle": "Grillowane ćwiartki kurczaka duszone z cytryną, musztardą i kilogramem miękkiej cebuli",
+  "cuisine": "senegalska",
+  "tags": ["kurczak", "słodko-kwaśne", "rodzinny obiad", "z grilla"],
+  "intro": "Kilogram cebuli na sześć osób to nie pomyłka, bo w yassie to ona jest sosem. Najpierw marynuje się z kurczakiem w soku z cytryny i musztardzie, potem długo się dusi, aż zrobi się słodka i kwaśna jednocześnie. Danie pochodzi z Casamance na południu Senegalu, ale dziś gotuje je cały kraj.",
+  "chef_tip": "Nie żałuj kurczakowi ognia, zanim trafi do cebuli. To przypieczona skórka daje sosowi lekko dymny smak, więc latem rozpal grill ogrodowy. Cebuli też nie poganiaj, bo smażona w pośpiechu zostanie twarda i ostra.",
+  "make_ahead": "Mięso najlepiej zamarynować na noc, najdłużej na 24 godziny. Gotową yassę możesz trzymać w lodówce 3 dni, dobrze się odgrzewa. Tylko ryż ugotuj świeży.",
+  "pairing": "Zimny napój z hibiskusa (bissap), piwo imbirowe albo lekki lager.",
+  "inspired_by": "kuchnia ludu Diola z Casamance"
+ },
+ "ingredients": [
+  {"en": "For the marinade", "pl": "Marynata", "items": [
+   [6, "", "chicken legs", "about 250 g each", "ćwiartki z kurczaka", "małe, po ok. 250 g"],
+   [6, "", "onions", "about 1000 g in total, sliced 5 mm thick", "cebul", "razem ok. 1000 g, w piórkach grubości 5 mm"],
+   [120, "ml", "lemon juice", "from about 3 lemons", "sok z cytryny", "z ok. 3 cytryn"],
+   [3, "tbsp", "Dijon mustard", "", "musztarda dijon", ""],
+   [5, "", "garlic cloves", "crushed", "ząbków czosnku", "zmiażdżonych"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [5, "tbsp", "groundnut oil", "2 tbsp for the marinade, the rest for the onions; or rapeseed", "olej arachidowy", "2 łyżki do marynaty, reszta do cebuli; może być rzepakowy"]
+  ]},
+  {"en": "For braising", "pl": "Duszenie", "items": [
+   [250, "ml", "water", "", "woda", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [1, "", "Scotch bonnet chilli", "left whole", "papryczka scotch bonnet", "w całości; może być habanero"],
+   [100, "g", "green olives", "pitted", "zielone oliwki", "bez pestek"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [480, "g", "long-grain rice", "rinsed", "ryż długoziarnisty", "opłukany"],
+   [800, "ml", "water", "for the rice", "woda", "do ryżu"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 240,
+   "en": ["Marinate the chicken", "Slash each chicken leg to the bone in two or three places. In a large bowl mix the lemon juice, mustard, garlic, salt, pepper and 2 tablespoons of the groundnut oil. Add the chicken and onions, rub the marinade in well, cover and chill for 4 hours."],
+   "pl": ["Zamarynuj kurczaka", "Każdą ćwiartkę natnij do kości w dwóch lub trzech miejscach. W dużej misce wymieszaj sok z cytryny, musztardę, czosnek, sól, pieprz i 2 łyżki oleju. Włóż mięso i cebulę, dobrze natrzyj marynatą, przykryj i wstaw do lodówki na 4 godziny."]},
+  {"timer": 25,
+   "en": ["Grill until charred", "Shake the onions off the chicken. Grill it over hot charcoal, or roast it on a rack at 220°C fan, for about 25 minutes, turning once, until the skin is brown with a few black spots. The meat does not have to be done yet."],
+   "pl": ["Przypiecz mięso", "Strząśnij z kurczaka cebulę. Grilluj go nad gorącym węglem albo piecz na ruszcie w 220°C z termoobiegiem ok. 25 minut. W połowie obróć. Skórka ma być brązowa, miejscami prawie czarna, a mięso nie musi być jeszcze gotowe."]},
+  {"timer": 25,
+   "en": ["Soften the onions", "Meanwhile, drain the onions and keep the marinade. Heat the remaining 3 tablespoons of oil in a wide, heavy pot and cook the onions over medium heat for 25 minutes, stirring often, until limp, golden and much reduced."],
+   "pl": ["Usmaż cebulę", "Gdy kurczak się piecze, odcedź cebulę i zachowaj marynatę. W szerokim garnku z grubym dnem rozgrzej pozostałe 3 łyżki oleju. Smaż cebulę 25 minut na średnim ogniu, często mieszając, aż zmięknie, zezłoci się i mocno zmniejszy objętość."]},
+  {"timer": 30,
+   "en": ["Braise together", "Add the reserved marinade, 250 ml water, bay leaves and whole chilli to the onions and bring to the boil. Tuck in the chicken with its juices, cover and simmer over low heat for 30 minutes, until the meat pulls away from the bone (at least 74°C)."],
+   "pl": ["Uduś razem", "Do cebuli wlej marynatę i 250 ml wody, wrzuć liście laurowe i całą papryczkę, zagotuj. Włóż kurczaka razem z sokiem, który puścił, przykryj i duś 30 minut na małym ogniu, aż mięso będzie odchodzić od kości (co najmniej 74°C w środku)."]},
+  {"timer": 15,
+   "en": ["Cook the rice", "While the chicken braises, bring the rice and 800 ml water to the boil in a second pot. Cover, cook over the lowest heat for 15 minutes, then leave off the heat with the lid on until you are ready to eat."],
+   "pl": ["Ugotuj ryż", "Kiedy kurczak się dusi, w drugim garnku zagotuj ryż z 800 ml wody. Przykryj, gotuj 15 minut na najmniejszym ogniu, potem zdejmij z palnika i nie podnoś pokrywki aż do podania."]},
+  {"timer": 5,
+   "en": ["Finish with olives", "Stir the olives into the sauce and cook uncovered for 5 minutes, until it coats the onions. Take out the chilli and bay leaves, taste for salt and lemon, and serve the chicken over the rice with plenty of onions."],
+   "pl": ["Dorzuć oliwki", "Dodaj oliwki i gotuj bez przykrycia 5 minut, aż sos oblepi cebulę. Wyjmij papryczkę i liście laurowe, spróbuj, czy nie brakuje soli albo kwasu. Kurczaka podaj na ryżu, z dużą porcją cebuli."]}
+ ]
+}

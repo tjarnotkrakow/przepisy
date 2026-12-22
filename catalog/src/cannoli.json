@@ -1,0 +1,78 @@
+{
+ "slug": "cannoli",
+ "category": "Dessert",
+ "country": "Italy",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 20, "rest": 120},
+ "serves": 12,
+ "kcal_est": 270,
+ "en": {
+  "title": "Cannoli Siciliani",
+  "subtitle": "Crisp fried pastry tubes filled with sweet ricotta, candied orange and pistachios",
+  "cuisine": "Italian",
+  "tags": ["carnival", "fried", "for guests"],
+  "intro": "Sicilians used to make cannoli for carnival; now every pastry shop on the island has them all year round. The shells contain a little wine, which helps them blister in the hot oil, and the filling is simply ricotta and sugar. Fill them at the last minute, because after an hour they lose their crunch.",
+  "chef_tip": "Sheep's-milk ricotta is hard to find outside Italy. Cow's-milk ricotta works well if you drain it overnight; 2 tbsp of mascarpone will make it creamier. Metal cannoli tubes are cheap and sold online.",
+  "make_ahead": "The empty shells keep for 3 days in an airtight tin, the drained ricotta 2 days in the fridge. Fill just before serving.",
+  "pairing": "Espresso, or a small glass of sweet Marsala.",
+  "inspired_by": "Sicilian pastry shops"
+ },
+ "pl": {
+  "title": "Cannoli sycylijskie",
+  "subtitle": "Chrupiące smażone rurki ze słodką ricottą, kandyzowaną pomarańczą i pistacjami",
+  "cuisine": "włoska",
+  "tags": ["karnawał", "smażone", "dla gości"],
+  "intro": "Na Sycylii cannoli smażono kiedyś na karnawał, dziś przez cały rok ma je każda cukiernia na wyspie. Do ciasta dodaje się trochę wina, dzięki któremu rurki w gorącym oleju pokrywają się pęcherzykami, a nadzienie to po prostu ricotta z cukrem. Napełniaj je w ostatniej chwili, bo po godzinie przestają być chrupiące.",
+  "chef_tip": "Ricottę z owczego mleka trudno u nas dostać. Zwykła, z mleka krowiego, też się sprawdzi, jeśli odsączysz ją przez noc; 2 łyżki mascarpone sprawią, że będzie bardziej kremowa. Metalowe rurki do cannoli kupisz niedrogo przez internet, nadają się też te do naszych rurek z kremem.",
+  "make_ahead": "Puste rurki wytrzymają 3 dni w szczelnej puszce, a odsączona ricotta 2 dni w lodówce. Napełnij je tuż przed podaniem.",
+  "pairing": "Espresso albo kieliszek słodkiej marsali.",
+  "inspired_by": "sycylijskie cukiernie"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [600, "g", "sheep's-milk ricotta", "or cow's-milk ricotta", "ricotta owcza", "albo zwykła, z mleka krowiego"],
+   [150, "g", "icing sugar", "sifted, plus a little for dusting", "cukier puder", "przesiany, i trochę do posypania"],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""]
+  ]},
+  {"en": "For the shells", "pl": "Rurki", "items": [
+   [150, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "i trochę do podsypania"],
+   [15, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [5, "g", "unsweetened cocoa powder", "", "kakao", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "", "egg", "", "jajko", ""],
+   [20, "ml", "dry white wine", "or dry Marsala", "białe wino wytrawne", "albo wytrawna marsala"],
+   [15, "ml", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "egg white", "lightly beaten, for sealing", "białko", "lekko roztrzepane, do sklejania"],
+   [750, "ml", "sunflower oil", "for deep frying", "olej słonecznikowy", "do głębokiego smażenia"]
+  ]},
+  {"en": "To decorate", "pl": "Do dekoracji", "items": [
+   [40, "g", "candied orange peel", "finely diced", "kandyzowana skórka pomarańczowa", "drobno pokrojona"],
+   [30, "g", "pistachios", "chopped", "pistacje niesolone", "posiekane"],
+   [10, "g", "dark chocolate", "finely chopped, optional", "gorzka czekolada", "drobno posiekana, opcjonalnie"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Drain the ricotta", "Line a sieve with muslin or kitchen paper, set it over a bowl and spoon in the ricotta. Cover and leave in the fridge for at least 2 hours, preferably overnight, so the filling is not runny."],
+   "pl": ["Odsącz ricottę", "Wyłóż sitko gazą lub ręcznikiem papierowym, ustaw nad miską i włóż do niego ricottę. Przykryj i wstaw do lodówki na co najmniej 2 godziny, a najlepiej na całą noc. Bez tego nadzienie będzie zbyt rzadkie."]},
+  {"timer": 30,
+   "en": ["Make the dough", "Mix the flour, caster sugar, cocoa and salt. Add the whole egg, wine and olive oil and knead for 8–10 minutes to a fairly firm, smooth dough. If it is too dry, add a few drops of wine. Wrap and leave to rest for 30 minutes at room temperature."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę, drobny cukier, kakao i sól. Dodaj całe jajko, wino i oliwę, zagnieć i wyrabiaj 8–10 minut na gładkie, dość twarde ciasto. Jeśli jest za suche, dolej kilka kropel wina. Zawiń w folię i odstaw na 30 minut w temperaturze pokojowej."]},
+  {"timer": null,
+   "en": ["Roll and cut", "Roll out the dough on a lightly floured surface until very thin, about 1 mm; a pasta machine makes it easy. Cut out 12 discs, 10 cm across, re-rolling the scraps. There is a little dough to spare in case a shell breaks."],
+   "pl": ["Rozwałkuj i wytnij krążki", "Rozwałkuj ciasto na lekko oprószonym mąką blacie bardzo cienko, na około 1 mm. Najłatwiej zrobić to maszynką do makaronu. Wytnij 12 krążków o średnicy 10 cm, skrawki zagnieć i rozwałkuj ponownie. Ciasta jest trochę więcej, na wypadek gdyby któraś rurka pękła."]},
+  {"timer": null,
+   "en": ["Wrap the tubes", "Wrap each disc loosely around a metal tube about 2 cm across. Brush the overlapping edge with the egg white and press firmly to seal. Keep egg white off the metal, or the shell will stick. If you have only a few tubes, wrap and fry in batches."],
+   "pl": ["Owiń rurki ciastem", "Każdy krążek owiń luźno wokół metalowej rurki o średnicy około 2 cm. Brzeg, który zachodzi na wierzch, posmaruj białkiem i mocno dociśnij. Uważaj, żeby białko nie dostało się na metal, bo ciasto przywrze. Jeśli masz tylko kilka metalowych rurek, owijaj i smaż partiami."]},
+  {"timer": 15,
+   "en": ["Fry the shells", "Heat the sunflower oil to 180°C in a deep pan. Fry 3–4 tubes at a time for 2–3 minutes, turning, until brown and blistered. Lift out with tongs, drain on kitchen paper and slide the shells off once the metal is cool enough to touch."],
+   "pl": ["Usmaż rurki", "W głębokim garnku rozgrzej olej słonecznikowy do 180°C. Smaż po 3–4 rurki naraz, 2–3 minuty, obracając, aż się zrumienią i pokryją pęcherzykami. Wyjmij szczypcami i osącz na ręczniku papierowym. Gdy metal przestygnie na tyle, że da się go dotknąć, zsuń z niego ciasto."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Press the drained ricotta through a fine sieve. Stir in the icing sugar and vanilla just until smooth: too much beating makes it runny. Keep in the fridge until needed."],
+   "pl": ["Zrób nadzienie", "Przetrzyj odsączoną ricottę przez gęste sitko. Dodaj cukier puder i wanilię, wymieszaj krótko, tylko do gładkości, bo ubijana ricotta robi się rzadka. Do czasu podania trzymaj w lodówce."]},
+  {"timer": null,
+   "en": ["Fill and serve", "Just before serving, pipe the ricotta into the cold shells, first from one end, then from the other, so there is no gap in the middle. Press the orange peel, pistachios and chocolate onto the ends, dust with icing sugar and serve at once."],
+   "pl": ["Napełnij i podaj", "Tuż przed podaniem napełnij zimne rurki za pomocą rękawa cukierniczego, najpierw z jednej, potem z drugiej strony, żeby w środku nie było pustego miejsca. Końce obsyp skórką pomarańczową, pistacjami i czekoladą, oprósz cukrem pudrem i od razu podaj."]}
+ ]
+}

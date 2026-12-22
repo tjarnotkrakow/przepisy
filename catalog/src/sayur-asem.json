@@ -1,0 +1,75 @@
+{
+ "slug": "sayur-asem",
+ "category": "Soup",
+ "country": "Indonesia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 40, "rest": 0},
+ "serves": 4,
+ "kcal_est": 250,
+ "en": {
+  "title": "Sayur Asem",
+  "subtitle": "Sweet and sour tamarind soup with corn, chayote, beans and peanuts",
+  "cuisine": "Indonesian",
+  "tags": ["vegan", "light", "vegetables", "sweet and sour"],
+  "intro": "Asem means sour, and tamarind makes this clear Indonesian vegetable soup just that. Palm sugar and sweetcorn pull the other way, and peanuts boiled in the broth until soft give it some substance. In West Java it is eaten at lunch with rice, something fried and plenty of sambal.",
+  "chef_tip": "Chayote is hard to find in Poland; kohlrabi is the closest thing, and courgette added together with the beans also works. Taste at the end and adjust: if the soup is too sour, add sugar; if it tastes flat, add salt.",
+  "make_ahead": "Make the broth with the peanuts a day ahead and keep it in the fridge. Reheat it and cook the vegetables just before serving, so they stay crisp and green.",
+  "pairing": "Rice, fried tempeh and sambal, with unsweetened iced tea.",
+  "inspired_by": "home cooking of West Java"
+ },
+ "pl": {
+  "title": "Sayur asem",
+  "subtitle": "Słodko-kwaśna zupa z tamaryndowcem, kukurydzą, fasolką i orzeszkami ziemnymi",
+  "cuisine": "indonezyjska",
+  "tags": ["wegańskie", "lekkie", "warzywa", "słodko-kwaśne"],
+  "intro": "Asem znaczy „kwaśny” i dokładnie taka jest ta czysta indonezyjska zupa warzywna z tamaryndowcem. Kwas łagodzą cukier palmowy i słodka kukurydza, a orzeszki ziemne, gotowane w wywarze do miękkości, sprawiają, że można się nią najeść. Na zachodzie Jawy podaje się ją na obiad z ryżem, czymś smażonym i dużą porcją sambalu.",
+  "chef_tip": "Kolczocha (chayote) trudno w Polsce kupić. Najbardziej przypomina go kalarepa, możesz też wziąć cukinię, ale wrzuć ją dopiero razem z fasolką. Na koniec spróbuj i popraw smak: do zbyt kwaśnej zupy dodaj cukru, do mdłej – soli.",
+  "make_ahead": "Wywar z orzeszkami możesz ugotować dzień wcześniej i trzymać w lodówce. Warzywa dodaj dopiero przed podaniem, wtedy będą zielone i jędrne.",
+  "pairing": "Podaj z ryżem, smażonym tempehem i sambalem, a do picia – niesłodzoną mrożoną herbatę.",
+  "inspired_by": "domowa kuchnia zachodniej Jawy"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [30, "g", "tamarind block", "", "tamaryndowiec w bloku", ""],
+   [150, "ml", "warm water", "for the tamarind", "ciepła woda", "do tamaryndowca"],
+   [1200, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [60, "g", "peanuts", "raw, skinned or unskinned", "orzeszki ziemne niesolone", "surowe, ze skórką lub bez"],
+   [15, "g", "galangal", "sliced", "galangal", "pokrojony w plasterki"],
+   [2, "", "bay leaves", "Indonesian (daun salam) if you can find them", "liście laurowe", "najlepiej indonezyjskie daun salam"],
+   [2, "tbsp", "palm sugar", "or brown sugar", "cukier palmowy", "albo brązowy"],
+   [0.5, "tsp", "fine sea salt", "or more, depending on the stock", "drobna sól morska", "lub więcej, zależnie od bulionu"]
+  ]},
+  {"en": "For the spice paste", "pl": "Pasta z przypraw", "items": [
+   [3, "", "shallots", "peeled", "szalotki", "obrane"],
+   [2, "", "garlic cloves", "peeled", "ząbki czosnku", "obrane"],
+   [2, "", "red chillies", "deseeded for less heat", "czerwone papryczki chili", "bez pestek, jeśli wolisz łagodniej"]
+  ]},
+  {"en": "For the vegetables", "pl": "Warzywa", "items": [
+   [2, "", "corn cobs", "each cut into 4 pieces", "kolby kukurydzy", "każda pokrojona na 4 kawałki"],
+   [250, "g", "chayote", "peeled, cored and cut into chunks", "chayote (kolczoch)", "obrany, bez pestki, pokrojony w grubą kostkę"],
+   [200, "g", "long beans", "or green beans, cut into 5 cm lengths", "fasolka chińska długa", "albo zwykła, pokrojona na 5-centymetrowe kawałki"],
+   [null, "", "sambal oelek", "to serve", "sambal oelek", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Soak the tamarind", "Pour 150 ml of warm water over the tamarind and leave for 10 minutes. Mash it with your fingers, press through a sieve and throw away the seeds and fibres."],
+   "pl": ["Namocz tamaryndowiec", "Zalej tamaryndowiec 150 ml ciepłej wody i odstaw na 10 minut. Rozgnieć go palcami, przetrzyj przez sitko, a pestki i włókna wyrzuć."]},
+  {"timer": null,
+   "en": ["Grind the paste", "Pound the shallots, garlic and chillies in a mortar to a coarse paste, or chop them finely in a small food processor."],
+   "pl": ["Utrzyj pastę", "Utłucz w moździerzu szalotki, czosnek i papryczki na grubą pastę albo drobno je posiekaj w małym malakserze."]},
+  {"timer": 15,
+   "en": ["Cook the peanuts", "Bring the stock to the boil with the paste, peanuts, galangal and bay leaves. Lower the heat and simmer for 15 minutes, until the peanuts begin to soften."],
+   "pl": ["Ugotuj wywar z orzeszkami", "Zagotuj bulion z pastą, orzeszkami, galangalem i liśćmi laurowymi. Zmniejsz ogień i gotuj 15 minut, aż orzeszki zaczną mięknąć."]},
+  {"timer": 10,
+   "en": ["Add the corn and chayote", "Add the corn and chayote and simmer for about 10 minutes, until the chayote can be pierced with a knife but still offers some resistance."],
+   "pl": ["Dodaj kukurydzę i kolczoch", "Włóż kukurydzę i kolczoch, gotuj na małym ogniu około 10 minut. Kolczoch ma dać się przekłuć nożem, ale wciąż stawiać lekki opór."]},
+  {"timer": 7,
+   "en": ["Add the beans", "Add the beans and cook uncovered for 6–7 minutes, until they are tender but still green and firm."],
+   "pl": ["Dodaj fasolkę", "Wrzuć fasolkę i gotuj bez przykrycia 6–7 minut. Ma zmięknąć, ale zostać zielona i jędrna."]},
+  {"timer": null,
+   "en": ["Season and serve", "Stir in the tamarind water, palm sugar and salt and warm through for a minute. Taste: the soup should be sour first and sweet second. Remove the galangal and bay leaves and serve hot, with sambal on the side."],
+   "pl": ["Dopraw i podaj", "Wlej wodę z tamaryndowca, dodaj cukier palmowy i sól i podgrzewaj jeszcze minutę. Spróbuj: najpierw ma być czuć kwas, potem słodycz. Wyjmij galangal i liście laurowe. Podawaj zupę gorącą, a sambal w osobnej miseczce."]}
+ ]
+}

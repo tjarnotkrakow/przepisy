@@ -1,0 +1,60 @@
+{
+ "slug": "smoked-snoek-pate",
+ "category": "Starter",
+ "country": "South Africa",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 5, "rest": 30},
+ "serves": 6,
+ "kcal_est": 310,
+ "en": {
+  "title": "Smoked Snoek Pâté",
+  "subtitle": "Coarse smoked fish spread with cream cheese, lemon and apricot chutney, on hot toast",
+  "cuisine": "South African",
+  "tags": ["fish", "dip", "make ahead", "sharing"],
+  "intro": "Snoek is a long, bony, strongly flavoured fish caught off the west coast of the Cape, where it is smoked or grilled over coals with an apricot baste. The same pairing works cold: smoky, salty flakes, cream cheese and a few spoonfuls of apricot chutney. Leave the mixture rough, so you can still see the fish.",
+  "chef_tip": "Snoek is not sold in Poland, but smoked mackerel does the job very well. It is fattier, so taste before serving and add a little more lemon if you need it. A piece of about 450 g with skin and bones gives 300 g of flesh.",
+  "make_ahead": "The pâté keeps for 3 days in the fridge in a covered bowl. Stir in the spring onions on the day you serve it.",
+  "pairing": "A cold Chenin Blanc from the Cape, or a light lager.",
+  "inspired_by": "the fishing villages of the Cape west coast"
+ },
+ "pl": {
+  "title": "Pasta z wędzonego snoeka",
+  "subtitle": "Kanapkowa pasta z wędzonej ryby, serka i chutneyu morelowego, podana na gorących grzankach",
+  "cuisine": "południowoafrykańska",
+  "tags": ["ryby", "pasta i dip", "do zrobienia wcześniej", "do dzielenia się"],
+  "intro": "Snoek to długa, oścista ryba o mocnym smaku, którą łowi się u zachodnich wybrzeży Republiki Południowej Afryki. Na miejscu wędzi się ją albo piecze nad żarem, smarując morelową glazurą. Do pasty trafia na zimno, z serkiem śmietankowym, cytryną i chutneyem morelowym. Nie miksuj wszystkiego na gładko, kawałki ryby mają być widoczne.",
+  "chef_tip": "Tej ryby w Polsce nie kupisz, ale wędzona makrela dobrze ją zastąpi. Jest tłustsza, więc spróbuj pasty przed podaniem i w razie potrzeby dodaj więcej cytryny. Z kawałka ważącego około 450 g ze skórą i ośćmi zostaje 300 g mięsa.",
+  "make_ahead": "W zamkniętym pojemniku w lodówce pasta wytrzyma 3 dni. Dymkę dodaj dopiero w dniu podania.",
+  "pairing": "Schłodzone chenin blanc z RPA albo lekki lager.",
+  "inspired_by": "wioski rybackie na zachodnim wybrzeżu RPA"
+ },
+ "ingredients": [
+  {"en": "For the pâté", "pl": "Pasta", "items": [
+   [300, "g", "smoked snoek", "weighed without skin and bones; or smoked mackerel", "wędzony snoek", "waga bez skóry i ości; albo wędzona makrela"],
+   [200, "g", "cream cheese", "at room temperature", "serek śmietankowy", "w temperaturze pokojowej"],
+   [3, "tbsp", "apricot chutney", "or mango chutney", "chutney morelowy", "albo chutney z mango"],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [1, "tsp", "lemon zest", "from an unwaxed lemon", "skórka otarta z cytryny", "cytrynę najpierw wyparz"],
+   [2, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone"],
+   [0.5, "tsp", "black pepper", "coarsely ground", "czarny pieprz mielony", "grubo zmielony"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [240, "g", "country bread", "6 slices of about 40 g", "chleb wiejski", "6 kromek po ok. 40 g"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Flake the fish", "Peel off the skin and break the fish into flakes with your fingers. Run each piece between your fingertips and pull out every bone; snoek has long, thin ones that are easy to miss. Set about a third of the flakes aside."],
+   "pl": ["Obierz rybę", "Zdejmij skórę i palcami rozdziel rybę na płatki. Każdy kawałek dokładnie sprawdź i wyjmij ości – u snoeka są długie, cienkie i łatwo je przeoczyć. Mniej więcej jedną trzecią mięsa odłóż na bok."]},
+  {"timer": null,
+   "en": ["Blend the base", "Put the larger part of the fish in a food processor with the cream cheese, chutney, lemon juice, lemon zest and pepper. Pulse 5–6 times, in short bursts, until the mixture holds together but is still coarse. A fork and a bowl work just as well."],
+   "pl": ["Zmiksuj bazę", "Większą część ryby włóż do malaksera razem z serkiem, chutneyem, sokiem i skórką z cytryny oraz pieprzem. Włącz go 5–6 razy, za każdym razem tylko na chwilę. Składniki mają się połączyć, ale pasta powinna zostać grudkowata. Bez malaksera wystarczy miska i widelec."]},
+  {"timer": 30,
+   "en": ["Fold and chill", "Fold in the reserved fish and most of the spring onions with a spoon. Taste it: the fish is salty, so you will hardly need more salt, but another drop of lemon may help. Cover and chill for 30 minutes, until the pâté firms up."],
+   "pl": ["Wymieszaj i schłodź", "Łyżką wmieszaj odłożoną rybę i większość dymki. Spróbuj: wędzona ryba jest słona, więc soli raczej nie trzeba, za to kilka kropel cytryny może się przydać. Przykryj i wstaw na 30 minut do lodówki, żeby pasta stężała."]},
+  {"timer": 5,
+   "en": ["Toast and serve", "Toast the bread for about 5 minutes under a hot grill, turning once, or in a toaster. Scatter the remaining spring onions over the pâté and serve it cold with the hot toast."],
+   "pl": ["Zrób grzanki i podaj", "Opiekaj chleb około 5 minut pod rozgrzanym grillem piekarnika, raz obracając, albo skorzystaj z tostera. Pastę posyp resztą dymki. Podawaj ją zimną, z gorącymi grzankami."]}
+ ]
+}

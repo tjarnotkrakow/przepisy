@@ -1,0 +1,72 @@
+{
+ "slug": "cebularz-lubelski",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 25, "rest": 100},
+ "serves": 8,
+ "kcal_est": 400,
+ "en": {
+  "title": "Cebularz Lubelski",
+  "subtitle": "Flat yeast breads from Lublin with soft onion and poppy seeds",
+  "cuisine": "Polish",
+  "tags": ["bread", "oven", "snack", "picnic"],
+  "intro": "In Lublin you buy these at the bakery in the morning and eat them out of the paper bag on the way to work. The dough is soft, a little sweet and rich with butter; the onion on top is sweet too, with the crunch of poppy seeds. Local Jewish bakers made them long before the war, and today the name is protected in the EU.",
+  "chef_tip": "Mix the onion topping before you start the dough, or even the evening before. The salt draws out the juice and the onion no longer burns at the edges.",
+  "make_ahead": "Best on the day they are baked. Freeze them once cold and warm them from frozen for 6–8 minutes at 160°C.",
+  "pairing": "A glass of cold kefir or buttermilk, or tea.",
+  "inspired_by": "the bakeries of Lublin"
+ },
+ "pl": {
+  "title": "Cebularz lubelski",
+  "subtitle": "Okrągłe placki drożdżowe z cebulą i makiem",
+  "cuisine": "polska",
+  "tags": ["pieczywo", "z piekarnika", "przekąska", "na piknik"],
+  "intro": "W Lublinie kupuje się go rano w piekarni i zjada po drodze, prosto z papierowej torebki. Ciasto jest maślane, lekko słodkie i miękkie, a cebula z makiem trochę się przypieka na brzegach. Przed wojną wypiekali go miejscowi żydowscy piekarze, a dziś nazwa jest chroniona w całej Unii Europejskiej.",
+  "chef_tip": "Cebulę z makiem przygotuj przed zagnieceniem ciasta, a jeszcze lepiej poprzedniego wieczoru. Sól wyciągnie z niej sok i brzegi nie będą się palić.",
+  "make_ahead": "Najlepsze są w dniu pieczenia. Wystudzone możesz zamrozić, a potem odgrzać bez rozmrażania: 6–8 minut w 160°C.",
+  "pairing": "Szklanka zimnego kefiru albo maślanki, a do śniadania herbata.",
+  "inspired_by": "lubelskie piekarnie"
+ },
+ "ingredients": [
+  {"en": "For the topping", "pl": "Cebula z makiem", "items": [
+   [4, "", "onions", "about 125 g each, cut into 1 cm dice", "cebule", "po ok. 125 g, pokrojone w kostkę 1 cm"],
+   [3, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [40, "g", "poppy seeds", "whole, not ground", "mak", "suchy, niemielony"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [250, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [25, "g", "fresh yeast", "or 8 g instant dried", "świeże drożdże", "albo 8 g instant"],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [500, "g", "plain flour", "plus a little for the worktop", "mąka pszenna", "typ 550, i trochę do podsypania"],
+   [1, "", "egg", "at room temperature", "jajko", "w temperaturze pokojowej"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [60, "g", "unsalted butter", "melted and cooled", "masło", "roztopione i przestudzone"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Soften the onion", "Heat the oil in a wide pan over a low heat, add the onion and 0.5 teaspoon of salt and cook for 8 minutes, stirring. It should turn glassy but stay pale, as it will brown in the oven. Take off the heat, stir in the poppy seeds and leave to cool."],
+   "pl": ["Zeszklij cebulę", "Na szerokiej patelni rozgrzej olej, wrzuć cebulę i 0,5 łyżeczki soli. Szklij na małym ogniu 8 minut, mieszając. Nie rumień jej, bo przypiecze się w piekarniku. Zdejmij z ognia, wsyp mak, wymieszaj i wystudź."]},
+  {"timer": 10,
+   "en": ["Wake up the yeast", "Crumble the yeast into the milk, add the sugar and 2 tablespoons of the flour and stir until smooth. Leave in a warm place for 10 minutes, until foamy."],
+   "pl": ["Zrób rozczyn", "Do mleka pokrusz drożdże, dodaj cukier i 2 łyżki mąki z odważonej porcji. Rozmieszaj na gładko i odstaw w ciepłe miejsce na 10 minut, aż rozczyn się spieni."]},
+  {"timer": 10,
+   "en": ["Knead the dough", "Put the rest of the flour in a bowl with the egg, 1.5 teaspoons of salt and the yeast mixture. Knead until it comes together, then work in the butter. Go on for about 10 minutes, until the dough is smooth and elastic and comes away from your hands."],
+   "pl": ["Zagnieć ciasto", "Resztę mąki wsyp do miski, dodaj jajko, 1,5 łyżeczki soli i rozczyn. Wymieszaj, a gdy składniki się połączą, wlej masło. Wyrabiaj mniej więcej 10 minut, aż ciasto będzie gładkie, elastyczne i zacznie odchodzić od ręki."]},
+  {"timer": 60,
+   "en": ["Let it rise", "Cover the bowl with a cloth and leave the dough in a warm place for about 1 hour, until doubled in size."],
+   "pl": ["Odstaw do wyrośnięcia", "Przykryj miskę ściereczką i zostaw w ciepłym miejscu na około 1 godzinę. Ciasto ma podwoić objętość."]},
+  {"timer": 30,
+   "en": ["Shape the breads", "Divide the dough into 8 pieces of about 115 g and roll them into balls. On a lightly floured worktop flatten each one into a disc 15 cm across. Lay them on two trays lined with baking paper, cover and leave for 30 minutes."],
+   "pl": ["Uformuj placki", "Podziel ciasto na 8 części po około 115 g i utocz z nich kulki. Na lekko podsypanym blacie rozpłaszcz każdą na placek o średnicy 15 cm. Ułóż je na dwóch blachach z papierem do pieczenia, przykryj i odstaw na 30 minut."]},
+  {"timer": null,
+   "en": ["Top with onion", "Heat the oven to 200°C fan. Press the middle of each disc down with your fingers or the base of a glass, leaving a raised rim about 1 cm wide. Spread the onion and poppy seeds right up to the rim, along with the oil from the pan."],
+   "pl": ["Nałóż cebulę", "Rozgrzej piekarnik do 200°C z termoobiegiem. Wgnieć środek każdego placka palcami albo dnem szklanki, zostawiając wyższy brzeg szerokości około 1 cm. Rozłóż cebulę z makiem razem z olejem z patelni, aż po sam brzeg."]},
+  {"timer": 15,
+   "en": ["Bake until golden", "Bake both trays together for 14–16 minutes, swapping them over halfway through, until the rims are golden and the onion is brown at the tips. Cool the breads for a few minutes on a rack and eat while still warm."],
+   "pl": ["Upiecz na złoto", "Piecz obie blachy naraz 14–16 minut, w połowie zamieniając je miejscami. Brzegi mają być złote, a cebula tu i ówdzie przypieczona. Przestudź je chwilę na kratce i podawaj jeszcze ciepłe."]}
+ ]
+}

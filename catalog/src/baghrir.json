@@ -1,0 +1,68 @@
+{
+ "slug": "baghrir",
+ "category": "Dessert",
+ "country": "Morocco",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 40, "rest": 30},
+ "serves": 6,
+ "kcal_est": 415,
+ "en": {
+  "title": "Baghrir",
+  "subtitle": "Spongy semolina pancakes with a thousand holes, soaked in honey and butter",
+  "cuisine": "Moroccan",
+  "tags": ["pancakes", "breakfast", "honey", "ramadan"],
+  "intro": "Baghrir are cooked on one side only and never turned. As the batter heats, yeast and baking powder send up hundreds of bubbles that burst and leave the top full of tiny holes, like a sponge. That is exactly what the honey butter needs. Moroccans eat them for breakfast, with afternoon tea and at the evening meal in Ramadan.",
+  "chef_tip": "If few holes appear, the batter is too thick: thin it with 2–3 tablespoons of warm water and try again. The pan must be dry and only moderately hot, so wipe it with a damp cloth between pancakes.",
+  "make_ahead": "Cooked baghrir freeze well for 2 months with baking paper between them. Warm them in a covered pan, or for a few seconds in the microwave.",
+  "pairing": "Mint tea or milky coffee.",
+  "inspired_by": "Moroccan breakfast and teatime tables"
+ },
+ "pl": {
+  "title": "Baghrir",
+  "subtitle": "Gąbczaste naleśniki z semoli z tysiącem dziurek, polane masłem z miodem",
+  "cuisine": "marokańska",
+  "tags": ["naleśniki", "na śniadanie", "miód", "ramadan"],
+  "intro": "Tych naleśników się nie przewraca. Smażą się tylko od spodu, a z wierzchu drożdże i proszek do pieczenia wypychają setki bąbelków, które pękają i zostawiają drobne dziurki, jak w gąbce. Właśnie w nie wsiąka ciepłe masło z miodem. W Maroku je się baghrir na śniadanie, do popołudniowej herbaty i wieczorem w ramadanie.",
+  "chef_tip": "Mało dziurek oznacza za gęste ciasto. Dolej 2–3 łyżki ciepłej wody i spróbuj jeszcze raz. Patelnia ma być sucha i tylko średnio gorąca, dlatego po każdym naleśniku przetrzyj ją wilgotną ściereczką.",
+  "make_ahead": "Usmażone baghrir przełóż papierem do pieczenia i zamroź, wytrzymają 2 miesiące. Odgrzej pod przykryciem na patelni albo kilka sekund w mikrofalówce.",
+  "pairing": "Herbata z miętą albo kawa z mlekiem.",
+  "inspired_by": "marokańskie śniadania i popołudniowa herbata"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [250, "g", "semolina flour", "the finest you can find", "semola (mąka z pszenicy durum)", "jak najdrobniejsza, np. semola rimacinata"],
+   [100, "g", "plain flour", "ordinary white", "mąka pszenna", "typ 450 lub 500"],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [5, "g", "instant dried yeast", "", "drożdże instant", ""],
+   [700, "ml", "warm water", "about 38°C", "ciepła woda", "ok. 38°C"],
+   [2, "tsp", "baking powder", "", "proszek do pieczenia", ""]
+  ]},
+  {"en": "For the honey butter", "pl": "Masło z miodem", "items": [
+   [100, "g", "unsalted butter", "", "masło", ""],
+   [150, "g", "honey", "", "miód", ""],
+   [1, "tbsp", "orange blossom water", "", "woda z kwiatu pomarańczy", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 2,
+   "en": ["Blend the batter", "Put the semolina flour, plain flour, sugar, salt, yeast and warm water in a blender. Blend for 2 minutes on high speed. The batter should be completely smooth and as thin as single cream."],
+   "pl": ["Zmiksuj ciasto", "Włóż do blendera semolę, mąkę pszenną, cukier, sól i drożdże, wlej ciepłą wodę. Miksuj 2 minuty na wysokich obrotach. Ciasto ma być zupełnie gładkie i rzadkie jak śmietanka do kawy."]},
+  {"timer": 30,
+   "en": ["Let it ferment", "Blend in the baking powder for a few seconds, pour the batter into a jug and cover. Leave somewhere warm for 30 minutes, until a layer of foam has formed on top."],
+   "pl": ["Odstaw", "Dodaj proszek do pieczenia i zmiksuj jeszcze przez kilka sekund. Przelej ciasto do dzbanka, przykryj i zostaw w ciepłym miejscu na 30 minut, aż na wierzchu zbierze się piana."]},
+  {"timer": 3,
+   "en": ["Cook the first pancake", "Heat a dry non-stick pan over medium heat. Stir the batter gently and pour in about 85 ml, letting it spread on its own to a circle of about 18 cm. Bubbles appear within seconds. Cook for 2–3 minutes without a lid, until the top is matt and no longer sticky, and do not turn it over."],
+   "pl": ["Usmaż pierwszy naleśnik", "Rozgrzej na średnim ogniu suchą patelnię z nieprzywierającą powłoką. Delikatnie zamieszaj ciasto i wlej około 85 ml. Samo rozleje się w krążek o średnicy mniej więcej 18 cm. Bąbelki pojawią się po kilku sekundach. Smaż bez przykrycia 2–3 minuty, aż wierzch będzie matowy i przestanie się lepić. Nie przewracaj."]},
+  {"timer": 35,
+   "en": ["Cook the rest", "Make 12 pancakes in the same way, wiping the pan with a damp cloth each time. Lay them side by side on a clean tea towel; stacked while hot, they stick together. Stir the batter now and then, because the semolina sinks."],
+   "pl": ["Usmaż resztę", "Tak samo usmaż pozostałe, razem wyjdzie 12 sztuk. Za każdym razem przetrzyj patelnię wilgotną ściereczką. Układaj naleśniki obok siebie na czystym ręczniku, bo gorące w stosie się skleją. Ciasto co jakiś czas zamieszaj, bo semola opada na dno."]},
+  {"timer": 3,
+   "en": ["Melt the honey butter", "Warm the butter and honey together over low heat for about 3 minutes, stirring, until the butter has melted and the mixture foams lightly. Take off the heat and add the orange blossom water."],
+   "pl": ["Rozpuść masło z miodem", "Podgrzewaj masło z miodem na małym ogniu około 3 minut, mieszając, aż masło się rozpuści, a całość lekko się spieni. Zdejmij z ognia i wlej wodę z kwiatu pomarańczy."]},
+  {"timer": null,
+   "en": ["Soak and serve", "Dip the holey side of each pancake in the warm honey butter or spoon it generously over the top. Serve 2 per person, folded or rolled, while they are still warm."],
+   "pl": ["Polej i podaj", "Zanurzaj naleśniki dziurkowaną stroną w ciepłym maśle z miodem albo hojnie je nim polej. Podawaj po 2 na osobę, złożone lub zwinięte, póki są ciepłe."]}
+ ]
+}

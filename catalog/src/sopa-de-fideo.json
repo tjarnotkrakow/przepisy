@@ -1,0 +1,67 @@
+{
+ "slug": "sopa-de-fideo",
+ "category": "Soup",
+ "country": "Mexico",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 25, "rest": 0},
+ "serves": 4,
+ "kcal_est": 420,
+ "en": {
+  "title": "Sopa de fideo",
+  "subtitle": "Tomato soup with thin noodles toasted in oil, served with crema and avocado",
+  "cuisine": "Mexican",
+  "tags": ["pasta", "one pot", "weeknight", "budget"],
+  "intro": "Ask a Mexican what their mother put on the table after school and fideo soup is a likely answer. The trick is to toast the dry noodles in oil until they are the colour of hazelnuts, before any liquid goes in. They taste nutty, stay firmer, and turn a plain tomato broth into a proper supper in under an hour.",
+  "chef_tip": "Do not walk away from the noodles while they toast; they go from golden to burnt in half a minute, and burnt ones make the soup bitter. For a smoky version blend a teaspoon of chipotle in adobo with the tomatoes.",
+  "make_ahead": "The tomato base keeps for 3 days in the fridge or 3 months in the freezer. Toast and add the noodles just before eating, as they go on swelling in the broth.",
+  "pairing": "Agua fresca with lime or hibiscus.",
+  "inspired_by": "Mexican family lunches"
+ },
+ "pl": {
+  "title": "Sopa de fideo",
+  "subtitle": "Zupa pomidorowa z podsmażanym makaronem nitki, z kwaśną śmietaną i awokado",
+  "cuisine": "meksykańska",
+  "tags": ["makaron", "z jednego garnka", "na co dzień", "tanie"],
+  "intro": "Meksykańska pomidorowa z makaronem, taka, jaką dzieci dostają po szkole. Od naszej różni się tym, że suche nitki najpierw smaży się na oleju na orzechowy kolor, a dopiero potem zalewa zmiksowanymi pomidorami i bulionem. Makaron smakuje wtedy trochę jak prażone orzechy i wolniej mięknie. Na wierzch idzie śmietana, awokado i limonka.",
+  "chef_tip": "Nie odchodź od garnka, kiedy makaron się smaży. Od złotego do spalonego mija pół minuty, a przypalone nitki dają zupie gorycz. Jeśli lubisz dymny smak, zmiksuj z pomidorami łyżeczkę chipotle w sosie adobo.",
+  "make_ahead": "Pomidorową bazę możesz trzymać 3 dni w lodówce albo 3 miesiące w zamrażarce. Makaron podsmaż i dodaj tuż przed jedzeniem, bo w zupie cały czas pęcznieje.",
+  "pairing": "Zimna woda z limonką albo napar z hibiskusa z lodem.",
+  "inspired_by": "meksykańskie obiady rodzinne"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [600, "g", "tomatoes", "very ripe, quartered", "pomidory", "bardzo dojrzałe, w ćwiartkach"],
+   [1, "", "onion", "small, about 80 g, quartered", "cebula", "mała, około 80 g, w ćwiartkach"],
+   [2, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [1200, "ml", "vegetable stock", "hot", "bulion warzywny", "gorący"],
+   [3, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [200, "g", "vermicelli", "or fideo no. 1, broken into 3 cm lengths", "makaron nitki", "połamany na kawałki 3 cm"],
+   [1, "tsp", "dried oregano", "Mexican if you have it", "suszone oregano", "najlepiej meksykańskie"],
+   [1, "tsp", "fine sea salt", "less if the stock is salty", "drobna sól morska", "mniej, jeśli bulion jest słony"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [80, "g", "Mexican crema", "or soured cream", "crema mexicana", "albo śmietana 18%"],
+   [1, "", "avocado", "diced", "awokado", "w kostce"],
+   [10, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [1, "", "lime", "cut into 4 wedges", "limonka", "pokrojona w ćwiartki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Blend the tomatoes", "Blend the tomatoes, onion and garlic with 200 ml of the stock until smooth. If you mind skins and seeds, push the purée through a sieve."],
+   "pl": ["Zmiksuj pomidory", "Zmiksuj na gładko pomidory, cebulę i czosnek z 200 ml bulionu. Jeśli przeszkadzają ci skórki i pestki, przetrzyj wszystko przez sito."]},
+  {"timer": 5,
+   "en": ["Toast the noodles", "Heat the oil in a wide pot over medium heat. Add the dry vermicelli and stir all the time for 4–5 minutes, until most of them are hazelnut brown and smell like toast."],
+   "pl": ["Podsmaż makaron", "W szerokim garnku rozgrzej olej na średnim ogniu. Wsyp suchy makaron i cały czas mieszając, smaż 4–5 minut, aż większość nitek zrobi się orzechowa i zapachnie jak grzanka."]},
+  {"timer": 5,
+   "en": ["Fry the tomato purée", "Pour in the blended tomatoes at once; they stop the noodles from burning. Cook for 5 minutes, stirring, until the raw onion smell is gone and the colour deepens from pink to red."],
+   "pl": ["Przesmaż przecier", "Od razu wlej zmiksowane pomidory, żeby makaron się nie przypalił. Gotuj 5 minut, mieszając, aż zniknie zapach surowej cebuli, a przecier z różowego zrobi się czerwony."]},
+  {"timer": 9,
+   "en": ["Simmer the soup", "Add the remaining 1000 ml of hot stock, the oregano and salt. Bring to the boil and simmer gently, half covered, for 7–9 minutes, until the noodles are soft but not falling apart. Loosen with a little hot water if it gets too thick."],
+   "pl": ["Ugotuj zupę", "Wlej pozostałe 1000 ml gorącego bulionu, dodaj oregano i sól. Zagotuj i trzymaj na małym ogniu, pod uchyloną pokrywką, 7–9 minut. Makaron ma być miękki, ale nie rozgotowany. Za gęstą zupę rozrzedź gorącą wodą."]},
+  {"timer": null,
+   "en": ["Serve at once", "Ladle the soup into 4 bowls. Add a spoonful of crema, some avocado and coriander to each, and squeeze over the lime."],
+   "pl": ["Podaj od razu", "Rozlej zupę do 4 misek. Do każdej daj łyżkę śmietany, trochę awokado i kolendry, a na koniec wyciśnij limonkę."]}
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "slug": "urnebes",
+ "category": "Starter",
+ "country": "Serbia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 25, "rest": 70},
+ "serves": 6,
+ "kcal_est": 430,
+ "en": {
+  "title": "Urnebes",
+  "subtitle": "Spicy white cheese and kajmak spread with roasted peppers, served with warm flatbread",
+  "cuisine": "Serbian",
+  "tags": ["dip", "cheese", "spicy", "sharing"],
+  "intro": "The name means pandemonium, which suits a cheese spread this hot and this orange. It belongs to southern Serbia and the grills of Leskovac, where a scoop arrives next to ćevapi or a burger-like pljeskavica. The cheese is only broken up with a fork, so salty crumbs stay in the kajmak, and the paprika colours everything.",
+  "chef_tip": "Do not use a blender: it turns the cheese into a thin paste. Balkan cheeses vary a lot in salt, so taste yours first, and if it is very salty soak it in cold water for 20 minutes and dry it well.",
+  "make_ahead": "It is better after a night in the fridge, when the garlic and chilli have spread through the cheese. It keeps for 4 days in a closed box; stir before serving.",
+  "pairing": "A cold lager, or chilled yoghurt thinned with water if the chilli gets too much.",
+  "inspired_by": "the charcoal grills of Leskovac"
+ },
+ "pl": {
+  "title": "Urnebes",
+  "subtitle": "Ostra pasta z białego sera i kajmaku z pieczoną papryką, podana z ciepłymi podpłomykami",
+  "cuisine": "serbska",
+  "tags": ["pasta i dip", "ser", "ostre", "do dzielenia się"],
+  "intro": "Urnebes znaczy po serbsku tyle, co rwetes albo harmider, i coś w tym jest: pasta jest pomarańczowa, słona i naprawdę ostra. Pochodzi z południa Serbii, a w Leskovacu, który słynie z grilla, nakładają ją do ćevapi i pljeskavicy, czyli dużego mielonego kotleta z rusztu. Ser rozgniata się tylko widelcem, żeby w kajmaku zostały grudki.",
+  "chef_tip": "Blender schowaj, bo zrobi z sera rzadką papkę. Bałkańskie sery bywają bardzo słone, dlatego najpierw spróbuj swojego, a w razie potrzeby namocz go na 20 minut w zimnej wodzie i dobrze osusz.",
+  "make_ahead": "Najlepszy jest następnego dnia, kiedy ser przegryzie się z czosnkiem i chili. W zamkniętym pudełku wytrzyma w lodówce 4 dni; przed podaniem zamieszaj.",
+  "pairing": "Zimny lager, a gdy chili da się we znaki – jogurt rozrzedzony wodą.",
+  "inspired_by": "leskovackie bary z grillem na węgiel"
+ },
+ "ingredients": [
+  {"en": "For the spread", "pl": "Pasta", "items": [
+   [1, "", "red pepper", "about 200 g", "czerwona papryka", "ok. 200 g"],
+   [2, "", "red chillies", "hot, about 20 g each", "czerwone papryczki chili", "ostre, po ok. 20 g"],
+   [300, "g", "Balkan white cheese", "firm; feta also works", "ser bałkański sałatkowy", "zwarty; może być feta"],
+   [150, "g", "kaymak", "Serbian kajmak, at room temperature; or 100 g mascarpone mixed with 50 g sour cream", "kajmak bałkański (kaymak)", "słony, nie krówkowy, w temperaturze pokojowej; zamiennie 100 g mascarpone wymieszane z 50 g kwaśnej śmietany"],
+   [2, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [2, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [1, "tsp", "chilli flakes", "or more, to taste", "płatki chili", "albo więcej, do smaku"],
+   [1, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [6, "", "flatbreads", "lepinje or pitta, about 70 g each", "podpłomyków (płaskich chlebków)", "lepinje albo pity, po ok. 70 g"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Roast the peppers", "Heat the oven to 220°C fan. Lay the whole red pepper and the chillies on a lined tray. Take the chillies out after about 12 minutes, when their skins blister; leave the pepper in for 25 minutes in all, turning it once, until it is black in patches and has collapsed."],
+   "pl": ["Upiecz papryki", "Rozgrzej piekarnik do 220°C z termoobiegiem. Na blaszce z papierem połóż całą czerwoną paprykę i papryczki chili. Chili wyjmij po około 12 minutach, gdy na skórce pojawią się bąble. Papryka potrzebuje łącznie 25 minut; obróć ją raz i piecz, aż miejscami sczernieje i się zapadnie."]},
+  {"timer": 10,
+   "en": ["Peel and chop", "Put the pepper and chillies in a bowl, cover with a plate and leave for 10 minutes. Pull off the skins and scrape out the seeds and juice; wear gloves for the chillies. Chop everything finely and leave it in a sieve while you mix the cheese, because extra liquid makes the spread runny."],
+   "pl": ["Obierz i posiekaj", "Włóż papryki do miski, przykryj talerzem i zostaw na 10 minut. Ściągnij skórkę, usuń pestki i odlej sok; do obierania chili załóż rękawiczki. Wszystko drobno posiekaj i zostaw na sitku na czas rozgniatania sera, bo od nadmiaru soku pasta zrobi się rzadka."]},
+  {"timer": null,
+   "en": ["Crush the cheese", "Crumble the white cheese into a bowl and break it up with a fork, leaving some pieces the size of a pea. Add the kajmak and fold it through until the crumbs are coated."],
+   "pl": ["Rozgnieć ser", "Pokrusz ser do miski i rozgnieć go widelcem, zostawiając trochę grudek wielkości groszku. Dodaj kajmak i wymieszaj, aż oblepi okruchy."]},
+  {"timer": 60,
+   "en": ["Season and chill", "Stir the garlic, sweet paprika, chilli flakes and sunflower oil into the cheese, then fold in the chopped peppers. Taste it: you will hardly ever need salt, but you may want more chilli. Cover and chill for 60 minutes."],
+   "pl": ["Dopraw i schłódź", "Wmieszaj w ser czosnek, słodką paprykę, płatki chili i olej, na końcu posiekane papryki. Spróbuj. Soli prawie nigdy nie trzeba, za to chili może być więcej. Przykryj i włóż do lodówki na 60 minut."]},
+  {"timer": null,
+   "en": ["Warm the bread and serve", "Heat the flatbreads in a dry pan for about 1 minute on each side. Heap the urnebes on a plate or in a shallow bowl and tear the bread at the table. What is left over goes well with grilled meat or in a baked potato."],
+   "pl": ["Podgrzej chlebki i podaj", "Podpłomyki podgrzewaj na suchej patelni, około 1 minuty z każdej strony. Pastę wyłóż na talerz albo do płytkiej miseczki, a chlebki rwij już przy stole. Jeśli coś zostanie, zjedz z mięsem z grilla albo z pieczonym ziemniakiem."]}
+ ]
+}

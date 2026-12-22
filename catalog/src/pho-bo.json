@@ -1,0 +1,85 @@
+{
+ "slug": "pho-bo",
+ "category": "Soup",
+ "country": "Vietnam",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 40, "cook": 215, "rest": 0},
+ "serves": 4,
+ "kcal_est": 610,
+ "en": {
+  "title": "Phở Bò",
+  "subtitle": "Clear beef broth with rice noodles, brisket and thin slices of raw beef",
+  "cuisine": "Vietnamese",
+  "tags": ["clear soup", "beef", "noodles", "slow-cooked"],
+  "intro": "Everything depends on the broth: beef bones simmered for hours with charred ginger and onion, star anise, cassia and black cardamom. It is poured boiling over rice noodles and raw beef, which cooks in the bowl. In Hanoi they add little more than spring onion, lime and chilli; the plate of herbs and sprouts and the bottle of hoisin belong to the south.",
+  "chef_tip": "Ask the butcher for knuckle and leg bones, sawn into pieces: they contain the collagen that gives the broth body. For slices as thin as paper, freeze the sirloin for 30 minutes before cutting it.",
+  "make_ahead": "The broth keeps for 3 days in the fridge or 3 months in the freezer, and the fat lifts off easily once it has set. Slice the raw beef and cook the noodles just before serving.",
+  "pairing": "Light lager or iced green tea.",
+  "inspired_by": "Phở stalls of Hanoi and Saigon"
+ },
+ "pl": {
+  "title": "Phở bò",
+  "subtitle": "Klarowny bulion wołowy z makaronem ryżowym, mostkiem i cienkimi plasterkami wołowiny",
+  "cuisine": "wietnamska",
+  "tags": ["zupa czysta", "wołowina", "kluski i nudle", "długo gotowane"],
+  "intro": "W phở najważniejszy jest bulion: kości wołowe gotują się kilka godzin z przypalonym imbirem i cebulą, anyżem, kasją i czarnym kardamonem. Wrzącym wywarem zalewa się makaron i surową wołowinę, która dochodzi dopiero w misce. W Hanoi dodają do tego niewiele więcej niż dymkę, limonkę i chili. Talerz ziół, kiełki i sos hoisin to zwyczaj z południa.",
+  "chef_tip": "Poproś rzeźnika o kości stawowe i goleniowe, pocięte na kawałki. Mają dużo kolagenu i to dzięki nim bulion będzie treściwy. Rostbef włóż na 30 minut do zamrażarki, wtedy pokroisz go na plasterki cienkie jak papier.",
+  "make_ahead": "Bulion postoi 3 dni w lodówce albo 3 miesiące w zamrażarce, a zastygły tłuszcz łatwo z niego zdejmiesz. Surową wołowinę pokrój i makaron ugotuj tuż przed podaniem.",
+  "pairing": "Jasny lager albo mrożona zielona herbata.",
+  "inspired_by": "uliczne bary z phở w Hanoi i Sajgonie"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Bulion", "items": [
+   [1500, "g", "beef bones", "knuckle and leg, sawn into pieces", "kości wołowe", "stawowe i goleniowe, pocięte na kawałki"],
+   [300, "g", "beef brisket", "in one piece", "mostek wołowy", "w jednym kawałku"],
+   [3500, "ml", "water", "plus more for blanching the bones", "woda", "oraz dodatkowa do obgotowania kości"],
+   [80, "g", "fresh ginger", "unpeeled, halved lengthways", "świeży imbir", "nieobrany, przekrojony wzdłuż na pół"],
+   [2, "", "brown onions", "halved", "cebule", "przekrojone na pół"],
+   [3, "", "star anise", "", "gwiazdki anyżu", ""],
+   [1, "", "cassia bark", "one 8 cm piece, or a cinnamon stick", "kawałek kory kasji", "długości 8 cm, może być też laska cynamonu"],
+   [2, "", "black cardamom pods", "lightly crushed", "strąki czarnego kardamonu", "lekko rozgniecione"],
+   [1, "tbsp", "coriander seeds", "", "kolendra w ziarnach", ""],
+   [3, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [1, "tbsp", "rock sugar", "or ordinary sugar", "cukier w kryształach (rock sugar)", "albo zwykły"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the bowls", "pl": "Do misek", "items": [
+   [300, "g", "dried flat rice noodles (phở)", "", "suchy makaron ryżowy wstążki (phở)", ""],
+   [250, "g", "sirloin steak", "slightly frozen, sliced paper-thin", "rostbef wołowy", "lekko zmrożony, pokrojony na bardzo cienkie plasterki"],
+   [3, "", "spring onions", "finely sliced", "dymki", "drobno pokrojone"],
+   [30, "g", "fresh coriander", "", "świeża kolendra", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [30, "g", "Thai basil", "", "bazylia tajska", ""],
+   [100, "g", "bean sprouts", "", "kiełki fasoli mung", ""],
+   [1, "", "red chilli", "sliced", "czerwona papryczka chili", "pokrojona w plasterki"],
+   [null, "", "lime wedges", "", "cząstki limonki", ""],
+   [null, "", "hoisin sauce", "", "sos hoisin", ""],
+   [null, "", "sriracha", "", "sriracha", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Blanch the bones", "Put the bones in a large pot, cover with cold water, bring to the boil and boil hard for 10–15 minutes. Drain, throw the water away, rinse the bones well under the tap and wash the pot. This keeps the broth clear."],
+   "pl": ["Obgotuj kości", "Włóż kości do dużego garnka, zalej zimną wodą, zagotuj i gotuj na dużym ogniu 10–15 minut. Wodę wylej, kości dokładnie opłucz pod kranem, a garnek umyj. Dzięki temu bulion będzie klarowny."]},
+  {"timer": 10,
+   "en": ["Char the ginger and onions", "Lay the ginger and onions cut side down in a dry cast-iron pan over a high heat, or under a very hot grill, for 8–10 minutes, until black in places. Rinse off the loose soot."],
+   "pl": ["Przypal imbir i cebulę", "Połóż imbir i cebulę przekrojoną stroną na suchej żeliwnej patelni i trzymaj na dużym ogniu 8–10 minut, aż miejscami sczernieją. Możesz też użyć mocno rozgrzanego grilla w piekarniku. Spłucz luźną sadzę."]},
+  {"timer": 2,
+   "en": ["Toast the spices", "Toast the star anise, cassia, cardamom and coriander seeds in a dry pan over a medium heat for about 2 minutes, until fragrant. Tie them up in a piece of muslin or put them in a spice ball."],
+   "pl": ["Upraż przyprawy", "Praż anyż, kasję, kardamon i kolendrę na suchej patelni na średnim ogniu ok. 2 minut, aż zaczną pachnieć. Zawiąż je w gazie albo włóż do zaparzacza do herbaty."]},
+  {"timer": 180,
+   "en": ["Simmer the broth", "Return the bones to the pot with the brisket, ginger and onions and pour in 3500 ml of cold water. Bring slowly to the boil, skim, and add the spices, rock sugar and salt. Simmer uncovered for 3 hours, so gently that only a few bubbles rise. Take out the brisket after 2 hours, when it is tender, and leave it to cool."],
+   "pl": ["Ugotuj bulion", "Włóż kości z powrotem do garnka, dodaj mostek, imbir i cebulę, wlej 3500 ml zimnej wody. Powoli doprowadź do wrzenia, zbierz szumowiny, dodaj przyprawy, cukier i sól. Gotuj 3 godziny bez przykrycia tak, żeby bulion tylko pyrkał. Mostek wyjmij po 2 godzinach, gdy będzie miękki, i ostudź."]},
+  {"timer": null,
+   "en": ["Strain and season", "Strain the broth through a fine sieve lined with muslin and skim off most of the fat. There should be about 2 litres. Stir in the fish sauce and taste: it should be a little too salty, because the noodles are bland. Slice the brisket thinly."],
+   "pl": ["Przecedź i dopraw", "Przecedź bulion przez gęste sito wyłożone gazą i zbierz większość tłuszczu. Powinno go zostać ok. 2 litrów. Dodaj sos rybny i spróbuj: bulion ma być odrobinę za słony, bo makaron jest mdły. Mostek pokrój w cienkie plastry."]},
+  {"timer": 20,
+   "en": ["Prepare the noodles", "Soak the noodles in cold water for 20 minutes. Drain and cook in boiling water for 30–60 seconds, until just tender. Divide them between 4 large warmed bowls and lay the brisket and the raw sirloin on top in a single layer."],
+   "pl": ["Przygotuj makaron", "Zalej makaron zimną wodą i zostaw na 20 minut. Odcedź i gotuj we wrzątku 30–60 sekund, tylko do miękkości. Rozłóż do 4 dużych, podgrzanych misek. Na wierzchu ułóż w jednej warstwie mostek i surowy rostbef."]},
+  {"timer": null,
+   "en": ["Pour over the broth and serve", "Bring the broth to a rolling boil and ladle about 450 ml into each bowl, pouring it straight on to the raw beef so that it cooks through. Scatter over the spring onions and coriander. Serve at once with the basil, bean sprouts, chilli, lime, hoisin and sriracha."],
+   "pl": ["Zalej bulionem i podaj", "Mocno zagotuj bulion i wlej po ok. 450 ml do każdej miski, prosto na surową wołowinę, żeby się ścięła. Posyp dymką i kolendrą. Od razu podaj z bazylią, kiełkami, chili, limonką, sosem hoisin i srirachą."]}
+ ]
+}

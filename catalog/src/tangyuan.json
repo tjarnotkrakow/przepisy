@@ -1,0 +1,70 @@
+{
+ "slug": "tangyuan",
+ "category": "Dessert",
+ "country": "China",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 25, "rest": 30},
+ "serves": 4,
+ "kcal_est": 480,
+ "en": {
+  "title": "Tangyuan",
+  "subtitle": "Sticky rice balls with black sesame filling in ginger syrup",
+  "cuisine": "Chinese",
+  "tags": ["dumplings", "festive", "winter"],
+  "intro": "Chinese families eat these sticky rice balls at the winter solstice and at the Lantern Festival, which closes the New Year celebrations. The round shape and the name both bring to mind reunion, so they are a dish for sharing at home. The outside is soft and chewy, and the middle runs with sweet, nutty black sesame.",
+  "chef_tip": "You can make the sesame paste yourself: toast 70 g of black sesame seeds in a dry pan, then grind them in a coffee grinder until they turn into an oily paste. If the dough cracks while you shape it, work in a teaspoon of warm water.",
+  "make_ahead": "Freeze the raw balls on a tray, then move them to a bag, where they keep for up to 2 months. Cook them from frozen, 2–3 minutes longer than fresh ones.",
+  "pairing": "Jasmine or chrysanthemum tea, unsweetened, because there is enough sugar in the bowl.",
+  "inspired_by": "Chinese home cooking for the Lantern Festival and the winter solstice"
+ },
+ "pl": {
+  "title": "Tangyuan",
+  "subtitle": "Kulki z kleistego ryżu z czarnym sezamem w syropie imbirowym",
+  "cuisine": "chińska",
+  "tags": ["pierożki", "na święta", "zima"],
+  "intro": "W Chinach te ryżowe kulki gotuje się na przesilenie zimowe i na Święto Lampionów, które kończy obchody Nowego Roku. Okrągły kształt i sama nazwa kojarzą się ze spotkaniem rodziny, dlatego jada się je w rodzinnym gronie. Ciasto jest miękkie i ciągnące, a ze środka wypływa słodkie nadzienie z czarnego sezamu, w smaku trochę jak orzechy.",
+  "chef_tip": "Pastę sezamową możesz zrobić w domu: upraż 70 g czarnego sezamu na suchej patelni i miel go w młynku do kawy, aż puści olej. Jeśli ciasto pęka przy lepieniu, zagnieć je z łyżeczką ciepłej wody.",
+  "make_ahead": "Surowe kulki zamroź na tacy, a potem przełóż do woreczka – wytrzymają do 2 miesięcy. Wrzucaj je na wrzątek bez rozmrażania i gotuj 2–3 minuty dłużej niż świeże.",
+  "pairing": "Herbata jaśminowa albo napar z chryzantemy, bez cukru, bo deser jest już wystarczająco słodki.",
+  "inspired_by": "chińska kuchnia domowa na Święto Lampionów i przesilenie zimowe"
+ },
+ "ingredients": [
+  {"en": "For the black sesame filling", "pl": "Nadzienie sezamowe", "items": [
+   [70, "g", "black sesame paste", "unsweetened", "pasta z czarnego sezamu", "niesłodzona"],
+   [40, "g", "icing sugar", "", "cukier puder", ""],
+   [40, "g", "unsalted butter", "soft", "masło", "miękkie"]
+  ]},
+  {"en": "For the rice flour dough", "pl": "Ciasto", "items": [
+   [200, "g", "glutinous rice flour", "not ordinary rice flour", "mąka z ryżu kleistego", "nie zwykła mąka ryżowa"],
+   [160, "ml", "water", "hot, about 85°C", "woda", "gorąca, około 85°C"],
+   [10, "g", "glutinous rice flour", "for dusting", "mąka z ryżu kleistego", "do podsypania"]
+  ]},
+  {"en": "For the ginger syrup", "pl": "Syrop imbirowy", "items": [
+   [1000, "ml", "water", "plus a large pan of water for boiling the balls", "woda", "plus duży garnek wody do gotowania kulek"],
+   [40, "g", "fresh ginger", "peeled and thinly sliced", "świeży imbir", "obrany, w cienkich plasterkach"],
+   [80, "g", "rock sugar", "or white sugar", "cukier w kryształach (rock sugar)", "kandyz albo zwykły biały"],
+   [1, "tbsp", "goji berries", "optional", "jagody goji", "opcjonalnie"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the filling", "Mix the sesame paste, icing sugar and soft butter until smooth. If the mixture is too loose to shape, chill it for a few minutes. Roll it into 16 small balls, a heaped teaspoon each, and freeze for 30 minutes, until hard. Firm filling is much easier to wrap."],
+   "pl": ["Zrób nadzienie", "Utrzyj pastę sezamową z cukrem pudrem i miękkim masłem na gładką masę. Jeśli jest za luźna, włóż ją na kilka minut do lodówki. Utocz 16 małych kulek, każdą z czubatej łyżeczki masy, i włóż na 30 minut do zamrażarki, aż stwardnieją. Twarde nadzienie dużo łatwiej oblepić ciastem."]},
+  {"timer": null,
+   "en": ["Knead the dough", "Put the 200 g rice flour in a bowl and pour in the hot water in stages, stirring with chopsticks or a spoon. When it is cool enough to handle, knead for 3–4 minutes, until smooth and as soft as an earlobe. Cover with a damp cloth so it does not dry out."],
+   "pl": ["Zagnieć ciasto", "Wsyp do miski 200 g mąki z ryżu kleistego i partiami wlewaj gorącą wodę, mieszając pałeczkami albo łyżką. Gdy ciasto przestanie parzyć, zagniataj je 3–4 minuty, aż będzie gładkie i miękkie jak płatek ucha. Przykryj wilgotną ściereczką, żeby nie obeschło."]},
+  {"timer": null,
+   "en": ["Fill the balls", "Divide the dough into 16 pieces and roll them into balls. Flatten one into a disc about 5 cm wide, put a frozen ball of filling in the middle, draw the dough up around it and pinch shut. Roll between your palms until smooth and set on a tray dusted with the remaining rice flour."],
+   "pl": ["Ulep kulki", "Podziel ciasto na 16 części i utocz z nich kulki. Każdą rozpłaszcz na krążek o średnicy około 5 cm, połóż na środku zamrożone nadzienie, otul je ciastem i dokładnie zlep. Wygładź kulkę w dłoniach i odłóż na tacę podsypaną resztą mąki."]},
+  {"timer": 10,
+   "en": ["Simmer the syrup", "Bring the 1000 ml water to a boil with the ginger and sugar. Simmer over a low heat for 10 minutes, until it tastes clearly of ginger. Add the goji berries for the last 2 minutes and keep the syrup hot."],
+   "pl": ["Ugotuj syrop", "Zagotuj 1000 ml wody z imbirem i cukrem. Gotuj na małym ogniu 10 minut, aż syrop nabierze wyraźnego smaku imbiru. Na 2 minuty przed końcem wrzuć jagody goji. Gotowy syrop trzymaj na ciepło."]},
+  {"timer": 6,
+   "en": ["Boil the tangyuan", "Bring a large pan of water to a boil. Lower in 8 balls and push them gently with the back of a spoon straight away, so they do not stick to the bottom. When they float, after 3–4 minutes, cook them for 2 minutes more. Cook the second batch the same way."],
+   "pl": ["Ugotuj tangyuan", "Zagotuj wodę w dużym garnku. Włóż 8 kulek i od razu porusz je delikatnie grzbietem łyżki, żeby nie przywarły do dna. Gdy wypłyną, po 3–4 minutach, gotuj je jeszcze 2 minuty. Tak samo ugotuj drugą partię."]},
+  {"timer": null,
+   "en": ["Serve in the syrup", "Move the balls to bowls with a slotted spoon, four per person, and pour over the hot syrup. Let them stand for 2–3 minutes before eating: the filling is liquid and very hot."],
+   "pl": ["Podaj w syropie", "Przełóż kulki łyżką cedzakową do miseczek, po cztery na osobę, i zalej gorącym syropem. Odczekaj 2–3 minuty, zanim zaczniesz jeść, bo nadzienie jest płynne i bardzo gorące."]}
+ ]
+}

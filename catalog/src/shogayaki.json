@@ -1,0 +1,75 @@
+{
+ "slug": "shogayaki",
+ "category": "Main",
+ "country": "Japan",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 25, "rest": 20},
+ "serves": 2,
+ "kcal_est": 740,
+ "en": {
+  "title": "Shogayaki (Ginger Pork)",
+  "subtitle": "Thin slices of pork loin in a ginger and soy glaze, with raw cabbage and rice",
+  "cuisine": "Japanese",
+  "tags": ["pork", "weeknight", "rice", "high protein"],
+  "intro": "Canteens, lunch boxes and family kitchens all over Japan rely on this one. The pork spends about four minutes in the pan, and the sauce of ginger, soy, mirin and sake reduces around it until it clings. The heap of raw cabbage on the side is part of the dish: it is cool, crunchy and soaks up what is left of the glaze.",
+  "chef_tip": "Put the pork in the freezer for 30 minutes and it will be easy to slice thinly at home. Snip the strip of fat along the edge in two or three places, or the slices will curl up in the pan.",
+  "make_ahead": "The sauce can be mixed 2 days ahead and kept in the fridge. Cooked shogayaki is good cold in a lunch box the next day, with the cabbage packed separately.",
+  "pairing": "Miso soup and green tea at lunch, a cold lager in the evening.",
+  "inspired_by": "Japanese weekday home cooking"
+ },
+ "pl": {
+  "title": "Shogayaki (wieprzowina z imbirem)",
+  "subtitle": "Cienkie plastry schabu w sosie imbirowo-sojowym, z surową kapustą i ryżem",
+  "cuisine": "japońska",
+  "tags": ["wieprzowina", "na co dzień", "ryż", "dużo białka"],
+  "intro": "Schab po japońsku na szybki obiad: mięso jest na patelni jakieś cztery minuty, a sos sojowy z imbirem, mirinem i sake zdąży w tym czasie zgęstnieć i oblepić plastry. W Japonii shogayaki jada się w stołówkach, w domu i z pudełka w pracy. Góra surowej kapusty obok nie jest ozdobą: chrupie, odświeża i zbiera resztę sosu z talerza.",
+  "chef_tip": "Włóż schab na 30 minut do zamrażarki, wtedy bez trudu pokroisz go w cienkie plastry. Pasek tłuszczu na brzegu natnij w dwóch, trzech miejscach, żeby mięso nie zwijało się na patelni.",
+  "make_ahead": "Sos możesz wymieszać 2 dni wcześniej i trzymać w lodówce. Shogayaki smakuje też na zimno, więc nadaje się do pudełka; kapustę zapakuj osobno.",
+  "pairing": "Do obiadu zupa miso i zielona herbata, wieczorem zimny lager.",
+  "inspired_by": "japońska kuchnia domowa na co dzień"
+ },
+ "ingredients": [
+  {"en": "For the rice and cabbage", "pl": "Ryż i kapusta", "items": [
+   [150, "g", "short-grain rice", "Japanese type", "ryż krótkoziarnisty", "taki jak do sushi"],
+   [200, "ml", "water", "", "woda", ""],
+   [200, "g", "white cabbage", "a tender piece, without the core", "biała kapusta", "delikatna, bez głąba"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [25, "g", "fresh ginger", "peeled", "świeży imbir", "obrany"],
+   [2.5, "tbsp", "soy sauce", "", "sos sojowy", ""],
+   [2, "tbsp", "mirin", "", "mirin", ""],
+   [2, "tbsp", "sake", "or dry white wine", "sake", "albo wytrawne białe wino"],
+   [1, "tsp", "caster sugar", "", "cukier drobny do wypieków", ""]
+  ]},
+  {"en": "For the pork", "pl": "Mięso", "items": [
+   [320, "g", "pork loin", "cut into slices 3–4 mm thick", "schab bez kości", "pokrojony w plastry grubości 3–4 mm"],
+   [1, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [1.5, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [1, "", "onion", "sliced into 5 mm wedges", "cebula", "pokrojona w piórka grubości 5 mm"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 32,
+   "en": ["Cook the rice", "Rinse the rice in several changes of water and drain it. Put it in a small pan with the 200 ml water and soak for 20 minutes. Bring to the boil, cover, turn the heat right down and cook for 12 minutes. Take off the heat and leave covered until the pork is ready, at least 10 minutes."],
+   "pl": ["Ugotuj ryż", "Przepłucz ryż kilka razy i odcedź. Wsyp do małego garnka, wlej 200 ml wody i zostaw na 20 minut. Zagotuj, przykryj, zmniejsz ogień do minimum i gotuj 12 minut. Zdejmij z ognia i nie podnoś pokrywki, dopóki mięso nie będzie gotowe – ryż musi dojść co najmniej 10 minut."]},
+  {"timer": 5,
+   "en": ["Shred the cabbage", "Cut the cabbage into the thinnest threads you can manage; a mandoline helps. Leave in very cold water for 5 minutes, then drain and dry well. It turns crisp and loses its sharp smell."],
+   "pl": ["Poszatkuj kapustę", "Pokrój kapustę w cieniutkie nitki, najłatwiej na mandolinie. Włóż ją na 5 minut do bardzo zimnej wody, odcedź i dobrze osusz. Będzie krucha i straci ostry zapach."]},
+  {"timer": null,
+   "en": ["Mix the sauce", "Grate the ginger finely into a bowl, juice and all; you need about 1 heaped tablespoon. Stir in the soy sauce, mirin, sake and sugar."],
+   "pl": ["Wymieszaj sos", "Zetrzyj imbir na drobnej tarce razem z sokiem, powinna wyjść około 1 czubata łyżka. Dodaj sos sojowy, mirin, sake i cukier, wymieszaj."]},
+  {"timer": null,
+   "en": ["Dust the pork", "Pat the pork slices dry and dust them with the flour through a small sieve, on both sides. The layer should be barely visible: it keeps the meat tender and helps the sauce to stick."],
+   "pl": ["Oprósz mięso", "Osusz plastry schabu i oprósz je z obu stron mąką przez małe sitko. Warstwa ma być ledwo widoczna. Dzięki niej mięso nie wyschnie, a sos będzie się go trzymał."]},
+  {"timer": 6,
+   "en": ["Fry the onion and pork", "Heat half the rapeseed oil in a large frying pan over medium-high heat, fry the onion for 3 minutes until lightly browned and take it out. Add the remaining oil and lay in the pork without overlapping, in two batches if need be. Fry for about 1 minute on each side, until it is no longer pink."],
+   "pl": ["Podsmaż cebulę i mięso", "Na dużej patelni rozgrzej połowę oleju na dość dużym ogniu. Smaż cebulę 3 minuty, aż się lekko zrumieni, i zdejmij ją na talerz. Dolej resztę oleju i ułóż plastry schabu jeden obok drugiego, w razie potrzeby w dwóch partiach. Smaż około 1 minuty z każdej strony, aż mięso przestanie być różowe."]},
+  {"timer": 2,
+   "en": ["Glaze", "Return the onion and all the pork to the pan and pour in the sauce. Let it bubble for 1–2 minutes, turning the slices, until the sauce is shiny and coats the meat. Stop there; thin loin dries out quickly."],
+   "pl": ["Zredukuj sos", "Włóż z powrotem cebulę i całe mięso, wlej sos. Gotuj na dużym ogniu 1–2 minuty, obracając plastry, aż sos zacznie błyszczeć i oblepi mięso. Na tym skończ, bo cienki schab szybko robi się suchy."]},
+  {"timer": null,
+   "en": ["Serve", "Fluff up the rice with a fork and divide it between two bowls. Heap the cabbage on two plates, lean the pork against it and spoon over the onion and the rest of the glaze."],
+   "pl": ["Podaj", "Spulchnij ryż widelcem i nałóż do dwóch miseczek. Na talerzach usyp kopczyki kapusty, oprzyj o nie mięso, a na wierzch wyłóż cebulę z resztą sosu z patelni."]}
+ ]
+}

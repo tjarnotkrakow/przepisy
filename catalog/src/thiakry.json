@@ -1,0 +1,67 @@
+{
+ "slug": "thiakry",
+ "category": "Dessert",
+ "country": "Senegal",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 5, "rest": 145},
+ "serves": 6,
+ "kcal_est": 350,
+ "en": {
+  "title": "Thiakry",
+  "subtitle": "Chilled millet couscous in sweet yoghurt with nutmeg, raisins and coconut",
+  "cuisine": "Senegalese",
+  "tags": ["no-bake", "make ahead", "ramadan", "coconut"],
+  "intro": "Somewhere between a dessert and a drinkable breakfast, thiakry is small chewy grains of millet in cold, sweetened soured milk. Senegalese families make it by the bucket for naming ceremonies and feast days, and street stalls sell it in plastic cups. Nutmeg is the spice you notice first, then the tang of the yoghurt.",
+  "chef_tip": "Millet couscous is sold online and in African shops, sometimes labelled thiéré. With ordinary wheat couscous, use the same weight; the result is softer and milder. Do not use whole millet grain, which stays hard once chilled.",
+  "make_ahead": "It keeps for 3 days in the fridge. The grains go on swelling, so stir in a few spoonfuls of milk before you serve it.",
+  "pairing": "Ataya, Senegalese green tea with mint and a lot of sugar, or plain mint tea.",
+  "inspired_by": "Family celebrations in Dakar"
+ },
+ "pl": {
+  "title": "Thiakry",
+  "subtitle": "Schłodzony kuskus z prosa w słodkim jogurcie z gałką muszkatołową, rodzynkami i kokosem",
+  "cuisine": "senegalska",
+  "tags": ["bez pieczenia", "do zrobienia wcześniej", "ramadan", "kokos"],
+  "intro": "Trochę deser, a trochę śniadanie: sprężyste ziarenka prosa w zimnym, posłodzonym zsiadłym mleku. Na święta i uroczystości nadania imienia dziecku robi się w Senegalu całe wiadra thiakry, a na ulicy kupuje się je w plastikowych kubkach. Najpierw czuć gałkę muszkatołową, zaraz potem kwaskowaty jogurt.",
+  "chef_tip": "Kuskus z prosa (jaglany) kupisz w sklepach ze zdrową żywnością i w internecie. Możesz też wziąć tyle samo zwykłego kuskusu, deser będzie wtedy delikatniejszy i bardziej miękki. Kasza jaglana się nie nadaje, bo po schłodzeniu twardnieje.",
+  "make_ahead": "W lodówce postoi 3 dni. Kuskus cały czas pęcznieje, więc przed podaniem wmieszaj kilka łyżek mleka.",
+  "pairing": "Ataya, czyli senegalska zielona herbata z miętą i dużą ilością cukru, albo zwykła herbata miętowa.",
+  "inspired_by": "rodzinne uroczystości w Dakarze"
+ },
+ "ingredients": [
+  {"en": "For the millet", "pl": "Kuskus", "items": [
+   [150, "g", "millet couscous", "precooked; or ordinary couscous", "kuskus z prosa", "błyskawiczny; może być zwykły kuskus"],
+   [220, "ml", "water", "", "woda", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [20, "g", "unsalted butter", "", "masło", ""]
+  ]},
+  {"en": "For the cream", "pl": "Krem", "items": [
+   [400, "g", "plain yoghurt", "full-fat, chilled", "jogurt naturalny", "pełnotłusty, schłodzony"],
+   [150, "g", "crème fraîche", "or thick 18% soured cream", "crème fraîche", "albo gęsta śmietana 18%"],
+   [100, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [60, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [0.5, "tsp", "nutmeg", "freshly grated, plus a little for the top", "gałka muszkatołowa", "świeżo starta, plus szczypta na wierzch"],
+   [50, "g", "raisins", "", "rodzynki", ""],
+   [30, "g", "desiccated coconut", "", "wiórki kokosowe", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Swell the couscous", "Bring the water to the boil with the salt. Put the millet couscous in a wide bowl, pour the boiling water over it, cover with a plate and leave for 10 minutes. The grains should be tender but springy; if they are still hard, add 2 tablespoons of hot water and wait a little longer."],
+   "pl": ["Zaparz kuskus", "Zagotuj wodę z solą. Kuskus wsyp do szerokiej miski, zalej wrzątkiem i przykryj talerzem na 10 minut. Ziarenka mają być miękkie, ale sprężyste. Jeśli nadal są twarde, dolej 2 łyżki gorącej wody i jeszcze chwilę odczekaj."]},
+  {"timer": 15,
+   "en": ["Butter and cool", "Add the butter and work it through with a fork until it has melted and every lump is gone. Spread the couscous out and leave it for 15 minutes, until it is no longer warm, as heat would split the yoghurt."],
+   "pl": ["Dodaj masło i ostudź", "Włóż masło i rozcieraj kuskus widelcem, aż się roztopi, a wszystkie grudki znikną. Rozłóż go cienką warstwą i zostaw na 15 minut, żeby wystygł, bo od ciepłego jogurt by się zwarzył."]},
+  {"timer": null,
+   "en": ["Whisk the cream", "In a large bowl whisk the yoghurt, crème fraîche, milk, sugar, vanilla and nutmeg for about a minute, until the sugar has dissolved."],
+   "pl": ["Rozmieszaj krem", "W dużej misce wymieszaj trzepaczką jogurt, crème fraîche, mleko, cukier, ekstrakt waniliowy i gałkę. Po mniej więcej minucie cukier powinien się rozpuścić."]},
+  {"timer": null,
+   "en": ["Combine", "Stir the cooled couscous into the cream with the raisins and 20 g of the coconut. It will look too thin now; the millet drinks up a good part of the liquid as it chills."],
+   "pl": ["Połącz wszystko", "Do kremu wsyp zimny kuskus, rodzynki i 20 g wiórków, wymieszaj. Na razie całość wyda się za rzadka, ale w lodówce kuskus wchłonie sporo płynu."]},
+  {"timer": 120,
+   "en": ["Chill and serve", "Cover and chill for 2 hours. Stir, spoon into 6 glasses and finish with the remaining 10 g of coconut and a little more nutmeg."],
+   "pl": ["Schłodź i podaj", "Przykryj i wstaw do lodówki na 2 godziny. Zamieszaj, rozłóż do 6 szklaneczek i posyp pozostałymi 10 g wiórków oraz szczyptą gałki."]}
+ ]
+}

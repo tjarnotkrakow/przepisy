@@ -1,0 +1,71 @@
+{
+ "slug": "pirog-bilgorajski",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 35, "cook": 95, "rest": 30},
+ "serves": 8,
+ "kcal_est": 510,
+ "en": {
+  "title": "Piróg Biłgorajski",
+  "subtitle": "Baked buckwheat, potato and curd cheese with dried mint, cut into slabs",
+  "cuisine": "Polish",
+  "tags": ["porridge", "potatoes", "oven", "make ahead"],
+  "intro": "Forget the dumplings: around Biłgoraj, in the Lublin region, a piróg is a heavy, savoury bake that you slice like bread. Roasted buckwheat, potatoes and curd cheese are bound with eggs and cream, and dried mint gives it an unexpected freshness. This is the “bald” kind, baked without a layer of yeast dough around it.",
+  "chef_tip": "Cook the buckwheat until just tender and dry, and let the potatoes steam off well. A wet mixture will still bake and taste right, but it will crumble under the knife.",
+  "make_ahead": "It keeps for 4 days in the fridge and slices best when cold. Fry thick slices in butter until both sides are crisp.",
+  "pairing": "Cold sour milk, kefir or buttermilk; mint tea also suits it.",
+  "inspired_by": "country baking from the Biłgoraj area"
+ },
+ "pl": {
+  "title": "Piróg biłgorajski",
+  "subtitle": "Zapiekana kasza gryczana z ziemniakami, twarogiem i suszoną miętą, krojona w grube plastry",
+  "cuisine": "polska",
+  "tags": ["kasza", "ziemniaki", "z piekarnika", "do zrobienia wcześniej"],
+  "intro": "Pod Biłgorajem piróg kroi się jak chleb i niczego się nie lepi. To ciężki, sycący wypiek z kaszy gryczanej, ziemniaków i twarogu, w którym najbardziej zaskakuje suszona mięta. Tu w wersji „łysej”, czyli bez drożdżowej skorupki. Na ciepło je się go ze śmietaną, na zimno popija mlekiem.",
+  "chef_tip": "Pilnuj, żeby kasza była sypka, a ziemniaki dobrze odparowane. Mokra masa też się upiecze, ale piróg rozpadnie się przy krojeniu.",
+  "make_ahead": "W lodówce wytrzyma 4 dni, a zimny kroi się najrówniej. Grube plastry odsmaż na maśle na chrupko z obu stron.",
+  "pairing": "Zsiadłe mleko, kefir albo maślanka, a do ciepłego także herbata z mięty.",
+  "inspired_by": "wiejskie wypieki z okolic Biłgoraja"
+ },
+ "ingredients": [
+  {"en": "For the bake", "pl": "Piróg", "items": [
+   [300, "g", "buckwheat groats", "", "kasza gryczana palona", ""],
+   [600, "ml", "water", "for the buckwheat", "woda", "do kaszy"],
+   [1000, "g", "floury potatoes", "peeled", "ziemniaki mączyste", "obrane"],
+   [1500, "ml", "cold water", "for the potatoes", "zimna woda", "do ziemniaków"],
+   [500, "g", "twaróg", "", "twaróg półtłusty", ""],
+   [4, "", "eggs", "", "jajka", ""],
+   [200, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [2, "tbsp", "dried mint", "", "suszona mięta", ""],
+   [3, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [80, "g", "unsalted butter", "", "masło", ""],
+   [2, "tbsp", "breadcrumbs", "for the tin", "bułka tarta", "do blaszki"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [200, "g", "sour cream", "", "kwaśna śmietana 18%", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Boil the potatoes", "Cut the potatoes into even pieces, cover with the cold water, add 1 teaspoon of the salt and boil for 20–25 minutes, until soft. Drain, return to the hot pot for a minute to steam dry, then mash and leave to cool."],
+   "pl": ["Ugotuj ziemniaki", "Ziemniaki pokrój na równe kawałki, zalej zimną wodą, dodaj 1 łyżeczkę soli i gotuj 20–25 minut do miękkości. Odcedź, odparuj przez chwilę w gorącym garnku, utłucz i zostaw do przestygnięcia."]},
+  {"timer": 15,
+   "en": ["Cook the buckwheat", "Meanwhile, bring the 600 ml of water to the boil with another teaspoon of salt. Tip in the buckwheat, cover and cook over the lowest heat for 15 minutes, until the water has been absorbed. Turn off the heat and fork through the grains so they cool and dry."],
+   "pl": ["Ugotuj kaszę", "W tym samym czasie zagotuj 600 ml wody z kolejną łyżeczką soli. Wsyp kaszę, przykryj i gotuj na najmniejszym ogniu 15 minut, aż wchłonie całą wodę. Wyłącz palnik i przegarnij ziarna widelcem, żeby przestygły i przeschły."]},
+  {"timer": null,
+   "en": ["Heat the oven and prepare the tin", "Heat the oven to 170°C fan. Melt the butter. Brush a deep 20 × 30 cm tin with a little of it, then dust with the breadcrumbs and shake out the excess."],
+   "pl": ["Przygotuj blaszkę", "Nagrzej piekarnik do 170°C z termoobiegiem. Roztop masło. Odrobiną posmaruj głęboką blaszkę 20 × 30 cm, wysyp ją bułką tartą i strząśnij nadmiar."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Crumble the twaróg into a very large bowl. Add the potatoes, buckwheat, 200 g of soured cream, mint, pepper, the last teaspoon of salt and most of the butter, keeping 2 tablespoons back. Taste now, before the raw eggs go in: buckwheat takes a lot of salt. Add the eggs and mix with your hands to an even, heavy mass."],
+   "pl": ["Wyrób masę", "Pokrusz twaróg do bardzo dużej miski. Dodaj ziemniaki, kaszę, 200 g śmietany, miętę, pieprz, ostatnią łyżeczkę soli i masło, ale 2 łyżki masła zostaw na wierzch. Spróbuj teraz, zanim dodasz surowe jajka, bo gryka lubi sól. Wbij jajka i wyrób ręką jednolitą, ciężką masę."]},
+  {"timer": 70,
+   "en": ["Bake until brown", "Press the mixture firmly into the tin so there are no air pockets, smooth the top with a wet spoon and pour over the reserved butter. Bake for 65–70 minutes, until the top is a deep brown and the edges come away from the tin."],
+   "pl": ["Upiecz na brązowo", "Przełóż masę do blaszki i mocno ugnieć, żeby nie zostały puste miejsca. Wygładź wierzch mokrą łyżką i polej odłożonym masłem. Piecz 65–70 minut, aż góra mocno się zrumieni, a brzegi zaczną odchodzić od formy."]},
+  {"timer": 30,
+   "en": ["Rest and slice", "Leave in the tin for at least 30 minutes; straight from the oven it is too soft to cut. Slice into 8 thick slabs and serve warm with the remaining 200 g of soured cream."],
+   "pl": ["Odczekaj i pokrój", "Zostaw piróg w blaszce co najmniej na 30 minut, bo prosto z pieca jest za miękki do krojenia. Podziel na 8 grubych kawałków i podaj ciepły, z pozostałymi 200 g śmietany."]}
+ ]
+}

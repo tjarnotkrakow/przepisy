@@ -1,0 +1,68 @@
+{
+ "slug": "panzanella",
+ "category": "Starter",
+ "country": "Italy",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 0, "rest": 60},
+ "serves": 4,
+ "kcal_est": 400,
+ "en": {
+  "title": "Panzanella",
+  "subtitle": "Tuscan salad of soaked stale bread, tomatoes, cucumber, onion and basil",
+  "cuisine": "Italian",
+  "tags": ["salad", "vegan", "summer", "budget"],
+  "intro": "Many recipes outside Italy use toasted croutons, but in Tuscany the bread goes into cold water, gets squeezed out by hand and is crumbled into the bowl. It ends up soft and light, almost like couscous, and soaks up tomato juice, vinegar and oil. This is lunch for the hottest days, when nobody wants to light the stove.",
+  "chef_tip": "The bread must be properly stale, 2–3 days old and hard, with a dense crumb. Soft sandwich bread turns to paste. Tuscan bread has no salt, so if yours is salted, season the vegetables more lightly.",
+  "make_ahead": "It needs an hour to stand and is still good after 4. Add the basil at the end, as it blackens in the vinegar.",
+  "pairing": "A light, slightly chilled Chianti or a glass of Vernaccia di San Gimignano.",
+  "inspired_by": "Tuscan farmhouse cooking"
+ },
+ "pl": {
+  "title": "Panzanella",
+  "subtitle": "Toskańska sałatka z namoczonego czerstwego chleba, pomidorów, ogórka i bazylii",
+  "cuisine": "włoska",
+  "tags": ["sałatka", "wegańskie", "lato", "tanie"],
+  "intro": "Poza Włochami często dodaje się do niej grzanki, ale w Toskanii czerstwy chleb moczy się w zimnej wodzie, wyciska w dłoniach i kruszy do miski. Robi się lekki i puszysty, trochę jak kuskus, i wciąga sok z pomidorów, ocet i oliwę. To obiad na największy upał, kiedy nikomu nie chce się stać przy kuchence.",
+  "chef_tip": "Chleb musi być naprawdę czerstwy, dwu-, trzydniowy, o zwartym miąższu. Z tostowego zrobi się papka. Toskański piecze się bez soli, więc jeśli masz zwykły wiejski, posól warzywa ostrożniej.",
+  "make_ahead": "Sałatka potrzebuje godziny na przegryzienie, a po 4 godzinach nadal jest dobra. Bazylię dodaj na końcu, bo od octu czernieje.",
+  "pairing": "Lekkie, trochę schłodzone chianti albo białe wino vernaccia di San Gimignano.",
+  "inspired_by": "wiejska kuchnia Toskanii"
+ },
+ "ingredients": [
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [300, "g", "Tuscan bread", "2–3 days old; or stale country bread with a dense crumb", "chleb toskański", "dwu-, trzydniowy; może być czerstwy chleb wiejski o zwartym miąższu"],
+   [1000, "ml", "cold water", "for soaking", "zimna woda", "do namoczenia"],
+   [500, "g", "tomatoes", "very ripe", "pomidory", "bardzo dojrzałe"],
+   [1, "", "red onion", "about 120 g", "czerwona cebula", "ok. 120 g"],
+   [1, "", "cucumber", "about 250 g", "ogórek szklarniowy", "ok. 250 g"],
+   [20, "g", "basil", "leaves only", "świeża bazylia", "same listki"]
+  ]},
+  {"en": "To dress", "pl": "Sos", "items": [
+   [3, "tbsp", "red wine vinegar", "", "ocet z czerwonego wina", ""],
+   [5, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.25, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Soften the onion", "Slice the onion as thinly as you can and toss it with 2 tbsp of the vinegar and a pinch of the salt. Leave for 10 minutes; it will turn pink and lose its bite."],
+   "pl": ["Zamarynuj cebulę", "Pokrój cebulę w piórka, jak najcieniej, wymieszaj z 2 łyżkami octu i szczyptą soli. Zostaw na 10 minut. Zrobi się różowa i przestanie być ostra."]},
+  {"timer": 10,
+   "en": ["Soak the bread", "Cut the bread into thick slices and cover with the cold water. Soak for 5–10 minutes, depending on how hard it is, until the crumb is wet through but not falling apart."],
+   "pl": ["Namocz chleb", "Pokrój chleb na grube kromki i zalej zimną wodą. Mocz 5–10 minut, zależnie od tego, jak jest twardy. Miąższ ma nasiąknąć na wylot, ale się nie rozpadać."]},
+  {"timer": null,
+   "en": ["Squeeze and crumble", "Take the bread a handful at a time and squeeze out the water hard, as if wringing a sponge. Pull off any crust that is still tough. Rub the crumb between your fingers into a wide bowl, so that it falls in loose, uneven pieces."],
+   "pl": ["Wyciśnij i pokrusz", "Bierz chleb po garści i wyciskaj z całej siły, jak gąbkę. Skórkę, która została twarda, odrzuć. Miąższ rozetrzyj w palcach nad szeroką miską, żeby spadał w luźnych, nierównych okruchach."]},
+  {"timer": null,
+   "en": ["Add the vegetables", "Cut the tomatoes into 2 cm pieces and add them with all their juice. Peel the cucumber, halve it lengthwise and slice thinly. Add it to the bowl with the onion and its vinegar."],
+   "pl": ["Dodaj warzywa", "Pokrój pomidory na kawałki po 2 cm i wrzuć do chleba razem z całym sokiem. Obierz ogórek, przekrój wzdłuż i pokrój w cienkie półplasterki. Dorzuć go do miski, a za nim cebulę wraz z octem."]},
+  {"timer": 60,
+   "en": ["Dress and leave to stand", "Pour over the olive oil and the last 1 tbsp of vinegar, add the rest of the salt and the pepper and toss with your hands. Cover and leave in a cool place for 1 hour, so that the bread takes on the flavour of everything else."],
+   "pl": ["Dopraw i odstaw", "Wlej oliwę i jeszcze 1 łyżkę octu, dodaj resztę soli i pieprz, wymieszaj rękami. Przykryj i odstaw w chłodne miejsce na 1 godzinę, żeby chleb przeszedł smakiem warzyw."]},
+  {"timer": null,
+   "en": ["Finish with basil", "Tear in the basil, toss once more and taste. It usually wants a few more drops of vinegar or a pinch of salt. Serve cool, but not straight from the fridge."],
+   "pl": ["Dorzuć bazylię", "Porwij bazylię, dorzuć do miski, jeszcze raz wymieszaj i spróbuj. Zwykle przydaje się parę kropel octu albo szczypta soli. Podawaj chłodną, ale nie prosto z lodówki."]}
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "slug": "saladu-nebbe",
+ "category": "Starter",
+ "country": "Senegal",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 45, "rest": 510},
+ "serves": 6,
+ "kcal_est": 275,
+ "en": {
+  "title": "Saladu Ñebbe",
+  "subtitle": "Black-eyed bean salad with cucumber, tomato, parsley and lime",
+  "cuisine": "Senegalese",
+  "tags": ["salad", "vegan", "beans", "make ahead"],
+  "intro": "Ñebbe is the Wolof word for black-eyed beans, which West Africa has grown for thousands of years. Here they are cooked until just tender and mixed with raw vegetables cut to the size of a bean, so every spoonful has some crunch. The dressing is just lime, oil and a little fresh chilli; eat it as a starter or next to grilled fish.",
+  "chef_tip": "Dress the beans while they are warm, because that is when they take in the lime and salt. In a hurry, use tinned beans: about 600 g, drained and rinsed.",
+  "make_ahead": "The dressed beans keep for 3 days in the fridge. Add the cucumber, tomatoes and parsley on the day you serve it, or the salad turns watery.",
+  "pairing": "Sparkling water with lime and mint, or a crisp dry white wine.",
+  "inspired_by": "Home cooking in Dakar"
+ },
+ "pl": {
+  "title": "Saladu ñebbe",
+  "subtitle": "Sałatka z fasolki czarne oczko z ogórkiem, pomidorem, natką i limonką",
+  "cuisine": "senegalska",
+  "tags": ["sałatka", "wegańskie", "strączki", "do zrobienia wcześniej"],
+  "intro": "Ñebbe to w języku wolof fasolka czarne oczko, uprawiana w Afryce Zachodniej od tysięcy lat. Gotuje się ją do miękkości, ale tak, żeby się nie rozpadała, i miesza z surowymi warzywami pokrojonymi na kawałki wielkości ziarna. W sosie jest tylko limonka, olej i trochę świeżego chili. Podaj ją jako przystawkę albo do ryby z grilla.",
+  "chef_tip": "Wymieszaj fasolkę z sosem, póki jest ciepła, bo wtedy najlepiej wciąga limonkę i sól. Gdy nie ma czasu na moczenie, weź ok. 600 g fasolki z puszki, odsączonej i przepłukanej.",
+  "make_ahead": "Fasolkę w sosie możesz trzymać w lodówce 3 dni. Ogórka, pomidory i natkę dorzuć dopiero w dniu podania, inaczej sałatka puści wodę.",
+  "pairing": "Woda gazowana z limonką i miętą albo rześkie białe wino wytrawne.",
+  "inspired_by": "kuchnia domowa Dakaru"
+ },
+ "ingredients": [
+  {"en": "For the beans", "pl": "Fasolka", "items": [
+   [250, "g", "black-eyed beans", "dried", "fasolka czarne oczko", "sucha"],
+   [1500, "ml", "water", "plus more for soaking", "woda", "i dodatkowa do moczenia"],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [1.5, "tsp", "fine sea salt", "for the beans and the dressing", "drobna sól morska", "do gotowania i do sosu"]
+  ]},
+  {"en": "For the dressing", "pl": "Sos", "items": [
+   [80, "ml", "lime juice", "from about 3 limes", "sok z limonki", "z ok. 3 limonek"],
+   [5, "tbsp", "groundnut oil", "or rapeseed", "olej arachidowy", "może być rzepakowy"],
+   [0.5, "", "habanero chilli", "deseeded, very finely chopped", "papryczka habanero", "bez pestek, bardzo drobno posiekana"],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the salad", "pl": "Warzywa", "items": [
+   [1, "", "cucumber", "about 300 g, deseeded, in 1 cm dice", "ogórek szklarniowy", "ok. 300 g, bez gniazda nasiennego, w kostce 1 cm"],
+   [300, "g", "tomatoes", "firm, deseeded, in 1 cm dice", "pomidory", "twarde, bez pestek, w kostce 1 cm"],
+   [1, "", "red pepper", "about 180 g, in 1 cm dice", "czerwona papryka", "ok. 180 g, w kostce 1 cm"],
+   [4, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone"],
+   [30, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 480,
+   "en": ["Soak the beans", "Cover the beans with plenty of cold water and leave to soak for about 8 hours or overnight. Drain and rinse."],
+   "pl": ["Namocz fasolkę", "Fasolkę zalej dużą ilością zimnej wody i zostaw na ok. 8 godzin, najwygodniej na noc. Odcedź i przepłucz."]},
+  {"timer": 40,
+   "en": ["Cook until just tender", "Put the beans into a pot with 1500 ml fresh water and the bay leaf. Bring to the boil and simmer for 30–40 minutes, adding 1 teaspoon of the salt halfway through. Start tasting after 25 minutes: they should be soft inside with the skins still whole."],
+   "pl": ["Ugotuj do miękkości", "Przełóż fasolkę do garnka, wlej 1500 ml świeżej wody i dodaj liść laurowy. Zagotuj i gotuj na małym ogniu 30–40 minut, w połowie wsyp 1 łyżeczkę soli. Próbuj już po 25 minutach. Ziarna mają być miękkie w środku, ale w całych skórkach."]},
+  {"timer": null,
+   "en": ["Mix the dressing", "While the beans cook, whisk the lime juice, groundnut oil, chilli, black pepper and the remaining 1/2 teaspoon of salt in a large salad bowl."],
+   "pl": ["Wymieszaj sos", "Kiedy fasolka się gotuje, w dużej salaterce roztrzep sok z limonki z olejem, chili, pieprzem i pozostałą 1/2 łyżeczki soli."]},
+  {"timer": 30,
+   "en": ["Dress the warm beans", "Drain the beans well, throw away the bay leaf and tip them, still warm, into the dressing. Fold together and leave for 30 minutes to cool and soak up the lime."],
+   "pl": ["Wymieszaj ciepłą fasolkę z sosem", "Fasolkę dobrze odcedź, wyrzuć liść laurowy i jeszcze ciepłą przełóż do salaterki. Delikatnie zamieszaj i odstaw na 30 minut, żeby przestygła i wciągnęła limonkę."]},
+  {"timer": null,
+   "en": ["Add the vegetables", "Fold in the cucumber, tomatoes, red pepper, spring onions and parsley. Taste and add more salt or lime if the beans seem flat, then serve cool but not fridge-cold."],
+   "pl": ["Dorzuć warzywa", "Dodaj ogórka, pomidory, paprykę, dymkę i natkę, wymieszaj. Spróbuj, bo fasolka lubi sól i może potrzebować jeszcze szczypty albo paru kropli limonki. Podawaj chłodną, ale nie prosto z lodówki."]}
+ ]
+}

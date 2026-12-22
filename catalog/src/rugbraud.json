@@ -1,0 +1,66 @@
+{
+ "slug": "rugbraud",
+ "category": "Starter",
+ "country": "Iceland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 480, "rest": 360},
+ "serves": 12,
+ "kcal_est": 310,
+ "en": {
+  "title": "Rúgbrauð",
+  "subtitle": "Dark, sweet Icelandic rye bread baked overnight, with salted butter",
+  "cuisine": "Icelandic",
+  "tags": ["bread", "slow-cooked", "make ahead", "breakfast"],
+  "intro": "Near Iceland's hot springs this bread is still baked in the ground: the dough goes into a closed pot, the pot is buried in the hot ground and dug up a day later. At home a very low oven does the same job. There is no yeast and no crust, only a moist, almost black loaf that tastes of malt and caramel and goes with smoked fish, herring or plain butter.",
+  "chef_tip": "Seal the tin very tightly, because the bread has to steam in its own moisture. If your oven does not hold 100°C reliably, use an oven thermometer: at 130°C the edges dry out and turn hard.",
+  "make_ahead": "This bread is made to be kept: wrapped in a cloth and then in a bag, it stays moist for a week in the fridge. Sliced and frozen, it lasts for 3 months.",
+  "pairing": "Black coffee at breakfast, or a cold lager with a slice of cheese on top.",
+  "inspired_by": "Icelandic hot-spring baking"
+ },
+ "pl": {
+  "title": "Rúgbrauð",
+  "subtitle": "Ciemny, słodkawy islandzki chleb żytni pieczony całą noc, z solonym masłem",
+  "cuisine": "islandzka",
+  "tags": ["pieczywo", "długo gotowane", "do zrobienia wcześniej", "na śniadanie"],
+  "intro": "W pobliżu gorących źródeł Islandczycy do dziś pieką ten chleb w ziemi: zakopują zamknięty garnek z ciastem i odkopują go następnego dnia. W domu wystarczy piekarnik nastawiony na 100°C. Bez drożdży i bez chrupiącej skórki powstaje wilgotny, prawie czarny bochenek o smaku słodu i karmelu, dobry do śledzia i wędzonej ryby, ale też z samym masłem.",
+  "chef_tip": "Zamknij formę bardzo szczelnie, bo chleb dochodzi na parze z własnej wilgoci. Jeśli nie masz pewności, czy piekarnik trzyma 100°C, włóż do niego termometr; w 130°C brzegi wyschną i stwardnieją.",
+  "make_ahead": "To chleb na zapas. Zawinięty w ściereczkę i schowany do woreczka jest świeży przez tydzień w lodówce, a pokrojony i zamrożony wytrzyma 3 miesiące.",
+  "pairing": "Rano czarna kawa, a wieczorem zimny lager i plaster sera na kromkę.",
+  "inspired_by": "islandzki chleb pieczony przy gorących źródłach"
+ },
+ "ingredients": [
+  {"en": "For the bread", "pl": "Chleb", "items": [
+   [450, "g", "rye flour", "wholegrain if you can get it", "mąka żytnia", "najlepiej razowa, typ 2000"],
+   [150, "g", "wholemeal flour", "", "mąka pszenna pełnoziarnista", ""],
+   [2, "tsp", "bicarbonate of soda", "level", "soda oczyszczona", "płaskie"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [650, "ml", "buttermilk", "at room temperature", "maślanka", "w temperaturze pokojowej"],
+   [220, "g", "golden syrup", "or runny honey", "golden syrup", "albo płynny miód"],
+   [10, "g", "unsalted butter", "for the tin", "masło", "do formy"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [120, "g", "salted butter", "soft", "masło solone", "miękkie"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the tin", "Heat the oven to 100°C fan. Grease a 2-litre loaf tin, about 30 cm long, with the unsalted butter and line the base with baking paper. Grease a second piece of paper to lie on top of the bread."],
+   "pl": ["Przygotuj formę", "Rozgrzej piekarnik do 100°C z termoobiegiem. Keksówkę o pojemności 2 litrów i długości około 30 cm wysmaruj niesolonym masłem, a dno wyłóż papierem do pieczenia. Natłuść też drugi kawałek papieru, którym przykryjesz ciasto."]},
+  {"timer": null,
+   "en": ["Mix the batter", "Whisk the rye flour, wholemeal flour, bicarbonate of soda and salt in a large bowl. Stir the buttermilk with the golden syrup, pour it in and mix with a wooden spoon for a minute, until no dry flour is left. It should look like very thick porridge; do not knead it."],
+   "pl": ["Wymieszaj ciasto", "W dużej misce wymieszaj obie mąki, sodę i sól. Maślankę połącz z syropem, wlej do suchych składników i mieszaj drewnianą łyżką przez minutę, aż znikną suche grudki. Masa ma przypominać bardzo gęstą owsiankę. Nie trzeba jej wyrabiać."]},
+  {"timer": null,
+   "en": ["Seal the tin", "Scrape the batter into the tin at once, before the soda loses its strength. It should fill the tin by two thirds. Smooth the top with a wet spoon, lay the greased paper on it and cover the tin with 2 layers of foil, pressed hard around the rim."],
+   "pl": ["Zamknij szczelnie", "Od razu przełóż masę do formy, zanim soda przestanie działać. Powinna sięgać do dwóch trzecich wysokości. Wygładź wierzch mokrą łyżką, połóż natłuszczony papier i owiń formę 2 warstwami folii aluminiowej, mocno dociskając ją przy brzegach."]},
+  {"timer": 480,
+   "en": ["Bake overnight", "Put the tin on the middle shelf and bake for 8 hours without opening the oven. The loaf is ready when it is deep brown, feels firm and a skewer comes out without wet batter on it."],
+   "pl": ["Piecz przez noc", "Wstaw formę na środkowy poziom i piecz 8 godzin, nie otwierając piekarnika. Gotowy bochenek jest ciemnobrązowy i sprężysty, a na patyczku nie zostaje surowe ciasto."]},
+  {"timer": 360,
+   "en": ["Let it rest", "Leave the bread in the covered tin for 1 hour, then turn it out, wrap it in a clean cloth and leave for at least 5 hours. While it is warm the crumb is sticky and smears on the knife."],
+   "pl": ["Daj mu odpocząć", "Zostaw chleb na 1 godzinę w zamkniętej formie, potem wyjmij, zawiń w czystą ściereczkę i odczekaj jeszcze co najmniej 5 godzin. Ciepły miąższ klei się do noża i maże."]},
+  {"timer": null,
+   "en": ["Slice and butter", "Cut the loaf into about 24 thin slices with a long serrated knife, wiping the blade now and then. Spread them with the salted butter, right to the edges, and serve 2 slices per person."],
+   "pl": ["Pokrój i posmaruj", "Długim nożem z ząbkami pokrój bochenek na mniej więcej 24 cienkie kromki, co jakiś czas wycierając ostrze. Posmaruj je solonym masłem aż po same brzegi i podaj po 2 na osobę."]}
+ ]
+}

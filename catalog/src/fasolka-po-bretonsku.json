@@ -1,0 +1,77 @@
+{
+ "slug": "fasolka-po-bretonsku",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 115, "rest": 720},
+ "serves": 6,
+ "kcal_est": 780,
+ "en": {
+  "title": "Fasolka po Bretońsku",
+  "subtitle": "White beans stewed with smoked sausage, bacon, tomato and marjoram",
+  "cuisine": "Polish",
+  "tags": ["beans", "stew", "budget", "make ahead"],
+  "intro": "Milk bars, mountain huts and scout camps all serve this bean stew, usually with a thick slice of bread. In French cooking “à la bretonne” often means a dish with white beans; the smoked sausage, bacon and marjoram are Polish. It should be thick enough to eat with a fork, smoky, and only slightly sweet from the tomatoes.",
+  "chef_tip": "Add the tomatoes only when the beans are completely soft: acid toughens the skins, and half-cooked beans will stay hard in the sauce. If the stew looks thin, crush a ladleful of beans against the side of the pot.",
+  "make_ahead": "It tastes better the next day and keeps for 4 days in the fridge or 3 months in the freezer. Loosen it with a little water when you reheat it, because the beans go on drinking the sauce.",
+  "pairing": "A Polish lager, or bread kvass if you would rather not have beer.",
+  "inspired_by": "Polish milk bars and home kitchens"
+ },
+ "pl": {
+  "title": "Fasolka po bretońsku",
+  "subtitle": "Gęsta biała fasola z kiełbasą, wędzonym boczkiem, pomidorami i majerankiem",
+  "cuisine": "polska",
+  "tags": ["strączki", "gulasz", "tanie", "do zrobienia wcześniej"],
+  "intro": "Bar mleczny, schronisko, obóz harcerski – każdy gdzieś ją jadł, najczęściej z pajdą chleba. We Francji „à la bretonne” to często po prostu danie z białą fasolą, ale kiełbasa, boczek i majeranek są już nasze. Dobra fasolka jest gęsta, pachnie wędzonką i nie smakuje samym koncentratem.",
+  "chef_tip": "Pomidory dodaj dopiero wtedy, gdy fasola jest całkiem miękka. W kwaśnym sosie już nie zmięknie, choćby stała na ogniu do wieczora. Za rzadki sos zagęścisz bez mąki: rozgnieć chochlę fasoli o ściankę garnka.",
+  "make_ahead": "Najlepsza jest odgrzewana. W lodówce postoi 4 dni, w zamrażarce 3 miesiące. Fasola cały czas pije sos, więc przy podgrzewaniu dolej trochę wody.",
+  "pairing": "Jasne piwo, a bez alkoholu kwas chlebowy.",
+  "inspired_by": "bary mleczne i kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the beans", "pl": "Fasola", "items": [
+   [500, "g", "dried white beans", "medium-sized", "biała fasola sucha", "średnia"],
+   [2000, "ml", "cold water", "for soaking", "zimna woda", "do namoczenia"],
+   [1500, "ml", "water", "for cooking", "woda", "do gotowania"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziele angielskie", ""]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [200, "g", "smoked bacon", "cut into 1 cm dice", "wędzony boczek", "pokrojony w kostkę 1 cm"],
+   [400, "g", "smoked sausage", "cut into thick half-moons", "kiełbasa wędzona", "pokrojona w grube półplasterki"],
+   [2, "", "onions", "about 150 g each, diced", "cebule", "po ok. 150 g, pokrojone w kostkę"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [2, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [0.5, "tsp", "hot paprika", "", "papryka ostra mielona", ""],
+   [500, "g", "passata", "", "passata pomidorowa", ""],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [1, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "country bread", "in thick slices", "chleb wiejski", "w grubych kromkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the beans", "Rinse the beans, cover them with the 2000 ml of cold water and leave for 12 hours, ideally overnight. They will roughly double in size, so use a big bowl. Drain and rinse."],
+   "pl": ["Namocz fasolę", "Przepłucz fasolę, zalej 2000 ml zimnej wody i zostaw na 12 godzin, najwygodniej na noc. Weź dużą miskę, bo ziarna urosną mniej więcej dwukrotnie. Odcedź i przepłucz."]},
+  {"timer": 75,
+   "en": ["Cook until soft", "Put the beans in a heavy pot with the 1500 ml of fresh water, bay leaves and allspice. Bring to the boil, skim off the foam, then half-cover and simmer gently for 60–75 minutes. Taste several beans: they should be creamy right through. The liquid should now just cover them; ladle off any excess and keep it for the sauce."],
+   "pl": ["Ugotuj do miękkości", "Przełóż fasolę do garnka z grubym dnem, wlej 1500 ml świeżej wody, dorzuć liście laurowe i ziele angielskie. Zagotuj, zbierz pianę i gotuj pod uchyloną pokrywką 60–75 minut, tak żeby tylko pyrkało. Spróbuj kilku ziaren: mają być kremowe aż do środka. Płynu powinno zostać tylko tyle, żeby je przykrywał. Nadmiar odlej do kubka, przyda się do sosu."]},
+  {"timer": 15,
+   "en": ["Fry the bacon and sausage", "While the beans cook, put the bacon in a cold pan and set it over medium heat. Fry for 7–8 minutes until the fat runs and the edges brown. Add the sausage and fry for another 5–7 minutes, until well coloured. Lift the meat out and leave the fat in the pan."],
+   "pl": ["Podsmaż boczek i kiełbasę", "Gdy fasola się gotuje, wrzuć boczek na zimną patelnię i postaw na średnim ogniu. Smaż 7–8 minut, aż puści tłuszcz i zrumieni się na brzegach. Dodaj kiełbasę i smaż jeszcze 5–7 minut, żeby porządnie się przypiekła. Mięso wyjmij, tłuszcz zostaw."]},
+  {"timer": 8,
+   "en": ["Soften the onions", "Fry the onions in the same fat for about 8 minutes, until golden. Add the garlic, take the pan off the heat and stir in both kinds of paprika, which burn easily. Add a ladleful of the bean liquid and scrape up everything stuck to the bottom."],
+   "pl": ["Podsmaż cebulę", "Na tym samym tłuszczu smaż cebulę około 8 minut, aż się zezłoci. Dodaj czosnek, zdejmij patelnię z ognia i dopiero teraz wsyp obie papryki, bo łatwo się przypalają. Wlej chochlę wywaru z fasoli i zeskrob wszystko, co przywarło do dna."]},
+  {"timer": 35,
+   "en": ["Simmer everything together", "Tip the meat and onions into the beans. Add the passata, tomato purée and salt, and simmer uncovered over low heat for 30–35 minutes. Stir now and then, right down to the bottom, because the thick sauce likes to catch."],
+   "pl": ["Połącz i duś", "Przełóż do fasoli mięso i cebulę. Dodaj passatę, koncentrat i sól, po czym duś bez przykrycia na małym ogniu 30–35 minut. Co jakiś czas zamieszaj od samego dna, bo gęsty sos lubi się przypalić."]},
+  {"timer": 5,
+   "en": ["Season with marjoram", "Rub the marjoram between your palms over the pot, add the pepper and cook for a final 5 minutes. Fish out the bay leaves and allspice, taste for salt and serve with the bread."],
+   "pl": ["Dopraw majerankiem", "Rozetrzyj majeranek w dłoniach prosto nad garnkiem, dodaj pieprz i gotuj jeszcze 5 minut. Wyłów liście laurowe i ziele angielskie, sprawdź, czy nie brakuje soli, i podaj z chlebem."]}
+ ]
+}

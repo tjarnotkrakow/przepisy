@@ -1,0 +1,71 @@
+{
+ "slug": "groninger-mosterdsoep",
+ "category": "Soup",
+ "country": "Netherlands",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 500,
+ "en": {
+  "title": "Groninger Mosterdsoep",
+  "subtitle": "Creamy mustard soup from Groningen with leek and aged Gouda",
+  "cuisine": "Dutch",
+  "tags": ["creamy soup", "comfort food", "vegetables", "autumn"],
+  "intro": "Groningen, in the far north of the Netherlands, is known for its coarse mustard, and this soup is the best-known thing to do with it. The mustard warms rather than burns: leek, cream and old Gouda take off the edge, and the seeds pop softly between your teeth. In local cafés it often comes with fried bacon; crisp leek rings do the job here.",
+  "chef_tip": "Mustards differ a lot in strength, so stir in two thirds, taste, and only then add the rest. Do not boil the soup after the mustard has gone in, or it will lose its sharpness.",
+  "make_ahead": "Cook the soup base without mustard, cream and cheese up to 2 days ahead. Reheat it gently and finish it just before serving.",
+  "pairing": "A blond Dutch beer or dry cider.",
+  "inspired_by": "cafés in the city of Groningen"
+ },
+ "pl": {
+  "title": "Groninger Mosterdsoep",
+  "subtitle": "Kremowa zupa musztardowa z Groningen z porem i dojrzewającą goudą",
+  "cuisine": "holenderska",
+  "tags": ["zupa krem", "comfort food", "warzywa", "jesień"],
+  "intro": "Zupa z musztardy brzmi jak żart, dopóki się jej nie spróbuje. W Groningen, na północy Holandii, robią ją z miejscowej gruboziarnistej musztardy, której ostrość łagodzą por, śmietanka i stara gouda. Zostaje przyjemna, rozgrzewająca pikantność i ziarenka gorczycy, które pękają pod zębami. W tamtejszych knajpkach często posypują ją boczkiem, tutaj na wierzch idzie chrupiący smażony por.",
+  "chef_tip": "Musztardy bardzo różnią się mocą, dlatego najpierw dodaj dwie trzecie, spróbuj i dopiero wtedy dołóż resztę. Po jej dodaniu nie gotuj już zupy, bo straci ostrość i aromat.",
+  "make_ahead": "Bazę bez musztardy, śmietanki i sera ugotuj nawet 2 dni wcześniej. Przed podaniem powoli ją podgrzej i wtedy dodaj resztę.",
+  "pairing": "Jasne piwo typu blond albo wytrawny cydr.",
+  "inspired_by": "knajpki w Groningen"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [2, "", "leeks", "about 400 g in total, white and pale green parts", "pory", "razem ok. 400 g, biała i jasnozielona część"],
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "about 120 g, finely chopped", "cebula", "ok. 120 g, drobno posiekana"],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [1000, "ml", "vegetable stock", "hot", "bulion warzywny", "gorący"],
+   [100, "ml", "whipping cream", "", "śmietanka 30%", ""],
+   [75, "g", "Gouda", "aged, finely grated", "gouda", "długo dojrzewająca, drobno starta"],
+   [70, "g", "wholegrain mustard", "about 4 tablespoons", "musztarda z całymi ziarnami", "ok. 4 łyżek"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [1, "pinch", "ground white pepper", "", "biały pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [10, "g", "chives", "finely sliced", "szczypiorek", "drobno posiekany"],
+   [200, "g", "wholemeal bread", "4 thick slices", "chleb pełnoziarnisty", "4 grube kromki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 6,
+   "en": ["Fry the leek rings", "Wash the leeks well and slice them into thin rings. Dry a quarter of them on kitchen paper. Heat the rapeseed oil in a frying pan over medium heat and fry these rings for 5–6 minutes, stirring, until golden at the edges. Set aside on paper."],
+   "pl": ["Podsmaż krążki pora", "Dokładnie umyj pory i pokrój w cienkie krążki. Jedną czwartą osusz papierowym ręcznikiem i smaż na oleju na średnim ogniu 5–6 minut, mieszając, aż brzegi się zezłocą. Odłóż na papier, przydadzą się na koniec."]},
+  {"timer": 8,
+   "en": ["Soften the vegetables", "Melt the butter in a large pan over a low heat. Add the onion and the remaining leeks and cook for 8 minutes with the lid ajar, until soft but still pale."],
+   "pl": ["Zeszklij warzywa", "W dużym garnku rozpuść masło. Wrzuć cebulę i resztę pora i duś pod uchyloną pokrywką 8 minut na małym ogniu. Mają zmięknąć, ale się nie zrumienić, żeby zupa została jasna."]},
+  {"timer": 14,
+   "en": ["Add flour and stock", "Sprinkle over the flour and stir for 2 minutes. Pour in the hot stock in three or four additions, stirring until smooth each time. Simmer for 12 minutes over a low heat, stirring now and then, so that the flour loses its raw taste."],
+   "pl": ["Dodaj mąkę i bulion", "Oprósz warzywa mąką i mieszaj 2 minuty. Wlewaj gorący bulion w trzech, czterech porcjach, za każdym razem rozprowadzając go na gładko. Gotuj 12 minut na małym ogniu i od czasu do czasu zamieszaj, żeby zniknął smak surowej mąki."]},
+  {"timer": null,
+   "en": ["Blend until smooth", "Blend the soup with a stick blender until completely smooth. Do this before the mustard goes in, because the seeds should stay whole."],
+   "pl": ["Zmiksuj", "Zmiksuj zupę blenderem ręcznym na gładki krem. Zrób to teraz, przed dodaniem musztardy, bo ziarenka gorczycy powinny zostać całe."]},
+  {"timer": 3,
+   "en": ["Add cream, cheese and mustard", "Stir in the cream and warm for 2–3 minutes over a low heat. Take the pan off the heat and add the Gouda by the handful, stirring until it melts. Finally stir in the mustard and season with white pepper and, if needed, salt."],
+   "pl": ["Wmieszaj śmietankę, ser i musztardę", "Wlej śmietankę i podgrzewaj zupę 2–3 minuty na małym ogniu. Zdejmij garnek z kuchenki i garściami wsypuj goudę, mieszając, aż się roztopi. Na końcu dodaj musztardę, biały pieprz i w razie potrzeby sól."]},
+  {"timer": null,
+   "en": ["Serve at once", "Ladle into warm bowls, pile the fried leek rings in the middle and scatter with the chives. Serve with the wholemeal bread."],
+   "pl": ["Podaj od razu", "Rozlej zupę do podgrzanych miseczek, na środku ułóż smażonego pora i posyp szczypiorkiem. Podawaj z kromką chleba."]}
+ ]
+}

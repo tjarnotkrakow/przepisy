@@ -1,0 +1,77 @@
+{
+ "slug": "moules-frites",
+ "category": "Main",
+ "country": "Belgium",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 55, "rest": 30},
+ "serves": 4,
+ "kcal_est": 1100,
+ "en": {
+  "title": "Moules-Frites",
+  "subtitle": "Mussels steamed in white wine with celery and leek, with twice-fried chips and mayonnaise",
+  "cuisine": "Belgian",
+  "tags": ["seafood", "potatoes", "fried", "for guests"],
+  "intro": "In Belgium each person gets a whole pot of mussels, an empty bowl for the shells and a portion of chips to dip in mayonnaise. The season for Zeeland mussels starts in summer and runs through the winter. You eat the first mussel with a fork and then use its empty shell as tongs for the others.",
+  "chef_tip": "Buy mussels on the day you cook them and keep them in the fridge under a damp cloth, never in water or a sealed bag. For chips in the Belgian style, use a floury potato such as Bintje or Bryza. Many Belgian cooks fry them in beef dripping, which gives a deeper flavour.",
+  "make_ahead": "The chips can have their first frying up to 4 hours ahead; leave them spread out at room temperature. The vegetables can be cut in the morning. Mussels must be cooked at the last minute.",
+  "pairing": "The same dry white wine you cooked with, such as Muscadet, or a Belgian wheat beer.",
+  "inspired_by": "the brasseries of Brussels and the Belgian coast"
+ },
+ "pl": {
+  "title": "Moules-frites",
+  "subtitle": "Omułki gotowane w białym winie z selerem naciowym i porem, z podwójnie smażonymi frytkami",
+  "cuisine": "belgijska",
+  "tags": ["owoce morza", "ziemniaki", "smażone", "dla gości"],
+  "intro": "W Belgii każdy dostaje własny garnek omułków, pustą miskę na muszle i porcję frytek do maczania w majonezie. Sezon na omułki z Zelandii zaczyna się latem i trwa przez zimę. Pierwszego wyjmuje się widelcem, a potem jego pustą muszlą, jak szczypcami, wyciąga się następne.",
+  "chef_tip": "Omułki kup w dniu gotowania i trzymaj w lodówce pod wilgotną ściereczką, nigdy w wodzie ani w szczelnej torbie. Na frytki weź mączyste ziemniaki, na przykład bintje albo bryzę. Wielu Belgów smaży je na łoju wołowym, wtedy mają mocniejszy smak.",
+  "make_ahead": "Pierwsze smażenie frytek możesz zrobić do 4 godzin wcześniej, potem niech leżą luźno w temperaturze pokojowej. Warzywa pokrój rano. Omułki gotuj dopiero wtedy, gdy goście siedzą przy stole.",
+  "pairing": "To samo białe wytrawne wino, które poszło do garnka, na przykład muscadet, albo belgijskie piwo pszeniczne.",
+  "inspired_by": "brasserie w Brukseli i na belgijskim wybrzeżu"
+ },
+ "ingredients": [
+  {"en": "For the chips", "pl": "Frytki", "items": [
+   [1200, "g", "floury potatoes", "peeled", "ziemniaki mączyste", "obrane"],
+   [2000, "ml", "sunflower oil", "for deep-frying", "olej słonecznikowy", "do głębokiego smażenia"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the mussels", "pl": "Omułki", "items": [
+   [3000, "g", "mussels", "live, in their shells", "omułki", "żywe, w muszlach"],
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [4, "", "shallots", "about 30 g each, finely chopped", "szalotki", "po ok. 30 g, drobno posiekane"],
+   [3, "", "celery sticks", "with leaves, thinly sliced", "łodygi selera naciowego", "z listkami, cienko pokrojone"],
+   [1, "", "leek", "white and pale green part, about 150 g, thinly sliced", "por", "biała i jasnozielona część, ok. 150 g, cienko pokrojona"],
+   [4, "", "thyme sprigs", "", "gałązki tymianku", ""],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [300, "ml", "dry white wine", "", "białe wino wytrawne", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [20, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [160, "g", "mayonnaise", "", "majonez", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Cut and dry the potatoes", "Cut the potatoes into chips 1 cm thick. Rinse them in cold water until it runs clear, then dry very thoroughly in a cloth. Wet chips make the oil foam and spit."],
+   "pl": ["Pokrój i osusz ziemniaki", "Pokrój ziemniaki w słupki grubości 1 cm. Płucz je w zimnej wodzie, aż będzie czysta, i bardzo dokładnie osusz ściereczką. Od mokrych frytek olej się pieni i pryska."]},
+  {"timer": 20,
+   "en": ["Fry them once", "Heat the sunflower oil to 150°C in a deep pot filled no more than halfway. Fry the chips in three batches for about 6 minutes each, until soft but still pale. Spread out on kitchen paper and leave to cool for at least 30 minutes."],
+   "pl": ["Usmaż po raz pierwszy", "W głębokim garnku, napełnionym najwyżej do połowy, rozgrzej olej słonecznikowy do 150°C. Smaż frytki w trzech partiach, po około 6 minut każdą, aż zmiękną, ale pozostaną blade. Rozłóż na ręczniku papierowym i studź co najmniej 30 minut."]},
+  {"timer": null,
+   "en": ["Clean the mussels", "While the chips cool, rinse the mussels in plenty of cold water, scrape the shells and pull off the beards. Throw away any with broken shells and any open ones that do not close when you tap them."],
+   "pl": ["Oczyść omułki", "Gdy frytki stygną, opłucz omułki w dużej ilości zimnej wody, oskrob muszle i wyrwij bisiory, czyli wystające „brody”. Wyrzuć sztuki z pękniętą muszlą i te otwarte, które nie zamykają się po stuknięciu."]},
+  {"timer": 6,
+   "en": ["Soften the vegetables", "Melt the butter in a very large pot (8–10 litres, or divide everything between two) over a medium heat. Add the shallots, celery, leek, thyme and bay leaf and cook for 5–6 minutes, until soft but not coloured. Take off the heat while you finish the chips."],
+   "pl": ["Zeszklij warzywa", "W bardzo dużym garnku (8–10 litrów, ewentualnie w dwóch mniejszych) roztop masło na średnim ogniu. Włóż szalotki, seler naciowy, por, tymianek i liść laurowy, smaż 5–6 minut, aż zmiękną, ale się nie zrumienią. Zdejmij z ognia i wróć do frytek."]},
+  {"timer": 10,
+   "en": ["Fry the chips again", "Heat the oil to 180°C and fry the chips in three batches for 2–3 minutes each, until golden and crisp. Drain, toss with the salt and keep warm in an open dish in the oven at 100°C fan. Do not cover them."],
+   "pl": ["Usmaż frytki drugi raz", "Rozgrzej olej do 180°C i smaż frytki w trzech partiach po 2–3 minuty, aż będą złote i chrupiące. Odsącz, posól i trzymaj w odkrytym naczyniu w piekarniku, w 100°C z termoobiegiem. Nie przykrywaj, bo zmiękną."]},
+  {"timer": 6,
+   "en": ["Steam the mussels", "Put the vegetables back on a high heat, pour in the wine and bring to the boil. Add the mussels and pepper, cover and steam for 5–6 minutes, shaking the pot twice, until the shells have opened. Throw away any that stay closed. Salt is not needed: the mussels bring their own."],
+   "pl": ["Ugotuj omułki", "Postaw garnek z warzywami na dużym ogniu, wlej wino i zagotuj. Wsyp omułki, dodaj pieprz, przykryj i gotuj 5–6 minut, dwa razy potrząsając garnkiem, aż muszle się otworzą. Zamknięte wyrzuć. Nie sól, bo omułki same są słone."]},
+  {"timer": null,
+   "en": ["Serve in the pot", "Stir in the parsley and carry the pot to the table, with the chips and mayonnaise alongside and a bowl for the shells. Spoon the broth from the bottom over the mussels, leaving the last of it behind in case there is sand."],
+   "pl": ["Podaj w garnku", "Wsyp natkę, wymieszaj i postaw garnek na stole, obok frytki, majonez i miskę na muszle. Omułki polewaj sosem z dna, ale ostatnie łyżki zostaw w garnku, bo może w nich być piasek."]}
+ ]
+}

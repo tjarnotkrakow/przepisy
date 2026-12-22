@@ -1,0 +1,76 @@
+{
+ "slug": "zaru-soba",
+ "category": "Main",
+ "country": "Japan",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 25, "rest": 90},
+ "serves": 4,
+ "kcal_est": 420,
+ "en": {
+  "title": "Zaru Soba",
+  "subtitle": "Chilled buckwheat noodles with a cold kombu and shiitake dipping sauce, wasabi and daikon",
+  "cuisine": "Japanese",
+  "tags": ["noodles", "vegan", "summer", "light"],
+  "intro": "When the Japanese summer turns hot and sticky, soba is served cold, on a bamboo tray that lets the water drain away. The noodles taste of buckwheat and little else, so the seasoning is in the cup: a strong, cold sauce of soy and mirin into which each mouthful is dipped for a second. Bonito is the usual base for it; kombu and shiitake make this one vegan.",
+  "chef_tip": "Read the packet: cheap soba is mostly wheat. Look for at least 50% buckwheat, and if you need to avoid gluten, buy 100% buckwheat noodles and swap the soy sauce for tamari.",
+  "make_ahead": "The sauce tastes best after a night in the fridge and keeps for 5 days. Boil the noodles just before the meal, because they clump together as they stand.",
+  "pairing": "Chilled dry sake or cold green tea.",
+  "inspired_by": "Tokyo soba shops"
+ },
+ "pl": {
+  "title": "Zaru soba",
+  "subtitle": "Zimny makaron gryczany z sosem z kombu i shiitake do maczania, wasabi i daikonem",
+  "cuisine": "japońska",
+  "tags": ["kluski i nudle", "wegańskie", "lato", "lekkie"],
+  "intro": "Japoński obiad na upały. Makaron płucze się w lodowatej wodzie i podaje na bambusowej tacce zwanej zaru, przez którą woda swobodnie ścieka. Sam smakuje po prostu gryką. Cała reszta jest w miseczce obok: to zimny, mocny sos sojowy z mirinem, w którym nitki macza się tylko na chwilę. Zwykle robi się go na płatkach bonito, ten na kombu i shiitake jest wegański.",
+  "chef_tip": "Czytaj skład, bo w tańszych makaronach soba jest głównie pszenica. Szukaj takiego, w którym gryki jest przynajmniej 50%. Jeśli nie jesz glutenu, kup makaron ze 100% gryki, a sos sojowy zamień na tamari.",
+  "make_ahead": "Sos jest najlepszy po nocy w lodówce i postoi w niej 5 dni. Makaron gotuj tuż przed jedzeniem, bo szybko się skleja.",
+  "pairing": "Schłodzone wytrawne sake albo zimna zielona herbata.",
+  "inspired_by": "tokijskie bary z makaronem soba"
+ },
+ "ingredients": [
+  {"en": "For the dipping sauce", "pl": "Sos do maczania", "items": [
+   [500, "ml", "cold water", "", "zimna woda", ""],
+   [10, "g", "kombu", "", "kombu", ""],
+   [15, "g", "dried shiitake mushrooms", "", "suszone grzyby shiitake", ""],
+   [100, "ml", "soy sauce", "", "sos sojowy", ""],
+   [100, "ml", "mirin", "", "mirin", ""],
+   [2, "tsp", "caster sugar", "", "cukier drobny do wypieków", ""]
+  ]},
+  {"en": "For the noodles", "pl": "Makaron", "items": [
+   [400, "g", "soba noodles", "dried", "makaron soba", "suchy"],
+   [4000, "ml", "water", "for boiling", "woda", "do gotowania"],
+   [1500, "ml", "iced water", "for cooling the noodles", "woda z lodem", "do schłodzenia makaronu"],
+   [2, "", "nori sheets", "cut into thin strips with scissors", "arkusze nori", "pocięte nożyczkami w cienkie paseczki"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [200, "g", "daikon", "peeled", "rzodkiew daikon", "obrana"],
+   [3, "", "spring onions", "very finely sliced", "dymki", "bardzo cienko pokrojone"],
+   [4, "tsp", "wasabi paste", "", "pasta wasabi", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the kombu and shiitake", "Put the kombu and dried shiitake in a saucepan with the 500 ml cold water and leave for 30 minutes."],
+   "pl": ["Namocz kombu i grzyby", "Włóż kombu i suszone shiitake do rondla, zalej 500 ml zimnej wody i zostaw na 30 minut."]},
+  {"timer": 15,
+   "en": ["Cook the sauce", "Heat the pan slowly and take out the kombu when small bubbles appear, before the water boils. Simmer the mushrooms for 10 minutes. Add the soy sauce, mirin and sugar and simmer for 3 minutes more, so that the alcohol in the mirin cooks off."],
+   "pl": ["Ugotuj sos", "Podgrzewaj wszystko powoli, a gdy pokażą się pierwsze bąbelki, wyjmij kombu, zanim woda zawrze. Grzyby gotuj na małym ogniu 10 minut. Wlej sos sojowy i mirin, wsyp cukier i gotuj jeszcze 3 minuty, żeby z mirinu odparował alkohol."]},
+  {"timer": 60,
+   "en": ["Chill the sauce", "Strain the sauce, pressing the mushrooms with a spoon, and chill for at least 60 minutes. It should taste a little too salty on its own: the noodles will dilute it. Slice the mushroom caps and serve them alongside, or keep them for a soup."],
+   "pl": ["Schłodź sos", "Przecedź sos, odciskając grzyby łyżką, i wstaw do lodówki na co najmniej 60 minut. Próbowany osobno ma być trochę za słony, bo makaron go rozcieńczy. Kapelusze grzybów pokrój i podaj obok albo zostaw do zupy."]},
+  {"timer": null,
+   "en": ["Prepare the garnishes", "Grate the daikon finely and squeeze it lightly so that it holds together in a small mound. Set out four little plates with daikon, spring onions and 1 teaspoon of wasabi on each."],
+   "pl": ["Przygotuj dodatki", "Zetrzyj daikon na drobnej tarce i lekko odciśnij, żeby trzymał się w kopczyku. Na czterech małych talerzykach rozłóż daikon i dymkę, dodaj po 1 łyżeczce wasabi."]},
+  {"timer": 5,
+   "en": ["Boil the soba", "Bring the 4000 ml water to the boil without salt. Scatter in the noodles, stir so that they do not stick and cook for as long as the packet says, usually 4–5 minutes. Taste early: soba should be firm but not chalky. Save a jugful of the cooking water before you drain."],
+   "pl": ["Ugotuj makaron", "Zagotuj 4000 ml wody, bez soli. Wsyp makaron, zamieszaj, żeby się nie skleił, i gotuj tyle, ile podano na opakowaniu, zwykle 4–5 minut. Spróbuj trochę wcześniej: soba ma być sprężysta, ale bez mącznego środka. Przed odcedzeniem odlej dzbanek wody z gotowania."]},
+  {"timer": 1,
+   "en": ["Rinse and cool", "Tip the noodles into a colander and rub them between your hands under cold running water for about 1 minute, until the water runs clear and the noodles no longer feel slimy. Finish with a dip in the iced water and shake dry."],
+   "pl": ["Przepłucz makaron", "Odcedź makaron na durszlaku i płucz pod zimną wodą około 1 minuty, przecierając go w dłoniach, aż woda będzie czysta, a nitki przestaną być śliskie. Na koniec zanurz go w wodzie z lodem i dobrze otrząśnij."]},
+  {"timer": null,
+   "en": ["Serve", "Arrange the soba in small twists on four bamboo trays or plates and top with the nori. Pour the cold sauce into four cups; everyone stirs in spring onion, daikon and wasabi to taste, then dips. At the end top up the sauce with the hot cooking water and drink it."],
+   "pl": ["Podaj", "Ułóż makaron w małe zwitki na czterech bambusowych tackach albo talerzach i posyp nori. Zimny sos rozlej do czterech miseczek; każdy sam dodaje do niego dymkę, daikon i wasabi, a potem macza makaron. Na końcu resztę sosu rozcieńcza się gorącą wodą z gotowania i wypija."]}
+ ]
+}

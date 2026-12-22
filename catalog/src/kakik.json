@@ -1,0 +1,80 @@
+{
+ "slug": "kakik",
+ "category": "Soup",
+ "country": "Guatemala",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 125, "rest": 0},
+ "serves": 6,
+ "kcal_est": 640,
+ "en": {
+  "title": "Kak'ik",
+  "subtitle": "Red Guatemalan turkey soup with charred tomatoes, dried chillies, achiote and mint",
+  "cuisine": "Guatemalan",
+  "tags": ["turkey", "slow-cooked", "for guests", "festive"],
+  "intro": "Around Cobán, in the misty highlands of Alta Verapaz, the Q'eqchi' Maya cook this soup for weddings, baptisms and village feasts. Each guest gets a whole piece of turkey in a brick-red broth that tastes of charred tomato, mint and coriander. Rice comes on a separate plate and goes into the soup a spoonful at a time.",
+  "chef_tip": "The local herb samat tastes like coriander, only stronger; if you find culantro in an Asian shop, use it for half of the coriander. The real heat comes from smoked chile cobanero, and chipotle flakes are the closest thing to it.",
+  "make_ahead": "The soup is even better the next day and keeps for 3 days in the fridge. Add a few fresh mint leaves when you reheat it.",
+  "pairing": "Hot chocolate made with water, as in Cobán, or cold hibiscus tea.",
+  "inspired_by": "Q'eqchi' Maya feast-day cooking in Alta Verapaz"
+ },
+ "pl": {
+  "title": "Kak'ik",
+  "subtitle": "Czerwona zupa z indyka z opiekanymi pomidorami, suszonymi papryczkami, achiote i miętą",
+  "cuisine": "gwatemalska",
+  "tags": ["indyk", "długo gotowane", "dla gości", "na święta"],
+  "intro": "W górach wokół Cobán, w Gwatemali, Majowie Q'eqchi' gotują tę zupę na wesela, chrzciny i wiejskie święta. Każdy gość dostaje duży kawałek indyka w ceglastoczerwonym wywarze, który pachnie przypieczonym pomidorem, miętą i kolendrą. Ryż stoi obok na osobnym talerzu i dokłada się go do zupy po łyżce.",
+  "chef_tip": "Na miejscu dodaje się samat, zioło podobne do kolendry, tylko mocniejsze. Jeśli trafisz w sklepie azjatyckim na kolendrę długolistną (culantro), zastąp nią połowę zwykłej. Za ostrość odpowiada wędzone chile cobanero, a najbliżej mu do płatków chipotle.",
+  "make_ahead": "Na drugi dzień jest jeszcze lepsza, a w lodówce wytrzyma 3 dni. Przy odgrzewaniu dorzuć kilka świeżych listków mięty.",
+  "pairing": "Gorąca czekolada na wodzie, tak jak w Cobán, albo zimny napar z hibiskusa.",
+  "inspired_by": "odświętna kuchnia Majów Q'eqchi' z regionu Alta Verapaz"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [2000, "g", "turkey drumsticks", "6 pieces; or bone-in thighs, cut into portions by the butcher", "podudzia z indyka", "6 kawałków; mogą być też udźce z kością, porąbane przez rzeźnika"],
+   [2500, "ml", "cold water", "", "zimna woda", ""],
+   [1, "", "white onion", "halved", "biała cebula", "przekrojona na pół"],
+   [2.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [20, "g", "fresh coriander", "with stalks", "świeża kolendra", "z łodyżkami"],
+   [15, "g", "fresh mint", "on the stalk", "świeża mięta", "w gałązkach"]
+  ]},
+  {"en": "For the red sauce", "pl": "Czerwony sos", "items": [
+   [3, "", "guajillo chillies", "about 20 g in total", "suszone papryczki guajillo", "razem około 20 g"],
+   [1, "", "pasilla chilli", "about 10 g", "suszona papryczka pasilla", "około 10 g"],
+   [600, "g", "plum tomatoes", "", "pomidory podłużne", ""],
+   [200, "g", "tomatillos", "husked; or use green tomatoes", "tomatillo", "obrane z łusek; można je zastąpić zielonymi pomidorami"],
+   [1, "", "onion", "about 150 g, quartered", "cebula", "około 150 g, w ćwiartkach"],
+   [6, "", "garlic cloves", "unpeeled", "ząbków czosnku", "w łupinach"],
+   [1, "tbsp", "achiote paste", "or 2 tsp sweet paprika and 0.5 tsp turmeric", "pasta achiote", "albo 2 łyżeczki słodkiej papryki i 0,5 łyżeczki kurkumy"],
+   [0.5, "tsp", "black peppercorns", "", "ziarna czarnego pieprzu", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [360, "g", "long-grain rice", "", "ryż długoziarnisty", ""],
+   [700, "ml", "water", "for the rice", "woda", "do ryżu"],
+   [1, "tsp", "chilli flakes", "chile cobanero or chipotle flakes, if possible", "płatki chili", "najlepiej chile cobanero albo chipotle"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 75,
+   "en": ["Simmer the turkey", "Put the turkey in a large pot with the cold water, the halved white onion and 2 teaspoons of salt. Bring slowly to the boil, skim off the foam, then cover loosely and simmer on low heat for 75 minutes."],
+   "pl": ["Ugotuj indyka", "Kawałki indyka włóż do dużego garnka, zalej zimną wodą, dodaj przekrojoną białą cebulę i 2 łyżeczki soli. Powoli zagotuj i zbierz pianę. Przykryj, zostawiając szparę, i gotuj 75 minut na małym ogniu."]},
+  {"timer": 10,
+   "en": ["Soak the chillies", "Pull the stalks and seeds out of the guajillo and pasilla chillies. Toast them in a dry pan for about 10 seconds on each side, just until you can smell them, then cover with 300 ml of hot broth from the pot and soak for 10 minutes."],
+   "pl": ["Namocz papryczki", "Z papryczek guajillo i pasilla usuń ogonki i pestki. Podpraż je na suchej patelni, po około 10 sekund z każdej strony, tylko tyle, żeby zaczęły pachnieć. Zalej 300 ml gorącego wywaru z garnka i odstaw na 10 minut."]},
+  {"timer": 12,
+   "en": ["Char the vegetables", "Put the tomatoes, tomatillos, quartered onion and garlic in the same dry pan over high heat. Turn them for about 12 minutes, until the skins have black patches and the tomatoes are soft. Peel the garlic."],
+   "pl": ["Opiecz warzywa", "Na tę samą suchą patelnię wyłóż pomidory, tomatillo, ćwiartki cebuli i czosnek. Opiekaj na dużym ogniu około 12 minut, co chwilę obracając, aż skórki miejscami sczernieją, a pomidory zmiękną. Czosnek obierz."]},
+  {"timer": null,
+   "en": ["Blend the sauce", "Blend the charred vegetables with the chillies and their liquid, the achiote paste and the peppercorns for 2 minutes, until smooth. Rub the sauce through a sieve to catch the skins and seeds."],
+   "pl": ["Zmiksuj sos", "Opieczone warzywa miksuj 2 minuty razem z papryczkami i płynem z moczenia, pastą achiote i ziarnami pieprzu, aż sos będzie gładki. Przetrzyj go przez sito, żeby w zupie nie pływały skórki ani pestki."]},
+  {"timer": 30,
+   "en": ["Finish the soup", "Lift the boiled onion out of the pot and stir in the sauce. Simmer gently for 30 minutes, until the meat comes away from the bone easily. Tie the coriander and mint together, keeping back a few leaves, and add them for the last 10 minutes. Remove the herbs, taste and add salt if needed."],
+   "pl": ["Połącz sos z wywarem", "Wyjmij z garnka rozgotowaną cebulę i wlej sos. Gotuj 30 minut na małym ogniu, aż mięso zacznie łatwo odchodzić od kości. Kolendrę i miętę zwiąż w pęczek, kilka listków zostaw do podania, a pęczek włóż do garnka na ostatnie 10 minut. Potem go wyjmij i w razie potrzeby dosól zupę."]},
+  {"timer": 25,
+   "en": ["Cook the rice", "While the soup simmers, rinse the rice and put it in a pan with the 700 ml of water and the remaining 0.5 teaspoon of salt. Bring to the boil, cover and cook on the lowest heat for 15 minutes. Leave covered for another 10 minutes."],
+   "pl": ["Ugotuj ryż", "Kiedy zupa się gotuje, wypłucz ryż, zalej go 700 ml wody i dodaj pozostałe 0,5 łyżeczki soli. Zagotuj, przykryj i trzymaj 15 minut na najmniejszym ogniu, a potem jeszcze 10 minut pod przykryciem, już bez grzania."]},
+  {"timer": null,
+   "en": ["Serve", "Put one piece of turkey in each deep bowl and ladle the red broth over it. Scatter with the reserved herbs. Serve the rice on the side and the chilli flakes in a small dish, so that everyone can decide how hot the soup should be."],
+   "pl": ["Podaj", "Do każdej głębokiej miski włóż po kawałku indyka, zalej czerwonym wywarem i posyp odłożonymi ziołami. Ryż podaj osobno. Płatki chili postaw na stole w miseczce, żeby każdy mógł doprawić zupę tak ostro, jak lubi."]}
+ ]
+}

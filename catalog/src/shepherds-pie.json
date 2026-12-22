@@ -1,0 +1,78 @@
+{
+ "slug": "shepherds-pie",
+ "category": "Main",
+ "country": "United Kingdom",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 75, "rest": 10},
+ "serves": 6,
+ "kcal_est": 680,
+ "en": {
+  "title": "Shepherd's Pie",
+  "subtitle": "Minced lamb and vegetables in gravy under a crisp-ridged mashed potato top",
+  "cuisine": "British",
+  "tags": ["lamb", "potatoes", "oven", "family dinner"],
+  "intro": "Shepherds look after sheep, so shepherd's pie is made with lamb; swap in beef and it becomes a cottage pie. The mince simmers with carrots, onions and a good splash of Worcestershire sauce, then goes into the oven under a thick layer of mash. The best bits are the browned ridges and the gravy that bubbles up at the edges.",
+  "chef_tip": "Brown the mince properly and do not stir too soon: most of the flavour of the gravy comes from here. If you like, pour in 80 ml of red wine before the stock and let it boil away almost completely.",
+  "make_ahead": "The filling keeps in the fridge for 2 days, and so does the assembled, unbaked pie. Bake it straight from the fridge, allowing 10–15 minutes more.",
+  "pairing": "A medium-bodied red such as Merlot or Côtes du Rhône, or a glass of brown ale.",
+  "inspired_by": "British home cooking"
+ },
+ "pl": {
+  "title": "Zapiekanka pasterska",
+  "subtitle": "Mielona jagnięcina z warzywami w sosie, zapieczona pod puree ziemniaczanym",
+  "cuisine": "brytyjska",
+  "tags": ["jagnięcina", "ziemniaki", "z piekarnika", "rodzinny obiad"],
+  "intro": "Anglicy mówią na nią shepherd's pie, czyli zapiekanka pasterza, i dlatego robią ją z jagnięciny. Wersja z wołowiną nazywa się już cottage pie. Mięso dusi się z marchewką, cebulą i solidną porcją sosu Worcestershire, a potem trafia do piekarnika pod grubą warstwą puree. Najlepszy jest przypieczony wierzch i sos, który bulgocze przy brzegach.",
+  "chef_tip": "Mięso porządnie zrumień i nie mieszaj go od razu, bo to ono daje smak całemu sosowi. Przed bulionem możesz wlać 80 ml czerwonego wina i niemal całkiem je odparować. Jeśli nie znajdziesz mielonej jagnięciny, użyj wołowiny.",
+  "make_ahead": "Nadzienie wytrzyma w lodówce 2 dni, podobnie jak złożona, jeszcze niepieczona zapiekanka. Wstaw ją do piekarnika prosto z lodówki i piecz o 10–15 minut dłużej.",
+  "pairing": "Niezbyt ciężkie czerwone wino, na przykład merlot albo côtes du Rhône, lub szklanka ciemnego ale.",
+  "inspired_by": "brytyjska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the lamb filling", "pl": "Nadzienie", "items": [
+   [700, "g", "lamb mince", "up to 15% fat", "mielona jagnięcina", "do 15% tłuszczu"],
+   [1, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [2, "", "onions", "finely diced", "cebule", "drobno pokrojone"],
+   [3, "", "carrots", "peeled, cut into small dice", "marchewki", "obrane, pokrojone w drobną kostkę"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [2, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [500, "ml", "lamb stock", "or beef stock", "bulion jagnięcy", "albo wołowy"],
+   [2, "tbsp", "Worcestershire sauce", "", "sos Worcestershire", ""],
+   [1, "tsp", "dried thyme", "", "suszony tymianek", ""],
+   [2, "tbsp", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "freshly ground, to taste", "czarny pieprz", "świeżo mielony, do smaku"]
+  ]},
+  {"en": "For the mashed potato", "pl": "Puree ziemniaczane", "items": [
+   [1200, "g", "floury potatoes", "peeled, cut into even chunks", "ziemniaki mączyste", "obrane, pokrojone na równe kawałki"],
+   [80, "g", "unsalted butter", "diced, plus a little for the dish", "masło", "w kostkach, plus odrobina do formy"],
+   [100, "ml", "whole milk", "warmed", "mleko 3,2%", "ciepłe"],
+   [1, "", "egg yolk", "", "żółtko", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Brown the lamb", "Heat the oil in a large heavy pan over medium-high heat. Spread out the lamb, season with salt and pepper and leave it alone for 3 minutes, until brown underneath. Break it up and fry for about 7 minutes more, until all the liquid has gone and the meat is well browned. Lift out onto a plate and leave about 1 tbsp of fat in the pan."],
+   "pl": ["Zrumień mięso", "W dużym garnku z grubym dnem rozgrzej olej na średnio dużym ogniu. Rozłóż mięso, posól, popieprz i przez 3 minuty nie ruszaj, aż zrumieni się od spodu. Potem rozdrobnij je łopatką i smaż jeszcze około 7 minut, aż płyn odparuje, a mięso będzie brązowe. Przełóż na talerz, a w garnku zostaw około 1 łyżki tłuszczu."]},
+  {"timer": 8,
+   "en": ["Cook the vegetables", "Lower the heat to medium, add the onions and carrots and cook for 6 minutes, until the onions are soft. Add the garlic and tomato purée and fry for 2 minutes, stirring, until the purée darkens."],
+   "pl": ["Podsmaż warzywa", "Zmniejsz ogień do średniego, wrzuć cebule i marchewki i smaż 6 minut, aż cebula zmięknie. Dodaj czosnek i koncentrat i smaż 2 minuty, mieszając, aż koncentrat ściemnieje."]},
+  {"timer": 20,
+   "en": ["Simmer the filling", "Sprinkle in the flour and stir for 1 minute. Pour in the stock a little at a time, stirring so that no lumps form, then add the Worcestershire sauce, thyme and browned lamb. Simmer uncovered for 20 minutes, until the gravy is thick. Stir in the parsley and season to taste."],
+   "pl": ["Uduś nadzienie", "Wsyp mąkę i mieszaj przez 1 minutę. Wlewaj po trochu bulion, cały czas mieszając, żeby nie było grudek. Dodaj sos Worcestershire, tymianek i zrumienione mięso. Duś bez przykrycia 20 minut, aż sos zgęstnieje. Wsyp natkę i dopraw solą i pieprzem."]},
+  {"timer": 20,
+   "en": ["Boil the potatoes", "Meanwhile, put the potatoes in a pan of cold salted water, bring to the boil and cook for 18–20 minutes, until a knife slides in easily. Drain, return to the hot pan and let them steam dry for 1 minute."],
+   "pl": ["Ugotuj ziemniaki", "Kiedy nadzienie się dusi, zalej ziemniaki zimną, osoloną wodą, zagotuj i gotuj 18–20 minut, aż nóż będzie w nie wchodził bez oporu. Odcedź i zostaw na 1 minutę w gorącym garnku, żeby odparowały."]},
+  {"timer": null,
+   "en": ["Make the mash", "Mash the potatoes or push them through a ricer. Beat in the butter, then the warm milk, until the mash is smooth but still firm enough to hold its shape. Season with salt."],
+   "pl": ["Zrób puree", "Ziemniaki utłucz albo przeciśnij przez praskę. Wmieszaj masło, potem ciepłe mleko. Puree ma być gładkie, ale na tyle gęste, żeby trzymało kształt. Dopraw solą."]},
+  {"timer": null,
+   "en": ["Assemble the pie", "Heat the oven to 190°C fan and butter a deep baking dish that holds about 3 litres. Spoon in the filling and level it. Cover with the mash, starting at the edges so that the gravy is sealed in. Beat the egg yolk with 1 tsp of water, brush it over the mash and draw ridges across the top with a fork."],
+   "pl": ["Złóż zapiekankę", "Nagrzej piekarnik do 190°C z termoobiegiem. Głęboką formę o pojemności około 3 litrów posmaruj masłem, wyłóż nadzienie i wyrównaj. Nałóż puree, zaczynając od brzegów, żeby zamknąć sos w środku. Żółtko wymieszaj z 1 łyżeczką wody, posmaruj nim wierzch i zrób widelcem rowki."]},
+  {"timer": 35,
+   "en": ["Bake until golden", "Bake for 30–35 minutes, until the ridges are well browned and the gravy bubbles at the edges. Leave to stand for 10 minutes before serving, so that the filling settles and is easier to portion."],
+   "pl": ["Zapiecz na złoto", "Piecz 30–35 minut, aż wierzch mocno się zrumieni, a przy brzegach zacznie bulgotać sos. Przed podaniem odstaw na 10 minut. Nadzienie zgęstnieje i łatwiej będzie nakładać porcje."]}
+ ]
+}

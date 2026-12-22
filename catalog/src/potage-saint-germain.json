@@ -1,0 +1,69 @@
+{
+ "slug": "potage-saint-germain",
+ "category": "Soup",
+ "country": "France",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 30, "rest": 0},
+ "serves": 4,
+ "kcal_est": 420,
+ "en": {
+  "title": "Potage Saint-Germain",
+  "subtitle": "Smooth green pea soup with leek, lettuce, mint and butter-fried croutons",
+  "cuisine": "French",
+  "tags": ["creamy soup", "vegetables", "spring", "weeknight"],
+  "intro": "French cooks put Saint-Germain on the name of a dish when it is built on peas. In winter the soup is made with dried split peas; this is the green one for spring, though frozen peas make it possible all year. Lettuce and leek keep it light and the mint goes in at the very end.",
+  "chef_tip": "Peas lose their colour if they boil for long or sit under a lid. Blend the soup as soon as they are tender. For a restaurant finish rub it through a sieve, which catches the skins.",
+  "make_ahead": "Keeps for 2 days in the fridge; cool it fast in a bowl set over ice so that it stays green. Warm it gently and fry the croutons fresh.",
+  "pairing": "A light Loire Sauvignon Blanc, or apple juice with sparkling water.",
+  "inspired_by": "classic French family cooking"
+ },
+ "pl": {
+  "title": "Potage Saint-Germain",
+  "subtitle": "Krem z zielonego groszku z porem, sałatą i miętą, do tego grzanki smażone na maśle",
+  "cuisine": "francuska",
+  "tags": ["zupa krem", "warzywa", "wiosna", "na co dzień"],
+  "intro": "Saint-Germain w nazwie francuskiego dania oznacza jedno: będzie groszek. Zimą taką zupę gotuje się z łuskanego grochu, wiosną ze świeżego groszku. Tu jest ta wiosenna, choć z mrożonym groszkiem udaje się przez cały rok. Smakuje słodkawo, a dzięki sałacie i porowi nie jest ciężka ani mączysta. Miętę wrzuca się dopiero przed miksowaniem.",
+  "chef_tip": "Groszek szarzeje, gdy gotuje się za długo albo pod przykryciem, dlatego miksuj, jak tylko zmięknie. Jeśli zupa ma być zupełnie gładka, przetrzyj ją jeszcze przez sito, na którym zostaną skórki.",
+  "make_ahead": "W lodówce postoi 2 dni. Żeby nie straciła koloru, ostudź ją szybko w misce ustawionej na lodzie. Podgrzewaj powoli, a grzanki usmaż świeże.",
+  "pairing": "Lekkie sauvignon blanc znad Loary albo sok jabłkowy z wodą gazowaną.",
+  "inspired_by": "klasyczna francuska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "leek", "white and pale green part, about 150 g, sliced", "por", "biała i jasnozielona część, ok. 150 g, w plasterkach"],
+   [1, "", "butterhead lettuce", "small, about 150 g, shredded", "sałata masłowa", "mała, ok. 150 g, pokrojona w paski"],
+   [900, "ml", "vegetable stock", "hot", "bulion warzywny", "gorący"],
+   [600, "g", "fresh peas", "shelled weight, or frozen peas", "świeży groszek zielony", "waga po wyłuskaniu; może być mrożony"],
+   [10, "g", "fresh mint", "leaves only; or chervil", "świeża mięta", "same listki; może być trybula"],
+   [100, "ml", "double cream", "", "śmietanka 36%", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "For the croutons", "pl": "Grzanki", "items": [
+   [100, "g", "white bread", "a day old, in 1 cm cubes", "chleb pszenny", "wczorajszy, w kostce 1 cm"],
+   [30, "g", "clarified butter", "for frying", "masło klarowane", "do smażenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Soften the leek", "Melt the butter in a large pot over a low heat. Add the leek with a pinch of salt and cook for 8 minutes, stirring now and then, until soft. Do not let it brown, or the soup will turn khaki."],
+   "pl": ["Zeszklij pora", "W dużym garnku na małym ogniu rozpuść masło. Wrzuć pora ze szczyptą soli i duś 8 minut, mieszając od czasu do czasu, aż zmięknie. Nie może się zrumienić, bo zupa będzie miała kolor khaki."]},
+  {"timer": 5,
+   "en": ["Fry the croutons", "Meanwhile heat the clarified butter in a frying pan over a medium heat. Fry the bread cubes for about 5 minutes, turning them often, until golden on all sides. Drain on kitchen paper and salt lightly."],
+   "pl": ["Usmaż grzanki", "W tym czasie rozgrzej na patelni masło klarowane. Smaż kostki chleba na średnim ogniu ok. 5 minut i często je obracaj, aż będą złote ze wszystkich stron. Przełóż na papierowy ręcznik i lekko posól."]},
+  {"timer": 2,
+   "en": ["Wilt the lettuce", "Set aside a small handful of peas for serving. Add the lettuce to the leek and stir for 2 minutes, until it collapses. Pour in the hot stock and bring to the boil."],
+   "pl": ["Dodaj sałatę", "Odłóż małą garść groszku do podania. Do pora dorzuć sałatę i mieszaj 2 minuty, aż opadnie. Wlej gorący bulion i zagotuj."]},
+  {"timer": 7,
+   "en": ["Cook the peas", "Tip in the peas and simmer without a lid until tender: 6–8 minutes for fresh ones, about 4 for frozen. For the last minute hold the reserved peas in the soup in a small sieve, then set them aside."],
+   "pl": ["Ugotuj groszek", "Wsyp groszek i gotuj bez przykrycia, aż zmięknie: świeży 6–8 minut, mrożony ok. 4. Na ostatnią minutę zanurz w zupie sitko z odłożonym groszkiem, żeby też się sparzył, i odstaw go na bok."]},
+  {"timer": null,
+   "en": ["Blend with the mint", "Take the pot off the heat, add the mint and blend for a full 2 minutes, until smooth. Pass through a sieve if you like. Stir in most of the cream and warm the soup through without boiling it. Season with salt and pepper."],
+   "pl": ["Zmiksuj z miętą", "Zdejmij garnek z ognia, dodaj miętę i miksuj całe 2 minuty, na gładko. Jeśli chcesz, przetrzyj zupę przez sito. Wlej większość śmietanki i podgrzej, ale nie gotuj. Dopraw solą i pieprzem."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle into warm bowls, swirl in the rest of the cream and scatter the whole peas on top. Hand round the croutons separately, so that they stay crisp."],
+   "pl": ["Podaj", "Rozlej zupę do podgrzanych talerzy, dolej po odrobinie pozostałej śmietanki i posyp całym groszkiem. Grzanki postaw w osobnej miseczce, wtedy nie rozmiękną."]}
+ ]
+}

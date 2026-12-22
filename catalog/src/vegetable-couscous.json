@@ -1,0 +1,85 @@
+{
+ "slug": "vegetable-couscous",
+ "category": "Main",
+ "country": "Morocco",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 80, "rest": 10},
+ "serves": 6,
+ "kcal_est": 650,
+ "en": {
+  "title": "Seven-Vegetable Couscous",
+  "subtitle": "Couscous steamed over broth, with seven vegetables, chickpeas and raisins",
+  "cuisine": "Moroccan",
+  "tags": ["vegan", "vegetables", "sharing", "family dinner"],
+  "intro": "In Morocco, couscous is the Friday meal, set in the middle of the table on one big dish. The grains are steamed twice over the pot in which the vegetables are cooking, so they turn out light and separate. Seven vegetables is the classic number, but which ones depends on the season.",
+  "chef_tip": "Most couscous in Polish shops is instant. It will do: cook the vegetables as in the recipe, then pour 600 ml boiling broth over 500 g couscous, cover for 5 minutes and fluff with a fork. For steaming, look for traditional couscous in Middle Eastern shops.",
+  "make_ahead": "The onions, root vegetables and broth can be cooked a day ahead. Add the pumpkin, courgettes and beans and steam the couscous on the day.",
+  "pairing": "Green tea with fresh mint or cold buttermilk, which Moroccans drink with their Friday couscous.",
+  "inspired_by": "Friday lunch in Moroccan homes"
+ },
+ "pl": {
+  "title": "Kuskus z siedmioma warzywami",
+  "subtitle": "Kuskus gotowany na parze, z siedmioma warzywami, ciecierzycą i rodzynkami",
+  "cuisine": "marokańska",
+  "tags": ["wegańskie", "warzywa", "do dzielenia się", "rodzinny obiad"],
+  "intro": "W Maroku kuskus jada się w piątek, z jednego dużego półmiska ustawionego na środku stołu. Gotuje się go dwukrotnie na parze, nad garnkiem, w którym duszą się warzywa, dzięki czemu jest lekki i sypki. Warzyw tradycyjnie jest siedem, ale ich wybór zależy od pory roku.",
+  "chef_tip": "W polskich sklepach niemal zawsze trafisz na kuskus błyskawiczny. Też może być: ugotuj warzywa według przepisu, zalej 500 g kuskusu 600 ml wrzącego wywaru, przykryj na 5 minut i spulchnij widelcem. Tradycyjnego, do gotowania na parze, szukaj w sklepach z orientalną żywnością.",
+  "make_ahead": "Wywar z cebulą i warzywami korzeniowymi możesz ugotować dzień wcześniej. Dynię, cukinie i fasolkę dodaj w dniu podania, wtedy też ugotuj kuskus.",
+  "pairing": "Zielona herbata ze świeżą miętą albo zimna maślanka, którą Marokańczycy piją do piątkowego kuskusu.",
+  "inspired_by": "piątkowy obiad w marokańskich domach"
+ },
+ "ingredients": [
+  {"en": "For the vegetables and broth", "pl": "Warzywa i wywar", "items": [
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [2, "", "onions", "cut into wedges", "cebule", "pokrojone w ósemki"],
+   [2, "tsp", "ras el hanout", "", "ras el hanout", ""],
+   [1, "tsp", "ground turmeric", "", "mielona kurkuma", ""],
+   [3, "", "carrots", "halved lengthwise, cut into long pieces", "marchewki", "przekrojone wzdłuż, w długich kawałkach"],
+   [250, "g", "turnip", "peeled, cut into wedges", "rzepa", "obrana, pokrojona w cząstki"],
+   [300, "g", "white cabbage", "cut into wedges", "biała kapusta", "pokrojona w kliny"],
+   [1500, "ml", "vegetable stock", "hot", "bulion warzywny", "gorący"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "freshly ground black pepper", "", "świeżo mielony czarny pieprz", ""],
+   [400, "g", "pumpkin", "in large cubes, such as red kuri with its skin", "dynia", "w dużej kostce, np. hokkaido ze skórką"],
+   [2, "", "courgettes", "cut into thick sticks", "cukinie", "pokrojone w grube słupki"],
+   [100, "g", "green beans", "trimmed", "fasolka szparagowa", "bez końcówek"],
+   [400, "g", "tinned chickpeas", "drained and rinsed", "ciecierzyca z puszki", "odsączona i przepłukana"]
+  ]},
+  {"en": "For the couscous", "pl": "Kuskus", "items": [
+   [500, "g", "couscous", "traditional, not instant", "kuskus", "tradycyjny, nie błyskawiczny"],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [300, "ml", "cold water", "", "zimna woda", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [60, "g", "golden raisins", "", "jasne rodzynki", ""],
+   [30, "g", "flaked almonds", "toasted", "płatki migdałów", "uprażone"],
+   [15, "g", "coriander leaves", "chopped", "listki kolendry", "posiekane"],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Start the broth", "Heat 2 tbsp olive oil in the bottom of a couscoussier or in a large pot that a metal sieve or steamer fits over. Fry the onions for 8 minutes, until soft. Add the ras el hanout and turmeric and stir for 1 minute."],
+   "pl": ["Przygotuj wywar", "W dolnej części garnka do kuskusu (couscoussier) albo w dużym garnku, na którym da się ustawić metalowe sito lub wkład do gotowania na parze, rozgrzej 2 łyżki oliwy. Smaż cebulę 8 minut, aż zmięknie. Wsyp ras el hanout i kurkumę i mieszaj 1 minutę."]},
+  {"timer": 20,
+   "en": ["Cook the firm vegetables", "Add the carrots, turnip and cabbage, pour in the stock and season with 1 tsp salt and the pepper. Bring to the boil, cover and cook over medium heat for 20 minutes."],
+   "pl": ["Ugotuj twarde warzywa", "Dodaj marchewki, rzepę i kapustę, wlej bulion, wsyp 1 łyżeczkę soli i pieprz. Zagotuj, przykryj i gotuj na średnim ogniu 20 minut."]},
+  {"timer": 10,
+   "en": ["Moisten the couscous", "Meanwhile, tip the couscous into a wide bowl and rub in 1 tbsp olive oil with your hands. Sprinkle with 150 ml of the cold water, mix and leave for 10 minutes. Rub between your palms to break up any lumps."],
+   "pl": ["Zwilż kuskus", "W tym czasie wsyp kuskus do szerokiej miski i rozetrzyj dłońmi z 1 łyżką oliwy. Dodaj po trochu 150 ml zimnej wody, wymieszaj i odstaw na 10 minut. Rozetrzyj w dłoniach wszystkie grudki."]},
+  {"timer": 20,
+   "en": ["Steam the couscous once", "Line the steamer or sieve with muslin if the holes are large. Spoon in the couscous without pressing it down and set it over the boiling broth; it must not touch the liquid. Steam uncovered for 20 minutes, counting from the moment steam rises through the grains."],
+   "pl": ["Ugotuj kuskus na parze", "Jeśli wkład lub sito ma duże otwory, wyłóż je gazą. Wsyp kuskus, nie ugniatając, i ustaw nad wrzącym wywarem, tak żeby nie dotykał płynu. Gotuj na parze bez przykrycia 20 minut, licząc od chwili, gdy para zacznie przechodzić przez ziarna."]},
+  {"timer": null,
+   "en": ["Break up the grains", "Tip the couscous back into the bowl. Dissolve 1 tsp salt in the remaining 150 ml water and sprinkle it over, add another 1 tbsp olive oil and separate the grains with a fork, then with your fingers once it has cooled a little."],
+   "pl": ["Spulchnij kuskus", "Przesyp kuskus z powrotem do miski. W pozostałych 150 ml wody rozpuść 1 łyżeczkę soli i skrop nią ziarna. Dodaj jeszcze 1 łyżkę oliwy. Rozdziel je widelcem, a gdy trochę przestygną, także palcami."]},
+  {"timer": 25,
+   "en": ["Add the softer vegetables", "Put the pumpkin, green beans, chickpeas and raisins into the broth. Set the couscous over the pot again and steam for 20–25 minutes. After the first 10 minutes, lift the steamer off for a moment and add the courgettes, which cook faster. Everything is ready when the grains are soft and fluffy and the vegetables are tender but still whole."],
+   "pl": ["Dodaj delikatniejsze warzywa", "Do wywaru włóż dynię, fasolkę, ciecierzycę i rodzynki. Ponownie ustaw kuskus nad garnkiem i gotuj 20–25 minut. Po pierwszych 10 minutach zdejmij na chwilę wkład i dorzuć cukinie, bo miękną szybciej. Na koniec kuskus ma być miękki i puszysty, a warzywa miękkie, ale całe."]},
+  {"timer": 10,
+   "en": ["Assemble and serve", "Heap the couscous on a large dish, ladle over some of the broth and leave covered for 10 minutes to absorb it. Arrange the vegetables and chickpeas on top and scatter with the almonds, coriander and parsley. Serve the rest of the broth in a jug."],
+   "pl": ["Złóż i podaj", "Usyp kuskus w kopiec na dużym półmisku, polej częścią wywaru i zostaw pod przykryciem na 10 minut, żeby go wchłonął. Na wierzchu ułóż warzywa i ciecierzycę, posyp migdałami, kolendrą i natką. Resztę wywaru podaj w dzbanku."]}
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "chikhirtma",
+ "category": "Soup",
+ "country": "Georgia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 125, "rest": 0},
+ "serves": 6,
+ "kcal_est": 450,
+ "en": {
+  "title": "Chikhirtma",
+  "subtitle": "Yellow chicken soup thickened with egg yolks and sharpened with vinegar",
+  "cuisine": "Georgian",
+  "tags": ["chicken", "eggs", "comfort food", "winter"],
+  "intro": "There are no carrots, noodles or rice in chikhirtma. A good chicken broth is thickened with onions, a little flour and egg yolks, coloured with saffron and made sour with vinegar. It is rich and sharp at once, a bit like Greek avgolemono, and Georgians swear by it the morning after a long feast.",
+  "chef_tip": "Once the yolks are in, the soup must not boil, or you will have scrambled egg in broth. Keep it just steaming, at about 80°C, and take it off the heat as soon as it coats the spoon.",
+  "make_ahead": "Make the broth and shred the chicken up to 2 days ahead. Add the yolks only on the day you eat it, and warm leftovers very gently, without boiling.",
+  "pairing": "Fresh Georgian bread and mineral water, or a dry white Tsinandali.",
+  "inspired_by": "Georgian morning-after cooking"
+ },
+ "pl": {
+  "title": "Czichirtma",
+  "subtitle": "Żółta zupa z kurczaka, zaciągana żółtkami i zakwaszana octem winnym",
+  "cuisine": "gruzińska",
+  "tags": ["kurczak", "jajka", "comfort food", "zima"],
+  "intro": "Rosół po gruzińsku? Niezupełnie. Nie ma tu marchewki, makaronu ani ryżu, są za to cebula, odrobina mąki i żółtka, które zagęszczają wywar, szafran dla koloru i ocet dla kwaśnego smaku. Zupa jest treściwa i orzeźwiająca naraz, trochę jak greckie avgolemono, a Gruzini mają ją za najlepsze lekarstwo na poranek po długiej uczcie.",
+  "chef_tip": "Po dodaniu żółtek zupa nie może się już zagotować, bo zamiast gładkiego wywaru będzie jajecznica. Trzymaj ją w okolicach 80°C, niech tylko paruje, i zdejmij z ognia, gdy zacznie oblepiać łyżkę.",
+  "make_ahead": "Wywar i obrane mięso możesz przygotować 2 dni wcześniej. Żółtka dodaj dopiero w dniu podania, a resztki odgrzewaj bardzo powoli, nie doprowadzając do wrzenia.",
+  "pairing": "Świeży gruziński chleb i woda mineralna albo białe wytrawne cinandali.",
+  "inspired_by": "gruzińskie śniadanie po biesiadzie"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [1, "", "whole chicken", "about 1400 g", "kurczak (cały)", "ok. 1400 g"],
+   [2500, "ml", "cold water", "", "zimna woda", ""],
+   [1, "", "onion", "about 100 g, halved", "cebula", "ok. 100 g, przekrojona na pół"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [6, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [2, "pinch", "saffron", "about 30 threads", "szafran", "ok. 30 nitek"],
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [2, "", "onions", "about 250 g in total, very finely chopped", "cebule", "ok. 250 g łącznie, bardzo drobno posiekane"],
+   [30, "g", "plain flour", "", "mąka pszenna", ""],
+   [0.5, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [4, "", "egg yolks", "", "żółtka", ""],
+   [3, "tbsp", "white wine vinegar", "", "ocet z białego wina", ""],
+   [25, "g", "fresh coriander", "leaves chopped, stalks kept", "świeża kolendra", "listki posiekane, łodyżki zachowane"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 90,
+   "en": ["Cook the chicken", "Put the chicken in a pot with the cold water and bring slowly to the boil, about 20 minutes. Skim off the foam, add the halved onion, bay leaves, peppercorns, coriander stalks and salt, and simmer gently for 70 minutes. The thigh should reach at least 74°C and pull away from the bone."],
+   "pl": ["Ugotuj kurczaka", "Włóż kurczaka do garnka, zalej zimną wodą i powoli zagotuj, zajmie to około 20 minut. Zbierz pianę, dodaj przekrojoną cebulę, liście laurowe, pieprz, łodyżki kolendry i sól. Gotuj na małym ogniu 70 minut. Mięso z udka powinno odchodzić od kości i mieć w środku co najmniej 74°C."]},
+  {"timer": null,
+   "en": ["Strain and shred", "Lift out the chicken and strain the broth; you need about 2 litres, so top it up with water if it is short. Skim off most of the fat. Discard the skin and bones and tear the meat into large pieces. Steep the saffron in 3 tbsp of the hot broth."],
+   "pl": ["Przecedź wywar i obierz mięso", "Wyjmij kurczaka, a wywar przecedź. Powinno go być około 2 litrów, w razie czego uzupełnij wodą. Zbierz z wierzchu większość tłuszczu. Mięso obierz ze skóry i kości i porwij na duże kawałki. Szafran zalej 3 łyżkami gorącego wywaru."]},
+  {"timer": 12,
+   "en": ["Cook the onions in butter", "Melt the butter in the cleaned pot over a low heat. Cook the chopped onions for 12 minutes, until very soft but still pale. Stir in the flour and ground coriander and cook for 1 minute more."],
+   "pl": ["Zeszklij cebulę na maśle", "W czystym garnku roztop masło na małym ogniu. Duś na nim posiekaną cebulę 12 minut. Ma być bardzo miękka, ale jasna. Wsyp mąkę i mieloną kolendrę, wymieszaj i smaż jeszcze 1 minutę."]},
+  {"timer": 10,
+   "en": ["Add the broth", "Pour in the hot broth a ladleful at a time, whisking so that the flour does not form lumps. Add the saffron with its liquid and simmer for 10 minutes. For a perfectly smooth soup, blend it now."],
+   "pl": ["Wlej wywar", "Dolewaj gorący wywar po jednej chochli i mieszaj trzepaczką, żeby z mąki nie zrobiły się grudki. Dodaj szafran razem z płynem i gotuj 10 minut na małym ogniu. Jeśli wolisz zupę zupełnie gładką, teraz ją zmiksuj."]},
+  {"timer": null,
+   "en": ["Temper the yolks", "Take the pot off the heat. Beat the egg yolks with the vinegar in a bowl, then whisk in 2 ladlefuls of hot soup, very slowly at first. Pour this mixture back into the pot in a thin stream, stirring all the time."],
+   "pl": ["Zahartuj żółtka", "Zdejmij garnek z ognia. W misce roztrzep żółtka z octem i wlej do nich 2 chochle gorącej zupy, z początku bardzo powoli, cały czas ubijając. Potem przelej całość cienkim strumieniem do garnka, nie przestając mieszać."]},
+  {"timer": 5,
+   "en": ["Warm through and serve", "Return the chicken to the soup and warm it over the lowest heat for about 5 minutes, until it thickens slightly; do not let it boil. Taste for salt and vinegar, then serve with the coriander leaves and black pepper."],
+   "pl": ["Podgrzej i podaj", "Włóż mięso do zupy i podgrzewaj na najmniejszym ogniu około 5 minut, aż lekko zgęstnieje. Nie pozwól jej zawrzeć. Sprawdź, czy nie brakuje soli albo octu, i podawaj z listkami kolendry i świeżo mielonym pieprzem."]}
+ ]
+}

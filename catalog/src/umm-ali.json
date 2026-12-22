@@ -1,0 +1,68 @@
+{
+ "slug": "umm-ali",
+ "category": "Dessert",
+ "country": "Egypt",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 45, "rest": 20},
+ "serves": 8,
+ "kcal_est": 475,
+ "en": {
+  "title": "Umm Ali",
+  "subtitle": "Hot pudding of baked puff pastry, sweet milk, nuts and raisins under browned cream",
+  "cuisine": "Egyptian",
+  "tags": ["pastry", "nuts", "ramadan", "oven"],
+  "intro": "Think of bread and butter pudding without the eggs: flakes of pastry drink up hot sweet milk, and the cream on top browns in patches. The name means \"Ali's mother\". Egyptians eat it with a spoon straight from the oven, often from small clay dishes, on winter evenings and after the fast is broken in Ramadan.",
+  "chef_tip": "Bake the pastry darker than you would for a cake. Pale, damp layers turn to paste in the milk, while well-browned ones stay in soft flakes. Yesterday's plain croissants also work: use about 240 g and skip the baking in step one, but still heat the oven.",
+  "make_ahead": "The pastry can be baked and the nuts chopped 2 days ahead; keep them in separate airtight tins. Pour on the milk only just before baking, because the pudding is at its best within half an hour.",
+  "pairing": "Black tea with fresh mint, or unsweetened hibiscus tea.",
+  "inspired_by": "Cairo's dessert shops and Ramadan tables"
+ },
+ "pl": {
+  "title": "Umm Ali",
+  "subtitle": "Gorący deser z pieczonego ciasta francuskiego, słodkiego mleka, orzechów i rodzynek pod zrumienioną śmietanką",
+  "cuisine": "egipska",
+  "tags": ["wypieki", "orzechy", "ramadan", "z piekarnika"],
+  "intro": "Temu deserowi najbliżej do angielskiego puddingu chlebowego, tylko że bez jajek. Kawałki upieczonego ciasta francuskiego nasiąkają gorącym, słodkim mlekiem, a śmietanka na wierzchu rumieni się w piekarniku. Nazwa znaczy „matka Alego”. Egipcjanie jedzą go łyżką, prosto z pieca, często z małych glinianych miseczek: w zimowe wieczory i po zachodzie słońca w ramadanie.",
+  "chef_tip": "Ciasto upiecz mocniej niż na kremówkę. Blade i wilgotne w środku rozpadnie się w mleku na papkę, a dobrze zrumienione zostanie w miękkich płatkach. Możesz też wziąć ok. 240 g wczorajszych croissantów bez nadzienia. Wtedy w pierwszym kroku tylko nagrzej piekarnik.",
+  "make_ahead": "Ciasto możesz upiec, a orzechy posiekać nawet 2 dni wcześniej; trzymaj je osobno, w szczelnych pojemnikach. Mlekiem zalej wszystko tuż przed pieczeniem, bo deser jest najlepszy przez pierwsze pół godziny.",
+  "pairing": "Czarna herbata ze świeżą miętą albo niesłodzony napar z hibiskusa.",
+  "inspired_by": "kairskie cukiernie i ramadanowe stoły"
+ },
+ "ingredients": [
+  {"en": "For the pudding", "pl": "Deser", "items": [
+   [275, "g", "puff pastry", "all-butter, one ready-rolled sheet, chilled", "ciasto francuskie", "maślane, 1 gotowy płat, schłodzone"],
+   [700, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [70, "g", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [50, "g", "raisins", "", "rodzynki", ""],
+   [30, "g", "desiccated coconut", "", "wiórki kokosowe", ""]
+  ]},
+  {"en": "For the nuts and top", "pl": "Orzechy i wierzch", "items": [
+   [30, "g", "pistachios", "shelled, roughly chopped", "pistacje niesolone", "bez łupinek, grubo posiekane"],
+   [30, "g", "almonds", "roughly chopped", "migdały", "grubo posiekane"],
+   [30, "g", "hazelnuts", "roughly chopped", "orzechy laskowe", "grubo posiekane"],
+   [200, "ml", "double cream", "well chilled", "śmietanka 36%", "dobrze schłodzona"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Bake the pastry", "Heat the oven to 200°C fan. Unroll the puff pastry on a baking tray lined with paper and bake for 18–20 minutes, until well risen, deep golden and dry right through. Leave it to cool for 5 minutes; keep the oven on."],
+   "pl": ["Upiecz ciasto", "Rozgrzej piekarnik do 200°C z termoobiegiem. Płat ciasta francuskiego rozwiń na blaszce z papierem do pieczenia i piecz 18–20 minut. Ma mocno urosnąć, nabrać ciemnozłotego koloru i wyschnąć także w środku. Studź 5 minut, a piekarnika nie wyłączaj."]},
+  {"timer": null,
+   "en": ["Layer the dish", "Mix the pistachios, almonds and hazelnuts and put 2 tablespoons aside for the end. Break the pastry into pieces about 4 cm across. Scatter half over a 2-litre ovenproof dish, add the raisins, coconut and the rest of the nuts, then cover with the remaining pastry."],
+   "pl": ["Ułóż warstwy", "Wymieszaj pistacje, migdały i orzechy laskowe, a 2 łyżki odłóż na koniec. Połam ciasto na kawałki wielkości ok. 4 cm. Połowę rozłóż w naczyniu żaroodpornym o pojemności 2 litrów, posyp rodzynkami, wiórkami i resztą orzechów, a potem przykryj drugą połową ciasta."]},
+  {"timer": 5,
+   "en": ["Heat the milk", "Warm the milk with the sugar and vanilla for about 5 minutes, stirring, until the sugar has dissolved and the milk is steaming and about to boil. Take it off the heat."],
+   "pl": ["Podgrzej mleko", "Mleko podgrzewaj z cukrem i ekstraktem waniliowym przez ok. 5 minut. Mieszaj, aż cukier się rozpuści, a znad garnka zacznie unosić się para. Zdejmij z ognia tuż przed zagotowaniem."]},
+  {"timer": 10,
+   "en": ["Soak the pastry", "Pour the hot milk evenly over the dish. Press the top pieces down with a spoon so that they get wet too, and leave for 10 minutes. There should still be some loose milk around the pastry: it thickens in the oven."],
+   "pl": ["Zalej ciasto", "Gorącym mlekiem polej równomiernie całe ciasto. Wierzchnie kawałki dociśnij łyżką, żeby też nasiąkły, i odstaw na 10 minut. Trochę mleka powinno zostać luzem między płatkami, bo w piekarniku deser zgęstnieje."]},
+  {"timer": 20,
+   "en": ["Top and bake", "Whip the cold cream until it just holds a soft shape and spread it over the pudding. Bake at 200°C fan for 15–20 minutes, until the milk bubbles at the edges and the cream has brown patches. If it stays pale, finish it under the grill for 1–2 minutes."],
+   "pl": ["Zapiecz pod śmietanką", "Zimną śmietankę ubij lekko, tak żeby ledwo trzymała kształt, i rozsmaruj na wierzchu. Piecz w 200°C z termoobiegiem 15–20 minut, aż mleko zacznie bulgotać przy brzegach, a na śmietance pojawią się brązowe plamy. Jeśli nadal jest blada, włącz grill na 1–2 minuty."]},
+  {"timer": 5,
+   "en": ["Rest and serve", "Leave the pudding for 5 minutes, as the milk underneath is scalding. Scatter over the reserved nuts and spoon into small bowls while still hot."],
+   "pl": ["Podaj na gorąco", "Odczekaj 5 minut, bo mleko pod spodem parzy. Posyp deser odłożonymi orzechami i jeszcze gorący nakładaj do miseczek."]}
+ ]
+}

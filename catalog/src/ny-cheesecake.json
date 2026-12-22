@@ -1,0 +1,81 @@
+{
+ "slug": "ny-cheesecake",
+ "category": "Dessert",
+ "country": "United States",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 35, "cook": 85, "rest": 420},
+ "serves": 12,
+ "kcal_est": 600,
+ "en": {
+  "title": "New York Cheesecake",
+  "subtitle": "Tall, dense cream cheese filling on a biscuit base with a layer of sour cream",
+  "cuisine": "American",
+  "tags": ["cake", "cheese", "make ahead", "for guests"],
+  "intro": "New York cheesecake is all about cream cheese: almost a kilo of it, with eggs, sour cream and very little else. It bakes slowly in a water bath, so it stays smooth and dense without turning dry. Then comes the hard part, a night in the fridge, because it only cuts cleanly when it is thoroughly cold.",
+  "chef_tip": "Take the cream cheese, eggs and sour cream out of the fridge 2 hours ahead: cold cheese leaves lumps. Once the eggs are in, mix as little as possible, because beaten-in air makes the top crack.",
+  "make_ahead": "Without the topping, the cheesecake keeps for 4 days in the fridge, covered. Spread on the sour cream on the day you serve it.",
+  "pairing": "Strong black coffee, or a small glass of late-harvest Riesling.",
+  "inspired_by": "New York delis"
+ },
+ "pl": {
+  "title": "Sernik nowojorski",
+  "subtitle": "Wysoki, kremowy sernik z serka śmietankowego na spodzie z herbatników, z warstwą śmietany",
+  "cuisine": "amerykańska",
+  "tags": ["ciasto", "ser", "do zrobienia wcześniej", "dla gości"],
+  "intro": "W nowojorskim serniku najważniejszy jest serek śmietankowy: prawie kilogram, do tego jajka, kwaśna śmietana i niewiele więcej. Piecze się powoli w kąpieli wodnej, dzięki czemu jest gładki i zwarty, ale nie suchy. Najtrudniejsze przychodzi na końcu: trzeba poczekać do rana, bo ładnie kroi się dopiero porządnie schłodzony.",
+  "chef_tip": "Użyj serka śmietankowego typu Philadelphia, a nie twarogu z wiaderka, bo z niego wyjdzie zupełnie inny sernik. Serek, jajka i śmietanę wyjmij z lodówki 2 godziny wcześniej, bo z zimnych robią się grudki. Po dodaniu jajek miksuj jak najkrócej, bo napowietrzona masa pęka.",
+  "make_ahead": "Bez śmietany na wierzchu wytrzyma pod przykryciem w lodówce 4 dni. Posmaruj go śmietaną dopiero w dniu podania.",
+  "pairing": "Mocna czarna kawa albo mały kieliszek słodkiego rieslinga z późnego zbioru.",
+  "inspired_by": "nowojorskie delikatesy"
+ },
+ "ingredients": [
+  {"en": "For the base", "pl": "Spód", "items": [
+   [250, "g", "digestive biscuits", "or graham crackers", "herbatniki pełnoziarniste (digestive)", "albo herbatniki grahamowe"],
+   [120, "g", "unsalted butter", "melted", "masło", "roztopione"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the filling", "pl": "Masa serowa", "items": [
+   [900, "g", "cream cheese", "full-fat, at room temperature", "serek śmietankowy", "pełnotłusty, w temperaturze pokojowej"],
+   [200, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [2, "tbsp", "cornflour", "", "skrobia kukurydziana", ""],
+   [4, "", "eggs", "large, at room temperature", "jajka", "duże, w temperaturze pokojowej"],
+   [240, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [80, "ml", "double cream", "", "śmietanka 36%", ""],
+   [2, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the topping", "pl": "Na wierzch", "items": [
+   [200, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [20, "g", "icing sugar", "", "cukier puder", ""],
+   [0.5, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Bake the base", "Heat the oven to 160°C fan and line the bottom of a 23 cm springform tin with baking paper. Crush the biscuits to fine crumbs, mix with the melted butter and a pinch of salt and press firmly into the bottom of the tin. Bake for 10 minutes, then leave to cool. Lower the oven to 150°C."],
+   "pl": ["Podpiecz spód", "Nagrzej piekarnik do 160°C z termoobiegiem, a dno tortownicy o średnicy 23 cm wyłóż papierem do pieczenia. Herbatniki pokrusz na drobny piasek, wymieszaj z roztopionym masłem i szczyptą soli i mocno wciśnij w dno formy. Piecz 10 minut i ostudź. Zmniejsz temperaturę do 150°C."]},
+  {"timer": null,
+   "en": ["Wrap the tin", "Wrap the outside of the tin tightly in two layers of wide foil, so that no water can get in, and stand it in a deep roasting tin. Boil a full kettle of water."],
+   "pl": ["Owiń formę", "Tortownicę szczelnie owiń z zewnątrz dwiema warstwami szerokiej folii aluminiowej, żeby do środka nie dostała się woda. Wstaw ją do głębokiej blachy. Zagotuj pełny czajnik wody."]},
+  {"timer": null,
+   "en": ["Beat the cream cheese", "Beat the cream cheese on medium speed for 2 minutes, until smooth. Add the caster sugar and cornflour and beat for 1 minute more, scraping down the sides of the bowl."],
+   "pl": ["Utrzyj serek", "Serek ucieraj mikserem na średnich obrotach 2 minuty, aż będzie gładki. Dodaj cukier i skrobię, miksuj jeszcze 1 minutę. Co jakiś czas zgarnij masę ze ścianek miski."]},
+  {"timer": null,
+   "en": ["Add the eggs and cream", "On the lowest speed, mix in the eggs one at a time, stopping as soon as each one disappears. Stir in 240 g of sour cream, the double cream, 2 tsp of vanilla, the lemon juice and salt with a spatula."],
+   "pl": ["Dodaj jajka i śmietanę", "Na najniższych obrotach wmieszaj jajka, po jednym, za każdym razem tylko do połączenia. Szpatułką wmieszaj 240 g kwaśnej śmietany, śmietankę, 2 łyżeczki ekstraktu waniliowego, sok z cytryny i sól."]},
+  {"timer": 75,
+   "en": ["Bake in a water bath", "Pour the filling over the base. Put the roasting tin in the oven and pour in boiling water to a depth of 2–3 cm. Bake at 150°C fan for 65–75 minutes, until the edges are set but the middle still wobbles like jelly."],
+   "pl": ["Piecz w kąpieli wodnej", "Wlej masę na spód. Wstaw blachę z formą do piekarnika i wlej do niej wrzątek na wysokość 2–3 cm. Piecz w 150°C z termoobiegiem 65–75 minut. Brzegi mają być ścięte, a środek powinien jeszcze drżeć jak galaretka."]},
+  {"timer": 60,
+   "en": ["Cool in the oven", "Turn the oven off, open the door a little and leave the cheesecake inside for 1 hour. If it cools too fast, it may sink and crack."],
+   "pl": ["Studź w piekarniku", "Wyłącz piekarnik, uchyl drzwiczki i zostaw sernik w środku na 1 godzinę. Studzony zbyt szybko może opaść i popękać."]},
+  {"timer": 360,
+   "en": ["Chill", "Take the tin out of the water, remove the foil and run a thin knife around the edge. Once the cheesecake is at room temperature, chill it in its tin for at least 6 hours, preferably overnight."],
+   "pl": ["Schłodź", "Wyjmij formę z wody, zdejmij folię i obkrój sernik cienkim nożem przy brzegu. Gdy będzie miał temperaturę pokojową, wstaw go w formie do lodówki na co najmniej 6 godzin, a najlepiej na całą noc."]},
+  {"timer": null,
+   "en": ["Add the topping and slice", "Mix 200 g of sour cream with the icing sugar and the remaining vanilla and spread it over the cold cheesecake. Remove the ring. Slice with a knife dipped in hot water and wiped dry after every cut."],
+   "pl": ["Posmaruj śmietaną i pokrój", "Wymieszaj 200 g śmietany z cukrem pudrem i resztą ekstraktu waniliowego i rozsmaruj na zimnym serniku. Zdejmij obręcz. Krój nożem zanurzonym w gorącej wodzie, wycierając go po każdym cięciu."]}
+ ]
+}

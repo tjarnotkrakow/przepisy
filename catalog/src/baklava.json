@@ -1,0 +1,71 @@
+{
+ "slug": "baklava",
+ "category": "Dessert",
+ "country": "Turkey",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 60, "rest": 360},
+ "serves": 16,
+ "kcal_est": 430,
+ "en": {
+  "title": "Fıstıklı Baklava",
+  "subtitle": "Filo layered with clarified butter and pistachios, soaked in lemon syrup",
+  "cuisine": "Turkish",
+  "tags": ["pastry", "nuts", "make ahead", "festive"],
+  "intro": "Turkish baklava needs very little: thin pastry, clarified butter, pistachios and a plain sugar syrup with lemon. There is no cinnamon and no honey, so the taste of butter and pistachio comes through. It takes an hour of patient brushing, and the reward is a tray that feeds sixteen and keeps for a week.",
+  "chef_tip": "Buy raw, unsalted pistachios, the greener the better, and grind them in short bursts so they do not turn oily. If you can only find salted ones, rinse them, dry them in the oven and leave out the pinch of salt.",
+  "make_ahead": "Bake it a day ahead. It keeps for a week in a tin at room temperature; do not put it in the fridge, where the butter sets and the pastry softens.",
+  "pairing": "Turkish coffee or strong black tea, both without sugar.",
+  "inspired_by": "Baklava shops of Gaziantep"
+ },
+ "pl": {
+  "title": "Baklawa z pistacjami",
+  "subtitle": "Ciasto filo przekładane pistacjami i masłem klarowanym, w cytrynowym syropie",
+  "cuisine": "turecka",
+  "tags": ["wypieki", "orzechy", "do zrobienia wcześniej", "na święta"],
+  "intro": "Do tureckiej baklawy potrzeba niewiele: cienkiego ciasta, masła klarowanego, pistacji i zwykłego syropu cukrowego z cytryną. Nie ma w niej cynamonu ani miodu, dlatego dobrze czuć masło i orzechy. Smarowanie kolejnych arkuszy zajmuje prawie godzinę, ale z jednej blachy wychodzi szesnaście porcji, a baklawa jest dobra przez cały tydzień.",
+  "chef_tip": "Szukaj pistacji niesolonych i nieprażonych, im bardziej zielone, tym lepsze. Miel je krótko, pulsacyjnie, żeby nie puściły tłuszczu. Jeśli dostaniesz tylko solone, opłucz je, wysusz w piekarniku i pomiń szczyptę soli.",
+  "make_ahead": "Upiecz baklawę dzień wcześniej. W puszce, w temperaturze pokojowej, postoi tydzień. Nie wstawiaj jej do lodówki, bo masło stężeje, a ciasto zmięknie.",
+  "pairing": "Kawa po turecku albo mocna czarna herbata, bez cukru.",
+  "inspired_by": "cukiernie z baklawą w Gaziantepie"
+ },
+ "ingredients": [
+  {"en": "For the syrup", "pl": "Syrop", "items": [
+   [400, "g", "caster sugar", "or ordinary white sugar", "cukier drobny do wypieków", "albo zwykły"],
+   [300, "ml", "water", "", "woda", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""]
+  ]},
+  {"en": "For the baklava", "pl": "Baklawa", "items": [
+   [500, "g", "filo pastry", "about 24 sheets, thawed if frozen", "ciasto filo", "około 24 arkuszy, mrożone wcześniej rozmroź"],
+   [250, "g", "clarified butter (ghee)", "melted", "masło klarowane", "roztopione"],
+   [300, "g", "shelled pistachios", "unsalted", "pistacje niesolone", "łuskane"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Make the syrup", "Bring the sugar and water to the boil in a saucepan, stirring until the sugar dissolves. Simmer over low heat for 8 minutes without stirring, add the lemon juice and cook for another 2 minutes. Leave to cool completely."],
+   "pl": ["Ugotuj syrop", "Zagotuj cukier z wodą, mieszając, aż się rozpuści. Gotuj na małym ogniu 8 minut, już bez mieszania, wlej sok z cytryny i gotuj jeszcze 2 minuty. Odstaw do całkowitego ostygnięcia."]},
+  {"timer": null,
+   "en": ["Prepare the filling and the tin", "Heat the oven to 160°C fan. Grind the pistachios with the salt to coarse crumbs and set 2 tbsp aside for serving. Brush a 25 x 35 cm tin with melted butter. Trim the filo to the size of the tin and keep it under a damp tea towel, because it dries out within minutes."],
+   "pl": ["Przygotuj pistacje i formę", "Rozgrzej piekarnik do 160°C z termoobiegiem. Zmiel pistacje z solą na grube okruchy, 2 łyżki odłóż do posypania. Formę o wymiarach 25 x 35 cm posmaruj roztopionym masłem. Przytnij ciasto filo do wielkości formy i trzymaj pod wilgotną ściereczką, bo wysycha w kilka minut."]},
+  {"timer": null,
+   "en": ["Layer the base", "Lay a sheet of filo in the tin and brush it lightly with butter. Repeat until half of the sheets are used. There is no need to cover every spot; a thin, uneven film of butter is enough."],
+   "pl": ["Ułóż spód", "Połóż w formie arkusz filo i posmaruj go cienko masłem. Powtarzaj, aż zużyjesz połowę arkuszy. Nie musisz smarować co do milimetra, wystarczy cienka, nierówna warstwa."]},
+  {"timer": null,
+   "en": ["Add the pistachios and the top", "Spread the pistachios evenly over the pastry and press them down lightly. Cover with the remaining sheets, buttering each one, and press the whole tray gently with your palms."],
+   "pl": ["Dodaj pistacje i wierzch", "Rozsyp równo pistacje i lekko je dociśnij. Przykryj pozostałymi arkuszami, każdy smarując masłem. Na koniec delikatnie dociśnij całość dłońmi."]},
+  {"timer": null,
+   "en": ["Cut before baking", "With a very sharp knife, cut the baklava into about 32 diamonds, right down to the bottom of the tin. Once baked, the pastry would shatter under the knife. Pour the rest of the butter over the top, along the cuts."],
+   "pl": ["Pokrój przed pieczeniem", "Bardzo ostrym nożem pokrój baklawę na około 32 romby, aż do samego dna formy. Po upieczeniu ciasto kruszyłoby się pod nożem. Resztę masła wylej na wierzch, wzdłuż nacięć."]},
+  {"timer": 50,
+   "en": ["Bake", "Bake on the middle shelf for 45–55 minutes, until the top is an even, deep golden colour and the layers look dry at the cuts. If it browns too fast, cover it loosely with foil."],
+   "pl": ["Upiecz", "Piecz na środkowej półce 45–55 minut, aż wierzch będzie równo, mocno złoty, a warstwy w miejscach nacięć suche. Jeśli ciasto rumieni się za szybko, przykryj je luźno folią aluminiową."]},
+  {"timer": 360,
+   "en": ["Pour over the syrup", "As soon as the baklava leaves the oven, spoon a little of the cold syrup along the cuts; it should sizzle loudly. Gradually pour over the rest. Leave uncovered at room temperature for at least 6 hours, so the syrup soaks in and the top stays crisp."],
+   "pl": ["Zalej syropem", "Gdy tylko wyjmiesz baklawę z piekarnika, polej ją wzdłuż nacięć kilkoma łyżkami zimnego syropu. Powinno głośno zasyczeć. Potem stopniowo wlej resztę. Zostaw bez przykrycia w temperaturze pokojowej na co najmniej 6 godzin, żeby syrop wsiąkł, a wierzch pozostał chrupiący."]},
+  {"timer": null,
+   "en": ["Serve", "Run the knife along the cuts once more, lift out the pieces and scatter them with the reserved pistachios. Allow two pieces per person."],
+   "pl": ["Podaj", "Przejedź nożem jeszcze raz wzdłuż nacięć, wyjmij kawałki i posyp odłożonymi pistacjami. Licz po dwa na osobę."]}
+ ]
+}

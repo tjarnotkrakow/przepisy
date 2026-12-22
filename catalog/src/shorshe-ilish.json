@@ -1,0 +1,72 @@
+{
+ "slug": "shorshe-ilish",
+ "category": "Main",
+ "country": "Bangladesh",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 30, "rest": 30},
+ "serves": 4,
+ "kcal_est": 760,
+ "en": {
+  "title": "Shorshe Ilish",
+  "subtitle": "Hilsa steaks simmered in a sharp mustard sauce with green chillies, served with rice",
+  "cuisine": "Bangladeshi",
+  "tags": ["fish", "spicy", "rice", "family dinner"],
+  "intro": "Hilsa is the national fish of Bangladesh: silvery, very oily and full of fine bones that Bengalis pick out with their fingers without breaking the conversation. In the monsoon season, when the shoals swim up the rivers, it goes into a sauce of ground mustard and mustard oil, hot enough to reach your nose. Rice is there to calm it down.",
+  "chef_tip": "Frozen hilsa is sold in Bangladeshi and some Indian shops; mackerel is the closest substitute and needs 2 minutes less. Buy mustard oil sold as food, because many bottles in Asian shops are labelled for external use only.",
+  "make_ahead": "Grind the mustard paste up to a day ahead and keep it covered in the fridge. The fish is best straight from the pan, though Bengalis happily eat it cold the next morning.",
+  "pairing": "Lightly salted lassi, or cold water with lime juice and a pinch of salt.",
+  "inspired_by": "monsoon cooking on the river Padma"
+ },
+ "pl": {
+  "title": "Shorshe ilish",
+  "subtitle": "Ryba hilsa duszona w ostrym sosie z gorczycy i zielonego chili, z ryżem basmati",
+  "cuisine": "bangladeska",
+  "tags": ["ryby", "ostre", "ryż", "rodzinny obiad"],
+  "intro": "Hilsa to narodowa ryba Bangladeszu: srebrzysta, bardzo tłusta i pełna drobnych ości, które Bengalczycy wybierają palcami, nie przerywając rozmowy. W porze monsunowej, kiedy ławice płyną w górę rzek, trafia do sosu z utartej gorczycy i oleju musztardowego. Sos kręci w nosie jak dobry chrzan, a ryż go łagodzi.",
+  "chef_tip": "Mrożoną hilsę mają sklepy z żywnością z Bangladeszu i niektóre indyjskie. Najbliżej jej do makreli, którą dusi się o 2 minuty krócej. Olej musztardowy kupuj spożywczy, bo na wielu butelkach w sklepach azjatyckich widnieje napis „do użytku zewnętrznego”.",
+  "make_ahead": "Pastę z gorczycy możesz zrobić dzień wcześniej i trzymać pod przykryciem w lodówce. Ryba najlepsza jest prosto z patelni, choć Bengalczycy chętnie jedzą ją na zimno następnego ranka.",
+  "pairing": "Lekko słone lassi albo zimna woda z sokiem z limonki i szczyptą soli.",
+  "inspired_by": "kuchnia pory monsunowej znad Padmy"
+ },
+ "ingredients": [
+  {"en": "For the fish", "pl": "Ryba", "items": [
+   [800, "g", "hilsa steaks", "8 pieces on the bone; or shad, mackerel or large herring", "hilsa w dzwonkach", "8 kawałków z ością; albo aloza, makrela lub duży śledź"],
+   [1, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the mustard sauce", "pl": "Sos musztardowy", "items": [
+   [2, "tbsp", "yellow mustard seeds", "whole", "gorczyca biała", "w ziarnach"],
+   [1, "tbsp", "black mustard seeds", "whole", "gorczyca czarna", "w ziarnach"],
+   [100, "ml", "warm water", "", "ciepła woda", ""],
+   [6, "", "green chillies", "", "zielone papryczki chili", ""],
+   [4, "tbsp", "mustard oil", "", "olej musztardowy", ""],
+   [0.5, "tsp", "nigella seeds", "", "czarnuszka", ""],
+   [250, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "basmati rice", "", "ryż basmati", ""],
+   [450, "ml", "cold water", "for the rice", "zimna woda", "do ryżu"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the mustard and salt the fish", "Cover both kinds of mustard seeds with the warm water and leave for 30 minutes. Pat the hilsa steaks dry, rub them with half the turmeric and 1 teaspoon of the salt, and keep them in the fridge for the same time."],
+   "pl": ["Namocz gorczycę i posól rybę", "Oba rodzaje gorczycy zalej ciepłą wodą i odstaw na 30 minut. Rybę osusz, natrzyj połową kurkumy i 1 łyżeczką soli i na ten sam czas włóż do lodówki."]},
+  {"timer": null,
+   "en": ["Grind the mustard paste", "Put the mustard with its soaking water into a blender. Add 2 of the green chillies and the remaining ½ teaspoon of salt, which keep bitterness in check. Blend in short bursts to a fairly smooth paste; long blending heats the mustard and makes it bitter."],
+   "pl": ["Zmiksuj gorczycę na pastę", "Przełóż gorczycę razem z wodą do blendera. Dodaj 2 zielone papryczki i pozostałe ½ łyżeczki soli, wtedy pasta będzie mniej gorzka. Miksuj krótkimi seriami na dość gładką masę. Przy długim miksowaniu gorczyca się nagrzewa i gorzknieje."]},
+  {"timer": 12,
+   "en": ["Cook the rice", "Rinse the rice until the water runs clear and put it in a pan with the 450 ml of cold water. Bring to the boil, cover tightly and cook over the lowest heat for 12 minutes. Take off the heat and leave covered until the fish is ready."],
+   "pl": ["Ugotuj ryż", "Płucz ryż, aż woda będzie czysta. Wsyp go do garnka, wlej 450 ml zimnej wody i zagotuj. Przykryj szczelnie i gotuj 12 minut na najmniejszym ogniu. Zdejmij z palnika i trzymaj pod przykryciem, aż ryba będzie gotowa."]},
+  {"timer": 3,
+   "en": ["Start the sauce", "Slit the remaining 4 chillies lengthways. Heat 3 tablespoons of the mustard oil in a wide pan until it just begins to smoke, then lower the heat. Add the nigella and the slit chillies, and after a few seconds the mustard paste, the rest of the turmeric and the 250 ml of water. Simmer gently for 3 minutes."],
+   "pl": ["Przygotuj sos", "Pozostałe 4 papryczki natnij wzdłuż. Na szerokiej patelni rozgrzej 3 łyżki oleju musztardowego, aż zacznie lekko dymić, i zmniejsz ogień. Wrzuć czarnuszkę i nacięte chili, a po kilku sekundach pastę z gorczycy i resztę kurkumy. Wlej 250 ml wody i gotuj 3 minuty na małym ogniu."]},
+  {"timer": 12,
+   "en": ["Simmer the fish", "Lay the fish in the sauce in one layer and spoon some sauce over it. Cover and simmer over a low heat for about 12 minutes, turning the pieces once, carefully, halfway through. The fish is done when the flesh is opaque right to the bone and flakes easily."],
+   "pl": ["Uduś rybę", "Ułóż rybę w sosie w jednej warstwie i polej nim z wierzchu. Duś pod przykryciem na małym ogniu około 12 minut, a w połowie ostrożnie obróć kawałki na drugą stronę. Ryba jest gotowa, kiedy mięso przy samej ości nie jest już szkliste i łatwo odchodzi płatami."]},
+  {"timer": 3,
+   "en": ["Finish with raw oil", "Trickle the last tablespoon of mustard oil over the fish, take the pan off the heat and leave it covered for 3 minutes. Serve 2 pieces per person with plenty of sauce over the rice, and warn everyone about the bones."],
+   "pl": ["Dodaj surowy olej", "Skrop rybę ostatnią łyżką oleju musztardowego, zdejmij patelnię z ognia i zostaw pod przykryciem na 3 minuty. Podawaj po 2 kawałki na osobę, z ryżem obficie polanym sosem. Uprzedź gości o ościach."]}
+ ]
+}

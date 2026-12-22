@@ -1,0 +1,84 @@
+{
+ "slug": "vitello-tonnato",
+ "category": "Starter",
+ "country": "Italy",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 40, "cook": 60, "rest": 750},
+ "serves": 6,
+ "kcal_est": 470,
+ "en": {
+  "title": "Vitello Tonnato",
+  "subtitle": "Cold poached veal in thin slices under a tuna and caper sauce",
+  "cuisine": "Italian",
+  "tags": ["veal", "for guests", "make ahead", "festive"],
+  "intro": "Veal with tuna sounds odd until you try it. The sauce is a loose mayonnaise blended with tuna, capers and an anchovy, sharp and salty against the mild, cold meat. In Piedmont it opens a festive meal, and since everything is made the day before, it suits a dinner for guests very well.",
+  "chef_tip": "Good veal is not easy to find and not cheap. Pork loin or turkey breast works in the same way: take pork to 65°C in the middle and turkey to 74°C. The sauce contains raw egg yolks, so use very fresh eggs and scald the shells with boiling water before cracking them.",
+  "make_ahead": "The veal in its broth and the sauce, stored separately, keep for 2 days in the fridge. Assemble the dish up to a few hours before serving and cover it so that the sauce does not dry out.",
+  "pairing": "A dry sparkling Franciacorta or a white Gavi from Piedmont.",
+  "inspired_by": "Traditional cooking of Piedmont"
+ },
+ "pl": {
+  "title": "Vitello tonnato",
+  "subtitle": "Cienkie plastry cielęciny na zimno z sosem z tuńczyka i kaparów",
+  "cuisine": "włoska",
+  "tags": ["cielęcina", "dla gości", "do zrobienia wcześniej", "na święta"],
+  "intro": "Cielęcina z tuńczykiem brzmi dziwnie, dopóki się nie spróbuje. Sos to rzadki majonez zmiksowany z tuńczykiem, kaparami i anchois: słony, lekko kwaśny, w sam raz do delikatnego, zimnego mięsa. W Piemoncie od tego dania zaczyna się świąteczny obiad. Wszystko robi się dzień wcześniej, więc to dobra przystawka dla gości.",
+  "chef_tip": "O dobrą cielęcinę bywa trudno, a do tego sporo kosztuje. Tak samo możesz przygotować schab albo pierś z indyka: schab powinien mieć w środku 65°C, a indyk 74°C. W sosie są surowe żółtka, dlatego weź bardzo świeże jajka i przed rozbiciem sparz skorupki wrzątkiem.",
+  "make_ahead": "Mięso w wywarze i sos, trzymane osobno, wytrzymają w lodówce 2 dni. Danie możesz złożyć kilka godzin przed podaniem. Przykryj je wtedy, żeby sos nie obeschł.",
+  "pairing": "Wytrawna, musująca franciacorta albo białe gavi z Piemontu.",
+  "inspired_by": "tradycyjna kuchnia Piemontu"
+ },
+ "ingredients": [
+  {"en": "For the veal", "pl": "Cielęcina", "items": [
+   [600, "g", "veal leg", "or top blade, in one piece, tied with string", "udziec cielęcy", "albo łopatka, w jednym kawałku, związany sznurkiem"],
+   [1, "", "onion", "halved", "cebula", "przekrojona na pół"],
+   [1, "", "carrot", "roughly chopped", "marchewka", "grubo pokrojona"],
+   [1, "", "celery stick", "roughly chopped", "łodyga selera naciowego", "grubo pokrojona"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [5, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""],
+   [1500, "ml", "cold water", "", "zimna woda", ""],
+   [2, "tsp", "coarse sea salt", "", "gruba sól morska", ""]
+  ]},
+  {"en": "For the tuna sauce", "pl": "Sos z tuńczyka", "items": [
+   [2, "", "egg yolks", "from very fresh eggs", "żółtka", "z bardzo świeżych jajek"],
+   [1, "tsp", "Dijon mustard", "", "musztarda dijon", ""],
+   [2, "tbsp", "caper brine", "from the jar", "zalewa z kaparów", "ze słoika"],
+   [1, "", "anchovy fillet", "in oil, drained", "filet anchois", "z oleju, odsączony"],
+   [150, "ml", "neutral oil", "such as sunflower", "olej o neutralnym smaku", "np. słonecznikowy"],
+   [200, "g", "tuna fillets in olive oil", "drained weight, oil reserved", "tuńczyk w oliwie", "waga po odsączeniu, oliwę zachowaj"],
+   [2, "tbsp", "reserved tuna oil", "from the tin", "oliwa z tuńczyka", "z puszki"],
+   [2, "tbsp", "capers", "in brine, drained", "kapary", "w zalewie, odsączone"],
+   [1, "", "lemon", "zest finely grated, the rest cut into wedges", "cytryna", "skórka drobno starta, reszta pokrojona w cząstki"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "freshly ground, to taste", "czarny pieprz", "świeżo mielony, do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [6, "", "caper berries", "drained", "owoców kaparów", "z ogonkami, odsączonych"],
+   [1, "tbsp", "capers", "in brine, drained, left whole", "kapary", "w zalewie, odsączone, w całości"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Poach the veal", "Put the veal in a deep pan with the onion, carrot, celery, bay leaves, peppercorns and coarse salt. Pour in the cold water, bring slowly to a bare simmer and skim. Half cover and cook over the lowest heat, at 80–85°C, for 50–60 minutes, until the centre of the meat reaches 65°C. The water should only tremble, never boil."],
+   "pl": ["Ugotuj cielęcinę", "Włóż mięso do głębokiego garnka z cebulą, marchewką, selerem naciowym, liśćmi laurowymi, pieprzem i grubą solą. Wlej zimną wodę, powoli podgrzej prawie do wrzenia i zbierz szumowiny. Nie domykając pokrywki, trzymaj na najmniejszym ogniu, w 80–85°C, przez 50–60 minut, aż mięso w środku osiągnie 65°C. Woda ma ledwie drżeć, nie może się gotować."]},
+  {"timer": null,
+   "en": ["Cool in the broth", "Take the pan off the heat and let the veal cool in its broth, for no more than 2 hours. Then put it in the fridge overnight, still covered by the broth, so that it stays moist and slices cleanly."],
+   "pl": ["Ostudź w wywarze", "Zdejmij garnek z ognia i zostaw mięso w wywarze do ostygnięcia, najwyżej na 2 godziny. Potem wstaw je razem z wywarem na noc do lodówki. Dzięki temu będzie soczyste i da się cienko pokroić."]},
+  {"timer": null,
+   "en": ["Make the mayonnaise", "Put the egg yolks, mustard, caper brine and anchovy fillet in a tall jug and blend for 30 seconds. With the blender running, add the neutral oil, first drop by drop and then in a thin stream, until you have a glossy mayonnaise. Blend in the tuna oil."],
+   "pl": ["Zrób majonez", "Żółtka, musztardę, zalewę z kaparów i anchois włóż do wysokiego naczynia i miksuj 30 sekund. Nie wyłączając blendera, wlewaj olej, najpierw po kropli, potem cienką strużką, aż powstanie lśniący majonez. Na koniec wmiksuj oliwę z tuńczyka."]},
+  {"timer": null,
+   "en": ["Finish the tuna sauce", "Add the drained tuna, 2 tbsp of capers and half the lemon zest and blend until completely smooth. The sauce should run slowly off a spoon; if it is too thick, thin it with a little of the veal broth. Season with black pepper and, if needed, salt."],
+   "pl": ["Dokończ sos", "Dodaj odsączonego tuńczyka, 2 łyżki kaparów i połowę skórki z cytryny. Miksuj, aż sos będzie zupełnie gładki. Powinien powoli spływać z łyżki, a jeśli jest za gęsty, rozrzedź go odrobiną wywaru z mięsa. Dopraw pieprzem i w razie potrzeby solą."]},
+  {"timer": null,
+   "en": ["Slice the veal", "Lift the cold veal out of the broth, pat it dry and remove the string. With a long, sharp knife cut it across the grain into slices 2–3 mm thick."],
+   "pl": ["Pokrój mięso", "Zimną cielęcinę wyjmij z wywaru, osusz i zdejmij sznurek. Długim, ostrym nożem pokrój ją w poprzek włókien na plastry grubości 2–3 mm."]},
+  {"timer": null,
+   "en": ["Assemble", "Arrange the slices on a platter or on 6 plates, slightly overlapping. Spread the tuna sauce over the top, leaving the edges of the meat showing. Scatter with the caper berries, the whole capers and the remaining lemon zest."],
+   "pl": ["Złóż danie", "Ułóż plastry na półmisku albo na 6 talerzach, lekko na zakładkę. Rozprowadź na nich sos, zostawiając odsłonięte brzegi mięsa. Posyp całymi kaparami i resztą skórki z cytryny, dodaj owoce kaparów."]},
+  {"timer": 30,
+   "en": ["Chill and serve", "Cover and put in the fridge for 30 minutes so that the meat takes on the flavour of the sauce. Serve cold with the lemon wedges."],
+   "pl": ["Schłodź i podaj", "Przykryj i wstaw do lodówki na 30 minut, żeby mięso przeszło smakiem sosu. Podawaj na zimno, z cząstkami cytryny."]}
+ ]
+}

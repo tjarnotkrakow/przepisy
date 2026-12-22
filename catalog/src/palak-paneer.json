@@ -1,0 +1,75 @@
+{
+ "slug": "palak-paneer",
+ "category": "Main",
+ "country": "India",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 30, "rest": 0},
+ "serves": 4,
+ "kcal_est": 420,
+ "en": {
+  "title": "Palak Paneer",
+  "subtitle": "Cubes of Indian fresh cheese in a green spinach sauce with garlic, ginger and garam masala",
+  "cuisine": "Indian",
+  "tags": ["curry", "cheese", "vegetables", "weeknight"],
+  "intro": "Spinach and paneer are a classic pair in northern India: the sauce is gentle and garlicky, the cheese mild, and since paneer does not melt, the cubes stay whole. Blanching the spinach for just a minute and cooling it in iced water keeps the sauce bright green. With rice or bread it makes a complete meatless meal.",
+  "chef_tip": "If you cannot find paneer, make it: bring 2.5 litres of fresh whole milk (not UHT) to the boil, add 4 tbsp of lemon juice, strain the curds through muslin and press under a weight for 1 hour. Firm tofu also works.",
+  "make_ahead": "The spinach sauce without paneer and cream keeps for 2 days in the fridge. Reheat it gently and add both just before serving.",
+  "pairing": "Unsweetened mint tea, lassi or a dry white wine such as Sauvignon Blanc.",
+  "inspired_by": "home cooking of Punjab"
+ },
+ "pl": {
+  "title": "Palak paneer",
+  "subtitle": "Kostki indyjskiego sera w zielonym sosie szpinakowym z czosnkiem, imbirem i garam masalą",
+  "cuisine": "indyjska",
+  "tags": ["curry", "ser", "warzywa", "na co dzień"],
+  "intro": "Szpinak z paneerem to klasyka północnych Indii: sos jest łagodny i czosnkowy, a ser delikatny w smaku. Paneer się nie topi, więc kostki zostają w sosie całe. Wystarczy zblanszować szpinak przez minutę i schłodzić w lodowatej wodzie, a sos zostanie intensywnie zielony. Z ryżem albo chlebkiem naan to pełny obiad bez mięsa.",
+  "chef_tip": "Paneer bywa w większych supermarketach, ale możesz go też zrobić: zagotuj 2,5 litra świeżego pełnego mleka (nie UHT), wlej 4 łyżki soku z cytryny, odcedź skrzep na gazie i przyciśnij czymś ciężkim na 1 godzinę. Dobrze sprawdza się też twarde tofu.",
+  "make_ahead": "Sos szpinakowy bez paneeru i śmietanki postoi w lodówce 2 dni. Podgrzej go na małym ogniu, a ser i śmietankę dodaj tuż przed podaniem.",
+  "pairing": "Niesłodzona herbata miętowa, lassi albo wytrawne białe wino, na przykład sauvignon blanc.",
+  "inspired_by": "kuchnia domowa Pendżabu"
+ },
+ "ingredients": [
+  {"en": "For the spinach", "pl": "Szpinak", "items": [
+   [600, "g", "fresh spinach leaves", "thick stalks removed, washed", "świeży szpinak", "bez grubych łodyg, umyty"],
+   [1, "", "green chilli", "optional", "zielona papryczka chili", "opcjonalnie"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [3, "tbsp", "ghee", "or vegetable oil", "ghee", "albo olej roślinny"],
+   [300, "g", "paneer", "cut into 2 cm cubes", "paneer", "pokrojony w kostkę 2 cm"],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [1, "tbsp", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [1, "tsp", "ground cumin", "", "mielony kmin rzymski", ""],
+   [1, "tsp", "ground coriander", "", "mielona kolendra", ""],
+   [0.5, "tsp", "ground turmeric", "", "mielona kurkuma", ""],
+   [100, "ml", "water", "", "woda", ""],
+   [4, "tbsp", "double cream", "", "śmietanka 36%", ""],
+   [1, "tsp", "garam masala", "", "garam masala", ""],
+   [1, "tsp", "fine sea salt", "plus more to taste", "drobna sól morska", "i więcej do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "basmati rice", "steamed, or warm naan", "ryż basmati", "ugotowany, albo ciepły naan"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 1,
+   "en": ["Blanch the spinach", "Bring a large pan of water to the boil and have a bowl of iced water ready. Drop in the spinach, in two batches if necessary, and take it out after 1 minute. Cool it in the iced water straight away."],
+   "pl": ["Zblanszuj szpinak", "Zagotuj duży garnek wody i przygotuj miskę wody z lodem. Wrzuć szpinak, w razie potrzeby w dwóch partiach, i wyjmij go po 1 minucie. Od razu schłodź w lodowatej wodzie."]},
+  {"timer": null,
+   "en": ["Blend it", "Squeeze the spinach lightly in your hands and blend it with the green chilli to a smooth purée. If the blender struggles, add a few spoonfuls of the measured water."],
+   "pl": ["Zmiksuj na purée", "Lekko odciśnij szpinak w dłoniach i zmiksuj go z zieloną papryczką na gładkie purée. Jeśli blender sobie nie radzi, dodaj kilka łyżek odmierzonej wody."]},
+  {"timer": 5,
+   "en": ["Brown the paneer", "Heat 1 tbsp of the ghee in a wide pan over a medium heat and fry the paneer for 4–5 minutes, turning, until golden on two or three sides. Put it in a bowl of warm water, which keeps it soft."],
+   "pl": ["Zrumień paneer", "Na szerokiej patelni rozgrzej 1 łyżkę ghee na średnim ogniu i smaż paneer 4–5 minut, obracając, aż zezłoci się z dwóch lub trzech stron. Przełóż go do miski z ciepłą wodą, dzięki temu pozostanie miękki."]},
+  {"timer": 10,
+   "en": ["Fry the onion and spices", "Add the remaining 2 tbsp of ghee to the pan and fry the onion for 8 minutes, until golden. Add the garlic and ginger and fry for 1 minute, then stir in the cumin, coriander and turmeric for 30 seconds."],
+   "pl": ["Podsmaż cebulę z przyprawami", "Na tę samą patelnię dodaj pozostałe 2 łyżki ghee i smaż cebulę 8 minut na złoto. Dodaj czosnek i imbir, smaż 1 minutę, a potem wsyp kmin, mieloną kolendrę i kurkumę i mieszaj jeszcze 30 sekund."]},
+  {"timer": 5,
+   "en": ["Add the spinach", "Stir in the spinach purée, the water and 1 tsp of salt. Simmer over a low heat for 5 minutes, no longer, or the sauce will lose its colour."],
+   "pl": ["Dodaj szpinak", "Wmieszaj purée ze szpinaku, wodę i 1 łyżeczkę soli. Gotuj na małym ogniu 5 minut, nie dłużej, bo sos straci kolor."]},
+  {"timer": 3,
+   "en": ["Finish with cream and paneer", "Drain the paneer and add it to the sauce with the cream and garam masala. Warm through for 3 minutes, taste and add salt if needed. Serve with basmati rice or naan."],
+   "pl": ["Dodaj śmietankę i paneer", "Odsącz paneer i dodaj go do sosu razem ze śmietanką i garam masalą. Podgrzewaj 3 minuty, spróbuj i w razie potrzeby dosól. Podaj z ryżem basmati albo naanem."]}
+ ]
+}

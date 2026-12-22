@@ -1,0 +1,64 @@
+{
+ "slug": "rosti",
+ "category": "Starter",
+ "country": "Switzerland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 50, "rest": 720},
+ "serves": 4,
+ "kcal_est": 330,
+ "en": {
+  "title": "Rösti",
+  "subtitle": "One large golden cake of grated potatoes fried in butter, with a small green salad",
+  "cuisine": "Swiss",
+  "tags": ["potatoes", "fried", "brunch", "budget"],
+  "intro": "Rösti began as a farmers' breakfast in the canton of Bern and is now eaten all over Switzerland. The Swiss even call the border between their German- and French-speaking regions the Röstigraben, the rösti ditch. Unlike Polish potato pancakes, this version has no egg, flour or raw potato in it, just potatoes boiled the day before, butter and salt.",
+  "chef_tip": "The night in the fridge matters: the starch sets, so the potatoes grate into long, separate strands instead of mash. Use a grater with large holes and a pan you trust not to stick.",
+  "make_ahead": "The potatoes can be boiled up to 2 days ahead. A fried rösti will wait 20 minutes in the oven at 100°C, uncovered, but tastes best straight from the pan.",
+  "pairing": "A glass of Swiss Chasselas, or milky coffee if you eat it for breakfast.",
+  "inspired_by": "farmhouse cooking from the canton of Bern"
+ },
+ "pl": {
+  "title": "Rösti",
+  "subtitle": "Duży złoty placek z tartych gotowanych ziemniaków, smażony na maśle i podany z sałatą",
+  "cuisine": "szwajcarska",
+  "tags": ["ziemniaki", "smażone", "na brunch", "tanie"],
+  "intro": "To nie jest placek ziemniaczany, jaki znamy z domu. Nie ma w nim jajka, mąki ani surowych ziemniaków, tylko te ugotowane poprzedniego dnia, masło i sól. Kiedyś jedli go na śniadanie chłopi z kantonu Berno, dziś zna go cała Szwajcaria, a granicę między jej niemiecką i francuską częścią żartobliwie nazywa się Röstigraben, czyli rowem rösti.",
+  "chef_tip": "Nie skracaj nocy w lodówce. Skrobia w zimnych ziemniakach tężeje i na tarce wychodzą długie, osobne wiórki, a nie purée. Trzyj na grubych oczkach i weź patelnię, do której na pewno nic nie przywiera.",
+  "make_ahead": "Ziemniaki ugotuj nawet 2 dni wcześniej. Usmażony placek może poczekać 20 minut bez przykrycia w piekarniku nagrzanym do 100°C, choć najlepszy jest prosto z patelni.",
+  "pairing": "Kieliszek szwajcarskiego chasselas, a na śniadanie kawa z mlekiem.",
+  "inspired_by": "wiejska kuchnia kantonu Berno"
+ },
+ "ingredients": [
+  {"en": "For the rösti", "pl": "Placek", "items": [
+   [800, "g", "waxy potatoes", "similar in size, unpeeled", "ziemniaki sałatkowe", "podobnej wielkości, w łupinach"],
+   [1, "tsp", "fine sea salt", "plus more for the potato water", "drobna sól morska", "plus trochę do gotowania"],
+   [30, "g", "clarified butter", "", "masło klarowane", ""],
+   [30, "g", "unsalted butter", "in small pieces", "masło", "w małych kawałkach"]
+  ]},
+  {"en": "For the salad", "pl": "Sałata", "items": [
+   [100, "g", "mixed salad leaves", "", "mieszanka sałat", ""],
+   [1, "tbsp", "white wine vinegar", "", "ocet z białego wina", ""],
+   [1, "tsp", "Dijon mustard", "", "musztarda dijon", ""],
+   [2, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [10, "g", "chives", "finely cut", "szczypiorek", "drobno posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Boil the potatoes the day before", "Put the potatoes in salted cold water, bring to the boil and cook for 20 minutes at most. They should be just done, still firm in the middle. Drain, cool and put them in the fridge in their skins overnight, about 12 hours."],
+   "pl": ["Ugotuj ziemniaki dzień wcześniej", "Zalej ziemniaki zimną osoloną wodą i od zagotowania gotuj najwyżej 20 minut. Mają być ledwo miękkie, w środku jeszcze zwarte. Odcedź, ostudź i wstaw w łupinach do lodówki na całą noc, czyli około 12 godzin."]},
+  {"timer": null,
+   "en": ["Grate and salt", "Peel the potatoes and grate them on the coarse side of the grater, in long strokes. Sprinkle with 1 teaspoon of salt and lift the strands with a fork to mix, without pressing them."],
+   "pl": ["Zetrzyj i posól", "Obierz ziemniaki i zetrzyj na grubych oczkach, prowadząc je długim ruchem po tarce. Posyp 1 łyżeczką soli i wymieszaj, unosząc wiórki widelcem. Nie ugniataj."]},
+  {"timer": 13,
+   "en": ["Fry the first side", "Heat the clarified butter in a 24 cm non-stick or well-seasoned iron pan over a medium heat. Add the potatoes and stir for 2 minutes so that they take up the fat. Push them into a flat, round cake with a spatula, then lower the heat a little and fry for 10–12 minutes, until the underside is deep golden."],
+   "pl": ["Usmaż pierwszą stronę", "Na patelni o średnicy 24 cm, nieprzywierającej albo dobrze wysezonowanej żeliwnej, rozgrzej na średnim ogniu masło klarowane. Wsyp ziemniaki i mieszaj 2 minuty, aż wchłoną tłuszcz. Uformuj łopatką równy, okrągły placek, trochę zmniejsz ogień i smaż 10–12 minut, aż spód mocno się zezłoci."]},
+  {"timer": 12,
+   "en": ["Turn and brown the other side", "Put a flat plate over the pan and turn both over together, holding tight. Slip half of the butter into the pan, slide the rösti back in and tuck the rest of the butter around the edge. Fry for another 10–12 minutes, until crisp."],
+   "pl": ["Odwróć i zrumień drugą stronę", "Przykryj patelnię płaskim talerzem i mocno trzymając, odwróć jedno z drugim. Włóż na patelnię połowę masła, zsuń na nią placek, a resztę masła wsuń przy brzegach. Smaż jeszcze 10–12 minut, aż spód będzie chrupiący."]},
+  {"timer": null,
+   "en": ["Dress the salad and serve", "Shake the vinegar, mustard, rapeseed oil and a pinch of salt in a jar and toss with the salad leaves. Slide the rösti onto a board, scatter with chives and cut it into 4 wedges. Serve hot, with the salad."],
+   "pl": ["Dopraw sałatę i podaj", "Wstrząśnij w słoiku ocet, musztardę, olej i szczyptę soli i wymieszaj z sałatą. Zsuń placek na deskę, posyp szczypiorkiem i pokrój na 4 trójkąty. Podawaj gorący, z sałatą obok."]}
+ ]
+}

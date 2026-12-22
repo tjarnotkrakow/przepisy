@@ -1,0 +1,81 @@
+{
+ "slug": "cassoulet",
+ "category": "Main",
+ "country": "France",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 50, "cook": 240, "rest": 735},
+ "serves": 6,
+ "kcal_est": 1080,
+ "en": {
+  "title": "Cassoulet",
+  "subtitle": "White beans slowly baked with confit duck, pork belly and garlic sausage",
+  "cuisine": "French",
+  "tags": ["slow-cooked", "duck", "beans", "for guests"],
+  "intro": "Castelnaudary, Carcassonne and Toulouse each claim the real cassoulet, but all three agree on beans, pork and patience. The dish spends hours in a low oven while a skin forms on top; you break it and push it under, and it forms again. No breadcrumbs are needed: the crust comes from the beans and their starchy broth alone.",
+  "chef_tip": "The beans must stay whole after the first cooking, since they still have hours in the oven. In place of Toulouse sausage look for a coarse raw pork sausage with garlic and without marjoram; Polish white sausage would change the taste.",
+  "make_ahead": "Cook the beans and brown the meat a day ahead, or bake the whole dish and reheat it for 45 minutes at 150°C with a ladle of broth. Keeps for 3 days in the fridge.",
+  "pairing": "A sturdy red from the south of France, such as Cahors or Fitou, and a green salad with sharp vinaigrette.",
+  "inspired_by": "Languedoc cooking around Castelnaudary"
+ },
+ "pl": {
+  "title": "Cassoulet",
+  "subtitle": "Biała fasola długo pieczona z kaczką confit, boczkiem i czosnkową kiełbasą",
+  "cuisine": "francuska",
+  "tags": ["długo gotowane", "kaczka", "strączki", "dla gości"],
+  "intro": "O prawdziwe cassoulet spierają się trzy miasta: Castelnaudary, Carcassonne i Tuluza. Co do fasoli, wieprzowiny i cierpliwości panuje zgoda. Gliniane naczynie stoi godzinami w niezbyt gorącym piecu, a na wierzchu tworzy się skórka, którą kilka razy wciska się do środka. Bułka tarta jest zbędna, bo skórka powstaje z samej fasoli i gęstego wywaru.",
+  "chef_tip": "Po pierwszym gotowaniu fasola musi być cała, bo czeka ją jeszcze parę godzin w piecu. Zamiast kiełbasy tuluskiej kup surową, grubo mieloną wieprzową z czosnkiem, ale bez majeranku. Polska biała kiełbasa zmieni smak całego dania.",
+  "make_ahead": "Dzień wcześniej ugotuj fasolę i obsmaż mięso albo upiecz całość, a potem podgrzewaj 45 minut w 150°C z chochlą wywaru. W lodówce wytrzyma 3 dni.",
+  "pairing": "Mocne czerwone wino z południa Francji, np. cahors albo fitou. Do tego zielona sałata z ostrym winegretem.",
+  "inspired_by": "kuchnia Langwedocji, okolice Castelnaudary"
+ },
+ "ingredients": [
+  {"en": "For the beans", "pl": "Fasola", "items": [
+   [500, "g", "dried white beans", "haricot, lingot or cannellini, soaked overnight", "biała fasola sucha", "średniej wielkości, np. cannellini, namoczona przez noc"],
+   [150, "g", "pork skin", "in one piece; optional, but it thickens the broth", "skórki wieprzowe", "w jednym kawałku; można pominąć, ale zagęszczają wywar"],
+   [250, "g", "pork belly", "in 6 thick pieces", "surowy boczek", "w 6 grubych kawałkach"],
+   [1, "", "onion", "about 150 g, peeled", "cebula", "ok. 150 g, obrana"],
+   [2, "", "cloves", "", "goździki", ""],
+   [1, "", "carrot", "about 100 g, halved", "marchewka", "ok. 100 g, przekrojona na pół"],
+   [4, "", "thyme sprigs", "", "gałązki tymianku", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [2000, "ml", "chicken stock", "unsalted or lightly salted", "bulion drobiowy", "niesolony albo lekko słony"],
+   [null, "", "cold water", "for soaking and blanching", "zimna woda", "do namoczenia i obgotowania fasoli"],
+   [1.5, "tsp", "fine sea salt", "less if the stock is salted", "drobna sól morska", "mniej, jeśli bulion jest słony"]
+  ]},
+  {"en": "For baking", "pl": "Zapiekanie", "items": [
+   [3, "", "confit duck legs", "about 200 g each, from a jar, tin or vacuum pack", "udka z kaczki confit", "po ok. 200 g, ze słoika, puszki lub pakowane próżniowo"],
+   [480, "g", "raw pork sausages", "Toulouse style, coarse and garlicky, in 6 pieces of about 80 g", "surowa kiełbasa wieprzowa", "tuluska albo inna grubo mielona z czosnkiem, w 6 kawałkach po ok. 80 g"],
+   [1, "tbsp", "goose fat", "or fat from the duck confit", "smalec gęsi", "albo tłuszcz z kaczki confit"],
+   [6, "", "garlic cloves", "", "ząbków czosnku", ""],
+   [40, "g", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [0.5, "tsp", "black pepper", "coarsely ground", "czarny pieprz mielony", "grubo"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the beans", "Cover the beans with three times their depth of cold water and leave for 12 hours. Drain them."],
+   "pl": ["Namocz fasolę", "Zalej fasolę zimną wodą, tak żeby sięgała trzy razy wyżej niż fasola, i zostaw na 12 godzin. Potem odcedź."]},
+  {"timer": 10,
+   "en": ["Blanch the beans", "Put the beans and pork skin in a large pot, cover with fresh water and boil hard for 10 minutes. Drain and rinse. Cut the skin into strips 2 cm wide."],
+   "pl": ["Obgotuj fasolę", "Włóż fasolę i skórki do dużego garnka, zalej świeżą wodą i gotuj 10 minut na dużym ogniu. Odcedź i opłucz. Skórki pokrój w paski szerokości 2 cm."]},
+  {"timer": 60,
+   "en": ["Simmer in stock", "Return the beans and skin to the pot with the pork belly, the onion stuck with the cloves, the carrot, thyme, bay leaves and stock. Simmer gently with the lid ajar for about 60 minutes. The beans should be tender but whole. Stir in the salt for the last 10 minutes."],
+   "pl": ["Gotuj w bulionie", "Przełóż fasolę i skórki z powrotem do garnka. Dodaj boczek, cebulę naszpikowaną goździkami, marchewkę, tymianek i liście laurowe, wlej bulion. Gotuj na małym ogniu pod uchyloną pokrywką ok. 60 minut. Fasola ma być miękka, ale cała. Na ostatnie 10 minut wsyp sól."]},
+  {"timer": 15,
+   "en": ["Brown the meat", "Meanwhile cut the duck legs through the joint into thigh and drumstick, 6 pieces in all. Heat the goose fat in a frying pan and brown the sausages for about 8 minutes, then the duck, skin side down, for 5 minutes. The sausages will finish cooking in the oven."],
+   "pl": ["Obsmaż mięso", "Gdy fasola się gotuje, przetnij udka z kaczki w stawie, wyjdzie razem 6 kawałków. Rozgrzej na patelni smalec i rumień kiełbasę ok. 8 minut, a po niej kaczkę, skórą do dołu, 5 minut. Kiełbasa dojdzie w piekarniku."]},
+  {"timer": null,
+   "en": ["Season the broth", "Drain the beans over a bowl and keep every drop of the broth. Discard the onion, carrot, thyme and bay. Crush 5 of the garlic cloves, fry them in the sausage pan for 1 minute with the tomato purée, add 200 ml of broth and the pepper, and stir this into the beans."],
+   "pl": ["Dopraw fasolę", "Odcedź fasolę nad miską i zachowaj cały wywar. Cebulę, marchewkę, tymianek i liście wyrzuć. Rozgnieć 5 ząbków czosnku i smaż je z koncentratem 1 minutę na patelni po kiełbasie. Wlej 200 ml wywaru, dodaj pieprz i wymieszaj wszystko z fasolą."]},
+  {"timer": null,
+   "en": ["Fill the dish", "Heat the oven to 150°C fan. Rub a deep earthenware or cast-iron dish of about 4 litres with the last garlic clove, cut in half. Lay the strips of skin on the base, then half the beans, the belly and the duck, then the rest of the beans. Press the sausages halfway in. Pour in broth until it just covers the beans."],
+   "pl": ["Ułóż w naczyniu", "Rozgrzej piekarnik do 150°C z termoobiegiem. Głębokie naczynie z gliny albo żeliwa, o pojemności ok. 4 litrów, natrzyj ostatnim, przekrojonym ząbkiem czosnku. Na dnie ułóż paski skórek, na nich połowę fasoli, boczek i kaczkę, na wierzch resztę fasoli. Wciśnij do połowy kiełbasę. Wlej tyle wywaru, żeby ledwo przykrył fasolę."]},
+  {"timer": 150,
+   "en": ["Bake and break the crust", "Bake uncovered for 2½ hours. After the first hour, and then every 30 minutes, press the brown skin down gently with the back of a spoon and add a little broth if the beans look dry. Leave the last crust alone, so that it turns dark gold."],
+   "pl": ["Piecz i wciskaj skórkę", "Piecz bez przykrycia 2½ godziny. Po pierwszej godzinie, a potem co 30 minut, delikatnie wciskaj zrumienioną skórkę grzbietem łyżki. Jeśli fasola wygląda na suchą, dolej trochę wywaru. Ostatniej skórki już nie ruszaj, niech się zezłoci na ciemno."]},
+  {"timer": 15,
+   "en": ["Rest and serve", "Leave the cassoulet for 15 minutes; it comes out boiling hot and thickens as it stands. Serve from the dish, giving each person a piece of duck, sausage and belly."],
+   "pl": ["Odstaw i podaj", "Odczekaj 15 minut, bo prosto z pieca cassoulet jest wrzące, a gdy postoi, jeszcze zgęstnieje. Nakładaj z naczynia, tak żeby każdy dostał po kawałku kaczki, kiełbasy i boczku."]}
+ ]
+}

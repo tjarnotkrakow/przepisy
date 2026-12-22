@@ -1,0 +1,76 @@
+{
+ "slug": "bacalhau-a-bras",
+ "category": "Main",
+ "country": "Portugal",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 35, "rest": 2880},
+ "serves": 4,
+ "kcal_est": 730,
+ "en": {
+  "title": "Bacalhau à Brás",
+  "subtitle": "Salt cod with matchstick potatoes, onion and soft egg",
+  "cuisine": "Portuguese",
+  "tags": ["fish", "eggs", "potatoes", "comfort food"],
+  "intro": "Flaked cod, sweet onion and thin fried potatoes, held together by egg that is only just set. It is said to come from a tavern in Lisbon's Bairro Alto, and today it is on lunch menus all over Portugal. The work is mostly waiting: the cod needs two days in water, but the cooking takes little more than half an hour.",
+  "chef_tip": "No bacalhau? Cover 500 g of fresh cod fillet with coarse salt, leave overnight in the fridge, then rinse and soak for an hour. And there is no shame in using about 200 g of ready-made potato sticks from a packet; the Portuguese do it too.",
+  "make_ahead": "The soaked and flaked cod keeps for 1 day in the fridge, and can also be frozen. Fry the potatoes and add the eggs just before serving.",
+  "pairing": "A cold vinho verde, or a light red from the Lisbon region.",
+  "inspired_by": "the lunch restaurants of Lisbon"
+ },
+ "pl": {
+  "title": "Bacalhau à Brás",
+  "subtitle": "Solony dorsz ze słomką ziemniaczaną, cebulą i jajkami",
+  "cuisine": "portugalska",
+  "tags": ["ryby", "jajka", "ziemniaki", "comfort food"],
+  "intro": "Płatki dorsza, słodka cebula i cienka smażona słomka z ziemniaków, a do tego jajka, które ledwo zdążyły się ściąć i trzymają wszystko razem. Podobno wymyślono to danie w tawernie w lizbońskiej dzielnicy Bairro Alto, a dziś zjesz je w porze lunchu w całej Portugalii. Dorsz musi dwa dni poleżeć w wodzie, ale samo gotowanie zajmuje niewiele ponad pół godziny.",
+  "chef_tip": "Suszonego dorsza kupisz w internetowych sklepach z portugalską i hiszpańską żywnością. Możesz też obsypać 500 g świeżego fileta z dorsza grubą solą, zostawić na noc w lodówce, a potem opłukać i moczyć godzinę. Zamiast smażyć ziemniaki, możesz wziąć około 200 g gotowej słomki z paczki. Portugalczycy też tak robią.",
+  "make_ahead": "Namoczony i rozdrobniony dorsz wytrzyma w lodówce 1 dzień, można go też zamrozić. Ziemniaki usmaż i dodaj jajka tuż przed podaniem.",
+  "pairing": "Schłodzone vinho verde albo lekkie czerwone wino z okolic Lizbony.",
+  "inspired_by": "lizbońskie bary i restauracje z daniem dnia"
+ },
+ "ingredients": [
+  {"en": "For the cod", "pl": "Dorsz", "items": [
+   [300, "g", "dried salted cod (bacalhau)", "thick pieces", "suszony solony dorsz (bacalhau)", "grube kawałki"],
+   [2000, "ml", "cold water", "for each soaking", "zimna woda", "na każde zalanie dorsza"]
+  ]},
+  {"en": "For the dish", "pl": "Pozostałe składniki", "items": [
+   [600, "g", "waxy potatoes", "such as Charlotte", "ziemniaki", "typ A lub B, zwięzłe"],
+   [500, "ml", "sunflower oil", "for deep-frying", "olej słonecznikowy", "do głębokiego smażenia"],
+   [4, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [2, "", "onion", "halved and thinly sliced", "cebule", "pokrojone w cienkie piórka"],
+   [2, "", "garlic cloves", "thinly sliced", "ząbki czosnku", "pokrojone w cienkie plasterki"],
+   [6, "", "large eggs", "", "dużych jajek", ""],
+   [60, "g", "black olives", "", "czarne oliwki", ""],
+   [3, "tbsp", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [null, "", "fine sea salt", "to taste", "sól", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 2880,
+   "en": ["Soak the cod", "Rinse the salt off the cod, cover with cold water and keep in the fridge for 48 hours, changing the water 3 times a day. Taste a small piece from the middle: it should be no saltier than well-seasoned fish."],
+   "pl": ["Wymocz dorsza", "Spłucz sól z dorsza, zalej go zimną wodą i trzymaj w lodówce 48 godzin. Wodę zmieniaj 3 razy dziennie. Spróbuj kawałeczka ze środka: ma być słony jak dobrze doprawiona ryba, nie bardziej."]},
+  {"timer": null,
+   "en": ["Flake the cod", "Drain the cod and dry it well. Remove the skin and bones and pull the flesh apart with your fingers into thin flakes."],
+   "pl": ["Rozdrobnij dorsza", "Odsącz rybę i dokładnie osusz. Usuń skórę i ości, a mięso rozdziel palcami na cienkie płatki."]},
+  {"timer": 15,
+   "en": ["Cut the potatoes", "Peel the potatoes and cut them into matchsticks, about 3 mm thick, by hand or on a mandoline. Soak in cold water for 15 minutes to wash out the starch, then drain and dry thoroughly in a tea towel."],
+   "pl": ["Pokrój ziemniaki", "Obierz ziemniaki i pokrój nożem albo na mandolinie w słupki grubości około 3 mm. Mocz je 15 minut w zimnej wodzie, żeby wypłukać skrobię, a potem odcedź i bardzo dokładnie osusz ściereczką."]},
+  {"timer": 15,
+   "en": ["Fry the potatoes", "Heat the sunflower oil in a deep pan to 175°C. Fry the potatoes in 4–5 batches, 2–3 minutes each, until golden and crisp. Drain on kitchen paper and salt very lightly."],
+   "pl": ["Usmaż słomkę", "Rozgrzej olej słonecznikowy w głębokim garnku do 175°C. Smaż ziemniaki w 4–5 partiach po 2–3 minuty, aż będą złote i chrupiące. Odsącz na papierowym ręczniku i bardzo lekko posól."]},
+  {"timer": 12,
+   "en": ["Soften the onions", "Heat the olive oil in a very large frying pan. Cook the onions over medium-low heat for 10 minutes, until soft and pale gold, then add the garlic for another 2 minutes."],
+   "pl": ["Zeszklij cebulę", "Na bardzo dużej patelni rozgrzej oliwę. Smaż cebulę na niezbyt dużym ogniu 10 minut, aż zmięknie i lekko się zezłoci. Dodaj czosnek i smaż jeszcze 2 minuty."]},
+  {"timer": 5,
+   "en": ["Cook the cod", "Add the cod to the onions and fry for 5 minutes, stirring, until it turns white and falls into flakes."],
+   "pl": ["Podsmaż dorsza", "Dodaj dorsza do cebuli i smaż 5 minut, mieszając, aż zbieleje i zacznie się rozpadać na płatki."]},
+  {"timer": 2,
+   "en": ["Add the potatoes and eggs", "Beat the eggs with pepper. Fold the potatoes into the cod, turn the heat to low and pour in the eggs. Stir gently for 1–2 minutes and take the pan off the heat while the eggs are still moist and creamy; they will finish cooking on their own."],
+   "pl": ["Dodaj ziemniaki i jajka", "Roztrzep jajka z pieprzem. Wymieszaj słomkę z dorszem, zmniejsz ogień i wlej jajka. Delikatnie mieszaj 1–2 minuty i zdejmij patelnię z ognia, gdy jajka są jeszcze wilgotne i kremowe. Dojdą same."]},
+  {"timer": null,
+   "en": ["Serve", "Scatter with the olives and parsley and serve at once, before the potatoes go soft."],
+   "pl": ["Podaj", "Posyp oliwkami i natką i podawaj od razu, zanim słomka zmięknie."]}
+ ]
+}

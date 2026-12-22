@@ -1,0 +1,78 @@
+{
+ "slug": "galinhada",
+ "category": "Main",
+ "country": "Brazil",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 60, "rest": 30},
+ "serves": 6,
+ "kcal_est": 710,
+ "en": {
+  "title": "Galinhada Mineira",
+  "subtitle": "One-pot chicken and turmeric rice with peppers, sweetcorn and peas",
+  "cuisine": "Brazilian",
+  "tags": ["chicken", "rice", "one pot", "family dinner"],
+  "intro": "Sunday lunch for a crowd in Minas Gerais often means a single wide pot of yellow rice. The chicken is browned until the bottom of the pan is nearly caramelised, and that brown layer seasons everything that follows. In neighbouring Goiás they add pequi, a pungent local fruit; the Minas version keeps to garlic, turmeric and plenty of spring onion.",
+  "chef_tip": "Take your time over the browning, as pale chicken makes dull rice. Once the water is in, do not stir: long-grain rice should stay in separate grains, moist but not creamy like risotto.",
+  "make_ahead": "Season the chicken the night before. Cool leftovers quickly, keep them in the fridge for up to 2 days and reheat until piping hot with a splash of water.",
+  "pairing": "A green salad with lime and a bowl of beans, with cold lager or guaraná to drink.",
+  "inspired_by": "farmhouse cooking in Minas Gerais"
+ },
+ "pl": {
+  "title": "Galinhada mineira",
+  "subtitle": "Kurczak z żółtym ryżem, papryką, kukurydzą i groszkiem z jednego garnka",
+  "cuisine": "brazylijska",
+  "tags": ["kurczak", "ryż", "z jednego garnka", "rodzinny obiad"],
+  "intro": "Kiedy w stanie Minas Gerais zjeżdża się rodzina, na stole staje jeden szeroki gar żółtego ryżu z kurczakiem. Cały smak bierze się z dna garnka: mięso smaży się tak długo, aż powstanie tam ciemnobrązowy osad, a potem oddaje on smak warzywom i ryżowi. W sąsiednim Goiás dorzuca się jeszcze pequi, owoc o bardzo mocnym zapachu. Tu wystarczą czosnek, kurkuma i dużo dymki.",
+  "chef_tip": "Nie spiesz się z obsmażaniem, bo z bladego kurczaka wyjdzie mdły ryż. Po wlaniu wody już nie mieszaj. Ziarna mają być wilgotne, ale osobne, nie kleiste jak w risotto.",
+  "make_ahead": "Kurczaka można zamarynować poprzedniego wieczoru. To, co zostanie, szybko ostudź i trzymaj w lodówce najwyżej 2 dni. Odgrzewaj z odrobiną wody, aż będzie bardzo gorące.",
+  "pairing": "Zielona sałata z limonką i miska fasoli, do picia zimne piwo albo guaraná.",
+  "inspired_by": "wiejska kuchnia Minas Gerais"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [1200, "g", "bone-in chicken thighs", "6 pieces, skin on", "udka kurczaka z kością i skórą", "6 sztuk"],
+   [4, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [2, "tbsp", "lime juice", "", "sok z limonki", ""],
+   [1.5, "tsp", "ground turmeric", "", "kurkuma", ""],
+   [3, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""]
+  ]},
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [1, "", "onion", "large, about 200 g, finely chopped", "cebula", "duża, ok. 200 g, drobno posiekana"],
+   [1, "", "red pepper", "diced", "czerwona papryka", "w kostce"],
+   [1, "", "green pepper", "diced", "zielona papryka", "w kostce"],
+   [250, "g", "tomatoes", "diced", "pomidory", "w kostce"],
+   [400, "g", "long-grain rice", "rinsed and well drained", "ryż długoziarnisty", "opłukany i dobrze odsączony"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [850, "ml", "boiling water", "", "wrzątek", ""],
+   [150, "g", "tinned sweetcorn", "drained weight", "kukurydza z puszki", "waga po odsączeniu"],
+   [120, "g", "frozen peas", "", "groszek mrożony", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [4, "", "spring onions", "finely sliced", "dymki", "w cienkich krążkach"],
+   [20, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Marinate the chicken", "Rub the chicken with half of the garlic, the lime juice, 1 tsp of the turmeric, 1.5 tsp of the salt and the pepper. Leave for 30 minutes at cool room temperature. Before frying, wipe off the marinade, because garlic burns easily."],
+   "pl": ["Zamarynuj kurczaka", "Natrzyj udka połową czosnku, sokiem z limonki, 1 łyżeczką kurkumy, 1,5 łyżeczki soli i pieprzem. Zostaw na 30 minut w chłodnym miejscu. Przed smażeniem zetrzyj marynatę, bo czosnek łatwo się przypala."]},
+  {"timer": 16,
+   "en": ["Brown the chicken", "Heat the oil in a wide, heavy pan over medium-high heat. Put in the chicken skin side down and leave it alone for 10 minutes, until the skin is deep brown, then turn and fry for 6 minutes more. Lift out and pour off all but 2 tbsp of the fat, leaving the brown layer in the pan."],
+   "pl": ["Obsmaż udka", "W szerokim garnku z grubym dnem rozgrzej olej na średnio dużym ogniu. Połóż udka skórą do dołu i przez 10 minut ich nie ruszaj, aż skóra będzie ciemnozłota. Odwróć i smaż jeszcze 6 minut. Wyjmij mięso i odlej tłuszcz, zostaw tylko 2 łyżki. Brązowego osadu z dna nie usuwaj."]},
+  {"timer": 12,
+   "en": ["Fry the vegetables", "Add the onion and both peppers and fry over medium heat for 7 minutes, scraping the bottom. Add the rest of the garlic and the tomatoes and cook for 5 minutes, until the juice has almost gone."],
+   "pl": ["Podsmaż warzywa", "Wrzuć cebulę i obie papryki. Smaż na średnim ogniu 7 minut, zeskrobując osad z dna. Dodaj resztę czosnku i pomidory i duś 5 minut, aż sok prawie całkiem odparuje."]},
+  {"timer": 2,
+   "en": ["Toast the rice", "Tip in the rice, the remaining 0.5 tsp of turmeric and 1.5 tsp of salt. Stir for 2 minutes, until every grain is yellow and shiny."],
+   "pl": ["Podpraż ryż", "Wsyp ryż, pozostałe 0,5 łyżeczki kurkumy i 1,5 łyżeczki soli. Mieszaj 2 minuty, aż wszystkie ziarna zrobią się żółte i błyszczące od tłuszczu."]},
+  {"timer": 20,
+   "en": ["Cook everything together", "Pour in the boiling water, add the bay leaves and give it one good stir. Nestle the chicken in the rice, skin up. Cover and cook over low heat for 20 minutes, until the water has been absorbed and the chicken reaches 74°C at the bone."],
+   "pl": ["Ugotuj wszystko razem", "Wlej wrzątek, dodaj liście laurowe i raz porządnie zamieszaj. Ułóż udka w ryżu skórą do góry. Przykryj i gotuj na małym ogniu 20 minut, aż ryż wchłonie wodę, a mięso przy kości osiągnie 74°C."]},
+  {"timer": 8,
+   "en": ["Add corn and peas", "Scatter the sweetcorn and peas over the top, cover again and leave for 3 minutes over the lowest heat and 5 minutes off the heat. Fluff the rice with a fork between the pieces of chicken, mix in most of the spring onions and parsley and sprinkle the rest on top."],
+   "pl": ["Dodaj kukurydzę i groszek", "Rozsyp na wierzchu kukurydzę i groszek i znów przykryj. Trzymaj 3 minuty na najmniejszym ogniu, a potem 5 minut poza ogniem. Spulchnij ryż widelcem, wmieszaj większość dymki i natki, a resztą posyp galinhadę przed podaniem."]}
+ ]
+}

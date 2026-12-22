@@ -1,0 +1,60 @@
+{
+ "slug": "achichuk",
+ "category": "Starter",
+ "country": "Uzbekistan",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 0, "rest": 0},
+ "serves": 4,
+ "kcal_est": 45,
+ "en": {
+  "title": "Achichuk",
+  "subtitle": "Paper-thin tomatoes and white onion with fresh chilli and basil, no oil",
+  "cuisine": "Uzbek",
+  "tags": ["salad", "vegan", "summer", "quick"],
+  "intro": "Wherever plov is served in Uzbekistan, a plate of achichuk arrives with it: tomato and onion sliced so thinly that they collapse into each other. There is no oil and no vinegar, as the rice brings enough fat of its own. Salt draws the juice from the tomatoes, and that sharp, peppery juice is the dressing.",
+  "chef_tip": "The knife matters more than anything else here; if yours tears the tomato skin, use a serrated one. Out of season, small vine tomatoes have more flavour than big pale ones.",
+  "make_ahead": "The onion can be sliced and kept in cold water in the fridge for 2 hours. Cut and salt the tomatoes only just before the meal, because the salad turns watery within half an hour.",
+  "pairing": "Plov, grilled lamb or flatbread, with a pot of green tea.",
+  "inspired_by": "Plov restaurants of Tashkent"
+ },
+ "pl": {
+  "title": "Achichuk",
+  "subtitle": "Pomidory i biała cebula w cieniutkich plasterkach, z chili i bazylią, bez kropli oleju",
+  "cuisine": "uzbecka",
+  "tags": ["sałatka", "wegańskie", "lato", "szybkie"],
+  "intro": "W Uzbekistanie achichuk stawia się na stole razem z płowem. Do tłustego ryżu z baraniną przydaje się coś soczystego i ostrego, a ta sałatka to właściwie same pomidory z cebulą, pokrojone tak cienko, jak się da. Oleju ani octu się nie dodaje. Sól wyciąga z pomidorów sok i to on jest całym sosem.",
+  "chef_tip": "Najważniejszy jest ostry nóż. Jeśli twój szarpie skórkę, weź nóż z ząbkami, taki do pieczywa. Zimą lepiej sprawdzą się małe pomidory na gałązce niż duże i blade.",
+  "make_ahead": "Pokrojona cebula może poczekać 2 godziny w lodówce, w zimnej wodzie. Pomidory krój i sól tuż przed jedzeniem, bo po pół godzinie sałatka pływa w soku.",
+  "pairing": "Płow, baranina z rusztu albo świeży placek, do tego dzbanek zielonej herbaty.",
+  "inspired_by": "taszkenckie lokale z płowem"
+ },
+ "ingredients": [
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [1, "", "white onion", "about 120 g", "biała cebula", "ok. 120 g"],
+   [500, "ml", "cold water", "for soaking the onion", "zimna woda", "do namoczenia cebuli"],
+   [600, "g", "tomatoes", "ripe but firm, at room temperature", "pomidory", "dojrzałe, ale jędrne, w temperaturze pokojowej"],
+   [1, "", "green chilli", "or red, medium hot", "zielona papryczka chili", "albo czerwona, średnio ostra"],
+   [10, "g", "basil", "purple if you can find it", "świeża bazylia", "najlepiej fioletowa"],
+   [0.75, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.25, "tsp", "black pepper", "freshly ground", "czarny pieprz mielony", "świeżo zmielony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Slice and soak the onion", "Halve the onion and cut it into half-moons so thin that you can see the blade through them. Rub them lightly with your fingers in the cold water to separate the layers and leave for 10 minutes. This takes away the harshness and keeps the onion crisp."],
+   "pl": ["Pokrój i namocz cebulę", "Przekrój cebulę na pół i pokrój w piórka tak cienkie, żeby prześwitywał przez nie nóż. Włóż do zimnej wody, rozdziel palcami i zostaw na 10 minut. Będzie łagodniejsza, ale dalej chrupiąca."]},
+  {"timer": null,
+   "en": ["Slice the tomatoes", "Halve the tomatoes and cut out the cores. Lay them cut side down and slice them 1–2 mm thick. Work on a board with a groove or on a large plate, because you want to keep every drop of juice."],
+   "pl": ["Pokrój pomidory", "Przekrój pomidory na pół i wytnij twarde miejsca po szypułkach. Połóż przecięciem do dołu i pokrój w półplasterki grubości 1–2 mm. Rób to na desce z rowkiem albo na dużym talerzu, żeby nie stracić soku."]},
+  {"timer": null,
+   "en": ["Cut the chilli and basil", "Slice the chilli into very fine rings, leaving out the seeds if you prefer it milder. Tear the basil leaves or cut them into ribbons."],
+   "pl": ["Posiekaj chili i bazylię", "Papryczkę pokrój w cieniutkie krążki. Pestki możesz usunąć, sałatka będzie wtedy łagodniejsza. Listki bazylii porwij w palcach albo potnij w paseczki."]},
+  {"timer": null,
+   "en": ["Drain the onion", "Tip the onion into a sieve, shake it well and pat dry with kitchen paper. Any water left on it would thin the tomato juice."],
+   "pl": ["Osusz cebulę", "Odcedź cebulę na sitku, dobrze nią potrząśnij i osusz papierowym ręcznikiem. Woda rozrzedziłaby sok z pomidorów."]},
+  {"timer": 2,
+   "en": ["Toss and serve", "Put the tomatoes with their juice, the onion, chilli and basil in a wide bowl. Sprinkle with the salt and pepper and lift everything through your fingers a few times, without squeezing. Wait 2 minutes for the juice to run, spread the salad on a flat plate and serve at once."],
+   "pl": ["Wymieszaj i podaj", "Przełóż do szerokiej miski pomidory razem z sokiem, cebulę, chili i bazylię. Posyp solą i pieprzem i kilka razy przemieszaj delikatnie dłońmi, tak żeby niczego nie zgnieść. Odczekaj 2 minuty, aż pomidory puszczą sok, rozłóż sałatkę na płaskim talerzu i od razu podawaj."]}
+ ]
+}

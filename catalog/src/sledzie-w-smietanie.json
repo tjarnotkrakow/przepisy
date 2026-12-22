@@ -1,0 +1,70 @@
+{
+ "slug": "sledzie-w-smietanie",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 0, "rest": 240},
+ "serves": 4,
+ "kcal_est": 430,
+ "en": {
+  "title": "Śledzie w Śmietanie",
+  "subtitle": "Salted herring in sour cream with apple, onion and dill",
+  "cuisine": "Polish",
+  "tags": ["fish", "no-cook", "make ahead", "christmas"],
+  "intro": "Salty herring, cool sour cream, sharp apple and raw onion: nothing needs cooking, only time in the fridge. In Poland the dish appears on Christmas Eve and again at carnival parties. It is just as good on an ordinary Friday, with bread or with hot potatoes.",
+  "chef_tip": "Taste the herring after the first hour of soaking. Mild matjes-style fillets may need no more than that, while fish from a barrel can take 4 hours.",
+  "make_ahead": "Make it the evening before; after a night in the fridge the onion is milder and the sauce tastes of herring and apple. Eat within 2 days.",
+  "pairing": "Ice-cold vodka or a dry lager. For a Friday dinner, serve with potatoes boiled in their skins.",
+  "inspired_by": "Polish home cooking"
+ },
+ "pl": {
+  "title": "Śledzie w śmietanie",
+  "subtitle": "Z kwaśnym jabłkiem, cebulą i koperkiem",
+  "cuisine": "polska",
+  "tags": ["ryby", "bez gotowania", "do zrobienia wcześniej", "Boże Narodzenie"],
+  "intro": "Słony śledź, zimna śmietana, kwaśne jabłko i cebula. Niczego się tu nie gotuje, śledzie muszą tylko postać kilka godzin w lodówce. Robi się je na Wigilię i na karnawałowe imprezy, a w zwykły piątek z ziemniakami w mundurkach wystarczą za cały obiad.",
+  "chef_tip": "Po pierwszej godzinie moczenia spróbuj kawałek śledzia. Łagodnym matjasom często tyle wystarczy, a mocno solone śledzie z beczki potrzebują nawet 4 godzin.",
+  "make_ahead": "Najlepiej zrobić je dzień wcześniej. Przez noc w lodówce cebula łagodnieje, a sos przechodzi smakiem śledzia i jabłka. Zjedz w ciągu 2 dni.",
+  "pairing": "Dobrze zmrożona wódka albo zimny pils.",
+  "inspired_by": "polska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the herring", "pl": "Śledzie", "items": [
+   [400, "g", "salted herring fillets", "skinless", "solone filety śledziowe", "np. matjasy, bez skóry"],
+   [1500, "ml", "cold water", "for soaking, in 3 changes", "zimna woda", "do moczenia, na 3 razy"]
+  ]},
+  {"en": "For the cream sauce", "pl": "Sos śmietanowy", "items": [
+   [250, "g", "sour cream", "18% fat, thick", "śmietana 18%", "gęsta"],
+   [1, "", "Granny Smith apple", "or another tart apple", "kwaśne jabłko", "np. szara reneta lub granny smith"],
+   [1, "", "medium onion", "finely diced", "średnia cebula", "pokrojona w drobną kostkę"],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [1, "tsp", "sugar", "", "cukier", ""],
+   [2, "tbsp", "fresh dill", "finely chopped", "koperek", "drobno posiekany"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "dark rye bread", "to serve", "ciemny chleb żytni", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Soak the herring", "Rinse the fillets, cover with 500 ml of the cold water and put in the fridge for 2 hours. Change the water twice, every 40 minutes or so. The fish should end up pleasantly salty, not bland."],
+   "pl": ["Wymocz śledzie", "Opłucz filety, zalej 500 ml zimnej wody i wstaw do lodówki na 2 godziny. W tym czasie dwukrotnie zmień wodę, mniej więcej co 40 minut. Śledzie mają zostać przyjemnie słone, a nie zupełnie bez smaku."]},
+  {"timer": null,
+   "en": ["Cut the fillets", "Drain the herring and dry it well with kitchen paper, or the sauce will be thin. Run a finger along the fillets, pull out any bones and cut the fish into 3 cm pieces."],
+   "pl": ["Pokrój filety", "Odsącz śledzie i dokładnie osusz je papierowym ręcznikiem, żeby sos nie zrobił się wodnisty. Przesuń palcem po śledziach, wyciągnij ości, jeśli jakieś zostały, i pokrój filety na kawałki szerokości 3 cm."]},
+  {"timer": null,
+   "en": ["Soften the onion", "Put the diced onion in a sieve and scald it with boiling water, then rinse with cold and drain well. It will stay crunchy but lose its harsh bite."],
+   "pl": ["Sparz cebulę", "Przełóż cebulę na sitko, przelej wrzątkiem, a potem zimną wodą i dobrze odsącz. Nadal będzie chrupać, ale nie zdominuje śledzi."]},
+  {"timer": null,
+   "en": ["Mix the sauce", "Mix the sour cream with the lemon juice, sugar and pepper. Peel the apple, grate it coarsely straight into the sauce so that it does not turn brown, and stir in the onion and dill. Leave out the salt; the herring has enough."],
+   "pl": ["Zrób sos", "Wymieszaj śmietanę z sokiem z cytryny, cukrem i pieprzem. Obierz jabłko i zetrzyj je na grubych oczkach prosto do śmietany, żeby nie ściemniało. Dodaj cebulę i koperek. Nie sól, śledzie są wystarczająco słone."]},
+  {"timer": 120,
+   "en": ["Chill", "Fold the herring into the sauce, cover and leave in the fridge for at least 2 hours, or better overnight."],
+   "pl": ["Schłodź", "Włóż śledzie do sosu, wymieszaj, przykryj i wstaw do lodówki co najmniej na 2 godziny, a najlepiej na całą noc."]},
+  {"timer": null,
+   "en": ["Serve", "Stir, taste and add a little more pepper or lemon juice if needed. Serve cold, with dark rye bread."],
+   "pl": ["Podaj", "Zamieszaj, spróbuj i w razie potrzeby dodaj jeszcze trochę pieprzu albo soku z cytryny. Podawaj zimne, z ciemnym żytnim chlebem."]}
+ ]
+}

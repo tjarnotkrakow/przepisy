@@ -1,0 +1,74 @@
+{
+ "slug": "dal-makhani",
+ "category": "Main",
+ "country": "India",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 180, "rest": 600},
+ "serves": 6,
+ "kcal_est": 635,
+ "en": {
+  "title": "Dal Makhani",
+  "subtitle": "Slow-cooked black lentils and kidney beans with tomato, butter and cream, with naan",
+  "cuisine": "Indian",
+  "tags": ["lentils", "slow-cooked", "comfort food", "make ahead"],
+  "intro": "In Punjab a pot of black lentils was traditionally left overnight on the dying embers of the tandoor. At home, three hours over a low flame do the same work: the black urad lentils split and turn the cooking water thick and creamy long before any cream goes in. Butter gives the dish its name, since makhani means buttery, and fenugreek leaves give it its smell.",
+  "chef_tip": "Look for whole black urad in Indian shops; the skin must be on. Beluga lentils are a fair stand-in, but skip the soaking for them, cook the beans on their own until soft and add the lentils for the last 30 minutes.",
+  "make_ahead": "Dal makhani is better the next day. It keeps for 3 days in the fridge and freezes well for 2 months; reheat it slowly with a splash of water.",
+  "pairing": "Salted lassi, or a malty amber lager.",
+  "inspired_by": "Punjabi dhabas and home kitchens"
+ },
+ "pl": {
+  "title": "Dal makhani",
+  "subtitle": "Czarna soczewica i czerwona fasola duszone z pomidorami, masłem i śmietanką, podane z naan",
+  "cuisine": "indyjska",
+  "tags": ["soczewica", "długo gotowane", "comfort food", "do zrobienia wcześniej"],
+  "intro": "W Pendżabie garnek z czarną soczewicą zostawiało się tradycyjnie na noc na dogasającym żarze w piecu tandoor. W domu wystarczą trzy godziny na małym ogniu. Ziarna pękają i zagęszczają wywar, który robi się kremowy na długo przed dodaniem śmietanki. Makhani znaczy „maślany”, a charakterystyczny zapach to zasługa suszonych liści kozieradki.",
+  "chef_tip": "W sklepie indyjskim szukaj całego czarnego uradu, koniecznie w łupinkach. Możesz go zastąpić soczewicą beluga, ale jej nie mocz: ugotuj najpierw samą fasolę do miękkości, a soczewicę dorzuć na ostatnie 30 minut.",
+  "make_ahead": "Na drugi dzień smakuje jeszcze lepiej. W lodówce wytrzyma 3 dni, w zamrażarce 2 miesiące. Podgrzewaj powoli, z odrobiną wody.",
+  "pairing": "Słone lassi albo bursztynowy, słodowy lager.",
+  "inspired_by": "pendżabskie przydrożne bary i domowe kuchnie"
+ },
+ "ingredients": [
+  {"en": "For the dal", "pl": "Dal", "items": [
+   [250, "g", "black lentils", "whole black urad dal, with skins", "czarna soczewica (beluga, urad)", "cały czarny urad dal w łupinkach"],
+   [60, "g", "dried red kidney beans", "", "czerwona fasola sucha", ""],
+   [2000, "ml", "water", "plus more for soaking", "woda", "oraz dodatkowa do moczenia"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the tomato base", "pl": "Baza pomidorowa", "items": [
+   [90, "g", "unsalted butter", "", "masło", ""],
+   [1, "tsp", "cumin seeds", "whole", "kmin rzymski (kumin)", "całe ziarna"],
+   [5, "", "garlic cloves", "finely grated", "ząbków czosnku", "drobno startych"],
+   [20, "g", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [2, "tsp", "Kashmiri chilli powder", "or 1.5 tsp sweet paprika and 0.5 tsp hot", "chili kaszmirskie mielone", "albo 1,5 łyżeczki papryki słodkiej i 0,5 łyżeczki ostrej"],
+   [300, "g", "passata", "", "passata pomidorowa", ""]
+  ]},
+  {"en": "To finish and serve", "pl": "Wykończenie i podanie", "items": [
+   [120, "ml", "whipping cream", "", "śmietanka 30%", ""],
+   [1, "tsp", "garam masala", "", "garam masala", ""],
+   [1, "tbsp", "dried fenugreek leaves", "", "suszone liście kozieradki (kasuri methi)", ""],
+   [6, "", "naan breads", "about 90 g each", "chlebków naan", "po ok. 90 g"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 600,
+   "en": ["Soak the lentils and beans", "Rinse the lentils and kidney beans several times, rubbing the grains between your palms, until the water is almost clear. Cover with plenty of cold water and soak for 10 hours or overnight."],
+   "pl": ["Namocz soczewicę i fasolę", "Soczewicę i fasolę kilka razy wypłucz, pocierając ziarna w dłoniach, aż woda będzie prawie czysta. Zalej dużą ilością zimnej wody i mocz 10 godzin albo całą noc."]},
+  {"timer": 100,
+   "en": ["Boil until soft", "Drain, cover with 1.5 litres of the measured water and bring to the boil. Boil hard for 10 minutes, which makes the kidney beans safe to eat, and skim off the foam. Turn down the heat, cover and simmer for about 90 minutes, until a bean crushes easily between two fingers."],
+   "pl": ["Ugotuj do miękkości", "Odcedź, zalej 1,5 litra odmierzonej wody i zagotuj. Gotuj 10 minut na dużym ogniu, bo dopiero wtedy czerwona fasola jest bezpieczna do jedzenia, i zbierz pianę. Zmniejsz ogień, przykryj i gotuj około 90 minut, aż ziarno fasoli da się łatwo rozgnieść w palcach."]},
+  {"timer": 14,
+   "en": ["Cook the tomato base", "Melt 50 g of the butter in a frying pan over a medium heat and fry the cumin for 30 seconds. Add the garlic and ginger for 1 minute, then the Kashmiri chilli and passata. Cook for 10–12 minutes, stirring, until the paste is thick and the butter separates at the edges."],
+   "pl": ["Podsmaż bazę pomidorową", "Na średnim ogniu rozpuść na patelni 50 g masła i smaż kumin 30 sekund. Dodaj czosnek i imbir, smaż 1 minutę. Dołóż chili kaszmirskie i passatę. Smaż 10–12 minut, mieszając, aż masa zgęstnieje, a przy brzegach oddzieli się masło."]},
+  {"timer": 60,
+   "en": ["Simmer slowly", "Add the tomato base and the salt to the lentils. Crush about a quarter of the grains against the side of the pot. Simmer, uncovered, over the lowest heat for 1 hour, stirring every 10 minutes and scraping the bottom. Add the remaining 500 ml water, hot, a little at a time as the dal thickens."],
+   "pl": ["Duś powoli", "Przełóż bazę pomidorową do soczewicy i dodaj sól. Mniej więcej jedną czwartą ziaren rozgnieć o ściankę garnka. Duś bez przykrycia na najmniejszym ogniu 1 godzinę, co 10 minut mieszając od samego dna. Gdy dal gęstnieje, dolewaj po trochu pozostałe 500 ml wody, wcześniej podgrzanej."]},
+  {"timer": 10,
+   "en": ["Add the butter and cream", "Stir in the remaining 40 g butter, 100 ml of the cream and the garam masala. Rub the fenugreek leaves between your palms over the pot. Simmer for 10 minutes, then taste for salt. The dal should fall slowly from the spoon."],
+   "pl": ["Dodaj masło i śmietankę", "Wmieszaj pozostałe 40 g masła, 100 ml śmietanki i garam masalę. Liście kozieradki rozetrzyj w dłoniach nad garnkiem. Gotuj na małym ogniu 10 minut i spróbuj, czy nie trzeba dosolić. Dal powinien powoli spadać z łyżki."]},
+  {"timer": 5,
+   "en": ["Warm the naan and serve", "Warm the naan breads for 4–5 minutes in the oven at 180°C fan. Ladle the dal into bowls, pour the remaining 20 ml cream over the top and serve with the hot bread."],
+   "pl": ["Podgrzej naan i podaj", "Wstaw chlebki naan na 4–5 minut do piekarnika nagrzanego do 180°C z termoobiegiem. Dal rozlej do misek, polej resztą śmietanki (20 ml) i podawaj z gorącym pieczywem."]}
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "slug": "harraq-osbao",
+ "category": "Starter",
+ "country": "Syria",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 60, "rest": 80},
+ "serves": 8,
+ "kcal_est": 450,
+ "en": {
+  "title": "Harraq osbao",
+  "subtitle": "Sour lentils with hand-cut pasta squares, fried onions, coriander and crisp bread",
+  "cuisine": "Syrian",
+  "tags": ["lentils", "vegan", "sweet and sour", "make ahead"],
+  "intro": "The name means roughly “he burnt his finger”, a warning to anyone who tries it straight from the pot. In Damascus you wait: the lentils and little squares of dough are eaten at room temperature, once they have set to a thick, dark mixture. Tamarind and pomegranate make it sour, and the onions, garlic and coriander on top matter as much as what is underneath.",
+  "chef_tip": "Tamarind pastes differ a lot in strength. Start with half, taste after five minutes and add the rest only if the lentils are not sour enough.",
+  "make_ahead": "The lentils keep for 3 days in the fridge; loosen them with a splash of hot water. Add the bread, onions and pomegranate seeds just before serving.",
+  "pairing": "Ayran, or cold water with lemon and mint.",
+  "inspired_by": "home cooking in Damascus"
+ },
+ "pl": {
+  "title": "Harraq osbao",
+  "subtitle": "Kwaśna soczewica z łazankami, smażoną cebulą, kolendrą i chrupiącym chlebkiem",
+  "cuisine": "syryjska",
+  "tags": ["soczewica", "wegańskie", "słodko-kwaśne", "do zrobienia wcześniej"],
+  "intro": "„Sparzył sobie palec” – mniej więcej tak tłumaczy się nazwę tego dania i jest to rada dla tych, którzy podjadają prosto z garnka. W Damaszku czeka się, aż soczewica z kwadracikami ciasta wystygnie i zgęstnieje. Kwas dają tamaryndowiec i melasa z granatów, a na wierzch idzie dużo smażonej cebuli, czosnku i kolendry. Nie żałuj ich, bo bez nich zostaje zwykła soczewica z kluskami.",
+  "chef_tip": "Pasty z tamaryndowca bywają bardzo różne. Daj najpierw połowę, po pięciu minutach spróbuj i dopiero wtedy zdecyduj, czy dodać resztę.",
+  "make_ahead": "Sama soczewica postoi w lodówce 3 dni, w razie potrzeby rozrzedź ją odrobiną wrzątku. Chlebek, cebulę i pestki granatu dodaj tuż przed podaniem.",
+  "pairing": "Ajran albo zimna woda z cytryną i miętą.",
+  "inspired_by": "kuchnia domowa Damaszku"
+ },
+ "ingredients": [
+  {"en": "For the pasta squares", "pl": "Łazanki", "items": [
+   [200, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "plus trochę do podsypania"],
+   [100, "ml", "warm water", "", "ciepła woda", ""]
+  ]},
+  {"en": "For the lentils", "pl": "Soczewica", "items": [
+   [250, "g", "brown lentils", "rinsed", "brązowa soczewica", "opłukana"],
+   [1500, "ml", "water", "", "woda", ""],
+   [2, "tbsp", "tamarind paste", "unsweetened", "pasta z tamaryndowca", "niesłodzona"],
+   [3, "tbsp", "pomegranate molasses", "", "melasa z granatów", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the topping", "pl": "Na wierzch", "items": [
+   [3, "", "onions", "about 450 g in total, thinly sliced", "cebule", "razem ok. 450 g, w cienkich piórkach"],
+   [120, "ml", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [6, "", "garlic cloves", "finely chopped", "ząbków czosnku", "drobno posiekane"],
+   [60, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [2, "", "flatbreads", "thin, about 60 g each", "podpłomyki (płaskie chlebki)", "cienkie, po ok. 60 g"],
+   [1, "", "pomegranate", "about 250 g, seeds only", "granat", "ok. 250 g, same pestki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Knead the dough", "Mix the flour with half a teaspoon of the salt and the warm water. Knead for about 5 minutes, until you have a firm, smooth dough. Wrap it and leave to rest for 20 minutes."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z połową łyżeczki soli i ciepłą wodą. Wyrabiaj ok. 5 minut, aż ciasto będzie zwarte i gładkie. Zawiń je i odstaw na 20 minut."]},
+  {"timer": 25,
+   "en": ["Fry the onions", "Heat the olive oil in a wide pan over a medium heat. Fry the onions for about 25 minutes, stirring often towards the end, until deep brown but not burnt. Lift them out onto kitchen paper and keep the oil in the pan."],
+   "pl": ["Usmaż cebulę", "Rozgrzej oliwę na szerokiej patelni i smaż cebulę na średnim ogniu ok. 25 minut. Pod koniec mieszaj częściej: ma być ciemnobrązowa, ale nie spalona. Wyłóż ją na papierowy ręcznik, a oliwę zostaw na patelni."]},
+  {"timer": 25,
+   "en": ["Boil the lentils", "While the onions fry, bring the lentils and water to the boil and simmer over a low heat for about 25 minutes. They should be soft but still whole."],
+   "pl": ["Ugotuj soczewicę", "Kiedy cebula się smaży, zalej soczewicę wodą, zagotuj i trzymaj na małym ogniu ok. 25 minut. Ma być miękka, ale nie rozgotowana."]},
+  {"timer": null,
+   "en": ["Cut the squares and crisp the bread", "Roll the dough out on a floured board to about 2 mm and cut it into 2 cm squares. Toss them in flour so they do not stick. Cut the flatbreads into small pieces and bake at 180°C fan for 8–10 minutes, until dry and golden."],
+   "pl": ["Pokrój łazanki i podpiecz chlebki", "Rozwałkuj ciasto na podsypanej mąką stolnicy na grubość ok. 2 mm i pokrój w kwadraty o boku 2 cm. Oprósz je mąką, żeby się nie skleiły. Chlebki potnij na małe kawałki i susz w 180°C z termoobiegiem przez 8–10 minut, aż się zarumienią."]},
+  {"timer": 2,
+   "en": ["Fry the garlic and coriander", "Warm the onion oil over a low heat and fry the garlic for 1 minute. Add the coriander and stir for 1 minute more, until it wilts and smells strong. Take the pan off the heat."],
+   "pl": ["Podsmaż czosnek z kolendrą", "Podgrzej oliwę po cebuli na małym ogniu i smaż czosnek przez 1 minutę. Dodaj kolendrę i mieszaj jeszcze 1 minutę, aż zwiędnie i zacznie mocno pachnieć. Zdejmij patelnię z ognia."]},
+  {"timer": 10,
+   "en": ["Cook everything together", "Stir the tamarind, pomegranate molasses and the remaining salt into the lentils. Drop in the pasta squares and simmer for about 10 minutes, stirring so they do not catch. The mixture should be as thick as a stew. Stir in half the onions and half the coriander and garlic with their oil."],
+   "pl": ["Połącz wszystko w garnku", "Wmieszaj do soczewicy tamaryndowiec, melasę i resztę soli. Wrzuć łazanki i gotuj ok. 10 minut. Mieszaj, żeby nic nie przywarło, aż masa będzie gęsta jak gulasz. Dodaj połowę cebuli i połowę kolendry z czosnkiem, razem z oliwą."]},
+  {"timer": 60,
+   "en": ["Cool and garnish", "Spread the lentils in a shallow dish and leave for about 1 hour, until barely warm; they will set as they cool. Top with the crisp bread, the remaining onions, coriander and garlic, and the pomegranate seeds."],
+   "pl": ["Ostudź i udekoruj", "Przełóż soczewicę do płaskiego półmiska i odstaw na ok. 1 godzinę, aż będzie ledwie ciepła. Kiedy przestygnie, mocno zgęstnieje. Na wierzchu rozłóż chrupiący chlebek, resztę cebuli i kolendry z czosnkiem oraz pestki granatu."]}
+ ]
+}

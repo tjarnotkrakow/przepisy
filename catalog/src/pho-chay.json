@@ -1,0 +1,85 @@
+{
+ "slug": "pho-chay",
+ "category": "Soup",
+ "country": "Vietnam",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 55, "rest": 30},
+ "serves": 4,
+ "kcal_est": 490,
+ "en": {
+  "title": "Phở Chay",
+  "subtitle": "Clear mushroom broth with rice noodles, tofu and herbs",
+  "cuisine": "Vietnamese",
+  "tags": ["clear soup", "vegan", "noodles", "mushrooms"],
+  "intro": "Many Buddhists in Vietnam eat no meat at the new moon and the full moon, and phở without beef is one of the things they cook. Dried shiitake take the place of the bones, while charred ginger and onion, star anise and cassia are the same as in the original. The broth is lighter, but it smells just like phở.",
+  "chef_tip": "Use a mild stock, not a salty cube: the soy sauce brings plenty of salt. Homemade stock from onions, carrots and celeriac, with a piece of daikon or white turnip if you have one, works best.",
+  "make_ahead": "The broth keeps for 3 days in the fridge. Cook the noodles just before serving, or they stick together.",
+  "pairing": "Green tea, hot or iced.",
+  "inspired_by": "Vietnamese Buddhist cooking"
+ },
+ "pl": {
+  "title": "Phở chay",
+  "subtitle": "Klarowny bulion grzybowy z makaronem ryżowym, tofu i ziołami",
+  "cuisine": "wietnamska",
+  "tags": ["zupa czysta", "wegańskie", "kluski i nudle", "grzyby"],
+  "intro": "Wielu wietnamskich buddystów nie je mięsa w dni nowiu i pełni księżyca i wtedy gotuje się między innymi phở bez wołowiny. Kości zastępują suszone grzyby shiitake, a przypalony imbir i cebula, anyż i kasja są takie same jak w oryginale. Bulion jest lżejszy, ale pachnie jak prawdziwe phở.",
+  "chef_tip": "Weź łagodny bulion, a nie słoną kostkę, bo dużo soli wnosi już sos sojowy. Najlepszy będzie domowy wywar z cebuli, marchewki i selera, z kawałkiem białej rzodkwi albo rzepy.",
+  "make_ahead": "Bulion postoi w lodówce 3 dni. Makaron przygotuj tuż przed podaniem, inaczej się posklei.",
+  "pairing": "Zielona herbata, gorąca albo mrożona.",
+  "inspired_by": "wietnamska kuchnia buddyjska"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Bulion", "items": [
+   [1800, "ml", "vegetable stock", "unsalted or lightly salted", "bulion warzywny", "bez soli albo mało słony"],
+   [30, "g", "dried shiitake mushrooms", "", "suszone grzyby shiitake", ""],
+   [60, "g", "fresh ginger", "unpeeled, halved lengthways", "świeży imbir", "nieobrany, przekrojony wzdłuż na pół"],
+   [2, "", "brown onions", "halved", "cebule", "przekrojone na pół"],
+   [3, "", "star anise", "", "gwiazdki anyżu", ""],
+   [1, "", "cassia bark stick", "about 5 cm long, or a cinnamon stick", "kawałek kory kasji", "długości ok. 5 cm, może być też laska cynamonu"],
+   [2, "", "black cardamom pods", "lightly crushed", "strąki czarnego kardamonu", "lekko rozgniecione"],
+   [2, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [1, "tbsp", "rock sugar", "or ordinary sugar", "cukier w kryształach (rock sugar)", "albo zwykły"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "For the bowls", "pl": "Do misek", "items": [
+   [300, "g", "flat rice noodles", "dried, sold for phở", "makaron ryżowy wstążki", "suchy, do phở"],
+   [300, "g", "silken tofu", "cut into 2 cm slices", "tofu jedwabiste", "w plastrach grubości 2 cm"],
+   [150, "g", "fresh shiitake mushrooms", "sliced, or oyster mushrooms", "świeże grzyby shiitake", "pokrojone; mogą być też boczniaki"],
+   [1, "tbsp", "neutral oil", "", "olej rzepakowy", ""],
+   [1, "tsp", "sesame oil", "toasted", "olej sezamowy", "prażony"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "", "spring onions", "finely sliced", "dymki", "drobno pokrojone"],
+   [20, "g", "Thai basil leaves", "", "listki bazylii tajskiej", ""],
+   [20, "g", "coriander leaves", "", "listki kolendry", ""],
+   [100, "g", "bean sprouts", "", "kiełki fasoli mung", ""],
+   [1, "", "red chilli", "sliced", "czerwona papryczka chili", "pokrojona w plasterki"],
+   [null, "", "lime wedges", "", "cząstki limonki", ""],
+   [null, "", "hoisin sauce", "", "sos hoisin", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the dried mushrooms", "Heat 500 ml of the stock until hot but not boiling and pour it over the dried shiitake. Leave for 30 minutes. Lift out the mushrooms and strain the liquid through a fine sieve to catch any grit."],
+   "pl": ["Namocz suszone grzyby", "Mocno podgrzej 500 ml bulionu, ale nie gotuj. Zalej nim suszone shiitake i zostaw na 30 minut. Wyjmij grzyby, a płyn przelej przez gęste sito, żeby zatrzymać piasek."]},
+  {"timer": 10,
+   "en": ["Char the ginger and onions", "Meanwhile lay the ginger and onions cut side down in a dry, heavy frying pan and leave over a high heat for 8–10 minutes, until black in places. For the last minute add the star anise, cassia and cardamom, so that they start to smell."],
+   "pl": ["Przypal imbir i cebulę", "W tym czasie połóż imbir i cebulę przekrojoną stroną na suchej, ciężkiej patelni. Trzymaj na dużym ogniu 8–10 minut, aż miejscami sczernieją. Na ostatnią minutę dorzuć anyż, kasję i kardamon, żeby zaczęły pachnieć."]},
+  {"timer": 30,
+   "en": ["Simmer the broth", "Put the remaining stock, the mushroom liquid, soaked shiitake, ginger, onions and spices in a pot. Add the soy sauce and rock sugar, bring to the boil, cover and simmer over a low heat for 30 minutes."],
+   "pl": ["Ugotuj bulion", "Wlej do garnka resztę bulionu i płyn z grzybów, włóż namoczone shiitake, imbir, cebulę i przyprawy. Dodaj sos sojowy i cukier, zagotuj, przykryj i gotuj 30 minut na małym ogniu."]},
+  {"timer": null,
+   "en": ["Strain and season", "Strain the broth into a clean pot. Pick out the shiitake, cut off the hard stems and slice the caps; throw away the ginger, onions and spices. Season the broth until it tastes slightly too salty on its own, because the noodles are bland, and keep it hot."],
+   "pl": ["Przecedź i dopraw", "Przecedź bulion do czystego garnka. Wybierz shiitake, odetnij twarde nóżki i pokrój kapelusze, a imbir, cebulę i przyprawy wyrzuć. Posól bulion tak, żeby był odrobinę za słony, bo makaron jest mdły, i trzymaj go na małym ogniu."]},
+  {"timer": 4,
+   "en": ["Fry the fresh mushrooms", "Heat the neutral oil in a frying pan over a high heat and fry the fresh shiitake for 3–4 minutes, until browned at the edges. Take off the heat and stir in the sesame oil and a pinch of salt."],
+   "pl": ["Usmaż świeże grzyby", "Rozgrzej olej rzepakowy na patelni na dużym ogniu i smaż świeże shiitake 3–4 minuty, aż zrumienią się na brzegach. Zdejmij z ognia, dodaj olej sezamowy i szczyptę soli."]},
+  {"timer": 10,
+   "en": ["Soften the noodles", "Put the rice noodles in a large bowl, cover with boiling water and leave for 8–10 minutes, until soft but still springy. Drain and divide between 4 large bowls."],
+   "pl": ["Przygotuj makaron", "Włóż makaron ryżowy do dużej miski, zalej wrzątkiem i zostaw na 8–10 minut, aż będzie miękki, ale sprężysty. Odcedź i rozłóż do 4 dużych misek."]},
+  {"timer": null,
+   "en": ["Assemble the bowls", "Slide the tofu into the hot broth for a minute to warm through. Lay it on the noodles with both kinds of mushroom and pour over the boiling broth. Scatter over the spring onions, basil and coriander and serve with the bean sprouts, chilli, lime and hoisin."],
+   "pl": ["Ułóż wszystko w miskach i zalej", "Włóż tofu na minutę do gorącego bulionu, żeby się zagrzało. Ułóż je na makaronie razem z obydwoma rodzajami grzybów i zalej wrzącym bulionem. Posyp dymką, bazylią i kolendrą. Kiełki, chili, limonkę i sos hoisin podaj osobno."]}
+ ]
+}

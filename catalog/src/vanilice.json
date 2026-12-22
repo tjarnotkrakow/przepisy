@@ -1,0 +1,69 @@
+{
+ "slug": "vanilice",
+ "category": "Dessert",
+ "country": "Serbia",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 60, "cook": 25, "rest": 70},
+ "serves": 12,
+ "kcal_est": 310,
+ "en": {
+  "title": "Vanilice",
+  "subtitle": "Small walnut sandwich biscuits with apricot jam, rolled in vanilla icing sugar",
+  "cuisine": "Serbian",
+  "tags": ["biscuits", "nuts", "christmas", "make ahead"],
+  "intro": "These are two-bite walnut biscuits, stuck together with jam and white with vanilla sugar. Serbs bake them for Christmas, for weddings and for the slava, the feast of a family's patron saint, usually several days ahead. On the first day they are crisp; by the third the jam has softened them and they crumble at a touch.",
+  "chef_tip": "Take the biscuits out while they are still pale, even if they seem underdone. Once they brown they turn hard, and the jam can no longer soften them.",
+  "make_ahead": "Bake them at least 2 days before you need them and store in a tin between sheets of baking paper. They keep for 2 weeks somewhere cool; dust with fresh icing sugar before serving.",
+  "pairing": "Turkish-style coffee, or a small glass of apricot brandy.",
+  "inspired_by": "home baking for the Serbian slava"
+ },
+ "pl": {
+  "title": "Vanilice",
+  "subtitle": "Małe ciasteczka orzechowe przekładane dżemem morelowym, obtoczone w waniliowym cukrze pudrze",
+  "cuisine": "serbska",
+  "tags": ["ciasteczka", "orzechy", "Boże Narodzenie", "do zrobienia wcześniej"],
+  "intro": "Ciasteczka na dwa gryzy: orzechowe, sklejone dżemem i całe białe od cukru. W Serbii piecze się je na Boże Narodzenie, na wesela i na slavę, zwykle z kilkudniowym wyprzedzeniem. I słusznie, bo pierwszego dnia są chrupkie, a trzeciego, kiedy zmiękną od dżemu, kruszą się od samego dotyku.",
+  "chef_tip": "Wyjmij ciasteczka z piekarnika, kiedy są jeszcze blade, nawet jeśli wydają się niedopieczone. Zrumienione twardnieją i żaden dżem ich już nie zmiękczy.",
+  "make_ahead": "Upiecz je co najmniej 2 dni wcześniej i przełóż w puszce papierem do pieczenia. W chłodnym miejscu postoją 2 tygodnie. Przed podaniem oprósz świeżym cukrem pudrem.",
+  "pairing": "Kawa parzona po turecku albo mały kieliszek morelówki.",
+  "inspired_by": "domowe wypieki na serbską slavę"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [150, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [60, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [8, "g", "vanilla sugar", "or one made with real vanilla", "cukier wanilinowy", "albo waniliowy, z prawdziwą wanilią"],
+   [2, "", "egg yolks", "", "żółtka", ""],
+   [1, "tsp", "lemon zest", "finely grated", "skórka otarta z cytryny", "drobno starta"],
+   [80, "g", "walnuts", "finely ground", "orzechy włoskie", "drobno zmielone"],
+   [250, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "oraz trochę do podsypania"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To fill and coat", "pl": "Nadzienie i obsypka", "items": [
+   [150, "g", "apricot jam", "thick; rosehip jam is just as traditional", "dżem morelowy", "gęsty; równie tradycyjna jest konfitura z dzikiej róży"],
+   [100, "g", "icing sugar", "", "cukier puder", ""],
+   [16, "g", "vanilla sugar", "", "cukier wanilinowy", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Cream the butter", "Beat the butter with the caster sugar and 8 g of vanilla sugar for about 3 minutes, until pale. Add the egg yolks one at a time, then the lemon zest and salt."],
+   "pl": ["Utrzyj masło", "Ucieraj masło z drobnym cukrem i 8 g cukru wanilinowego około 3 minut, aż zbieleje. Dodaj po jednym żółtku, a na koniec skórkę z cytryny i sól."]},
+  {"timer": 60,
+   "en": ["Bring the dough together", "Stir in the ground walnuts, then the flour, and work it with your hand only until there is no dry flour left. Flatten into a disc, wrap and chill for 60 minutes."],
+   "pl": ["Zagnieć ciasto", "Wmieszaj zmielone orzechy, potem mąkę, i zagniataj ręką tylko do chwili, gdy zniknie sucha mąka. Spłaszcz ciasto, owiń folią i włóż do lodówki na 60 minut."]},
+  {"timer": null,
+   "en": ["Roll and cut", "Heat the oven to 160°C fan. On a lightly floured surface roll the dough out 4 mm thick and cut out rounds 4 cm across. Gather and reroll the scraps until you have about 96. Lay them on trays lined with baking paper; they hardly spread, so 1 cm between them is enough."],
+   "pl": ["Wytnij krążki", "Rozgrzej piekarnik do 160°C z termoobiegiem. Rozwałkuj ciasto na lekko oprószonym blacie na grubość 4 mm i wycinaj krążki o średnicy 4 cm. Skrawki zagniataj i wałkuj ponownie, aż wyjdzie około 96 sztuk. Układaj na blachach z papierem co 1 cm, bo prawie nie rosną."]},
+  {"timer": 11,
+   "en": ["Bake until just set", "Bake in two rounds, 10–12 minutes each, until the biscuits are dry on top but still pale, with only a hint of colour underneath. Leave on the tray for 10 minutes; they are fragile while hot."],
+   "pl": ["Upiecz na blado", "Piecz w dwóch turach po 10–12 minut. Ciasteczka mają być z wierzchu suche, ale jasne, najwyżej lekko złote od spodu. Zostaw je na blasze na 10 minut, bo gorące łatwo się łamią."]},
+  {"timer": null,
+   "en": ["Sandwich with jam", "If the jam is runny or lumpy, boil it for 2 minutes and press it through a sieve. Put half a teaspoon in the middle of half the biscuits and press the others on top until the jam reaches the edge. You should have 48."],
+   "pl": ["Przełóż dżemem", "Dżem rzadki albo z kawałkami owoców gotuj przez 2 minuty i przetrzyj przez sitko. Na połowę krążków nałóż po pół łyżeczki, przykryj pozostałymi i dociśnij, aż dżem dojdzie do brzegu. Powinno wyjść 48 ciasteczek."]},
+  {"timer": null,
+   "en": ["Roll in vanilla sugar", "Sift the icing sugar into a bowl and stir in the remaining 16 g of vanilla sugar. While the biscuits are still slightly warm, turn them in the sugar a few at a time, then pack them in a tin. Allow 4 per person."],
+   "pl": ["Obtocz w cukrze", "Przesiej do miski cukier puder i wymieszaj go z pozostałymi 16 g cukru wanilinowego. Obtaczaj po kilka jeszcze lekko ciepłych ciasteczek i układaj je w puszce. Licz po 4 na osobę."]}
+ ]
+}

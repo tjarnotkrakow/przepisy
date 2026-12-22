@@ -1,0 +1,65 @@
+{
+ "slug": "horiatiki-salata",
+ "category": "Starter",
+ "country": "Greece",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 0, "rest": 5},
+ "serves": 4,
+ "kcal_est": 400,
+ "en": {
+  "title": "Horiatiki Salata",
+  "subtitle": "Greek village salad of tomatoes, cucumber, olives and a whole slab of feta",
+  "cuisine": "Greek",
+  "tags": ["salad", "summer", "no-cook", "quick"],
+  "intro": "There is no lettuce in it, and the cheese is not cubed. A Greek village salad is a bowl of large, uneven chunks of summer vegetables with one thick slice of feta laid on top, oregano and a lot of olive oil. The best part comes last, when tomato juice, oil and crumbs of feta collect at the bottom and you mop them up with bread.",
+  "chef_tip": "Take the tomatoes out of the fridge the day before, or never put them in. Buy real Greek feta made from sheep's and goat's milk and sold in brine; cow's milk imitations are rubbery and only salty.",
+  "make_ahead": "Slice the onion and pepper a few hours ahead if you must. Cut the tomatoes at the last moment, as they go watery once salted.",
+  "pairing": "Crusty bread for the juices and a cold assyrtiko, or a small glass of ouzo with ice.",
+  "inspired_by": "Greek summer tables, at home and in tavernas"
+ },
+ "pl": {
+  "title": "Horiatiki",
+  "subtitle": "Prawdziwa sałatka grecka: pomidory, ogórek, oliwki i cały plaster fety",
+  "cuisine": "grecka",
+  "tags": ["sałatka", "lato", "bez gotowania", "szybkie"],
+  "intro": "Sałaty w tej sałatce nie ma. Są za to pomidory, ogórek i papryka w dużych, nierównych kawałkach, na nich jeden gruby plaster fety, a do tego oregano i dużo oliwy. Najlepsze zostaje na koniec: sok z pomidorów zmieszany z oliwą i okruchami sera, który wybiera się z dna chlebem.",
+  "chef_tip": "Pomidorów nie trzymaj w lodówce, a jeśli już tam trafiły, wyjmij je dzień wcześniej. Kup prawdziwą grecką fetę z mleka owczego i koziego, w zalewie. „Sery sałatkowe” z krowiego mleka są gumowate i tylko słone.",
+  "make_ahead": "Cebulę i paprykę możesz pokroić kilka godzin wcześniej. Pomidory krój tuż przed podaniem, bo posolone szybko puszczają sok.",
+  "pairing": "Chleb z chrupiącą skórką, do maczania w sosie, i schłodzone assyrtiko albo mały kieliszek ouzo z lodem.",
+  "inspired_by": "letni stół w greckim domu i w tawernie"
+ },
+ "ingredients": [
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [600, "g", "tomatoes", "ripe, at room temperature", "pomidory", "dojrzałe, w temperaturze pokojowej"],
+   [1, "", "cucumber", "about 300 g", "ogórek szklarniowy", "ok. 300 g"],
+   [1, "", "green pepper", "about 150 g", "zielona papryka", "ok. 150 g"],
+   [1, "", "red onion", "small, about 80 g", "czerwona cebula", "mała, ok. 80 g"],
+   [100, "g", "Kalamata olives", "", "oliwki Kalamata", ""],
+   [200, "g", "feta", "in one thick slab", "ser feta", "w jednym grubym plastrze"]
+  ]},
+  {"en": "To dress", "pl": "Sos", "items": [
+   [5, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [1, "tbsp", "red wine vinegar", "", "ocet z czerwonego wina", ""],
+   [1, "tsp", "dried oregano", "Greek, if possible", "suszone oregano", "najlepiej greckie"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Cut the tomatoes", "Core the tomatoes and cut them into large wedges over a wide bowl, so that no juice is lost. Halve big wedges again; the pieces should be a mouthful, not dice."],
+   "pl": ["Pokrój pomidory", "Wytnij z pomidorów szypułki i pokrój je na duże ósemki, trzymając nad szeroką miską, żeby nie stracić soku. Największe cząstki przekrój jeszcze na pół. To mają być konkretne kawałki, a nie kostka."]},
+  {"timer": 5,
+   "en": ["Salt and wait", "Sprinkle the tomatoes with the salt and vinegar, toss and leave for 5 minutes. The juice they give is half of the dressing."],
+   "pl": ["Posól i odczekaj", "Posyp pomidory solą, skrop octem, wymieszaj i zostaw na 5 minut. Puszczą sok, a to już połowa sosu."]},
+  {"timer": null,
+   "en": ["Prepare the vegetables", "Peel the cucumber in stripes, halve it lengthwise and cut into slices about 1 cm thick. Slice the pepper into thin rings and discard the seeds. Cut the onion into fine half-moons."],
+   "pl": ["Przygotuj warzywa", "Obierz ogórek w paski, przekrój wzdłuż i pokrój na półplasterki grubości około 1 cm. Paprykę oczyść z nasion i pokrój w cienkie krążki, a cebulę w piórka."]},
+  {"timer": null,
+   "en": ["Toss the salad", "Add the cucumber, pepper, onion and olives to the tomatoes with 3 tbsp of the olive oil. Turn everything over two or three times with your hands or two spoons."],
+   "pl": ["Wymieszaj", "Dodaj do pomidorów ogórek, paprykę, cebulę, oliwki i 3 łyżki oliwy. Przemieszaj dwa, trzy razy, rękami albo dwiema łyżkami, i na tym poprzestań."]},
+  {"timer": null,
+   "en": ["Top with feta", "Lay the feta on top in one piece. Rub the oregano between your palms over the cheese and pour on the remaining 2 tbsp of oil. Serve straight away and let people break off the feta themselves."],
+   "pl": ["Połóż fetę", "Ułóż fetę na wierzchu, nie krojąc jej. Rozetrzyj nad nią oregano w dłoniach i polej pozostałymi 2 łyżkami oliwy. Podaj od razu, a ser niech każdy odłamuje sobie sam."]}
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "ceviche",
+ "category": "Starter",
+ "country": "Peru",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 25, "rest": 10},
+ "serves": 4,
+ "kcal_est": 280,
+ "en": {
+  "title": "Ceviche Clásico",
+  "subtitle": "Sea bass in lime and chilli juice with red onion, sweet potato and toasted corn",
+  "cuisine": "Peruvian",
+  "tags": ["fish", "light", "summer", "spicy"],
+  "intro": "Lime juice turns raw fish white and firm in a few minutes, and the cloudy, sharp marinade left in the bowl, leche de tigre or tiger's milk, is the best part. Peruvians eat ceviche at lunchtime, with something sweet and starchy to balance the acid: here sweet potato and crunchy corn.",
+  "chef_tip": "Lime juice does not kill parasites. Buy fish sold for eating raw or freeze it for 7 days at −20°C or colder, then thaw it in the fridge. Instead of sea bass you can use sea bream, halibut or cod loin.",
+  "make_ahead": "The leche de tigre keeps for a day in the fridge and the sweet potato can be boiled the day before. Mix the fish with the marinade only just before serving.",
+  "pairing": "Ice-cold lager, or a dry albariño.",
+  "inspired_by": "Cevicherías on the coast of Peru"
+ },
+ "pl": {
+  "title": "Ceviche",
+  "subtitle": "Labraks w soku z limonki z chili, czerwoną cebulą, batatem i prażoną kukurydzą",
+  "cuisine": "peruwiańska",
+  "tags": ["ryby", "lekkie", "lato", "ostre"],
+  "intro": "Sok z limonki w kilka minut ścina surową rybę, która robi się biała i jędrna. Najlepsza jest jednak ostra, kwaśna marynata, która zostaje na dnie: leche de tigre, czyli „mleko tygrysa”. Peruwiańczycy jedzą ceviche w porze obiadu, a kwaśny smak łagodzą dodatkami, tutaj słodkim batatem i chrupiącą kukurydzą.",
+  "chef_tip": "Sok z limonki nie zabija pasożytów. Kup rybę przeznaczoną do jedzenia na surowo albo zamroź ją na 7 dni w temperaturze −20°C lub niższej i rozmroź w lodówce. Zamiast labraksa może być dorada, halibut lub polędwica z dorsza.",
+  "make_ahead": "Leche de tigre postoi w lodówce jeden dzień, batat też możesz ugotować dzień wcześniej. Rybę wymieszaj z marynatą dopiero tuż przed podaniem.",
+  "pairing": "Mocno schłodzony lager albo wytrawne albariño.",
+  "inspired_by": "cevicherie na peruwiańskim wybrzeżu"
+ },
+ "ingredients": [
+  {"en": "For the fish", "pl": "Ryba", "items": [
+   [500, "g", "sea bass fillet", "skinless and boneless, very cold", "filet z labraksa", "bez skóry i ości, dobrze schłodzony"],
+   [1, "", "red onion", "very thinly sliced", "czerwona cebula", "w bardzo cienkich piórkach"],
+   [1, "", "ají limo chilli", "or red chilli, deseeded and finely sliced", "papryczka ají limo", "lub czerwone chili, bez pestek, w cienkich plasterkach"],
+   [2, "tbsp", "fresh coriander leaves", "chopped", "świeża kolendra", "posiekana"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "For the leche de tigre", "pl": "Leche de tigre", "items": [
+   [150, "ml", "fresh lime juice", "from 5–6 limes", "świeży sok z limonki", "z 5–6 limonek"],
+   [1, "", "garlic clove", "peeled", "ząbek czosnku", "obrany"],
+   [1, "", "celery stick", "in chunks", "łodyga selera naciowego", "w kawałkach"],
+   [1, "tsp", "fresh ginger", "grated", "świeży imbir", "starty"],
+   [2, "tbsp", "coriander stalks", "chopped", "łodygi kolendry", "posiekane"],
+   [3, "tbsp", "ice-cold water", "", "lodowata woda", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "", "sweet potatoes", "about 400 g in total, peeled", "bataty", "razem około 400 g, obrane"],
+   [40, "g", "cancha corn", "toasted Andean corn, or salted roasted corn snacks", "kukurydza cancha", "lub solona prażona kukurydza, taka do chrupania"],
+   [4, "", "lettuce leaves", "", "liście sałaty", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Boil the sweet potatoes", "Put the whole sweet potatoes in cold salted water, bring to the boil and simmer for 20–25 minutes, until a knife goes in easily. Drain, cool and cut into slices 1.5 cm thick."],
+   "pl": ["Ugotuj bataty", "Całe bataty zalej zimną osoloną wodą, zagotuj i gotuj 20–25 minut, aż nóż będzie wchodził bez oporu. Odcedź, ostudź i pokrój w plastry grubości 1,5 cm."]},
+  {"timer": null,
+   "en": ["Cut the fish", "Pat the fish dry and cut it into 2 cm cubes. Weigh out 50 g of the uneven trimmings for the marinade. Put the rest in a glass or ceramic bowl and return it to the fridge."],
+   "pl": ["Pokrój rybę", "Osusz rybę i pokrój w kostkę 2 cm. Odłóż 50 g nierównych skrawków do marynaty. Resztę włóż do szklanej lub ceramicznej miski i wstaw z powrotem do lodówki."]},
+  {"timer": null,
+   "en": ["Blend the leche de tigre", "Blend the lime juice, fish trimmings, garlic, celery, ginger, coriander stalks, ice-cold water and ½ tsp salt for 30 seconds. Strain through a fine sieve. The marinade should be milky, sharp and well salted. Keep it in the fridge."],
+   "pl": ["Zmiksuj leche de tigre", "Zmiksuj przez 30 sekund sok z limonki, skrawki ryby, czosnek, seler, imbir, łodygi kolendry, lodowatą wodę i ½ łyżeczki soli. Przecedź przez drobne sito. Marynata ma być mleczna, kwaśna i wyraźnie słona. Wstaw ją do lodówki."]},
+  {"timer": null,
+   "en": ["Rinse the onion", "Rinse the sliced onion under cold water for a moment to take away the sharpness, then drain and dry well."],
+   "pl": ["Opłucz cebulę", "Pokrojoną cebulę przepłucz przez chwilę zimną wodą, żeby nie była tak ostra. Odcedź i dobrze osusz."]},
+  {"timer": 10,
+   "en": ["Marinate the fish", "Season the fish with ½ tsp salt and leave for 2 minutes. Add the chilli, half the onion and the leche de tigre and mix. Leave in the fridge for 5–8 minutes, until the cubes are white outside but still raw in the middle."],
+   "pl": ["Zamarynuj rybę", "Wymieszaj rybę z ½ łyżeczki soli i zostaw na 2 minuty. Dodaj chili i połowę cebuli, wlej leche de tigre i zamieszaj. Wstaw do lodówki na 5–8 minut, aż kostki będą z wierzchu białe, a w środku wciąż surowe."]},
+  {"timer": null,
+   "en": ["Serve", "Stir in the chopped coriander leaves. Put a lettuce leaf and some sweet potato on each of four cold plates, spoon in the fish with its marinade, and top with the remaining onion and the corn. Eat straight away."],
+   "pl": ["Podaj", "Wmieszaj posiekaną kolendrę. Na czterech zimnych talerzach połóż po liściu sałaty i kilka plastrów batata, obok nałóż rybę razem z marynatą. Posyp resztą cebuli i kukurydzą. Podawaj od razu."]}
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "tacos-al-pastor",
+ "category": "Main",
+ "country": "Mexico",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 35, "rest": 240},
+ "serves": 4,
+ "kcal_est": 750,
+ "en": {
+  "title": "Tacos al Pastor",
+  "subtitle": "Pork in chilli and achiote marinade with roasted pineapple and salsa verde",
+  "cuisine": "Mexican",
+  "tags": ["street food", "pork", "party", "spicy"],
+  "intro": "Lebanese immigrants brought the vertical spit to Mexico, and local cooks swapped the lamb for pork in a red chilli marinade. At home, thin slices of shoulder roasted on a very hot tray do the job: they turn dark at the edges and stay juicy inside. Pineapple and a sharp green salsa balance the fat.",
+  "chef_tip": "Achiote paste, dried chillies and tinned tomatillos are sold by Mexican food shops online. Instead of achiote you can use 1 tbsp sweet paprika with a little extra vinegar; the colour will be right, the taste a little milder.",
+  "make_ahead": "The pork can sit in its marinade for up to 24 hours. The salsa keeps for 3 days in a closed jar in the fridge.",
+  "pairing": "Cold Mexican lager or agua fresca made with pineapple or lime.",
+  "inspired_by": "taquerías of Mexico City"
+ },
+ "pl": {
+  "title": "Tacos al pastor",
+  "subtitle": "Tacos z wieprzowiną w marynacie z chili i achiote, z pieczonym ananasem i salsą verde",
+  "cuisine": "meksykańska",
+  "tags": ["street food", "wieprzowina", "na imprezę", "ostre"],
+  "intro": "Pionowy rożen przywieźli do Meksyku imigranci z Libanu, a miejscowi kucharze zamienili jagnięcinę na wieprzowinę w czerwonej marynacie z chili. W domu wystarczą cienkie plastry łopatki upieczone na mocno rozgrzanej blasze: brzegi ciemnieją, a środek zostaje soczysty. Ananas i kwaśna zielona salsa dobrze robią tłustemu mięsu.",
+  "chef_tip": "Pastę achiote, suszone chili i tomatillo w puszce kupisz w internetowych sklepach z meksykańską żywnością. Zamiast achiote możesz dać 1 łyżkę słodkiej papryki i trochę więcej octu. Kolor będzie podobny, a smak nieco łagodniejszy.",
+  "make_ahead": "Mięso może leżeć w marynacie do 24 godzin. Salsa w zamkniętym słoiku postoi w lodówce 3 dni.",
+  "pairing": "Zimny meksykański lager albo agua fresca, czyli woda z owocami, np. z ananasem lub limonką.",
+  "inspired_by": "taquerie w mieście Meksyk"
+ },
+ "ingredients": [
+  {"en": "For the marinade", "pl": "Marynata", "items": [
+   [4, "", "ancho chillies", "", "suszone papryczki ancho", ""],
+   [2, "", "guajillo chillies", "", "suszone papryczki guajillo", ""],
+   [200, "ml", "boiling water", "", "wrzątek", ""],
+   [3, "", "garlic cloves", "peeled", "ząbki czosnku", "obrane"],
+   [1, "tbsp", "achiote paste", "", "pasta achiote", ""],
+   [2, "tbsp", "apple cider vinegar", "", "ocet jabłkowy", ""],
+   [2, "tbsp", "orange juice", "", "sok z pomarańczy", ""],
+   [1, "tsp", "dried oregano", "", "suszone oregano", ""],
+   [0.5, "tsp", "ground cumin", "", "mielony kmin rzymski", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "freshly ground", "czarny pieprz", "świeżo mielony"]
+  ]},
+  {"en": "For the pork and pineapple", "pl": "Wieprzowina i ananas", "items": [
+   [700, "g", "pork shoulder", "in slices about 1 cm thick", "łopatka wieprzowa", "w plastrach grubości ok. 1 cm"],
+   [300, "g", "fresh pineapple", "peeled weight, in slices about 1 cm thick", "świeży ananas", "waga po obraniu, w plastrach grubości ok. 1 cm"],
+   [1, "", "large onion", "cut into 8 wedges", "duża cebula", "pokrojona w ósemki"]
+  ]},
+  {"en": "For the salsa verde", "pl": "Salsa verde", "items": [
+   [300, "g", "tomatillos", "husked, fresh or tinned and drained", "tomatillo", "świeże, bez łusek, lub odsączone z puszki"],
+   [1, "", "jalapeño", "halved, without the stalk", "papryczka jalapeño", "przekrojona, bez ogonka"],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [12, "", "small corn tortillas", "", "małych tortilli kukurydzianych", ""],
+   [1, "", "white onion", "finely chopped", "biała cebula", "drobno posiekana"],
+   [30, "g", "coriander leaves", "chopped", "listki kolendry", "posiekane"],
+   [2, "", "limes", "cut into wedges", "limonki", "pokrojone w cząstki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Soften the chillies", "Remove the stalks and seeds from the ancho and guajillo chillies. Toast them in a dry pan for 20–30 seconds on each side, until fragrant but not black. Pour over 200 ml boiling water and leave for 10 minutes."],
+   "pl": ["Namocz chili", "Z papryczek ancho i guajillo usuń ogonki i pestki. Praż na suchej patelni po 20–30 sekund z każdej strony, aż zaczną pachnieć, ale nie sczernieją. Zalej 200 ml wrzątku i odstaw na 10 minut."]},
+  {"timer": null,
+   "en": ["Blend the marinade", "Put the chillies in a blender with 100 ml of their soaking water. Add the garlic, achiote paste, vinegar, orange juice, oregano, cumin, salt and pepper and blend to a smooth, thick paste."],
+   "pl": ["Zmiksuj marynatę", "Chili przełóż do blendera razem ze 100 ml wody z moczenia. Dodaj czosnek, pastę achiote, ocet, sok z pomarańczy, oregano, kmin, sól i pieprz i zmiksuj na gładką, gęstą pastę."]},
+  {"timer": 240,
+   "en": ["Marinate the pork", "Rub the marinade into the pork so that every slice is coated on both sides. Cover and chill for at least 4 hours, or overnight."],
+   "pl": ["Zamarynuj mięso", "Natrzyj plastry łopatki marynatą z obu stron. Przykryj i wstaw do lodówki na co najmniej 4 godziny, a najlepiej na całą noc."]},
+  {"timer": 25,
+   "en": ["Roast the pork and pineapple", "Heat the oven to 220°C fan with a large baking tray inside. Spread the pork on the hot tray in a single layer, with the pineapple and onion wedges around it; use two trays if it is crowded. Roast for 20–25 minutes, turning once, until the edges are dark brown. Thin slices cook through long before that."],
+   "pl": ["Upiecz mięso z ananasem", "Rozgrzej piekarnik do 220°C z termoobiegiem razem z dużą blachą. Na gorącej blasze rozłóż mięso w jednej warstwie, a dookoła ananasa i cząstki cebuli. Jeśli jest ciasno, weź dwie blachy. Piecz 20–25 minut, raz obracając, aż brzegi mocno się zrumienią. Cienkie plastry na pewno będą wtedy upieczone w środku."]},
+  {"timer": 10,
+   "en": ["Make the salsa", "While the meat is roasting, brown the tomatillos and jalapeño in a dry pan for about 8 minutes, until they soften and get dark spots. Tinned tomatillos are already soft, so brown only the jalapeño. Blend briefly with the salt and a third of the coriander. The salsa should be slightly coarse and distinctly sour."],
+   "pl": ["Zrób salsę", "Gdy mięso się piecze, przypiekaj tomatillo i jalapeño na suchej patelni około 8 minut, aż zmiękną i złapią ciemne plamki. Tomatillo z puszki jest już miękkie, więc wtedy przypiecz samo jalapeño. Całość zmiksuj krótko z solą i jedną trzecią kolendry. Salsa ma być lekko grudkowata i wyraźnie kwaśna."]},
+  {"timer": 8,
+   "en": ["Warm the tortillas", "Heat the tortillas in a dry pan for about 30 seconds on each side, until soft and flexible. Stack them and wrap in a clean tea towel, where they will stay warm."],
+   "pl": ["Podgrzej tortille", "Tortille podgrzewaj na suchej patelni po około 30 sekund z każdej strony, aż będą miękkie i elastyczne. Układaj jedną na drugiej i zawiń w czystą ściereczkę, żeby nie wystygły."]},
+  {"timer": null,
+   "en": ["Fill the tacos", "Chop the pork, pineapple and roasted onion into small pieces and mix with the juices from the tray. Divide between the tortillas and top with salsa, chopped raw onion and the rest of the coriander. Serve with lime wedges."],
+   "pl": ["Złóż tacos", "Mięso, ananasa i pieczoną cebulę pokrój w drobne kawałki i wymieszaj z sosem z blachy. Rozłóż na tortillach, dodaj salsę, posiekaną surową cebulę i resztę kolendry. Podaj z cząstkami limonki."]}
+ ]
+}

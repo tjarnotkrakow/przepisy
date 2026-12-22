@@ -1,0 +1,69 @@
+{
+ "slug": "kesakeitto",
+ "category": "Soup",
+ "country": "Finland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 25, "rest": 0},
+ "serves": 4,
+ "kcal_est": 270,
+ "en": {
+  "title": "Kesäkeitto",
+  "subtitle": "Summer vegetable soup with new potatoes, peas and dill in milky broth",
+  "cuisine": "Finnish",
+  "tags": ["summer", "vegetables", "one pot", "light"],
+  "intro": "The name is simply summer soup, and it makes sense only when the vegetables are young. New potatoes, slim carrots, cauliflower and peas cook for a few minutes in a little water, then milk goes in. The broth is thin, sweet and tastes of the vegetables themselves, so there is no stock cube and hardly any spice.",
+  "chef_tip": "Add the vegetables in order of hardness and stop while they still have some bite. If the milk boils hard it may split, so keep the heat low from the moment it goes in.",
+  "make_ahead": "This soup is at its best straight from the pan. You can cut all the vegetables in the morning and keep them covered in the fridge, with the potatoes in cold water.",
+  "pairing": "A glass of cold milk or home-made lemonade; rye bread with butter and cheese on the side.",
+  "inspired_by": "Finnish summer cottages"
+ },
+ "pl": {
+  "title": "Kesäkeitto",
+  "subtitle": "Fińska letnia zupa z młodych warzyw na mleku, z groszkiem, szpinakiem i koperkiem",
+  "cuisine": "fińska",
+  "tags": ["lato", "warzywa", "z jednego garnka", "lekkie"],
+  "intro": "Nazwa znaczy po prostu „letnia zupa”, a gotować ją warto tylko wtedy, gdy warzywa są młode. Ziemniaki, cienkie marchewki, kalafior i groszek gotują się krótko w niewielkiej ilości wody, a na koniec dolewa się mleko. Wywar jest lekki, słodkawy i smakuje samymi warzywami, więc kostka rosołowa jest zbędna, a z przypraw wystarczy szczypta białego pieprzu.",
+  "chef_tip": "Wrzucaj warzywa od najtwardszych do najdelikatniejszych i skończ gotowanie, gdy są jeszcze lekko jędrne. Od chwili, gdy wlejesz mleko, trzymaj mały ogień, bo mocno gotowane może się zwarzyć.",
+  "make_ahead": "Nie rób jej na zapas, najlepsza jest prosto z garnka. Rano możesz za to pokroić warzywa i schować je do lodówki, a ziemniaki zalać zimną wodą.",
+  "pairing": "Szklanka zimnego mleka albo domowa lemoniada, a do tego chleb żytni z masłem i serem.",
+  "inspired_by": "fińskie domki letniskowe"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [600, "ml", "water", "", "woda", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "granulated sugar", "", "cukier", ""],
+   [350, "g", "new potatoes", "scrubbed, in 2 cm pieces", "młode ziemniaki", "wyszorowane, w kawałkach 2 cm"],
+   [4, "", "carrots", "young, about 200 g in total, sliced", "marchewki", "młode, łącznie około 200 g, w plasterkach"],
+   [250, "g", "cauliflower", "in small florets", "kalafior", "w małych różyczkach"],
+   [150, "g", "fresh peas", "shelled weight, or frozen", "świeży groszek zielony", "waga po wyłuskaniu, może być mrożony"],
+   [2, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [500, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [70, "g", "spinach", "young leaves, roughly torn", "szpinak", "młode liście, z grubsza porwane"],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [15, "g", "fresh dill", "chopped", "koperek", "posiekany"],
+   [0.25, "tsp", "ground white pepper", "", "biały pieprz mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Start with potatoes and carrots", "Bring the water to the boil with the salt and sugar. Add the potatoes and carrots, cover and simmer for 8 minutes. The water should only just cover the vegetables, which keeps the flavour strong."],
+   "pl": ["Zacznij od ziemniaków i marchewki", "Zagotuj wodę z solą i cukrem. Wrzuć ziemniaki i marchewki, przykryj i gotuj 8 minut na małym ogniu. Woda powinna ledwo zakrywać warzywa, wtedy zupa będzie miała smak."]},
+  {"timer": 5,
+   "en": ["Add the cauliflower", "Add the cauliflower florets, cover again and simmer for 5 minutes, until a knife goes into the stalks with slight resistance."],
+   "pl": ["Dorzuć kalafior", "Dodaj różyczki kalafiora, znów przykryj i gotuj 5 minut. Nóż ma wchodzić w łodyżki, ale z lekkim oporem."]},
+  {"timer": null,
+   "en": ["Mix the flour and milk", "While the vegetables cook, whisk the flour with about 100 ml of the cold milk until there are no lumps. Stir in the rest of the milk."],
+   "pl": ["Rozmieszaj mąkę z mlekiem", "Tymczasem rozprowadź mąkę w mniej więcej 100 ml zimnego mleka, tak żeby nie było grudek. Wlej resztę mleka i zamieszaj."]},
+  {"timer": 5,
+   "en": ["Pour in the milk", "Add the peas to the pan, then pour in the milk mixture, stirring gently. Bring slowly to a simmer and cook over low heat for 5 minutes, so the floury taste goes and the broth thickens very slightly."],
+   "pl": ["Wlej mleko", "Wsyp groszek i powoli wlej mleko z mąką, delikatnie mieszając. Doprowadź do lekkiego wrzenia i gotuj 5 minut na małym ogniu. Mąka straci surowy posmak, a zupa odrobinę zgęstnieje."]},
+  {"timer": 1,
+   "en": ["Wilt the spinach", "Stir in the spinach and give it 1 minute. Take the pan off the heat and add the butter, white pepper and most of the dill, stirring until the butter has melted. Taste for salt."],
+   "pl": ["Dodaj szpinak i masło", "Wrzuć szpinak i odczekaj 1 minutę, aż zwiędnie. Zdejmij garnek z ognia, dodaj masło, biały pieprz i większość koperku. Mieszaj, aż masło się rozpuści, i sprawdź, czy nie brakuje soli."]},
+  {"timer": null,
+   "en": ["Serve right away", "Ladle the soup into bowls and scatter with the rest of the dill. Eat it soon, while the peas and spinach are still bright green."],
+   "pl": ["Podaj od razu", "Rozlej zupę do misek i posyp resztą koperku. Nie zwlekaj z jedzeniem, bo groszek i szpinak szybko tracą świeży zielony kolor."]}
+ ]
+}

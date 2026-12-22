@@ -1,0 +1,76 @@
+{
+ "slug": "irish-apple-cake",
+ "category": "Dessert",
+ "country": "Ireland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 60, "rest": 10},
+ "serves": 8,
+ "kcal_est": 450,
+ "en": {
+  "title": "Irish Apple Cake with Custard",
+  "subtitle": "Buttery cake packed with tart apples, with a sugar crust and warm vanilla custard",
+  "cuisine": "Irish",
+  "tags": ["cake", "fruit", "oven", "autumn"],
+  "intro": "This is a plain farmhouse cake with about 500 g of apples to 200 g of flour, so it stays moist for days. The sugar scattered on top bakes to a thin crust that cracks under the fork. In Ireland it comes to the table warm, with custard poured over it.",
+  "chef_tip": "Choose sharp, aromatic apples; Bramleys turn soft and fluffy in the cake, Granny Smiths keep their shape. Dice them no bigger than 1.5 cm, or they will sink and leave wet pockets.",
+  "make_ahead": "The cake keeps for 2–3 days, well wrapped. Warm slices for 8 minutes at 140°C fan. Custard keeps for 2 days in the fridge; reheat it gently, whisking.",
+  "pairing": "Strong black tea with milk.",
+  "inspired_by": "Irish farmhouse baking"
+ },
+ "pl": {
+  "title": "Irlandzkie ciasto z jabłkami i sosem waniliowym",
+  "subtitle": "Maślane ciasto pełne kwaśnych jabłek, z cukrową skorupką i ciepłym sosem waniliowym",
+  "cuisine": "irlandzka",
+  "tags": ["ciasto", "owoce", "z piekarnika", "jesień"],
+  "intro": "To proste wiejskie ciasto: na 200 g mąki przypada około 500 g jabłek, dlatego długo pozostaje wilgotne. Cukier, którym posypuje się wierzch, zapieka się w cienką skorupkę pękającą pod widelczykiem. W Irlandii podaje się je na ciepło, polane custardem, czyli rzadkim sosem waniliowym na żółtkach.",
+  "chef_tip": "Najlepsze będą jabłka kwaśne i aromatyczne: szara reneta albo antonówka zmiękną na mus, a granny smith zachowa kształt. Pokrój je na kawałki nie większe niż 1,5 cm, bo duże opadną i zrobi się zakalec.",
+  "make_ahead": "Dobrze zawinięte ciasto zachowa świeżość 2–3 dni. Kawałki podgrzej przez 8 minut w 140°C z termoobiegiem. Sos postoi w lodówce 2 dni; podgrzewaj go powoli, mieszając trzepaczką.",
+  "pairing": "Mocna czarna herbata z mlekiem.",
+  "inspired_by": "irlandzkie wypieki wiejskie"
+ },
+ "ingredients": [
+  {"en": "For the cake", "pl": "Ciasto", "items": [
+   [150, "g", "unsalted butter", "soft, plus extra for the tin", "masło", "miękkie, i trochę do formy"],
+   [150, "g", "light brown sugar", "", "jasny brązowy cukier", ""],
+   [2, "", "eggs", "large, at room temperature", "jajka", "duże, w temperaturze pokojowej"],
+   [200, "g", "self-raising flour", "or plain flour with 2 tsp baking powder", "mąka pszenna z proszkiem do pieczenia", "albo 200 g mąki tortowej i 2 łyżeczki proszku do pieczenia"],
+   [1, "tsp", "ground cinnamon", "", "cynamon mielony", ""],
+   [0.25, "tsp", "nutmeg", "ground", "gałka muszkatołowa", "mielona"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [60, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [3, "", "tart apples", "about 500 g in total, peeled, cored and diced", "kwaśne jabłka", "łącznie ok. 500 g, obrane, bez gniazd nasiennych, pokrojone w kostkę"],
+   [2, "tbsp", "granulated sugar", "for the top", "cukier", "do posypania"]
+  ]},
+  {"en": "For the vanilla custard", "pl": "Sos waniliowy", "items": [
+   [500, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [3, "", "egg yolks", "", "żółtka", ""],
+   [40, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [15, "g", "cornflour", "", "skrobia kukurydziana", ""],
+   [1, "", "vanilla pod", "split lengthways", "laska wanilii", "przekrojona wzdłuż"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the tin", "Heat the oven to 170°C fan. Butter a 23 cm springform tin and line the base with baking paper."],
+   "pl": ["Przygotuj formę", "Rozgrzej piekarnik do 170°C z termoobiegiem. Tortownicę o średnicy 23 cm posmaruj masłem, a dno wyłóż papierem do pieczenia."]},
+  {"timer": null,
+   "en": ["Cream the butter and sugar", "Beat the butter with the light brown sugar for about 3 minutes until pale and fluffy. Beat in the eggs one at a time. If the mixture curdles, add a spoonful of the flour."],
+   "pl": ["Utrzyj masło z cukrem", "Utrzyj masło z brązowym cukrem na jasną, puszystą masę, około 3 minut. Dodawaj po jednym jajku, cały czas miksując. Jeśli masa się zwarzy, dosyp łyżkę mąki."]},
+  {"timer": null,
+   "en": ["Add the flour and apples", "Sift in the self-raising flour, cinnamon, nutmeg and salt, pour in 60 ml of milk and fold with a spatula just until no dry flour is left. Fold in the diced apples. The batter will be thick and there will seem to be too much apple; that is how it should be."],
+   "pl": ["Dodaj mąkę i jabłka", "Przesiej do masy mąkę z cynamonem, gałką i solą, wlej 60 ml mleka i wymieszaj szpatułką, tylko do połączenia składników. Dodaj jabłka i delikatnie zamieszaj. Ciasto będzie gęste, a jabłek wyda się za dużo, ale tak ma być."]},
+  {"timer": 50,
+   "en": ["Bake the cake", "Spoon the batter into the tin, level the top and scatter with the granulated sugar. Bake for 45–50 minutes until golden and a skewer pushed into the middle comes out without raw batter on it."],
+   "pl": ["Upiecz ciasto", "Przełóż ciasto do tortownicy, wyrównaj wierzch i posyp cukrem. Piecz 45–50 minut, aż się zezłoci, a na patyczku wbitym w środek nie będzie surowego ciasta."]},
+  {"timer": 10,
+   "en": ["Cool the cake", "Leave the cake in the tin for 10 minutes, then run a knife around the edge and remove the ring."],
+   "pl": ["Ostudź ciasto", "Zostaw ciasto w formie na 10 minut. Potem przejedź nożem wzdłuż brzegu i zdejmij obręcz."]},
+  {"timer": null,
+   "en": ["Heat the milk", "Scrape the vanilla seeds into the 500 ml of milk, drop in the pod and heat until it steams. Whisk the egg yolks with the caster sugar and cornflour in a bowl, then slowly pour in a third of the hot milk, whisking all the time."],
+   "pl": ["Podgrzej mleko", "Wyskrob ziarenka wanilii do 500 ml mleka, wrzuć też samą laskę i podgrzej, aż mleko zacznie parować. W misce rozetrzyj trzepaczką żółtka z drobnym cukrem i skrobią. Powoli wlej jedną trzecią gorącego mleka, cały czas mieszając."]},
+  {"timer": 4,
+   "en": ["Cook the custard and serve", "Pour the egg mixture back into the pan and stir over low heat for 3–4 minutes, until the custard thickens and the first bubbles appear. Take it off the heat at once and remove the vanilla pod. Serve the cake warm with the custard poured over."],
+   "pl": ["Ugotuj sos i podaj", "Przelej masę z żółtkami do rondla z resztą mleka i mieszaj na małym ogniu 3–4 minuty, aż sos zgęstnieje i pojawią się pierwsze bąble. Od razu zdejmij z ognia i wyjmij laskę wanilii. Podawaj ciepłe ciasto polane sosem."]}
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "slug": "mbaipy-hee",
+ "category": "Dessert",
+ "country": "Paraguay",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 35, "rest": 15},
+ "serves": 8,
+ "kcal_est": 270,
+ "en": {
+  "title": "Mbaipy he'ẽ",
+  "subtitle": "Soft cornmeal and milk pudding with orange peel, cinnamon and dark caramel",
+  "cuisine": "Paraguayan",
+  "tags": ["pudding", "caramel", "budget", "make ahead"],
+  "intro": "Mbaipy is Paraguay's cornmeal porridge, usually savoury and full of cheese or meat; he'ẽ means sweet. This one is cooked with milk, egg yolks and orange peel until it falls slowly from the spoon, much like semolina pudding but with a clear taste of corn. The caramel is taken quite dark, so that its bitterness balances the milk.",
+  "chef_tip": "Use fine yellow cornmeal, not polenta, which stays grainy and needs twice the time. If lumps do form, push the pudding through a sieve before adding the yolks.",
+  "make_ahead": "Portioned and covered, it keeps for 3 days in the fridge and sets firmer. Pour the caramel over just before serving.",
+  "pairing": "Black coffee, or cocido, the Paraguayan yerba mate boiled with burnt sugar.",
+  "inspired_by": "Homemade desserts of Paraguay"
+ },
+ "pl": {
+  "title": "Mbaipy he'ẽ",
+  "subtitle": "Budyń z mąki kukurydzianej na mleku, ze skórką pomarańczową, cynamonem i ciemnym karmelem",
+  "cuisine": "paragwajska",
+  "tags": ["pudding", "karmel", "tanie", "do zrobienia wcześniej"],
+  "intro": "Kto lubi kaszę mannę na mleku, polubi i to. Mbaipy to w Paragwaju gęsta papka z mąki kukurydzianej, na co dzień słona, z serem albo mięsem, a he'ẽ znaczy „słodki”. Wersja deserowa gotuje się na mleku z żółtkami i skórką z pomarańczy. Na wierzch idzie ciemny karmel, lekko gorzki, żeby całość nie była mdła.",
+  "chef_tip": "Potrzebna jest drobna mąka kukurydziana. Kasza (polenta) zostanie ziarnista i gotuje się dwa razy dłużej. Gdyby zrobiły się grudki, przetrzyj budyń przez sitko, zanim dodasz żółtka.",
+  "make_ahead": "Rozłożony do miseczek i przykryty postoi w lodówce 3 dni, tylko stężeje. Karmelem polej go tuż przed podaniem.",
+  "pairing": "Czarna kawa albo cocido, czyli yerba mate zaparzona z przypalonym cukrem.",
+  "inspired_by": "domowe desery z Paragwaju"
+ },
+ "ingredients": [
+  {"en": "For the pudding", "pl": "Budyń", "items": [
+   [1000, "ml", "whole milk", "divided", "mleko 3,2%", "podzielone na dwie części"],
+   [120, "g", "cornmeal", "finely ground", "mąka kukurydziana", "drobno mielona"],
+   [80, "g", "granulated sugar", "", "cukier", ""],
+   [1, "", "orange", "unwaxed; only 2 wide strips of peel, without the white pith", "pomarańcza", "niewoskowana; tylko 2 szerokie paski skórki, bez białej części"],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [4, "", "egg yolks", "", "żółtka", ""],
+   [20, "g", "unsalted butter", "", "masło", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""]
+  ]},
+  {"en": "For the caramel", "pl": "Karmel", "items": [
+   [120, "g", "granulated sugar", "", "cukier", ""],
+   [90, "ml", "boiling water", "", "wrzątek", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [0.5, "tsp", "ground cinnamon", "", "cynamon mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Make the caramel", "Melt the 120 g of sugar in a dry, heavy pan over medium heat, tilting the pan but not stirring, for 6–8 minutes, until it is the colour of strong tea. Take it off the heat and add the boiling water in a thin stream; it will spit. Stir over low heat until smooth, then leave to cool and thicken."],
+   "pl": ["Zrób karmel", "Wsyp 120 g cukru do suchego rondla z grubym dnem i roztapiaj na średnim ogniu 6–8 minut. Nie mieszaj, tylko przechylaj rondel, aż karmel nabierze koloru mocnej herbaty. Zdejmij go z ognia i cienkim strumieniem wlej wrzątek, uważając na pryskanie. Podgrzewaj, mieszając, aż będzie gładki, i odstaw. Stygnąc, zgęstnieje."]},
+  {"timer": 15,
+   "en": ["Infuse the milk", "Pour 750 ml of the milk into a large pan with the 80 g of sugar, orange peel, cinnamon stick and salt. Heat until it steams, then cover, take off the heat and leave for 15 minutes. Remove the peel and cinnamon."],
+   "pl": ["Zaparz przyprawy w mleku", "Wlej 750 ml mleka do dużego garnka, dodaj 80 g cukru, skórkę z pomarańczy, laskę cynamonu i sól. Podgrzej, aż zacznie parować, przykryj, zdejmij z ognia i zostaw na 15 minut. Wyjmij skórkę i cynamon."]},
+  {"timer": null,
+   "en": ["Mix the cornmeal", "Whisk the cornmeal into the remaining 250 ml of cold milk until no dry pockets are left. Cold milk matters here, because cornmeal tipped straight into hot liquid clumps at once."],
+   "pl": ["Rozmieszaj mąkę", "Mąkę kukurydzianą rozprowadź trzepaczką w pozostałych 250 ml zimnego mleka, tak żeby nie było suchych grudek. Mleko musi być zimne, bo mąka wsypana prosto do gorącego od razu się zbryla."]},
+  {"timer": 15,
+   "en": ["Cook the pudding", "Bring the infused milk back to a simmer and pour in the cornmeal mixture, whisking all the time. Turn the heat to low and cook for 12–15 minutes, stirring right into the corners with a wooden spoon. It is ready when it no longer tastes floury and falls from the spoon in slow folds."],
+   "pl": ["Ugotuj budyń", "Znów zagotuj mleko i wlej do niego rozmieszaną mąkę, cały czas pracując trzepaczką. Zmniejsz ogień i gotuj 12–15 minut, mieszając drewnianą łyżką po całym dnie. Budyń jest gotowy, kiedy przestaje smakować surową mąką i leniwie spada z łyżki."]},
+  {"timer": 2,
+   "en": ["Add the yolks", "Beat the yolks in a bowl, stir in a ladleful of hot pudding, then scrape everything back into the pan. Cook for 2 minutes over low heat, stirring, until it just begins to bubble again. Off the heat, stir in the butter and vanilla."],
+   "pl": ["Dodaj żółtka", "Roztrzep żółtka w miseczce i zahartuj je chochlą gorącego budyniu, a potem wlej wszystko do garnka. Podgrzewaj 2 minuty na małym ogniu, mieszając, aż znowu pojawią się pierwsze bąble. Zdejmij z ognia i wmieszaj masło i wanilię."]},
+  {"timer": null,
+   "en": ["Portion and serve", "Divide the pudding between eight small bowls. Eat it warm, or press baking paper on the surface to stop a skin forming and chill for 2 hours. Pour a spoonful or two of caramel over each bowl and dust with ground cinnamon."],
+   "pl": ["Rozłóż do miseczek i podaj", "Rozłóż budyń do ośmiu małych miseczek. Można go jeść od razu, na ciepło, albo schłodzić 2 godziny w lodówce; wtedy połóż na wierzchu papier do pieczenia, żeby nie zrobił się kożuch. Każdą porcję polej łyżką lub dwiema karmelu i oprósz mielonym cynamonem."]}
+ ]
+}

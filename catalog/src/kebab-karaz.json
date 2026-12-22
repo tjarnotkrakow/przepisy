@@ -1,0 +1,74 @@
+{
+ "slug": "kebab-karaz",
+ "category": "Main",
+ "country": "Syria",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 50, "rest": 20},
+ "serves": 4,
+ "kcal_est": 870,
+ "en": {
+  "title": "Kebab karaz",
+  "subtitle": "Small lamb meatballs in a dark sour cherry sauce with cinnamon and pine nuts",
+  "cuisine": "Syrian",
+  "tags": ["lamb", "fruit", "sweet and sour", "for guests"],
+  "intro": "Aleppo cooks its kebab in cherries. The local fruit is small, dark and slightly bitter, closer to a sour cherry than to anything you would eat by the handful. It boils down with cinnamon and pomegranate molasses to a glossy sauce, sharp enough for lamb, and the bread underneath soaks it up.",
+  "chef_tip": "With sour cherries in syrup, use 700 g of drained fruit, leave out the sugar and replace the water with 100 ml of the syrup and 50 ml of water.",
+  "make_ahead": "The sauce can be made 3 days ahead, and the raw meatballs keep overnight in the fridge. The finished dish reheats well over a low heat; fry the bread and nuts fresh.",
+  "pairing": "Pomegranate juice, or a young, fruity red wine served slightly cool.",
+  "inspired_by": "the cooking of Aleppo"
+ },
+ "pl": {
+  "title": "Kebab karaz",
+  "subtitle": "Klopsiki jagnięce w ciemnym sosie wiśniowym z cynamonem i orzeszkami piniowymi",
+  "cuisine": "syryjska",
+  "tags": ["jagnięcina", "owoce", "słodko-kwaśne", "dla gości"],
+  "intro": "Mięso z wiśniami może dziwić, dopóki nie przypomnisz sobie kaczki z jabłkami albo schabu ze śliwką. W Aleppo używa się drobnych, ciemnych i lekko gorzkich owoców, a nasze wiśnie dobrze je zastępują. Z cynamonem i melasą z granatów gotują się na lśniący, kwaśny sos. Pod spodem leży chlebek i to on zbiera cały sos.",
+  "chef_tip": "Jeśli masz wiśnie w syropie, weź 700 g odsączonych owoców, pomiń cukier, a zamiast samej wody wlej 100 ml syropu i 50 ml wody.",
+  "make_ahead": "Sos możesz ugotować 3 dni wcześniej, a surowe klopsiki przechować przez noc w lodówce. Gotowe danie dobrze się odgrzewa na małym ogniu, tylko chlebek i orzeszki przygotuj na świeżo.",
+  "pairing": "Sok z granatów albo młode, owocowe czerwone wino, lekko schłodzone.",
+  "inspired_by": "kuchnia Aleppo"
+ },
+ "ingredients": [
+  {"en": "For the meatballs", "pl": "Klopsiki", "items": [
+   [600, "g", "lamb mince", "", "mielona jagnięcina", ""],
+   [1, "tsp", "ground allspice", "", "ziele angielskie mielone", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1.5, "tsp", "fine sea salt", "for the whole recipe", "drobna sól morska", "na cały przepis"]
+  ]},
+  {"en": "For the cherry sauce", "pl": "Sos wiśniowy", "items": [
+   [700, "g", "sour cherries", "pitted, fresh or frozen", "wiśnie", "bez pestek, świeże lub mrożone"],
+   [150, "ml", "water", "", "woda", ""],
+   [1, "", "onion", "about 120 g, finely chopped", "cebula", "ok. 120 g, drobno posiekana"],
+   [2, "tbsp", "pomegranate molasses", "", "melasa z granatów", ""],
+   [2, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "ground cinnamon", "", "cynamon mielony", ""]
+  ]},
+  {"en": "For frying and serving", "pl": "Smażenie i podanie", "items": [
+   [3, "tbsp", "ghee", "", "ghee", ""],
+   [40, "g", "pine nuts", "", "orzeszki piniowe", ""],
+   [3, "", "flatbreads", "thin, about 60 g each, cut into triangles", "podpłomyki (płaskie chlebki)", "cienkie, po ok. 60 g, pokrojone w trójkąty"],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Shape the meatballs", "Knead the lamb with the allspice, pepper and 1 tsp of the salt for 2–3 minutes, until sticky. With wet hands roll it into about 40 balls, each the size of a small walnut. Chill for 20 minutes so they keep their shape."],
+   "pl": ["Uformuj klopsiki", "Wyrabiaj mięso z zielem angielskim, pieprzem i 1 łyżeczką soli przez 2–3 minuty, aż zacznie się kleić. Mokrymi dłońmi uformuj ok. 40 kulek wielkości małego orzecha włoskiego. Wstaw je na 20 minut do lodówki, wtedy nie stracą kształtu."]},
+  {"timer": 5,
+   "en": ["Crisp the bread and nuts", "Bake the flatbread triangles at 180°C fan for about 5 minutes, until crisp at the edges but still a little soft in the middle. Meanwhile melt 1 tbsp of the ghee in a wide pan, fry the pine nuts for about 2 minutes until golden and lift them out."],
+   "pl": ["Podpiecz chlebek, zrumień orzeszki", "Trójkąty chlebka piecz w 180°C z termoobiegiem ok. 5 minut. Brzegi mają chrupać, a środek może zostać trochę miękki. Na szerokiej patelni rozpuść 1 łyżkę ghee, przez ok. 2 minuty rumień orzeszki piniowe i wyjmij je."]},
+  {"timer": 8,
+   "en": ["Brown the meatballs", "Add the remaining ghee to the pan and brown the meatballs in two batches over a high heat, about 4 minutes each. They only need colour now and will finish cooking in the sauce. Set them aside on a plate."],
+   "pl": ["Obsmaż klopsiki", "Dodaj na patelnię resztę ghee i obsmaż klopsiki na dużym ogniu w dwóch partiach, każdą ok. 4 minut. Na razie mają się tylko zrumienić, dojdą później w sosie. Odłóż je na talerz."]},
+  {"timer": 20,
+   "en": ["Cook the cherries", "Soften the onion in the same fat for 5 minutes. Add the cherries, water, pomegranate molasses, sugar, cinnamon and the remaining salt. Simmer for about 15 minutes, then crush roughly a third of the cherries with a fork to thicken the sauce."],
+   "pl": ["Ugotuj sos", "Na tym samym tłuszczu przez 5 minut szklij cebulę. Dodaj wiśnie, wodę, melasę, cukier, cynamon i resztę soli. Gotuj na małym ogniu ok. 15 minut, a potem rozgnieć widelcem mniej więcej jedną trzecią owoców, żeby sos zgęstniał."]},
+  {"timer": 15,
+   "en": ["Simmer together", "Return the meatballs and their juices to the pan. Cook gently for about 15 minutes, turning them now and then, until they are cooked through (74°C) and the sauce is dark and shiny. Taste: add a pinch of sugar if the cherries are very sour."],
+   "pl": ["Poduś klopsiki w sosie", "Włóż klopsiki z powrotem, razem z sokiem, który puściły. Duś na małym ogniu ok. 15 minut i co jakiś czas je obracaj. Są gotowe, gdy w środku mają 74°C, a sos jest ciemny i błyszczący. Spróbuj; jeśli wiśnie są bardzo kwaśne, dodaj szczyptę cukru."]},
+  {"timer": null,
+   "en": ["Serve over the bread", "Arrange the bread triangles on a large plate with the points facing outwards. Spoon the meatballs and all the sauce into the middle, scatter with the pine nuts and parsley and serve at once."],
+   "pl": ["Podaj na chlebku", "Rozłóż trójkąty chlebka na dużym półmisku, czubkami na zewnątrz. Na środek wyłóż klopsiki z całym sosem, posyp orzeszkami i natką i od razu zanieś na stół."]}
+ ]
+}

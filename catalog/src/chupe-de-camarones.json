@@ -1,0 +1,81 @@
+{
+ "slug": "chupe-de-camarones",
+ "category": "Soup",
+ "country": "Peru",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 65, "rest": 0},
+ "serves": 6,
+ "kcal_est": 500,
+ "en": {
+  "title": "Chupe de Camarones",
+  "subtitle": "Peruvian prawn chowder with potatoes, corn, fresh cheese and poached eggs",
+  "cuisine": "Peruvian",
+  "tags": ["chowder", "seafood", "potatoes", "eggs"],
+  "intro": "Arequipa, in southern Peru, cooks this chowder with river prawns, ají panca and plenty of potatoes. All the flavour comes from the shells and heads, which make the stock in half an hour. Milk and crumbled cheese go in at the end, along with an egg for everyone, so one bowl is a full meal.",
+  "chef_tip": "Buy raw prawns with their heads on; frozen ones are fine. Without heads and shells there is no stock, and without the stock this is only potato soup with prawns.",
+  "make_ahead": "The stock keeps for 2 days in the fridge or 3 months in the freezer. The finished chowder is best eaten at once, as reheated prawns turn rubbery.",
+  "pairing": "Dry white wine such as albariño or a dry riesling, or cold lager.",
+  "inspired_by": "Home cooking of Arequipa"
+ },
+ "pl": {
+  "title": "Chupe de camarones",
+  "subtitle": "Gęsta peruwiańska zupa z krewetkami, ziemniakami, kukurydzą, serem i jajkiem",
+  "cuisine": "peruwiańska",
+  "tags": ["gęsta zupa", "owoce morza", "ziemniaki", "jajka"],
+  "intro": "W Arequipie na południu Peru gotuje się ją z krewetek rzecznych, z pastą ají panca i mnóstwem ziemniaków. Cały smak siedzi w głowach i pancerzykach, z których w pół godziny powstaje wywar. Na koniec dochodzi mleko, pokruszony ser i po jajku dla każdego, więc miska takiej zupy wystarczy za obiad.",
+  "chef_tip": "Kup surowe krewetki z głowami, mogą być mrożone. Bez głów i pancerzyków nie będzie wywaru, a bez wywaru to tylko zupa ziemniaczana z krewetkami.",
+  "make_ahead": "Wywar postoi w lodówce 2 dni, a w zamrażarce 3 miesiące. Gotową zupę zjedz od razu, bo odgrzewane krewetki robią się gumowe.",
+  "pairing": "Wytrawne białe wino, na przykład albariño lub riesling, albo zimny lager.",
+  "inspired_by": "kuchnia domowa Arequipy"
+ },
+ "ingredients": [
+  {"en": "For the prawn stock", "pl": "Wywar z krewetek", "items": [
+   [1000, "g", "head-on prawns", "raw, in their shells", "surowe krewetki z głowami", "w pancerzykach"],
+   [1, "tbsp", "vegetable oil", "", "olej roślinny", ""],
+   [1, "", "onion", "roughly chopped", "cebula", "grubo pokrojona"],
+   [2, "", "garlic cloves", "crushed", "ząbki czosnku", "rozgniecione"],
+   [1500, "ml", "cold water", "", "zimna woda", ""]
+  ]},
+  {"en": "For the chowder", "pl": "Zupa", "items": [
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "red onion", "finely diced", "czerwona cebula", "drobno posiekana"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [2, "tbsp", "ají panca paste", "or 1 tbsp smoked paprika with 1 tsp chilli flakes", "pasta ají panca", "lub 1 łyżka wędzonej papryki i 1 łyżeczka płatków chili"],
+   [1, "tsp", "dried oregano", "", "suszone oregano", ""],
+   [600, "g", "floury potatoes", "peeled, in 3 cm chunks", "mączyste ziemniaki", "obrane, w kawałkach 3 cm"],
+   [60, "g", "white rice", "rinsed", "biały ryż", "opłukany"],
+   [2, "", "corn cobs", "each cut into 3 pieces", "kolby kukurydzy", "każda pokrojona na 3 kawałki"],
+   [100, "g", "green peas", "frozen or fresh", "zielony groszek", "mrożony lub świeży"],
+   [250, "ml", "evaporated milk", "", "mleko skondensowane niesłodzone", ""],
+   [6, "", "eggs", "", "jajek", ""],
+   [100, "g", "feta", "or queso fresco, crumbled", "feta", "lub queso fresco, pokruszona"],
+   [15, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Peel the prawns", "Twist the heads off the prawns and peel them, keeping all the heads and shells. Slit each prawn along the back and pull out the dark vein. Cover the meat and put it in the fridge."],
+   "pl": ["Obierz krewetki", "Oderwij krewetkom głowy i zdejmij pancerzyki, niczego nie wyrzucaj. Każdą krewetkę natnij wzdłuż grzbietu i wyjmij ciemne jelito. Mięso przykryj i wstaw do lodówki."]},
+  {"timer": 20,
+   "en": ["Make the stock", "Heat the vegetable oil in a large saucepan over a high heat and fry the heads and shells for 5 minutes, pressing them with a spoon, until pink. Add the roughly chopped onion, crushed garlic and cold water, bring to the boil and simmer for 20 minutes. Strain, pressing hard to get all the juices out."],
+   "pl": ["Ugotuj wywar", "W dużym rondlu rozgrzej olej i na dużym ogniu smaż głowy i pancerzyki 5 minut, aż się zaróżowią. Dociskaj je łyżką, żeby puściły sok. Dodaj grubo pokrojoną cebulę i rozgnieciony czosnek, wlej zimną wodę, zagotuj i gotuj na małym ogniu 20 minut. Przecedź przez sito i mocno odciśnij."]},
+  {"timer": 9,
+   "en": ["Fry the base", "Heat the olive oil in a large heavy pot over a medium heat and cook the red onion for 6 minutes, until soft. Add the chopped garlic, ají panca paste and oregano and fry for 2–3 minutes, stirring, until the paste darkens."],
+   "pl": ["Podsmaż cebulę z pastą chili", "W dużym garnku z grubym dnem rozgrzej oliwę i na średnim ogniu smaż czerwoną cebulę 6 minut, aż zmięknie. Dodaj posiekany czosnek, pastę ají panca i oregano i smaż 2–3 minuty, mieszając, aż pasta ściemnieje."]},
+  {"timer": 18,
+   "en": ["Cook the potatoes, rice and corn", "Add the potatoes, rice, corn, stock and 1 tsp salt. Bring to the boil and simmer for 15–18 minutes, until the potatoes are tender. Crush a few pieces against the side of the pot to thicken the soup."],
+   "pl": ["Ugotuj ziemniaki, ryż i kukurydzę", "Dodaj ziemniaki, ryż, kukurydzę i 1 łyżeczkę soli, wlej wywar. Zagotuj i gotuj na małym ogniu 15–18 minut, aż ziemniaki będą miękkie. Kilka kawałków rozgnieć o ściankę garnka, żeby zupa zgęstniała."]},
+  {"timer": 4,
+   "en": ["Add the milk and eggs", "Stir in the peas and evaporated milk and bring back to a bare simmer. Break the eggs one at a time into a cup and slide them into the soup, spaced apart. Do not stir. Poach for 3–4 minutes, until the whites are set."],
+   "pl": ["Dodaj mleko i jajka", "Wsyp groszek, wlej mleko skondensowane i podgrzej, aż zupa zacznie lekko pyrkać. Wbijaj jajka po jednym do filiżanki i wsuwaj do zupy, zachowując odstępy. Nie mieszaj. Gotuj 3–4 minuty, aż białka się zetną."]},
+  {"timer": 3,
+   "en": ["Cook the prawns", "Slip the prawns in between the eggs and cook for 2–3 minutes, just until pink and firm. Take the pot off the heat, scatter over the feta and season with salt and pepper; the cheese is salty, so taste first."],
+   "pl": ["Ugotuj krewetki", "Między jajka włóż krewetki i gotuj 2–3 minuty, tylko tyle, żeby zrobiły się różowe i jędrne. Zdejmij garnek z ognia i wsyp fetę. Dopraw pieprzem, a zanim dosolisz, spróbuj, bo ser jest słony."]},
+  {"timer": null,
+   "en": ["Serve", "Lift one egg and one piece of corn into each bowl, ladle in the soup and prawns and scatter with coriander."],
+   "pl": ["Podaj", "Do każdej miski przełóż jajko i kawałek kukurydzy, dolej zupy z krewetkami i posyp kolendrą."]}
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "vori-vori",
+ "category": "Soup",
+ "country": "Paraguay",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 85, "rest": 0},
+ "serves": 6,
+ "kcal_est": 480,
+ "en": {
+  "title": "Vorí vorí de pollo",
+  "subtitle": "Golden chicken soup with small cornmeal and cheese dumplings",
+  "cuisine": "Paraguayan",
+  "tags": ["chicken", "cheese", "family dinner", "winter"],
+  "intro": "Vorí comes from the Spanish bolita, a little ball, and saying it twice is the Guaraní way of telling you there are lots of them. The dumplings are made of cornmeal and fresh cheese, bound with hot broth, and as they cook they thicken the chicken soup around them. Paraguayans make it on cold days and for Sunday lunch.",
+  "chef_tip": "Roll one test dumpling and drop it into the simmering soup. If it falls apart, add a spoonful of hot broth to the mixture and knead again, because the cornmeal was too dry to hold together.",
+  "make_ahead": "The broth and chicken can be cooked a day ahead. Roll and cook the dumplings on the day; left in the soup overnight they drink up most of the liquid.",
+  "pairing": "Boiled cassava on the side, and tereré or water with lemon to drink.",
+  "inspired_by": "Paraguayan home cooking"
+ },
+ "pl": {
+  "title": "Vorí vorí de pollo",
+  "subtitle": "Złocista zupa z kurczaka z kuleczkami z mąki kukurydzianej i sera",
+  "cuisine": "paragwajska",
+  "tags": ["kurczak", "ser", "rodzinny obiad", "zima"],
+  "intro": "Vorí to przerobiona po swojemu hiszpańska bolita, czyli kuleczka, a w języku guarani powtórzone słowo znaczy, że jest ich dużo. I faktycznie, w każdym talerzu pływa ich z dziesięć: małe, żółte, z mąki kukurydzianej i świeżego sera. Gotują się prosto w zupie, więc przy okazji ją zagęszczają. W Paragwaju to obiad na chłodny dzień i na niedzielę.",
+  "chef_tip": "Zacznij od jednej kulki na próbę i wrzuć ją do gotującej się zupy. Jeśli się rozpada, masa jest za sucha: dolej do niej łyżkę gorącego wywaru i zagnieć jeszcze raz.",
+  "make_ahead": "Wywar z kurczakiem możesz ugotować dzień wcześniej. Kulki rób w dniu podania, bo zostawione w zupie na noc wypiją prawie cały płyn.",
+  "pairing": "Gotowany maniok, a do picia tereré (yerba mate na zimno) albo woda z cytryną.",
+  "inspired_by": "paragwajska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1200, "g", "chicken legs", "4 pieces, cut through the joint", "ćwiartki z kurczaka", "4 sztuki, przecięte w stawie"],
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [2, "", "carrots", "diced", "marchewki", "pokrojone w kostkę"],
+   [1, "", "red pepper", "diced", "czerwona papryka", "pokrojona w kostkę"],
+   [2, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [250, "g", "tomatoes", "grated, skins discarded", "pomidory", "starte na tarce, bez skórki"],
+   [1, "tsp", "dried oregano", "", "suszone oregano", ""],
+   [0.5, "tsp", "ground turmeric", "or a pinch of saffron", "kurkuma", "albo szczypta szafranu"],
+   [2200, "ml", "water", "", "woda", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "For the dumplings", "pl": "Kulki", "items": [
+   [250, "g", "cornmeal", "finely ground", "mąka kukurydziana", "drobno mielona"],
+   [150, "g", "queso fresco", "finely crumbled; or well-pressed twaróg", "queso fresco", "drobno pokruszony; albo dobrze odciśnięty twaróg"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "tbsp", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Brown the chicken", "Pat the chicken dry. Heat the oil in a large, heavy pot over medium-high heat and brown the pieces for about 5 minutes on each side. Lift them out and leave the fat in the pot."],
+   "pl": ["Obsmaż kurczaka", "Osusz kawałki kurczaka. W dużym garnku z grubym dnem rozgrzej olej na średnio dużym ogniu i obsmaż mięso, około 5 minut z każdej strony. Wyjmij je, a tłuszcz zostaw w garnku."]},
+  {"timer": 10,
+   "en": ["Fry the vegetables", "Add the onion, carrots and pepper and cook over medium heat for 6 minutes. Stir in the garlic, tomatoes, oregano and turmeric and cook for about 4 minutes, until the tomato thickens and the fat turns orange."],
+   "pl": ["Podsmaż warzywa", "Wrzuć cebulę, marchewki i paprykę, smaż 6 minut na średnim ogniu. Dodaj czosnek, pomidory, oregano i kurkumę. Po jakichś 4 minutach pomidory zgęstnieją, a tłuszcz zrobi się pomarańczowy."]},
+  {"timer": 45,
+   "en": ["Simmer the soup", "Return the chicken, pour in the water and add 2 tsp of salt. Bring to a simmer, skim, and cook gently with the lid ajar for 40–45 minutes, until the meat comes easily off the bone."],
+   "pl": ["Gotuj zupę", "Włóż kurczaka z powrotem, wlej wodę i wsyp 2 łyżeczki soli. Doprowadź do wrzenia, zbierz pianę i gotuj 40–45 minut na małym ogniu pod uchyloną pokrywką, aż mięso będzie łatwo odchodzić od kości."]},
+  {"timer": null,
+   "en": ["Take the chicken off the bone", "Lift out the chicken. When you can handle it, pull off the meat in large pieces and discard the skin and bones. Measure out 180 ml of the hot broth for the dumplings and keep the soup on a very low heat."],
+   "pl": ["Obierz mięso", "Wyjmij kurczaka i gdy trochę przestygnie, podziel mięso na większe kawałki. Skórę i kości wyrzuć. Odlej 180 ml gorącego wywaru do kulek, a resztę zupy trzymaj na najmniejszym ogniu."]},
+  {"timer": null,
+   "en": ["Roll the dumplings", "Mix the cornmeal, queso fresco and ½ tsp of salt. Pour in about 150 ml of the hot broth, stir with a spoon and leave for 5 minutes, then knead into a soft dough, adding the last of the broth if it cracks. Roll into about 60 balls the size of a cherry, 2.5 cm across."],
+   "pl": ["Ulep kulki", "Wymieszaj mąkę kukurydzianą, queso fresco i ½ łyżeczki soli. Wlej około 150 ml gorącego wywaru, zamieszaj łyżką i odczekaj 5 minut. Zagnieć miękkie ciasto; jeśli pęka, dodaj resztę wywaru. Ulep około 60 kulek wielkości czereśni, o średnicy 2,5 cm."]},
+  {"timer": 15,
+   "en": ["Cook the dumplings", "Bring the soup back to a steady simmer and drop in the dumplings a few at a time. Do not stir for the first 3 minutes. Cook for 12–15 minutes in all, until they are firm and no longer taste of raw cornmeal; the soup will thicken a little."],
+   "pl": ["Ugotuj kulki", "Zagotuj zupę i po kilka wrzucaj do niej kulki. Przez pierwsze 3 minuty nie mieszaj. Gotuj na małym ogniu 12–15 minut, aż będą zwarte i przestaną smakować surową mąką. Zupa lekko przy tym zgęstnieje."]},
+  {"timer": null,
+   "en": ["Serve", "Put the chicken back to warm through, and season with pepper and more salt if needed. Ladle into bowls with about 10 dumplings each and scatter with parsley."],
+   "pl": ["Podaj", "Włóż mięso do zupy, żeby się zagrzało, dopraw pieprzem i w razie potrzeby solą. Rozlej do talerzy, po mniej więcej 10 kulek na osobę, i posyp natką."]}
+ ]
+}

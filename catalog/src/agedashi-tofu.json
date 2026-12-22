@@ -1,0 +1,71 @@
+{
+ "slug": "agedashi-tofu",
+ "category": "Starter",
+ "country": "Japan",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 25, "rest": 30},
+ "serves": 4,
+ "kcal_est": 380,
+ "en": {
+  "title": "Agedashi Tofu",
+  "subtitle": "Silken tofu fried in potato starch, in a warm kombu and shiitake sauce with daikon",
+  "cuisine": "Japanese",
+  "tags": ["tofu", "fried", "vegan"],
+  "intro": "The potato starch fries into a thin crust and then half melts in the hot sauce, so every piece is a little crisp, a little chewy and soft as custard inside. Izakayas serve it as one of several small plates. The sauce usually contains bonito; this one is made with kombu and shiitake, so it is vegan.",
+  "chef_tip": "Katakuriko is simply potato starch, so there is no need to buy the Japanese brand. Coat the tofu just before frying: left to stand, it turns the starch into paste that sticks to everything.",
+  "make_ahead": "The sauce keeps for 3 days in the fridge. The tofu can be drained a few hours ahead, but it has to be fried just before serving.",
+  "pairing": "Cold dry sake, a light lager or roasted hojicha tea.",
+  "inspired_by": "Japanese izakaya cooking"
+ },
+ "pl": {
+  "title": "Agedashi tofu",
+  "subtitle": "Jedwabiste tofu smażone w mące ziemniaczanej, w ciepłym sosie z kombu i shiitake",
+  "cuisine": "japońska",
+  "tags": ["tofu", "smażone", "wegańskie"],
+  "intro": "Mąka ziemniaczana po usmażeniu daje cienką skorupkę, która w gorącym sosie częściowo mięknie. Każdy kawałek tofu jest więc trochę chrupiący, trochę ciągnący, a w środku delikatny jak budyń. W japońskich barach izakaya podaje się je wśród innych małych przekąsek. Sos zwykle robi się na bonito, czyli suszonej rybie, a ten jest na kombu i shiitake, więc wegański.",
+  "chef_tip": "Japońska katakuriko to po prostu mąka ziemniaczana, taka jak w każdym polskim sklepie. Obtaczaj tofu tuż przed smażeniem, bo po kilku minutach mąka zamienia się w klej i przywiera do wszystkiego.",
+  "make_ahead": "Sos postoi w lodówce 3 dni. Tofu można odsączyć kilka godzin wcześniej, ale smaż je dopiero przed samym podaniem.",
+  "pairing": "Zimne wytrawne sake, lekki lager albo prażona herbata hojicha.",
+  "inspired_by": "japońskie bary izakaya"
+ },
+ "ingredients": [
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [450, "ml", "water", "cold", "woda", "zimna"],
+   [5, "g", "kombu", "dried", "kombu", "suszone"],
+   [10, "g", "dried shiitake mushrooms", "", "suszone grzyby shiitake", ""],
+   [3, "tbsp", "usukuchi soy sauce", "or ordinary light soy sauce", "sos sojowy usukuchi", "albo zwykły jasny sos sojowy"],
+   [3, "tbsp", "mirin", "", "mirin", ""]
+  ]},
+  {"en": "For the tofu", "pl": "Tofu", "items": [
+   [600, "g", "silken tofu", "2 blocks", "tofu jedwabiste", "2 kostki"],
+   [60, "g", "potato starch", "sold as katakuriko in Japanese shops", "skrobia ziemniaczana", "czyli mąka ziemniaczana"],
+   [800, "ml", "neutral oil", "for deep-frying, such as sunflower or rapeseed", "olej o neutralnym smaku", "np. rzepakowy, do głębokiego smażenia"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [100, "g", "daikon", "peeled and finely grated", "rzodkiew daikon", "obrana i drobno starta"],
+   [1, "tsp", "fresh ginger", "finely grated", "świeży imbir", "drobno starty"],
+   [1, "", "spring onion", "finely sliced", "dymka", "cienko pokrojona"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the kombu and shiitake", "Put the kombu and dried shiitake in a saucepan, pour in the water and leave to soak for 30 minutes. If you have time, leave them longer: the stock will be stronger."],
+   "pl": ["Namocz kombu i shiitake", "Kombu i suszone shiitake włóż do rondla, zalej wodą i odstaw na 30 minut. Jeśli masz czas, zostaw je na dłużej, a wywar będzie mocniejszy."]},
+  {"timer": 30,
+   "en": ["Drain the tofu", "Meanwhile, cut each block of tofu into 4 large cubes. Set them on a tray lined with a double layer of kitchen paper, cover with more paper and leave for 30 minutes. Do not press silken tofu with a weight, because it breaks."],
+   "pl": ["Odsącz tofu", "Tymczasem pokrój każdą kostkę tofu na 4 duże kawałki. Ułóż je na tacy wyłożonej podwójną warstwą ręcznika papierowego, przykryj papierem i zostaw na 30 minut. Nie obciążaj jedwabistego tofu, bo się rozpadnie."]},
+  {"timer": 12,
+   "en": ["Make the sauce", "Heat the soaking water slowly and take out the kombu just before it boils. Simmer the shiitake for 10 minutes, then strain. Pour the stock back into the pan, add the soy sauce and mirin, simmer for 2 minutes and keep hot. Slice the mushroom caps thinly for serving."],
+   "pl": ["Zrób sos", "Powoli podgrzej wodę z kombu i grzybami i tuż przed zagotowaniem wyjmij glony. Shiitake gotuj na małym ogniu 10 minut i przecedź. Wywar wlej z powrotem do rondla, dodaj sos sojowy i mirin, gotuj 2 minuty i trzymaj w cieple. Kapelusze grzybów pokrój w cienkie paski i odłóż do podania."]},
+  {"timer": null,
+   "en": ["Coat the tofu", "Pour the oil into a deep pan so that it is about 5 cm deep and heat it to 175°C. Only then pat the tofu dry once more and roll it gently in the potato starch, covering every side in a thin layer. Tap off the excess."],
+   "pl": ["Obtocz tofu", "Wlej olej do głębokiego garnka, na wysokość około 5 cm, i rozgrzej do 175°C. Dopiero wtedy jeszcze raz osusz tofu i delikatnie obtocz w mące ziemniaczanej, tak żeby cienka warstwa pokryła je z każdej strony. Strząśnij nadmiar."]},
+  {"timer": 4,
+   "en": ["Fry the tofu", "Lower the tofu into the oil in two batches and fry for 3–4 minutes, turning once, until the coating is firm, crisp and just golden. Keep the pieces apart, because they stick to one another. Drain on a rack."],
+   "pl": ["Usmaż tofu", "Wkładaj tofu do oleju w dwóch partiach i smaż 3–4 minuty, raz obracając, aż skorupka będzie sztywna, chrupiąca i lekko złota. Pilnuj, żeby kawałki się nie stykały, bo się skleją. Odsącz na kratce."]},
+  {"timer": null,
+   "en": ["Serve", "Put two pieces of tofu in each of four small bowls and pour the hot sauce around them, not over the top. Add the sliced shiitake, a little grated daikon, ginger and spring onion and serve at once, while the crust is still crisp."],
+   "pl": ["Podaj", "Do czterech miseczek włóż po dwa kawałki tofu i wlej gorący sos obok nich, a nie na wierzch. Dołóż paski shiitake, trochę tartego daikonu, imbir i dymkę. Podawaj od razu, póki skorupka jest chrupiąca."]}
+ ]
+}

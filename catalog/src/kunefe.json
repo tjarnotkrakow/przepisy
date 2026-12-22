@@ -1,0 +1,69 @@
+{
+ "slug": "kunefe",
+ "category": "Dessert",
+ "country": "Turkey",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 35, "rest": 30},
+ "serves": 6,
+ "kcal_est": 600,
+ "en": {
+  "title": "Künefe",
+  "subtitle": "Crisp shredded pastry filled with melted cheese, with lemon syrup and pistachios",
+  "cuisine": "Turkish",
+  "tags": ["cheese", "pastry", "nuts", "for guests"],
+  "intro": "Künefe is a hot dessert made with cheese. Buttered strands of kadayif are pressed into a pan around a layer of unsalted cheese, fried until crisp on both sides and soaked in cool syrup. It has to be eaten straight away, while the cheese still pulls into strings. Hatay, in southern Turkey, is famous for it.",
+  "chef_tip": "The Turkish cheese for künefe is hard to find in Poland, but block mozzarella behaves the same way: it is mild and stretches. Mozzarella in brine is too wet, and halloumi does not melt. Look for kadayif in Turkish shops or online, often in the freezer.",
+  "make_ahead": "Make the syrup up to a week ahead. The assembled künefe can wait in its pan in the fridge, covered, for a few hours; fry it just before serving.",
+  "pairing": "Strong black tea without sugar, in small glasses.",
+  "inspired_by": "Künefe shops of Hatay"
+ },
+ "pl": {
+  "title": "Künefe",
+  "subtitle": "Chrupiące nitki kadaif z ciągnącym się serem, cytrynowym syropem i pistacjami",
+  "cuisine": "turecka",
+  "tags": ["ser", "wypieki", "orzechy", "dla gości"],
+  "intro": "Künefe to deser na gorąco, i to z serem. Nitki ciasta kadaif miesza się z masłem, przekłada niesolonym serem, smaży na chrupko z obu stron i polewa chłodnym syropem. Trzeba je zjeść od razu, póki ser się ciągnie. Najbardziej słynie z niego Hatay na południu Turcji.",
+  "chef_tip": "Turecki ser do künefe trudno w Polsce kupić, ale dobrze zastąpi go mozzarella w bloku: jest łagodna i się ciągnie. Mozzarella w zalewie ma za dużo wody, a halloumi się nie topi. Kadaif znajdziesz w tureckich sklepach i w internecie, często mrożony.",
+  "make_ahead": "Syrop możesz ugotować tydzień wcześniej. Złożone künefe poczeka na patelni w lodówce kilka godzin, pod przykryciem. Smaż je tuż przed podaniem.",
+  "pairing": "Mocna czarna herbata bez cukru, w małych szklaneczkach.",
+  "inspired_by": "cukiernie z künefe w Hatayu"
+ },
+ "ingredients": [
+  {"en": "For the syrup", "pl": "Syrop", "items": [
+   [200, "g", "caster sugar", "or ordinary white sugar", "cukier drobny do wypieków", "albo zwykły"],
+   [150, "ml", "water", "", "woda", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [1, "tsp", "orange blossom water", "optional", "woda z kwiatu pomarańczy", "można pominąć"]
+  ]},
+  {"en": "For the künefe", "pl": "Künefe", "items": [
+   [250, "g", "kadayif pastry", "thawed if frozen", "ciasto kadaif", "mrożone wcześniej rozmroź"],
+   [120, "g", "clarified butter (ghee)", "melted", "masło klarowane", "roztopione"],
+   [250, "g", "low-moisture mozzarella", "or unsalted Turkish künefe cheese", "mozzarella w bloku", "albo niesolony turecki ser do künefe"],
+   [40, "g", "shelled pistachios", "unsalted, chopped", "pistacje niesolone", "łuskane, posiekane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Make the syrup", "Bring the sugar and water to the boil, stirring until the sugar dissolves. Simmer for 8–10 minutes, until slightly thick, then stir in the lemon juice and orange blossom water. Leave to cool to room temperature."],
+   "pl": ["Ugotuj syrop", "Zagotuj cukier z wodą, mieszając, aż się rozpuści. Gotuj na małym ogniu 8–10 minut, aż syrop lekko zgęstnieje, potem dodaj sok z cytryny i wodę z kwiatu pomarańczy. Odstaw do ostygnięcia do temperatury pokojowej."]},
+  {"timer": null,
+   "en": ["Prepare the cheese", "Grate the mozzarella coarsely and pat it dry with kitchen paper. If you use another cheese, taste it first: if it is salty, soak it in cold water for an hour or two, changing the water once."],
+   "pl": ["Przygotuj ser", "Zetrzyj mozzarellę na tarce o grubych oczkach i osusz ręcznikiem papierowym. Jeśli używasz innego sera, najpierw go spróbuj. Słony namocz na godzinę lub dwie w zimnej wodzie, raz ją zmieniając."]},
+  {"timer": null,
+   "en": ["Butter the pastry", "Cut the kadayif into pieces about 2 cm long and loosen the strands with your fingers. Set aside 2 tbsp of the butter for the pan. Pour the rest over the pastry and rub it in until every strand glistens."],
+   "pl": ["Wymieszaj kadaif z masłem", "Pokrój kadaif na kawałki długości około 2 cm i rozdziel nitki palcami. Odłóż 2 łyżki masła do smażenia. Resztą polej ciasto i wcieraj je dłońmi, aż wszystkie nitki będą błyszczeć."]},
+  {"timer": null,
+   "en": ["Fill the pan", "Brush a cold 24 cm non-stick frying pan with half of the reserved butter. Press in about two thirds of the pastry, firmly, right up to the edge. Scatter over the cheese, leaving a 1 cm border, cover with the remaining pastry and press down hard with a flat plate."],
+   "pl": ["Ułóż ciasto i ser", "Zimną patelnię z nieprzywierającą powłoką (24 cm) posmaruj połową odłożonego masła. Wyłóż na nią dwie trzecie ciasta i mocno dociśnij, aż po brzegi. Rozsyp ser, zostawiając 1 cm wolnego brzegu, przykryj resztą ciasta i mocno dociśnij płaskim talerzem."]},
+  {"timer": 14,
+   "en": ["Fry the first side", "Put the pan over medium-low heat and cook for 12–14 minutes, turning the pan now and then so it colours evenly. Lift the edge with a spatula to check: the underside should be deep golden and crisp."],
+   "pl": ["Usmaż z jednej strony", "Postaw patelnię na niedużym ogniu i smaż 12–14 minut, co jakiś czas ją obracając, żeby ciasto rumieniło się równo. Podważ brzeg łopatką i sprawdź: spód ma być mocno złoty i chrupiący."]},
+  {"timer": 10,
+   "en": ["Turn and fry the other side", "Cover the pan with a large flat plate and turn the künefe out onto it. Brush the pan with the last of the butter, slide the künefe back in and cook for 8–10 minutes, until the second side is golden and the cheese has melted."],
+   "pl": ["Odwróć i dosmaż", "Przykryj patelnię dużym płaskim talerzem i odwróć ją razem z nim, tak żeby künefe znalazło się na talerzu. Posmaruj patelnię resztą masła, zsuń künefe z powrotem i smaż 8–10 minut, aż druga strona się zezłoci, a ser roztopi."]},
+  {"timer": null,
+   "en": ["Add the syrup and serve", "Turn the künefe out onto a serving plate and pour over the cool syrup, starting with about two thirds and adding more to taste. Leave for 2 minutes, scatter with pistachios, cut into 6 wedges and serve hot."],
+   "pl": ["Polej syropem i podaj", "Przełóż künefe na talerz i polej chłodnym syropem: najpierw wlej około dwóch trzecich, potem dolej do smaku. Odczekaj 2 minuty, posyp pistacjami, pokrój na 6 kawałków i podaj gorące."]}
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "slug": "rolada-slaska",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 70, "cook": 130, "rest": 0},
+ "serves": 4,
+ "kcal_est": 980,
+ "en": {
+  "title": "Rolada Śląska with Modra Kapusta",
+  "subtitle": "Braised beef rolls with bacon and pickle, red cabbage and potato dumplings",
+  "cuisine": "Polish",
+  "tags": ["beef", "family dinner", "slow-cooked", "potatoes"],
+  "intro": "Sunday lunch in Upper Silesia means three things on one plate: a beef roll, dark red cabbage and pale dumplings with a dimple for the gravy. Inside the roll sit mustard, bacon, onion and a sour cucumber, which season the meat from within while it braises. It is a morning's work, but most of it happens on its own under a lid.",
+  "chef_tip": "Ask the butcher to slice the topside across the grain, thinly and in large pieces. For the dumplings, flatten the mashed potato in the bowl, mark it into quarters, lift one out and fill the gap with starch, then put the potato back. The amount comes out right however many potatoes you have.",
+  "make_ahead": "The rolls and the cabbage can both be cooked a day ahead and reheated slowly; the gravy gets better. Shape and boil the dumplings on the day.",
+  "pairing": "A Silesian lager, or a dry red such as Blaufränkisch.",
+  "inspired_by": "Sunday lunch in Upper Silesia"
+ },
+ "pl": {
+  "title": "Rolada śląska z modrą kapustą",
+  "subtitle": "Wołowe zrazy z boczkiem i ogórkiem, do tego kluski śląskie i ciemny sos",
+  "cuisine": "polska",
+  "tags": ["wołowina", "rodzinny obiad", "długo gotowane", "ziemniaki"],
+  "intro": "Rolada, kluski i modro kapusta – na Górnym Śląsku niedziela bez tego zestawu się nie liczy. W środku mięsa są musztarda, boczek, cebula i kiszony ogórek, które oddają smak także sosowi. A sosu musi być dużo, bo po to kluski mają dziurkę. Pracy jest na całe przedpołudnie, ale przez większość czasu wszystko dusi się samo.",
+  "chef_tip": "Poproś rzeźnika o duże, cienkie plastry zrazowej krojone w poprzek włókien. Skrobię do klusek odmierz po śląsku: ziemniaki ugnieć płasko w misce, podziel na cztery części, jedną wyjmij, a puste miejsce zasyp skrobią. Potem dołóż wyjęte ziemniaki.",
+  "make_ahead": "Rolady i kapustę możesz przygotować dzień wcześniej i powoli odgrzać, sos na tym zyska. Kluski lep i gotuj w dniu podania.",
+  "pairing": "Śląskie jasne piwo albo wytrawne czerwone wino, na przykład blaufränkisch.",
+  "inspired_by": "niedzielny obiad na Górnym Śląsku"
+ },
+ "ingredients": [
+  {"en": "For the beef rolls", "pl": "Rolady", "items": [
+   [600, "g", "beef topside", "4 large thin slices, 150 g each", "zrazowa wołowa", "4 duże, cienkie plastry po 150 g"],
+   [4, "tsp", "Dijon mustard", "or Polish sarepska", "musztarda dijon", "albo sarepska"],
+   [80, "g", "smoked bacon", "cut into thin strips", "wędzony boczek", "pokrojony w cienkie słupki"],
+   [2, "", "fermented cucumbers", "about 60 g each, quartered lengthways", "ogórki kiszone", "po ok. 60 g, pokrojone wzdłuż na ćwiartki"],
+   [2, "", "onions", "about 100 g each, thinly sliced", "cebule", "po ok. 100 g, w cienkich piórkach"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [20, "g", "plain flour", "", "mąka pszenna", ""],
+   [30, "g", "lard", "", "smalec", ""],
+   [600, "ml", "beef stock", "hot", "bulion wołowy", "gorący"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""]
+  ]},
+  {"en": "For the red cabbage", "pl": "Modra kapusta", "items": [
+   [800, "g", "red cabbage", "finely shredded", "czerwona kapusta", "cienko poszatkowana"],
+   [60, "g", "smoked bacon", "finely diced", "wędzony boczek", "pokrojony w drobną kostkę"],
+   [1, "", "onion", "about 100 g, finely chopped", "cebula", "ok. 100 g, drobno posiekana"],
+   [1, "", "tart apple", "about 180 g, peeled and grated", "kwaśne jabłko", "ok. 180 g, obrane i starte"],
+   [2, "tbsp", "white wine vinegar", "", "ocet z białego wina", ""],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [150, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "For the dumplings", "pl": "Kluski śląskie", "items": [
+   [1000, "g", "floury potatoes", "peeled weight", "ziemniaki mączyste", "waga po obraniu"],
+   [200, "g", "potato starch", "", "skrobia ziemniaczana", ""],
+   [1, "", "egg", "", "jajko", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Fill and roll the beef", "Pound the beef slices to 5 mm, season with the salt and pepper and spread each with 1 teaspoon of mustard. Lay the bacon strips, 2 pieces of cucumber and a little sliced onion along the short end; about half the onion goes into the rolls. Tuck in the sides, roll up tightly and secure with a cocktail stick or kitchen string."],
+   "pl": ["Zwiń rolady", "Rozbij plastry mięsa na grubość 5 mm, oprósz solą i pieprzem, a każdy posmaruj 1 łyżeczką musztardy. Na krótszym brzegu ułóż boczek, 2 kawałki ogórka i trochę cebuli – do środka idzie jej mniej więcej połowa. Załóż boki, zwiń ciasno i zepnij wykałaczką albo obwiąż nicią kuchenną."]},
+  {"timer": 8,
+   "en": ["Brown the rolls", "Dust the rolls with the flour. Heat the lard in a heavy pan and brown them over a medium-high heat for about 8 minutes, turning, until dark on every side. Add the rest of the sliced onion for the last 2 minutes."],
+   "pl": ["Obsmaż mięso", "Obtocz rolady w mące. W garnku z grubym dnem rozgrzej smalec i obsmażaj je na dość dużym ogniu około 8 minut, obracając, aż mocno się zrumienią z każdej strony. Na ostatnie 2 minuty dorzuć resztę cebuli w piórkach."]},
+  {"timer": 100,
+   "en": ["Braise until tender", "Pour in the hot stock and scrape up the brown bits. Add the bay leaves and allspice, cover and braise over a low heat for 90–100 minutes, turning the rolls once. They are done when a skewer slides in without resistance."],
+   "pl": ["Uduś do miękkości", "Wlej gorący bulion i zeskrob z dna to, co przywarło. Dodaj liście laurowe i ziele angielskie, przykryj i duś na małym ogniu 90–100 minut, raz odwracając rolady. Są gotowe, gdy patyczek wchodzi bez oporu."]},
+  {"timer": 50,
+   "en": ["Cook the red cabbage", "While the meat braises, fry the diced bacon and chopped onion for 5 minutes. Add the cabbage, apple, vinegar, sugar, salt and the 150 ml of water. Cover and cook gently for 45 minutes, stirring now and then, until soft and glossy; take off the lid at the end if there is liquid left. The vinegar keeps the colour deep."],
+   "pl": ["Ugotuj modrą kapustę", "Kiedy mięso się dusi, w drugim garnku podsmażaj przez 5 minut boczek w kostce z posiekaną cebulą. Dodaj kapustę, jabłko, ocet, cukier, sól i 150 ml wody. Duś pod przykryciem na małym ogniu 45 minut, czasem mieszając, aż kapusta zmięknie. Jeśli na dnie został płyn, odparuj go bez pokrywki. Dzięki octowi kapusta nie straci koloru."]},
+  {"timer": 25,
+   "en": ["Boil and mash the potatoes", "Boil the potatoes in salted water for 20–25 minutes, until tender. Drain, let the steam escape for a minute, then press them through a ricer. Leave until just lukewarm: hot potatoes make sticky dough."],
+   "pl": ["Ugotuj ziemniaki", "Ziemniaki gotuj w osolonej wodzie 20–25 minut do miękkości. Odcedź, odparuj przez minutę i przeciśnij przez praskę. Zostaw, aż będą ledwie ciepłe, bo z gorących wychodzi klejące ciasto."]},
+  {"timer": null,
+   "en": ["Shape the dumplings", "Add the potato starch, egg and salt to the potatoes and knead briefly into a smooth, soft dough. Roll into 36 balls the size of a walnut, flatten slightly and press a dimple into each with your thumb or the handle of a wooden spoon."],
+   "pl": ["Ulep kluski", "Do ziemniaków dodaj skrobię, jajko i sól i szybko zagnieć gładkie, miękkie ciasto. Utocz 36 kulek wielkości orzecha włoskiego, lekko je spłaszcz i w każdej zrób dziurkę kciukiem albo trzonkiem drewnianej łyżki."]},
+  {"timer": 8,
+   "en": ["Reduce the gravy", "Lift out the rolls and remove the sticks or string. Take the bay leaves and allspice out of the gravy, then boil it uncovered for 5–8 minutes, until it coats a spoon. Taste for salt and put the rolls back to keep warm."],
+   "pl": ["Odparuj sos", "Wyjmij rolady i usuń wykałaczki lub nić. Z sosu wyłów liście laurowe i ziele angielskie, a potem gotuj go bez przykrycia 5–8 minut, aż będzie oblepiał łyżkę. Sprawdź, czy jest dość słony, i włóż rolady z powrotem, żeby nie wystygły."]},
+  {"timer": 3,
+   "en": ["Boil the dumplings and serve", "Cook the dumplings in two or three batches in plenty of gently boiling salted water; once they float, give them 2–3 minutes more. Lift out with a slotted spoon. Slice each roll at an angle and serve with 9 dumplings, a mound of red cabbage and gravy in every dimple."],
+   "pl": ["Ugotuj kluski i podaj", "Gotuj kluski w dwóch lub trzech partiach w dużej ilości lekko wrzącej, osolonej wody. Kiedy wypłyną, daj im jeszcze 2–3 minuty i wyjmij łyżką cedzakową. Rolady pokrój na ukos. Na porcję przypada jedna rolada i 9 klusek, do tego kapusta i sos, który ma wypełnić dziurki."]}
+ ]
+}

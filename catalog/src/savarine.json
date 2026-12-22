@@ -1,0 +1,79 @@
+{
+ "slug": "savarine",
+ "category": "Dessert",
+ "country": "Romania",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 45, "cook": 30, "rest": 165},
+ "serves": 12,
+ "kcal_est": 440,
+ "en": {
+  "title": "Savarine",
+  "subtitle": "Small yeast cakes soaked in rum syrup, filled with whipped cream and dabbed with red jam",
+  "cuisine": "Romanian",
+  "tags": ["cake", "custard", "for guests", "make ahead"],
+  "intro": "Every cofetărie, the Romanian cake shop, keeps a tray of these in the window, with a red spot of jam on the lid. The idea comes from the French savarin, but here the cakes are small, round and cut open like a box. The dough itself is barely sweet; the flavour comes from the syrup, with rum and lemon, and the cream should be cold.",
+  "chef_tip": "Dry cakes drink more syrup without falling apart, so bake the savarine a day ahead if you can. Soak them cool, in syrup that is hot but not boiling.",
+  "make_ahead": "Unfilled and unsoaked, the cakes keep for 2 days in a tin or for 2 months in the freezer. Filled, they hold for 24 hours in the fridge.",
+  "pairing": "Espresso or Turkish-style coffee. For children, leave out the rum and use the juice of half a lemon and a little vanilla instead.",
+  "inspired_by": "Romanian cake shops"
+ },
+ "pl": {
+  "title": "Savarine",
+  "subtitle": "Małe babeczki drożdżowe nasączone syropem z rumem, z bitą śmietaną i czerwonym dżemem",
+  "cuisine": "rumuńska",
+  "tags": ["ciasto", "krem", "dla gości", "do zrobienia wcześniej"],
+  "intro": "W każdej rumuńskiej cukierni (cofetărie) stoi za szybą taca babeczek z czerwoną kropką dżemu na wieczku. Pomysł przyszedł z Francji, od savarina, ale tutaj ciastka są małe, okrągłe i otwierają się jak pudełko. Samo ciasto drożdżowe jest prawie niesłodkie, za to nasiąka syropem z rumem i cytryną aż do środka. Bita śmietana powinna być dobrze schłodzona.",
+  "chef_tip": "Podeschnięte babeczki wypiją więcej syropu i się nie rozpadną, więc najlepiej upiec je dzień wcześniej. Nasączaj wystudzone ciasto gorącym, ale nie wrzącym syropem.",
+  "make_ahead": "Nienasączone babeczki przechowasz 2 dni w puszce albo 2 miesiące w zamrażarce. Napełnione śmietaną trzymaj w lodówce i zjedz w ciągu 24 godzin.",
+  "pairing": "Espresso albo kawa po turecku. Dla dzieci zrób syrop bez rumu, z sokiem z połowy cytryny i odrobiną wanilii.",
+  "inspired_by": "rumuńskie cukiernie"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto drożdżowe", "items": [
+   [300, "g", "plain flour", "type 550 is ideal", "mąka pszenna", "najlepiej typ 550"],
+   [15, "g", "fresh yeast", "or 5 g instant dried yeast", "świeże drożdże", "albo 5 g drożdży instant"],
+   [120, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [30, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [3, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [1, "tsp", "lemon zest", "", "skórka otarta z cytryny", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [90, "g", "unsalted butter", "soft, 10 g of it for the tin", "masło", "miękkie, w tym 10 g do formy"]
+  ]},
+  {"en": "For the syrup", "pl": "Syrop", "items": [
+   [600, "ml", "water", "", "woda", ""],
+   [300, "g", "granulated sugar", "", "cukier", ""],
+   [1, "", "lemon", "unwaxed, only the peel, cut in wide strips", "cytryna", "niewoskowana, tylko skórka ścięta szerokimi paskami"],
+   [80, "ml", "dark rum", "", "ciemny rum", ""]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [400, "ml", "double cream", "very cold", "śmietanka 36%", "mocno schłodzona"],
+   [30, "g", "icing sugar", "", "cukier puder", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [120, "g", "redcurrant jelly", "or sieved raspberry jam", "galaretka z czerwonej porzeczki", "albo dżem malinowy przetarty przez sito"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Wake the yeast", "Crumble the yeast into the lukewarm milk, add 1 teaspoon of the sugar and 1 tablespoon of the flour and stir. Leave for 10 minutes, until it foams."],
+   "pl": ["Zrób rozczyn", "Rozkrusz drożdże do letniego mleka, dodaj 1 łyżeczkę cukru i 1 łyżkę mąki, wymieszaj. Odstaw na 10 minut, aż się spieni."]},
+  {"timer": 60,
+   "en": ["Knead a soft dough", "Put the rest of the flour and sugar in a mixer bowl with the eggs, lemon zest, salt and the yeast mixture. Knead for 5 minutes, then add 80 g of the soft butter a piece at a time and knead for 8–10 minutes more. The dough is soft, elastic and too sticky to shape by hand. Cover and leave to rise for 1 hour, until doubled."],
+   "pl": ["Wyrób luźne ciasto", "Do misy miksera wsyp resztę mąki i cukru, dodaj jajka, skórkę z cytryny, sól i rozczyn. Wyrabiaj hakiem 5 minut, potem dokładaj po kawałku 80 g miękkiego masła i wyrabiaj jeszcze 8–10 minut. Ciasto będzie elastyczne, ale zbyt lepkie, żeby formować je w dłoniach. Przykryj i zostaw na 1 godzinę, aż podwoi objętość."]},
+  {"timer": 40,
+   "en": ["Fill the tin", "Grease a 12-hole muffin tin with the remaining 10 g of butter. Knock the dough down and, with two wet spoons, divide it between the holes, about 60 g in each; they should be half full. Cover and let it rise for 40 minutes, almost to the rim."],
+   "pl": ["Napełnij formę", "Formę na 12 muffinek wysmaruj pozostałymi 10 g masła. Odgazuj ciasto i dwiema mokrymi łyżkami rozłóż je do zagłębień, po około 60 g, do połowy wysokości. Przykryj i odstaw na 40 minut, aż podejdzie prawie do brzegu."]},
+  {"timer": 20,
+   "en": ["Bake and cool", "Bake at 170°C fan for 18–20 minutes, until well browned; a skewer should come out dry. Turn the cakes out and cool them on a rack for about 45 minutes."],
+   "pl": ["Upiecz i wystudź", "Piecz 18–20 minut w 170°C z termoobiegiem, aż babeczki mocno się zrumienią, a patyczek będzie suchy. Wyjmij je z formy i studź na kratce około 45 minut."]},
+  {"timer": 5,
+   "en": ["Cook the syrup", "Bring the water, granulated sugar and lemon peel to the boil and simmer for 5 minutes. Take off the heat, lift out the peel and pour in the rum."],
+   "pl": ["Ugotuj syrop", "Zagotuj wodę z cukrem i skórką z cytryny, potem gotuj 5 minut na małym ogniu. Zdejmij garnek z ognia, wyjmij skórkę i wlej rum."]},
+  {"timer": 10,
+   "en": ["Soak the cakes", "Lay a few cakes at a time in the hot syrup and turn them for about 1 minute, pressing gently, until they feel heavy and springy like a wet sponge. Lift out with a slotted spoon and drain on the rack for 10 minutes. Spoon any syrup that is left over the drier ones."],
+   "pl": ["Nasącz babeczki", "Wkładaj po kilka babeczek do gorącego syropu i obracaj przez około 1 minutę, lekko dociskając, aż będą ciężkie i sprężyste jak mokra gąbka. Wyjmij łyżką cedzakową i zostaw na kratce na 10 minut, żeby obciekły. Resztą syropu polej te, które wypiły najmniej."]},
+  {"timer": null,
+   "en": ["Fill with cream", "Whip the cold cream with the icing sugar and vanilla to firm peaks. Cut each cake across, one third from the top, leaving a hinge on one side. Pipe the cream inside so that the lid stands half open, then put about 2 teaspoons of redcurrant jelly on each lid. Chill until serving."],
+   "pl": ["Napełnij śmietaną", "Ubij zimną śmietankę z cukrem pudrem i wanilią na sztywno. Każdą babeczkę natnij w poprzek, w jednej trzeciej wysokości od góry, ale nie przecinaj jej do końca. Rękawem cukierniczym wyciśnij śmietanę do środka, tak żeby wieczko zostało uchylone, i nałóż na nie około 2 łyżeczki galaretki porzeczkowej. Do podania trzymaj w lodówce."]}
+ ]
+}

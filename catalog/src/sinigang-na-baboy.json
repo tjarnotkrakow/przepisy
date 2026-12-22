@@ -1,0 +1,76 @@
+{
+ "slug": "sinigang-na-baboy",
+ "category": "Soup",
+ "country": "Philippines",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 110, "rest": 0},
+ "serves": 6,
+ "kcal_est": 620,
+ "en": {
+  "title": "Sinigang na Baboy",
+  "subtitle": "Clear, sour tamarind soup with pork ribs, daikon, long beans, okra and greens",
+  "cuisine": "Filipino",
+  "tags": ["clear soup", "pork", "family dinner", "vegetables"],
+  "intro": "Sourness is the whole point of sinigang: the first spoonful should make you blink. Tamarind does the work here, though Filipino cooks also use green mango, guava or calamansi. The broth stays thin and clear, the meat slips off the ribs, and every vegetable goes in at its own moment. It is eaten with rice, on rainy days and on very hot ones.",
+  "chef_tip": "Blocks of tamarind differ a lot in strength, so add three quarters of the liquid, taste, and then decide. If the soup still lacks bite, finish it with lime juice. The long green chillies are left whole and add scent rather than heat; do not let them burst.",
+  "make_ahead": "The ribs in their broth, without tamarind or vegetables, keep for 3 days in the fridge. Bring back to the boil and add the vegetables shortly before you eat, because okra and greens do not reheat well.",
+  "pairing": "A light lager or iced green tea.",
+  "inspired_by": "home cooking in the Tagalog region of Luzon"
+ },
+ "pl": {
+  "title": "Sinigang na baboy",
+  "subtitle": "Kwaśna, klarowna zupa z tamaryndowcem, żeberkami, rzodkwią daikon, fasolką i okrą",
+  "cuisine": "filipińska",
+  "tags": ["zupa czysta", "wieprzowina", "rodzinny obiad", "warzywa"],
+  "intro": "Kto lubi kapuśniak i szczawiową, ten polubi też sinigang. Ta zupa ma być naprawdę kwaśna, tak żeby przy pierwszej łyżce zmrużyć oczy. Tutaj odpowiada za to tamaryndowiec, ale na Filipinach zakwasza się ją też zielonym mango, guawą albo kalamondyną. Wywar jest lekki i przejrzysty, mięso łatwo odchodzi od kości, a obok zawsze stoi ryż.",
+  "chef_tip": "Tamaryndowiec w bloku bywa mocniejszy albo słabszy, więc wlej najpierw trzy czwarte płynu, spróbuj i dopiero wtedy zdecyduj, co z resztą. Gdyby zupa była za mało kwaśna, dodaj soku z limonki. Papryczki wrzuć w całości: mają pachnieć, a nie palić.",
+  "make_ahead": "Same żeberka w wywarze, bez tamaryndowca i warzyw, przechowasz w lodówce 3 dni. Zagotuj je i dopiero przed obiadem dodaj warzywa, bo okra i zielenina źle znoszą odgrzewanie.",
+  "pairing": "Lekkie jasne piwo albo mrożona zielona herbata.",
+  "inspired_by": "kuchnia domowa tagalskiej części Luzonu"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [1200, "g", "pork ribs", "meaty, cut into single ribs", "żeberka wieprzowe", "mięsiste, pokrojone na pojedyncze żeberka"],
+   [2300, "ml", "water", "", "woda", ""],
+   [1, "", "onion", "large, quartered", "cebula", "duża, pokrojona na ćwiartki"],
+   [300, "g", "tomatoes", "quartered", "pomidory", "pokrojone na ćwiartki"],
+   [80, "g", "tamarind block", "seeds in or out", "tamaryndowiec w bloku", "z pestkami lub bez"],
+   [3, "tbsp", "fish sauce", "", "sos rybny", ""]
+  ]},
+  {"en": "For the vegetables", "pl": "Warzywa", "items": [
+   [300, "g", "daikon", "peeled, in 1 cm slices", "rzodkiew daikon", "obrana, w plastrach grubości 1 cm"],
+   [150, "g", "long beans", "in 5 cm lengths; or green beans", "fasolka chińska długa", "w kawałkach po 5 cm; może być szparagowa"],
+   [120, "g", "okra", "fresh or frozen, tops trimmed", "okra", "świeża lub mrożona, bez ogonków"],
+   [2, "", "green chillies", "long and mild, left whole", "zielone papryczki chili", "długie i łagodne, w całości"],
+   [200, "g", "water spinach", "in 5 cm lengths; or ordinary spinach", "szpinak wodny (kangkung)", "w kawałkach po 5 cm; albo zwykły szpinak"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [360, "g", "jasmine rice", "", "ryż jaśminowy", ""],
+   [540, "ml", "water", "for the rice", "woda", "do ryżu"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Bring the ribs to the boil", "Put the ribs in a large pot with the 2300 ml of water and bring slowly to the boil over medium heat, about 15 minutes. Skim off the grey foam until hardly any more rises, so that the broth stays clear."],
+   "pl": ["Zagotuj żeberka", "Włóż żeberka do dużego garnka, wlej 2300 ml wody i powoli zagotuj na średnim ogniu, co potrwa około 15 minut. Zbieraj szarą pianę, aż prawie przestanie się pojawiać. Dzięki temu wywar będzie przejrzysty."]},
+  {"timer": 70,
+   "en": ["Simmer until tender", "Add the onion, tomatoes and 2 tablespoons of the fish sauce. Cover, leaving a gap, and simmer gently for 60–70 minutes, until the meat pulls away from the bone but does not yet fall off."],
+   "pl": ["Gotuj do miękkości", "Dodaj cebulę, pomidory i 2 łyżki sosu rybnego. Przykryj, zostawiając szparę, i gotuj na małym ogniu 60–70 minut. Mięso powinno łatwo odchodzić od kości, ale jeszcze się jej trzymać."]},
+  {"timer": 10,
+   "en": ["Soak the tamarind", "Ladle about 250 ml of the hot broth over the tamarind in a bowl and leave for 10 minutes. Mash it with a fork and push it through a sieve, scraping the thick pulp from underneath. Throw away the seeds and fibres."],
+   "pl": ["Przygotuj tamaryndowiec", "Do miski z tamaryndowcem wlej około 250 ml gorącego wywaru i odczekaj 10 minut. Rozgnieć go widelcem i przetrzyj przez sito, zbierając też gęsty miąższ od spodu. Pestki i włókna wyrzuć."]},
+  {"timer": 25,
+   "en": ["Cook the rice", "Rinse the rice, add 540 ml of water and bring to the boil. Cover, cook over the lowest heat for 12 minutes and leave to stand off the heat for 10 minutes."],
+   "pl": ["Ugotuj ryż", "Opłucz ryż, wlej 540 ml wody i zagotuj. Przykryj i gotuj 12 minut na najmniejszym ogniu, po czym zdejmij z palnika i zostaw na 10 minut pod pokrywką."]},
+  {"timer": 10,
+   "en": ["Add the daikon", "Stir most of the tamarind liquid into the soup and add the daikon. Simmer for 10 minutes, until a knife goes in easily. Taste, then add more tamarind until the soup is properly sour."],
+   "pl": ["Zakwaś i dodaj daikon", "Wlej do zupy większość płynu z tamaryndowca i wrzuć daikon. Gotuj 10 minut, aż nóż będzie wchodził w rzodkiew bez oporu. Spróbuj i dolewaj tamaryndowca, aż zupa zrobi się porządnie kwaśna."]},
+  {"timer": 5,
+   "en": ["Add the beans and okra", "Add the long beans, okra and whole chillies and cook for 5 minutes. The beans should be tender with a little bite, and the okra still bright and in one piece."],
+   "pl": ["Dorzuć fasolkę i okrę", "Dodaj fasolkę, okrę i całe papryczki, gotuj 5 minut. Fasolka ma być miękka, ale jędrna, a okra zielona i cała, bo rozgotowana zagęści zupę śluzem."]},
+  {"timer": 1,
+   "en": ["Add the greens and serve", "Stir in the water spinach and the last tablespoon of fish sauce and cook for 1 minute, just until wilted. Taste for salt. Serve very hot, with the rice in a separate bowl."],
+   "pl": ["Dodaj zieleninę i podaj", "Wrzuć szpinak wodny, wlej ostatnią łyżkę sosu rybnego i gotuj 1 minutę, tylko do zwiędnięcia liści. Sprawdź, czy zupa jest dość słona. Podawaj bardzo gorącą, z ryżem w osobnej miseczce."]}
+ ]
+}

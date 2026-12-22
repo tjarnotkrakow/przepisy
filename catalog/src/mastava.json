@@ -1,0 +1,75 @@
+{
+ "slug": "mastava",
+ "category": "Soup",
+ "country": "Uzbekistan",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 90, "rest": 5},
+ "serves": 6,
+ "kcal_est": 390,
+ "en": {
+  "title": "Mastava",
+  "subtitle": "Beef and rice soup with turnip, tomato, cumin and thick yoghurt",
+  "cuisine": "Uzbek",
+  "tags": ["one pot", "beef", "rice", "weeknight"],
+  "intro": "Think of it as a liquid plov: it starts the same way, with meat, onion and carrot fried in one pot. Then comes tomato, enough water for a soup, and just a handful of rice. It is everyday food, brick-red and smelling of cumin, with a cold spoonful of sour yoghurt that melts into the broth.",
+  "chef_tip": "Fry the tomato until the oil turns red before you add the water; that is where the colour comes from. The turnip gives a faint mustardy bite. Kohlrabi is a good stand-in if you cannot find it.",
+  "make_ahead": "Rice goes on swelling, so if you cook for two days, make the soup without it and boil the rice separately. Without the rice and potatoes it can also be frozen.",
+  "pairing": "Flatbread and green tea.",
+  "inspired_by": "Uzbek weekday lunches"
+ },
+ "pl": {
+  "title": "Mastawa",
+  "subtitle": "Zupa z wołowiną, ryżem, rzepą i pomidorami, z łyżką gęstego jogurtu",
+  "cuisine": "uzbecka",
+  "tags": ["z jednego garnka", "wołowina", "ryż", "na co dzień"],
+  "intro": "Można by ją nazwać płowem w wersji zupnej, bo zaczyna się tak samo: w jednym garnku smaży się mięso, cebulę i marchewkę. Potem dochodzą pomidory, woda i raptem garść ryżu. To zupa na zwykły dzień, ceglasta od pomidorów i pachnąca kuminem. Zimny, kwaśny jogurt każdy miesza z zupą dopiero w swoim talerzu.",
+  "chef_tip": "Zanim wlejesz wodę, smaż pomidory tak długo, aż olej zrobi się czerwony. Stąd bierze się kolor. Biała rzepa daje lekką ostrość, a gdy jej nie ma, weź kalarepę.",
+  "make_ahead": "Ryż w zupie stale pęcznieje. Jeśli gotujesz na dwa dni, ugotuj go osobno i dokładaj do talerzy. Bez ryżu i ziemniaków mastawę można zamrozić.",
+  "pairing": "Pszenny placek albo chlebek pita i zielona herbata.",
+  "inspired_by": "uzbecki obiad na co dzień"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [450, "g", "beef chuck", "in 1.5 cm dice", "łopatka wołowa", "w kostce 1,5 cm"],
+   [3, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [2, "", "onions", "about 250 g in total, diced", "cebule", "razem ok. 250 g, w kostce"],
+   [2, "", "carrots", "about 200 g in total, in 1 cm dice", "marchewki", "razem ok. 200 g, w kostce 1 cm"],
+   [150, "g", "turnips", "in 1 cm dice", "rzepa biała", "w kostce 1 cm"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [250, "g", "tomatoes", "peeled and chopped, or tinned", "pomidory", "obrane i pokrojone, mogą być z puszki"],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [1.5, "tsp", "cumin seeds", "lightly crushed", "kmin rzymski (kumin)", "lekko roztarty"],
+   [1, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [2000, "ml", "boiling water", "", "wrzątek", ""],
+   [300, "g", "potatoes", "in 1.5 cm dice", "ziemniaki", "w kostce 1,5 cm"],
+   [120, "g", "short-grain rice", "rinsed", "ryż krótkoziarnisty", "opłukany"],
+   [2.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [150, "g", "strained yoghurt", "suzma in Uzbek; thick Greek yoghurt will do", "labneh (odsączony jogurt)", "po uzbecku suzma; może być gęsty jogurt grecki"],
+   [20, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Brown the beef", "Heat the sunflower oil in a heavy 5-litre pot over high heat. Fry the beef for about 10 minutes, until its juices have boiled away and the dice are well browned."],
+   "pl": ["Obsmaż wołowinę", "W garnku z grubym dnem o pojemności 5 litrów rozgrzej olej na dużym ogniu. Smaż mięso około 10 minut, aż sok odparuje, a kostka porządnie się zrumieni."]},
+  {"timer": 10,
+   "en": ["Fry the vegetables", "Lower the heat to medium and add the onions. After 4 minutes add the carrots and turnips and fry for another 6 minutes, stirring now and then."],
+   "pl": ["Podsmaż warzywa", "Zmniejsz ogień do średniego i wrzuć cebulę. Po 4 minutach dodaj marchewki i rzepę, smaż jeszcze 6 minut i co jakiś czas zamieszaj."]},
+  {"timer": 7,
+   "en": ["Add tomato and spices", "Stir in the garlic, cumin and ground coriander, then the tomato purée and the tomatoes. Cook for 6–7 minutes, until the tomatoes fall apart and the oil on top is red."],
+   "pl": ["Dodaj pomidory i przyprawy", "Wmieszaj czosnek, kumin i mieloną kolendrę, a zaraz potem koncentrat i pomidory. Smaż 6–7 minut, aż pomidory się rozpadną, a olej na wierzchu zrobi się czerwony."]},
+  {"timer": 40,
+   "en": ["Simmer the soup", "Pour in the boiling water, add the salt and pepper and simmer over low heat for 40 minutes, partly covered, until the beef is almost tender."],
+   "pl": ["Gotuj zupę", "Wlej wrzątek, dodaj sól i pieprz. Gotuj 40 minut na małym ogniu, z uchyloną pokrywką, aż wołowina będzie prawie miękka."]},
+  {"timer": 22,
+   "en": ["Add potatoes and rice", "Add the potatoes and rice, stir once so that the rice does not stick, and cook for 20–22 minutes, until both are soft and the soup has thickened a little."],
+   "pl": ["Dodaj ziemniaki i ryż", "Dodaj ziemniaki i ryż, zamieszaj raz, żeby ryż nie przywarł. Gotuj 20–22 minuty, aż jedno i drugie zmięknie, a zupa trochę zgęstnieje."]},
+  {"timer": 5,
+   "en": ["Rest and serve", "Take the pot off the heat, cover and leave for 5 minutes. Taste for salt. Ladle into bowls, add a spoonful of strained yoghurt to each and scatter with fresh coriander."],
+   "pl": ["Odczekaj i podaj", "Zdejmij garnek z ognia, przykryj i odczekaj 5 minut. Sprawdź sól. Rozlej zupę do misek, do każdej włóż łyżkę odsączonego jogurtu i posyp świeżą kolendrą."]}
+ ]
+}

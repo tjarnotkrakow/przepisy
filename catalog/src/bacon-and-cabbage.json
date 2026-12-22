@@ -1,0 +1,73 @@
+{
+ "slug": "bacon-and-cabbage",
+ "category": "Main",
+ "country": "Ireland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 105, "rest": 0},
+ "serves": 6,
+ "kcal_est": 720,
+ "en": {
+  "title": "Bacon and Cabbage with Parsley Sauce",
+  "subtitle": "Boiled cured pork with savoy cabbage, floury potatoes and white parsley sauce",
+  "cuisine": "Irish",
+  "tags": ["pork", "family dinner", "potatoes", "high protein"],
+  "intro": "Corned beef and cabbage is what Irish emigrants cooked in America; at home in Ireland the joint is bacon, meaning cured pork loin or collar, not breakfast rashers. It is boiled gently, and the cabbage is cooked in the same salty water. Parsley sauce and floury potatoes that burst their skins finish the plate.",
+  "chef_tip": "Ask the butcher for raw cured, unsmoked pork. To cure it yourself, dissolve 80 g curing salt (peklosól) per 1 litre of water, cover the meat completely and keep it in the fridge for 7 days, turning it daily.",
+  "make_ahead": "Cooked bacon keeps for 3 days in the fridge and is very good cold with mustard. The sauce can be made a day ahead; reheat it slowly with a splash of milk. Fry leftover cabbage and potatoes together in butter.",
+  "pairing": "A pint of dry stout, or a cold glass of buttermilk.",
+  "inspired_by": "Irish farmhouse dinners"
+ },
+ "pl": {
+  "title": "Peklowany schab z kapustą po irlandzku",
+  "subtitle": "Bacon and cabbage: gotowane mięso z włoską kapustą, ziemniakami i sosem pietruszkowym",
+  "cuisine": "irlandzka",
+  "tags": ["wieprzowina", "rodzinny obiad", "ziemniaki", "dużo białka"],
+  "intro": "Na świecie za irlandzki klasyk uchodzi peklowana wołowina z kapustą, ale to danie irlandzkich emigrantów w Ameryce. W samej Irlandii gotuje się bacon, czyli peklowany schab albo karkówkę, w jednym dużym kawałku. W tej samej wodzie dochodzi włoska kapusta, więc nie trzeba jej już doprawiać. Do tego sypkie ziemniaki w mundurkach i biały sos z mnóstwem natki.",
+  "chef_tip": "Poproś rzeźnika o mięso surowe, peklowane i niewędzone. Możesz też zapeklować je w domu: rozpuść 80 g peklosoli w 1 litrze wody, zalej mięso, tak żeby było całe przykryte, i trzymaj 7 dni w lodówce. Codziennie je obracaj.",
+  "make_ahead": "Ugotowane mięso przechowasz w lodówce 3 dni, na zimno jest świetne z musztardą. Sos możesz zrobić dzień wcześniej i powoli odgrzać z odrobiną mleka. Resztę kapusty i ziemniaków odsmaż razem na maśle.",
+  "pairing": "Kufel stoutu albo szklanka zimnej maślanki.",
+  "inspired_by": "obiady na irlandzkiej wsi"
+ },
+ "ingredients": [
+  {"en": "For the bacon and vegetables", "pl": "Mięso i warzywa", "items": [
+   [1300, "g", "cured pork loin", "raw, unsmoked, boneless, in one piece; or cured collar", "peklowany schab", "surowy, niewędzony, bez kości, w jednym kawałku; albo peklowana karkówka"],
+   [null, "", "cold water", "for boiling the meat and potatoes", "zimna woda", "do gotowania mięsa i ziemniaków"],
+   [1, "", "onion", "about 150 g, halved", "cebula", "ok. 150 g, przekrojona na pół"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [1, "tsp", "black peppercorns", "", "ziarna czarnego pieprzu", ""],
+   [1200, "g", "floury potatoes", "of even size, scrubbed, skins on", "ziemniaki mączyste", "podobnej wielkości, wyszorowane, w skórce"],
+   [1, "tsp", "fine sea salt", "for the potatoes", "drobna sól morska", "do ziemniaków"],
+   [800, "g", "savoy cabbage", "cored, cut into 2 cm strips", "kapusta włoska", "bez głąba, w paskach szerokości 2 cm"],
+   [30, "g", "unsalted butter", "", "masło", ""]
+  ]},
+  {"en": "For the parsley sauce", "pl": "Sos pietruszkowy", "items": [
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [500, "ml", "whole milk", "warm", "mleko 3,2%", "ciepłe"],
+   [2, "tsp", "English mustard", "or Dijon", "musztarda angielska", "albo dijon"],
+   [30, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [0.25, "tsp", "ground white pepper", "", "biały pieprz mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Draw out the salt", "Put the meat in a large pot, cover with cold water and bring slowly to the boil. White, salty foam will rise. Pour the water away and rinse the pot. If the cure is strong, taste the second lot of water after 10 minutes and change it once more."],
+   "pl": ["Pozbądź się nadmiaru soli", "Włóż mięso do dużego garnka, zalej zimną wodą i powoli zagotuj. Na wierzch wypłynie biała, słona piana. Wylej wodę i wypłucz garnek. Jeśli mięso jest mocno zapeklowane, spróbuj nowej wody po 10 minutach gotowania i w razie potrzeby zmień ją jeszcze raz."]},
+  {"timer": 75,
+   "en": ["Simmer the bacon", "Cover the meat with fresh water and add the onion, bay leaves and peppercorns. Bring to the boil, then lower the heat and simmer gently for about 75 minutes, until the centre reaches 70°C and a skewer goes in easily. Hard boiling makes it dry."],
+   "pl": ["Ugotuj mięso", "Zalej schab świeżą wodą, dodaj cebulę, liście laurowe i pieprz. Gdy się zagotuje, zmniejsz ogień i gotuj około 75 minut, tak żeby tylko pyrkało. Mięso jest gotowe, kiedy ma w środku 70°C i patyczek wchodzi w nie bez oporu. Na dużym ogniu zrobi się suche."]},
+  {"timer": 25,
+   "en": ["Boil the potatoes", "About 35 minutes before the meat is done, put the potatoes in another pan, cover with cold water and add the salt. Boil for about 25 minutes, until tender. Drain, cover the pan with a clean tea towel and leave them to dry and turn fluffy."],
+   "pl": ["Ugotuj ziemniaki", "Mniej więcej 35 minut przed końcem gotowania mięsa zalej ziemniaki zimną wodą w drugim garnku i posól. Gotuj około 25 minut do miękkości. Odcedź, przykryj garnek czystą ściereczką i zostaw, żeby odparowały i zrobiły się sypkie."]},
+  {"timer": 8,
+   "en": ["Cook the cabbage", "Lift the bacon onto a board, cover with foil and let it rest. Take out 100 ml of the cooking liquid for the sauce. Scoop out the onion and bay leaves, bring the rest to the boil, add the cabbage and cook uncovered for 8 minutes, until tender and still green. Drain well and toss with the 30 g butter."],
+   "pl": ["Ugotuj kapustę", "Przełóż mięso na deskę, nakryj folią i daj mu odpocząć. Odlej 100 ml wywaru do sosu, z reszty wyłów cebulę i liście laurowe i mocno ją zagotuj. Wrzuć kapustę i gotuj 8 minut bez przykrycia, żeby zmiękła, ale została zielona. Dobrze ją odcedź i wymieszaj z 30 g masła."]},
+  {"timer": 8,
+   "en": ["Make the parsley sauce", "While the cabbage cooks, melt the 40 g butter in a small pan, stir in the flour and cook for 1 minute without browning. Whisk in the warm milk and the 100 ml of cooking liquid little by little. Simmer for 5 minutes, then add the mustard, white pepper and parsley. Taste before salting."],
+   "pl": ["Zrób sos", "Podczas gotowania kapusty rozpuść w rondelku 40 g masła, wsyp mąkę i mieszaj 1 minutę, uważając, żeby się nie zrumieniła. Po trochu wlewaj ciepłe mleko i 100 ml wywaru, cały czas ubijając trzepaczką. Gotuj 5 minut na małym ogniu, po czym dodaj musztardę, biały pieprz i natkę. Zanim dosolisz, spróbuj, bo wywar jest już słony."]},
+  {"timer": null,
+   "en": ["Slice and serve", "Cut the bacon across the grain into slices 1 cm thick. Serve on warm plates with the cabbage and potatoes, and pour the parsley sauce over the meat."],
+   "pl": ["Pokrój i podaj", "Pokrój mięso w poprzek włókien na plastry grubości 1 cm. Ułóż na podgrzanych talerzach z kapustą i ziemniakami i polej sosem pietruszkowym."]}
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "slug": "oscypek-z-zurawina",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 10, "rest": 0},
+ "serves": 4,
+ "kcal_est": 500,
+ "en": {
+  "title": "Grilled Oscypek with Cranberry",
+  "subtitle": "Smoked sheep's cheese from the Tatras, hot off the grill, with cranberry and walnuts",
+  "cuisine": "Polish",
+  "tags": ["cheese", "grill", "quick", "smoky"],
+  "intro": "On Krupówki, the main street of Zakopane, the smell of this cheese on the grill follows you from stall to stall. Oscypek is salty, smoky and firm enough to squeak between the teeth; heat softens it without making it run. Sour-sweet cranberry is the usual partner, and here a few rocket leaves and rye bread turn a street snack into a starter.",
+  "chef_tip": "Do not cut the slices thinner than 1 cm, or they will dry out before they soften. Real oscypek is made from spring to autumn; in winter buy gołka, a similar smoked cheese made from cow's milk.",
+  "make_ahead": "Nothing to do in advance except toasting the walnuts, up to a week ahead. Grilled cheese hardens as it cools, so put it on when everyone is at the table.",
+  "pairing": "Tea with a splash of raspberry syrup, or a smoky dark beer.",
+  "inspired_by": "the grill stalls of Zakopane"
+ },
+ "pl": {
+  "title": "Oscypek z żurawiną",
+  "subtitle": "Grillowany owczy ser z Podhala z rukolą, orzechami i żytnią grzanką",
+  "cuisine": "polska",
+  "tags": ["ser", "z grilla", "szybkie", "z nutą dymu"],
+  "intro": "Kto był w Zakopanem, ten zna zapach oscypka z rusztu na Krupówkach. Ciepły ser mięknie, ale się nie rozlewa, jest słony i mocno pachnie dymem, więc dobrze mu robi łyżka kwaśno-słodkiej żurawiny. Z garścią rukoli i grzanką z żytniego chleba jest z tego porządna przystawka, gotowa w 20 minut.",
+  "chef_tip": "Nie krój sera cieniej niż na 1 cm, bo wyschnie, zanim zmięknie. Prawdziwy oscypek robi się od wiosny do jesieni. Zimą kup gołkę, czyli podobny wędzony ser z mleka krowiego.",
+  "make_ahead": "Wcześniej możesz tylko uprażyć orzechy, nawet na tydzień do przodu. Ser grilluj, kiedy goście siedzą już przy stole, bo stygnąc, twardnieje.",
+  "pairing": "Herbata z sokiem malinowym albo ciemne piwo, najlepiej lekko wędzone.",
+  "inspired_by": "stragany z grillowanym serem w Zakopanem"
+ },
+ "ingredients": [
+  {"en": "For the cheese", "pl": "Ser i grzanki", "items": [
+   [320, "g", "oscypek", "or gołka, cut into 8 slices 1 cm thick", "oscypek", "albo gołka, pokrojony w 8 plastrów grubości 1 cm"],
+   [120, "g", "rye bread", "4 thin slices", "chleb żytni", "4 cienkie kromki"],
+   [1, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [80, "g", "cranberry preserve", "not too sweet", "konfitura z żurawiny", "niezbyt słodka"]
+  ]},
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [30, "g", "walnuts", "", "orzechy włoskie", ""],
+   [60, "g", "rocket", "washed and dried", "rukola", "umyta i osuszona"],
+   [1, "tsp", "lemon juice", "", "sok z cytryny", ""],
+   [1, "pinch", "black pepper", "", "czarny pieprz mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 3,
+   "en": ["Toast the walnuts", "Heat a dry griddle pan over a medium heat and toast the walnuts for 3 minutes, shaking the pan, until fragrant. Tip onto a board and chop roughly."],
+   "pl": ["Upraż orzechy", "Rozgrzej suchą patelnię grillową na średnim ogniu i praż orzechy 3 minuty, potrząsając patelnią, aż zaczną pachnieć. Przesyp na deskę i grubo posiekaj."]},
+  {"timer": 2,
+   "en": ["Toast the bread", "Brush the bread very lightly with 1 teaspoon of the oil and toast it in the same pan for 1 minute on each side, until striped. Cut each slice in half."],
+   "pl": ["Opiecz chleb", "Kromki cieniutko posmaruj 1 łyżeczką oleju i opiecz na tej samej patelni, po 1 minucie z każdej strony, aż pojawią się paski. Przekrój każdą na pół."]},
+  {"timer": null,
+   "en": ["Dress the rocket", "Toss the rocket with the lemon juice, 1 teaspoon of the oil and a pinch of pepper. Leave out the salt: the cheese has plenty."],
+   "pl": ["Dopraw rukolę", "Rukolę wymieszaj z sokiem z cytryny, 1 łyżeczką oleju i szczyptą pieprzu. Soli nie dodawaj, bo w serze jest jej pod dostatkiem."]},
+  {"timer": 4,
+   "en": ["Grill the cheese", "Turn the heat up to medium-high. Pat the cheese dry, brush it with the last teaspoon of oil and grill for 1.5–2 minutes on each side. Turn it only once, when the stripes are dark golden and the slice bends slightly on the spatula."],
+   "pl": ["Zgrilluj ser", "Zwiększ ogień. Plastry sera osusz, posmaruj ostatnią łyżeczką oleju i grilluj po 1,5–2 minuty z każdej strony. Obróć je tylko raz, kiedy paski będą ciemnozłote, a plaster lekko ugnie się na łopatce."]},
+  {"timer": null,
+   "en": ["Serve at once", "Divide the rocket and toast between four plates and lay 2 slices of hot cheese on each. Spoon the cranberry preserve on top, scatter with walnuts and eat straight away."],
+   "pl": ["Podaj od razu", "Rozłóż rukolę i grzanki na czterech talerzach, na każdym połóż po 2 plastry gorącego sera. Na wierzch daj żurawinę, posyp orzechami i jedz, póki ser jest miękki."]}
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "ginisang-munggo",
+ "category": "Soup",
+ "country": "Philippines",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 65, "rest": 0},
+ "serves": 6,
+ "kcal_est": 410,
+ "en": {
+  "title": "Ginisang Munggo",
+  "subtitle": "Thick mung bean soup with sautéed tomatoes, ginger, spinach and fried tofu",
+  "cuisine": "Filipino",
+  "tags": ["beans", "budget", "vegan", "high protein"],
+  "intro": "Friday is munggo day in the Philippines, a habit left over from meatless Fridays and strongest in Lent. The beans need no soaking and boil down into a thick, slightly earthy soup. Ginisa means sautéed: the flavour comes from garlic, onion, ginger and tomatoes cooked down in a separate pan. Many cooks add pork or shrimp; here it is crisp tofu.",
+  "chef_tip": "Add the tomatoes only when the beans are soft, because acid slows their cooking. Moringa leaves, called malunggay, are the classic green. If you find them frozen in an Asian shop, use 100 g instead of the spinach.",
+  "make_ahead": "Without the spinach and tofu the soup keeps for 4 days in the fridge and 3 months in the freezer. It sets almost solid when cold, so loosen it with water as you reheat it.",
+  "pairing": "Iced tea with lime, or a light lager.",
+  "inspired_by": "Friday home cooking in the Philippines"
+ },
+ "pl": {
+  "title": "Ginisang munggo",
+  "subtitle": "Gęsta zupa z fasoli mung z pomidorami, imbirem, szpinakiem i smażonym tofu",
+  "cuisine": "filipińska",
+  "tags": ["strączki", "tanie", "wegańskie", "dużo białka"],
+  "intro": "W piątek na Filipinach je się munggo. Zwyczaj wziął się z postnych piątków i do dziś najmocniej trzyma się w Wielkim Poście. Fasoli mung nie trzeba namaczać, a po godzinie robi się z niej zupa gęsta jak nasza grochówka. Smak daje jej ginisa, czyli czosnek, cebula, imbir i pomidory podsmażone osobno. Zamiast wieprzowiny albo krewetek jest tu chrupiące tofu.",
+  "chef_tip": "Pomidory dodaj dopiero do miękkiej fasoli, bo w kwaśnym wywarze gotuje się ona o wiele dłużej. Na Filipinach zamiast szpinaku daje się liście moringi (malunggay). Jeśli znajdziesz mrożone w sklepie azjatyckim, wystarczy 100 g.",
+  "make_ahead": "Zupa bez szpinaku i tofu wytrzyma 4 dni w lodówce i 3 miesiące w zamrażarce. Na zimno tężeje prawie na kamień, więc przy odgrzewaniu dolej wody.",
+  "pairing": "Mrożona herbata z limonką albo lekkie jasne piwo.",
+  "inspired_by": "piątkowa kuchnia domowa na Filipinach"
+ },
+ "ingredients": [
+  {"en": "For the beans", "pl": "Fasola", "items": [
+   [300, "g", "mung beans", "whole, green, rinsed", "fasola mung", "cała, zielona, opłukana"],
+   [1800, "ml", "vegetable stock", "low in salt", "bulion warzywny", "mało słony"]
+  ]},
+  {"en": "For the sautéed base", "pl": "Podsmażane warzywa", "items": [
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""],
+   [6, "", "garlic cloves", "finely chopped", "ząbków czosnku", "drobno posiekanych"],
+   [2, "", "onions", "chopped", "cebule", "posiekane"],
+   [20, "g", "fresh ginger", "cut into fine matchsticks", "świeży imbir", "pokrojony w cienkie słupki"],
+   [300, "g", "tomatoes", "chopped", "pomidory", "posiekane"],
+   [2, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [1, "tsp", "black pepper", "coarsely ground", "czarny pieprz mielony", "grubo zmielony"],
+   [200, "g", "spinach", "coarse stalks removed", "szpinak", "bez grubych łodyg"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "For the tofu", "pl": "Tofu", "items": [
+   [300, "g", "firm tofu", "pressed dry, in 1.5 cm cubes", "tofu twarde", "odciśnięte, pokrojone w kostkę 1,5 cm"],
+   [3, "tbsp", "neutral oil", "for frying", "olej o neutralnym smaku", "do smażenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 45,
+   "en": ["Boil the beans", "Bring the mung beans to the boil in the stock, skim off the foam and simmer, partly covered, for 40–45 minutes. The skins should have split and the beans should crush easily between your fingers."],
+   "pl": ["Ugotuj fasolę", "Zagotuj fasolę w bulionie, zbierz pianę i gotuj 40–45 minut na małym ogniu, pod uchyloną pokrywką. Łupinki powinny popękać, a ziarna dać się bez trudu rozgnieść w palcach."]},
+  {"timer": 10,
+   "en": ["Fry the tofu", "Meanwhile dry the tofu well with kitchen paper. Heat 3 tablespoons of oil in a non-stick pan over medium-high heat and fry the cubes for 8–10 minutes, turning, until golden and crisp on most sides. Drain on paper."],
+   "pl": ["Usmaż tofu", "Tymczasem dokładnie osusz tofu ręcznikiem papierowym. Na nieprzywierającej patelni rozgrzej 3 łyżki oleju na średnio dużym ogniu i smaż kostki 8–10 minut, obracając, aż będą złote i chrupiące. Osącz je na papierze."]},
+  {"timer": 7,
+   "en": ["Sauté garlic, onion and ginger", "Heat the other 2 tablespoons of oil in a second pan over medium heat. Stir the garlic for 1 minute, until pale gold, then add the onions and ginger and cook for 5–6 minutes, until soft."],
+   "pl": ["Podsmaż cebulę z imbirem", "Na drugiej patelni rozgrzej pozostałe 2 łyżki oleju. Smaż czosnek na średnim ogniu 1 minutę, aż lekko się zezłoci, potem dodaj cebulę i imbir. Po 5–6 minutach powinny być miękkie."]},
+  {"timer": 8,
+   "en": ["Cook down the tomatoes", "Add the tomatoes and black pepper and cook for about 8 minutes, pressing with a spoon, until they collapse into a thick sauce and the oil shows at the edges."],
+   "pl": ["Przesmaż pomidory", "Wrzuć pomidory i pieprz. Smaż około 8 minut, rozgniatając je łyżką, aż powstanie gęsty sos, a na brzegach pokaże się olej."]},
+  {"timer": 10,
+   "en": ["Combine and thicken", "Scrape the contents of the pan into the beans and add the soy sauce. Simmer for 10 minutes, crushing some of the beans against the side of the pot, until the soup is thick but still pours. Add a little water if it is too stiff."],
+   "pl": ["Połącz i zagęść", "Przełóż zawartość patelni do garnka z fasolą i wlej sos sojowy. Gotuj 10 minut na małym ogniu, rozgniatając część ziaren o ściankę. Zupa ma być gęsta, ale nadal lejąca, w razie czego dolej trochę wody."]},
+  {"timer": 2,
+   "en": ["Add the spinach and serve", "Stir in the spinach and cook for 1–2 minutes, until wilted. Season with salt to taste. Ladle into bowls and put the tofu on top at the last moment so that it stays crisp."],
+   "pl": ["Dodaj szpinak i podaj", "Wmieszaj szpinak i gotuj 1–2 minuty, aż zwiędnie. Dopraw solą do smaku. Rozlej zupę do misek, a tofu połóż na wierzchu w ostatniej chwili, żeby nie zmiękło."]}
+ ]
+}

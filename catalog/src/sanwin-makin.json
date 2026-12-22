@@ -1,0 +1,68 @@
+{
+ "slug": "sanwin-makin",
+ "category": "Dessert",
+ "country": "Myanmar",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 75, "rest": 150},
+ "serves": 12,
+ "kcal_est": 310,
+ "en": {
+  "title": "Sanwin Makin",
+  "subtitle": "Dense semolina and coconut cake with raisins and cardamom, cut into diamonds",
+  "cuisine": "Burmese",
+  "tags": ["cake", "coconut", "make ahead", "for guests"],
+  "intro": "Burmese tea shops cut this cake into diamonds and serve it with small cups of sweet tea. There is no baking powder in it: the semolina is toasted, cooked with coconut milk to a stiff porridge and only then baked, so the slice is moist and firm, closer to a set pudding than to a sponge. The browned seeds on top are the best part.",
+  "chef_tip": "Toast the semolina until it is really the colour of sand, as pale semolina gives a pale-tasting cake. Take the pan off the heat before the eggs go in and beat fast, or you will get scrambled egg in the porridge.",
+  "make_ahead": "Bake it the day before: it cuts more cleanly and tastes more of coconut. It keeps for 4 days in the fridge; let the slices stand for 20 minutes before serving.",
+  "pairing": "Strong black tea with condensed milk.",
+  "inspired_by": "Burmese tea shops"
+ },
+ "pl": {
+  "title": "Sanwin makin",
+  "subtitle": "Zwarte ciasto z kaszy manny i mleczka kokosowego z rodzynkami i kardamonem",
+  "cuisine": "birmańska",
+  "tags": ["ciasto", "kokos", "do zrobienia wcześniej", "dla gości"],
+  "intro": "Sanwin makin to birmański krewny naszych ciast z kaszy manny, tyle że bez spodu i bez proszku do pieczenia. Kaszę najpierw się praży, potem gotuje z mleczkiem kokosowym na gęstą masę, a na końcu zapieka. Ciasto wychodzi wilgotne, zwarte, pachnące kardamonem, ze zrumienionym sezamem na wierzchu. W herbaciarniach kroi się je w romby i podaje do słodkiej herbaty z mlekiem.",
+  "chef_tip": "Nie bój się dobrze uprażyć kaszy, ma mieć kolor piasku. Z bladej wyjdzie mdłe ciasto. Jajka dodawaj po zdjęciu garnka z ognia i mieszaj szybko, żeby się nie ścięły.",
+  "make_ahead": "Upiecz ciasto dzień wcześniej: łatwiej się kroi i mocniej smakuje kokosem. W lodówce wytrzyma 4 dni, a przed podaniem niech postoi 20 minut na blacie.",
+  "pairing": "Mocna czarna herbata ze słodzonym mlekiem skondensowanym.",
+  "inspired_by": "birmańskie herbaciarnie"
+ },
+ "ingredients": [
+  {"en": "For the cake", "pl": "Ciasto", "items": [
+   [250, "g", "semolina", "", "kasza manna", ""],
+   [400, "ml", "coconut milk", "full fat, 1 tin", "mleczko kokosowe", "pełnotłuste, 1 puszka"],
+   [450, "ml", "water", "", "woda", ""],
+   [200, "g", "granulated sugar", "", "cukier", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [110, "g", "unsalted butter", "cubed, 10 g of it for the tin", "masło", "pokrojone w kostkę, z tego 10 g do formy"],
+   [3, "", "eggs", "medium, at room temperature", "jajka", "rozmiar M, w temperaturze pokojowej"],
+   [1, "tsp", "ground cardamom", "", "kardamon mielony", ""],
+   [100, "g", "raisins", "", "rodzynki", ""]
+  ]},
+  {"en": "For the top", "pl": "Na wierzch", "items": [
+   [2, "tbsp", "sesame seeds", "or white poppy seeds", "sezam", "albo biały mak"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Toast the semolina", "Stir the semolina in a wide heavy pot over medium heat for 8–10 minutes, without oil, until it is the colour of light sand and smells of toast. Tip it into a bowl and leave it to cool for a few minutes."],
+   "pl": ["Upraż kaszę", "Wsyp kaszę do szerokiego suchego garnka z grubym dnem i praż na średnim ogniu 8–10 minut, cały czas mieszając. Ma nabrać koloru jasnego piasku i pachnieć grzanką. Przesyp ją do miski i chwilę przestudź."]},
+  {"timer": 30,
+   "en": ["Soak it", "Stir the coconut milk, water, sugar and salt into the semolina until there are no lumps. Leave for 30 minutes, so the grains swell and do not turn gritty in the cake."],
+   "pl": ["Namocz kaszę", "Wlej do kaszy mleczko kokosowe i wodę, wsyp cukier i sól i mieszaj, aż nie będzie grudek. Odstaw na 30 minut. Kasza napęcznieje i nie będzie potem chrzęścić w cieście."]},
+  {"timer": 12,
+   "en": ["Cook the porridge", "Heat the oven to 165°C fan. Butter a 20 × 20 cm tin with 10 g of the butter. Pour the semolina mixture back into the pot and stir over medium-low heat for 10–12 minutes, until it is thick and comes away from the sides. Beat in the remaining 100 g of butter a few cubes at a time."],
+   "pl": ["Ugotuj masę", "Nagrzej piekarnik do 165°C z termoobiegiem. Formę 20 × 20 cm wysmaruj 10 g masła. Przelej kaszę z powrotem do garnka i gotuj na umiarkowanym ogniu 10–12 minut, mieszając, aż zgęstnieje i zacznie odchodzić od ścianek. Wmieszaj pozostałe 100 g masła, po kilka kostek."]},
+  {"timer": null,
+   "en": ["Add the eggs and raisins", "Take the pot off the heat and let it stand for 10 minutes. Beat the eggs, then work them into the porridge in three goes, stirring hard each time until smooth. Fold in the cardamom and raisins."],
+   "pl": ["Dodaj jajka i rodzynki", "Zdejmij garnek z ognia i odczekaj 10 minut. Roztrzep jajka i wlewaj je do masy na trzy razy, za każdym razem energicznie mieszając, aż będzie gładka. Na koniec dodaj kardamon i rodzynki."]},
+  {"timer": 50,
+   "en": ["Bake", "Spread the mixture in the tin, smooth the top with a wet spoon and scatter over the sesame seeds. Bake for 45–50 minutes, until the top is golden brown, the edges have shrunk from the tin and the middle feels firm when pressed."],
+   "pl": ["Upiecz ciasto", "Przełóż masę do formy, wygładź wierzch mokrą łyżką i posyp sezamem. Piecz 45–50 minut, aż wierzch się zrumieni, brzegi odejdą od formy, a środek będzie sprężysty pod palcem."]},
+  {"timer": 120,
+   "en": ["Cool and cut", "Leave the cake in the tin for at least 2 hours, as it is too soft to cut while warm. Slice it with a wet knife into strips and then on the diagonal, so that you get 12 diamond-shaped pieces; the trimmed corners belong to the cook."],
+   "pl": ["Ostudź i pokrój", "Zostaw ciasto w formie na co najmniej 2 godziny, bo ciepłe jest za miękkie do krojenia. Mokrym nożem pokrój je w pasy, a potem na ukos, tak żeby wyszło 12 rombów. Skrawki z rogów należą się temu, kto piekł."]}
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "tourtiere",
+ "category": "Main",
+ "country": "Canada",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 95, "rest": 75},
+ "serves": 8,
+ "kcal_est": 630,
+ "en": {
+  "title": "Tourtière",
+  "subtitle": "Québec Christmas pie of pork and beef with cinnamon, cloves and allspice",
+  "cuisine": "Canadian",
+  "tags": ["pie", "pork", "christmas", "make ahead"],
+  "intro": "In Québec families cut this pie at réveillon, the late supper on Christmas Eve after midnight mass. The spices are those of gingerbread, used so sparingly that you taste a warm, peppery meat filling and not a cake. Each region has its own version; around Montréal and Québec City it is made with fine mince and a little potato, which soaks up the juices and lets the pie slice cleanly.",
+  "chef_tip": "The filling must be cold when it goes into the pastry, otherwise the fat melts and the base turns soggy. Spread it on a tray and it cools in half the time.",
+  "make_ahead": "Assemble the pie a day ahead and keep it in the fridge, or freeze it unbaked for 2 months; bake from frozen at 170°C fan for about 80 minutes, until 74°C in the centre. A baked pie reheats well at 150°C.",
+  "pairing": "A light red such as Gamay, or dry cider.",
+  "inspired_by": "Christmas Eve suppers in Québec"
+ },
+ "pl": {
+  "title": "Tourtière",
+  "subtitle": "Bożonarodzeniowa tarta z Quebecu z mieloną wieprzowiną i wołowiną, cynamonem i goździkami",
+  "cuisine": "kanadyjska",
+  "tags": ["tarta i pieróg", "wieprzowina", "Boże Narodzenie", "do zrobienia wcześniej"],
+  "intro": "W Quebecu trafia na stół w Wigilię po pasterce, podczas późnej kolacji zwanej réveillon. Przyprawy są jak do piernika, ale dodaje się ich tyle co kot napłakał, więc mięso wychodzi korzenne, a nie słodkie. Co region, to inny przepis. W okolicach Montrealu i miasta Quebec do drobno mielonego mięsa dodaje się trochę ziemniaka, który wchłania soki, dzięki czemu kawałki tarty się nie rozpadają.",
+  "chef_tip": "Farsz musi być zupełnie zimny, zanim trafi do ciasta. Ciepły roztopi tłuszcz i spód rozmięknie. Rozłożony cienko na blasze wystygnie dwa razy szybciej.",
+  "make_ahead": "Złożoną tartę możesz trzymać noc w lodówce albo zamrozić na 2 miesiące. Zamrożonej nie rozmrażaj, tylko piecz około 80 minut w 170°C z termoobiegiem, aż w środku będzie miała 74°C. Upieczoną odgrzewaj w 150°C.",
+  "pairing": "Lekkie czerwone wino, na przykład gamay, albo wytrawny cydr.",
+  "inspired_by": "wigilijna kolacja w Quebecu"
+ },
+ "ingredients": [
+  {"en": "For the pastry", "pl": "Ciasto kruche", "items": [
+   [350, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "plus trochę do podsypania"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [120, "g", "unsalted butter", "cold, diced", "masło", "zimne, w kostce"],
+   [60, "g", "lard", "cold, or the same amount of butter", "smalec", "zimny, albo tyle samo masła"],
+   [90, "ml", "iced water", "", "woda z lodem", ""]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [500, "g", "pork mince", "from the shoulder", "mielona wieprzowina", "z łopatki"],
+   [300, "g", "beef mince", "", "mielona wołowina", ""],
+   [1, "", "onion", "large, about 200 g, finely chopped", "cebula", "duża, około 200 g, drobno posiekana"],
+   [2, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [200, "g", "floury potatoes", "peeled and finely grated", "ziemniaki mączyste", "obrane, starte na drobnych oczkach"],
+   [250, "ml", "beef stock", "", "bulion wołowy", ""],
+   [0.5, "tsp", "ground cinnamon", "", "cynamon mielony", ""],
+   [0.25, "tsp", "ground cloves", "", "goździki mielone", ""],
+   [0.25, "tsp", "ground allspice", "", "ziele angielskie mielone", ""],
+   [0.5, "tsp", "dried thyme", "", "suszony tymianek", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch i do podania", "items": [
+   [1, "", "egg", "beaten", "jajko", "roztrzepane"],
+   [160, "g", "tomato chutney", "or Québec fruit ketchup", "chutney pomidorowy", "albo ketchup z owocami, jak w Quebecu"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the pastry", "Mix the flour with 1 teaspoon of salt and rub in the butter and lard with your fingertips until the largest pieces are the size of peas. Sprinkle over the iced water and press together quickly. Divide into two discs, one slightly larger, wrap and keep in the fridge while you make the filling."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z 1 łyżeczką soli i rozetrzyj z nią w palcach masło i smalec, aż największe grudki będą jak ziarnka grochu. Skrop wodą z lodem i szybko zlep. Podziel na dwa krążki, jeden trochę większy, zawiń i trzymaj w lodówce, dopóki nie zrobisz farszu."]},
+  {"timer": 45,
+   "en": ["Cook the filling", "Put the pork, beef, onion, garlic, potatoes and stock in a wide pot. Add the cinnamon, cloves, allspice, thyme, pepper and the second teaspoon of salt. Bring to a simmer, breaking up the lumps with a fork, and cook over a low heat for 40–45 minutes, stirring often, until the liquid has gone and the mince is soft and thick."],
+   "pl": ["Ugotuj farsz", "Do szerokiego garnka włóż wieprzowinę, wołowinę, cebulę, czosnek i ziemniaki. Wlej bulion, dodaj cynamon, goździki, ziele angielskie, tymianek, pieprz i drugą łyżeczkę soli. Zagotuj, rozbijając grudki mięsa widelcem, i duś 40–45 minut na małym ogniu, często mieszając. Płyn ma odparować, a farsz zrobić się miękki i gęsty."]},
+  {"timer": 60,
+   "en": ["Cool it completely", "Taste the filling and add a pinch more spice or salt if it needs it. Spread it out on a tray and leave for about 60 minutes, first at room temperature and then in the fridge, until cold."],
+   "pl": ["Wystudź farsz", "Spróbuj farszu i w razie potrzeby dodaj szczyptę przypraw lub soli. Rozłóż go na blasze i studź około 60 minut, najpierw na blacie, potem w lodówce, aż będzie zimny."]},
+  {"timer": null,
+   "en": ["Line and fill the tin", "Heat the oven to 200°C fan. Roll the larger disc on a floured worktop to a 32 cm circle and line a pie tin 23 cm across and 4 cm deep. Pack in the cold filling and level it."],
+   "pl": ["Wyłóż formę", "Nagrzej piekarnik do 200°C z termoobiegiem. Większy krążek rozwałkuj na podsypanym blacie na koło o średnicy 32 cm i wyłóż nim formę do tarty o średnicy 23 cm i wysokości 4 cm. Włóż zimny farsz, lekko ubij i wyrównaj."]},
+  {"timer": null,
+   "en": ["Cover with the lid", "Roll the second disc to 26 cm, brush the rim of the pie with the beaten egg and lay the lid on top. Trim, press the edges together and crimp with a fork. Brush all over with egg and cut a few slits in the middle for the steam."],
+   "pl": ["Przykryj ciastem", "Drugi krążek rozwałkuj na 26 cm. Posmaruj brzeg tarty roztrzepanym jajkiem, połóż wierzch, odetnij nadmiar ciasta i zlep brzegi widelcem. Posmaruj całość jajkiem i natnij środek w kilku miejscach, żeby para miała którędy uchodzić."]},
+  {"timer": 45,
+   "en": ["Bake the pie", "Bake on the lowest shelf for 20 minutes, then lower the heat to 180°C and bake for 25 minutes more, until the crust is deep golden and juices bubble in the slits. Cover the edge with foil if it darkens too soon."],
+   "pl": ["Upiecz", "Wstaw tartę na najniższą półkę na 20 minut, potem zmniejsz temperaturę do 180°C i piecz jeszcze 25 minut. Wierzch ma być mocno złoty, a w nacięciach powinien bulgotać sok. Jeśli brzeg ciemnieje za szybko, osłoń go folią."]},
+  {"timer": 15,
+   "en": ["Rest and serve", "Leave the tourtière for 15 minutes so that the filling firms up. Cut into 8 slices and serve warm with a spoonful of tomato chutney each."],
+   "pl": ["Odstaw i podaj", "Odstaw tartę na 15 minut, żeby farsz stężał. Pokrój na 8 kawałków i podawaj ciepłą, z łyżką chutneya pomidorowego na porcję."]}
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "slug": "tonjiru",
+ "category": "Soup",
+ "country": "Japan",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 45, "rest": 0},
+ "serves": 4,
+ "kcal_est": 490,
+ "en": {
+  "title": "Tonjiru",
+  "subtitle": "Miso soup with pork belly, daikon, carrot, burdock and konnyaku",
+  "cuisine": "Japanese",
+  "tags": ["pork", "one pot", "winter", "vegetables"],
+  "intro": "Tonjiru means simply “pork soup”, but it is really a thick, filling version of miso soup: thin slices of belly, plenty of root vegetables and enough miso to season them all. In Japan it is cold-weather food, cooked at home and handed out from big pots at winter festivals. With a bowl of rice it makes a full dinner.",
+  "chef_tip": "Burdock root (gobo) is rarely sold outside Asian shops; parsnip or parsley root is a good stand-in, though sweeter. The same shops sell konnyaku, but you can leave it out or use a potato instead.",
+  "make_ahead": "It tastes even better the next day and keeps for 3 days in the fridge. Reheat it gently without boiling. Do not freeze it: konnyaku turns rubbery.",
+  "pairing": "A bowl of rice and hot green tea, or a glass of junmai sake.",
+  "inspired_by": "Japanese home cooking"
+ },
+ "pl": {
+  "title": "Tonjiru",
+  "subtitle": "Zupa miso z boczkiem, daikonem, marchewką, łopianem i konnyaku",
+  "cuisine": "japońska",
+  "tags": ["wieprzowina", "z jednego garnka", "zima", "warzywa"],
+  "intro": "Nazwa znaczy po prostu „zupa z wieprzowiną”, ale tonjiru to raczej gęsta, sycąca wersja zupy miso: cienkie plasterki boczku, dużo warzyw korzeniowych i tyle miso, żeby wszystko dobrze doprawić. W Japonii gotuje się ją, kiedy jest zimno – w domu albo w wielkich garach na zimowych festynach. Z miseczką ryżu wystarczy za cały obiad.",
+  "chef_tip": "Łopian (gobo) kupisz raczej tylko w sklepie azjatyckim. Zamiast niego weź pasternak albo korzeń pietruszki, tylko pamiętaj, że są słodsze. Konnyaku też szukaj w sklepie azjatyckim, ale możesz je pominąć albo zastąpić ziemniakiem.",
+  "make_ahead": "Następnego dnia jest jeszcze lepsza, a w lodówce postoi 3 dni. Odgrzewaj ją powoli i nie zagotowuj. Nie nadaje się do mrożenia, bo konnyaku robi się gumowate.",
+  "pairing": "Miseczka ryżu i gorąca zielona herbata albo kieliszek sake junmai.",
+  "inspired_by": "japońska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [300, "g", "pork belly", "skinless, thinly sliced, cut into 3 cm pieces", "surowy boczek", "bez skóry, w cienkich plasterkach, pokrojony na kawałki 3 cm"],
+   [1, "tbsp", "toasted sesame oil", "", "prażony olej sezamowy", ""],
+   [15, "g", "fresh ginger", "cut into matchsticks", "świeży imbir", "pokrojony w słupki"],
+   [2, "tbsp", "sake", "", "sake", ""],
+   [1500, "ml", "dashi", "home-made or from instant powder", "bulion dashi", "domowy albo z proszku"],
+   [200, "g", "daikon", "peeled, in 1 cm quarter-slices", "rzodkiew daikon", "obrana, w ćwierćplasterkach grubości 1 cm"],
+   [150, "g", "carrots", "peeled, in 1 cm half-slices", "marchewki", "obrane, w półplasterkach grubości 1 cm"],
+   [100, "g", "burdock root", "scrubbed, thinly sliced on the diagonal", "korzeń łopianu", "wyszorowany, cienko pokrojony po skosie"],
+   [200, "g", "konnyaku", "torn into bite-size pieces", "konnyaku", "porwane na małe kawałki"],
+   [4, "tbsp", "white miso", "or half light, half red miso", "białe miso", "albo pół na pół białe i czerwone"],
+   [1, "tbsp", "soy sauce", "", "sos sojowy", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "", "spring onions", "finely sliced", "dymki", "cienko pokrojone"],
+   [null, "", "shichimi togarashi", "to serve", "shichimi togarashi", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 2,
+   "en": ["Prepare the burdock and konnyaku", "Put the sliced burdock in cold water so that it does not brown, and drain just before using. Boil the konnyaku in a small pan of water for 2 minutes to get rid of its smell, then drain. Torn edges soak up more flavour than cut ones."],
+   "pl": ["Przygotuj łopian i konnyaku", "Pokrojony łopian wrzuć do zimnej wody, żeby nie ściemniał, i odcedź tuż przed użyciem. Konnyaku gotuj 2 minuty w małym garnku z wodą, żeby straciło swój specyficzny zapach, i odcedź. Porwane chłonie więcej smaku niż krojone."]},
+  {"timer": 5,
+   "en": ["Fry the pork", "Heat the sesame oil in a heavy pot over medium-high heat. Add the pork belly and fry for about 5 minutes, stirring, until it starts to brown and some of the fat has run out."],
+   "pl": ["Podsmaż boczek", "W garnku z grubym dnem rozgrzej olej sezamowy na średnio dużym ogniu. Wrzuć boczek i smaż około 5 minut, mieszając, aż zacznie się rumienić i puści trochę tłuszczu."]},
+  {"timer": 3,
+   "en": ["Add the vegetables", "Add the ginger, daikon, carrot, burdock and konnyaku and fry for 2–3 minutes, until the vegetables are glossy with fat. Pour in the sake and scrape up anything stuck to the bottom."],
+   "pl": ["Dodaj warzywa", "Dorzuć imbir, daikon, marchewkę, łopian i konnyaku i smaż 2–3 minuty, aż warzywa pokryją się tłuszczem. Wlej sake i zeskrob to, co przywarło do dna."]},
+  {"timer": 25,
+   "en": ["Simmer the soup", "Pour in the dashi and bring to the boil, then skim off the foam. Turn the heat to low, cover partly and simmer for 20–25 minutes, until the daikon is translucent and the burdock soft."],
+   "pl": ["Gotuj zupę", "Wlej dashi, zagotuj i zbierz pianę. Zmniejsz ogień do małego i gotuj 20–25 minut pod uchyloną pokrywką, aż daikon zrobi się półprzezroczysty, a łopian miękki."]},
+  {"timer": null,
+   "en": ["Stir in the miso", "Take the pot off the heat. Mix the miso with a ladleful of hot soup until smooth, pour it back and add the soy sauce. Taste and add a little more miso if you like. From now on the soup must not boil, or the miso will lose its aroma."],
+   "pl": ["Dodaj miso", "Zdejmij garnek z ognia. Rozmieszaj miso na gładko z chochlą gorącej zupy, wlej z powrotem i dodaj sos sojowy. Spróbuj i w razie potrzeby dołóż trochę miso. Od tej chwili zupa nie może się zagotować, bo miso straci aromat."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle into deep bowls, making sure everyone gets some pork and some of each vegetable. Scatter with spring onions and put the shichimi togarashi on the table."],
+   "pl": ["Podaj", "Rozlej zupę do głębokich misek tak, żeby w każdej był boczek i wszystkie warzywa. Posyp dymką, a shichimi togarashi postaw na stole."]}
+ ]
+}

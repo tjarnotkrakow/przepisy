@@ -1,0 +1,78 @@
+{
+ "slug": "empanadas-tucumanas",
+ "category": "Starter",
+ "country": "Argentina",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 80, "cook": 100, "rest": 150},
+ "serves": 9,
+ "kcal_est": 490,
+ "en": {
+  "title": "Empanadas tucumanas",
+  "subtitle": "Baked beef empanadas with cumin, spring onion and egg in lard pastry",
+  "cuisine": "Argentine",
+  "tags": ["pastry", "beef", "oven", "party"],
+  "intro": "Tucumán, in north-western Argentina, takes its empanadas seriously and holds a national festival for them every year. The beef is cut with a knife, never minced, and there are no potatoes, raisins or olives. A good one drips when you bite it, so people eat them standing with their feet apart and a wedge of lemon in hand.",
+  "chef_tip": "The juice comes from the stock and lard, which set in the cold filling and melt in the oven. Fill the discs only with chilled meat, or the pastry will tear and leak.",
+  "make_ahead": "The filling is best made the day before. Freeze the shaped raw empanadas for up to 2 months and bake them from frozen, 5 minutes longer.",
+  "pairing": "A Torrontés or a young Malbec from the Argentine north-west; beer is fine too.",
+  "inspired_by": "home baking in Tucumán"
+ },
+ "pl": {
+  "title": "Empanadas tucumanas",
+  "subtitle": "Pieczone pierogi z siekaną wołowiną, kuminem, dymką i jajkiem, w cieście na smalcu",
+  "cuisine": "argentyńska",
+  "tags": ["wypieki", "wołowina", "z piekarnika", "na imprezę"],
+  "intro": "W Tucumán, na północnym zachodzie Argentyny, empanady traktuje się tak poważnie, że co roku mają własne ogólnokrajowe święto. Mięso sieka się nożem, nigdy nie miele, i nie dodaje się ani ziemniaków, ani rodzynek, ani oliwek. Porządna empanada kapie, dlatego je się ją na stojąco, w lekkim rozkroku, z cząstką cytryny w drugiej ręce.",
+  "chef_tip": "Soczystość bierze się z wywaru i smalcu, które w zimnym farszu tężeją, a w piekarniku znów się topią. Nakładaj tylko dobrze schłodzone mięso, bo ciepłe rozmoczy i podrze ciasto.",
+  "make_ahead": "Farsz najlepiej zrobić dzień wcześniej. Surowe, zlepione empanady można zamrozić na 2 miesiące i piec bez rozmrażania, o 5 minut dłużej.",
+  "pairing": "Torrontés albo młody malbec z północnego zachodu Argentyny, może być też piwo.",
+  "inspired_by": "domowe wypieki z Tucumán"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [600, "g", "flank steak", "in one piece", "łata wołowa", "w jednym kawałku"],
+   [2000, "ml", "water", "for cooking the meat", "woda", "do gotowania mięsa"],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [50, "g", "lard", "or beef dripping", "smalec", "albo łój wołowy"],
+   [2, "", "onions", "about 250 g in total, finely chopped", "cebule", "razem około 250 g, drobno posiekane"],
+   [1, "tbsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [2, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [0.5, "tsp", "chilli flakes", "", "płatki chili", ""],
+   [4, "", "spring onions", "finely sliced", "dymki", "drobno pokrojone"],
+   [2, "", "eggs", "hard-boiled, chopped", "jajka", "ugotowane na twardo, posiekane"],
+   [3, "tsp", "fine sea salt", "1 for the meat, 0.5 for the filling, 1.5 for the dough", "drobna sól morska", "1 do mięsa, 0,5 do farszu, 1,5 do ciasta"]
+  ]},
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "plus trochę do podsypywania"],
+   [100, "g", "lard", "melted", "smalec", "roztopiony"],
+   [220, "ml", "warm water", "", "ciepła woda", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "", "lemons", "cut into wedges", "cytryny", "pokrojone w cząstki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Simmer the beef", "Bring 2000 ml of water to the boil with the bay leaf and 1 tsp of salt. Add the flank and simmer gently for 60 minutes, until nearly tender. Cool the meat a little, keep 200 ml of the stock, and cut the beef by hand into 5 mm cubes."],
+   "pl": ["Ugotuj wołowinę", "Zagotuj 2000 ml wody z liściem laurowym i 1 łyżeczką soli. Włóż łatę i gotuj na małym ogniu 60 minut, aż będzie prawie miękka. Odlej i zachowaj 200 ml wywaru. Przestudzone mięso pokrój nożem w kostkę 5 mm."]},
+  {"timer": 15,
+   "en": ["Cook the filling", "Melt 50 g of lard and cook the onions over a medium heat for 8 minutes, until soft but pale. Take off the heat and stir in the paprika, cumin and chilli flakes, which burn easily. Add the beef, the 200 ml of stock and 0.5 tsp of salt, and simmer for 5 minutes. The mixture should be wet."],
+   "pl": ["Usmaż farsz", "Rozpuść 50 g smalcu i smaż cebulę na średnim ogniu 8 minut, aż zmięknie, ale się nie zrumieni. Zdejmij z ognia i wsyp paprykę, kumin i płatki chili, bo łatwo się przypalają. Dodaj mięso, 200 ml wywaru i 0,5 łyżeczki soli. Duś 5 minut. Farsz ma być mokry."]},
+  {"timer": 120,
+   "en": ["Chill it", "Stir in the spring onions, spread the filling in a shallow dish and leave to cool for 30 minutes. Chill for 2 hours, until the fat and juices have set. Keep the chopped eggs separate."],
+   "pl": ["Schłodź farsz", "Wmieszaj dymkę, rozłóż farsz w płaskim naczyniu i studź 30 minut. Wstaw do lodówki na 2 godziny, aż tłuszcz i sok stężeją. Posiekane jajka trzymaj osobno."]},
+  {"timer": 30,
+   "en": ["Make the dough", "Dissolve 1.5 tsp of salt in the warm water. Put the flour in a bowl, pour in the melted lard and the water and knead for 8–10 minutes, until smooth and firm. Wrap and rest for 30 minutes while the filling chills."],
+   "pl": ["Zagnieć ciasto", "Rozpuść 1,5 łyżeczki soli w ciepłej wodzie. Do mąki wlej roztopiony smalec i wodę i wyrabiaj 8–10 minut, aż ciasto będzie gładkie i zwarte. Zawiń je i odstaw na 30 minut, farsz w tym czasie się chłodzi."]},
+  {"timer": null,
+   "en": ["Roll out the discs", "Divide the dough into 18 pieces of about 45 g and roll them into balls. On a lightly floured surface, roll each one out to a disc 12–13 cm across and about 3 mm thick. Keep them covered with a cloth."],
+   "pl": ["Rozwałkuj krążki", "Podziel ciasto na 18 kawałków po około 45 g i uformuj kulki. Na lekko oprószonym blacie rozwałkuj każdą na krążek o średnicy 12–13 cm i grubości około 3 mm. Gotowe trzymaj pod ściereczką."]},
+  {"timer": null,
+   "en": ["Fill and crimp", "Put 2 tablespoons of cold filling, about 45 g, and a little egg on each disc. Moisten the edge, fold into a half-moon and press to seal. Starting at one corner, fold small pieces of the edge over one another to make a rope; in Tucumán they count 13 folds."],
+   "pl": ["Nadziej i zlep", "Na każdy krążek nałóż 2 łyżki zimnego farszu, czyli około 45 g, i trochę jajka. Zwilż brzeg, złóż na pół i mocno sklej. Zacznij od rogu i zawijaj brzeg małymi zakładkami, jedna na drugą, tak żeby powstała falbanka. W Tucumán zakładek ma być 13."]},
+  {"timer": 16,
+   "en": ["Bake until blistered", "Heat the oven to 230°C fan. Bake the empanadas on two lined trays for 14–16 minutes, swapping the trays halfway, until the pastry is blistered and browned in spots. Serve hot, 2 per person, with lemon wedges to squeeze into the filling."],
+   "pl": ["Upiecz na rumiano", "Rozgrzej piekarnik do 230°C z termoobiegiem. Piecz empanady na dwóch blachach z papierem 14–16 minut i w połowie zamień blachy miejscami. Ciasto ma mieć pęcherze i brązowe plamki. Podawaj gorące, po 2 na osobę, z cytryną do wyciskania na farsz."]}
+ ]
+}

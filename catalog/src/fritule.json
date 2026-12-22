@@ -1,0 +1,67 @@
+{
+ "slug": "fritule",
+ "category": "Dessert",
+ "country": "Croatia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 20, "rest": 30},
+ "serves": 8,
+ "kcal_est": 330,
+ "en": {
+  "title": "Fritule",
+  "subtitle": "Bite-sized doughnuts with raisins, rum and citrus zest, dusted with icing sugar",
+  "cuisine": "Croatian",
+  "tags": ["fritters", "christmas", "carnival", "street food"],
+  "intro": "All along the Croatian coast fritule mean Christmas Eve and carnival, and in December they are sold in paper cones at the Advent markets. Older recipes use yeast; this one relies on yoghurt and baking powder, so the batter is ready in half an hour. The outside is thin and crisp, the middle soft, with rum-soaked raisins and plenty of lemon and orange.",
+  "chef_tip": "Keep the dough balls to the size of a walnut. Larger ones brown before they are cooked in the middle, so fry one first, break it open and adjust the heat if needed.",
+  "make_ahead": "Eat them on the day they are fried, preferably warm. The batter can wait in the fridge for 2 hours but not overnight, because the baking powder loses its strength.",
+  "pairing": "Prošek or another sweet wine, or hot chocolate for children.",
+  "inspired_by": "Advent stalls in Split"
+ },
+ "pl": {
+  "title": "Fritule",
+  "subtitle": "Małe pączki z rodzynkami, rumem i skórką cytrusów, oprószone cukrem pudrem",
+  "cuisine": "chorwacka",
+  "tags": ["kotleciki i racuchy", "Boże Narodzenie", "karnawał", "street food"],
+  "intro": "Na chorwackim wybrzeżu smaży się je w Wigilię i w karnawale, a w grudniu sprzedaje na jarmarkach w papierowych rożkach. Dawniej robiono je na drożdżach. Te są na jogurcie i proszku do pieczenia, więc ciasto jest gotowe w pół godziny. Pachną rumem, cytryną i pomarańczą, a w smaku przypominają trochę nasze pączki serowe, tylko są lżejsze.",
+  "chef_tip": "Nabieraj porcje wielkości orzecha włoskiego. Większe zbrązowieją, zanim usmażą się w środku. Najpierw usmaż jedną na próbę, przełam ją i w razie potrzeby zmniejsz albo zwiększ ogień.",
+  "make_ahead": "Zjedz je tego samego dnia, najlepiej ciepłe. Ciasto może poczekać w lodówce 2 godziny, ale nie całą noc, bo proszek straci moc.",
+  "pairing": "Prošek albo inne słodkie wino, dla dzieci gorąca czekolada.",
+  "inspired_by": "adwentowe stragany w Splicie"
+ },
+ "ingredients": [
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [60, "g", "raisins", "", "rodzynki", ""],
+   [3, "tbsp", "dark rum", "or plum brandy", "ciemny rum", "albo śliwowica"],
+   [2, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [50, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [250, "g", "plain yoghurt", "thick, at room temperature", "jogurt naturalny", "gęsty, w temperaturze pokojowej"],
+   [2, "tsp", "lemon zest", "finely grated", "skórka otarta z cytryny", "drobno starta"],
+   [2, "tsp", "orange zest", "finely grated", "skórka otarta z pomarańczy", "drobno starta"],
+   [300, "g", "plain flour", "", "mąka pszenna", ""],
+   [2, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For frying and dusting", "pl": "Smażenie i posypka", "items": [
+   [800, "ml", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"],
+   [30, "g", "icing sugar", "", "cukier puder", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Soak the raisins", "Put the raisins in a small bowl, pour over the rum and leave for 15 minutes. Do not drain them: the rum goes into the batter too, where it also keeps the doughnuts from soaking up fat."],
+   "pl": ["Namocz rodzynki", "Zalej rodzynki rumem i zostaw na 15 minut. Nie odcedzaj: rum też trafi do ciasta, a pączki dzięki niemu wchłoną mniej tłuszczu."]},
+  {"timer": null,
+   "en": ["Beat the wet ingredients", "Whisk the eggs with the caster sugar for 2 minutes, until foamy. Stir in the yoghurt, lemon and orange zest and the raisins with their rum."],
+   "pl": ["Ubij jajka", "Ubijaj jajka z drobnym cukrem przez 2 minuty, aż się spienią. Wmieszaj jogurt, skórkę z cytryny i pomarańczy oraz rodzynki razem z rumem."]},
+  {"timer": 15,
+   "en": ["Add the flour and rest", "Sift in the flour, baking powder and salt and stir with a wooden spoon just until smooth. The batter should be thick and sticky and drop slowly from the spoon. Leave it for 15 minutes; small bubbles will appear on top."],
+   "pl": ["Dodaj mąkę i odstaw", "Przesiej do miski mąkę z proszkiem do pieczenia i solą. Mieszaj drewnianą łyżką tylko do uzyskania gładkiej masy. Ciasto powinno być gęste, klejące i powoli odrywać się od łyżki. Zostaw je na 15 minut, aż na wierzchu pokażą się pęcherzyki."]},
+  {"timer": 4,
+   "en": ["Fry in small batches", "Heat the sunflower oil to 170°C in a deep pan. Dip two teaspoons in the hot oil, scoop up a walnut of batter with one and push it off with the other. Fry about 10 at a time for 3–4 minutes. Most turn over by themselves; help the others, until all are evenly brown."],
+   "pl": ["Smaż partiami", "W głębokim garnku rozgrzej olej do 170°C. Zanurz w nim dwie łyżeczki, jedną nabierz porcję ciasta, a drugą zsuń ją do tłuszczu. Smaż po około 10 sztuk przez 3–4 minuty. Większość sama się obróci, resztę przewróć, żeby równo się zrumieniły."]},
+  {"timer": null,
+   "en": ["Drain and dust", "Lift the fritule onto kitchen paper and fry the rest of the batter; you should get about 40. Let them cool for a few minutes, sift over the icing sugar and serve warm, 5 per person."],
+   "pl": ["Odsącz i oprósz cukrem", "Wyłóż fritule na ręcznik papierowy i usmaż resztę ciasta. Powinno wyjść około 40 sztuk. Gdy trochę przestygną, oprósz je cukrem pudrem i podawaj ciepłe, po 5 na osobę."]}
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "jordskokkesuppe",
+ "category": "Soup",
+ "country": "Denmark",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 45, "rest": 0},
+ "serves": 4,
+ "kcal_est": 430,
+ "en": {
+  "title": "Jordskokkesuppe",
+  "subtitle": "Smooth Jerusalem artichoke soup with crisps, hazelnuts and chives",
+  "cuisine": "Danish",
+  "tags": ["creamy soup", "autumn", "winter", "vegetables"],
+  "intro": "Jerusalem artichokes taste like a cross between a potato and an artichoke heart, sweet with a nutty edge. Danes dig them from late autumn until the ground freezes and mostly turn them into this pale, smooth soup. The crisps on top come from the same tubers, so one bag of them is enough for the whole recipe.",
+  "chef_tip": "The inulin in Jerusalem artichokes can upset the stomach, so keep a first helping modest. Drop the peeled pieces into water with a little lemon at once, because they turn grey in minutes.",
+  "make_ahead": "The soup keeps for 3 days in the fridge; thin it with stock when you reheat it. Fry the crisps on the day and store them uncovered.",
+  "pairing": "A dry Chardonnay without much oak, or a brown ale.",
+  "inspired_by": "Danish winter cooking"
+ },
+ "pl": {
+  "title": "Jordskokkesuppe",
+  "subtitle": "Zupa krem z topinamburu z chipsami z tych samych bulw, orzechami laskowymi i szczypiorkiem",
+  "cuisine": "duńska",
+  "tags": ["zupa krem", "jesień", "zima", "warzywa"],
+  "intro": "Topinambur smakuje trochę jak ziemniak, a trochę jak karczoch, jest słodkawy i orzechowy. W Danii wykopuje się go od późnej jesieni, dopóki ziemia nie zamarznie, i najczęściej robi z niego właśnie taką gładką, jasną zupę. Kilka bulw odłóż na chipsy. Są cienkie, słone i znikają szybciej niż sama zupa, więc nie stawiaj ich za wcześnie na stole.",
+  "chef_tip": "Topinambur zawiera inulinę, po której brzuch potrafi się zbuntować, więc na pierwszy raz podaj mniejsze porcje. Obrane kawałki od razu wrzucaj do wody z odrobiną cytryny, bo szarzeją w parę minut.",
+  "make_ahead": "Zupa wytrzyma w lodówce 3 dni, tylko przy podgrzewaniu rozrzedź ją bulionem. Chipsy usmaż w dniu podania i trzymaj bez przykrycia.",
+  "pairing": "Chardonnay bez mocnej beczki albo brown ale.",
+  "inspired_by": "duńska kuchnia zimowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [700, "g", "Jerusalem artichokes", "", "topinambur", ""],
+   [150, "g", "floury potatoes", "peeled and diced", "ziemniaki mączyste", "obrane i pokrojone w kostkę"],
+   [1, "", "leek", "about 150 g, white part, sliced", "por", "około 150 g, biała część, w plasterkach"],
+   [2, "", "garlic cloves", "sliced", "ząbki czosnku", "w plasterkach"],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [900, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [100, "ml", "whipping cream", "", "śmietanka 30%", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [1, "tsp", "fine sea salt", "divided", "drobna sól morska", "podzielona"],
+   [0.25, "tsp", "ground white pepper", "", "biały pieprz mielony", ""]
+  ]},
+  {"en": "For the topping", "pl": "Na wierzch", "items": [
+   [40, "g", "hazelnuts", "", "orzechy laskowe", ""],
+   [200, "ml", "rapeseed oil", "for frying", "olej rzepakowy", "do smażenia"],
+   [10, "g", "chives", "finely snipped", "szczypiorek", "drobno posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Toast the hazelnuts", "Toast the hazelnuts in a dry pan over medium heat for 6–8 minutes, shaking it often, until they smell nutty and the skins crack. Rub off the skins in a cloth and chop the nuts roughly."],
+   "pl": ["Upraż orzechy", "Praż orzechy na suchej patelni na średnim ogniu 6–8 minut, często potrząsając, aż zaczną pachnieć, a skórki popękają. Zawiń je w ściereczkę, potrzyj, żeby skórki zeszły, i grubo posiekaj."]},
+  {"timer": null,
+   "en": ["Prepare the artichokes", "Scrub 100 g of the smoothest artichokes, leave the skin on and slice them paper-thin on a mandoline. Rinse the slices in cold water and dry them very well. Peel the other 600 g and cut into 2 cm pieces."],
+   "pl": ["Przygotuj topinambur", "Wybierz 100 g najgładszych bulw, wyszoruj je i razem ze skórką pokrój na mandolinie w plasterki cienkie jak papier. Opłucz w zimnej wodzie i bardzo dokładnie osusz. Pozostałe 600 g obierz i pokrój na kawałki wielkości 2 cm."]},
+  {"timer": null,
+   "en": ["Fry the crisps", "Heat the rapeseed oil to 160°C in a small, deep pan. Fry the slices a handful at a time for 2–3 minutes, until golden and no longer bubbling. Drain on kitchen paper and sprinkle with ¼ teaspoon of the salt."],
+   "pl": ["Usmaż chipsy", "W małym, głębokim rondlu rozgrzej olej do 160°C. Wrzucaj plasterki garściami i smaż 2–3 minuty, aż się zezłocą i przestaną bąbelkować. Osącz na papierze i posyp ¼ łyżeczki soli."]},
+  {"timer": 6,
+   "en": ["Soften the leek", "Melt the butter in a large pan over low heat. Add the leek and garlic and cook for 6 minutes, stirring now and then. They should turn soft and stay pale, or the soup will lose its light colour."],
+   "pl": ["Zeszklij por", "Rozpuść masło w dużym garnku na małym ogniu. Wrzuć por z czosnkiem i duś 6 minut, mieszając od czasu do czasu. Nie mogą się zrumienić, bo zupa zrobi się bura."]},
+  {"timer": 20,
+   "en": ["Simmer the vegetables", "Add the peeled artichokes, potatoes, stock and the remaining ¾ teaspoon of salt. Bring to the boil, cover and simmer for 20 minutes, until the artichokes fall apart when pressed with a spoon."],
+   "pl": ["Ugotuj warzywa", "Dodaj obrany topinambur, ziemniaki, bulion i pozostałe ¾ łyżeczki soli. Zagotuj, przykryj i gotuj 20 minut na małym ogniu, aż topinambur będzie się rozpadał pod naciskiem łyżki."]},
+  {"timer": null,
+   "en": ["Blend and finish", "Blend the soup until completely smooth, then stir in the cream, lemon juice and white pepper. Warm it through without boiling. If it is thicker than pouring cream, loosen it with a little hot water."],
+   "pl": ["Zmiksuj zupę", "Zmiksuj wszystko na zupełnie gładki krem, dodaj śmietankę, sok z cytryny i biały pieprz. Podgrzej, ale nie gotuj. Jeśli zupa jest gęstsza niż płynna śmietanka, dolej trochę gorącej wody."]},
+  {"timer": null,
+   "en": ["Serve with the crisps", "Ladle the soup into warm bowls. Top with the hazelnuts and chives, and add the artichoke crisps at the table, so they do not have time to soften."],
+   "pl": ["Podaj z chipsami", "Rozlej zupę do podgrzanych misek i posyp orzechami oraz szczypiorkiem. Chipsy dołóż już przy stole, żeby nie zdążyły zmięknąć."]}
+ ]
+}

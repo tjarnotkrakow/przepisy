@@ -1,0 +1,78 @@
+{
+ "slug": "milanesa-a-la-napolitana",
+ "category": "Main",
+ "country": "Argentina",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 55, "rest": 30},
+ "serves": 4,
+ "kcal_est": 1200,
+ "en": {
+  "title": "Milanesa a la napolitana",
+  "subtitle": "Breaded beef cutlet with ham, tomato sauce and melted mozzarella, with chips",
+  "cuisine": "Argentine",
+  "tags": ["beef", "fried", "cheese", "family dinner"],
+  "intro": "Naples has nothing to do with it: this is a Buenos Aires dish, the kind that hangs over the edge of the plate in every neighbourhood restaurant. Thin beef is soaked in egg with garlic and parsley, breaded, fried and then covered like a pizza with ham, tomato and mozzarella. Chips come with it as a matter of course.",
+  "chef_tip": "Keep the tomato sauce thick and leave a finger-wide rim of crumbs uncovered; that way the edge stays crisp under the cheese. Veal, pork loin or chicken breast can be used in the same way.",
+  "make_ahead": "The breaded raw cutlets keep for a day in the fridge, or 2 months in the freezer with baking paper between them. The sauce can be made 3 days ahead.",
+  "pairing": "A Malbec or Bonarda, or a cold beer; a simple tomato salad on the side.",
+  "inspired_by": "the bodegones of Buenos Aires"
+ },
+ "pl": {
+  "title": "Milanesa a la napolitana",
+  "subtitle": "Kotlet wołowy w panierce z szynką, sosem pomidorowym i zapieczoną mozzarellą, z frytkami",
+  "cuisine": "argentyńska",
+  "tags": ["wołowina", "smażone", "ser", "rodzinny obiad"],
+  "intro": "Z Neapolem nie ma nic wspólnego. To kotlet z Buenos Aires, z tych, które w dzielnicowych knajpach wystają poza talerz. Cienko rozbita wołowina leży najpierw w jajku z czosnkiem i natką, potem idzie do bułki i na patelnię, a na koniec zapieka się ją jak pizzę: z szynką, sosem pomidorowym i mozzarellą. Frytki są obowiązkowe.",
+  "chef_tip": "Sos odparuj porządnie, a wokół kotleta zostaw na palec odkrytej panierki, wtedy brzeg pozostanie chrupiący. Tak samo zrobisz kotlety z cielęciny, schabu albo piersi kurczaka.",
+  "make_ahead": "Surowe kotlety w panierce poleżą dzień w lodówce albo 2 miesiące w zamrażarce, przełożone papierem do pieczenia. Sos można ugotować 3 dni wcześniej.",
+  "pairing": "Malbec, bonarda albo zimne piwo, a obok zwykła sałatka z pomidorów.",
+  "inspired_by": "bodegones, dzielnicowe knajpy w Buenos Aires"
+ },
+ "ingredients": [
+  {"en": "For the milanesas", "pl": "Kotlety", "items": [
+   [600, "g", "beef topside", "in 4 thin slices, about 150 g each", "zrazowa wołowa", "w 4 cienkich plastrach, po około 150 g"],
+   [3, "", "eggs", "", "jajka", ""],
+   [2, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [2, "tbsp", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [2, "tsp", "fine sea salt", "1 for the meat, 0.5 for the sauce, 0.5 for the chips", "drobna sól morska", "1 do mięsa, 0,5 do sosu, 0,5 do frytek"],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [200, "g", "breadcrumbs", "", "bułka tarta", ""]
+  ]},
+  {"en": "For the topping", "pl": "Na wierzch", "items": [
+   [1, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "garlic clove", "sliced", "ząbek czosnku", "w plasterkach"],
+   [300, "g", "passata", "", "passata pomidorowa", ""],
+   [1.5, "tsp", "dried oregano", "", "suszone oregano", ""],
+   [120, "g", "cooked ham", "4 slices", "szynka gotowana", "4 plastry"],
+   [240, "g", "low-moisture mozzarella", "in thin slices", "mozzarella w bloku", "w cienkich plastrach"]
+  ]},
+  {"en": "For the chips and frying", "pl": "Frytki i smażenie", "items": [
+   [1000, "g", "floury potatoes", "peeled, in sticks 1 cm thick", "ziemniaki mączyste", "obrane, w słupkach grubości 1 cm"],
+   [1000, "ml", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Marinate the beef", "Beat the slices of beef to a thickness of 5 mm and snip the edges so that they do not curl. Beat the eggs with the grated garlic, parsley, pepper and 1 tsp of salt. Turn the meat in the mixture and leave in the fridge for 30 minutes."],
+   "pl": ["Zamarynuj mięso", "Rozbij plastry wołowiny na grubość 5 mm i ponacinaj brzegi, żeby się nie zwijały. Roztrzep jajka ze startym czosnkiem, natką, pieprzem i 1 łyżeczką soli. Obtocz mięso i wstaw w tej masie do lodówki na 30 minut."]},
+  {"timer": 15,
+   "en": ["Cook the sauce", "Fry the sliced garlic in the olive oil for 1 minute. Add the passata, 1 tsp of the oregano and 0.5 tsp of salt and simmer for 12–15 minutes, until the sauce is thick enough to stay on a spoon."],
+   "pl": ["Ugotuj sos", "Podsmaż plasterki czosnku na oliwie przez 1 minutę. Dodaj passatę, 1 łyżeczkę oregano i 0,5 łyżeczki soli. Gotuj na małym ogniu 12–15 minut, aż sos będzie tak gęsty, że nie spłynie z łyżki."]},
+  {"timer": null,
+   "en": ["Bread the cutlets", "Lift the beef out of the egg one slice at a time and press it firmly into the breadcrumbs on both sides, using the heel of your hand. Shake off loose crumbs, which would burn in the oil."],
+   "pl": ["Obtocz w bułce", "Wyjmuj mięso z jajka po jednym plastrze i mocno wciskaj w bułkę tartą z obu stron, najlepiej nasadą dłoni. Strząśnij nadmiar, bo luźna bułka przypala się w oleju."]},
+  {"timer": 12,
+   "en": ["Fry the chips once", "Rinse the potatoes and dry them thoroughly. Heat the sunflower oil to 150°C in a wide, deep pot, no more than half full. Fry the chips in 2 batches for 6 minutes each, until soft but pale, and drain."],
+   "pl": ["Usmaż frytki pierwszy raz", "Opłucz ziemniaki i dokładnie osusz. W szerokim, głębokim garnku, napełnionym najwyżej do połowy, rozgrzej olej do 150°C. Smaż frytki w 2 partiach po 6 minut, aż zmiękną, ale się nie zrumienią. Odsącz."]},
+  {"timer": 12,
+   "en": ["Fry the milanesas", "Raise the oil to 175°C. Fry the cutlets one at a time for about 3 minutes, turning once, until deep golden. Drain on a rack, not on paper, so that the underside stays crisp."],
+   "pl": ["Usmaż kotlety", "Podgrzej olej do 175°C. Smaż kotlety pojedynczo, po około 3 minuty, i raz odwróć. Mają być mocno złociste. Odkładaj je na kratkę, nie na papier, wtedy spód nie zmięknie."]},
+  {"timer": 5,
+   "en": ["Top and grill", "Heat the oven grill to 230°C. Lay the milanesas on a tray and cover each with a slice of ham, a quarter of the sauce and a quarter of the mozzarella. Sprinkle with the remaining oregano and grill for 4–5 minutes, until the cheese bubbles and browns in places."],
+   "pl": ["Zapiecz z serem", "Rozgrzej grill w piekarniku do 230°C. Ułóż kotlety na blasze, na każdym połóż plaster szynki, jedną czwartą sosu i jedną czwartą mozzarelli. Posyp resztą oregano i zapiekaj 4–5 minut, aż ser zacznie bulgotać i miejscami się zrumieni."]},
+  {"timer": 6,
+   "en": ["Finish the chips and serve", "While the cheese melts, heat the oil to 180°C and fry the chips again in 2 batches for about 3 minutes each, until crisp. Season with 0.5 tsp of salt and serve at once with the milanesas."],
+   "pl": ["Dosmaż frytki i podaj", "Gdy ser się topi, rozgrzej olej do 180°C i ponownie usmaż frytki w 2 partiach, po około 3 minuty, aż będą chrupiące. Posyp 0,5 łyżeczki soli i od razu podawaj z kotletami."]}
+ ]
+}

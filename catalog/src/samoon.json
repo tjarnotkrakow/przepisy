@@ -1,0 +1,76 @@
+{
+ "slug": "samoon",
+ "category": "Starter",
+ "country": "Iraq",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 20, "rest": 100},
+ "serves": 8,
+ "kcal_est": 420,
+ "en": {
+  "title": "Samoon",
+  "subtitle": "Diamond-shaped Iraqi bread rolls with sesame, served with white cheese and tomatoes",
+  "cuisine": "Iraqi",
+  "tags": ["bread", "breakfast", "sharing"],
+  "intro": "Every neighbourhood in Baghdad has a samoon bakery, and people buy the rolls by the bag, too hot to hold. The shape is unmistakable: fat in the middle, drawn to a point at both ends. A very hot stone makes them puff up almost hollow, with a thin crust and a chewy crumb, ready for cheese, falafel or a kebab.",
+  "chef_tip": "No stone? Heat an upturned heavy baking tray in the oven for the full 30 minutes. Do not press the middle flat when you shape the points, as the air in there makes the pocket.",
+  "make_ahead": "The dough can rise overnight in the fridge; shape it cold and give it 45 minutes instead of 30. Baked samoon freeze well and come back to life in 4 minutes at 200°C.",
+  "pairing": "Strong black tea with cardamom and sugar, the way it is drunk at an Iraqi breakfast.",
+  "inspired_by": "Neighbourhood bakeries of Baghdad"
+ },
+ "pl": {
+  "title": "Samoon",
+  "subtitle": "Irackie bułki w kształcie rombu, z sezamem, podane z białym serem i pomidorami",
+  "cuisine": "iracka",
+  "tags": ["pieczywo", "na śniadanie", "do dzielenia się"],
+  "intro": "Na śniadanie, do kebabu, do falafela: w Bagdadzie samoon kupuje się całymi siatkami, jeszcze tak gorący, że parzy w ręce. Bułka jest gruba pośrodku i spiczasta na obu końcach, więc z niczym się jej nie pomyli. Na mocno nagrzanym kamieniu rośnie jak balonik i w środku robi się prawie pusta. Skórkę ma cienką, miąższ sprężysty.",
+  "chef_tip": "Kamień zastąpi gruba blacha odwrócona do góry dnem, nagrzewana w piekarniku pełne 30 minut. Formując szpice, nie spłaszczaj środka, bo to powietrze z ciasta robi w bułce kieszeń.",
+  "make_ahead": "Ciasto może rosnąć całą noc w lodówce. Formuj je zimne i zamiast 30 daj mu 45 minut na drugie wyrastanie. Upieczone bułki dobrze się mrożą, wystarczą im potem 4 minuty w 200°C.",
+  "pairing": "Mocna czarna herbata z kardamonem i cukrem, jak na śniadanie w Iraku.",
+  "inspired_by": "osiedlowe piekarnie Bagdadu"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "strong white flour", "plus a little for dusting", "mąka pszenna chlebowa", "i trochę do podsypania"],
+   [7, "g", "instant dried yeast", "", "drożdże instant", ""],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [170, "ml", "whole milk", "lukewarm; 2 tbsp of it for brushing", "mleko 3,2%", "letnie, z tego 2 łyżki do smarowania"],
+   [190, "ml", "warm water", "", "ciepła woda", ""],
+   [2, "tbsp", "neutral oil", "", "olej o neutralnym smaku", ""]
+  ]},
+  {"en": "For the top", "pl": "Na wierzch", "items": [
+   [1, "tbsp", "sesame seeds", "", "sezam", ""],
+   [1, "tsp", "nigella seeds", "", "czarnuszka", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [320, "g", "Balkan white cheese", "sliced", "ser bałkański sałatkowy", "w plastrach"],
+   [500, "g", "tomatoes", "sliced", "pomidory", "w plastrach"],
+   [20, "g", "fresh mint", "in sprigs", "świeża mięta", "w gałązkach"],
+   [20, "g", "flat-leaf parsley", "in sprigs", "natka pietruszki", "w gałązkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Knead the dough", "Mix the flour, yeast, sugar and salt. Keep back 2 tablespoons of the milk and pour in the rest with the warm water and oil. Knead for 10 minutes to a soft, slightly tacky dough that pulls away from the bowl."],
+   "pl": ["Wyrób ciasto", "Wymieszaj mąkę, drożdże, cukier i sól. Odlej 2 łyżki mleka na później, a resztę wlej razem z ciepłą wodą i olejem. Wyrabiaj 10 minut, aż ciasto będzie miękkie i zacznie odchodzić od miski; może się odrobinę lepić."]},
+  {"timer": 60,
+   "en": ["Let it double", "Cover the bowl and leave in a warm place for about 60 minutes, until the dough has doubled in size."],
+   "pl": ["Odstaw do wyrośnięcia", "Przykryj miskę i postaw w cieple na mniej więcej 60 minut. Ciasto powinno podwoić objętość."]},
+  {"timer": 10,
+   "en": ["Divide and rest", "Turn the dough onto a lightly floured worktop, cut it into 8 pieces of about 110 g and roll them into balls. Cover with a cloth and leave for 10 minutes, so that they relax."],
+   "pl": ["Podziel na 8 części", "Przełóż ciasto na lekko podsypany blat, podziel na 8 kawałków po około 110 g i utocz kulki. Przykryj ściereczką na 10 minut, a łatwiej będzie je formować."]},
+  {"timer": 30,
+   "en": ["Shape the points", "Pat each ball into an oval about 12 cm long. Pinch and pull the two ends into points, leaving the middle about 2 cm thick. Put on two sheets of baking paper, cover and prove for 30 minutes. Set a baking stone in the oven and heat it to 250°C fan."],
+   "pl": ["Uformuj szpice", "Każdą kulkę spłaszcz na owal długości około 12 cm. Oba końce ściśnij palcami i wyciągnij w szpic, a środek zostaw gruby na 2 cm. Ułóż bułki na dwóch arkuszach papieru do pieczenia, przykryj i odstaw na 30 minut. W tym czasie włóż do piekarnika kamień i nagrzej go do 250°C z termoobiegiem."]},
+  {"timer": null,
+   "en": ["Brush and sprinkle", "Brush the rolls lightly with the reserved milk, without pressing the air out of them. Scatter over the sesame and nigella seeds."],
+   "pl": ["Posmaruj i posyp", "Delikatnie posmaruj bułki odłożonym mlekiem, tak żeby nie uciekło z nich powietrze. Posyp sezamem i czarnuszką."]},
+  {"timer": 20,
+   "en": ["Bake very hot", "Trim off any paper that sticks out, as it scorches at this heat. Slide the first sheet with 4 rolls onto the stone and bake for 9–10 minutes, until puffed and golden brown. They should sound hollow when tapped underneath. Bake the second batch in the same way."],
+   "pl": ["Upiecz w bardzo gorącym piekarniku", "Obetnij wystający papier, bo w tej temperaturze się przypala. Zsuń na kamień pierwszy arkusz z 4 bułkami i piecz 9–10 minut, aż mocno urosną i się zrumienią. Gdy popukasz je od spodu, powinny brzmieć głucho. Tak samo upiecz drugą partię."]},
+  {"timer": null,
+   "en": ["Serve them warm", "Let the rolls cool for 5 minutes under a cloth, which keeps the crust soft. Split them open and fill with the white cheese, tomatoes, mint and parsley."],
+   "pl": ["Podaj na ciepło", "Przykryj bułki ściereczką na 5 minut, wtedy skórka zostanie miękka. Potem je rozetnij i włóż do środka ser, pomidory, miętę i natkę."]}
+ ]
+}

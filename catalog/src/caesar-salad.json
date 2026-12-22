@@ -1,0 +1,66 @@
+{
+ "slug": "caesar-salad",
+ "category": "Starter",
+ "country": "Mexico",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 10, "rest": 0},
+ "serves": 4,
+ "kcal_est": 430,
+ "en": {
+  "title": "Caesar salad",
+  "subtitle": "Whole romaine leaves in an anchovy, lime and Parmesan dressing, with garlic croutons",
+  "cuisine": "Mexican",
+  "tags": ["salad", "cheese", "for guests", "quick"],
+  "intro": "Caesar salad comes from Tijuana, from the restaurant of the Italian immigrant Caesar Cardini, who served it in the 1920s to Americans crossing the border during Prohibition. There was no chicken in it and no bacon. The leaves are left whole, to be picked up by the stem, and the dressing is sharp, salty and garlicky, with lime instead of lemon.",
+  "chef_tip": "Cold, bone-dry leaves are half the salad: wash them an hour ahead, spin them and keep them in the fridge in a cloth. Water on the leaves makes the dressing slide off. The yolk is raw, so use a very fresh egg and dip it, still in its shell, in boiling water for 1 minute.",
+  "make_ahead": "The croutons keep for 2 days in a closed box. Make the dressing on the same day and leave it in the fridge until you toss the salad.",
+  "pairing": "A dry sparkling wine, or a crisp white from Baja California or the Loire.",
+  "inspired_by": "Caesar's restaurant in Tijuana"
+ },
+ "pl": {
+  "title": "Sałatka Cezar",
+  "subtitle": "Całe liście sałaty rzymskiej w sosie z anchois, limonki i parmezanu, z grzankami",
+  "cuisine": "meksykańska",
+  "tags": ["sałatka", "ser", "dla gości", "szybkie"],
+  "intro": "Z cesarzem nie ma nic wspólnego. Wymyślił ją w latach 20. XX wieku Cesare Cardini, włoski imigrant z restauracją w Tijuanie, do której w czasach prohibicji ściągali Amerykanie. W oryginale nie było kurczaka ani boczku, tylko całe liście, które bierze się do ręki za nasadę, grzanki i ostry od czosnku, słony sos z limonką zamiast cytryny.",
+  "chef_tip": "Liście muszą być zimne i zupełnie suche, inaczej sos z nich spłynie. Umyj je godzinę wcześniej, odwiruj i trzymaj w lodówce zawinięte w ściereczkę. Żółtko jest surowe, więc weź bardzo świeże jajko i zanurz je w skorupce na 1 minutę we wrzątku.",
+  "make_ahead": "Grzanki wytrzymają 2 dni w zamkniętym pudełku. Sos zrób tego samego dnia i do podania trzymaj w lodówce.",
+  "pairing": "Wytrawne wino musujące albo rześkie białe wino znad Loary.",
+  "inspired_by": "restauracja Caesar's w Tijuanie"
+ },
+ "ingredients": [
+  {"en": "For the salad", "pl": "Sałata i grzanki", "items": [
+   [2, "", "romaine lettuce", "hearts, about 300 g each", "sałaty rzymskie", "po około 300 g"],
+   [120, "g", "baguette", "a day old, in thin slices", "bagietka", "wczorajsza, w cienkich kromkach"],
+   [2, "tbsp", "olive oil", "for the croutons", "oliwa z oliwek", "do grzanek"]
+  ]},
+  {"en": "For the dressing", "pl": "Sos", "items": [
+   [2, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [6, "", "anchovy fillets", "in oil, drained", "filetów anchois", "odsączonych z oleju"],
+   [1, "", "egg yolk", "from a very fresh egg", "żółtko", "z bardzo świeżego jajka"],
+   [2, "tbsp", "lime juice", "", "sok z limonki", ""],
+   [1, "tsp", "Worcestershire sauce", "", "sos Worcestershire", ""],
+   [80, "ml", "extra virgin olive oil", "mild rather than bitter", "oliwa z oliwek extra virgin", "raczej łagodna niż gorzka"],
+   [50, "g", "Parmesan", "finely grated", "parmezan", "drobno starty"],
+   [0.5, "tsp", "black pepper", "freshly ground", "czarny pieprz mielony", "świeżo zmielony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the leaves", "Separate the romaine into leaves and keep them whole. Wash in cold water, spin and pat completely dry, then put them in the fridge until needed."],
+   "pl": ["Przygotuj sałatę", "Rozdziel sałatę rzymską na liście i zostaw je w całości. Umyj w zimnej wodzie, odwiruj, dokładnie osusz i włóż do lodówki."]},
+  {"timer": 10,
+   "en": ["Bake the croutons", "Heat the oven to 180°C fan. Brush the baguette slices with 2 tablespoons of olive oil, lay them on a tray and bake for 8–10 minutes, until golden and crisp right through. Halve one garlic clove and rub it over the hot toasts."],
+   "pl": ["Upiecz grzanki", "Rozgrzej piekarnik do 180°C z termoobiegiem. Kromki bagietki posmaruj 2 łyżkami oliwy, ułóż na blasze i piecz 8–10 minut, aż będą złote i chrupiące na wylot. Przekrój jeden ząbek czosnku i natrzyj nim gorące grzanki."]},
+  {"timer": null,
+   "en": ["Mash the garlic and anchovies", "Chop the second garlic clove, add the anchovies and crush both to a paste in a large salad bowl with the back of a fork. Stir in the egg yolk, lime juice, Worcestershire sauce and pepper."],
+   "pl": ["Rozetrzyj czosnek z anchois", "Drugi ząbek posiekaj, włóż z anchois do dużej miski, w której wymieszasz sałatkę, i rozetrzyj widelcem na pastę. Dodaj żółtko, sok z limonki, sos Worcestershire i pieprz, wymieszaj."]},
+  {"timer": null,
+   "en": ["Whisk in the oil", "Whisk hard and add the extra virgin oil, first drop by drop, then in a thin stream, until the dressing is as thick as single cream. Stir in half the Parmesan. If the dressing splits, whisk in a teaspoon of cold water."],
+   "pl": ["Wmieszaj oliwę", "Mieszaj energicznie trzepaczką i wlewaj oliwę extra virgin, najpierw po kropli, potem cienkim strumieniem, aż sos będzie gęsty jak śmietanka. Dodaj połowę parmezanu. Gdyby się zwarzył, wmieszaj łyżeczkę zimnej wody."]},
+  {"timer": null,
+   "en": ["Toss and serve", "Add the cold leaves to the bowl and turn them gently with your hands until each one is thinly coated. Lay them on 4 plates, add the croutons and scatter with the rest of the Parmesan. Eat straight away, before the leaves wilt."],
+   "pl": ["Wymieszaj i podaj", "Włóż zimne liście do miski i delikatnie obracaj je rękami, aż każdy pokryje się cienką warstwą sosu. Ułóż na 4 talerzach, dodaj grzanki i posyp resztą parmezanu. Jedz od razu, zanim sałata zwiędnie."]}
+ ]
+}

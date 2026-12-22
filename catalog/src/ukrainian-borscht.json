@@ -1,0 +1,84 @@
+{
+ "slug": "ukrainian-borscht",
+ "category": "Soup",
+ "country": "Ukraine",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 155, "rest": 15},
+ "serves": 6,
+ "kcal_est": 410,
+ "en": {
+  "title": "Ukrainian Borscht",
+  "subtitle": "Beetroot soup with beef, cabbage and potatoes, finished with garlic and dill",
+  "cuisine": "Ukrainian",
+  "tags": ["winter", "beef", "vegetables", "family dinner"],
+  "intro": "Every Ukrainian family has its own borscht and its own opinion on how thick it should be. This one starts with a slowly simmered beef broth, and the beetroot is braised separately with tomato and vinegar so that it keeps its colour. Crushed garlic and dill go in at the end. In 2022 UNESCO put the culture of cooking Ukrainian borscht on its list of heritage in need of safeguarding.",
+  "chef_tip": "Ukrainians eat borscht with pampushky, soft yeast rolls with garlic. For a quick version, warm small plain white rolls and brush them with oil mixed with crushed garlic, salt and dill.",
+  "make_ahead": "Borscht tastes even better the next day. It keeps for 3 days in the fridge; reheat it slowly without a hard boil and add fresh garlic and dill.",
+  "pairing": "Rye bread, bread kvass or a dark beer.",
+  "inspired_by": "Ukrainian home cooking"
+ },
+ "pl": {
+  "title": "Barszcz ukraiński",
+  "subtitle": "Zupa z buraków na wołowinie, z kapustą, ziemniakami, czosnkiem i koperkiem",
+  "cuisine": "ukraińska",
+  "tags": ["zima", "wołowina", "warzywa", "rodzinny obiad"],
+  "intro": "Każda ukraińska rodzina ma swój barszcz i swoje zdanie o tym, jak gęsty ma być. Ten gotuje się na wołowinie, a buraki dusi osobno, z koncentratem i octem, żeby nie straciły koloru. Roztarty czosnek i koperek dodaje się na końcu. W 2022 roku UNESCO wpisało kulturę gotowania ukraińskiego barszczu na listę dziedzictwa wymagającego pilnej ochrony.",
+  "chef_tip": "W Ukrainie barszcz je się z pampuszkami, czyli puszystymi bułeczkami drożdżowymi z czosnkiem. Najszybsza wersja: podgrzej kajzerki i posmaruj je olejem wymieszanym z roztartym czosnkiem, solą i koperkiem.",
+  "make_ahead": "Następnego dnia barszcz jest jeszcze lepszy. W lodówce postoi 3 dni. Podgrzewaj go powoli, bez gwałtownego gotowania, i dodaj świeży czosnek z koperkiem.",
+  "pairing": "Chleb żytni, kwas chlebowy albo ciemne piwo.",
+  "inspired_by": "ukraińska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [600, "g", "beef brisket", "in one piece, or beef short ribs on the bone", "mostek wołowy", "w kawałku, może być też szponder z kością"],
+   [2500, "ml", "cold water", "", "zimna woda", ""],
+   [1, "", "onion", "unpeeled, halved", "cebula", "w łupinie, przekrojona na pół"],
+   [1, "", "carrot", "", "marchewka", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [10, "", "black peppercorns", "", "ziarna czarnego pieprzu", ""],
+   [2, "tsp", "coarse sea salt", "", "gruba sól morska", ""]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [500, "g", "beetroot", "peeled, cut into matchsticks", "buraki", "obrane, pokrojone w słupki"],
+   [400, "g", "potatoes", "peeled, in 2 cm dice", "ziemniaki", "obrane, w kostce 2 cm"],
+   [250, "g", "white cabbage", "finely shredded", "biała kapusta", "cienko poszatkowana"],
+   [1, "", "onion", "diced", "cebula", "pokrojona w kostkę"],
+   [1, "", "carrot", "coarsely grated", "marchewka", "starta na grubych oczkach"],
+   [3, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [2, "tbsp", "red wine vinegar", "", "ocet z czerwonego wina", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "freshly ground", "czarny pieprz", "świeżo mielony"]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [3, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [15, "g", "fresh dill", "chopped", "koperek", "posiekany"],
+   [150, "g", "sour cream", "", "kwaśna śmietana 18%", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Simmer the broth", "Char the cut sides of the halved onion in a dry pan. Put the meat in a large pot, cover with the cold water and bring slowly to the boil, skimming off the foam. Add the charred onion, whole carrot, bay leaves, peppercorns and coarse salt. Simmer very gently, partly covered, for about 2 hours, until the meat is tender."],
+   "pl": ["Ugotuj wywar", "Przekrojoną cebulę opal na suchej patelni, przecięciem do dołu. Mięso włóż do dużego garnka, zalej zimną wodą i powoli zagotuj, zbierając szumowiny. Dodaj opaloną cebulę, całą marchewkę, liście laurowe, pieprz w ziarnach i grubą sól. Gotuj na małym ogniu, pod uchyloną pokrywką, około 2 godzin, aż mięso będzie miękkie."]},
+  {"timer": 15,
+   "en": ["Braise the beetroot", "Meanwhile, heat 2 tbsp of oil in a pan and fry the beetroot for 5 minutes. Stir in the tomato purée, vinegar and sugar, add a ladleful of broth, cover and braise over low heat for 15 minutes, until almost tender."],
+   "pl": ["Uduś buraki", "Tymczasem rozgrzej na patelni 2 łyżki oleju i smaż buraki 5 minut. Dodaj koncentrat, ocet i cukier, podlej chochlą wywaru, przykryj i duś na małym ogniu 15 minut, aż będą prawie miękkie."]},
+  {"timer": 8,
+   "en": ["Soften the onion and carrot", "In a second pan heat the remaining 1 tbsp of oil. Cook the diced onion and grated carrot over medium heat for about 8 minutes, until soft and lightly golden."],
+   "pl": ["Podsmaż cebulę z marchewką", "Na drugiej patelni rozgrzej pozostałą 1 łyżkę oleju. Podsmaż pokrojoną cebulę i startą marchewkę na średnim ogniu około 8 minut, aż zmiękną i lekko się zezłocą."]},
+  {"timer": 10,
+   "en": ["Cook the potatoes", "Lift out the meat and strain the broth back into the pot. Bring to the boil, add the potatoes and cook for 10 minutes. Meanwhile, take the meat off any bones and cut into bite-sized pieces."],
+   "pl": ["Ugotuj ziemniaki", "Wyjmij mięso, a wywar przecedź i wlej z powrotem do garnka. Zagotuj, wrzuć ziemniaki i gotuj 10 minut. W tym czasie oddziel mięso od kości (jeśli jest z kością) i pokrój na małe kawałki."]},
+  {"timer": 15,
+   "en": ["Add the vegetables and meat", "Add the cabbage, the onion and carrot, the beetroot with its juices and the meat. Simmer over low heat for 15 minutes, until the cabbage is tender. Do not let the soup boil hard after this point, or it will lose its red colour."],
+   "pl": ["Dodaj warzywa i mięso", "Dodaj kapustę, cebulę z marchewką, buraki z całym sosem i mięso. Gotuj na małym ogniu 15 minut, aż kapusta zmięknie. Od tej chwili barszcz nie może mocno wrzeć, bo straci czerwony kolor."]},
+  {"timer": 15,
+   "en": ["Finish and rest", "Crush the garlic with a pinch of salt and stir it in with the dill. Taste and season with salt and pepper; add a little more vinegar or sugar if it needs it. Cover and leave to stand off the heat for 15 minutes."],
+   "pl": ["Dopraw i odstaw", "Rozetrzyj czosnek ze szczyptą soli i dodaj do zupy razem z koperkiem. Spróbuj, dopraw solą i pieprzem, a w razie potrzeby odrobiną octu lub cukru. Przykryj, zdejmij z ognia i odstaw na 15 minut."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle the borscht into deep bowls and add a spoonful of sour cream to each. It should be so thick with vegetables that the spoon almost stands up."],
+   "pl": ["Podaj", "Rozlej barszcz do głębokich talerzy i do każdego dodaj łyżkę śmietany. Warzyw ma być tyle, żeby łyżka prawie stała."]}
+ ]
+}

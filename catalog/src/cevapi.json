@@ -1,0 +1,73 @@
+{
+ "slug": "cevapi",
+ "category": "Main",
+ "country": "Bosnia and Herzegovina",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 20, "rest": 720},
+ "serves": 4,
+ "kcal_est": 880,
+ "en": {
+  "title": "Sarajevski ćevapi",
+  "subtitle": "Small grilled beef and lamb kebabs in warm flatbread with raw onion and kaymak",
+  "cuisine": "Bosnian",
+  "tags": ["grill", "beef", "lamb", "street food"],
+  "intro": "In Sarajevo you order ćevapi by number: five or ten, always with onion. There are no herbs or breadcrumbs in the meat, only salt, pepper and a little garlic, so everything depends on fatty mince, a night in the fridge and a very hot grill. The bread is warmed on the same grate and soaks up the juices.",
+  "chef_tip": "Buy mince with about 20 percent fat; lean meat gives dry, crumbly ćevapi. Balkan shops sell somun, lepinja and kaymak. If you cannot find kaymak, mash 90 g mascarpone with 30 g feta.",
+  "make_ahead": "The seasoned meat needs its night in the fridge and can wait there for up to 24 hours. Freeze shaped raw ćevapi in one layer for up to 2 months and thaw them in the fridge before grilling.",
+  "pairing": "Cold drinking yoghurt or ayran, as in the grill houses of Sarajevo's old town.",
+  "inspired_by": "the grill houses of Baščaršija in Sarajevo"
+ },
+ "pl": {
+  "title": "Ćevapi po sarajewsku",
+  "subtitle": "Kotleciki z grilla z wołowiny i jagnięciny w ciepłym chlebku, z surową cebulą i kajmakiem",
+  "cuisine": "bośniacka",
+  "tags": ["z grilla", "wołowina", "jagnięcina", "street food"],
+  "intro": "W Sarajewie ćevapi zamawia się na sztuki: pięć albo dziesięć, zawsze z cebulą. Do mięsa nie dodaje się tu ziół ani bułki, tylko sól, pieprz i trochę czosnku. Dlatego mielone musi być tłuste, noc w lodówce obowiązkowa, a ruszt porządnie rozgrzany. Potem podgrzewa się na nim chlebki, żeby wciągnęły sok z mięsa.",
+  "chef_tip": "Kup mięso, które ma około 20 procent tłuszczu, bo z chudego wyjdą suche ćevapi, które będą się rozpadać. Somun, lepinję i kajmak znajdziesz w sklepach bałkańskich. Zamiast kajmaku możesz rozetrzeć 90 g mascarpone z 30 g fety.",
+  "make_ahead": "Doprawione mięso i tak musi spędzić noc w lodówce, a wytrzyma tam do 24 godzin. Uformowane surowe ćevapi zamroź w jednej warstwie, najwyżej na 2 miesiące. Przed grillowaniem rozmroź je w lodówce.",
+  "pairing": "Zimny jogurt pitny albo ajran, tak jak w barach na sarajewskiej starówce.",
+  "inspired_by": "bary z grillem na sarajewskiej Baščaršiji"
+ },
+ "ingredients": [
+  {"en": "For the ćevapi", "pl": "Ćevapi", "items": [
+   [600, "g", "beef mince", "about 20 percent fat, ideally chuck or neck", "mielona wołowina", "ok. 20 procent tłuszczu, najlepiej łopatka lub karkówka"],
+   [200, "g", "lamb mince", "or more beef", "mielona jagnięcina", "albo więcej wołowiny"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "rozgniecione"],
+   [80, "ml", "sparkling water", "cold", "woda gazowana", "zimna"],
+   [0.5, "tsp", "bicarbonate of soda", "", "soda oczyszczona", ""],
+   [1, "tbsp", "sunflower oil", "for the grill", "olej słonecznikowy", "do posmarowania rusztu"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "", "pitta breads", "thick, about 100 g each; use somun or lepinja if you can get them", "chlebki pita", "grube, po ok. 100 g; najlepszy będzie somun albo lepinja"],
+   [100, "ml", "beef stock", "hot", "bulion wołowy", "gorący"],
+   [2, "", "onions", "about 120 g each, finely chopped", "cebule", "po ok. 120 g, drobno posiekane"],
+   [120, "g", "kaymak", "", "kajmak bałkański (kaymak)", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Infuse the garlic water", "Stir the crushed garlic into the sparkling water and leave for 15 minutes, then strain and throw the garlic away. You want its aroma but no pieces, because they would burn on the grill. Stir the bicarbonate of soda into the strained water."],
+   "pl": ["Przygotuj wodę czosnkową", "Rozgnieciony czosnek zalej wodą gazowaną, odstaw na 15 minut, a potem przecedź. Czosnek wyrzuć: woda przejęła już jego smak, a kawałki tylko przypaliłyby się na ruszcie. W przecedzonej wodzie rozmieszaj sodę."]},
+  {"timer": null,
+   "en": ["Knead the meat", "Put the beef, lamb, salt and pepper in a large bowl and pour in the garlic water. Knead by hand for 5–7 minutes, as if it were dough, until the meat has taken up all the liquid and sticks to the sides of the bowl."],
+   "pl": ["Wyrób mięso", "Do dużej miski włóż wołowinę, jagnięcinę, sól i pieprz, wlej wodę czosnkową. Wyrabiaj ręką 5–7 minut, jak ciasto, aż mięso wchłonie cały płyn i zacznie się kleić do ścianek miski."]},
+  {"timer": 720,
+   "en": ["Chill overnight", "Press the meat flat to push out the air, cover and leave in the fridge for 12 hours. The salt and bicarbonate make it springy, so the ćevapi hold together without egg or breadcrumbs."],
+   "pl": ["Schłodź przez noc", "Ugnieć mięso, żeby pozbyć się powietrza, przykryj i wstaw do lodówki na 12 godzin. Dzięki soli i sodzie zrobi się sprężyste, a ćevapi będą się trzymać bez jajka i bułki tartej."]},
+  {"timer": null,
+   "en": ["Shape the ćevapi", "With wet hands, roll the cold meat into 40 small sausages of about 22 g, as long as a finger and 2 cm thick. Lay them on a tray and return them to the fridge while the grill heats up."],
+   "pl": ["Uformuj ćevapi", "Mokrymi dłońmi uformuj z zimnego mięsa 40 wałeczków po około 22 g, długości palca i grubości 2 cm. Ułóż je na tacy i wstaw z powrotem do lodówki, aż rozgrzeje się grill."]},
+  {"timer": 8,
+   "en": ["Grill over high heat", "Heat a charcoal grill or a cast-iron griddle pan until very hot and brush it with the sunflower oil. Grill the ćevapi in two batches for 7–8 minutes each, turning them often, until brown all over and 74°C in the middle. Move the first batch to a covered dish to keep warm."],
+   "pl": ["Grilluj na dużym ogniu", "Mocno rozgrzej grill węglowy albo żeliwną patelnię grillową i posmaruj olejem słonecznikowym. Grilluj ćevapi w dwóch partiach, po 7–8 minut każdą, często obracając, aż zrumienią się ze wszystkich stron, a w środku będą miały 74°C. Pierwszą partię przełóż do naczynia z pokrywką, żeby nie wystygła."]},
+  {"timer": 2,
+   "en": ["Warm the bread", "Split the breads along one side. Brush them with the hot beef stock and lay them on the grill, over the meat juices, for 1–2 minutes, until soft inside and lightly toasted outside."],
+   "pl": ["Podgrzej chlebki", "Rozetnij chlebki z jednej strony i posmaruj gorącym bulionem. Połóż je na ruszcie, tam gdzie smażyło się mięso, na 1–2 minuty, aż w środku zmiękną, a z wierzchu lekko się zrumienią."]},
+  {"timer": null,
+   "en": ["Fill and serve", "Tuck 10 ćevapi into each bread and serve at once, with a heap of chopped raw onion and a spoonful of kaymak next to it. The kaymak starts to melt as soon as it touches the hot meat."],
+   "pl": ["Napełnij i podaj", "Do każdego chlebka włóż po 10 ćevapi i od razu podawaj, z porcją surowej cebuli i łyżką kajmaku obok. Kajmak zacznie się topić, gdy tylko dotknie gorącego mięsa."]}
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "manti",
+ "category": "Main",
+ "country": "Turkey",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 120, "cook": 20, "rest": 30},
+ "serves": 4,
+ "kcal_est": 700,
+ "en": {
+  "title": "Mantı",
+  "subtitle": "Tiny lamb dumplings with garlic yoghurt, chilli butter and sumac",
+  "cuisine": "Turkish",
+  "tags": ["dumplings", "lamb", "family dinner"],
+  "intro": "Turkish mantı are far smaller than Polish pierogi or Italian ravioli; in Kayseri cooks take pride in fitting dozens on one spoon. This home version is a little larger, so you can finish it in an afternoon. The filling is just lamb, onion and a little spice, because most of the flavour comes from what goes on top: cool garlic yoghurt, hot butter with red pepper, sumac and mint.",
+  "chef_tip": "Ask someone to help, because folding goes much faster in pairs. Keep the dough you are not using under a bowl: once it dries out, the corners will not stick together.",
+  "make_ahead": "Freeze raw mantı in a single layer on a floured tray, then tip them into a bag. They keep for 2 months; cook from frozen, allowing 2 minutes longer.",
+  "pairing": "Ayran or strong black tea.",
+  "inspired_by": "The mantı of Kayseri in central Anatolia"
+ },
+ "pl": {
+  "title": "Mantı",
+  "subtitle": "Maleńkie pierożki z jagnięciną, polane jogurtem z czosnkiem i masłem z ostrą papryką",
+  "cuisine": "turecka",
+  "tags": ["pierożki", "jagnięcina", "rodzinny obiad"],
+  "intro": "Mantı są dużo mniejsze od naszych pierogów. W Kayseri gospodynie szczycą się tym, że na jednej łyżce mieszczą ich kilkadziesiąt. Te domowe są trochę większe, żeby dało się je ulepić w jedno popołudnie. W farszu jest tylko jagnięcina, cebula i trochę przypraw, bo najwięcej smaku dają dodatki: chłodny jogurt z czosnkiem, gorące masło z papryką, sumak i mięta.",
+  "chef_tip": "Poproś kogoś o pomoc, bo we dwie osoby lepi się znacznie szybciej. Ciasto, którego akurat nie używasz, trzymaj pod miską. Gdy obeschnie, rogi nie będą się sklejać.",
+  "make_ahead": "Surowe mantı zamroź w jednej warstwie na oprószonej mąką tacy, a potem przesyp do woreczka. Można je trzymać 2 miesiące. Gotuj bez rozmrażania, o 2 minuty dłużej.",
+  "pairing": "Ajran albo mocna czarna herbata.",
+  "inspired_by": "mantı z Kayseri w środkowej Anatolii"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [300, "g", "plain flour", "not strong bread flour", "mąka pszenna", "typ 500 lub 550"],
+   [1, "", "large egg", "", "duże jajko", ""],
+   [90, "ml", "warm water", "", "ciepła woda", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [30, "g", "plain flour", "for dusting", "mąka pszenna", "do podsypywania"]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [200, "g", "minced lamb", "", "mielona jagnięcina", ""],
+   [1, "", "onion", "small, about 80 g, finely grated and squeezed dry", "cebula", "mała, około 80 g, drobno starta i odciśnięta"],
+   [0.5, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [0.5, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [0.5, "tsp", "fine sea salt", "plus a pinch for the yoghurt", "drobna sól morska", "i szczypta do jogurtu"],
+   [0.5, "tsp", "black pepper", "freshly ground", "czarny pieprz", "świeżo mielony"]
+  ]},
+  {"en": "For cooking and serving", "pl": "Do gotowania i podania", "items": [
+   [1500, "ml", "beef stock", "or chicken stock", "bulion wołowy", "albo drobiowy"],
+   [500, "g", "full-fat yoghurt", "thick, at room temperature", "jogurt naturalny", "pełnotłusty, gęsty, w temperaturze pokojowej"],
+   [2, "", "garlic cloves", "finely grated", "ząbki czosnku", "drobno starte"],
+   [60, "g", "unsalted butter", "", "masło", ""],
+   [2, "tsp", "Aleppo pepper", "pul biber", "papryka Aleppo (pul biber)", "w płatkach"],
+   [null, "", "sumac", "to serve", "sumak", "do posypania"],
+   [null, "", "dried mint", "to serve", "suszona mięta", "do posypania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the dough", "Mix the flour and salt, make a well and add the egg and warm water. Knead for 8–10 minutes, until the dough is smooth and firm, clearly stiffer than for ordinary pierogi. Wrap it up and leave to rest for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z solą, zrób dołek, wbij jajko i wlej ciepłą wodę. Zagniataj 8–10 minut, aż ciasto będzie gładkie i zwarte, wyraźnie twardsze niż na zwykłe pierogi. Zawiń je w folię i odstaw na 30 minut."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Mix the lamb with the onion, cumin, paprika, salt and pepper and knead for a minute until it holds together. Put it in the fridge; cold filling is easier to divide into small pieces."],
+   "pl": ["Wyrób farsz", "Wymieszaj jagnięcinę z cebulą, kuminem, papryką, solą i pieprzem. Wyrabiaj minutę, aż masa zacznie się trzymać. Wstaw do lodówki, bo zimny farsz łatwiej dzielić na małe porcje."]},
+  {"timer": null,
+   "en": ["Roll and cut", "Divide the dough into 4 pieces and work with one at a time. Roll it out on a lightly floured surface to about 1 mm thick and cut into 3 cm squares."],
+   "pl": ["Rozwałkuj i pokrój", "Podziel ciasto na 4 części i pracuj z jedną naraz. Rozwałkuj ją na lekko podsypanym mąką blacie na grubość około 1 mm i pokrój w kwadraty o boku 3 cm."]},
+  {"timer": null,
+   "en": ["Fill and fold", "Put a piece of filling the size of a chickpea on each square. Bring the four corners together above it and pinch the edges shut, so that you get a little purse. Lay the mantı on a floured tray so that they do not touch."],
+   "pl": ["Ulep pierożki", "Na środku każdego kwadratu połóż kulkę farszu wielkości ziarna ciecierzycy. Złącz nad nią cztery rogi i zlep brzegi, żeby powstała mała sakiewka. Odkładaj na tacę podsypaną mąką, tak żeby się nie stykały."]},
+  {"timer": 7,
+   "en": ["Boil the mantı", "Bring the stock to the boil in a wide pan. Cook the mantı in 2 batches for 5–7 minutes, counting from when they float, until the dough is tender and the filling cooked through. Lift out with a slotted spoon and divide among four warm bowls with a little of the stock."],
+   "pl": ["Ugotuj mantı", "Zagotuj bulion w szerokim garnku. Gotuj mantı w 2 partiach, po 5–7 minut od wypłynięcia, aż ciasto będzie miękkie, a mięso ścięte w środku. Wyjmij łyżką cedzakową i rozłóż do czterech podgrzanych misek, dodając odrobinę bulionu."]},
+  {"timer": null,
+   "en": ["Make the yoghurt and butter", "Stir the garlic into the yoghurt with a pinch of salt. Melt the butter in a small pan until it foams and starts to turn golden, take it off the heat and stir in the Aleppo pepper. It should sizzle and colour the butter red, but not burn."],
+   "pl": ["Przygotuj jogurt i masło", "Wymieszaj jogurt z czosnkiem i szczyptą soli. Masło rozpuść w rondelku, a gdy się spieni i zacznie złocić, zdejmij je z ognia i wsyp paprykę Aleppo. Ma zaskwierczeć i zabarwić masło na czerwono, ale się nie przypalić."]},
+  {"timer": null,
+   "en": ["Serve", "Spoon the garlic yoghurt over the hot mantı and pour over the red butter. Sprinkle with sumac and dried mint and serve immediately."],
+   "pl": ["Podaj", "Na gorące mantı nałóż jogurt z czosnkiem i polej je czerwonym masłem. Posyp sumakiem i suszoną miętą, od razu podaj."]}
+ ]
+}

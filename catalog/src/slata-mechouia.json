@@ -1,0 +1,72 @@
+{
+ "slug": "slata-mechouia",
+ "category": "Starter",
+ "country": "Tunisia",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 25, "rest": 35},
+ "serves": 4,
+ "kcal_est": 410,
+ "en": {
+  "title": "Slata Mechouia",
+  "subtitle": "Hand-chopped salad of charred peppers, tomatoes and garlic with caraway",
+  "cuisine": "Tunisian",
+  "tags": ["salad", "smoky", "summer", "sharing"],
+  "intro": "Mechouia means grilled, and everything here goes over the fire first: peppers, tomatoes, onion, even the garlic in its skin. The vegetables are then chopped with a knife until they are somewhere between a salad and a spread. Caraway and coriander set it apart from similar pepper salads further along the Mediterranean.",
+  "chef_tip": "Tunisian peppers are long, thin-skinned and slightly hot. The pale, pointed Hungarian ones come closest; with ordinary green bell peppers keep the chilli in. Do not use a blender, which turns the salad into a watery purée.",
+  "make_ahead": "It tastes better after a few hours and keeps for 3 days in the fridge under a thin layer of olive oil. Take it out half an hour before serving and add the eggs and olives at the last minute.",
+  "pairing": "A chilled dry rosé, or water with lemon and mint.",
+  "inspired_by": "Tunisian summer cooking over charcoal"
+ },
+ "pl": {
+  "title": "Slata mechouia",
+  "subtitle": "Siekana sałatka z opalanej papryki, pomidorów i czosnku, z kminkiem i jajkiem",
+  "cuisine": "tunezyjska",
+  "tags": ["sałatka", "z nutą dymu", "lato", "do dzielenia się"],
+  "intro": "„Mechouia” znaczy „z rusztu” i rzeczywiście wszystko najpierw trafia nad ogień: papryka, pomidory, cebula, nawet czosnek w łupinie. Potem sieka się to nożem tak długo, aż wyjdzie coś pomiędzy sałatką a pastą do chleba. Od innych śródziemnomorskich sałatek z papryki odróżnia ją kminek z kolendrą.",
+  "chef_tip": "Tunezyjska papryka jest długa, cienkoskóra i lekko ostra. Najbliżej jej do naszej białej, spiczastej; jeśli bierzesz zwykłą zieloną, nie pomijaj papryczki chili. Blender zostaw w szafce, bo zrobi z sałatki wodnisty mus.",
+  "make_ahead": "Po kilku godzinach smakuje lepiej niż od razu, a pod cienką warstwą oliwy postoi w lodówce 3 dni. Wyjmij ją pół godziny przed jedzeniem, jajka i oliwki dodaj na końcu.",
+  "pairing": "Schłodzone wytrawne wino różowe albo woda z cytryną i miętą.",
+  "inspired_by": "letnie grillowanie w Tunezji"
+ },
+ "ingredients": [
+  {"en": "For the salad", "pl": "Sałatka", "items": [
+   [4, "", "green peppers", "about 600 g in total", "zielone papryki", "łącznie ok. 600 g"],
+   [1, "", "red pepper", "about 180 g", "czerwona papryka", "ok. 180 g"],
+   [1, "", "green chilli", "or 2, to taste", "zielona papryczka chili", "albo 2, do smaku"],
+   [400, "g", "tomatoes", "ripe but firm", "pomidory", "dojrzałe, ale jędrne"],
+   [1, "", "onion", "unpeeled, halved, about 120 g", "cebula", "w łupinie, przekrojona na pół, ok. 120 g"],
+   [4, "", "garlic cloves", "unpeeled", "ząbki czosnku", "w łupinach"],
+   [1, "tsp", "ground coriander", "", "kolendra mielona", ""],
+   [0.5, "tsp", "ground caraway", "", "kminek mielony", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [4, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [2, "", "eggs", "", "jajka", ""],
+   [50, "g", "black olives", "", "czarne oliwki", ""],
+   [1, "", "baguette", "about 250 g", "bagietka", "ok. 250 g"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Char the vegetables", "Heat the oven grill to its highest setting and put a rack near the top. Lay the peppers, tomatoes, onion halves, chilli and garlic on a tray and grill for 20–25 minutes, turning a few times, until the skins are black and blistered. Take out the garlic and chilli after 8–10 minutes. Over charcoal it works the same way and tastes better still."],
+   "pl": ["Opal warzywa", "Włącz w piekarniku grill na najwyższą moc, a kratkę wsuń wysoko. Ułóż na blasze papryki, pomidory, połówki cebuli, chili i czosnek i opiekaj 20–25 minut. Kilka razy obróć, aż skórki sczernieją i pokryją się pęcherzami. Czosnek i chili wyjmij już po 8–10 minutach. Na węglu robi się to tak samo, tylko smak jest jeszcze lepszy."]},
+  {"timer": 15,
+   "en": ["Steam and peel", "Put the hot peppers in a bowl, cover with a plate and leave for 15 minutes. Peel the peppers, chilli, tomatoes, onion and garlic with your fingers and take out the seeds. Do not rinse them, or the smoky taste goes down the sink."],
+   "pl": ["Obierz ze skórki", "Gorące papryki włóż do miski, przykryj talerzem i zostaw na 15 minut. Palcami zdejmij skórkę z papryk, chili, pomidorów, cebuli i czosnku. Gniazda nasienne wyrzuć. Nie płucz warzyw pod kranem, bo razem ze skórką spłynie cały dymny smak."]},
+  {"timer": 10,
+   "en": ["Boil the eggs", "While the peppers steam, lower the eggs into boiling water and cook for 9–10 minutes. Cool them under cold water, peel and cut into quarters."],
+   "pl": ["Ugotuj jajka", "Kiedy papryka odpoczywa, włóż jajka do wrzątku i gotuj 9–10 minut. Ostudź je w zimnej wodzie, obierz i pokrój w ćwiartki."]},
+  {"timer": null,
+   "en": ["Chop by hand", "Chop the garlic, chilli and salt together on a large board until almost a paste. Add the onion, then the peppers and tomatoes, and keep chopping with a heavy knife until the pieces are the size of a lentil."],
+   "pl": ["Posiekaj nożem", "Na dużej desce posiekaj czosnek i chili z solą prawie na pastę. Dołóż cebulę, potem papryki i pomidory, i siekaj ciężkim nożem dalej, aż kawałki będą wielkości ziarna soczewicy."]},
+  {"timer": 20,
+   "en": ["Drain and season", "Tip everything into a sieve and let the juice run off for 20 minutes. Mix the vegetables in a bowl with the coriander, caraway, lemon juice and 3 tablespoons of the olive oil. Taste for salt."],
+   "pl": ["Odsącz i dopraw", "Przełóż warzywa na sito i daj im ocieknąć 20 minut. Wymieszaj je w misce z kolendrą, kminkiem, sokiem z cytryny i 3 łyżkami oliwy. Spróbuj, czy nie trzeba dosolić."]},
+  {"timer": null,
+   "en": ["Serve", "Spread the salad on a flat plate and pour the last tablespoon of oil over it. Arrange the egg quarters and olives on top and serve with torn baguette for scooping."],
+   "pl": ["Podaj", "Rozsmaruj sałatkę na płaskim talerzu i polej ostatnią łyżką oliwy. Na wierzchu ułóż ćwiartki jajek i oliwki. Nabiera się ją kawałkami bagietki, więc sztućce nie są potrzebne."]}
+ ]
+}

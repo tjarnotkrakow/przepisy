@@ -1,0 +1,75 @@
+{
+ "slug": "you-po-mian",
+ "category": "Main",
+ "country": "China",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 20, "rest": 120},
+ "serves": 4,
+ "kcal_est": 790,
+ "en": {
+  "title": "You Po Mian (Oil-Splashed Noodles)",
+  "subtitle": "Wide hand-pulled noodles with chilli, garlic, black vinegar and smoking-hot oil",
+  "cuisine": "Chinese",
+  "tags": ["noodles", "vegan", "spicy", "budget"],
+  "intro": "Flour, water, chilli and a ladle of very hot oil: Shaanxi cooks need little more for lunch. The seasoning is piled raw on the noodles, and the oil fries it right there in the bowl with a loud crackle. After that comes black vinegar, and you mix fast, before the thick ribbons have time to stick together.",
+  "chef_tip": "Use coarse, bright red chilli flakes that are not too hot; Korean gochugaru is a good stand-in for the Shaanxi kind. Fine chilli powder burns the moment the oil touches it.",
+  "make_ahead": "The oiled dough keeps overnight in the fridge and is even easier to pull, as long as it stands for an hour at room temperature first. Cooked noodles do not keep.",
+  "pairing": "The hot water the noodles were boiled in, drunk from a cup as people do in Xi'an, or a light lager.",
+  "inspired_by": "noodle shops in Xi'an"
+ },
+ "pl": {
+  "title": "You po mian",
+  "subtitle": "Szeroki ręcznie ciągnięty makaron z chili, czosnkiem i czarnym octem, polany rozgrzanym olejem",
+  "cuisine": "chińska",
+  "tags": ["kluski i nudle", "wegańskie", "ostre", "tanie"],
+  "intro": "Mąka, woda, chili i chochelka bardzo gorącego oleju – w prowincji Shaanxi nie trzeba wiele więcej, żeby zjeść obiad. Przyprawy kładzie się na makaronie na surowo, a olej smaży je już w misce, z głośnym sykiem. Potem dolewa się czarnego octu i szybko miesza, zanim grube wstęgi zdążą się skleić.",
+  "chef_tip": "Weź grube, jaskrawoczerwone płatki chili, niezbyt ostre; dobrze sprawdza się koreańskie gochugaru. Drobno mielone chili spali się, gdy tylko polejesz je olejem.",
+  "make_ahead": "Naoliwione ciasto może leżeć w lodówce całą noc i rozciąga się potem jeszcze łatwiej, tylko wyjmij je na godzinę przed gotowaniem. Ugotowany makaron zjedz od razu.",
+  "pairing": "Gorąca woda z gotowania makaronu wypita z kubka, jak w Xi’anie, albo lekki lager.",
+  "inspired_by": "bary z makaronem w Xi’anie"
+ },
+ "ingredients": [
+  {"en": "For the noodles", "pl": "Makaron", "items": [
+   [500, "g", "strong white flour", "", "mąka pszenna chlebowa", ""],
+   [255, "ml", "water", "lukewarm, plus more for boiling", "woda", "letnia; dodatkowa do gotowania"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tbsp", "rapeseed oil", "for coating the dough", "olej rzepakowy", "do posmarowania ciasta"]
+  ]},
+  {"en": "Vegetables and seasoning", "pl": "Warzywa i przyprawy", "items": [
+   [400, "g", "pak choi", "leaves separated", "kapusta pak choi", "podzielona na liście"],
+   [200, "g", "bean sprouts", "", "kiełki fasoli mung", ""],
+   [4, "tbsp", "light soy sauce", "", "jasny sos sojowy", ""],
+   [4, "tbsp", "Chinese black vinegar", "", "czarny ocet ryżowy (Chinkiang)", ""],
+   [0.5, "tsp", "granulated sugar", "", "cukier", ""],
+   [8, "", "garlic cloves", "finely chopped", "ząbków czosnku", "drobno posiekanych"],
+   [4, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone"],
+   [4, "tsp", "chilli flakes", "coarse, medium hot", "płatki chili", "grube, średnio ostre"],
+   [0.5, "tsp", "Sichuan peppercorns", "ground", "pieprz syczuański", "zmielony"],
+   [120, "ml", "rapeseed oil", "for splashing", "olej rzepakowy", "do polania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Knead the dough", "Dissolve the salt in the 255 ml water and stir it gradually into the flour. Press the shaggy crumbs together, knead for 5 minutes, cover and leave for 30 minutes. Knead again for 3 minutes: now the dough will be smooth and firm, like an earlobe."],
+   "pl": ["Zagnieć ciasto", "Rozpuść sól w 255 ml wody i stopniowo wlewaj ją do mąki, mieszając. Zlep okruchy, wyrabiaj 5 minut, przykryj i odstaw na 30 minut. Potem zagniataj jeszcze 3 minuty. Teraz ciasto będzie gładkie i zwarte, w dotyku jak płatek ucha."]},
+  {"timer": 90,
+   "en": ["Oil and rest", "Cut the dough into 8 equal pieces and shape each into a flat oval as long as your palm. Coat them all over with the 2 tablespoons of oil, lay them on a tray, cover with cling film and leave for 90 minutes at room temperature."],
+   "pl": ["Naoliw ciasto i odstaw", "Podziel ciasto na 8 równych części i z każdej uformuj płaski owal długości dłoni. Posmaruj je ze wszystkich stron 2 łyżkami oleju, ułóż na tacy, przykryj folią i zostaw na 90 minut w temperaturze pokojowej."]},
+  {"timer": null,
+   "en": ["Prepare the seasoning", "Stir the soy sauce, black vinegar and sugar together and divide between four large bowls. Set out the garlic, spring onions, chilli flakes and ground Sichuan pepper by the stove, because everything goes quickly from here. Bring a very large pot of water to the boil."],
+   "pl": ["Przygotuj przyprawy", "Wymieszaj sos sojowy, czarny ocet i cukier i rozlej do czterech dużych misek. Czosnek, dymkę, płatki chili i zmielony pieprz syczuański postaw przy kuchence, bo dalej wszystko dzieje się szybko. W bardzo dużym garnku zagotuj wodę."]},
+  {"timer": null,
+   "en": ["Pull the noodles", "Roll an oval out to about 10 × 20 cm and press a groove lengthways down the middle with a chopstick. Hold both ends and stretch slowly, bouncing the strip on the worktop, until it is about 1 m long. Tear it open along the groove to make one big loop."],
+   "pl": ["Rozciągnij makaron", "Rozwałkuj owal na placek około 10 × 20 cm i odciśnij pałeczką rowek wzdłuż środka. Chwyć za oba końce i powoli rozciągaj, podbijając pas o blat, aż będzie miał około 1 m długości. Rozerwij go wzdłuż rowka, tak żeby powstała jedna wielka pętla."]},
+  {"timer": null,
+   "en": ["Boil the noodles and vegetables", "Drop the noodles into the boiling water as you pull them, 2 at a time, and cook for 2 minutes, until they float and are chewy. Lift 2 into each bowl. Add the pak choi and bean sprouts to the pot for the last 45 seconds of the final batch and share them out."],
+   "pl": ["Ugotuj makaron i warzywa", "Wrzucaj rozciągnięty makaron do wrzątku po 2 pętle i gotuj 2 minuty, aż wypłynie i będzie sprężysty. Do każdej miski włóż po 2. Na ostatnie 45 sekund gotowania ostatniej partii dorzuć pak choi i kiełki, a potem rozdziel je między porcje."]},
+  {"timer": null,
+   "en": ["Splash with oil", "Heap the garlic, spring onions, chilli flakes and Sichuan pepper in the middle of each bowl. Heat the 120 ml of rapeseed oil in a small pan to about 200°C, until it shimmers and just begins to smoke. Pour a quarter over each heap, away from your face; it must crackle."],
+   "pl": ["Polej olejem", "Na środek każdej miski nałóż kupkę czosnku, dymki, płatków chili i pieprzu syczuańskiego. Rozgrzej w rondelku 120 ml oleju rzepakowego do około 200°C, aż zacznie drgać i lekko dymić. Na każdą kupkę wlej jedną czwartą oleju, odsuwając twarz. Musi głośno zasyczeć."]},
+  {"timer": null,
+   "en": ["Mix and eat", "Turn the noodles over from the bottom at once, so that the vinegar, soy sauce and red oil coat every ribbon. Add a splash of the cooking water if they stick, and eat straight away."],
+   "pl": ["Wymieszaj i jedz", "Od razu przemieszaj makaron od dna, żeby ocet, sos sojowy i czerwony olej oblepiły każdą wstęgę. Jeśli się skleja, dolej trochę wody z gotowania. Nie zwlekaj z jedzeniem."]}
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "slug": "mote-con-huesillo",
+ "category": "Dessert",
+ "country": "Chile",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 65, "rest": 720},
+ "serves": 6,
+ "kcal_est": 370,
+ "en": {
+  "title": "Mote con huesillo",
+  "subtitle": "Dried peaches in chilled cinnamon and caramel syrup, served over cooked wheat",
+  "cuisine": "Chilean",
+  "tags": ["summer", "fruit", "vegan", "street food"],
+  "intro": "On hot days in Santiago, carts sell this by the glass: wheat at the bottom, a plump rehydrated peach or two, and ice-cold amber syrup to the brim. It is half drink, half dessert, and you need both a spoon and a good thirst. Huesillos are peaches dried whole, with the stone (hueso) still inside; mote is husked, boiled wheat.",
+  "chef_tip": "Whole dried peaches are rare in Poland, but dried halves from a health food shop work well and cook a little faster. Buy pearled wheat if you can, as whole grains with the bran on need an extra 20–30 minutes.",
+  "make_ahead": "Make it a day ahead if possible, as the peaches go on absorbing the syrup. Fruit and wheat keep for 4 days in the fridge, in separate containers.",
+  "pairing": "It is a drink in itself. If you want something hot alongside, make a small black coffee.",
+  "inspired_by": "Street carts in Santiago"
+ },
+ "pl": {
+  "title": "Mote con huesillo",
+  "subtitle": "Suszone brzoskwinie w zimnym syropie z karmelu i cynamonu, podane z gotowaną pszenicą",
+  "cuisine": "chilijska",
+  "tags": ["lato", "owoce", "wegańskie", "street food"],
+  "intro": "Trochę kompot z suszu, trochę kutia, tylko że na upał. W Santiago ten deser sprzedaje się latem z wózków, w wysokich szklankach: na dnie pszenica, na niej napęczniałe brzoskwinie, a po brzegi lodowaty, bursztynowy syrop. Najpierw się pije, potem wyjada łyżką. Huesillos to brzoskwinie suszone w całości, razem z pestką, a mote to obłuskana i ugotowana pszenica.",
+  "chef_tip": "Całych suszonych brzoskwiń raczej u nas nie kupisz, ale połówki ze sklepu ze zdrową żywnością też są dobre i szybciej miękną. Pszenicę wybierz łuskaną, taką jak na kutię. Ziarno z otrębami gotuje się o 20–30 minut dłużej.",
+  "make_ahead": "Najlepiej ugotować wszystko dzień wcześniej, bo brzoskwinie dalej nasiąkają syropem. Owoce i pszenica wytrzymają w lodówce 4 dni, w osobnych pojemnikach.",
+  "pairing": "To już jest napój. Na ciepło można do niego podać małą czarną kawę.",
+  "inspired_by": "uliczne wózki w Santiago"
+ },
+ "ingredients": [
+  {"en": "For the peaches and syrup", "pl": "Brzoskwinie w syropie", "items": [
+   [300, "g", "dried peaches", "whole with stones, or halves", "suszone brzoskwinie", "całe z pestkami albo połówki"],
+   [2000, "ml", "cold water", "", "zimna woda", ""],
+   [200, "g", "granulated sugar", "divided", "cukier", "podzielony na dwie części"],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [1, "", "orange", "unwaxed; only 3 wide strips of peel, without the white pith", "pomarańcza", "niewoskowana; tylko 3 szerokie paski skórki, bez białej części"]
+  ]},
+  {"en": "For the wheat", "pl": "Pszenica", "items": [
+   [200, "g", "wheat berries", "pearled or husked", "pszenica (ziarno)", "łuskana, np. na kutię"],
+   [1500, "ml", "water", "plus more for soaking", "woda", "plus woda do namoczenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Soak the fruit and wheat", "Rinse the peaches and soak them in the 2000 ml of cold water for 8 hours or overnight. Soak the wheat in a separate bowl of water. Keep the peach water, as it becomes the syrup."],
+   "pl": ["Namocz owoce i pszenicę", "Opłucz brzoskwinie i zalej je 2000 ml zimnej wody na 8 godzin albo na noc. W drugiej misce, też w wodzie, namocz pszenicę. Wody z moczenia brzoskwiń nie wylewaj, będzie z niej syrop."]},
+  {"timer": 8,
+   "en": ["Make the caramel", "Melt 100 g of the sugar in a large, dry, heavy pot over medium heat, swirling rather than stirring, for 6–8 minutes, until it is a deep amber. Take it off the heat before it smokes; burnt caramel will make the whole syrup bitter."],
+   "pl": ["Zrób karmel", "Wsyp 100 g cukru do dużego, suchego garnka z grubym dnem i roztapiaj na średnim ogniu 6–8 minut. Nie mieszaj, tylko poruszaj garnkiem, aż karmel będzie ciemnobursztynowy. Zdejmij go z ognia, zanim zacznie dymić, bo od przypalonego cały syrop zgorzknieje."]},
+  {"timer": 40,
+   "en": ["Poach the peaches", "Standing back, pour in the peach water a little at a time: the caramel will spit and harden, then dissolve again. Add the peaches, the remaining 100 g of sugar, the cinnamon and the orange peel. Simmer gently, half-covered, for 30–40 minutes, until the peaches are plump and tender but still whole."],
+   "pl": ["Ugotuj brzoskwinie", "Po trochu wlewaj do karmelu wodę, w której moczyły się brzoskwinie. Uważaj, będzie pryskać, a karmel najpierw stwardnieje, dopiero potem się rozpuści. Dodaj brzoskwinie, pozostałe 100 g cukru, cynamon i skórkę z pomarańczy. Gotuj 30–40 minut na małym ogniu, pod uchyloną pokrywką, aż owoce będą pękate i miękkie, ale całe."]},
+  {"timer": 45,
+   "en": ["Boil the wheat", "Meanwhile, drain the wheat, cover it with the 1500 ml of fresh water and simmer for 35–45 minutes. The grains should be soft all the way through, with a little spring left. Drain and rinse under cold water until it runs clear, so that the starch does not cloud the syrup."],
+   "pl": ["Ugotuj pszenicę", "W tym samym czasie odcedź pszenicę, zalej ją 1500 ml świeżej wody i gotuj 35–45 minut na małym ogniu. Ziarno ma być miękkie w środku, ale sprężyste. Odcedź je i płucz zimną wodą, aż będzie przejrzysta, inaczej skrobia zmąci syrop."]},
+  {"timer": 240,
+   "en": ["Chill", "Leave the peaches to cool in their syrup, then take out the cinnamon and peel. Put the fruit in its syrup and the wheat in separate containers and chill for at least 4 hours. This has to be really cold."],
+   "pl": ["Schłodź", "Zostaw brzoskwinie w syropie do wystygnięcia, potem wyjmij cynamon i skórkę. Owoce z syropem i pszenicę włóż do lodówki w osobnych naczyniach na co najmniej 4 godziny. Deser musi być naprawdę zimny."]},
+  {"timer": null,
+   "en": ["Fill the glasses", "Put 4 heaped tablespoons of wheat into each of six tall glasses. Add 1–2 whole peaches or 3–4 halves and pour in cold syrup to the top. Serve with long spoons, and warn people about the stones if you used whole fruit."],
+   "pl": ["Napełnij szklanki", "Do sześciu wysokich szklanek nałóż po 4 czubate łyżki pszenicy. Dodaj po 1–2 całe brzoskwinie albo 3–4 połówki i dopełnij zimnym syropem. Podaj z długimi łyżeczkami, a jeśli owoce są z pestkami, uprzedź gości."]}
+ ]
+}

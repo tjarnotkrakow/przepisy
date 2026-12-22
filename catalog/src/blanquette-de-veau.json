@@ -1,0 +1,83 @@
+{
+ "slug": "blanquette-de-veau",
+ "category": "Main",
+ "country": "France",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 135, "rest": 0},
+ "serves": 6,
+ "kcal_est": 760,
+ "en": {
+  "title": "Blanquette de Veau",
+  "subtitle": "Poached veal with mushrooms and pearl onions in a lemony cream sauce",
+  "cuisine": "French",
+  "tags": ["veal", "sauce", "family dinner", "comfort food"],
+  "intro": "Nothing is browned in a blanquette, and that is the whole idea: the veal simmers in plain water with vegetables until it can be cut with a spoon. The broth is then turned into a pale sauce with egg yolk, cream and lemon. French families eat it at Sunday lunch, usually with rice to catch the sauce.",
+  "chef_tip": "Once the yolks are in, the sauce must not boil or it will curdle. If you have a thermometer, stop at 80°C. A mix of shoulder and breast gives the best result, because the breast makes the broth fuller.",
+  "make_ahead": "Poach the veal a day ahead and keep it in its broth in the fridge. Make the sauce with yolks and cream just before serving; the finished dish does not reheat or freeze well.",
+  "pairing": "A white Burgundy such as Mâcon, or a light Pinot Noir.",
+  "inspired_by": "French Sunday family lunches"
+ },
+ "pl": {
+  "title": "Blanquette z cielęciny",
+  "subtitle": "Potrawka cielęca z pieczarkami i małymi cebulkami w śmietanowo-cytrynowym sosie",
+  "cuisine": "francuska",
+  "tags": ["cielęcina", "z sosem", "rodzinny obiad", "comfort food"],
+  "intro": "Tu niczego się nie rumieni. Cielęcina gotuje się powoli w wodzie z włoszczyzną, aż da się ją podzielić łyżką, a z wywaru powstaje jasny sos z żółtkami, śmietanką i cytryną. Kto pamięta domową potrawkę z kurczaka, poczuje się jak u siebie. Francuzi podają blanquette na niedzielny obiad, zwykle z ryżem.",
+  "chef_tip": "Kiedy w sosie są już żółtka, nie wolno go zagotować, bo się zwarzy. Jeśli masz termometr, nie przekraczaj 80°C. Najlepiej wziąć pół na pół łopatkę i mostek cielęcy, bo od mostka wywar jest bardziej esencjonalny.",
+  "make_ahead": "Mięso ugotuj dzień wcześniej i przechowaj w lodówce, w wywarze. Sos z żółtkami zrób tuż przed podaniem, bo gotowe danie źle znosi odgrzewanie i mrożenie.",
+  "pairing": "Biały burgund, np. mâcon, albo lekki pinot noir.",
+  "inspired_by": "francuskie niedzielne obiady rodzinne"
+ },
+ "ingredients": [
+  {"en": "For the veal", "pl": "Mięso", "items": [
+   [1200, "g", "veal shoulder", "boneless, in 5 cm pieces", "łopatka cielęca", "bez kości, w kawałkach po 5 cm"],
+   [1800, "ml", "water", "plus more for blanching and for the rice", "woda", "i więcej do obgotowania mięsa i do ryżu"],
+   [1, "", "onion", "about 150 g, peeled", "cebula", "ok. 150 g, obrana"],
+   [2, "", "cloves", "", "goździki", ""],
+   [3, "", "carrots", "about 300 g in total, in thick chunks", "marchewki", "razem ok. 300 g, w grubych kawałkach"],
+   [1, "", "leek", "white part, about 100 g, halved", "por", "biała część, ok. 100 g, przekrojona na pół"],
+   [1, "", "celery stick", "", "łodyga selera naciowego", ""],
+   [2, "", "thyme sprigs", "", "gałązki tymianku", ""],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [15, "g", "flat-leaf parsley", "stalks for the broth, leaves chopped to serve", "natka pietruszki", "łodygi do wywaru, listki posiekane do podania"],
+   [1.5, "tsp", "fine sea salt", "plus more for the rice", "drobna sól morska", "i więcej do ryżu"]
+  ]},
+  {"en": "For the garnish and sauce", "pl": "Dodatki i sos", "items": [
+   [250, "g", "pearl onions", "peeled, or very small shallots", "małe cebulki (perłowe)", "obrane, albo bardzo małe szalotki"],
+   [250, "g", "button mushrooms", "small, halved if larger", "pieczarki", "małe, większe przekrojone na pół"],
+   [80, "g", "unsalted butter", "", "masło", ""],
+   [50, "g", "plain flour", "", "mąka pszenna", ""],
+   [2, "", "egg yolks", "", "żółtka", ""],
+   [150, "ml", "double cream", "", "śmietanka 36%", ""],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [0.25, "tsp", "ground white pepper", "", "biały pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [400, "g", "long-grain rice", "", "ryż długoziarnisty", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Blanch the veal", "Put the veal in a large pot, cover with cold water and bring slowly to the boil. Boil for 2 minutes; grey foam will rise. Drain the meat, rinse it under the tap and wash the pot. This keeps the sauce white."],
+   "pl": ["Obgotuj cielęcinę", "Włóż mięso do dużego garnka, zalej zimną wodą i powoli zagotuj. Gotuj 2 minuty, aż zbierze się szara piana. Odcedź, opłucz mięso pod kranem i umyj garnek. Dzięki temu sos będzie jasny."]},
+  {"timer": 90,
+   "en": ["Poach the meat", "Return the veal to the pot with the 1800 ml of water, the onion stuck with the cloves, the carrots, leek, celery, thyme, bay leaf, parsley stalks and salt. Bring to a bare simmer and cook with the lid ajar for about 90 minutes, until a fork slides in easily."],
+   "pl": ["Gotuj mięso", "Włóż cielęcinę z powrotem do garnka i wlej 1800 ml wody. Dodaj cebulę naszpikowaną goździkami, marchewki, pora, seler naciowy, tymianek, liść laurowy, łodygi natki i sól. Gotuj pod uchyloną pokrywką ok. 90 minut, na tak małym ogniu, żeby wywar tylko pyrkał. Widelec ma wchodzić w mięso bez oporu."]},
+  {"timer": 20,
+   "en": ["Cook the onions and mushrooms", "Towards the end of that time put the pearl onions in a wide pan with 30 g of the butter and a ladle of the veal broth. Cover and cook over a low heat for 12 minutes. Add the mushrooms and 1 tablespoon of the lemon juice and cook for 8 minutes more. They should stay pale."],
+   "pl": ["Uduś cebulki i pieczarki", "Pod koniec gotowania mięsa włóż małe cebulki do szerokiego rondla, dodaj 30 g masła i chochlę wywaru. Duś pod przykryciem na małym ogniu 12 minut. Dorzuć pieczarki, wlej 1 łyżkę soku z cytryny i duś jeszcze 8 minut. Warzywa mają zostać jasne."]},
+  {"timer": 18,
+   "en": ["Boil the rice", "While the onions cook, boil the rice in a separate pan of salted water according to the packet, usually 15–18 minutes. Drain it and keep it warm under a lid."],
+   "pl": ["Ugotuj ryż", "Gdy cebulki się duszą, w drugim garnku ugotuj ryż w osolonej wodzie, zgodnie z opisem na opakowaniu, zwykle 15–18 minut. Odcedź i trzymaj pod przykryciem, żeby nie wystygł."]},
+  {"timer": 10,
+   "en": ["Make the sauce", "Lift out the veal and carrots and cover them. Strain the broth and measure 900 ml. Melt the remaining 50 g butter in the clean pot, stir in the flour and cook for 2 minutes without colouring. Whisk in the hot broth little by little and simmer for 8 minutes, until smooth and lightly thickened."],
+   "pl": ["Zrób sos", "Wyjmij mięso i marchewki i przykryj. Przecedź wywar i odmierz 900 ml. W czystym garnku rozpuść pozostałe 50 g masła, wsyp mąkę i smaż 2 minuty, nie rumieniąc. Porcjami wlewaj gorący wywar, cały czas mieszając trzepaczką, i gotuj 8 minut, aż sos będzie gładki i lekko gęsty."]},
+  {"timer": null,
+   "en": ["Add the yolks and cream", "Take the pot off the heat. Mix the yolks with the cream, stir in a ladle of hot sauce, then pour everything back into the pot, stirring. Add the remaining 1 tablespoon of lemon juice and the white pepper. Taste for salt."],
+   "pl": ["Zaciągnij żółtkami", "Zdejmij garnek z ognia. Wymieszaj żółtka ze śmietanką i zahartuj chochlą gorącego sosu, potem przelej do garnka, cały czas mieszając. Dodaj pozostałą 1 łyżkę soku z cytryny i biały pieprz. Sprawdź, czy nie brakuje soli."]},
+  {"timer": 5,
+   "en": ["Warm through and serve", "Put the veal, carrots, onions and mushrooms into the sauce and warm over a very low heat for 5 minutes, without boiling. Scatter with the chopped parsley leaves and serve with the rice."],
+   "pl": ["Podgrzej i podaj", "Włóż do sosu mięso, marchewki, cebulki i pieczarki i ogrzewaj 5 minut na bardzo małym ogniu, nie dopuszczając do wrzenia. Posyp posiekaną natką i podaj z ryżem."]}
+ ]
+}

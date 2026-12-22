@@ -1,0 +1,63 @@
+{
+ "slug": "tarator",
+ "category": "Soup",
+ "country": "Bulgaria",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 0, "rest": 60},
+ "serves": 4,
+ "kcal_est": 250,
+ "en": {
+  "title": "Tarator",
+  "subtitle": "Chilled yoghurt soup with cucumber, garlic, dill and walnuts",
+  "cuisine": "Bulgarian",
+  "tags": ["cold soup", "no-cook", "summer"],
+  "intro": "When it is 35°C in Plovdiv, nobody wants a hot lunch, and tarator takes the place of soup: cold yoghurt let down with water, full of diced cucumber and dill. Garlic gives it bite and walnuts a little crunch. Compared with Polish chłodnik there is no beetroot and no egg, and it is thin enough to drink from a glass, which many Bulgarians do.",
+  "chef_tip": "Pound the garlic with the salt before it goes in. Chopped garlic sits in lumps at the bottom, while the paste spreads evenly through the yoghurt.",
+  "make_ahead": "The soup keeps for 24 hours in the fridge, though the garlic grows stronger. Add the walnuts and oil at the table so that the nuts stay crisp.",
+  "pairing": "It quenches thirst on its own; put grilled fish or fried courgettes next to it.",
+  "inspired_by": "Bulgarian summer home cooking"
+ },
+ "pl": {
+  "title": "Tarator",
+  "subtitle": "Bułgarski chłodnik jogurtowy z ogórkiem, czosnkiem, koperkiem i orzechami włoskimi",
+  "cuisine": "bułgarska",
+  "tags": ["chłodnik", "bez gotowania", "lato"],
+  "intro": "Kiedy w Płowdiwie jest 35°C, nikt nie myśli o gorącym obiedzie. Na stół trafia wtedy tarator: zimny jogurt rozrobiony wodą, z ogórkiem w kostkę i mnóstwem koperku. Czosnek daje mu ostrość, a orzechy trochę chrupią. W odróżnieniu od naszego chłodnika nie ma w nim botwiny ani jajka, a całość jest tak rzadka, że wielu Bułgarów pije ją ze szklanki.",
+  "chef_tip": "Czosnek rozetrzyj najpierw z solą. Posiekany opadnie na dno, a taka pasta rozejdzie się równo w całym jogurcie.",
+  "make_ahead": "Zupa postoi w lodówce 24 godziny, tylko czosnek będzie coraz mocniejszy. Orzechy i olej dodaj dopiero na talerzu, żeby nie zmiękły.",
+  "pairing": "Tarator sam gasi pragnienie. Postaw obok rybę z grilla albo smażone cukinie.",
+  "inspired_by": "bułgarska letnia kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Chłodnik", "items": [
+   [600, "g", "plain yoghurt", "thick, 3–4% fat, cold", "jogurt naturalny", "gęsty, 3–4% tłuszczu, zimny"],
+   [300, "ml", "cold water", "", "zimna woda", ""],
+   [1, "", "cucumber", "about 350 g", "ogórek szklarniowy", "około 350 g"],
+   [2, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [20, "g", "fresh dill", "finely chopped", "koperek", "drobno posiekany"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [50, "g", "walnuts", "", "orzechy włoskie", ""],
+   [2, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the cucumber", "Peel the cucumber if the skin is tough or bitter. Cut it into 5 mm dice, or grate it coarsely if you plan to drink the soup from glasses. Keep the juice."],
+   "pl": ["Przygotuj ogórek", "Jeśli skórka jest twarda albo gorzka, obierz ogórek. Pokrój go w kostkę 5 mm, a jeśli chcesz pić zupę ze szklanki, zetrzyj na grubych oczkach. Soku nie wylewaj."]},
+  {"timer": null,
+   "en": ["Crush the garlic", "Pound the garlic with the salt in a mortar to a smooth paste. The flat side of a knife and a board will do the job as well."],
+   "pl": ["Rozetrzyj czosnek", "Utrzyj czosnek z solą w moździerzu na gładką pastę. Bez moździerza zrobisz to na desce płaską stroną noża."]},
+  {"timer": null,
+   "en": ["Mix the soup", "Whisk the yoghurt until smooth, then pour in the cold water a little at a time, still whisking. Stir in the garlic paste, the cucumber with its juice and most of the dill. The soup should be about as thick as single cream."],
+   "pl": ["Wymieszaj zupę", "Rozmieszaj jogurt trzepaczką na gładko i stopniowo dolewaj zimną wodę. Dodaj czosnek, ogórek razem z sokiem i większość koperku. Zupa powinna mieć gęstość rzadkiej śmietanki."]},
+  {"timer": 60,
+   "en": ["Chill it", "Cover the bowl and put it in the fridge for 1 hour. In a hurry, use iced water instead and drop a few ice cubes into the bowls."],
+   "pl": ["Schłodź", "Przykryj miskę i wstaw ją do lodówki na 1 godzinę. Jeśli się spieszysz, użyj wody z lodem i wrzuć do misek po kilka kostek."]},
+  {"timer": null,
+   "en": ["Finish with walnuts", "Chop the walnuts fairly small. Stir the soup, taste for salt and ladle it into cold bowls. Scatter over the nuts and the remaining dill and trickle ½ tablespoon of sunflower oil over each portion."],
+   "pl": ["Dodaj orzechy", "Posiekaj orzechy, ale nie na pył. Zamieszaj zupę, sprawdź, czy jest dość słona, i nalej do schłodzonych misek. Posyp orzechami i resztą koperku, a każdą porcję skrop ½ łyżki oleju."]}
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "cochinita-pibil",
+ "category": "Main",
+ "country": "Mexico",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 220, "rest": 720},
+ "serves": 6,
+ "kcal_est": 720,
+ "en": {
+  "title": "Cochinita pibil",
+  "subtitle": "Pork shoulder baked in banana leaves with achiote and sour orange, with pink pickled onions",
+  "cuisine": "Mexican",
+  "tags": ["pork", "slow-cooked", "for guests", "oven"],
+  "intro": "In Yucatán this is Sunday morning food, sold in tacos and bread rolls until the pot is empty. Traditionally the pork is buried in a pit oven, a pib, wrapped in banana leaves. Achiote turns it brick red and gives it an earthy, slightly peppery taste, sour orange keeps it fresh, and the chilli stays out of the meat: the heat comes from the habanero in the onions.",
+  "chef_tip": "Yucatán cooks use sour oranges; orange juice with lime comes close. Achiote paste and frozen banana leaves are sold by online Mexican and Asian shops. Without the leaves, line the pot with a double layer of baking paper: you lose a little of the tea-like aroma, but the meat will be just as tender.",
+  "make_ahead": "The cooked pork is even better the next day. Keep it in its juices for 3 days in the fridge or 3 months in the freezer. The onions keep for 1 week in a jar.",
+  "pairing": "A cold dark Mexican lager, or agua de jamaica made from hibiscus flowers.",
+  "inspired_by": "the Sunday markets of Yucatán"
+ },
+ "pl": {
+  "title": "Cochinita pibil",
+  "subtitle": "Łopatka wieprzowa pieczona w liściach bananowca, z achiote, pomarańczą i różową cebulą",
+  "cuisine": "meksykańska",
+  "tags": ["wieprzowina", "długo gotowane", "dla gości", "z piekarnika"],
+  "intro": "Na Jukatanie sprzedaje się ją w niedzielę rano, w tacos albo w bułce, dopóki garnek nie będzie pusty. Tradycyjnie mięso zawija się w liście bananowca i piecze w dole wykopanym w ziemi, czyli w pib. Pasta achiote barwi je na ceglasto i daje lekko pieprzny smak, a sok z gorzkich pomarańczy dodaje świeżości. Samo mięso nie jest ostre. Ostra bywa cebula, bo marynuje się ją z habanero.",
+  "chef_tip": "Na Jukatanie używa się gorzkich pomarańczy, u nas zastąpi je sok pomarańczowy z limonką. Pastę achiote i mrożone liście bananowca kupisz w sklepach internetowych z żywnością meksykańską i azjatycką. Zamiast liści możesz wyłożyć garnek podwójnym papierem do pieczenia. Zabraknie lekko herbacianego aromatu, ale mięso będzie tak samo miękkie.",
+  "make_ahead": "Następnego dnia mięso smakuje jeszcze lepiej. Trzymaj je we własnym sosie: 3 dni w lodówce albo 3 miesiące w zamrażarce. Cebula w słoiku postoi 1 tydzień.",
+  "pairing": "Zimny ciemny lager z Meksyku albo agua de jamaica, czyli napar z hibiskusa z cukrem i lodem.",
+  "inspired_by": "niedzielne targi na Jukatanie"
+ },
+ "ingredients": [
+  {"en": "For the pork", "pl": "Mięso", "items": [
+   [1200, "g", "pork shoulder", "boneless, in 6–8 cm chunks", "łopatka wieprzowa", "bez kości, pokrojona w kawałki 6–8 cm"],
+   [80, "g", "achiote paste", "", "pasta achiote", ""],
+   [150, "ml", "orange juice", "freshly squeezed", "sok pomarańczowy", "świeżo wyciśnięty"],
+   [60, "ml", "lime juice", "", "sok z limonki", ""],
+   [5, "", "garlic cloves", "", "ząbków czosnku", ""],
+   [1, "tsp", "Mexican oregano", "or ordinary dried oregano", "oregano meksykańskie", "albo zwykłe suszone oregano"],
+   [0.5, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [0.25, "tsp", "ground allspice", "", "ziele angielskie mielone", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [30, "g", "lard", "in small pieces", "smalec", "w małych kawałkach"],
+   [3, "", "banana leaves", "large pieces, about 30 × 50 cm, thawed", "liście bananowca", "duże kawałki, około 30 × 50 cm, rozmrożone"]
+  ]},
+  {"en": "For the pickled onions", "pl": "Marynowana cebula", "items": [
+   [2, "", "red onions", "about 250 g in total, thinly sliced", "czerwone cebule", "razem około 250 g, w cienkich piórkach"],
+   [500, "ml", "boiling water", "", "wrzątek", ""],
+   [80, "ml", "lime juice", "", "sok z limonki", ""],
+   [40, "ml", "orange juice", "", "sok pomarańczowy", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "", "habanero chilli", "halved, seeds removed", "papryczka habanero", "przekrojona, bez pestek"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [18, "", "corn tortillas", "12–15 cm across", "tortilli kukurydzianych", "o średnicy 12–15 cm"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Marinate the pork", "Blend the achiote paste with 150 ml of orange juice, 60 ml of lime juice, the garlic, oregano, cumin, allspice, pepper and 2 teaspoons of salt until smooth. Rub it into the pork, cover and leave in the fridge for 12 hours. Use gloves or a spoon, because achiote stains."],
+   "pl": ["Zamarynuj mięso", "Zmiksuj na gładko pastę achiote, 150 ml soku pomarańczowego, 60 ml soku z limonki, czosnek, oregano, kumin, ziele angielskie, pieprz i 2 łyżeczki soli. Natrzyj mięso marynatą, przykryj i włóż na 12 godzin do lodówki. Załóż rękawiczki albo mieszaj łyżką, bo achiote mocno barwi."]},
+  {"timer": null,
+   "en": ["Soften the leaves", "Heat the oven to 150°C fan. Pass each banana leaf over a gas flame or press it onto a hot dry pan for a few seconds, until it turns shiny and bends without splitting. Line a heavy lidded pot with the leaves, letting them hang well over the sides."],
+   "pl": ["Zmiękcz liście", "Rozgrzej piekarnik do 150°C z termoobiegiem. Każdy liść przeciągnij nad płomieniem palnika albo przyłóż na kilka sekund do gorącej suchej patelni, aż zacznie błyszczeć i da się zginać bez pękania. Wyłóż liśćmi ciężki garnek z pokrywką, tak żeby mocno wystawały poza brzegi."]},
+  {"timer": 210,
+   "en": ["Bake the pork", "Put in the pork with all its marinade and dot it with the lard. Fold the leaves over the top, cover with the lid and bake for 3 and a half hours. The meat is ready when it falls apart as you press it with a spoon."],
+   "pl": ["Upiecz mięso", "Włóż mięso z całą marynatą i rozłóż na nim smalec. Przykryj wystającymi liśćmi, nałóż pokrywkę i piecz 3 i pół godziny. Mięso jest gotowe, gdy rozpada się pod naciskiem łyżki."]},
+  {"timer": 60,
+   "en": ["Pickle the onions", "Meanwhile pour the boiling water over the onions, wait 1 minute and drain. Mix them with 80 ml of lime juice, 40 ml of orange juice, half a teaspoon of salt and the habanero. After about 1 hour they turn bright pink. Take the chilli out sooner if you like them mild."],
+   "pl": ["Zamarynuj cebulę", "Kiedy mięso się piecze, zalej cebulę wrzątkiem, odczekaj 1 minutę i odcedź. Wymieszaj ją z 80 ml soku z limonki, 40 ml soku pomarańczowego, połową łyżeczki soli i habanero. Po około 1 godzinie będzie jaskraworóżowa. Jeśli nie lubisz ostrego, wyjmij papryczkę wcześniej."]},
+  {"timer": null,
+   "en": ["Shred the meat", "Open the leaves, pull the pork into coarse strands with two forks and turn it in the red juices at the bottom of the pot. Taste for salt. If there is a lot of liquid, spoon some off, boil it down in a small pan and pour it back."],
+   "pl": ["Rozdziel mięso na włókna", "Odchyl liście, dwoma widelcami porozrywaj mięso na grube włókna i wymieszaj je z czerwonym sosem z dna garnka. Sprawdź, czy nie brakuje soli. Jeśli sosu jest dużo, odlej część do rondelka, odparuj i wlej z powrotem."]},
+  {"timer": null,
+   "en": ["Serve in tortillas", "Warm the tortillas in a dry, hot pan for about 30 seconds on each side and keep them wrapped in a cloth. Bring the pork to the table in its leaves, with the onions beside it, and let everyone fill 3 tortillas each."],
+   "pl": ["Podaj z tortillami", "Podgrzewaj tortille na gorącej suchej patelni, po 30 sekund z każdej strony, i trzymaj je zawinięte w ściereczkę. Postaw na stole mięso w liściach, obok cebulę i niech każdy złoży sobie po 3 tacos."]}
+ ]
+}

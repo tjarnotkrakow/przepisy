@@ -1,0 +1,73 @@
+{
+ "slug": "pollo-alla-cacciatora",
+ "category": "Main",
+ "country": "Italy",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 75, "rest": 0},
+ "serves": 4,
+ "kcal_est": 590,
+ "en": {
+  "title": "Pollo alla Cacciatora",
+  "subtitle": "Hunter's chicken braised with tomatoes, red wine, rosemary and olives",
+  "cuisine": "Italian",
+  "tags": ["chicken", "one pot", "sauce", "family dinner"],
+  "intro": "Every Italian kitchen has its own idea of hunter's chicken: with or without tomatoes, with red wine or white. This version leans towards Tuscany, with a base of onion, carrot and celery, a glass of red and a handful of olives. The sauce ends up thick enough to cling to the chicken, so have bread ready.",
+  "chef_tip": "Do not hurry the browning. Twelve minutes in hot oil gives the skin its colour and leaves the crust on the bottom of the pan that the whole sauce is built from.",
+  "make_ahead": "It tastes even better the next day. Keep it in the fridge for up to 3 days and reheat gently, covered, with a few tablespoons of water.",
+  "pairing": "Soft polenta or bread for the sauce, and the rest of the bottle of red wine, ideally a Chianti.",
+  "inspired_by": "Tuscan home cooking"
+ },
+ "pl": {
+  "title": "Pollo alla cacciatora",
+  "subtitle": "Kurczak po myśliwsku duszony w pomidorach z czerwonym winem, rozmarynem i oliwkami",
+  "cuisine": "włoska",
+  "tags": ["kurczak", "z jednego garnka", "z sosem", "rodzinny obiad"],
+  "intro": "Kurczaka po myśliwsku każdy Włoch robi po swojemu: z pomidorami albo bez, na winie białym albo czerwonym. Ta wersja jest bliska toskańskiej: cebula, marchewka i seler naciowy, kieliszek czerwonego i garść oliwek. Sosu wychodzi akurat tyle, żeby było do czego zamoczyć chleb.",
+  "chef_tip": "Nie spiesz się z obsmażaniem. Przez te dwanaście minut skóra nabiera koloru, a na dnie zostaje przyrumieniona warstwa, od której zależy smak całego sosu.",
+  "make_ahead": "Na drugi dzień jest jeszcze lepszy. W lodówce wytrzyma 3 dni; odgrzewaj go powoli, pod przykryciem, z kilkoma łyżkami wody.",
+  "pairing": "Miękka polenta albo chleb do sosu, a do picia reszta butelki wina, najlepiej chianti.",
+  "inspired_by": "toskańska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the chicken", "pl": "Kurczak", "items": [
+   [600, "g", "bone-in chicken thighs", "4 pieces, skin on", "udka kurczaka z kością i skórą", "4 sztuki"],
+   [500, "g", "chicken drumsticks", "4 pieces, skin on", "podudzia kurczaka (pałki)", "4 sztuki, ze skórą"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "freshly ground", "czarny pieprz mielony", "świeżo mielony"],
+   [2, "tbsp", "olive oil", "for frying", "oliwa z oliwek", "do smażenia"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [1, "", "onion", "large, sliced", "cebula", "duża, pokrojona w piórka"],
+   [1, "", "carrot", "diced", "marchewka", "pokrojona w kostkę"],
+   [1, "", "celery stick", "diced", "łodyga selera naciowego", "pokrojona w kostkę"],
+   [3, "", "garlic cloves", "lightly crushed", "ząbki czosnku", "lekko zmiażdżone"],
+   [2, "", "rosemary sprigs", "", "gałązki rozmarynu", ""],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [200, "ml", "dry red wine", "", "czerwone wino wytrawne", ""],
+   [400, "g", "tinned plum tomatoes", "crushed", "pomidory całe z puszki", "rozgniecione"],
+   [100, "g", "black olives", "with or without stones, not the sliced kind", "czarne oliwki", "z pestkami lub bez, byle nie w plasterkach"],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Brown the chicken", "Pat the chicken dry and season with the salt and pepper. Heat the olive oil in a wide, heavy pan with a lid and fry the pieces, skin side down first, for about 12 minutes, turning once, until well browned. Lift them out and pour off all but 2 tablespoons of the fat."],
+   "pl": ["Obsmaż kurczaka", "Kurczaka osusz, posól i popieprz. W szerokim garnku z grubym dnem i pokrywką rozgrzej oliwę. Smaż kawałki około 12 minut, zaczynając od strony ze skórą i raz odwracając, aż porządnie się zrumienią. Wyjmij je, a tłuszcz odlej tak, żeby zostały 2 łyżki."]},
+  {"timer": 10,
+   "en": ["Cook the vegetables", "Put the onion, carrot and celery in the same pan and cook over medium heat for 9 minutes, until soft and lightly coloured. Add the garlic, rosemary and bay leaf and fry for 1 minute more."],
+   "pl": ["Podsmaż warzywa", "Do tego samego garnka wrzuć cebulę, marchewkę i seler naciowy. Smaż 9 minut na średnim ogniu, aż zmiękną i lekko się zezłocą. Dołóż czosnek, rozmaryn i liść laurowy, smaż jeszcze 1 minutę."]},
+  {"timer": 4,
+   "en": ["Add the wine", "Pour in the red wine and scrape the bottom of the pan with a wooden spoon. Boil for about 4 minutes, until the wine has reduced by half and no longer smells of alcohol."],
+   "pl": ["Wlej wino", "Wlej czerwone wino i drewnianą łyżką zeskrob wszystko z dna. Gotuj około 4 minut, aż wina zostanie połowa i przestanie pachnieć alkoholem."]},
+  {"timer": 35,
+   "en": ["Braise the chicken", "Stir in the tomatoes and return the chicken, skin side up, with its juices. The sauce should come halfway up the pieces. Cover, leaving a small gap, and simmer over low heat for 35 minutes."],
+   "pl": ["Duś kurczaka", "Dodaj pomidory i włóż kurczaka z powrotem, skórą do góry, razem z sokiem z talerza. Sos powinien sięgać do połowy kawałków. Duś 35 minut na małym ogniu, zostawiając pod pokrywką małą szparę."]},
+  {"timer": 12,
+   "en": ["Add the olives and reduce", "Scatter in the olives and simmer without the lid for 10–12 minutes, until the sauce is thick and the meat comes away from the bone (at least 74°C in the middle)."],
+   "pl": ["Dorzuć oliwki i odparuj sos", "Wsyp oliwki i gotuj jeszcze 10–12 minut bez przykrycia. Sos ma zgęstnieć, a mięso odchodzić od kości (w środku co najmniej 74°C)."]},
+  {"timer": null,
+   "en": ["Serve", "Take out the bay leaf and the rosemary stalks and taste the sauce; the olives are salty, so it may need no more salt. Sprinkle with parsley and bring the pan to the table. Allow one thigh and one drumstick per person."],
+   "pl": ["Podaj", "Wyjmij liść laurowy i łodyżki rozmarynu. Spróbuj sosu, zanim go dosolisz, bo oliwki są słone. Posyp natką i postaw garnek na stole. Na osobę przypada jedno udko i jedna pałka."]}
+ ]
+}

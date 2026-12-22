@@ -1,0 +1,69 @@
+{
+ "slug": "banosh",
+ "category": "Main",
+ "country": "Ukraine",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 15, "cook": 50, "rest": 5},
+ "serves": 4,
+ "kcal_est": 620,
+ "en": {
+  "title": "Banosh",
+  "subtitle": "Hutsul cornmeal cooked in sour cream, with bryndza and mushrooms",
+  "cuisine": "Ukrainian",
+  "tags": ["porridge", "mushrooms", "cheese", "autumn"],
+  "intro": "Banosh comes from the Hutsuls, the highlanders of the Ukrainian Carpathians. It looks like polenta, but the cornmeal is cooked in sour cream, so it turns out much creamier and faintly tart. Salty bryndza and fried mushrooms go on top; the mountain version often has pork crackling as well.",
+  "chef_tip": "Banosh is ready when small beads of yellow fat appear at the sides of the pot. Do not use low-fat cream: it may split, and there will be nothing to give that sheen.",
+  "make_ahead": "The mushrooms can be fried a day ahead. Banosh itself is best straight from the pot, but cold leftovers can be sliced and fried in butter.",
+  "pairing": "A glass of cold kefir or buttermilk, bread kvass or a light lager.",
+  "inspired_by": "Hutsul cooking in the Carpathians"
+ },
+ "pl": {
+  "title": "Banosz",
+  "subtitle": "Huculska kasza kukurydziana na śmietanie, z bryndzą i grzybami",
+  "cuisine": "ukraińska",
+  "tags": ["kasza", "grzyby", "ser", "jesień"],
+  "intro": "Banosz to danie Hucułów, górali z ukraińskich Karpat. Wygląda jak polenta, ale kaszę gotuje się na kwaśnej śmietanie, więc jest dużo bardziej kremowa i lekko kwaskowa. Na wierzch idzie słona bryndza i smażone grzyby, a w górach często także skwarki.",
+  "chef_tip": "Banosz jest gotowy, kiedy przy ściankach garnka pokażą się żółte kropelki tłuszczu. Nie bierz chudej śmietany, bo może się zważyć, a kasza nie będzie lśniąca.",
+  "make_ahead": "Grzyby możesz usmażyć dzień wcześniej. Sam banosz najlepszy jest prosto z garnka, ale zimne resztki da się pokroić w plastry i podsmażyć na maśle.",
+  "pairing": "Szklanka zimnego kefiru lub maślanki, kwas chlebowy albo lekkie jasne piwo.",
+  "inspired_by": "kuchnia huculska"
+ },
+ "ingredients": [
+  {"en": "For the mushrooms", "pl": "Grzyby", "items": [
+   [400, "g", "wild mushrooms", "or a mix of chestnut and oyster mushrooms, cleaned and sliced", "grzyby leśne", "albo pieczarki brązowe z boczniakami, oczyszczone i pokrojone"],
+   [1, "", "onion", "finely diced", "cebula", "drobno pokrojona"],
+   [2, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [null, "", "black pepper", "freshly ground", "czarny pieprz", "świeżo mielony"]
+  ]},
+  {"en": "For the banosh", "pl": "Banosz", "items": [
+   [500, "g", "sour cream", "18% fat or more, at room temperature", "kwaśna śmietana 18%", "albo 22%, w temperaturze pokojowej"],
+   [500, "ml", "water", "", "woda", ""],
+   [200, "g", "polenta", "coarse cornmeal, not instant", "kasza kukurydziana (polenta)", "gruba, nie błyskawiczna"],
+   [null, "", "fine sea salt", "to taste, for the banosh and the mushrooms", "drobna sól morska", "do smaku, do kaszy i grzybów"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [150, "g", "bryndza", "crumbled", "bryndza", "pokruszona"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Fry the mushrooms", "Heat the oil in a large pan and soften the onion for about 3 minutes. Add the mushrooms and fry over high heat for about 12 minutes, stirring now and then, until their liquid has evaporated and the edges have browned. Season with salt and pepper and keep warm."],
+   "pl": ["Usmaż grzyby", "Na dużej patelni rozgrzej olej i zeszklij cebulę, około 3 minut. Dodaj grzyby i smaż na dużym ogniu około 12 minut, od czasu do czasu mieszając, aż woda odparuje, a brzegi się zrumienią. Dopraw solą i pieprzem, trzymaj w cieple."]},
+  {"timer": 5,
+   "en": ["Heat the cream", "Mix the sour cream with the water in a heavy-bottomed pot until smooth. Heat slowly for about 5 minutes, stirring, until steam rises and the first bubbles appear."],
+   "pl": ["Podgrzej śmietanę", "W garnku z grubym dnem wymieszaj śmietanę z wodą na gładko. Podgrzewaj powoli około 5 minut, mieszając, aż zacznie parować i pokażą się pierwsze bąbelki."]},
+  {"timer": null,
+   "en": ["Add the cornmeal", "Pour in the polenta in a thin stream, stirring all the time with a wooden spoon or whisk so that no lumps form. Turn the heat down to low."],
+   "pl": ["Wsyp kaszę", "Wsypuj kaszę cienkim strumieniem i cały czas mieszaj drewnianą łyżką albo trzepaczką, żeby nie zrobiły się grudki. Zmniejsz ogień do małego."]},
+  {"timer": 30,
+   "en": ["Cook slowly", "Cook for 25–30 minutes, stirring often and scraping the bottom. The banosh is ready when it is thick, comes away from the sides and lets out beads of yellow fat. Season with salt; go easy, as bryndza is salty."],
+   "pl": ["Gotuj powoli", "Gotuj 25–30 minut, często mieszając i zgarniając kaszę z dna. Banosz jest gotowy, kiedy zgęstnieje, odchodzi od ścianek i puszcza żółte kropelki tłuszczu. Posól, ale ostrożnie, bo bryndza jest słona."]},
+  {"timer": 5,
+   "en": ["Rest", "Take the pot off the heat, cover and leave for 5 minutes."],
+   "pl": ["Odstaw na chwilę", "Zdejmij garnek z ognia, przykryj i zostaw na 5 minut, żeby kasza doszła."]},
+  {"timer": null,
+   "en": ["Serve", "Spoon the banosh into bowls, top with the mushrooms and scatter over the bryndza. Eat it hot, while the cheese is just starting to melt."],
+   "pl": ["Podaj", "Nałóż banosz do misek, na wierzchu ułóż grzyby i posyp bryndzą. Jedz gorący, kiedy ser dopiero zaczyna się topić."]}
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "slug": "assam-laksa",
+ "category": "Soup",
+ "country": "Malaysia",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 45, "cook": 85, "rest": 0},
+ "serves": 4,
+ "kcal_est": 690,
+ "en": {
+  "title": "Asam Laksa",
+  "subtitle": "Sour mackerel and tamarind broth with thick rice noodles, pineapple, cucumber and mint",
+  "cuisine": "Malaysian",
+  "tags": ["fish", "noodles", "sweet and sour", "spicy"],
+  "intro": "Anyone who knows laksa as a creamy coconut soup is in for a surprise in Penang. Here there is no coconut milk at all: the broth is thick with flaked mackerel, sharp with tamarind and strong with shrimp paste. Raw pineapple, cucumber, onion and mint go on top, and a spoonful of black, sweet prawn paste is stirred in at the table.",
+  "chef_tip": "The spice paste is boiled in the broth and never fried, which keeps the soup clean and sour. If you cannot find Vietnamese coriander, use half mint and half fresh coriander; torch ginger has no real substitute, so simply leave it out.",
+  "make_ahead": "The broth tastes better the next day. Keep it in the fridge for up to 3 days or freeze it for 2 months; cook the noodles and cut the garnish fresh.",
+  "pairing": "Iced nutmeg juice in Penang; elsewhere, cold lime juice or barley water.",
+  "inspired_by": "the laksa stalls of Penang"
+ },
+ "pl": {
+  "title": "Asam laksa",
+  "subtitle": "Kwaśna zupa z makreli i tamaryndowca z grubym makaronem ryżowym, ananasem i miętą",
+  "cuisine": "malezyjska",
+  "tags": ["ryby", "kluski i nudle", "słodko-kwaśne", "ostre"],
+  "intro": "Jeśli laksa kojarzy ci się z kremową zupą na mleczku kokosowym, ta z Penangu cię zaskoczy. Kokosa nie ma w niej wcale. Wywar jest gęsty od rozdrobnionej makreli, kwaśny od tamaryndowca i mocno pachnie pastą krewetkową. Na wierzch idą surowy ananas, ogórek, cebula i mięta, a przy stole każdy wmiesza sobie łyżkę czarnej, słodkiej pasty z krewetek.",
+  "chef_tip": "Pastę z przypraw wrzuca się od razu do wywaru, bez smażenia – dzięki temu zupa jest lżejsza i wyraźnie kwaśna. Kolendrę wietnamską zastąpisz pół na pół miętą i zwykłą kolendrą. Imbiru pochodniowego nic nie zastąpi, więc jeśli go nie masz, po prostu go pomiń.",
+  "make_ahead": "Wywar następnego dnia jest jeszcze lepszy. W lodówce postoi 3 dni, w zamrażarce 2 miesiące. Makaron i dodatki przygotuj na świeżo.",
+  "pairing": "Na Penangu pije się do niej mrożony sok z owoców muszkatołowca, u nas zimna woda z limonką i odrobiną cukru.",
+  "inspired_by": "stragany z laksą na Penangu"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [800, "g", "mackerel", "2–3 whole fish, gutted, gills removed", "makrela", "2–3 całe, wypatroszone, bez skrzeli"],
+   [1800, "ml", "water", "", "woda", ""],
+   [20, "g", "galangal", "sliced", "galangal", "w plastrach"],
+   [3, "", "lemongrass stalks", "", "łodygi trawy cytrynowej", ""],
+   [4, "tbsp", "tamarind paste", "", "pasta z tamaryndowca", ""],
+   [15, "g", "Vietnamese coriander", "", "kolendra wietnamska (rau răm)", ""],
+   [1, "", "torch ginger bud", "halved, optional", "pąk imbiru pochodniowego (bunga kantan)", "przekrojony na pół, opcjonalnie"],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the spice paste", "pl": "Pasta z przypraw", "items": [
+   [12, "", "dried red chillies", "deseeded", "suszonych czerwonych papryczek chili", "bez pestek"],
+   [2, "", "red chillies", "", "czerwone papryczki chili", ""],
+   [8, "", "shallots", "about 20 g each", "szalotek", "po ok. 20 g"],
+   [15, "g", "shrimp paste", "", "pasta krewetkowa", ""],
+   [1, "tsp", "ground turmeric", "", "kurkuma", ""]
+  ]},
+  {"en": "To serve", "pl": "Makaron i dodatki", "items": [
+   [320, "g", "thick rice noodles", "round, dried; udon will do", "gruby makaron ryżowy", "okrągły, suchy; w zastępstwie udon"],
+   [200, "g", "pineapple", "fresh, in matchsticks", "ananas", "świeży, w słupkach"],
+   [1, "", "small cucumber", "about 150 g, in matchsticks", "ogórek gruntowy", "ok. 150 g, w słupkach"],
+   [1, "", "red onion", "about 100 g, very thinly sliced", "czerwona cebula", "ok. 100 g, w cieniutkich piórkach"],
+   [1, "", "red chilli", "sliced", "czerwona papryczka chili", "pokrojona"],
+   [15, "g", "fresh mint", "leaves only", "świeża mięta", "same listki"],
+   [2, "tbsp", "sweet prawn paste", "hae ko (petis udang), optional", "słodka pasta krewetkowa", "hae ko (petis udang), opcjonalnie"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Poach the mackerel", "Bruise one lemongrass stalk and put it in a large pot with the water and galangal. Bring to the boil, slide in the mackerel and simmer very gently for 10–12 minutes, until the flesh comes away from the bone. Meanwhile soak the dried chillies in boiling water for 20 minutes."],
+   "pl": ["Ugotuj makrele", "Zgnieć jedną łodygę trawy cytrynowej i włóż do dużego garnka z wodą i galangalem. Zagotuj, wsuń makrele i gotuj 10–12 minut na bardzo małym ogniu, aż mięso zacznie odchodzić od ości. W tym czasie namocz suszone papryczki we wrzątku przez 20 minut."]},
+  {"timer": 20,
+   "en": ["Flake the fish", "Lift out the fish, let it cool a little and pull off the flesh in flakes, checking carefully for small bones. Put the heads, skin and bones back into the pot and simmer for 20 minutes. Strain the broth and rinse the pot."],
+   "pl": ["Oddziel mięso od ości", "Wyjmij ryby, przestudź i podziel mięso na płatki, uważnie wybierając drobne ości. Głowy, skórę i ości włóż z powrotem do garnka i gotuj 20 minut na małym ogniu. Przecedź wywar, a garnek opłucz."]},
+  {"timer": null,
+   "en": ["Blend the paste", "Slice the tender lower part of the other two lemongrass stalks. Blend it with the drained dried chillies, the 2 red chillies, the shallots, shrimp paste and turmeric, adding a small ladleful of broth, until completely smooth."],
+   "pl": ["Zmiksuj pastę", "Pokrój miękkie, dolne części dwóch pozostałych łodyg trawy cytrynowej. Zmiksuj je z odcedzonymi suszonymi papryczkami, 2 świeżymi papryczkami, szalotkami, pastą krewetkową i kurkumą. Dolej małą chochlę wywaru, wtedy pasta wyjdzie zupełnie gładka."]},
+  {"timer": 30,
+   "en": ["Simmer with tamarind", "Return the broth to the pot and stir in the paste, tamarind, Vietnamese coriander, torch ginger if using, sugar and salt. Simmer over low heat for 30 minutes, until it no longer smells of raw shallot and a red film of colour has formed on top."],
+   "pl": ["Gotuj z tamaryndowcem", "Wlej wywar do garnka i dodaj pastę z przypraw, tamaryndowiec, kolendrę wietnamską, imbir pochodniowy, jeśli go masz, cukier i sól. Gotuj 30 minut na małym ogniu, aż zniknie zapach surowej szalotki, a powierzchnia zrobi się czerwona."]},
+  {"timer": 10,
+   "en": ["Add the fish", "Take out the herbs and torch ginger. Add the flaked mackerel and simmer for 10 minutes, breaking some of it up with a spoon, so that it thickens the broth. Taste: the soup should be clearly sour. Add more tamarind, sugar or salt as needed."],
+   "pl": ["Dodaj rybę", "Wyjmij zioła i imbir pochodniowy. Włóż mięso makreli i gotuj 10 minut, rozgniatając część łyżką, żeby zagęściło zupę. Spróbuj: ma być wyraźnie kwaśna. W razie potrzeby dodaj tamaryndowca, cukru albo soli."]},
+  {"timer": null,
+   "en": ["Cook the noodles", "Boil the noodles according to the packet until soft but springy; thick ones may need 10 minutes or more. Drain, rinse with hot water and divide among 4 deep bowls."],
+   "pl": ["Ugotuj makaron", "Ugotuj makaron według opakowania, żeby był miękki, ale sprężysty. Gruby może potrzebować 10 minut albo i więcej. Odcedź, przelej gorącą wodą i rozłóż do 4 głębokich misek."]},
+  {"timer": null,
+   "en": ["Serve with the garnish", "Ladle the boiling broth over the noodles. Top with the pineapple, cucumber, red onion, sliced chilli and mint. Thin the sweet prawn paste with a little hot water and pass it round, half a tablespoon for each bowl."],
+   "pl": ["Podaj z dodatkami", "Zalej makaron wrzącą zupą. Na wierzchu ułóż ananasa, ogórek, czerwoną cebulę, pokrojoną papryczkę i miętę. Słodką pastę krewetkową rozrzedź odrobiną gorącej wody i postaw na stole; na miskę wystarczy pół łyżki."]}
+ ]
+}

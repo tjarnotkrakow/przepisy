@@ -1,0 +1,90 @@
+{
+ "slug": "khao-soi",
+ "category": "Soup",
+ "country": "Thailand",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 50, "rest": 0},
+ "serves": 4,
+ "kcal_est": 930,
+ "en": {
+  "title": "Khao Soi Gai",
+  "subtitle": "Coconut curry noodle soup with chicken, crisp noodles and pickled mustard greens",
+  "cuisine": "Thai",
+  "tags": ["noodles", "chicken", "curry", "coconut"],
+  "intro": "Chiang Mai's best-known noodle dish puts egg noodles in the bowl twice: soft ones in the coconut curry broth and a handful of crisp ones on top. Curry powder and ginger give the soup its yellow colour and warmth. Pickled mustard greens, raw shallots and lime are essential, because they keep the coconut from tasting heavy.",
+  "chef_tip": "The thick coconut cream splits only if the milk has no stabilisers, so look for a can that lists just coconut and water, and do not shake it. If the cream will not split, add the coconut oil a little earlier and carry on.",
+  "make_ahead": "The paste keeps for a week in the fridge, the broth with chicken for 2 days. Boil and fry the noodles on the day.",
+  "pairing": "Cold lager, or iced tea with lime.",
+  "inspired_by": "Noodle shops of Chiang Mai in northern Thailand"
+ },
+ "pl": {
+  "title": "Khao soi gai",
+  "subtitle": "Tajska zupa curry na mleczku kokosowym, z kurczakiem i makaronem jajecznym",
+  "cuisine": "tajska",
+  "tags": ["kluski i nudle", "kurczak", "curry", "kokos"],
+  "intro": "W najsłynniejszej zupie z Chiang Mai makaron jajeczny pojawia się dwa razy: miękki w kokosowym wywarze i smażony na chrupko na wierzchu. Żółty kolor i korzenny smak dają jej imbir i curry w proszku. Nie pomijaj kiszonej gorczycy, surowej szalotki i limonki, bo dzięki nim kokosowa zupa nie jest ciężka.",
+  "chef_tip": "Śmietanka kokosowa rozwarstwi się tylko wtedy, gdy w mleczku nie ma stabilizatorów. Szukaj puszki, która w składzie ma sam kokos i wodę, i nie wstrząsaj nią. Jeśli tłuszcz mimo to się nie oddzieli, od razu dodaj olej kokosowy i gotuj dalej.",
+  "make_ahead": "Pasta postoi w lodówce tydzień, a wywar z kurczakiem 2 dni. Makaron ugotuj i usmaż w dniu podania.",
+  "pairing": "Zimne jasne piwo albo mrożona herbata z limonką.",
+  "inspired_by": "bary z makaronem w Chiang Mai"
+ },
+ "ingredients": [
+  {"en": "For the curry paste", "pl": "Pasta curry", "items": [
+   [4, "", "dried red chillies", "large, mild ones, deseeded", "suszone czerwone papryczki chili", "duże, łagodne, bez pestek"],
+   [2, "tsp", "coriander seeds", "", "kolendra w ziarnach", ""],
+   [1, "tsp", "cumin seeds", "whole", "kmin rzymski (kumin)", "w ziarnach"],
+   [0.5, "tsp", "white peppercorns", "", "ziarna białego pieprzu", ""],
+   [4, "", "shallots", "roughly chopped", "szalotki", "grubo posiekane"],
+   [4, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [20, "g", "fresh ginger", "peeled and sliced", "świeży imbir", "obrany, pokrojony w plasterki"],
+   [1, "tbsp", "lemongrass", "pale part only, finely sliced", "trawa cytrynowa", "tylko jasna część, drobno posiekana"],
+   [2, "tbsp", "coriander roots", "washed and chopped, or stalks", "korzenie kolendry", "umyte i posiekane, mogą być też łodygi"],
+   [1, "tsp", "shrimp paste", "", "pasta krewetkowa", ""],
+   [1, "tbsp", "curry powder", "mild", "curry w proszku", "łagodne"]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [400, "ml", "coconut milk", "full-fat, not shaken", "mleczko kokosowe", "pełnotłuste, niewstrząśnięte"],
+   [1, "tbsp", "coconut oil", "", "olej kokosowy", ""],
+   [500, "g", "boneless chicken thigh", "cut into 4 cm pieces", "filety z udek kurczaka", "pokrojone na kawałki po 4 cm"],
+   [700, "ml", "chicken stock", "", "bulion drobiowy", ""],
+   [2, "", "kaffir lime leaves", "torn", "liście limonki kaffir", "porwane"],
+   [2, "tbsp", "fish sauce", "", "sos rybny", ""],
+   [1, "tbsp", "palm sugar", "", "cukier palmowy", ""]
+  ]},
+  {"en": "For the noodles", "pl": "Makaron", "items": [
+   [320, "g", "egg noodles", "dried, flat", "makaron jajeczny", "suche wstążki"],
+   [250, "ml", "vegetable oil", "for frying", "olej roślinny", "do smażenia"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [150, "g", "pickled mustard greens", "rinsed, drained and chopped", "kiszona gorczyca chińska", "opłukana, odsączona i posiekana"],
+   [1, "", "shallot", "thinly sliced", "szalotka", "cienko pokrojona"],
+   [2, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone"],
+   [null, "", "lime wedges", "", "ćwiartki limonki", ""],
+   [null, "", "red chilli slices", "", "plasterki czerwonego chili", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Make the curry paste", "Soak the chillies in hot water for 15 minutes and drain. Toast the coriander seeds, cumin and white peppercorns in a dry pan for about 1 minute and crush them in a mortar. Add the chillies, shallots, garlic, ginger, lemongrass, coriander roots and shrimp paste and pound or blend to a paste. Stir in the curry powder."],
+   "pl": ["Zrób pastę curry", "Zalej papryczki gorącą wodą, odstaw na 15 minut i odcedź. Kolendrę, kumin i biały pieprz praż na suchej patelni około 1 minuty, potem utłucz w moździerzu. Dodaj papryczki, szalotki, czosnek, imbir, trawę cytrynową, korzenie kolendry i pastę krewetkową. Utrzyj albo zmiksuj na pastę i wymieszaj z curry w proszku."]},
+  {"timer": 5,
+   "en": ["Split the coconut cream", "Open the coconut milk without shaking it and spoon the thick top layer, about 150 ml, into a wok or wide pan. Cook over medium-high heat for 4–5 minutes, stirring, until the water boils off and clear oil appears at the edges."],
+   "pl": ["Odparuj śmietankę kokosową", "Otwórz mleczko bez wstrząsania i przełóż gęstą warstwę z wierzchu, około 150 ml, do woka lub szerokiego garnka. Gotuj na dość dużym ogniu 4–5 minut, mieszając, aż woda odparuje, a przy brzegach pokaże się przezroczysty tłuszcz."]},
+  {"timer": 5,
+   "en": ["Fry the paste", "Add the coconut oil and the curry paste. Fry over medium heat for 4–5 minutes, stirring all the time, until the paste darkens, smells of toasted spice and the oil turns orange."],
+   "pl": ["Podsmaż pastę", "Dodaj olej kokosowy i pastę curry. Smaż na średnim ogniu 4–5 minut, cały czas mieszając, aż pasta ściemnieje, zapachnie prażonymi przyprawami, a tłuszcz zrobi się pomarańczowy."]},
+  {"timer": 20,
+   "en": ["Simmer the chicken", "Add the chicken and stir for 2 minutes until it is coated in the paste. Pour in the stock and the rest of the coconut milk, add the lime leaves, fish sauce and palm sugar and bring to the boil. Simmer over low heat for 20 minutes, until the chicken is tender."],
+   "pl": ["Ugotuj kurczaka", "Wrzuć kurczaka i mieszaj 2 minuty, aż mięso pokryje się pastą. Wlej bulion i resztę mleczka kokosowego, dodaj liście limonki, sos rybny i cukier palmowy. Zagotuj, a potem gotuj na małym ogniu 20 minut, aż kurczak będzie miękki."]},
+  {"timer": null,
+   "en": ["Boil the noodles", "Boil the noodles in plenty of water for 1 minute less than the packet says. Drain and rinse with cold water. Set a quarter of them aside, spread on kitchen paper and pat as dry as you can: these are for frying."],
+   "pl": ["Ugotuj makaron", "Ugotuj makaron w dużej ilości wody, o 1 minutę krócej, niż podano na opakowaniu. Odcedź i przelej zimną wodą. Czwartą część odłóż do smażenia: rozłóż na ręczniku papierowym i jak najdokładniej osusz."]},
+  {"timer": null,
+   "en": ["Fry the crisp noodles", "Heat the vegetable oil in a small, deep pan to 180°C. Fry the dried-off noodles in four small bundles, 1–2 minutes each, turning once, until golden and crisp. Take care, as the oil bubbles up at first. Drain on kitchen paper."],
+   "pl": ["Usmaż chrupiący makaron", "Rozgrzej olej w małym, głębokim garnku do 180°C. Osuszony makaron smaż w czterech małych porcjach, każdą 1–2 minuty, raz obracając, aż będzie złoty i chrupiący. Uważaj, bo na początku olej mocno się pieni. Odsącz na ręczniku papierowym."]},
+  {"timer": null,
+   "en": ["Assemble the bowls", "Taste the soup and add fish sauce or sugar if it needs it. Dip the soft noodles in boiling water for a few seconds to warm them and divide among four deep bowls. Ladle over the soup and chicken and top with the crisp noodles. Serve with the mustard greens, sliced shallot, spring onions, chilli and lime."],
+   "pl": ["Złóż zupę w miskach", "Spróbuj zupy i w razie potrzeby dodaj sosu rybnego albo cukru. Miękki makaron zanurz na kilka sekund we wrzątku, żeby się zagrzał, i rozłóż do czterech głębokich misek. Zalej zupą z kurczakiem, na wierzchu połóż chrupiący makaron. Podaj z kiszoną gorczycą, szalotką, dymką, chili i limonką."]}
+ ]
+}

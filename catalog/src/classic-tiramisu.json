@@ -1,0 +1,70 @@
+{
+ "slug": "classic-tiramisu",
+ "category": "Dessert",
+ "country": "Italy",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 10, "rest": 360},
+ "serves": 8,
+ "kcal_est": 410,
+ "en": {
+  "title": "Classic Tiramisu",
+  "subtitle": "Savoiardi dipped in coffee and marsala, layered with mascarpone cream",
+  "cuisine": "Italian",
+  "tags": ["coffee", "no-bake", "make ahead", "for guests"],
+  "intro": "In this version the yolks are whisked with sugar over hot water, so nobody has to worry about raw egg and the cream sets firmly enough to slice. Strong coffee and a little marsala keep it from being too sweet. It is best left in the fridge overnight, which makes it a good dessert for a dinner you want to have ready the day before.",
+  "chef_tip": "A moka pot makes perfectly good coffee for this; instant coffee is too weak. For children leave out the marsala and use decaffeinated coffee.",
+  "make_ahead": "Best made a day ahead. It keeps for 2 days in the fridge, covered; dust with cocoa just before serving.",
+  "pairing": "Espresso or a small glass of sweet Marsala.",
+  "inspired_by": "Italian home cooking"
+ },
+ "pl": {
+  "title": "Klasyczne tiramisu",
+  "subtitle": "Biszkopty nasączone kawą i marsalą, przełożone kremem z mascarpone",
+  "cuisine": "włoska",
+  "tags": ["kawa", "bez pieczenia", "do zrobienia wcześniej", "dla gości"],
+  "intro": "W tej wersji żółtka ubija się z cukrem na parze, więc nie ma w kremie surowych jajek, a deser po schłodzeniu daje się równo kroić. Dzięki mocnej kawie i odrobinie marsali nie jest za słodki. Najlepiej zostawić go na całą noc w lodówce, dlatego to dobry wybór na kolację, do której wolisz przygotować się dzień wcześniej.",
+  "chef_tip": "Kawa z kawiarki w zupełności wystarczy, ale rozpuszczalna jest za słaba. Jeśli deser mają jeść też dzieci, pomiń marsalę i użyj kawy bezkofeinowej.",
+  "make_ahead": "Najlepsze jest następnego dnia. Pod przykryciem wytrzyma w lodówce 2 dni. Wierzch oprósz kakao dopiero przed podaniem.",
+  "pairing": "Espresso albo kieliszek słodkiej marsali.",
+  "inspired_by": "włoska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the coffee", "pl": "Kawa", "items": [
+   [300, "ml", "espresso", "or strong moka pot coffee", "espresso", "albo mocna kawa z kawiarki"],
+   [3, "tbsp", "marsala", "", "marsala", ""],
+   [1, "tbsp", "caster sugar", "", "cukier drobny do wypieków", ""]
+  ]},
+  {"en": "For the cream", "pl": "Krem", "items": [
+   [4, "", "egg yolks", "", "żółtka", ""],
+   [75, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [250, "g", "mascarpone", "", "mascarpone", ""],
+   [150, "ml", "double cream", "well chilled", "śmietanka 36%", "dobrze schłodzona"]
+  ]},
+  {"en": "To assemble", "pl": "Do złożenia", "items": [
+   [24, "", "savoiardi", "about 200 g in total", "biszkopty podłużne (savoiardi)", "razem około 200 g"],
+   [2, "tbsp", "cocoa powder", "unsweetened", "kakao", "niesłodzone"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the coffee", "Stir 1 tbsp of sugar and the marsala into the hot espresso. Pour into a shallow dish and leave for about 30 minutes to cool; hot coffee makes the biscuits fall apart."],
+   "pl": ["Zaparz kawę", "Do gorącego espresso wsyp 1 łyżkę cukru, wlej marsalę i wymieszaj. Przelej do płaskiego naczynia i odstaw na około 30 minut do ostygnięcia, bo w gorącej kawie biszkopty się rozpadną."]},
+  {"timer": 10,
+   "en": ["Whisk the yolks over steam", "Put the yolks, 75 g of sugar and the salt in a heatproof bowl over a pan of barely simmering water; the bowl must not touch the water. Whisk for 8–10 minutes, until pale, thick and at 70°C."],
+   "pl": ["Ubij żółtka na parze", "Żółtka, 75 g cukru i sól włóż do żaroodpornej miski. Ustaw ją nad garnkiem z lekko gotującą się wodą tak, żeby nie dotykała wody. Ubijaj 8–10 minut, aż masa będzie jasna, gęsta i osiągnie 70°C."]},
+  {"timer": null,
+   "en": ["Finish the cream", "Take the bowl off the heat and keep whisking until the yolks are cool, or the mascarpone will split. Whisk in the mascarpone just until smooth. Whip the cream to soft peaks and fold it in with a spatula."],
+   "pl": ["Dokończ krem", "Zdejmij miskę z garnka i ubijaj dalej, aż masa całkiem ostygnie, inaczej mascarpone się zważy. Dodaj mascarpone i wymieszaj krótko, tylko do gładkości. Śmietankę ubij, ale nie na sztywno, i delikatnie wmieszaj ją szpatułką."]},
+  {"timer": null,
+   "en": ["Dip and layer", "Dip 12 of the savoiardi in the cold coffee, one at a time, for about 1 second on each side. Lay them close together in a 20 × 20 cm dish and spread with half of the cream. Repeat with the other 12 biscuits and the rest of the cream."],
+   "pl": ["Nasącz biszkopty i ułóż warstwy", "Maczaj 12 biszkoptów, jeden po drugim, w zimnej kawie, mniej więcej po 1 sekundzie z każdej strony. Ułóż je ciasno w naczyniu 20 × 20 cm i posmaruj połową kremu. Tak samo ułóż pozostałe 12 biszkoptów i przykryj je resztą kremu."]},
+  {"timer": 360,
+   "en": ["Chill", "Smooth the top, cover and put in the fridge for at least 6 hours, preferably overnight."],
+   "pl": ["Schłodź", "Wyrównaj wierzch, przykryj i wstaw do lodówki na co najmniej 6 godzin, a najlepiej na całą noc."]},
+  {"timer": null,
+   "en": ["Dust and serve", "Just before serving, dust the top with cocoa through a fine sieve. Cut into 8 portions with a knife dipped in hot water and wiped dry."],
+   "pl": ["Oprósz i podaj", "Tuż przed podaniem oprósz wierzch kakao przez gęste sitko. Pokrój na 8 porcji nożem zanurzonym w gorącej wodzie i wytartym do sucha."]}
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "slug": "sole-meuniere",
+ "category": "Main",
+ "country": "France",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 30, "rest": 0},
+ "serves": 4,
+ "kcal_est": 580,
+ "en": {
+  "title": "Sole Meunière",
+  "subtitle": "Floured sole fillets in browned butter with lemon, parsley and potatoes",
+  "cuisine": "French",
+  "tags": ["fish", "quick", "fried", "weeknight"],
+  "intro": "Meunière means the miller's wife, after the thin coat of flour that the fish wears into the pan. The rest is butter, used twice: clarified for frying, then fresh, cooked until it smells of hazelnuts and sharpened with lemon. The fish itself takes about ten minutes, so have the potatoes ready first.",
+  "chef_tip": "Restaurants fry the sole whole and skinned, 4–5 minutes on each side, and fillet it at the table. Do the same if you find a whole sole or plaice of about 400 g per person. Flour the fish at the very last moment, or the coat turns to paste.",
+  "make_ahead": "This one cannot wait. You can chop the parsley and scrub the potatoes earlier, but fry the fish when everybody is sitting down.",
+  "pairing": "Chablis or Muscadet, both dry and lean enough for butter.",
+  "inspired_by": "classic French brasserie cooking"
+ },
+ "pl": {
+  "title": "Sola meunière",
+  "subtitle": "Smażone filety z palonym masłem, cytryną i natką, do tego ziemniaki",
+  "cuisine": "francuska",
+  "tags": ["ryby", "szybkie", "smażone", "na co dzień"],
+  "intro": "Meunière to młynarka, a nazwa wzięła się od mąki, którą cienko oprósza się rybę. Poza tym liczy się masło, i to podwójnie: na klarowanym smaży się solę, a zwykłe podgrzewa się, aż zapachnie orzechami, i doprawia cytryną. Smażenie trwa niecałe dziesięć minut, więc ziemniaki muszą być gotowe wcześniej.",
+  "chef_tip": "W restauracjach smaży się solę w całości, bez skóry, po 4–5 minut z każdej strony, i filetuje przy stole. Zrób tak samo, jeśli trafisz na całą solę albo gładzicę, licząc ok. 400 g na osobę. Rybę oprósz w ostatniej chwili, bo mąka szybko namaka i robi się z niej klajster.",
+  "make_ahead": "Ta ryba nie poczeka. Wcześniej możesz posiekać natkę i wyszorować ziemniaki, ale smażyć zacznij dopiero, gdy wszyscy siedzą przy stole.",
+  "pairing": "Chablis albo muscadet, oba wytrawne i lekkie.",
+  "inspired_by": "klasyka francuskich brasserie"
+ },
+ "ingredients": [
+  {"en": "For the fish", "pl": "Ryba", "items": [
+   [600, "g", "sole fillets", "8 skinless fillets of about 75 g; or plaice", "filety z soli", "8 sztuk po ok. 75 g, bez skóry; mogą być z gładzicy"],
+   [50, "g", "plain flour", "about half stays on the plate", "mąka pszenna", "mniej więcej połowa zostanie na talerzu"],
+   [40, "g", "clarified butter", "for frying", "masło klarowane", "do smażenia"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "For the butter sauce", "pl": "Palone masło", "items": [
+   [90, "g", "unsalted butter", "diced", "masło", "pokrojone w kostkę"],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [1, "tbsp", "capers", "drained, optional", "kapary", "odsączone, można pominąć"],
+   [15, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [800, "g", "waxy potatoes", "small, peeled or scrubbed", "ziemniaki sałatkowe", "małe, obrane albo wyszorowane"],
+   [null, "", "water", "for steaming", "woda", "do gotowania na parze"],
+   [1, "", "lemon", "cut into 4 wedges", "cytryna", "pokrojona na 4 cząstki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Steam the potatoes", "Put the potatoes in a steamer over boiling water, salt them and steam for about 20 minutes, until a knife goes in easily. Turn off the heat and leave them under the lid. Warm four plates."],
+   "pl": ["Ugotuj ziemniaki na parze", "Włóż ziemniaki do wkładki nad wrzącą wodą, posól i gotuj na parze ok. 20 minut, aż nóż wejdzie w nie bez oporu. Wyłącz ogień i zostaw pod przykryciem. Podgrzej cztery talerze."]},
+  {"timer": null,
+   "en": ["Flour the fish", "Dry the sole fillets well with kitchen paper and season both sides with salt and pepper. Just before frying, turn them in the flour and shake off all the excess: you want a veil, not a coat."],
+   "pl": ["Oprósz rybę mąką", "Dokładnie osusz rybę papierowym ręcznikiem, posól ją i popieprz z obu stron. Tuż przed smażeniem obtocz filety w mące i porządnie strzepnij nadmiar. Mąki ma zostać tylko cieniutka warstwa."]},
+  {"timer": 7,
+   "en": ["Fry in clarified butter", "Heat half the clarified butter in a large frying pan over a medium-high heat. Fry 4 fillets for 2 minutes, turn them carefully with a wide spatula and give them 1 minute more, until golden and just opaque in the middle. Move to the warm plates and fry the other 4 in the rest of the clarified butter."],
+   "pl": ["Usmaż filety", "Na dużej patelni rozgrzej na średnio dużym ogniu połowę masła klarowanego. Smaż 4 filety 2 minuty, ostrożnie odwróć szeroką łopatką i smaż jeszcze 1 minutę, aż będą złote, a w środku białe i nieprzezroczyste. Przełóż na ciepłe talerze i tak samo usmaż pozostałe 4 na reszcie masła klarowanego."]},
+  {"timer": 3,
+   "en": ["Brown the butter", "Wipe out the pan, lower the heat to medium and add the diced butter. Let it foam for about 3 minutes, swirling the pan, until it is hazelnut brown and smells of toasted nuts. Take it off the heat at once and add the lemon juice and the capers, if using. Mind the spitting."],
+   "pl": ["Zrób palone masło", "Wytrzyj patelnię, zmniejsz ogień do średniego i wrzuć masło w kostkach. Niech się pieni ok. 3 minut; poruszaj patelnią, aż masło nabierze orzechowego koloru i zapachu. Od razu zdejmij je z ognia, wlej sok z cytryny i dodaj kapary, jeśli ich używasz. Uważaj, będzie pryskać."]},
+  {"timer": null,
+   "en": ["Pour and serve", "Scatter the parsley over the fish and pour on the hot butter, which will foam up as it lands. Serve at once, 2 fillets each, with the potatoes and a lemon wedge."],
+   "pl": ["Polej i podaj", "Posyp rybę natką i polej gorącym masłem, które przy tym jeszcze raz się spieni. Podawaj od razu, po 2 filety na osobę, z ziemniakami i cząstką cytryny."]}
+ ]
+}

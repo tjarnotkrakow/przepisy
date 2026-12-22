@@ -1,0 +1,69 @@
+{
+ "slug": "chawanmushi",
+ "category": "Starter",
+ "country": "Japan",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 20, "cook": 20, "rest": 0},
+ "serves": 4,
+ "kcal_est": 125,
+ "en": {
+  "title": "Chawanmushi",
+  "subtitle": "Savoury egg custard steamed in cups, with chicken, prawns and shiitake",
+  "cuisine": "Japanese",
+  "tags": ["eggs", "steamed", "seafood", "light"],
+  "intro": "One part egg to three parts dashi gives a custard so loose that it is eaten with a spoon and almost counts as a soup. The Japanese name combines the words for a tea bowl and for steaming, which is the whole method. Small pieces of chicken, prawn and mushroom are hidden at the bottom, and the first spoonful releases the smell of stock.",
+  "chef_tip": "Watch the heat, not the clock: above about 90°C the custard fills with bubbles and turns grainy. A wooden spoon wedged under the lid keeps the steam gentle, and a cloth tied round the lid stops water dripping into the cups.",
+  "make_ahead": "The egg and dashi mixture can stand in the fridge for a day; strain it just before steaming. Finished custards keep until the next day and are also good cold in summer.",
+  "pairing": "Warm sake or sencha tea.",
+  "inspired_by": "Japanese set meals"
+ },
+ "pl": {
+  "title": "Chawanmushi",
+  "subtitle": "Jajeczny krem na dashi, gotowany na parze w filiżankach, z kurczakiem, krewetkami i shiitake",
+  "cuisine": "japońska",
+  "tags": ["jajka", "na parze", "owoce morza", "lekkie"],
+  "intro": "Coś pomiędzy budyniem a zupą, tyle że na słono. Na jedną część jajek przypadają tu trzy części bulionu dashi, więc krem ledwo się trzyma i drży na łyżeczce. Na dnie filiżanki czekają kawałki kurczaka, krewetki i grzyby. Japońska nazwa mówi wprost, co i jak: czarka do herbaty i gotowanie na parze.",
+  "chef_tip": "Ważniejsza od minutnika jest temperatura. Powyżej około 90°C krem robi się dziurawy jak gąbka i grudkowaty. Wsuń pod pokrywkę drewnianą łyżkę, żeby część pary uciekała, a samą pokrywkę owiń ściereczką, wtedy woda nie będzie kapać do filiżanek.",
+  "make_ahead": "Jajka z dashi mogą postać dobę w lodówce, przecedź je dopiero przed gotowaniem. Gotowy krem wytrzyma do następnego dnia, a latem jest dobry także na zimno.",
+  "pairing": "Ciepłe sake albo herbata sencha.",
+  "inspired_by": "japońskie obiady z kilku małych dań"
+ },
+ "ingredients": [
+  {"en": "For the custard", "pl": "Krem", "items": [
+   [3, "", "eggs", "size M, about 150 g in total without shells", "jajka", "rozmiar M, razem około 150 g bez skorupek"],
+   [450, "ml", "dashi", "cool, unsalted", "bulion dashi", "chłodny, niesolony"],
+   [2, "tsp", "usukuchi soy sauce", "or ordinary light soy sauce", "sos sojowy usukuchi", "albo zwykły jasny sos sojowy"],
+   [2, "tsp", "mirin", "", "mirin", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the filling", "pl": "Dodatki", "items": [
+   [100, "g", "boneless chicken thighs", "skinless, cut into 1.5 cm pieces", "filety z udek kurczaka", "bez skóry, pokrojone na kawałki 1,5 cm"],
+   [1, "tsp", "usukuchi soy sauce", "for the chicken", "sos sojowy usukuchi", "do kurczaka"],
+   [1, "tsp", "sake", "", "sake", ""],
+   [80, "g", "raw prawns", "4 large, peeled and deveined", "surowe krewetki obrane", "4 duże, bez czarnej żyłki"],
+   [40, "g", "shiitake mushrooms", "2 medium, stems removed", "świeże grzyby shiitake", "2 średnie, bez nóżek"],
+   [1, "", "spring onion", "green part only, finely sliced; or a few mitsuba leaves", "dymka", "tylko zielona część, cienko pokrojona; albo kilka listków mitsuby"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Season the filling", "Mix the chicken with 1 teaspoon of soy sauce and the sake and leave for 10 minutes. Pat the prawns dry. Slice the shiitake caps about 5 mm thick."],
+   "pl": ["Przygotuj dodatki", "Kurczaka wymieszaj z 1 łyżeczką sosu sojowego i sake, odstaw na 10 minut. Osusz krewetki. Kapelusze shiitake pokrój w plasterki grubości około 5 mm."]},
+  {"timer": null,
+   "en": ["Mix the custard", "Stir the dashi with the remaining 2 teaspoons of soy sauce, the mirin and salt until the salt dissolves. Break up the eggs with chopsticks or a fork without whipping in any air, then pour in the dashi. It must not be warmer than your hand, or the eggs will start to set."],
+   "pl": ["Połącz jajka z dashi", "Wymieszaj dashi z pozostałymi 2 łyżeczkami sosu sojowego, mirinem i solą, aż sól się rozpuści. Jajka rozmąć pałeczkami albo widelcem, ale ich nie ubijaj, żeby nie było piany. Wlej do nich dashi. Nie może być cieplejsze od dłoni, bo jajka zaczną się ścinać."]},
+  {"timer": null,
+   "en": ["Strain", "Pass the mixture through a fine sieve into a jug. This step removes the stringy bits of egg white and makes the custard smooth."],
+   "pl": ["Przecedź masę", "Przelej masę przez drobne sitko do dzbanka. Na sitku zostaną nitki białka, które inaczej zepsułyby gładki krem."]},
+  {"timer": null,
+   "en": ["Fill the cups", "Divide the chicken and shiitake between four heatproof cups or ramekins of about 250 ml and put a prawn in each. Pour in the custard, leaving 1 cm free at the top, and prick any bubbles. Cover with lids or foil."],
+   "pl": ["Napełnij filiżanki", "Rozłóż kurczaka i shiitake do czterech żaroodpornych filiżanek albo kokilek o pojemności około 250 ml i do każdej włóż krewetkę. Wlej masę, zostawiając od góry 1 cm wolnego miejsca, i przekłuj bąbelki. Przykryj pokrywkami albo folią aluminiową."]},
+  {"timer": 17,
+   "en": ["Steam gently", "Bring 3 cm of water to the boil in a wide pan with a steaming rack and set the cups on it. Cover and steam over medium heat for 3 minutes, then turn the heat to low, prop the lid open a crack and steam for 12–14 minutes. A skewer pushed into the middle should bring up clear juice, not cloudy egg, and the chicken should be cooked through (74°C)."],
+   "pl": ["Gotuj na parze", "W szerokim garnku ze stojakiem do gotowania na parze zagotuj wodę na wysokość 3 cm i ustaw filiżanki. Gotuj na parze pod przykryciem 3 minuty na średnim ogniu, potem zmniejsz ogień, lekko uchyl pokrywkę i gotuj jeszcze 12–14 minut. Po nakłuciu środka powinien wypłynąć klarowny płyn, a nie mętne jajko. Kurczak musi być ugotowany (74°C)."]},
+  {"timer": 2,
+   "en": ["Rest and serve", "Turn off the heat and leave the cups in the pan for 2 minutes. Scatter with the spring onion, put the lids back on and serve hot, with small spoons."],
+   "pl": ["Odczekaj i podaj", "Wyłącz ogień i zostaw filiżanki w garnku na 2 minuty. Posyp dymką, przykryj z powrotem i podaj gorące, z małymi łyżeczkami."]}
+ ]
+}

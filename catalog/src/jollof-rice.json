@@ -1,0 +1,77 @@
+{
+ "slug": "jollof-rice",
+ "category": "Main",
+ "country": "Nigeria",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 85, "rest": 10},
+ "serves": 6,
+ "kcal_est": 650,
+ "en": {
+  "title": "Jollof Rice",
+  "subtitle": "One-pot red rice cooked in pepper and tomato sauce, with fried plantain",
+  "cuisine": "Nigerian",
+  "tags": ["rice", "one pot", "vegan", "party"],
+  "intro": "A Nigerian wedding without jollof is hard to imagine, and the best is said to be party jollof, cooked over wood fire in enormous pots until it tastes of smoke. The colour comes from red peppers more than tomatoes, and the grains stay separate. Ghanaians make theirs with aromatic rice and will happily argue about it for hours.",
+  "chef_tip": "Use parboiled long-grain rice, which survives half an hour in thick sauce without going to mush. For the smoky taste, let the bottom catch at the end: a thin brown crust is what you want, and black is too far.",
+  "make_ahead": "The pepper base can be cooked down and fried 3 days ahead, or frozen for 3 months. Cool leftover rice quickly, keep it in the fridge for no more than 2 days and reheat until steaming hot.",
+  "pairing": "Zobo, Nigeria's spiced hibiscus drink, or a cold lager.",
+  "inspired_by": "Nigerian party cooking"
+ },
+ "pl": {
+  "title": "Ryż jollof",
+  "subtitle": "Czerwony ryż z jednego garnka, gotowany w sosie z papryki i pomidorów, ze smażonymi plantanami",
+  "cuisine": "nigeryjska",
+  "tags": ["ryż", "z jednego garnka", "wegańskie", "na imprezę"],
+  "intro": "Trudno o nigeryjskie wesele bez jollofu. Za najlepszy uchodzi „party jollof”, gotowany w ogromnych garach nad ogniskiem, dlatego pachnie dymem. Kolor daje mu bardziej czerwona papryka niż pomidory, a ziarna mają być sypkie. Ghańczycy robią swój z ryżu aromatycznego i mogą się o to spierać godzinami.",
+  "chef_tip": "Kup ryż długoziarnisty paraboliczny, bo wytrzyma pół godziny w gęstym sosie i się nie rozklei. Dymny smak bierze się z dna garnka: na koniec pozwól ryżowi lekko przywrzeć. Skorupka ma być brązowa, nie czarna.",
+  "make_ahead": "Sos paprykowy możesz odparować i usmażyć 3 dni wcześniej albo zamrozić na 3 miesiące. Ryż, który zostanie, szybko ostudź, trzymaj w lodówce najwyżej 2 dni i odgrzej tak, żeby był bardzo gorący także w środku.",
+  "pairing": "Nigeryjski napój z hibiskusa i przypraw korzennych (zobo) albo zimny lager.",
+  "inspired_by": "nigeryjskie przyjęcia"
+ },
+ "ingredients": [
+  {"en": "For the pepper base", "pl": "Baza paprykowa", "items": [
+   [3, "", "red peppers", "about 500 g in total, deseeded, chopped", "czerwone papryki", "razem ok. 500 g, bez gniazd nasiennych, pokrojone"],
+   [400, "g", "tinned plum tomatoes", "", "pomidory całe z puszki", ""],
+   [2, "", "onions", "about 300 g in total", "cebule", "razem ok. 300 g"],
+   [1, "", "Scotch bonnet chilli", "stalk removed", "papryczka scotch bonnet", "bez ogonka; może być habanero"]
+  ]},
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [500, "g", "long-grain rice", "parboiled", "ryż długoziarnisty", "paraboliczny"],
+   [100, "ml", "groundnut oil", "or rapeseed", "olej arachidowy", "może być rzepakowy"],
+   [100, "g", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [2, "tsp", "curry powder", "mild, Nigerian if you can find it", "curry w proszku", "łagodne, najlepiej nigeryjskie"],
+   [1, "tsp", "dried thyme", "", "suszony tymianek", ""],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [600, "ml", "vegetable stock", "hot", "bulion warzywny", "gorący"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [3, "", "plantains", "ripe, about 250 g each", "plantany", "dojrzałe, po ok. 250 g"],
+   [200, "ml", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Blend and reduce", "Cut one onion into chunks and blend it with the red peppers, tomatoes and chilli until smooth. Boil the purée in a wide pan for 15–20 minutes, stirring often, until it has lost about half its volume and no longer looks watery."],
+   "pl": ["Zmiksuj i odparuj", "Jedną cebulę pokrój na kawałki i zmiksuj na gładko z papryką, pomidorami i papryczką. Gotuj w szerokim garnku 15–20 minut, często mieszając, aż ubędzie mniej więcej połowa i sos nie będzie wodnisty."]},
+  {"timer": 12,
+   "en": ["Fry the onion and purée", "Slice the other onion. Heat the groundnut oil in a wide, heavy pot and fry the onion for 6–7 minutes, until golden. Add the tomato purée and stir for 5 minutes, until it darkens and stops smelling raw."],
+   "pl": ["Podsmaż cebulę i koncentrat", "Drugą cebulę pokrój w piórka. W szerokim garnku z grubym dnem rozgrzej olej arachidowy i smaż ją 6–7 minut na złoto. Dodaj koncentrat i mieszaj przez 5 minut, aż ściemnieje i straci surowy zapach."]},
+  {"timer": 10,
+   "en": ["Fry the pepper sauce", "Add the reduced pepper purée, curry powder, thyme, bay leaves and salt. Cook over medium heat for 10 minutes, stirring, until the oil rises to the top. This step decides how the rice will taste, so do not shorten it."],
+   "pl": ["Usmaż sos", "Dołóż odparowaną paprykę, curry, tymianek, liście laurowe i sól. Smaż 10 minut na średnim ogniu, mieszając, aż na wierzch wypłynie olej. Nie skracaj tego etapu, bo od niego zależy smak ryżu."]},
+  {"timer": 30,
+   "en": ["Steam the rice", "Rinse the rice until the water is nearly clear and drain it. Pour the stock into the sauce, bring to the boil and stir in the rice. Lay foil over the pot, put the lid on tightly and cook over the lowest heat for 30 minutes, turning the rice over gently once, halfway through."],
+   "pl": ["Ugotuj ryż pod przykryciem", "Ryż płucz, aż woda będzie prawie czysta, i odsącz. Do sosu wlej bulion, zagotuj i wmieszaj ryż. Garnek nakryj folią aluminiową i szczelnie zamknij pokrywką. Gotuj 30 minut na najmniejszym ogniu, tylko raz, w połowie, delikatnie przewracając ryż od spodu."]},
+  {"timer": 4,
+   "en": ["Catch the bottom", "Taste a grain; if it is still hard, sprinkle over 3 tablespoons of water and cook covered for 5 minutes more. Then raise the heat to medium for 3–4 minutes without stirring, until you smell toasting."],
+   "pl": ["Przypiecz spód", "Spróbuj ryżu. Jeśli jest jeszcze twardy, skrop go 3 łyżkami wody i gotuj pod przykryciem 5 minut dłużej. Potem zwiększ ogień do średniego i zostaw garnek na 3–4 minuty bez mieszania, aż poczujesz zapach przypiekania."]},
+  {"timer": 10,
+   "en": ["Rest the rice", "Take the pot off the heat and leave it covered for 10 minutes. Remove the bay leaves and loosen the rice with a fork, mixing in some of the brown crust."],
+   "pl": ["Odstaw ryż", "Zdejmij garnek z ognia i zostaw pod przykryciem na 10 minut. Wyjmij liście laurowe i spulchnij ryż widelcem, wmieszaj też trochę przypieczonej skorupki."]},
+  {"timer": 10,
+   "en": ["Fry the plantain", "While the rice rests, peel the plantains and cut them on the diagonal into 1.5 cm slices. Fry in the sunflower oil at about 170°C in two batches, 2–3 minutes on each side, until deep golden. Drain on kitchen paper and serve with the rice."],
+   "pl": ["Usmaż plantany", "Gdy ryż odpoczywa, obierz plantany i pokrój na skos w plastry grubości 1,5 cm. Smaż w dwóch partiach na oleju słonecznikowym, w ok. 170°C, po 2–3 minuty z każdej strony, aż mocno się zezłocą. Odsącz na papierowym ręczniku i podaj z ryżem."]}
+ ]
+}

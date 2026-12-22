@@ -1,0 +1,72 @@
+{
+ "slug": "quiche-lorraine",
+ "category": "Starter",
+ "country": "France",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 60, "rest": 75},
+ "serves": 8,
+ "kcal_est": 430,
+ "en": {
+  "title": "Quiche Lorraine",
+  "subtitle": "Shortcrust tart with smoked bacon and a softly set crème fraîche custard",
+  "cuisine": "French",
+  "tags": ["pie", "eggs", "pork", "picnic"],
+  "intro": "In Lorraine, purists will tell you that a quiche holds eggs, cream and smoked bacon, and that is the end of the list. Without cheese or onion the custard stays pale, tender and faintly smoky. A warm slice with a sharp green salad opens a dinner; two slices make lunch.",
+  "chef_tip": "Take the quiche out while the middle still trembles, because it goes on setting as it cools. If the custard puffs up and cracks, it has been in too long and will be grainy.",
+  "make_ahead": "Line the tin a day ahead and keep it covered in the fridge, or freeze it for a month. Baked quiche keeps for 2 days; warm it for 10 minutes at 150°C, not in the microwave, which softens the pastry.",
+  "pairing": "A dry Riesling or Pinot Blanc from neighbouring Alsace.",
+  "inspired_by": "home cooking in Lorraine"
+ },
+ "pl": {
+  "title": "Quiche lorraine",
+  "subtitle": "Tarta na kruchym cieście z wędzonym boczkiem i delikatną masą jajeczno-śmietanową",
+  "cuisine": "francuska",
+  "tags": ["tarta i pieróg", "jajka", "wieprzowina", "na piknik"],
+  "intro": "Lotaryńscy puryści uznają w tej tarcie tylko jajka, śmietanę i wędzony boczek. Sera nie ma, cebuli też nie, więc masa jest jasna i delikatna, a od boczku lekko pachnie dymem. Ciepły kawałek z sałatą w ostrym winegrecie wystarczy na przystawkę, a dwa to już obiad.",
+  "chef_tip": "Wyjmij tartę, kiedy środek jeszcze się trzęsie. Zetnie się do końca, gdy będzie stygła. Jeśli masa wyrosła i popękała, piekła się za długo i będzie grudkowata.",
+  "make_ahead": "Formę możesz wyłożyć ciastem dzień wcześniej i trzymać pod przykryciem w lodówce albo zamrozić na miesiąc. Upieczona tarta wytrzyma 2 dni. Podgrzewaj ją 10 minut w 150°C, nie w mikrofalówce, bo spód zmięknie.",
+  "pairing": "Wytrawny riesling albo pinot blanc z sąsiedniej Alzacji.",
+  "inspired_by": "kuchnia domowa Lotaryngii"
+ },
+ "ingredients": [
+  {"en": "For the pastry", "pl": "Ciasto", "items": [
+   [200, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "i trochę do podsypania"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [100, "g", "unsalted butter", "cold, diced", "masło", "zimne, pokrojone w kostkę"],
+   [1, "", "egg", "separated", "jajko", "osobno żółtko i białko"],
+   [3, "tbsp", "iced water", "", "woda z lodem", ""]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [200, "g", "smoked bacon", "in one piece, cut into short, thick strips", "wędzony boczek", "w kawałku, pokrojony w krótkie, grube słupki"],
+   [4, "", "eggs", "medium", "jajka", "średnie"],
+   [250, "g", "crème fraîche", "or 30% whipping cream", "crème fraîche", "albo śmietanka 30%"],
+   [150, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [0.25, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the pastry", "Rub the flour, salt and butter together with your fingertips until the mixture looks like breadcrumbs. Add the egg yolk and the 3 tbsp of iced water and press quickly into a dough. Flatten it, wrap it and chill for 30 minutes. Keep the white for later."],
+   "pl": ["Zagnieć ciasto", "Rozetrzyj palcami mąkę, sól i masło, aż powstanie kruszonka. Dodaj żółtko i 3 łyżki lodowatej wody, szybko zagnieć. Spłaszcz je, zawiń i wstaw na 30 minut do lodówki. Białko zostaw na później."]},
+  {"timer": 30,
+   "en": ["Line the tin", "Roll the dough out on a floured surface into a circle about 3 mm thick. Ease it into a loose-bottomed tart tin, 24 cm across and 3 cm deep, pressing it into the corners. Trim the edge, prick the base with a fork and chill for another 30 minutes, so that the sides do not shrink."],
+   "pl": ["Wyłóż formę ciastem", "Rozwałkuj ciasto na podsypanej mąką stolnicy na krążek grubości ok. 3 mm. Przełóż do formy na tartę o średnicy 24 cm i wysokości 3 cm, najlepiej z wyjmowanym dnem, i dociśnij w rogach. Odetnij nadmiar, nakłuj spód widelcem i wstaw formę jeszcze na 30 minut do lodówki, żeby boki się nie skurczyły."]},
+  {"timer": 25,
+   "en": ["Blind-bake the case", "Heat the oven to 180°C fan. Line the pastry with baking paper, fill it with baking beans or dry rice and bake for 15 minutes. Lift out the paper and beans, brush the base with the lightly beaten egg white and bake for 10 minutes more, until dry and pale gold. The white seals the pastry against the custard."],
+   "pl": ["Podpiecz spód", "Rozgrzej piekarnik do 180°C z termoobiegiem. Wyłóż ciasto papierem do pieczenia, obciąż ceramicznymi kulkami albo suchym ryżem i piecz 15 minut. Zdejmij papier z obciążeniem, posmaruj spód lekko roztrzepanym białkiem i dopiecz 10 minut, aż będzie suchy i jasnozłoty. Białko uszczelni ciasto, więc masa go nie rozmoczy."]},
+  {"timer": 8,
+   "en": ["Fry the bacon", "While the case bakes, put the bacon in a cold frying pan and cook over a medium heat for about 8 minutes, until the fat runs and the edges colour. It should stay a little soft. Drain on kitchen paper."],
+   "pl": ["Podsmaż boczek", "Gdy spód się piecze, włóż boczek na zimną patelnię i smaż na średnim ogniu ok. 8 minut, aż wytopi się tłuszcz, a brzegi się zrumienią. Ma zostać trochę miękki. Odsącz go na papierowym ręczniku."]},
+  {"timer": null,
+   "en": ["Mix the custard", "Whisk the 4 eggs with the crème fraîche until smooth, then stir in the milk, nutmeg and plenty of pepper. Stir rather than beat, because froth leaves holes. There is no salt here: the bacon brings enough."],
+   "pl": ["Przygotuj masę", "Rozmieszaj 4 jajka z crème fraîche na gładko, potem wlej mleko, dodaj gałkę i sporo pieprzu. Mieszaj, ale nie ubijaj, bo od piany w masie robią się dziury. Soli nie dodawaj, wystarczy ta z boczku."]},
+  {"timer": 32,
+   "en": ["Bake the quiche", "Lower the oven to 160°C fan. Scatter the bacon over the pastry, put the tin on the oven shelf and pour in the custard. Bake for 30–35 minutes, until the edge is set and lightly browned and the centre still wobbles."],
+   "pl": ["Upiecz tartę", "Zmniejsz temperaturę do 160°C z termoobiegiem. Rozłóż boczek na spodzie, postaw formę na kratce w piekarniku i dopiero wtedy wlej masę. Piecz 30–35 minut, aż brzegi się zetną i lekko zrumienią, a środek będzie jeszcze drżał."]},
+  {"timer": 15,
+   "en": ["Rest and slice", "Leave the quiche in its tin for 15 minutes, then take off the ring and cut into 8 slices. Serve warm or at room temperature."],
+   "pl": ["Odstaw i pokrój", "Zostaw tartę w formie na 15 minut, potem zdejmij obręcz i pokrój na 8 kawałków. Podawaj ciepłą albo w temperaturze pokojowej."]}
+ ]
+}

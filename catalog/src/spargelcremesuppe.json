@@ -1,0 +1,72 @@
+{
+ "slug": "spargelcremesuppe",
+ "category": "Soup",
+ "country": "Germany",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 60, "rest": 0},
+ "serves": 4,
+ "kcal_est": 270,
+ "en": {
+  "title": "Spargelcremesuppe",
+  "subtitle": "Cream of white asparagus soup, made with a stock from the peelings",
+  "cuisine": "German",
+  "tags": ["creamy soup", "spring", "vegetables", "for guests"],
+  "intro": "From April until St John's Day on 24 June, Germany eats as much white asparagus as it can, and nothing is thrown away. The peelings and woody ends go into the pot first and give a stock that tastes more of asparagus than the spears do. Butter, a little flour and cream turn it into a pale, mild soup with a faint bitterness at the end.",
+  "chef_tip": "Peel white asparagus generously, from just below the tip downwards; a single strip of skin left on will survive the blender as a thread. Fresh spears squeak when rubbed together and their cut ends are moist.",
+  "make_ahead": "The soup without cream and tips keeps for 2 days in the fridge. The peelings can be frozen, so you can save them from several dinners and make the stock later.",
+  "pairing": "A dry Silvaner from Franconia, the classic asparagus wine, or sparkling water with a slice of lemon.",
+  "inspired_by": "German asparagus season"
+ },
+ "pl": {
+  "title": "Spargelcremesuppe",
+  "subtitle": "Krem z białych szparagów na wywarze z obierek, ze śmietanką i trybulą",
+  "cuisine": "niemiecka",
+  "tags": ["zupa krem", "wiosna", "warzywa", "dla gości"],
+  "intro": "Od kwietnia do świętego Jana, czyli do 24 czerwca, Niemcy jedzą białe szparagi, kiedy tylko się da, i niczego z nich nie wyrzucają. Na zupę najpierw gotuje się same obierki i zdrewniałe końcówki, bo wywar z nich smakuje szparagami mocniej niż same łodygi. Potem wystarczy masło, trochę mąki i śmietanka. Zupa jest jasna i łagodna, z lekką goryczką na końcu.",
+  "chef_tip": "Białe szparagi obieraj grubo, od miejsca tuż pod główką w dół. Jeśli przeoczysz pasek skórki, w zupie zostaną łykowate nitki, z którymi nie poradzi sobie nawet blender. Świeże szparagi skrzypią, gdy potrzeć jeden o drugi, i mają wilgotne końce.",
+  "make_ahead": "Zupa bez śmietanki i główek postoi w lodówce 2 dni. Obierki można mrozić, więc zbieraj je z kilku obiadów i ugotuj wywar, gdy będzie ich dość.",
+  "pairing": "Wytrawny silvaner z Frankonii, który Niemcy najchętniej piją do szparagów, albo woda gazowana z plasterkiem cytryny.",
+  "inspired_by": "niemiecki sezon szparagowy"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1000, "g", "white asparagus", "", "białe szparagi", ""],
+   [1300, "ml", "water", "", "woda", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [150, "ml", "whipping cream", "", "śmietanka 30%", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [1, "pinch", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [null, "", "ground white pepper", "to taste", "biały pieprz mielony", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [10, "g", "fresh chervil", "leaves only; or parsley with a little tarragon", "świeża trybula", "same listki; albo natka pietruszki z odrobiną estragonu"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Peel the asparagus", "Rinse the spears. Cut off the woody ends, about 2 cm, and peel the stalks thickly, starting just below the tips. Keep all the ends and peelings. Cut off the tips, about 4 cm long, and set them aside; chop the stalks into short pieces."],
+   "pl": ["Obierz szparagi", "Opłucz szparagi. Odetnij zdrewniałe końcówki, około 2 cm, i grubo obierz łodygi, zaczynając tuż pod główkami. Obierek i końcówek nie wyrzucaj. Odetnij główki długości około 4 cm i odłóż, a łodygi pokrój na krótkie kawałki."]},
+  {"timer": 20,
+   "en": ["Make the stock", "Put the peelings and ends in a pan with the water, salt and sugar. Bring to the boil and simmer over a low heat for 20 minutes, no longer, or the stock turns bitter. Strain and press the peelings well."],
+   "pl": ["Ugotuj wywar z obierek", "Wrzuć obierki i końcówki do garnka, dodaj wodę, sól i cukier. Zagotuj, zmniejsz ogień i gotuj 20 minut, nie dłużej, bo wywar zgorzknieje. Przecedź go i dobrze odciśnij obierki na sicie."]},
+  {"timer": 6,
+   "en": ["Cook the tips", "Bring the stock back to a simmer, drop in the tips and cook for 5–6 minutes, until just tender. Lift them out with a slotted spoon."],
+   "pl": ["Ugotuj główki", "Zagotuj przecedzony wywar, wrzuć główki szparagów i gotuj na małym ogniu 5–6 minut, żeby były miękkie, ale się nie rozpadały. Wyjmij je łyżką cedzakową."]},
+  {"timer": 15,
+   "en": ["Cook the stalks", "Put the chopped stalks into the same stock and simmer for about 15 minutes, until completely soft. They should squash easily against the side of the pan."],
+   "pl": ["Ugotuj łodygi", "Do tego samego wywaru włóż pokrojone łodygi i gotuj około 15 minut. Mają być tak miękkie, żeby bez trudu dały się rozgnieść łyżką o ściankę garnka."]},
+  {"timer": 10,
+   "en": ["Thicken the soup", "In a second pan melt the butter, stir in the flour and cook for 2 minutes without letting it colour. Whisk in a few ladles of hot stock until smooth, then add the rest with the stalks. Simmer for 8 minutes to cook out the flour."],
+   "pl": ["Zagęść zupę", "W drugim garnku roztop masło, wsyp mąkę i smaż 2 minuty, mieszając, tak żeby zasmażka się nie zrumieniła. Wlej kilka chochli gorącego wywaru i rozprowadź trzepaczką bez grudek, potem dodaj resztę razem z łodygami. Gotuj 8 minut, aż zniknie smak surowej mąki."]},
+  {"timer": null,
+   "en": ["Blend and season", "Blend until completely smooth and pass through a sieve if you find any threads. Stir in the cream and heat through without boiling. Season with the lemon juice, nutmeg and white pepper, adding more salt if needed."],
+   "pl": ["Zblenduj i dopraw", "Zblenduj zupę na gładko, a jeśli zostały w niej nitki, przetrzyj ją przez sito. Wlej śmietankę i podgrzej, ale już nie gotuj. Dopraw sokiem z cytryny, gałką muszkatołową i białym pieprzem, w razie potrzeby dosól."]},
+  {"timer": null,
+   "en": ["Serve with the tips", "Divide the asparagus tips between four warmed bowls, pour over the soup and scatter with the chervil just before it goes to the table."],
+   "pl": ["Podaj z główkami", "Rozłóż główki szparagów do czterech podgrzanych talerzy i zalej zupą. Trybulą posyp ją tuż przed podaniem, bo szybko traci aromat."]}
+ ]
+}
