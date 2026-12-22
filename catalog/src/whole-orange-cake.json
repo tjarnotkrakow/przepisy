@@ -1,0 +1,76 @@
+{
+ "slug": "whole-orange-cake",
+ "category": "Dessert",
+ "country": "Italy",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 110, "rest": 120},
+ "serves": 10,
+ "kcal_est": 340,
+ "en": {
+  "title": "Sicilian whole orange cake",
+  "subtitle": "Moist loaf cake with a boiled orange, peel and all, and a crunchy sugar top",
+  "cuisine": "Italian",
+  "tags": ["cake", "oven", "citrus", "make ahead"],
+  "intro": "A whole orange goes into this loaf, peel included. An hour in simmering water makes it soft and takes most of the bitterness out of the pith; blended to a purée, it keeps the crumb moist and tasting of orange for days. Cakes like this are baked in Sicily, where the best-known one is called pan d'arancio, and around Valencia in Spain.",
+  "chef_tip": "Choose a thin-skinned, unwaxed orange of about 250 g, because the peel is eaten too. A very thick white pith can still taste bitter after boiling. The turmeric is only there for the colour and can be left out.",
+  "make_ahead": "The orange can be boiled and blended a day ahead and kept in the fridge. Wrapped, the cake stays moist for 3–4 days at room temperature.",
+  "pairing": "Espresso or black tea; for a festive table, a small glass of the same orange liqueur.",
+  "inspired_by": "Marta Gotuje, a Polish food blog, after a recipe by Rozkoszny"
+ },
+ "pl": {
+  "title": "Ciasto pomarańczowe z całą pomarańczą",
+  "subtitle": "Wilgotne ciasto z keksówki z ugotowaną pomarańczą i chrupiącym cukrem na wierzchu",
+  "cuisine": "włoska",
+  "tags": ["ciasto", "z piekarnika", "cytrusy", "do zrobienia wcześniej"],
+  "intro": "Do ciasta trafia cała pomarańcza, razem ze skórką. Po godzinie gotowania jest miękka i prawie nie ma w niej goryczy, a zmiksowana na mus sprawia, że ciasto przez kilka dni jest wilgotne i mocno pomarańczowe. Podobne piecze się na Sycylii, gdzie najbardziej znane nazywa się pan d'arancio, i w okolicach Walencji.",
+  "chef_tip": "Wybierz niewoskowaną pomarańczę z cienką skórką, około 250 g, bo zjada się ją w całości. Jeśli biała warstwa pod skórką jest bardzo gruba, może zostać gorzkawa nawet po ugotowaniu. Kurkuma jest tylko dla koloru, można ją pominąć.",
+  "make_ahead": "Pomarańczę możesz ugotować i zmiksować dzień wcześniej, a mus trzymać w lodówce. Zawinięte ciasto zachowuje świeżość przez 3–4 dni w temperaturze pokojowej.",
+  "pairing": "Espresso albo czarna herbata, a od święta kieliszek tego samego likieru pomarańczowego.",
+  "inspired_by": "blog Marta Gotuje, według przepisu Rozkosznego"
+ },
+ "ingredients": [
+  {"en": "For the cake", "pl": "Ciasto", "items": [
+   [1, "", "orange", "unwaxed, about 250 g", "pomarańcza", "niewoskowana, około 250 g"],
+   [null, "", "water", "for boiling the orange", "woda", "do gotowania pomarańczy"],
+   [3, "", "large eggs", "at room temperature", "duże jajka", "w temperaturze pokojowej"],
+   [200, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [120, "ml", "rapeseed oil", "", "olej rzepakowy", ""],
+   [2, "tbsp", "orange liqueur", "such as Cointreau, or orange juice", "likier pomarańczowy", "np. Cointreau, albo sok pomarańczowy"],
+   [1, "tbsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [230, "g", "plain flour", "", "mąka pszenna", ""],
+   [2, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "ground turmeric", "optional, for colour", "kurkuma", "opcjonalnie, dla koloru"]
+  ]},
+  {"en": "For the tin and the top", "pl": "Do formy i na wierzch", "items": [
+   [10, "g", "unsalted butter", "softened", "masło", "miękkie"],
+   [10, "g", "plain flour", "for dusting", "mąka pszenna", "do oprószenia formy"],
+   [1, "", "orange", "small, unwaxed, about 150 g", "pomarańcza", "mała, niewoskowana, około 150 g"],
+   [40, "g", "demerara sugar", "about 3 tbsp", "cukier trzcinowy demerara", "około 3 łyżki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Boil the orange", "Scrub the larger orange, put it whole into a small, tall pan and cover it with water. Simmer with the lid on for about 60 minutes, until a skewer slides in easily. Top up the water if the orange is no longer covered."],
+   "pl": ["Ugotuj pomarańczę", "Większą pomarańczę wyszoruj, włóż w całości do małego, wysokiego garnka i zalej wodą. Gotuj pod przykryciem na małym ogniu około 60 minut, aż patyczek będzie w nią wchodził bez oporu. Jeśli woda się wygotuje, dolej tyle, żeby pomarańcza była przykryta."]},
+  {"timer": null,
+   "en": ["Blend it", "Leave the orange to cool completely in the water, which takes about an hour. Cut it open, take out any pips and blend it with its peel to a smooth purée."],
+   "pl": ["Zmiksuj ją na mus", "Zostaw pomarańczę w wodzie, aż całkiem wystygnie; potrwa to około godziny. Rozkrój ją, wyjmij pestki i zmiksuj razem ze skórką na gładki mus."]},
+  {"timer": null,
+   "en": ["Prepare the tin", "Heat the oven to 170°C fan. Grease a 22 × 9 cm loaf tin with the butter, dust it with 10 g of flour and tap out the excess. Cut the small orange into thin slices, then halve 3 or 4 of the best ones for the top; eat the rest."],
+   "pl": ["Przygotuj formę", "Rozgrzej piekarnik do 170°C z termoobiegiem. Keksówkę o wymiarach 22 × 9 cm posmaruj masłem, oprósz 10 g mąki i wytrzep nadmiar. Małą pomarańczę pokrój w cienkie plasterki, a 3 lub 4 najładniejsze przekrój na pół – pójdą na wierzch. Resztę zjedz."]},
+  {"timer": null,
+   "en": ["Beat the eggs and sugar", "Beat the eggs with the caster sugar for about 5 minutes, until pale and fluffy. Still beating, pour in the rapeseed oil in a thin stream, then the liqueur and vanilla. Briefly mix in the orange purée."],
+   "pl": ["Ubij jajka z cukrem", "Jajka ubijaj z drobnym cukrem około 5 minut, aż masa będzie jasna i puszysta. Nie przerywając ubijania, wlej cienką strużką olej, a potem likier i wanilię. Na koniec krótko wmieszaj mus z pomarańczy."]},
+  {"timer": null,
+   "en": ["Fold in the flour", "Mix 230 g of flour with the baking powder, salt and turmeric. Sift it over the egg mixture and fold it in gently with a spatula, stopping as soon as no dry flour is left."],
+   "pl": ["Dodaj mąkę", "Wymieszaj 230 g mąki z proszkiem do pieczenia, solą i kurkumą. Przesiej do masy i delikatnie wmieszaj szpatułką, tylko do momentu, gdy nie widać już suchej mąki."]},
+  {"timer": 50,
+   "en": ["Bake", "Pour the batter into the tin, lay the halved orange slices on top and sprinkle with the demerara sugar. Bake for about 50 minutes, until a skewer comes out dry. If the top browns too quickly, cover it loosely with foil."],
+   "pl": ["Upiecz", "Przelej ciasto do formy, ułóż na wierzchu połówki plasterków i posyp cukrem demerara. Piecz około 50 minut, do suchego patyczka. Jeśli wierzch za szybko się rumieni, przykryj go luźno folią aluminiową."]},
+  {"timer": 60,
+   "en": ["Cool and slice", "Leave the cake in its tin on a rack for about 60 minutes, then turn it out and slice. It cuts more cleanly once it is completely cold."],
+   "pl": ["Ostudź i pokrój", "Zostaw ciasto w formie na kratce na około 60 minut, potem wyjmij i pokrój. Najrówniej kroi się, gdy jest całkiem zimne."]}
+ ]
+}

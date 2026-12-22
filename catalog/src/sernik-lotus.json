@@ -1,0 +1,77 @@
+{
+ "slug": "sernik-lotus",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 10, "rest": 360},
+ "serves": 16,
+ "kcal_est": 550,
+ "en": {
+  "title": "No-bake Biscoff cheesecake",
+  "subtitle": "Polish curd cheesecake with white chocolate and caramelised biscuits",
+  "cuisine": "Polish",
+  "tags": ["cake", "no-bake", "for guests", "make ahead"],
+  "intro": "The biscuits are Belgian, the cheesecake is Polish: a chilled one made with smooth curd cheese, the kind home bakers in Poland put together when they do not want to turn on the oven. White chocolate and a little gelatine set the filling, and Biscoff spread gives it the taste of caramel and cinnamon. A ring of whole biscuits holds it all in.",
+  "chef_tip": "Choose thick curd cheese with about 18% fat; a thin, low-fat one may not set. Take the cheese and mascarpone out of the fridge an hour ahead, because gelatine turns lumpy when it meets something very cold.",
+  "make_ahead": "Make it the day before, so that it has the whole night to set. It keeps in the fridge for 4 days, though the biscuits around the side soften with time. Do not freeze it.",
+  "pairing": "Black coffee or unsweetened tea, as the cake is sweet.",
+  "inspired_by": "Po Prostu Pycha, a Polish baking blog"
+ },
+ "pl": {
+  "title": "Sernik Lotus bez pieczenia",
+  "subtitle": "Sernik na zimno z białą czekoladą, kremem Biscoff i ciastkami korzennymi",
+  "cuisine": "polska",
+  "tags": ["ciasto", "bez pieczenia", "dla gości", "do zrobienia wcześniej"],
+  "intro": "Ciastka są belgijskie, ale sam sernik jak najbardziej polski: na zimno, z twarogu z wiaderka i mascarpone. Masa tężeje dzięki białej czekoladzie i odrobinie żelatyny, a krem Biscoff daje jej smak karmelu i cynamonu. Dookoła stoją całe ciastka, więc sernik ładnie wygląda bez żadnego dekorowania.",
+  "chef_tip": "Kup gęsty twaróg z wiaderka, najlepiej o zawartości tłuszczu około 18% – z rzadkiego i chudego masa może nie stężeć. Twaróg i mascarpone wyjmij z lodówki godzinę wcześniej, bo w bardzo zimnej masie żelatyna zbija się w grudki.",
+  "make_ahead": "Najlepiej zrobić go dzień wcześniej, żeby tężał przez całą noc. W lodówce postoi 4 dni, ale ciastka na brzegu z czasem miękną. Nie nadaje się do mrożenia.",
+  "pairing": "Czarna kawa albo herbata bez cukru, bo sernik jest słodki.",
+  "inspired_by": "blog Po Prostu Pycha"
+ },
+ "ingredients": [
+  {"en": "For the base and sides", "pl": "Spód i brzeg", "items": [
+   [160, "g", "Biscoff biscuits", "for the base", "ciastka Lotus Biscoff", "na spód"],
+   [160, "g", "Biscoff biscuits", "whole, about 20, for the sides", "ciastka Lotus Biscoff", "całe, około 20 sztuk, na brzeg"],
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [20, "g", "Biscoff spread", "1 tbsp", "krem Lotus Biscoff", "1 łyżka"]
+  ]},
+  {"en": "For the filling", "pl": "Masa serowa", "items": [
+   [10, "g", "powdered gelatine", "1 level tbsp", "żelatyna w proszku", "1 płaska łyżka"],
+   [40, "ml", "cold water", "", "zimna woda", ""],
+   [400, "ml", "whipping cream", "well chilled", "śmietanka 30%", "dobrze schłodzona"],
+   [250, "g", "white chocolate", "finely chopped", "biała czekolada", "drobno posiekana"],
+   [10, "g", "icing sugar", "1 level tbsp", "cukier puder", "1 płaska łyżka"],
+   [60, "g", "Biscoff spread", "3 tbsp", "krem Lotus Biscoff", "3 łyżki"],
+   [800, "g", "creamy twaróg", "thick, about 18% fat, at room temperature", "twaróg sernikowy z wiaderka", "gęsty, około 18% tłuszczu, w temperaturze pokojowej"],
+   [250, "g", "mascarpone", "at room temperature", "mascarpone", "w temperaturze pokojowej"]
+  ]},
+  {"en": "For the topping", "pl": "Polewa", "items": [
+   [100, "ml", "whipping cream", "", "śmietanka 30%", ""],
+   [150, "g", "Biscoff spread", "smooth", "krem Lotus Biscoff", "gładki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the base", "Line the bottom of a 24 cm springform tin with baking parchment. Melt the butter and let it cool slightly. Blitz 160 g of the biscuits to fine crumbs and mix them with the butter and 20 g of Biscoff spread until they feel like wet sand."],
+   "pl": ["Przygotuj spód", "Dno tortownicy o średnicy 24 cm wyłóż papierem do pieczenia. Rozpuść masło i lekko je przestudź. 160 g ciastek zmiel na drobne okruchy i wymieszaj z masłem i 20 g kremu Biscoff, aż masa będzie przypominać mokry piasek."]},
+  {"timer": null,
+   "en": ["Line the sides", "Stand the whole biscuits upright around the inside of the tin, close together, with the patterned side facing out. Tip in the crumbs and press them down firmly with a spoon, right up to the biscuits, so that they hold them in place. Put the tin in the fridge."],
+   "pl": ["Ustaw ciastka na brzegu", "Całe ciastka ustaw pionowo przy ściance formy, ciasno jedno obok drugiego, wzorem na zewnątrz. Wsyp okruchy i mocno dociśnij je łyżką aż do samych ciastek, żeby je przytrzymały. Wstaw formę do lodówki."]},
+  {"timer": 5,
+   "en": ["Soak the gelatine", "Stir the gelatine into 40 ml of cold water and leave it for 5 minutes to swell."],
+   "pl": ["Namocz żelatynę", "Żelatynę wymieszaj z 40 ml zimnej wody i odstaw na 5 minut, żeby napęczniała."]},
+  {"timer": null,
+   "en": ["Melt the chocolate", "Heat 150 ml of the cream for the filling over a low heat until hot but not boiling, then take the pan off the heat. Stir in the gelatine until it dissolves, then add the chocolate and stir until smooth. Leave it on the worktop until barely warm; in the fridge it would set too fast."],
+   "pl": ["Rozpuść czekoladę", "150 ml śmietanki przeznaczonej do masy podgrzej na małym ogniu, tak żeby była gorąca, ale się nie zagotowała, i zdejmij z ognia. Wmieszaj żelatynę, a gdy się rozpuści, dodaj czekoladę i mieszaj, aż masa będzie gładka. Odstaw na blat, aż będzie ledwo ciepła; w lodówce stężałaby za szybko."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Whip the other 250 ml of cold cream with the icing sugar until it holds its shape. Briefly mix in 60 g of Biscoff spread on a low speed, then the curd cheese and mascarpone. Pour in the barely warm chocolate mixture in a thin stream, whisking by hand only until combined. The filling should be thick."],
+   "pl": ["Wymieszaj masę", "Pozostałe 250 ml zimnej śmietanki ubij z cukrem pudrem, aż będzie sztywna. Na małych obrotach krótko wmieszaj 60 g kremu Biscoff, a potem twaróg i mascarpone. Wlewaj cienką strużką ledwo ciepłą czekoladę i mieszaj rózgą tylko do połączenia składników. Masa ma być gęsta."]},
+  {"timer": 360,
+   "en": ["Chill", "Spoon the filling carefully into the tin so that the biscuits stay upright, and smooth the top. Chill for at least 6 hours, or better overnight."],
+   "pl": ["Schłodź", "Przełóż masę łyżką do formy, ostrożnie, żeby ciastka się nie przewróciły, i wyrównaj wierzch. Wstaw do lodówki co najmniej na 6 godzin, a najlepiej na całą noc."]},
+  {"timer": null,
+   "en": ["Add the topping", "Heat 100 ml of cream without letting it boil and take it off the heat. Wait a minute, then stir in 150 g of Biscoff spread until smooth; in very hot cream the spread can split. Let it cool until just warm, spread it over the set cheesecake and chill until you serve it. Take the cake out of the fridge 15 minutes before slicing."],
+   "pl": ["Polej wierzch", "Podgrzej 100 ml śmietanki, nie doprowadzając do wrzenia, i zdejmij z ognia. Odczekaj minutę i wmieszaj 150 g kremu Biscoff na gładką polewę; w bardzo gorącej śmietance krem może się zwarzyć. Lekko ciepłą polewę rozsmaruj na stężałym serniku i wstaw go z powrotem do lodówki. Wyjmij go 15 minut przed krojeniem."]}
+ ]
+}
