@@ -5,7 +5,7 @@
 const AISLES = ['produce', 'meat', 'fish', 'dairy', 'bakery', 'dry', 'jars', 'world', 'spices', 'baking', 'nuts', 'frozen', 'drinks', 'staples'];
 const PEOPLE_KEY = 'mm.people';
 const TICKS_KEY = 'mm.shop';
-const MAX_PORTIONS = 24;
+export const MAX_PORTIONS = 24;
 
 /** A cake is baked whole: big desserts start with the full recipe, everything else with one portion per person. */
 export function defaultPortions(dish, people) {
@@ -32,18 +32,18 @@ export const menuHash = (menu) => `#/shop?d=${menu.map((m) => (m.portions == nul
 
 /**
  * Add up the products of all dishes.
- * @param {Array} menu – [{ recipe: full recipe, portions }]
+ * @param {Array} menu – [{ recipe: full recipe, portions, without: ids of products to leave out (optional) }]
  * @param {Object} products – data/shop.json
  * @returns {Array} [{ id, aisle, unit, amount (null = only "to taste"), dishes: [titles] }]
  */
 export function addUp(menu, products) {
   const sum = new Map();
-  for (const { recipe, portions } of menu) {
+  for (const { recipe, portions, without = [] } of menu) {
     if (!portions) continue;
     const factor = portions / (recipe.serves || 1);
     for (const g of recipe.ingredients) {
       for (const it of g.items) {
-        if (!it.buy || !products[it.buy[0]]) continue;
+        if (!it.buy || !products[it.buy[0]] || without.includes(it.buy[0])) continue;
         const [id, amount] = it.buy;
         const [, , aisle, unit] = products[id];
         const row = sum.get(id) || { id, aisle, unit, amount: null, dishes: [] };
@@ -77,6 +77,46 @@ export function amountText(row, { t, unitLabel, lang }) {
   return `${num} ${unitLabel(unit, halves % 2 ? 0.5 : whole)}`;
 }
 
+/* ---------- pieces shared with the basket (basket.js) ---------- */
+/** Rows of addUp() grouped the way a shop is laid out: [{ id: aisle, rows }], names in alphabetical order. */
+export function byAisle(rows, name, lang) {
+  return AISLES.map((id) => ({
+    id, rows: rows.filter((r) => r.aisle === id).sort((a, b) => name(a.id).localeCompare(name(b.id), lang)),
+  })).filter((a) => a.rows.length);
+}
+
+/** min / max switch the buttons off at the ends; leave them out where the page only changes the number in place. */
+export function stepperHTML({ t, esc }, value, label, { cls = '', min = -Infinity, max = Infinity } = {}) {
+  return `<div class="stepper ${cls}" role="group" aria-label="${esc(label)}">
+      <button type="button" data-step="-1" aria-label="${esc(t('servings.fewer'))}"${value <= min ? ' disabled' : ''}>−</button>
+      <span class="stepper-n">${value}</span>
+      <button type="button" data-step="1" aria-label="${esc(t('servings.more'))}"${value >= max ? ' disabled' : ''}>+</button>
+    </div>`;
+}
+
+export const listActionsHTML = ({ t, esc }, extra = '') => `<div class="shop-actions">${extra}
+          <button class="btn btn-ghost" type="button" id="shopCopy">${esc(t('shop.copy'))}</button>
+          ${navigator.share ? `<button class="btn btn-ghost" type="button" id="shopShare">${esc(t('shop.share'))}</button>` : ''}
+          <button class="btn btn-ghost" type="button" id="shopPrint">${esc(t('btn.print'))}</button>
+        </div>`;
+
+/** Copy, share and print. rows(): the aisles with the products still to buy; dishes(): [{ recipe, portions }]; url() is optional. */
+export function wireListActions(app, { t, toast, title, rows, dishes, name, fmt, url }) {
+  const asText = () => [
+    `${title}: ${dishes().map((m) => `${m.recipe.title} (${m.portions})`).join(', ')}`,
+    ...rows().filter((a) => a.rows.length).map((a) => `\n${t(`aisle.${a.id}`).toUpperCase()}\n${a.rows.map((r) => {
+      const q = fmt(r);
+      return `• ${name(r.id)}${q ? ` – ${q}` : ''}`;
+    }).join('\n')}`),
+  ].join('\n');
+  app.querySelector('#shopCopy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(asText()); toast(t('list.copied')); } catch { toast(t('list.fail')); }
+  });
+  const share = app.querySelector('#shopShare');
+  if (share) share.addEventListener('click', () => { navigator.share({ title, text: asText(), ...(url ? { url: url() } : {}) }).catch(() => {}); });
+  app.querySelector('#shopPrint').addEventListener('click', () => window.print());
+}
+
 /* ---------- ticked products, kept per menu ---------- */
 const menuKey = (menu) => menu.map((m) => m.slug).sort().join(',');
 function readTicks(key) {
@@ -95,19 +135,15 @@ function writeTicks(key, ticks) {
 
 /**
  * Render the page. menu: [{ recipe, portions }] with every portion number set.
- * helpers: { t, esc, lang, unitLabel, toast, products }
+ * helpers: { t, esc, lang, unitLabel, toast, products, toBasket([{ slug, portions }]) }
  */
-export function renderShopping(app, menu, { t, esc, lang, unitLabel, toast, products }) {
+export function renderShopping(app, menu, { t, esc, lang, unitLabel, toast, products, toBasket }) {
   const key = menuKey(menu.map((m) => ({ slug: m.recipe.slug })));
   const ticks = readTicks(key);
   const name = (id) => products[id][lang === 'pl' ? 1 : 0];
   let people = readPeople();
 
-  const stepper = (cls, value, label, attrs = '') => `<div class="stepper ${cls}"${attrs} role="group" aria-label="${esc(label)}">
-      <button type="button" data-step="-1" aria-label="${esc(t('servings.fewer'))}">−</button>
-      <span class="stepper-n">${value}</span>
-      <button type="button" data-step="1" aria-label="${esc(t('servings.more'))}">+</button>
-    </div>`;
+  const stepper = (cls, value, label) => stepperHTML({ t, esc }, value, label, { cls });
 
   app.innerHTML = `<section class="page shop">
   <a class="shop-back" href="#/plan">← ${esc(t('shop.back'))}</a>
@@ -128,11 +164,7 @@ export function renderShopping(app, menu, { t, esc, lang, unitLabel, toast, prod
     <div class="shop-list">
       <div class="shop-bar">
         <p class="shop-left" aria-live="polite"></p>
-        <div class="shop-actions">
-          <button class="btn btn-ghost" type="button" id="shopCopy">${esc(t('shop.copy'))}</button>
-          ${navigator.share ? `<button class="btn btn-ghost" type="button" id="shopShare">${esc(t('shop.share'))}</button>` : ''}
-          <button class="btn btn-ghost" type="button" id="shopPrint">${esc(t('btn.print'))}</button>
-        </div>
+        ${listActionsHTML({ t, esc }, `<button class="btn btn-primary" type="button" id="shopBasket">${esc(t('basket.add'))}</button>`)}
       </div>
       <div class="shop-aisles"></div>
       <p class="planner-hint">${esc(t('shop.note'))}</p>
@@ -151,10 +183,7 @@ export function renderShopping(app, menu, { t, esc, lang, unitLabel, toast, prod
   }
 
   function paint() {
-    const rows = addUp(menu, products);
-    aisles = AISLES.map((id) => ({
-      id, rows: rows.filter((r) => r.aisle === id).sort((a, b) => name(a.id).localeCompare(name(b.id), lang)),
-    })).filter((a) => a.rows.length);
+    aisles = byAisle(addUp(menu, products), name, lang);
     const active = menu.filter((m) => m.portions).length;
     listEl.innerHTML = aisles.map((a) => `<section class="shop-aisle${a.id === 'staples' ? ' shop-staples' : ''}">
         <h2>${esc(t(`aisle.${a.id}`))}</h2>
@@ -175,14 +204,6 @@ export function renderShopping(app, menu, { t, esc, lang, unitLabel, toast, prod
     paintLeft();
     history.replaceState(null, '', menuHash(menu.map((m) => ({ slug: m.recipe.slug, portions: m.portions }))));
   }
-
-  const asText = () => [
-    `${t('shop.title')}: ${menu.filter((m) => m.portions).map((m) => `${m.recipe.title} (${m.portions})`).join(', ')}`,
-    ...aisles.map((a) => `\n${t(`aisle.${a.id}`).toUpperCase()}\n${a.rows.filter((r) => !ticks.has(r.id)).map((r) => {
-      const q = fmt(r);
-      return `• ${name(r.id)}${q ? ` – ${q}` : ''}`;
-    }).join('\n')}`).filter((s) => s.includes('•')),
-  ].join('\n');
 
   app.querySelector('.shop-menu').addEventListener('click', (e) => {
     const btn = e.target.closest('button[data-step]');
@@ -207,11 +228,11 @@ export function renderShopping(app, menu, { t, esc, lang, unitLabel, toast, prod
     writeTicks(key, ticks);
     paintLeft();
   });
-  app.querySelector('#shopCopy').addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(asText()); toast(t('list.copied')); } catch { toast(t('list.fail')); }
+  app.querySelector('#shopBasket').addEventListener('click', () => toBasket(menu.filter((m) => m.portions).map((m) => ({ slug: m.recipe.slug, portions: m.portions }))));
+  wireListActions(app, {
+    t, toast, title: t('shop.title'),
+    rows: () => aisles.map((a) => ({ ...a, rows: a.rows.filter((r) => !ticks.has(r.id)) })),
+    dishes: () => menu.filter((m) => m.portions), name, fmt, url: () => location.href,
   });
-  const share = app.querySelector('#shopShare');
-  if (share) share.addEventListener('click', () => { navigator.share({ title: t('shop.title'), text: asText(), url: location.href }).catch(() => {}); });
-  app.querySelector('#shopPrint').addEventListener('click', () => window.print());
   paint();
 }

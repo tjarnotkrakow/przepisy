@@ -110,9 +110,9 @@ export function findMenus(recipes, opts, { count = 6, tries = 40000, rng = Math.
  * Render the planner page into the app container.
  * @param {HTMLElement} app – the container element
  * @param {Array} recipes – all recipe objects
- * @param {Object} helpers – { t, esc, bySlug }
+ * @param {Object} helpers – { t, esc, bySlug, toBasket(dishes) }
  */
-export function renderPlanner(app, recipes, { t, esc, bySlug }) {
+export function renderPlanner(app, recipes, { t, esc, bySlug, toBasket }) {
   // Try to restore state from sessionStorage
   let restored = null;
   try {
@@ -226,7 +226,7 @@ export function renderPlanner(app, recipes, { t, esc, bySlug }) {
     let html = `<p class="planner-count">${esc(t("plan.found", { n: menus.length }))}</p>`;
     html += `<ol class="menu-list">`;
 
-    for (const menu of menus) {
+    for (const [i, menu] of menus.entries()) {
       html += `<li class="menu-option">`;
       html += `<div class="menu-totals">`;
       html += `<strong>${menu.totals.kcal} kcal</strong>`;
@@ -256,7 +256,8 @@ export function renderPlanner(app, recipes, { t, esc, bySlug }) {
       }
 
       html += `</ul>`;
-      html += `<a class="btn btn-primary menu-shop" href="#/shop?d=${menu.dishes.map((d) => encodeURIComponent(d.slug)).join(",")}">${esc(t("plan.shop"))}</a>`;
+      html += `<div class="menu-shop"><a class="btn btn-ghost" href="#/shop?d=${menu.dishes.map((d) => encodeURIComponent(d.slug)).join(",")}">${esc(t("plan.shop"))}</a>`;
+      html += `<button class="btn btn-primary" type="button" data-menu="${i}">${esc(t("basket.add"))}</button></div>`;
       html += `</li>`;
     }
 
@@ -264,6 +265,10 @@ export function renderPlanner(app, recipes, { t, esc, bySlug }) {
     html += `<button class="btn btn-ghost" type="button" id="planMore">${esc(t("plan.more"))}</button>`;
 
     resultsEl.innerHTML = html;
+
+    resultsEl.querySelectorAll("button[data-menu]").forEach((btn) => {
+      btn.addEventListener("click", () => toBasket(menus[Number(btn.dataset.menu)].dishes));
+    });
 
     // Attach listener to the "more" button
     const moreBtn = app.querySelector("#planMore");

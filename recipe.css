@@ -278,8 +278,6 @@
   color: var(--muted);
 }
 
-#copyList { margin-top: 26px; }
-
 /* ---------- method ---------- */
 
 .method h2 { margin-bottom: 28px; }
@@ -581,7 +579,7 @@ body.cooking { overflow: hidden; }
   .more,
   .notes,
   .servings,
-  #copyList,
+  .ing-actions,
   .timer,
   .cook,
   #toast,

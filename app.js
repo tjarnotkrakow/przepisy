@@ -1,6 +1,7 @@
 import { renderRecipe, fmtTime } from './recipe.js';
 import { renderPlanner } from './planner.js';
 import { renderShopping, parseMenu, readPeople, defaultPortions } from './shopping.js';
+import { renderBasket, emptyBasketHTML, readBasket, addDishes, removeDish, restoreBasket, onBasketChange } from './basket.js';
 import { t, getLang, setLang, applyStatic, countRecipes, courseLine, countCountries, unitLabel, CONTINENTS } from './i18n.js';
 
 /* ---------- tiny helpers ---------- */
@@ -16,6 +17,9 @@ const reduceMotion = () =>
 const HEART = `<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
   <path d="M12 20.5S3.5 14.9 3.5 9.4A4.4 4.4 0 0 1 12 7.2a4.4 4.4 0 0 1 8.5 2.2c0 5.5-8.5 11.1-8.5 11.1z"
     fill="currentColor" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>`;
+
+const BASKET = `<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+  <path d="M3.5 10h17l-1.7 9.2a1 1 0 0 1-1 .8H6.2a1 1 0 0 1-1-.8zM8 10l3-6M16 10l-3-6"/><path class="basket-mark" d="M9 14.9l2.2 2.2 4-4.2"/></svg>`;
 
 /* ---------- state ---------- */
 let recipes = [];
@@ -89,15 +93,115 @@ export function toggleSave(slug) {
   return now;
 }
 
+/* ---------- basket ---------- */
+let basket = new Map();   // slug -> portions, a copy of what basket.js keeps, for the buttons and the badge
+
+function loadBasketState() {
+  basket = new Map(readBasket().dishes.filter((d) => bySlug.has(d.slug)).map((d) => [d.slug, d.portions]));
+}
+/** Badge in the header and every basket button on the page. */
+function syncBasket() {
+  loadBasketState();
+  const link = $('.basket-link');
+  if (link) {
+    link.setAttribute('aria-label', t('nav.basketAria', { n: basket.size }));
+    link.title = t('nav.basket');
+    $('#basketCount').textContent = String(basket.size);
+    $('#basketCount').hidden = !basket.size;
+  }
+  $$('.basket-btn[data-slug]').forEach(paintBasketButton);
+}
+/** A round button on a card, or a wide one with text (recipe page) that also knows the chosen number of portions. */
+function basketButtonState(slug, portions) {
+  if (!basket.has(slug)) return 'add';
+  return portions == null || basket.get(slug) === portions ? 'in' : 'update';
+}
+function paintBasketButton(btn) {
+  const { slug } = btn.dataset;
+  const portions = btn.dataset.portions ? Number(btn.dataset.portions) : null;
+  const state = basketButtonState(slug, portions);
+  btn.dataset.state = state;
+  btn.setAttribute('aria-pressed', String(state === 'in'));
+  if (btn.classList.contains('btn')) btn.textContent = t(`basket.${state}`, { n: portions });
+  else btn.setAttribute('aria-label', t(state === 'in' ? 'basket.removeAria' : 'basket.addAria', { title: (bySlug.get(slug) || {}).title || '' }));
+}
+const seeBasket = () => ({ label: t('toast.seeBasket'), run: () => { location.hash = '#/basket'; } });
+const undo = (before) => ({ label: t('toast.undo'), run: () => { restoreBasket(before); refreshBasketPage(); } });
+
+function pressBasketButton(btn) {
+  const { slug } = btn.dataset;
+  const r = bySlug.get(slug);
+  if (!r) return;
+  const portions = btn.dataset.portions ? Number(btn.dataset.portions) : null;
+  loadBasketState();
+  const state = basketButtonState(slug, portions);
+  if (state === 'in') {
+    toast(t('toast.basketRemoved', { title: r.title }), undo(removeDish(slug)));
+    return;
+  }
+  const n = portions ?? r.serves;
+  addDishes([{ slug, portions: n }]);
+  toast(state === 'add' ? t('toast.basketAdded', { title: r.title }) : t('toast.basketUpdated', { n }), seeBasket());
+}
+/** Several dishes at once: a planned menu, or the shopping list of one. */
+function menuToBasket(list, opts) {
+  if (!list.length) { toast(t('shop.empty')); return; }
+  addDishes(list, opts);
+  toast(t('toast.basketMenu'), seeBasket());
+}
+
+function loadBasketPage() {
+  loadBasketState();
+  return basket.size ? Promise.all([loadProducts(), ...Array.from(basket.keys(), loadRecipe)]) : Promise.resolve([]);
+}
+function drawBasketPage(app, [products, ...full]) {
+  if (!full.length) { app.innerHTML = emptyBasketHTML({ t, esc }); return; }
+  renderBasket(app, new Map(full.map((r) => [r.slug, r])), {
+    t, esc, lang: getLang(), unitLabel, toast, products,
+    onRemoved: (msg, before) => toast(msg, undo(before)),
+    onEmpty: () => {
+      app.innerHTML = emptyBasketHTML({ t, esc });
+      window.scrollTo({ top: 0, behavior: 'auto' });
+      $('.empty .btn', app).focus({ preventScroll: true });
+    },
+  });
+}
+/** The basket was changed from outside the page (undo, another tab): draw it again where the reader is. */
+async function refreshBasketPage() {
+  const token = routeToken;
+  if (currentHash() !== '#/basket') return;
+  try {
+    const data = await loadBasketPage();
+    if (token !== routeToken) return;
+    drawBasketPage($('#app'), data);
+    afterRender();
+  } catch { toast(t('load.text')); }
+}
+
 /* ---------- toast ---------- */
 let toastTimer = null;
-export function toast(msg) {
+/** action: { label, run } adds a button (undo, see the basket) and leaves more time to press it. */
+export function toast(msg, action = null) {
   const el = $('#toast');
   if (!el) return;
+  const hide = () => {
+    if (action && el.matches(':hover, :focus-within')) { toastTimer = setTimeout(hide, 1500); return; }
+    el.classList.remove('show');
+    const old = $('button', el);
+    if (old) old.tabIndex = -1;
+  };
   el.textContent = msg;
+  el.classList.toggle('has-action', !!action);
+  if (action) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = action.label;
+    b.addEventListener('click', () => { el.classList.remove('show'); b.remove(); action.run(); });
+    el.append(b);
+  }
   el.classList.add('show');
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
+  toastTimer = setTimeout(hide, action ? 7000 : 2600);
 }
 
 /* ---------- card ---------- */
@@ -122,6 +226,7 @@ export function cardHTML(r) {
     </div>
   </a>
   <button class="save" type="button" data-slug="${esc(r.slug)}" aria-pressed="${on}" aria-label="${esc(t(on ? 'save.remove' : 'save.add', { title: r.title }))}">${HEART}</button>
+  <button class="basket-btn card-basket" type="button" data-slug="${esc(r.slug)}" aria-pressed="${basket.has(r.slug)}" aria-label="${esc(t(basket.has(r.slug) ? 'basket.removeAria' : 'basket.addAria', { title: r.title }))}">${BASKET}</button>
 </article>`;
 }
 
@@ -149,7 +254,10 @@ function applyFilters(list, q) {
   let out = list.slice();
   if (q.cat) out = out.filter((r) => r.category === q.cat);
   if (q.diet) out = out.filter((r) => r.diet === q.diet);
-  if (q.country) out = out.filter((r) => r.country === q.country);
+  if (q.country) {   // one country, or a whole region ("Asia")
+    const region = regionOf(q.country);
+    out = out.filter((r) => (region ? region.includes(r.country) : r.country === q.country));
+  }
   if (q.diff) out = out.filter((r) => r.difficulty === q.diff);
   if (q.time && q.time !== 'any') out = out.filter((r) => Number(r.time.total) <= Number(q.time));
   if (q.sort === 'quick') out.sort((a, b) => a.time.total - b.time.total);
@@ -159,14 +267,18 @@ function applyFilters(list, q) {
 }
 
 /* ---------- country helpers ---------- */
+const regionOf = (id) => (Object.hasOwn(CONTINENTS, id) ? CONTINENTS[id] : null);
+const placeLabel = (id) => t(id ? `${regionOf(id) ? 'continent' : 'country'}.${id}` : 'country.all');
+
 function allCountries() {
   const set = new Set();
   recipes.forEach((r) => { if (r.country) set.add(r.country); });
   return Array.from(set);
 }
 
+/** Recipes per country under the other filters; the chosen country itself must not count, or all the others would show 0. */
 function countryCounts(q) {
-  const filtered = applyFilters(recipes, q);
+  const filtered = applyFilters(recipes, { ...q, country: '' });
   const counts = {};
   filtered.forEach((r) => {
     if (r.country) counts[r.country] = (counts[r.country] || 0) + 1;
@@ -232,8 +344,6 @@ function homeHTML(q) {
     .map(([v, label]) => `<button class="chip${q.diet === v ? ' active' : ''}" type="button" data-diet="${esc(v)}" aria-pressed="${q.diet === v}">${esc(label)}</button>`)
     .join('');
 
-  const countryOptions = buildCountryOptions(q);
-
   return `<section class="hero">
   <img class="hero-img" src="img/hero.jpg" alt="${esc(t('hero.alt'))}">
   <div class="hero-copy">
@@ -260,7 +370,10 @@ ${featuredHTML(feature)}
   <div class="filters">
     <div class="chips">${catChips}</div>
     <div class="chips chips-diet">${dietChips}</div>
-    <select id="fCountry" aria-label="${esc(t('country.aria'))}">${countryOptions}</select>
+    <div class="country-pick">
+      <button type="button" id="fCountry" aria-expanded="false" aria-controls="countryPanel"></button>
+      <div class="country-panel" id="countryPanel" role="group" aria-label="${esc(t('country.aria'))}" hidden></div>
+    </div>
     <select id="fDiff" aria-label="${esc(t('diff.aria'))}">
       <option value="">${esc(t('diff.any'))}</option>
       <option value="Easy"${q.diff === 'Easy' ? ' selected' : ''}>${esc(t('diff.Easy'))}</option>
@@ -293,20 +406,46 @@ ${featuredHTML(feature)}
 </section>`;
 }
 
-function buildCountryOptions(q) {
+/** The country picker: all countries, then one fold-out per region. Every row can be pressed, also one without a match. */
+function countryPanelHTML(q) {
   const counts = countryCounts(q);
-  let html = `<option value=""${!q.country ? ' selected' : ''}>${esc(t('country.all'))}</option>`;
-  byContinent().forEach((c) => {
-    html += `<optgroup label="${esc(c.label)}">`;
-    c.countries.forEach(({ country, label }) => {
-      const n = counts[country] || 0;
-      const sel = q.country === country ? ' selected' : '';
-      const dis = n === 0 && q.country !== country ? ' disabled' : '';
-      html += `<option value="${esc(country)}"${sel}${dis}>${esc(label)} (${n})</option>`;
-    });
-    html += '</optgroup>';
-  });
-  return html;
+  const regions = byContinent().map((c) => ({ ...c, n: c.countries.reduce((sum, { country }) => sum + (counts[country] || 0), 0) }));
+  const row = (value, label, n) => `<button type="button" data-country-pick="${esc(value)}" aria-pressed="${q.country === value}"><span>${esc(label)}</span>${n ? `<small>${n}</small>` : ''}</button>`;
+  return row('', t('country.all'), regions.reduce((sum, c) => sum + c.n, 0)) + regions.map((c) => {
+    const open = q.country === c.id || c.countries.some((x) => x.country === q.country);
+    return `<details name="region"${open ? ' open' : ''}>
+      <summary><span>${esc(c.label)}</span>${c.n ? `<small>${c.n}</small>` : ''}</summary>
+      ${row(c.id, t('country.region'), c.n)}
+      ${c.countries.map(({ country, label }) => row(country, label, counts[country])).join('')}
+    </details>`;
+  }).join('');
+}
+function openCountryPanel(open) {
+  const btn = $('#fCountry');
+  const panel = $('#countryPanel');
+  if (!btn || !panel || panel.hidden === !open) return;
+  panel.hidden = !open;
+  btn.setAttribute('aria-expanded', String(open));
+  if (!open) return;
+  panel.style.maxHeight = '';
+  const room = window.innerHeight - panel.getBoundingClientRect().top - 16;   // the list scrolls inside, the page stays put
+  panel.style.maxHeight = `${Math.max(260, room)}px`;
+  const chosen = $('[aria-pressed="true"]', panel);
+  if (chosen) panel.scrollTop = Math.max(0, chosen.offsetTop - 80);
+}
+/** Load the collection for another country. Other filters stay as long as something matches; otherwise they are cleared. */
+function pickCountry(country) {
+  const q = { ...parseQuery(currentHash().split('?')[1]), country };
+  const drop = country && !applyFilters(recipes, q).length;
+  if (drop) Object.assign(q, { cat: '', diet: '', diff: '', time: '' });
+  openCountryPanel(false);
+  showCollection(q);
+  toCollectionTop();
+  if (drop) toast(t('country.cleared', { x: placeLabel(country) }));
+}
+function toCollectionTop() {
+  const target = $('#recipes');
+  if (target) target.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'start' });
 }
 
 function buildCountryPills() {
@@ -355,10 +494,13 @@ function paintGrid(q) {
     }
   }
 
-  /* refresh country option labels/disabled */
+  /* refresh the country picker */
   const fCountry = $('#fCountry');
   if (fCountry) {
-    fCountry.innerHTML = buildCountryOptions(q);
+    fCountry.textContent = placeLabel(q.country);
+    fCountry.setAttribute('aria-label', `${t('country.aria')}: ${placeLabel(q.country)}`);
+    fCountry.classList.toggle('active', !!q.country);
+    $('#countryPanel').innerHTML = countryPanelHTML(q);
   }
 
   /* refresh cat chips */
@@ -469,6 +611,9 @@ function render() {
   } else if (path === '/shop') {
     title = t('title.shop');
     key = path;
+  } else if (path === '/basket') {
+    title = t('title.basket');
+    key = path;
   } else if (path === '/saved') {
     html = savedHTML();
     title = t('title.saved');
@@ -486,9 +631,12 @@ function render() {
 
   if (recipe) {
     ready = renderAsync(app, () => loadRecipe(recipe.slug),
-      (full) => renderRecipe(app, full, recipes, { isSaved, toggleSave, toast }));
+      (full) => renderRecipe(app, full, recipes, { isSaved, toggleSave, toast, portions: basket.get(full.slug), syncBasket }));
   } else if (path === '/plan') {
-    renderPlanner(app, recipes, { t, esc, bySlug });
+    renderPlanner(app, recipes, { t, esc, bySlug, toBasket: (dishes) => {
+      const people = readPeople();
+      menuToBasket(dishes.map((d) => ({ slug: d.slug, portions: defaultPortions(d, people) })), { keep: true });
+    } });
   } else if (path === '/shop') {
     const people = readPeople();
     const wanted = parseMenu(new URLSearchParams(queryPart || '').get('d')).filter((m) => bySlug.has(m.slug));
@@ -496,9 +644,11 @@ function render() {
     else {
       ready = renderAsync(app, () => Promise.all([loadProducts(), ...wanted.map((m) => loadRecipe(m.slug))]), ([products, ...full]) => {
         const menu = full.map((r, i) => ({ recipe: r, portions: wanted[i].portions ?? defaultPortions(r, people) }));
-        renderShopping(app, menu, { t, esc, lang: getLang(), unitLabel, toast, products });
+        renderShopping(app, menu, { t, esc, lang: getLang(), unitLabel, toast, products, toBasket: menuToBasket });
       });
     }
+  } else if (path === '/basket') {
+    ready = renderAsync(app, loadBasketPage, (data) => drawBasketPage(app, data));
   } else {
     app.innerHTML = html;
     if (path === '/' || path === '') paintGrid(q);
@@ -532,6 +682,11 @@ function markActiveNav(path, q) {
   if (planLink) {
     if (path === '/plan' || path === '/shop') planLink.setAttribute('aria-current', 'page');
     else planLink.removeAttribute('aria-current');
+  }
+  const basketLink = $('.basket-link');
+  if (basketLink) {
+    if (path === '/basket') basketLink.setAttribute('aria-current', 'page');
+    else basketLink.removeAttribute('aria-current');
   }
   const savedLink = $('.main-nav a[href="#/saved"]');
   if (savedLink) {
@@ -641,16 +796,19 @@ function moveActive(delta) {
 }
 
 /* ---------- events ---------- */
-function setFilter(key, value) {
-  const hash = currentHash();
-  const [, queryPart] = hash.replace(/^#/, '').split('?');
-  const q = parseQuery(queryPart);
-  q[key] = value;
+/** Show the collection under filters q, from its first page, with the address to match. */
+function showCollection(q) {
   const next = queryToHash(q);
   history.replaceState(null, '', next);
   lastQuery = next.includes('?') ? next.split('?')[1] : '';
   shown = 24;
   paintGrid(q);
+}
+function setFilter(key, value) {
+  const bar = $('.filters');
+  const past = $('#grid').getBoundingClientRect().top < bar.getBoundingClientRect().bottom - 60;
+  showCollection({ ...parseQuery(currentHash().split('?')[1]), [key]: value });
+  if (past) toCollectionTop();   // reading further down: the new list starts at its first dish
 }
 
 document.addEventListener('click', (e) => {
@@ -659,6 +817,12 @@ document.addEventListener('click', (e) => {
     e.preventDefault();
     e.stopPropagation();
     toggleSave(save.dataset.slug);
+    return;
+  }
+
+  const toBasket = e.target.closest('.basket-btn[data-slug]');
+  if (toBasket) {
+    pressBasketButton(toBasket);
     return;
   }
 
@@ -679,6 +843,18 @@ document.addEventListener('click', (e) => {
     render();
     return;
   }
+
+  if (e.target.closest('#fCountry')) {
+    openCountryPanel($('#countryPanel').hidden);
+    return;
+  }
+  const place = e.target.closest('[data-country-pick]');
+  if (place) {
+    pickCountry(place.dataset.countryPick);
+    $('#fCountry').focus({ preventScroll: true });
+    return;
+  }
+  if (!e.target.closest('#countryPanel')) openCountryPanel(false);
 
   const chip = e.target.closest('.chip[data-cat]');
   if (chip) {
@@ -705,16 +881,7 @@ document.addEventListener('click', (e) => {
   const pill = e.target.closest('.country-pill[data-country]');
   if (pill) {
     e.preventDefault();
-    const next = pill.getAttribute('href');
-    history.replaceState(null, '', next);
-    lastQuery = next.includes('?') ? next.split('?')[1] : '';
-    shown = 24;
-    const hash = currentHash();
-    const [, queryPart] = hash.replace(/^#/, '').split('?');
-    const q = parseQuery(queryPart);
-    paintGrid(q);
-    const target = $('#recipes');
-    if (target) target.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'start' });
+    pickCountry(pill.dataset.country);
     return;
   }
 
@@ -786,7 +953,6 @@ document.addEventListener('change', (e) => {
   if (e.target.id === 'fDiff') setFilter('diff', e.target.value);
   else if (e.target.id === 'fTime') setFilter('time', e.target.value === 'any' ? '' : e.target.value);
   else if (e.target.id === 'fSort') setFilter('sort', e.target.value);
-  else if (e.target.id === 'fCountry') setFilter('country', e.target.value);
 });
 
 document.addEventListener('keydown', (e) => {
@@ -796,6 +962,11 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') {
     if (!$('#searchOverlay').hidden) {
       closeSearch();
+      return;
+    }
+    if ($('#countryPanel') && !$('#countryPanel').hidden) {
+      openCountryPanel(false);
+      $('#fCountry').focus();
       return;
     }
   }
@@ -823,6 +994,10 @@ document.addEventListener('keydown', (e) => {
   }
 });
 
+document.addEventListener('focusin', (e) => {   // tabbing out of the country picker closes it
+  if (!e.target.closest('.country-pick')) openCountryPanel(false);
+});
+
 document.addEventListener('input', (e) => {
   if (e.target.id === 'q') renderResults(searchMatches(e.target.value));
 });
@@ -840,6 +1015,8 @@ window.addEventListener('scroll', () => {
 }, { passive: true });
 
 window.addEventListener('hashchange', () => {
+  const pill = $('#toast.has-action');
+  if (pill) { pill.classList.remove('show'); const b = $('button', pill); if (b) b.remove(); }   // its button belongs to the page left behind
   closeNav();
   closeSearch();
   shown = 24;
@@ -905,6 +1082,7 @@ document.addEventListener('click', async (e) => {
     toast(t('load.text'));
     return;
   }
+  syncBasket();
   closeNav();
   const q = $('#q');
   if (q && q.value) renderResults(searchMatches(q.value));
@@ -927,6 +1105,11 @@ async function boot() {
     if (app) app.innerHTML = `<section class="page"><h1>${esc(t('load.title'))}</h1><p>${esc(t('load.text'))}</p></section>`;
     return;
   }
+  syncBasket();
+  onBasketChange(({ otherTab }) => {
+    syncBasket();
+    if (otherTab) refreshBasketPage();
+  });
   render();
 }
 

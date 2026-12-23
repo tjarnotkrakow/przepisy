@@ -114,7 +114,8 @@ function wireTimer(btn, minutes, title, toast) {
 
 /* ---------- view ---------- */
 
-export function renderRecipe(app, r, all, { isSaved, toggleSave, toast }) {
+/** portions: how many the basket holds of this dish (undefined when it is not there); syncBasket() repaints the basket buttons. */
+export function renderRecipe(app, r, all, { isSaved, toggleSave, toast, portions, syncBasket }) {
   const t = r.time || {};
   const groups = r.ingredients || [];
   const steps = r.steps || [];
@@ -128,7 +129,7 @@ export function renderRecipe(app, r, all, { isSaved, toggleSave, toast }) {
   try { checks = JSON.parse(sessionStorage.getItem(CHECK_KEY) || '[]') || []; } catch (e) { checks = []; }
   const saveChecks = () => { try { sessionStorage.setItem(CHECK_KEY, JSON.stringify(checks)); } catch (e) { /* noop */ } };
 
-  let servings = Number(r.serves) || 1;
+  let servings = portions || Number(r.serves) || 1;   // a dish from the basket opens with the amounts that were bought for it
   const factor = () => servings / (Number(r.serves) || 1);
 
   const more = (() => {
@@ -202,6 +203,8 @@ export function renderRecipe(app, r, all, { isSaved, toggleSave, toast }) {
     ? `<span class="veg-pill">🌿 ${esc(tr('diet.vegetarian'))}</span>`
     : '';
 
+  const basketBtn = (cls) => `<button class="basket-btn btn ${cls}" type="button" data-slug="${esc(r.slug)}" data-portions="${servings}"></button>`;
+
   app.innerHTML = `
   <section class="recipe">
     <nav class="crumbs" aria-label="${esc(tr('crumbs.aria'))}">
@@ -220,9 +223,10 @@ export function renderRecipe(app, r, all, { isSaved, toggleSave, toast }) {
         <dl class="meta-grid">${metaCells}</dl>
         <ul class="tags">${tags}</ul>
         <div class="actions">
+          ${basketBtn('btn-primary')}
           <button class="save" type="button" aria-pressed="${saved}">${esc(saved ? tr('btn.saved') : tr('btn.save'))}</button>
           <button id="printBtn" class="btn btn-ghost" type="button">${esc(tr('btn.print'))}</button>
-          <button id="cookBtn" class="btn btn-primary" type="button">${esc(tr('btn.cook'))}</button>
+          <button id="cookBtn" class="btn btn-ghost" type="button">${esc(tr('btn.cook'))}</button>
         </div>
       </div>
     </div>
@@ -236,7 +240,10 @@ export function renderRecipe(app, r, all, { isSaved, toggleSave, toast }) {
           <small>${esc(tr('servings.label'))}</small>
         </div>
         ${ingGroups}
-        <button id="copyList" class="btn btn-ghost" type="button">${esc(tr('list.copy'))}</button>
+        <div class="ing-actions">
+          ${basketBtn('btn-primary')}
+          <button id="copyList" class="btn btn-ghost" type="button">${esc(tr('list.copy'))}</button>
+        </div>
         ${nutritionHTML}
       </aside>
 
@@ -261,6 +268,8 @@ export function renderRecipe(app, r, all, { isSaved, toggleSave, toast }) {
 
   document.title = `${r.title} — Maison Mira`;
 
+  syncBasket();
+
   /* ---------- images ---------- */
   app.querySelectorAll('img').forEach((img) => {
     if (img.closest('.recipe-media')) img.removeAttribute('loading');
@@ -282,6 +291,8 @@ export function renderRecipe(app, r, all, { isSaved, toggleSave, toast }) {
     servings = Math.min(24, Math.max(1, n));
     servingsEl.textContent = servings;
     repaintQty();
+    app.querySelectorAll('.basket-btn[data-portions]').forEach((b) => { b.dataset.portions = servings; });
+    syncBasket();
     if (drawerList) drawerList.innerHTML = shoppingLines().split('\n').map((l) => `<li>${esc(l.replace(/^• /, ''))}</li>`).join('');
   };
   app.querySelector('#minus').addEventListener('click', () => setServings(servings - 1));
