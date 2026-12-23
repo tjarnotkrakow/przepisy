@@ -67,7 +67,10 @@ export function amountText(row, { t, unitLabel, lang }) {
     const n = v < 10 ? Math.max(1, Math.ceil(v)) : v < 100 ? upTo(v, 5) : upTo(v, 10);
     return n >= 1000 ? `${dec(upTo(n / 1000, 0.05))} ${row.unit === 'g' ? 'kg' : 'l'}` : `${n} ${row.unit}`;
   }
-  if (row.unit === 'pc') return t('shop.pcs', { n: Math.max(1, Math.ceil(v - 0.1)) });
+  if (row.unit === 'pc') {
+    const n = Math.max(1, Math.ceil(v - 0.1));
+    return t(n === 1 ? 'shop.pc' : 'shop.pcs', { n });
+  }
   // teaspoons and tablespoons, in halves
   if (v < 0.3) return `1 ${unitLabel('pinch', 1)}`;
   const unit = v >= 2.9 ? 'tbsp' : 'tsp';

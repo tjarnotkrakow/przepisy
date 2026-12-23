@@ -195,7 +195,7 @@
  "basket.clear": "Empty the basket",
  "basket.add": "Add to basket",
  "basket.in": "In the basket ✓",
- "basket.update": "Change the basket to {n} servings",
+ "basket.update": "Change servings in the basket to {n}",
  "basket.addAria": "Add to basket: {title}",
  "basket.removeAria": "Remove from basket: {title}",
  "basket.remove": "Remove",
@@ -209,7 +209,7 @@
  "basket.restoreAria": "Put back on the list: {x}",
  "basket.have": "bought {x}, you need more now",
  "toast.basketAdded": "Added to basket: {title}",
- "toast.basketUpdated": "Servings in the basket: {n}",
+ "toast.basketUpdated": "{title}, servings in the basket: {n}",
  "toast.basketMenu": "The menu is in your basket",
  "toast.basketRemoved": "Removed from basket: {title}",
  "toast.productRemoved": "Taken off the list: {x}",
@@ -217,5 +217,6 @@
  "toast.undo": "Undo",
  "toast.seeBasket": "See basket",
  "country.region": "The whole region",
- "country.cleared": "No match with the other filters, so here is everything from: {x}"
+ "country.cleared": "No match with the other filters, so here is everything from: {x}",
+ "shop.pc": "{n} pc"
 }

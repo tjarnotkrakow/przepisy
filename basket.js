@@ -1,7 +1,7 @@
 // basket.js – the shopping basket: #/basket
 // Dishes are put in from a card, a recipe, a planned menu or a shopping list; the page adds up their products by aisle.
 // Kept in localStorage: { dishes: [{ slug, portions, without: [product ids taken off the list for this dish] }],
-//                         bought: { product id: amount that was needed when it was ticked } }
+//                         bought: { product id: { n: amount needed when it was ticked, dishes: [slugs that needed it] } } }
 // "without" belongs to a dish: taking butter off the list drops it for the dishes in the basket now; a dish added later brings its own.
 
 import { addUp, amountText, byAisle, stepperHTML, wireListActions, listActionsHTML, MAX_PORTIONS } from './shopping.js';
@@ -21,7 +21,12 @@ function clean(raw) {
     out.dishes.push({ slug: d.slug, portions: clampPortions(d.portions), without: (Array.isArray(d.without) ? d.without : []).filter((x) => typeof x === 'string') });
   }
   if (out.dishes.length && raw.bought && typeof raw.bought === 'object') {
-    for (const [id, n] of Object.entries(raw.bought)) if (Number.isFinite(n)) out.bought[id] = n;
+    for (const [id, tick] of Object.entries(raw.bought)) {
+      // a tick lives as long as one of its dishes; the first published version kept just the amount
+      const { n, dishes } = typeof tick === 'number' ? { n: tick, dishes: Array.from(seen) } : tick || {};
+      const left = Array.isArray(dishes) ? dishes.filter((s) => seen.has(s)) : [];
+      if (Number.isFinite(n) && left.length) out.bought[id] = { n, dishes: left };
+    }
   }
   return out;
 }
@@ -50,16 +55,25 @@ function write(next) {
   listener({});
 }
 
-/** Change the basket with fn(basket); returns what it was before, for restoreBasket(). */
+/** Change the basket with fn(basket); returns { before, after } for restoreBasket(). */
 function change(fn) {
   const before = readBasket();
   const next = structuredClone(before);
   fn(next);
   write(next);
-  return before;
+  return { before, after: readBasket() };
 }
 
-export const restoreBasket = (before) => write(before);
+/** Undo one removal in the basket as it is now: what was added, ticked or changed since then stays. */
+export const restoreBasket = ({ before, after }) => change((b) => {
+  before.dishes.forEach((d, i) => {
+    const then = after.dishes.find((x) => x.slug === d.slug);
+    const now = b.dishes.find((x) => x.slug === d.slug);
+    if (!then && !now) b.dishes.splice(i, 0, d);
+    else if (then && now) now.without = now.without.filter((id) => d.without.includes(id) || !then.without.includes(id));
+  });
+  for (const [id, tick] of Object.entries(before.bought)) if (!(id in after.bought) && !(id in b.bought)) b.bought[id] = tick;
+});
 export const inBasket = (slug) => readBasket().dishes.find((d) => d.slug === slug) || null;
 
 /** Put dishes in: [{ slug, portions }]. One that is already there gets the new number of portions unless keep is set. */
@@ -91,7 +105,7 @@ export function emptyBasketHTML({ t, esc }) {
  * Render the page of a basket that is not empty.
  * recipes: Map slug -> full recipe in the current language (the dishes of the basket).
  * helpers: { t, esc, lang, unitLabel, toast, products,
- *   onRemoved(message, before) – offer to undo; onEmpty() – the last dish is gone, show the empty page }
+ *   onRemoved(message, change) – offer to undo; onEmpty() – the last dish is gone, show the empty page }
  */
 export function renderBasket(app, recipes, { t, esc, lang, unitLabel, toast, products, onRemoved, onEmpty }) {
   const name = (id) => products[id][lang === 'pl' ? 1 : 0];
@@ -127,7 +141,13 @@ export function renderBasket(app, recipes, { t, esc, lang, unitLabel, toast, pro
   let menu = [];       // [{ recipe, portions, without }]
   let bought = {};
 
-  const isBought = (row) => row.id in bought && (row.amount || 0) <= bought[row.id] + 1e-6;   // more is needed now: not bought any more
+  /** More is needed now than was ticked: not bought any more, unless the list would still say the same amount ("1 pc"). */
+  const isBought = (row) => {
+    if (!(row.id in bought)) return false;
+    const { n } = bought[row.id];
+    return (row.amount || 0) <= n + 1e-6 || (n > 0 && fmt(row) === fmt({ ...row, amount: n }));
+  };
+  const usersOf = (id) => menu.filter((m) => !m.without.includes(id) && uses(m.recipe, id)).map((m) => m.recipe.slug);
 
   function paint() {
     const b = readBasket();
@@ -135,10 +155,10 @@ export function renderBasket(app, recipes, { t, esc, lang, unitLabel, toast, pro
     bought = b.bought;
     if (!menu.length) { onEmpty(); return; }
     aisles = byAisle(addUp(menu, products), name, lang);
-    // a tick goes away with its product, so that a dish added later does not come in as already bought
-    const listed = new Set(aisles.flatMap((a) => a.rows.map((r) => r.id)));
-    if (Object.keys(bought).some((id) => !listed.has(id))) {
-      change((x) => { for (const id of Object.keys(x.bought)) if (!listed.has(id)) delete x.bought[id]; });
+    // a tick covers every dish that needs the product now, and goes away with the last of them
+    const ticks = Object.keys(bought).map((id) => [id, usersOf(id)]);
+    if (ticks.some(([id, slugs]) => slugs.join() !== bought[id].dishes.join())) {
+      change((x) => { for (const [id, slugs] of ticks) if (x.bought[id]) x.bought[id].dishes = slugs; });
       bought = readBasket().bought;
     }
 
@@ -159,7 +179,7 @@ export function renderBasket(app, recipes, { t, esc, lang, unitLabel, toast, pro
         <h2>${esc(t(`aisle.${a.id}`))}</h2>
         <ul>${a.rows.map((r) => {
           const on = isBought(r);
-          const have = !on && bought[r.id] > 0 ? fmt({ ...r, amount: bought[r.id] }) : '';
+          const have = !on && r.id in bought && bought[r.id].n > 0 ? fmt({ ...r, amount: bought[r.id].n }) : '';
           return `<li class="basket-item"><label class="shop-row${on ? ' checked' : ''}">
           <input type="checkbox" data-id="${esc(r.id)}"${on ? ' checked' : ''}>
           <span class="shop-name">${esc(name(r.id))}<small>${esc(r.dishes.join(', '))}</small>${have ? `<small class="basket-have">${esc(t('basket.have', { x: have }))}</small>` : ''}</span>
@@ -216,7 +236,7 @@ export function renderBasket(app, recipes, { t, esc, lang, unitLabel, toast, pro
     const { id } = e.target.dataset;
     if (!id) return;
     const row = aisles.flatMap((a) => a.rows).find((r) => r.id === id);
-    change((b) => { if (e.target.checked) b.bought[id] = row.amount || 0; else delete b.bought[id]; });
+    change((b) => { if (e.target.checked) b.bought[id] = { n: row.amount || 0, dishes: usersOf(id) }; else delete b.bought[id]; });
     bought = readBasket().bought;
     e.target.closest('.shop-row').classList.toggle('checked', e.target.checked);
     const have = e.target.closest('.shop-row').querySelector('.basket-have');

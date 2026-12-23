@@ -141,7 +141,7 @@ function pressBasketButton(btn) {
   }
   const n = portions ?? r.serves;
   addDishes([{ slug, portions: n }]);
-  toast(state === 'add' ? t('toast.basketAdded', { title: r.title }) : t('toast.basketUpdated', { n }), seeBasket());
+  toast(state === 'add' ? t('toast.basketAdded', { title: r.title }) : t('toast.basketUpdated', { n, title: r.title }), seeBasket());
 }
 /** Several dishes at once: a planned menu, or the shopping list of one. */
 function menuToBasket(list, opts) {
@@ -201,7 +201,7 @@ export function toast(msg, action = null) {
   }
   el.classList.add('show');
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(hide, action ? 7000 : 2600);
+  toastTimer = setTimeout(hide, action ? 7000 : msg.length > 50 ? 6000 : 2600);
 }
 
 /* ---------- card ---------- */
@@ -427,9 +427,15 @@ function openCountryPanel(open) {
   panel.hidden = !open;
   btn.setAttribute('aria-expanded', String(open));
   if (!open) return;
-  panel.style.maxHeight = '';
-  const room = window.innerHeight - panel.getBoundingClientRect().top - 16;   // the list scrolls inside, the page stays put
-  panel.style.maxHeight = `${Math.max(260, room)}px`;
+  panel.style.maxHeight = panel.style.left = '';
+  const box = panel.getBoundingClientRect();
+  panel.style.left = `${Math.min(0, document.documentElement.clientWidth - 16 - box.right)}px`;   // never past the right edge
+  let room = window.innerHeight - box.top - 16;
+  if (room < 260) {   // the button is low on the screen: bring the list into view
+    window.scrollBy({ top: 260 - room, behavior: 'instant' });
+    room = window.innerHeight - panel.getBoundingClientRect().top - 16;
+  }
+  panel.style.maxHeight = `${Math.max(260, room)}px`;   // the list scrolls inside
   const chosen = $('[aria-pressed="true"]', panel);
   if (chosen) panel.scrollTop = Math.max(0, chosen.offsetTop - 80);
 }
@@ -837,10 +843,9 @@ document.addEventListener('click', (e) => {
   const reset = e.target.closest('#resetFilters');
   if (reset) {
     e.preventDefault();
-    history.replaceState(null, '', '#/');
-    lastQuery = '';
-    shown = 24;
-    render();
+    showCollection(parseQuery(''));
+    markActiveNav('/', parseQuery(''));
+    toCollectionTop();
     return;
   }
 
@@ -881,7 +886,8 @@ document.addEventListener('click', (e) => {
   const pill = e.target.closest('.country-pill[data-country]');
   if (pill) {
     e.preventDefault();
-    pickCountry(pill.dataset.country);
+    showCollection({ ...parseQuery(''), country: pill.dataset.country });   // the pill promises all dishes of the country
+    toCollectionTop();
     return;
   }
 
@@ -993,6 +999,12 @@ document.addEventListener('keydown', (e) => {
     }
   }
 });
+
+document.addEventListener('toggle', (e) => {   // opening a region closes the other one: keep the pressed heading in view
+  const panel = $('#countryPanel');
+  if (!e.target.open || !panel || panel.hidden || !panel.contains(e.target)) return;
+  if (e.target.offsetTop < panel.scrollTop) panel.scrollTop = e.target.offsetTop - 8;
+}, true);
 
 document.addEventListener('focusin', (e) => {   // tabbing out of the country picker closes it
   if (!e.target.closest('.country-pick')) openCountryPanel(false);

@@ -502,8 +502,10 @@ h2{
   left:50%;
   bottom:28px;
   transform:translate(-50%,20px);
+  width:max-content;
+  max-width:calc(100vw - 32px);
   padding:12px 24px;
-  border-radius:999px;
+  border-radius:26px;
   background:var(--ink);
   color:var(--paper);
   font-size:14px;
@@ -684,7 +686,7 @@ h2{
 }
 
 /* small laptops and tablets: seven links, the language switch and two buttons on one line */
-@media (min-width:901px) and (max-width:1240px){
+@media (min-width:901px) and (max-width:1360px){
   .site-header{gap:14px;padding:0 28px}
   .brand{font-size:17px;letter-spacing:.12em}
   .brand small{display:none}
@@ -1035,7 +1037,7 @@ body.home .site-header:not(.scrolled) .search-toggle{border-color:rgba(245,239,2
   .shop-dish-n{display:grid;justify-items:center;gap:.15rem;padding:0}
   .shop-dish-note{font-size:.7rem}
 }
-@media (max-width:560px){.shop-actions{width:100%}.shop-actions .btn{flex:1;justify-content:center;padding:.6rem .5rem}}
+@media (max-width:560px){.shop-actions #shopBasket{flex:1 0 100%}.shop-actions{width:100%}.shop-actions .btn{flex:1;justify-content:center;padding:.6rem .5rem}}
 
 /* basket: header icon, card and recipe buttons, page (#/basket) */
 .basket-link{position:relative;display:grid;place-items:center;flex:0 0 40px;width:40px;height:40px;border:1px solid var(--line);border-radius:999px;color:var(--ink);transition:background .25s var(--ease),color .25s var(--ease)}
@@ -1052,7 +1054,7 @@ body.home .site-header:not(.scrolled) .basket-link{color:var(--paper);border-col
 .card-basket[aria-pressed="true"] .basket-mark{opacity:1}
 .basket-btn.btn[aria-pressed="true"]{background:var(--olive);color:var(--paper)}
 .ing-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.toast.has-action{display:flex;align-items:center;gap:14px;max-width:calc(100vw - 32px);width:max-content;padding:10px 12px 10px 22px;line-height:1.35}
+.toast.has-action{display:flex;align-items:center;gap:14px;padding:10px 12px 10px 22px;line-height:1.35}
 .toast.has-action.show{pointer-events:auto}
 .toast button{flex:none;padding:7px 14px;border:1px solid rgba(245,239,228,.4);border-radius:999px;color:var(--paper);font-size:13px;font-weight:600}
 .toast button:hover{background:var(--paper);color:var(--ink)}
@@ -1063,7 +1065,15 @@ body.home .site-header:not(.scrolled) .basket-link{color:var(--paper);border-col
 .basket .shop-dish>a{padding-right:44px}
 .basket-x{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;color:var(--muted);font-size:20px;line-height:1;transition:background .2s,color .2s}
 .basket-x:hover{background:var(--terracotta);color:var(--paper)}
-.basket .shop-dish .basket-x{position:absolute;top:.7rem;right:-.3rem}
+.basket .shop-dish .basket-x{position:absolute;top:.7rem;right:0}
+/* many dishes: the list scrolls inside the panel, the button to empty the basket stays in view */
+@media screen and (min-width:901px){
+  .basket .shop-menu{display:flex;flex-direction:column;max-height:calc(100vh - var(--header-h) - 32px)}
+  .basket .shop-menu>*{flex:none}
+  .basket .shop-dishes{flex:0 1 auto;min-height:120px;overflow-y:auto;overscroll-behavior:contain}
+}
+.shop-aisles .planner-empty{column-span:all;margin-bottom:1.2rem}
+.page .empty p{margin-inline:auto}
 .basket-item{display:grid;grid-template-columns:minmax(0,1fr) 36px;gap:.3rem;align-items:start}
 .shop-name .basket-have{color:var(--terracotta)}
 #basketClear{width:100%;justify-content:center;margin-top:1rem}
@@ -1096,6 +1106,9 @@ body.home .site-header:not(.scrolled) .basket-link{color:var(--paper);border-col
   .shop-dish.off{display:none}
   .shop-dish-n{padding:0}
   .shop-aisles{columns:2}
+  .page{padding:0}
+  .shop-aisle{break-inside:auto}
+  .shop-aisle h2{break-after:avoid}
   .basket-x,#basketClear,.basket-off{display:none!important}
   .basket-item{display:block}
   .basket .shop-dish>a{padding:0}
