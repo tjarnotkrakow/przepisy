@@ -1,0 +1,73 @@
+{
+ "slug": "karkowka-pieczona",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 165, "rest": 795},
+ "serves": 6,
+ "kcal_est": 560,
+ "en": {
+  "title": "Polish roast pork neck in its own gravy",
+  "subtitle": "Pork neck marinated overnight with garlic and marjoram, slow-roasted on onions",
+  "cuisine": "Polish",
+  "tags": ["roast", "pork", "slow-cooked", "family dinner"],
+  "intro": "Pork neck has fat running all the way through it, which is why it stays juicy where a loin would dry out. A night with garlic, marjoram, caraway and mustard seasons it to the middle. The onions underneath cook down in the meat juices, and blended with them they thicken the gravy without any flour.",
+  "chef_tip": "Ask the butcher to tie the joint, or do it yourself with kitchen string every 3 cm. It cooks evenly and the slices do not fall apart.",
+  "make_ahead": "The roast keeps for 3 days in the fridge and is good cold in sandwiches. For dinner, slice it cold too, when it cuts most neatly, and reheat the slices in the gravy under a lid.",
+  "pairing": "Potatoes with dill and warm grated beetroot; to drink, a light red wine or fruit kompot.",
+  "inspired_by": "Polish Sunday lunch"
+ },
+ "pl": {
+  "title": "Karkówka pieczona w sosie własnym",
+  "subtitle": "Marynowana przez noc w czosnku i majeranku, pieczona powoli na cebuli",
+  "cuisine": "polska",
+  "tags": ["pieczeń", "wieprzowina", "długo gotowane", "rodzinny obiad"],
+  "intro": "Karkówka jest poprzerastana tłuszczem, więc trudno ją wysuszyć, nawet jeśli posiedzi w piekarniku trochę dłużej. Przez noc przechodzi czosnkiem, majerankiem i kminkiem. Cebula spod mięsa rozpada się w sosie i sama go zagęszcza, więc mąka jest niepotrzebna.",
+  "chef_tip": "Poproś w sklepie o związanie mięsa albo zrób to samodzielnie, okręcając je sznurkiem co 3 cm. Upiecze się równo, a plastry nie będą się rozpadać.",
+  "make_ahead": "Upieczona karkówka wytrzyma w lodówce 3 dni i na zimno jest dobra do kanapek. Do obiadu też krój ją zimną, bo plastry wychodzą wtedy najrówniejsze, i odgrzewaj w sosie pod przykryciem.",
+  "pairing": "Ziemniaki z koperkiem i buraczki na ciepło, do picia kompot albo lekkie czerwone wino.",
+  "inspired_by": "niedzielny obiad u babci"
+ },
+ "ingredients": [
+  {"en": "For the pork", "pl": "Mięso", "items": [
+   [1500, "g", "pork neck", "boneless, in one piece", "karkówka wieprzowa", "bez kości, w jednym kawałku"],
+   [5, "", "garlic cloves", "crushed", "ząbków czosnku", "przeciśniętych przez praskę"],
+   [2, "tbsp", "Dijon mustard", "or Polish sarepska", "musztarda dijon", "albo sarepska"],
+   [1, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1, "tsp", "caraway seeds", "lightly crushed", "kminek", "lekko roztarty"],
+   [2.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [2, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""]
+  ]},
+  {"en": "For the gravy", "pl": "Sos", "items": [
+   [4, "", "onions", "about 600 g in total, thickly sliced", "cebule", "razem ok. 600 g, pokrojone w grube plastry"],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [5, "", "allspice berries", "", "ziaren ziela angielskiego", ""],
+   [400, "ml", "pork stock", "or chicken stock, hot", "bulion wieprzowy", "lub drobiowy, gorący"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Marinate the pork", "Mix the garlic, mustard, marjoram, caraway, salt, pepper and 1 tbsp of rapeseed oil. Rub the paste all over the pork, cover and leave in the fridge for 12 hours. Take it out an hour before roasting."],
+   "pl": ["Zamarynuj mięso", "Wymieszaj czosnek, musztardę, majeranek, kminek, sól, pieprz i 1 łyżkę oleju. Natrzyj karkówkę ze wszystkich stron, przykryj i wstaw do lodówki na 12 godzin. Wyjmij godzinę przed pieczeniem."]},
+  {"timer": 12,
+   "en": ["Sear the pork", "Heat the oven to 150°C fan. Heat the remaining 1 tbsp of oil in a flameproof casserole and brown the pork over medium heat for about 12 minutes, turning it on all sides. Keep an eye on the garlic: it should turn golden, not dark."],
+   "pl": ["Obsmaż karkówkę", "Nagrzej piekarnik do 150°C z termoobiegiem. W garnku, który można wstawić do piekarnika, rozgrzej pozostałą 1 łyżkę oleju i na średnim ogniu obsmaż mięso z każdej strony, w sumie około 12 minut. Pilnuj czosnku, bo spalony gorzknieje."]},
+  {"timer": null,
+   "en": ["Build the bed", "Lift out the pork and spread the onions over the base of the pan. Add the bay leaves and allspice, pour in the stock and scrape up the browned bits. Put the pork on top, fatty side up."],
+   "pl": ["Ułóż mięso na cebuli", "Wyjmij mięso, a na dnie garnka rozłóż cebulę. Dodaj liście laurowe i ziele angielskie, wlej bulion i zeskrob to, co przywarło do dna. Połóż karkówkę na cebuli, tłustszą stroną do góry."]},
+  {"timer": 120,
+   "en": ["Roast covered", "Cover with a lid and roast for 2 hours. Turn the pork once, halfway through, and top up with a little hot water if the onions start to look dry."],
+   "pl": ["Piecz pod przykryciem", "Przykryj garnek i piecz 2 godziny. W połowie czasu obróć mięso. Jeśli cebula zaczyna przysychać, podlej ją odrobiną gorącej wody."]},
+  {"timer": 20,
+   "en": ["Brown the top", "Take off the lid, raise the oven to 190°C fan and roast for another 20 minutes, basting twice. The pork is ready when a skewer slides in easily and the middle reads 85–90°C."],
+   "pl": ["Przyrumień wierzch", "Zdejmij pokrywkę, zwiększ temperaturę do 190°C i piecz jeszcze 20 minut, dwa razy polewając mięso sosem. Karkówka jest gotowa, gdy patyczek wchodzi w nią bez oporu, a w środku ma 85–90°C."]},
+  {"timer": 15,
+   "en": ["Rest the meat", "Move the pork to a board, cover loosely with foil and leave for 15 minutes, so that the juices stay in the meat when you slice it."],
+   "pl": ["Odstaw mięso", "Przełóż karkówkę na deskę, przykryj luźno folią i odczekaj 15 minut. Dzięki temu sok nie wypłynie przy krojeniu."]},
+  {"timer": 10,
+   "en": ["Make the gravy", "Take out the bay leaves and allspice and skim off the excess fat. Blend the onions with the juices, or leave them whole, and simmer for about 10 minutes until the gravy coats a spoon. Slice the pork thickly and serve with the gravy."],
+   "pl": ["Przygotuj sos", "Wyłów liście i ziele, zbierz z wierzchu nadmiar tłuszczu. Zmiksuj cebulę z sosem albo zostaw ją w kawałkach. Gotuj około 10 minut, aż sos zgęstnieje. Pokrój karkówkę w grube plastry i podaj z sosem."]}
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "slug": "czulent-wolowy",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 460, "rest": 720},
+ "serves": 8,
+ "kcal_est": 590,
+ "en": {
+  "title": "Beef cholent",
+  "subtitle": "Beef, white beans and barley baked for seven hours with onions and garlic",
+  "cuisine": "Polish",
+  "tags": ["beef", "beans", "slow-cooked", "one pot"],
+  "intro": "Work is not allowed on the Sabbath, and that includes lighting a fire, so the pot went into a warm oven before sunset on Friday and came out at noon the next day. Those long hours do the cooking for you: the beans turn creamy, the barley drinks up the meat juices and two whole heads of garlic become sweet and mild. Restaurants in Kazimierz, Kraków's old Jewish quarter, still serve it.",
+  "chef_tip": "Do not stir while it bakes, or the beans will break up and catch on the bottom. If you like, tuck a few washed eggs in their shells into the pot at the start; they come out brown and taste of the stew.",
+  "make_ahead": "It thickens overnight and tastes even better the next day. It keeps for 3 days in the fridge or 3 months in the freezer; loosen it with a little stock when you reheat it.",
+  "pairing": "Fermented cucumbers and a dark lager, or black tea with lemon.",
+  "inspired_by": "Polish-Jewish Sabbath cooking"
+ },
+ "pl": {
+  "title": "Czulent wołowy",
+  "subtitle": "Wołowina, fasola i pęczak z cebulą i czosnkiem, siedem godzin w piekarniku",
+  "cuisine": "polska",
+  "tags": ["wołowina", "strączki", "długo gotowane", "z jednego garnka"],
+  "intro": "W szabat nie wolno rozpalać ognia, więc garnek trafiał do ciepłego pieca w piątek przed zachodem słońca, a na stół dopiero w sobotnie południe. Przez ten czas fasola robi się kremowa, pęczak wchłania sos z mięsa, a czosnek, choć są go dwie całe główki, łagodnieje i nabiera słodyczy. Do dziś podają czulent restauracje na krakowskim Kazimierzu.",
+  "chef_tip": "Nie mieszaj w trakcie pieczenia, bo fasola się rozpadnie i przywrze do dna. Możesz za to na początku włożyć do garnka kilka umytych jajek w skorupkach. Wyjdą brązowe i przesiąkną smakiem czulentu.",
+  "make_ahead": "Następnego dnia jest gęstszy i jeszcze lepszy. Wytrzyma 3 dni w lodówce albo 3 miesiące w zamrażarce. Przy odgrzewaniu podlej go bulionem.",
+  "pairing": "Ogórki kiszone i ciemne piwo albo herbata z cytryną.",
+  "inspired_by": "szabatowa kuchnia polskich Żydów"
+ },
+ "ingredients": [
+  {"en": "For the cholent", "pl": "Czulent", "items": [
+   [300, "g", "dried white beans", "", "biała fasola sucha", ""],
+   [null, "", "water", "for soaking and boiling the beans", "woda", "do namoczenia i obgotowania fasoli"],
+   [1200, "g", "beef brisket", "or boneless shin, in 5 cm chunks", "mostek wołowy", "albo pręga bez kości, pokrojony w kawałki 5 cm"],
+   [60, "g", "goose fat", "or 4 tbsp rapeseed oil", "smalec gęsi", "albo 4 łyżki oleju rzepakowego"],
+   [4, "", "onions", "about 600 g in total, thickly sliced", "cebule", "razem ok. 600 g, w grubych półplasterkach"],
+   [20, "", "garlic cloves", "2 heads, peeled and left whole", "ząbków czosnku", "2 główki; obranych, w całości"],
+   [2, "tbsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [150, "g", "barley groats", "rinsed", "pęczak", "przepłukany"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [3, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1600, "ml", "beef stock", "unsalted, hot", "bulion wołowy", "niesolony, gorący"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the beans", "Cover the beans with plenty of cold water and leave for 12 hours, or overnight. They will double in size, so use a large bowl."],
+   "pl": ["Namocz fasolę", "Zalej fasolę dużą ilością zimnej wody i zostaw na 12 godzin, najlepiej na noc. Podwoi objętość, więc weź sporą miskę."]},
+  {"timer": 10,
+   "en": ["Boil the beans hard", "Drain the beans, cover with fresh water, bring to the boil and boil hard for 10 minutes. This step matters, because a low oven alone does not get hot enough to make beans safe to eat. Drain."],
+   "pl": ["Obgotuj fasolę", "Odcedź fasolę, zalej świeżą wodą, zagotuj i gotuj 10 minut na dużym ogniu. Nie pomijaj tego: niedogotowana fasola szkodzi, a w tak chłodnym piekarniku sama nie zrobi się bezpieczna. Odcedź."]},
+  {"timer": 15,
+   "en": ["Brown the beef", "Heat the oven to 120°C fan. Pat the beef dry. Melt the goose fat in a heavy lidded casserole that holds at least 5 litres and brown the meat in two batches, about 15 minutes in all. Lift it out."],
+   "pl": ["Obsmaż wołowinę", "Nagrzej piekarnik do 120°C z termoobiegiem. Osusz mięso. W ciężkim garnku z pokrywką, o pojemności co najmniej 5 litrów, rozpuść gęsi smalec i obsmaż wołowinę w dwóch partiach, razem około 15 minut. Wyjmij."]},
+  {"timer": 12,
+   "en": ["Fry the onions", "Fry the onions in the same fat for about 12 minutes, until golden, scraping up the brown bits. Take the pot off the heat and stir in the garlic and paprika, which burns easily."],
+   "pl": ["Podsmaż cebulę", "Na tym samym tłuszczu smaż cebulę około 12 minut na złoto, zeskrobując z dna to, co przywarło. Zdejmij garnek z ognia i dopiero wtedy wmieszaj czosnek i paprykę, bo papryka łatwo się przypala."]},
+  {"timer": null,
+   "en": ["Layer the pot", "Spread the beans over the onions, then the beef with its juices, and the barley on top. Tuck in the bay leaves and add the salt and pepper. Pour in the hot stock; it should stand about 2 cm above the barley, so add boiling water if needed."],
+   "pl": ["Ułóż warstwy", "Na cebuli rozłóż fasolę, na niej mięso z sokiem, który puściło, a na wierzchu pęczak. Włóż liście laurowe, dodaj sól i pieprz. Wlej gorący bulion. Powinien sięgać około 2 cm ponad kaszę; jeśli go brakuje, dolej wrzątku."]},
+  {"timer": 420,
+   "en": ["Bake slowly", "Bring to a simmer on the hob, cover with a tight lid and put in the oven for 7 hours. Look in after 5 hours: if the top is dry, add 200 ml of boiling water. The cholent is ready when it is thick and brown and the beef falls apart."],
+   "pl": ["Piecz powoli", "Podgrzej na kuchence, aż zacznie lekko bulgotać, szczelnie przykryj i wstaw do piekarnika na 7 godzin. Po 5 godzinach zajrzyj do środka i jeśli wierzch jest suchy, dolej 200 ml wrzątku. Czulent ma być gęsty i brązowy, a mięso powinno rozpadać się pod widelcem."]},
+  {"timer": null,
+   "en": ["Rest and serve", "Let the pot stand for 10 minutes with the lid on. Fish out the bay leaves, taste for salt and pepper, and serve straight from the pot, with some beans, barley and beef in every portion."],
+   "pl": ["Podaj", "Odstaw garnek na 10 minut pod przykryciem. Wyjmij liście laurowe, sprawdź, czy nie brakuje soli i pieprzu, i podaj prosto z garnka. Nakładaj od samego dna, żeby każdy dostał i fasolę, i kaszę, i mięso."]}
+ ]
+}

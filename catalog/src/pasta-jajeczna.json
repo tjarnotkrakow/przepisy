@@ -1,0 +1,63 @@
+{
+ "slug": "pasta-jajeczna",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 10, "rest": 0},
+ "serves": 4,
+ "kcal_est": 410,
+ "en": {
+  "title": "Polish egg spread with chives (pasta jajeczna)",
+  "subtitle": "Chopped eggs with mayonnaise, mustard and plenty of chives, on rye bread with radishes",
+  "cuisine": "Polish",
+  "tags": ["breakfast", "eggs", "sandwich", "quick"],
+  "intro": "Every Polish deli counter sells it by the tub, but at home it takes 25 minutes and you decide how much mayonnaise goes in. Here there is just enough to hold the eggs together. The mustard gives a little heat, and the chives are there to be tasted, not just seen.",
+  "chef_tip": "Cool the eggs completely before you chop them. Warm yolk turns the mayonnaise oily and the spread goes thin.",
+  "make_ahead": "The spread keeps for 2 days in a closed box in the fridge. Add the chives on the day, because overnight they take over.",
+  "pairing": "Black tea with lemon at breakfast; pickled cucumbers on the side.",
+  "inspired_by": "Polish weekend breakfasts"
+ },
+ "pl": {
+  "title": "Pasta jajeczna",
+  "subtitle": "Ze szczypiorkiem i musztardą, na żytnim chlebie z rzodkiewką",
+  "cuisine": "polska",
+  "tags": ["na śniadanie", "jajka", "kanapka", "szybkie"],
+  "intro": "Można kupić gotową w pudełku, tylko po co? Domową zrobisz w 25 minut i to ty decydujesz, ile w niej majonezu. Tu jest go akurat tyle, żeby jajka się trzymały. Musztarda lekko ją zaostrza, a szczypiorku ma być naprawdę dużo.",
+  "chef_tip": "Jajka muszą być całkiem zimne. Od ciepłych żółtek majonez się rozwarstwia, a pasta robi się rzadka.",
+  "make_ahead": "W zamkniętym pudełku w lodówce wytrzyma 2 dni. Szczypiorek dosyp w dniu podania, bo po nocy zagłusza całą resztę.",
+  "pairing": "Herbata z cytryną i ogórek kiszony.",
+  "inspired_by": "weekendowe śniadania w polskich domach"
+ },
+ "ingredients": [
+  {"en": "Egg spread", "pl": "Pasta", "items": [
+   [6, "", "large eggs", "", "dużych jajek", ""],
+   [60, "g", "mayonnaise", "", "majonez", ""],
+   [1, "tsp", "Dijon mustard", "or Polish sarepska", "musztarda dijon", "albo sarepska"],
+   [20, "g", "chives", "finely snipped", "szczypiorek", "drobno posiekany"],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.25, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [320, "g", "rye bread", "8 slices", "chleb żytni", "8 kromek"],
+   [6, "", "radishes", "thinly sliced", "rzodkiewek", "w cienkich plasterkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Boil the eggs", "Lower the eggs into boiling water and cook for 10 minutes over medium heat, until the yolks are set all the way through."],
+   "pl": ["Ugotuj jajka", "Włóż jajka do wrzątku i gotuj 10 minut na średnim ogniu, żeby żółtka całkiem się ścięły."]},
+  {"timer": null,
+   "en": ["Cool and peel", "Drain the eggs and put them in very cold water, changing it once, until they no longer feel warm. Peel and dry them; water left on the whites would thin the spread."],
+   "pl": ["Wystudź i obierz", "Odlej wrzątek i zalej jajka bardzo zimną wodą. Zmień ją raz i poczekaj, aż przestaną być ciepłe. Obierz je i osusz, bo mokre rozrzedzą pastę."]},
+  {"timer": null,
+   "en": ["Chop", "Chop the eggs finely with a knife, or press them through an egg slicer twice, turning them in between. For a smoother spread, mash them with a fork."],
+   "pl": ["Posiekaj", "Posiekaj jajka drobno nożem albo dwa razy przeciśnij przez krajalnicę do jajek, za drugim razem w poprzek. Jeśli wolisz gładszą pastę, rozgnieć je widelcem."]},
+  {"timer": null,
+   "en": ["Mix", "Stir the mayonnaise with the mustard, salt and pepper. Add the eggs and most of the chives and fold together with a spoon. Taste and add more pepper if you like."],
+   "pl": ["Wymieszaj", "Majonez wymieszaj z musztardą, solą i pieprzem. Dodaj jajka i większość szczypiorku, delikatnie połącz łyżką. Spróbuj, pieprzu może być więcej."]},
+  {"timer": null,
+   "en": ["Spread and serve", "Pile the spread onto the slices of rye bread, lay the radishes on top and scatter with the rest of the chives. Eat straight away, while the bread is still firm."],
+   "pl": ["Nałóż na chleb", "Rozsmaruj pastę grubo na kromkach żytniego chleba, ułóż na niej rzodkiewki i posyp resztą szczypiorku. Zjedz od razu, zanim chleb nasiąknie."]}
+ ]
+}

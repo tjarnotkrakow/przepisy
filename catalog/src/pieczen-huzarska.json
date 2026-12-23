@@ -1,0 +1,74 @@
+{
+ "slug": "pieczen-huzarska",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 45, "cook": 160, "rest": 210},
+ "serves": 6,
+ "kcal_est": 500,
+ "en": {
+  "title": "Hussar roast beef (pieczeń huzarska)",
+  "subtitle": "Braised beef sliced and filled with onion and rye bread, finished in the oven",
+  "cuisine": "Polish",
+  "tags": ["roast", "beef", "slow-cooked", "for guests"],
+  "intro": "From the outside it looks like an ordinary beef joint. Cut it open and every portion is a pair of slices with a layer of soft onion and dark rye bread between them. The bread takes up the meat juices and brings a gentle sourness that suits beef. It takes an afternoon, but almost all the work can be done before the guests arrive.",
+  "chef_tip": "Let the beef cool for half an hour before you cut it. Hot meat tears, and the slices have to stay joined at the bottom to hold the filling.",
+  "make_ahead": "Braise the beef a day ahead and leave it in its liquid in the fridge. It is easier to slice cold; after filling, bake it for 35 minutes instead of 25, covered at first.",
+  "pairing": "Buckwheat or potatoes, with warm beetroot, and a dry red wine.",
+  "inspired_by": "old Polish cookery books"
+ },
+ "pl": {
+  "title": "Pieczeń huzarska",
+  "subtitle": "Duszona wołowina nacinana w plastry i przełożona farszem z cebuli i razowego chleba",
+  "cuisine": "polska",
+  "tags": ["pieczeń", "wołowina", "długo gotowane", "dla gości"],
+  "intro": "Z wierzchu zwykła pieczeń, a po rozkrojeniu niespodzianka: każda porcja to dwa plastry wołowiny sklejone farszem z cebuli i razowego chleba. Chleb wciąga sos i lekko go zakwasza, co wołowinie dobrze robi. Trochę z nią zachodu, ale prawie wszystko da się zrobić, zanim przyjdą goście.",
+  "chef_tip": "Zanim zaczniesz kroić, studź mięso pół godziny. Gorące się strzępi, a plastry muszą się trzymać na spodzie, inaczej farsz wypadnie.",
+  "make_ahead": "Mięso uduś dzień wcześniej i zostaw w lodówce w sosie. Zimne łatwiej naciąć. Po nafaszerowaniu piecz je wtedy 35 minut zamiast 25, na początku pod przykryciem.",
+  "pairing": "Kasza gryczana albo ziemniaki i buraczki na ciepło, do tego czerwone wino wytrawne.",
+  "inspired_by": "stare polskie książki kucharskie"
+ },
+ "ingredients": [
+  {"en": "For the beef", "pl": "Pieczeń", "items": [
+   [1200, "g", "beef topside", "in one long, even piece", "zrazowa wołowa", "w jednym podłużnym, równym kawałku"],
+   [3, "tbsp", "lemon juice", "or 2 tbsp of wine vinegar", "sok z cytryny", "albo 2 łyżki octu winnego"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [2, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [30, "g", "clarified butter", "", "masło klarowane", ""],
+   [1, "", "onion", "about 150 g, sliced", "cebula", "ok. 150 g, pokrojona w plastry"],
+   [500, "ml", "beef stock", "hot", "bulion wołowy", "gorący"]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [3, "", "onions", "about 400 g in total, very finely chopped", "cebule", "razem ok. 400 g, bardzo drobno posiekane"],
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [70, "g", "rye bread", "wholemeal, stale, finely grated", "chleb żytni", "razowy, czerstwy, drobno starty"],
+   [1, "", "egg yolk", "", "żółtko", ""],
+   [0.5, "tsp", "fine sea salt", "for the filling", "drobna sól morska", "do farszu"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 180,
+   "en": ["Marinate the beef", "Rub the beef with the lemon juice, cover and leave in the fridge for 3 hours. Pat it dry, season with 1.5 tsp of salt and the pepper and dust with the flour."],
+   "pl": ["Zamarynuj mięso", "Natrzyj wołowinę sokiem z cytryny, przykryj i wstaw do lodówki na 3 godziny. Potem ją osusz, natrzyj 1,5 łyżeczki soli i pieprzem i oprósz mąką."]},
+  {"timer": 12,
+   "en": ["Brown the beef", "Heat the oven to 150°C fan. Heat the clarified butter in a flameproof casserole and brown the beef over medium-high heat for about 8 minutes, turning it on all sides. Add the sliced onion around it and fry for 4 minutes."],
+   "pl": ["Obsmaż mięso", "Nagrzej piekarnik do 150°C z termoobiegiem. W garnku, który można wstawić do piekarnika, rozgrzej masło klarowane i obsmaż mięso z każdej strony na dość dużym ogniu, w sumie około 8 minut. Dołóż dookoła pokrojoną w plastry cebulę i smaż jeszcze 4 minuty."]},
+  {"timer": 120,
+   "en": ["Braise", "Pour in the stock, cover and cook in the oven for about 2 hours, turning the beef once. A fork should go in with only slight resistance, and the joint should still be firm enough to slice."],
+   "pl": ["Uduś mięso", "Wlej bulion, przykryj i wstaw do piekarnika na około 2 godziny. Raz obróć mięso. Widelec ma w nie wchodzić z lekkim oporem, bo zbyt miękka pieczeń rozpadnie się przy krojeniu."]},
+  {"timer": 15,
+   "en": ["Make the filling", "Meanwhile, fry the chopped onions gently in the butter for about 15 minutes, until soft and only lightly golden. Take off the heat and stir in the bread and 0.5 tsp of salt. When cool, mix in the egg yolk. The filling should spread easily; add a spoonful of the braising liquid if it is stiff."],
+   "pl": ["Przygotuj farsz", "W tym czasie smaż posiekaną cebulę na maśle, na małym ogniu, około 15 minut. Ma zmięknąć i tylko lekko się zezłocić. Zdejmij z ognia, wsyp chleb i 0,5 łyżeczki soli. Gdy ostygnie, dodaj żółtko. Farsz powinien dać się rozsmarować, a jeśli jest za sztywny, dolej łyżkę sosu z mięsa."]},
+  {"timer": 30,
+   "en": ["Cool and slice", "Lift out the beef and let it cool for 30 minutes. Raise the oven to 190°C fan. Cut the joint across the grain into 12 slices, stopping about 1 cm above the board so that they stay joined at the bottom."],
+   "pl": ["Wystudź i natnij", "Wyjmij mięso i studź 30 minut. Zwiększ temperaturę piekarnika do 190°C. Natnij pieczeń w poprzek włókien na 12 plastrów, ale nie do końca. Zatrzymaj nóż około 1 cm nad deską, tak żeby plastry trzymały się na spodzie."]},
+  {"timer": 25,
+   "en": ["Fill and bake", "Spread the filling into every second cut, starting with the first, so that you get 6 filled pairs. Press the joint together and tie it lengthways with string. Return it to the casserole, baste with the liquid and bake uncovered for 25 minutes, basting twice, until the filling is hot all the way through."],
+   "pl": ["Nafaszeruj i zapiecz", "Włóż farsz w co drugie nacięcie, zaczynając od pierwszego. Powstanie 6 par plastrów. Ściśnij pieczeń i obwiąż ją sznurkiem wzdłuż. Włóż z powrotem do garnka, polej sosem i piecz 25 minut bez przykrycia, w tym czasie jeszcze dwa razy polewając. Farsz ma być gorący także w środku."]},
+  {"timer": null,
+   "en": ["Serve", "Move the beef to a warm dish and remove the string. Rub the gravy through a sieve and reduce it for a few minutes if it is thin. Cut right through at the unfilled cuts and serve each pair of slices with the gravy."],
+   "pl": ["Podaj", "Przełóż pieczeń na podgrzany półmisek i zdejmij sznurek. Sos przetrzyj przez sito, a jeśli jest rzadki, odparuj go przez kilka minut. Przekrój mięso do końca tam, gdzie nie ma farszu. Podawaj po dwa sklejone plastry, polane sosem."]}
+ ]
+}

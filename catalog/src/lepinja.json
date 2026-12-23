@@ -1,0 +1,65 @@
+{
+ "slug": "lepinja",
+ "category": "Starter",
+ "country": "Serbia",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 20, "rest": 135},
+ "serves": 6,
+ "kcal_est": 340,
+ "en": {
+  "title": "Lepinja",
+  "subtitle": "Soft, airy Serbian flatbread with a pocket, for grilled meat and kajmak",
+  "cuisine": "Serbian",
+  "tags": ["flatbread", "bread", "vegan", "oven"],
+  "intro": "Serbian grills do not serve ćevapi or pljeskavica without it. A wet dough, a slow rise and a very hot oven give a flat loaf that is chewy outside, full of holes inside and easy to split. It soaks up meat juices without falling apart. Eat it on the day it is baked, ideally still warm.",
+  "chef_tip": "The dough will be sticky, and that is right. Wet your hands instead of adding flour, because a stiff dough gives a dense roll with no pocket.",
+  "make_ahead": "Once cold, freeze the breads for up to 2 months. Sprinkle them with water and warm for 10 minutes at 180°C fan, straight from the freezer.",
+  "pairing": "Ćevapi, pljeskavica, ajvar or simply kajmak and a sliced tomato.",
+  "inspired_by": "the grill houses of Serbia"
+ },
+ "pl": {
+  "title": "Lepinja",
+  "subtitle": "Miękki, puszysty chlebek z kieszonką, do mięsa z grilla i kajmaku",
+  "cuisine": "serbska",
+  "tags": ["placki", "pieczywo", "wegańskie", "z piekarnika"],
+  "intro": "Bez lepinji nie ma w Serbii ani ćevapi, ani pljeskavicy. Luźne ciasto, długie wyrastanie i bardzo gorący piekarnik dają płaski chlebek, sprężysty i pełen dziur, który łatwo rozciąć na pół. Wciąga sok z mięsa i się nie rozpada. Najlepszy jest w dniu pieczenia, jeszcze ciepły.",
+  "chef_tip": "Ciasto będzie się lepić i tak ma być. Zamiast podsypywać mąką, zwilż dłonie wodą. Z twardego ciasta wyjdzie zbita bułka bez kieszonki.",
+  "make_ahead": "Ostudzone chlebki możesz zamrozić na 2 miesiące. Zamrożone skrop wodą i wstaw na 10 minut do piekarnika nagrzanego do 180°C z termoobiegiem.",
+  "pairing": "Ćevapi, pljeskavica, ajwar albo po prostu kajmak i pomidor w plastrach.",
+  "inspired_by": "serbskie bary z grillem"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "strong white flour", "plus extra for shaping", "mąka pszenna chlebowa", "typ 650 albo 750, i trochę do formowania"],
+   [7, "g", "instant dried yeast", "or 20 g fresh yeast", "drożdże instant", "albo 20 g świeżych"],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [370, "ml", "warm water", "about 30°C", "ciepła woda", "ok. 30°C"],
+   [2, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Mix the dough", "Stir the flour with the yeast and sugar, then add the salt. Pour in the warm water and 1 tbsp of the sunflower oil and beat with a wooden spoon or a dough hook for 5 minutes, until the sticky dough turns stretchy and pulls in strings from the sides of the bowl."],
+   "pl": ["Wyrób ciasto", "Wymieszaj mąkę z drożdżami i cukrem, dodaj sól. Wlej ciepłą wodę i 1 łyżkę oleju. Wyrabiaj 5 minut drewnianą łyżką albo mikserem z hakiem, aż klejące się ciasto zrobi się elastyczne i zacznie ciągnąć się od ścianek miski."]},
+  {"timer": 90,
+   "en": ["Let it rise", "Pour the second tablespoon of oil over the dough, cover and leave in a warm place for 90 minutes, until doubled. Halfway through, wet your hand and fold the edges of the dough into the middle a few times. This gives it strength without extra flour."],
+   "pl": ["Zostaw do wyrośnięcia", "Polej ciasto drugą łyżką oleju, przykryj i odstaw w ciepłe miejsce na 90 minut, aż podwoi objętość. W połowie tego czasu zwilż dłoń i kilka razy złóż brzegi ciasta do środka. Dzięki temu nabierze sprężystości bez dodatkowej mąki."]},
+  {"timer": 15,
+   "en": ["Divide into balls", "Tip the dough onto a well-floured worktop and divide it into 6 pieces, about 150 g each. Tuck the edges underneath to make loose balls, cover with a cloth and leave for 15 minutes."],
+   "pl": ["Podziel na kule", "Przełóż ciasto na blat obficie oprószony mąką i podziel na 6 części, po około 150 g. Podwiń brzegi pod spód, tak żeby powstały luźne kule. Przykryj ściereczką i odstaw na 15 minut."]},
+  {"timer": 30,
+   "en": ["Flatten and prove", "Press each ball with your fingertips into a round about 15 cm across and 1.5 cm thick, without squeezing out all the bubbles. Lay them on two sheets of baking paper, cover and leave to rise for 30 minutes."],
+   "pl": ["Uformuj placki", "Każdą kulę rozpłaszcz opuszkami palców na placek o średnicy około 15 cm i grubości 1,5 cm. Nie wyciskaj z ciasta całego powietrza. Ułóż placki na dwóch arkuszach papieru do pieczenia, przykryj i zostaw do wyrośnięcia na 30 minut."]},
+  {"timer": null,
+   "en": ["Heat the oven", "While the breads are rising, put a heavy baking tray on the middle shelf and heat the oven to 240°C fan, or as high as it will go. The tray must be really hot, because the heat from below is what makes the lepinje puff up."],
+   "pl": ["Rozgrzej piekarnik", "Kiedy placki rosną, wstaw ciężką blachę na środkowy poziom piekarnika i rozgrzej go do 240°C z termoobiegiem albo do najwyższej temperatury, jaką ma. Blacha musi być naprawdę gorąca, bo chlebki napuszą się dopiero od mocnego ciepła z dołu."]},
+  {"timer": 20,
+   "en": ["Bake in two batches", "Slide the first sheet of paper with 3 breads onto the hot tray. Bake for 8–10 minutes, until puffed, with golden patches but still pale at the sides. Bake the second batch in the same way. Check the box of the baking paper first: not every kind can take 240°C."],
+   "pl": ["Upiecz w dwóch partiach", "Zsuń pierwszy arkusz papieru z 3 plackami na gorącą blachę. Piecz 8–10 minut, aż chlebki urosną i miejscami się zezłocą, ale po bokach zostaną jasne. Tak samo upiecz drugą partię. Wcześniej sprawdź na opakowaniu papieru, czy wytrzyma 240°C, bo nie każdy się nadaje."]},
+  {"timer": 10,
+   "en": ["Wrap while hot", "Stack the hot breads, wrap them in a clean, slightly damp tea towel and leave for 10 minutes. The steam softens the crust. Split them along one side just before filling."],
+   "pl": ["Zawiń w ściereczkę", "Gorące chlebki ułóż jeden na drugim, zawiń w czystą, lekko wilgotną ściereczkę i zostaw na 10 minut. Skórka zmięknie od pary. Rozcinaj je z boku dopiero przed podaniem."]}
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "slug": "mizeria",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 0, "rest": 15},
+ "serves": 4,
+ "kcal_est": 125,
+ "en": {
+  "title": "Mizeria",
+  "subtitle": "Thin cucumber slices in sour cream with dill and lemon juice",
+  "cuisine": "Polish",
+  "tags": ["salad", "summer", "quick", "no-cook"],
+  "intro": "Schabowy, new potatoes, mizeria: for many Poles that is Sunday lunch in summer. The salad is cold, sour and creamy next to a hot fried cutlet, and it takes half an hour, most of it waiting. Salting and squeezing the cucumbers first is what keeps the cream thick instead of watery.",
+  "chef_tip": "Peel the cucumbers towards the stalk end, never away from it. If there is any bitterness, it sits by the stalk, and the peeler would spread it along the whole cucumber.",
+  "make_ahead": "Salt and squeeze the cucumbers up to 4 hours ahead and keep them in the fridge. Add the cream just before the meal, because dressed mizeria turns watery within an hour.",
+  "pairing": "Breaded pork cutlet or fried fish with new potatoes; to drink, kompot.",
+  "inspired_by": "the Polish Sunday lunch"
+ },
+ "pl": {
+  "title": "Mizeria",
+  "subtitle": "Cienko krojone ogórki gruntowe w gęstej śmietanie, z koperkiem i cytryną",
+  "cuisine": "polska",
+  "tags": ["sałatka", "lato", "szybkie", "bez gotowania"],
+  "intro": "Do schabowego i młodych ziemniaków nic lepszego nie wymyślono. Żeby mizeria nie pływała w wodzie, ogórki trzeba najpierw posolić i odcisnąć, a śmietany dodać na samym końcu. Zajmuje to pół godziny razem z czekaniem.",
+  "chef_tip": "Obieraj ogórki w stronę ogonka, nigdy odwrotnie. Jeśli któryś jest gorzki, to właśnie przy ogonku, a obieraczka rozniosłaby gorycz po całym ogórku.",
+  "make_ahead": "Ogórki możesz posolić i odcisnąć do 4 godzin wcześniej i trzymać w lodówce. Śmietanę dodaj tuż przed obiadem, bo po godzinie mizeria puszcza wodę.",
+  "pairing": "Schabowy albo smażona ryba z młodymi ziemniakami, do picia kompot.",
+  "inspired_by": "polski niedzielny obiad"
+ },
+ "ingredients": [
+  {"en": "Salad", "pl": "Sałatka", "items": [
+   [8, "", "small cucumbers", "about 100 g each", "ogórków gruntowych", "po ok. 100 g"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [200, "g", "sour cream", "thick, well chilled", "kwaśna śmietana 18%", "gęsta, dobrze schłodzona"],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [0.5, "tsp", "granulated sugar", "", "cukier", ""],
+   [15, "g", "fresh dill", "finely chopped", "koperek", "drobno posiekany"],
+   [1, "pinch", "ground white pepper", "", "biały pieprz mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Slice the cucumbers", "Peel the cucumbers and taste a piece from the stalk end; cut off anything bitter. Slice them as thinly as you can, on a mandoline or with a sharp knife, ideally 1–2 mm."],
+   "pl": ["Pokrój ogórki", "Obierz ogórki i spróbuj kawałka przy ogonku. Jeśli jest gorzki, odetnij go. Pokrój je jak najcieniej, na szatkownicy albo ostrym nożem, najlepiej na plasterki grubości 1–2 mm."]},
+  {"timer": 15,
+   "en": ["Salt them", "Put the slices in a colander set over a bowl, sprinkle with the salt and toss with your hands. Leave for 15 minutes, until they go limp and release their juice."],
+   "pl": ["Posól i odstaw", "Przełóż ogórki na durszlak ustawiony nad miską, posyp solą i wymieszaj dłonią. Zostaw na 15 minut, aż zmiękną i puszczą sok."]},
+  {"timer": null,
+   "en": ["Squeeze", "Take the cucumbers by the handful and squeeze out the juice, firmly but without crushing them. Most of the salt runs off with the juice, so there is no need to rinse."],
+   "pl": ["Odciśnij", "Bierz ogórki garściami i odciskaj sok, mocno, ale tak, żeby ich nie zgnieść. Razem z sokiem spłynie większość soli, więc nie trzeba ich płukać."]},
+  {"timer": null,
+   "en": ["Mix the cream", "In a serving bowl stir the sour cream with the lemon juice, sugar and white pepper. Taste it: it should be pleasantly sour, with the sugar only rounding it off. Stir in most of the dill."],
+   "pl": ["Wymieszaj śmietanę", "W salaterce wymieszaj śmietanę z sokiem z cytryny, cukrem i białym pieprzem. Spróbuj: ma być przyjemnie kwaśna, cukier tylko trochę ją łagodzi. Dodaj większość koperku."]},
+  {"timer": null,
+   "en": ["Combine and serve", "Fold the cucumbers into the cream and taste; you will probably not need more salt. Scatter with the rest of the dill and serve at once, while the cream is still cold."],
+   "pl": ["Połącz i podaj", "Wymieszaj ogórki ze śmietaną i spróbuj; soli pewnie już wystarczy. Posyp resztą koperku i od razu podaj, póki śmietana jest zimna."]}
+ ]
+}

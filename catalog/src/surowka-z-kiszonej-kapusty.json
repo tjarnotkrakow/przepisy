@@ -1,0 +1,62 @@
+{
+ "slug": "surowka-z-kiszonej-kapusty",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 0, "rest": 15},
+ "serves": 6,
+ "kcal_est": 115,
+ "en": {
+  "title": "Polish sauerkraut salad (surówka z kiszonej kapusty)",
+  "subtitle": "Raw sauerkraut with carrot, tart apple, onion and rapeseed oil",
+  "cuisine": "Polish",
+  "tags": ["salad", "fermented", "vegan", "no-cook"],
+  "intro": "In Poland this is what comes with fried fish on Friday, and it suits anything else in breadcrumbs. The apple and a little sugar take the edge off the sauerkraut, the oil rounds it off, and nothing is cooked, so it all stays crisp. A quarter of an hour in the fridge is enough for the flavours to mix.",
+  "chef_tip": "Rinse the sauerkraut only if it is unpleasantly sour, and then briefly. Try squeezing it harder first, since most of the sourness is in the juice.",
+  "make_ahead": "It keeps for 2 days in the fridge in a closed box. Stir it before serving and pour off any juice that has collected.",
+  "pairing": "Fried fish, breaded pork cutlets or potato pancakes.",
+  "inspired_by": "the classic Polish lunch plate"
+ },
+ "pl": {
+  "title": "Surówka z kiszonej kapusty",
+  "subtitle": "Z marchewką, kwaśnym jabłkiem i olejem rzepakowym",
+  "cuisine": "polska",
+  "tags": ["sałatka", "z kiszonką", "wegańskie", "bez gotowania"],
+  "intro": "Do smażonej ryby pasuje najlepiej, ale przy schabowym też szybko znika. Jabłko i łyżeczka cukru łagodzą kwas, a olej łączy wszystko w całość. Warto kupić kapustę z beczki, bez octu w składzie, bo w surówce nic nie zamaskuje kiepskiej.",
+  "chef_tip": "Nie płucz kapusty od razu. Najpierw mocniej ją odciśnij, bo najbardziej kwaśny jest sok. Dopiero gdy to nie pomoże, przelej ją krótko zimną wodą.",
+  "make_ahead": "W zamkniętym pudełku w lodówce postoi 2 dni. Przed podaniem wymieszaj ją i odlej sok, który zebrał się na dnie.",
+  "pairing": "Smażona ryba, schabowy albo placki ziemniaczane.",
+  "inspired_by": "klasyczny polski obiad"
+ },
+ "ingredients": [
+  {"en": "Salad", "pl": "Surówka", "items": [
+   [600, "g", "sauerkraut", "drained", "kiszona kapusta", "odsączona z soku"],
+   [1, "", "carrot", "about 120 g, peeled", "marchewka", "ok. 120 g, obrana"],
+   [1, "", "tart apple", "about 180 g, such as Szara Reneta or Bramley", "kwaśne jabłko", "ok. 180 g, np. szara reneta"],
+   [1, "", "onion", "small, about 80 g, very finely diced", "cebula", "mała, ok. 80 g, bardzo drobno pokrojona"],
+   [3, "tbsp", "rapeseed oil", "cold-pressed if you have it", "olej rzepakowy", "najlepiej tłoczony na zimno"],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [0.25, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Squeeze and chop", "Take the sauerkraut by the handful and squeeze out the juice. Chop it two or three times across, so that no long strands hang off the fork. Loosen it with your fingers in a large bowl."],
+   "pl": ["Odciśnij i posiekaj", "Odciskaj kapustę garściami z soku. Posiekaj ją z grubsza, żeby długie nitki nie zwisały z widelca, i rozluźnij palcami w dużej misce."]},
+  {"timer": null,
+   "en": ["Grate", "Grate the carrot on the coarse side of the grater. Leave the skin on the apple and grate it in the same way, down to the core. Mix both into the sauerkraut at once, because its acid stops the apple from browning."],
+   "pl": ["Zetrzyj marchewkę i jabłko", "Marchewkę zetrzyj na tarce o grubych oczkach. Tak samo zetrzyj jabłko, razem ze skórką, aż do gniazda nasiennego. Od razu wymieszaj z kapustą, wtedy jabłko nie ściemnieje."]},
+  {"timer": null,
+   "en": ["Dress", "Add the onion, oil, sugar, pepper and most of the parsley. Toss thoroughly, lifting from the bottom of the bowl, until every strand shines with oil."],
+   "pl": ["Dopraw", "Dodaj cebulę, olej, cukier, pieprz i większość natki. Porządnie wymieszaj od spodu, aż cała kapusta będzie błyszczeć od oleju."]},
+  {"timer": 15,
+   "en": ["Leave to rest", "Cover and put in the fridge for 15 minutes. The onion loses its harshness in that time and the sugar dissolves."],
+   "pl": ["Odstaw na chwilę", "Przykryj miskę i wstaw na 15 minut do lodówki. Przez ten czas cebula złagodnieje, a cukier się rozpuści."]},
+  {"timer": null,
+   "en": ["Taste and serve", "Taste now, not earlier: salt may not be needed at all, and a very sour sauerkraut may want another pinch of sugar. Scatter with the rest of the parsley and serve cold."],
+   "pl": ["Spróbuj i podaj", "Spróbuj dopiero teraz. Soli może w ogóle nie trzeba, za to do bardzo kwaśnej kapusty przyda się jeszcze szczypta cukru. Posyp resztą natki i podaj zimną."]}
+ ]
+}

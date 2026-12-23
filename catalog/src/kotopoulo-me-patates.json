@@ -1,0 +1,71 @@
+{
+ "slug": "kotopoulo-me-patates",
+ "category": "Main",
+ "country": "Greece",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 75, "rest": 10},
+ "serves": 4,
+ "kcal_est": 890,
+ "en": {
+  "title": "Greek Lemon Chicken with Potatoes",
+  "subtitle": "Kotopoulo me patates: chicken legs and potato wedges roasted in one tin with lemon",
+  "cuisine": "Greek",
+  "tags": ["chicken", "potatoes", "oven", "family dinner"],
+  "intro": "Sunday lunch in many Greek homes comes out of one roasting tin. The potatoes sit in lemon juice, olive oil and stock under the chicken; they first soften in the liquid and then brown as it boils away. The result is soft, sharp and salty inside with sticky edges, and many people like them better than the meat.",
+  "chef_tip": "Use a wide metal tin and keep everything in one layer. In a small deep dish the potatoes stew and never brown.",
+  "make_ahead": "Mix the chicken with the marinade the evening before, but add the potatoes only before roasting, as they darken. Leftovers keep for 3 days; reheat them in the oven until piping hot.",
+  "pairing": "Greek salad with feta and a glass of moschofilero or another crisp white.",
+  "inspired_by": "Greek Sunday lunches at home"
+ },
+ "pl": {
+  "title": "Kurczak po grecku z ziemniakami",
+  "subtitle": "Ćwiartki z kurczaka i ziemniaki z jednej blachy, z cytryną, oregano i czosnkiem",
+  "cuisine": "grecka",
+  "tags": ["kurczak", "ziemniaki", "z piekarnika", "rodzinny obiad"],
+  "intro": "Tak wygląda niedzielny obiad w wielu greckich domach: jedna blacha, a na niej wszystko. Ziemniaki najpierw miękną w soku z cytryny, oliwie i bulionie, a kiedy płyn odparuje, przypiekają się na brzegach. Są kwaskowe, słone, przesiąknięte sosem spod kurczaka i zwykle znikają szybciej niż mięso.",
+  "chef_tip": "Weź szeroką metalową blachę i rozłóż wszystko w jednej warstwie. W małym, głębokim naczyniu ziemniaki się uduszą, zamiast się przyrumienić.",
+  "make_ahead": "Kurczaka możesz zamarynować poprzedniego wieczoru, ale ziemniaki dodaj dopiero przed pieczeniem, bo ściemnieją. To, co zostanie, postoi w lodówce 3 dni. Odgrzewaj w piekarniku, aż mięso będzie gorące w środku.",
+  "pairing": "Sałatka grecka z fetą i kieliszek moschofilero albo innego rześkiego białego wina.",
+  "inspired_by": "niedzielny obiad w greckim domu"
+ },
+ "ingredients": [
+  {"en": "Chicken and potatoes", "pl": "Kurczak i ziemniaki", "items": [
+   [1200, "g", "chicken legs", "4 whole legs, skin on", "ćwiartki z kurczaka", "4 sztuki, ze skórą"],
+   [1000, "g", "waxy potatoes", "peeled, cut into thick wedges", "ziemniaki sałatkowe", "obrane, w grubych ćwiartkach; typ A lub AB"],
+   [200, "ml", "chicken stock", "hot", "bulion drobiowy", "gorący"],
+   [30, "g", "unsalted butter", "cut into small pieces", "masło", "w małych kawałkach"]
+  ]},
+  {"en": "Lemon marinade", "pl": "Marynata cytrynowa", "items": [
+   [80, "ml", "olive oil", "", "oliwa z oliwek", ""],
+   [80, "ml", "lemon juice", "from about 2 lemons", "sok z cytryny", "z ok. 2 cytryn"],
+   [1, "tbsp", "Dijon mustard", "", "musztarda dijon", ""],
+   [1, "tbsp", "honey", "", "miód", ""],
+   [5, "", "garlic cloves", "crushed", "ząbków czosnku", "przeciśniętych przez praskę"],
+   [1, "tbsp", "dried oregano", "", "suszone oregano", ""],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "freshly ground black pepper", "", "świeżo mielony czarny pieprz", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the marinade", "Heat the oven to 180°C fan. Whisk the olive oil, lemon juice, mustard, honey, garlic, oregano, paprika, salt and pepper in a large bowl until the dressing thickens slightly."],
+   "pl": ["Wymieszaj marynatę", "Nagrzej piekarnik do 180°C z termoobiegiem. W dużej misce wymieszaj trzepaczką oliwę, sok z cytryny, musztardę, miód, czosnek, oregano, paprykę, sól i pieprz, aż marynata lekko zgęstnieje."]},
+  {"timer": null,
+   "en": ["Coat everything", "Pat the chicken legs dry and slash each one twice down to the bone, so that the lemon gets in and the thick part cooks evenly. Turn the chicken and the potatoes in the marinade with your hands."],
+   "pl": ["Obtocz kurczaka i ziemniaki", "Osusz ćwiartki i każdą natnij dwa razy do kości. Dzięki temu marynata wejdzie głębiej, a grubsze miejsca dopieką się równo. Włóż kurczaka i ziemniaki do miski i dokładnie wymieszaj rękami."]},
+  {"timer": null,
+   "en": ["Fill the tin", "Spread the potatoes in a roasting tin of about 30 × 40 cm and lay the chicken on top, skin side up. Pour over what is left in the bowl. Pour the stock into the corners, not over the skin, and dot the potatoes with the butter."],
+   "pl": ["Ułóż na blasze", "Rozłóż ziemniaki na głębokiej blasze, około 30 × 40 cm, a na nich ułóż kurczaka skórą do góry. Polej resztą marynaty z miski. Bulion wlej w rogi, nie na skórę, a na ziemniakach rozłóż kawałki masła."]},
+  {"timer": 45,
+   "en": ["Roast until tender", "Roast for 45 minutes. Halfway through, turn the potatoes and spoon some of the juices over them and the chicken."],
+   "pl": ["Piecz do miękkości", "Piecz 45 minut. W połowie tego czasu obróć ziemniaki i polej je oraz kurczaka sosem z blachy."]},
+  {"timer": 30,
+   "en": ["Brown the edges", "Raise the oven to 200°C fan and roast for another 25–30 minutes. The skin should be crisp, the potatoes browned at the edges and most of the liquid gone. The chicken needs at least 74°C beside the bone, and legs are even more tender at 80–85°C. If the tin dries out too early, add a splash of water."],
+   "pl": ["Przyrumień", "Zwiększ temperaturę do 200°C z termoobiegiem i piecz jeszcze 25–30 minut. Skórka ma być chrupiąca, ziemniaki rumiane na brzegach, a płyn prawie odparowany. Przy kości mięso musi mieć co najmniej 74°C, a najdelikatniejsze jest przy 80–85°C. Jeśli płyn wyparuje za wcześnie, dolej trochę wody."]},
+  {"timer": 10,
+   "en": ["Rest and serve", "Leave the tin out of the oven for 10 minutes. Stir the potatoes through the thick juices, scrape up the sticky bits and serve everything straight from the tin."],
+   "pl": ["Odstaw i podaj", "Zostaw blachę na 10 minut poza piekarnikiem. Wymieszaj ziemniaki z gęstym sosem, zeskrob to, co się przypiekło na dnie, i podaj wszystko prosto z blachy."]}
+ ]
+}

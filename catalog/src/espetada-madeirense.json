@@ -1,0 +1,71 @@
+{
+ "slug": "espetada-madeirense",
+ "category": "Main",
+ "country": "Portugal",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 35, "cook": 35, "rest": 120},
+ "serves": 4,
+ "kcal_est": 620,
+ "en": {
+  "title": "Espetada Madeirense",
+  "subtitle": "Madeiran beef skewers with garlic and bay, served with fried cornmeal cubes",
+  "cuisine": "Portuguese",
+  "tags": ["beef", "grill", "skewers", "summer"],
+  "intro": "On Madeira the beef goes onto a freshly cut bay branch and over wood embers, with nothing but garlic, crushed bay leaves and coarse salt. The skewers then hang from a stand on the table and you pull the meat off as it drips. At home metal skewers and a very hot grill will do; the bay has to come from the leaves. Milho frito, crisp cubes of fried cornmeal, is the usual side.",
+  "chef_tip": "Cut the cubes large, about 4 cm: small ones dry out before they brown. If you grow a bay tree, thread the meat on peeled bay twigs. Make sure it really is bay (Laurus nobilis), because the cherry laurel of garden hedges is poisonous.",
+  "make_ahead": "Cook and chill the cornmeal up to 2 days ahead, and leave the beef with the garlic and bay in the fridge overnight, without salt.",
+  "pairing": "A young red wine, or a cold lager on a hot evening.",
+  "inspired_by": "village feasts and grill houses of Madeira"
+ },
+ "pl": {
+  "title": "Espetada madeirense",
+  "subtitle": "Szaszłyki wołowe z czosnkiem i liściem laurowym, z kostkami smażonej polenty",
+  "cuisine": "portugalska",
+  "tags": ["wołowina", "z grilla", "szaszłyki", "lato"],
+  "intro": "Na Maderze wołowinę nabija się na świeżo ściętą gałązkę laurową i piecze nad żarem z drewna. Z przypraw jest tylko czosnek, pokruszony liść laurowy i gruba sól. Szaszłyki wiesza się potem na stojaku na środku stołu i każdy ściąga sobie kawałki mięsa. W domu wystarczą metalowe szpadki i porządnie rozgrzany grill, a obok milho frito, czyli chrupiące kostki smażonej kaszy kukurydzianej.",
+  "chef_tip": "Krój mięso w duże kostki, takie po 4 cm. Mniejsze wyschną, zanim się zrumienią. Jeśli masz własne drzewko laurowe (wawrzyn), zamiast szpadek możesz użyć jego gałązek obranych z kory. Nie pomyl go z laurowiśnią z żywopłotu, bo jest trująca.",
+  "make_ahead": "Kaszę możesz ugotować i schłodzić nawet 2 dni wcześniej. Wołowina z czosnkiem i liściem laurowym może spędzić w lodówce całą noc, byle bez soli.",
+  "pairing": "Młode czerwone wino, a w upał zimny lager.",
+  "inspired_by": "wiejskie festyny i restauracje z grillem na Maderze"
+ },
+ "ingredients": [
+  {"en": "Beef skewers", "pl": "Szaszłyki", "items": [
+   [800, "g", "sirloin steak", "in one thick piece, cut into 4 cm cubes", "rostbef wołowy", "w jednym grubym kawałku, pokrojony w kostkę 4 cm"],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [6, "", "bay leaves", "crushed into small pieces", "liści laurowych", "drobno pokruszonych"],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "tbsp", "coarse sea salt", "", "gruba sól morska", ""],
+   [30, "g", "unsalted butter", "", "masło", ""]
+  ]},
+  {"en": "Fried cornmeal (milho frito)", "pl": "Milho frito", "items": [
+   [600, "ml", "water", "", "woda", ""],
+   [0.75, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "", "garlic clove", "finely chopped", "ząbek czosnku", "drobno posiekany"],
+   [1, "tbsp", "olive oil", "plus a little for the dish", "oliwa z oliwek", "i trochę do naczynia"],
+   [150, "g", "polenta", "not instant", "kasza kukurydziana (polenta)", "zwykła, nie błyskawiczna"],
+   [50, "g", "kale", "without stalks, very finely shredded", "jarmuż", "bez łodyg, bardzo cienko poszatkowany"],
+   [200, "ml", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Cook the cornmeal", "Bring the water to the boil with the fine salt, chopped garlic and 1 tbsp olive oil. Pour in the polenta in a thin stream, whisking, add the kale and cook over low heat for 15 minutes, stirring often, until very thick."],
+   "pl": ["Ugotuj kaszę", "Zagotuj wodę z drobną solą, posiekanym czosnkiem i 1 łyżką oliwy. Mieszając trzepaczką, wsyp cienkim strumieniem kaszę, dodaj jarmuż i gotuj na małym ogniu 15 minut. Często mieszaj, bo lubi przywierać. Ma być bardzo gęsta."]},
+  {"timer": 120,
+   "en": ["Chill until firm", "Spread the cornmeal 2 cm thick in a small oiled dish. Cool, then chill for 2 hours, until it is firm enough to cut."],
+   "pl": ["Schłodź", "Rozsmaruj kaszę w małym naczyniu posmarowanym oliwą, w warstwie grubości 2 cm. Gdy przestygnie, wstaw ją do lodówki na 2 godziny, aż stężeje i da się kroić."]},
+  {"timer": null,
+   "en": ["Season the beef", "Meanwhile rub the sirloin with the crushed garlic, bay leaves and 2 tbsp olive oil. Keep it in the fridge and take it out 30 minutes before grilling. Do not salt it yet."],
+   "pl": ["Natrzyj mięso", "W tym czasie natrzyj wołowinę przeciśniętym czosnkiem, liśćmi laurowymi i 2 łyżkami oliwy. Trzymaj w lodówce i wyjmij 30 minut przed grillowaniem. Jeszcze nie sól."]},
+  {"timer": 10,
+   "en": ["Fry the cornmeal cubes", "Cut the cornmeal into 2 cm cubes and pat dry. Heat the sunflower oil to 180°C in a wide pan; it should be about 5 mm deep. Fry the cubes in two batches for about 5 minutes each, turning, until crisp and golden. Drain and keep warm."],
+   "pl": ["Usmaż milho frito", "Pokrój kaszę w kostkę 2 cm i osusz ręcznikiem papierowym. Na szerokiej patelni rozgrzej olej do 180°C, powinna go być warstwa około 5 mm. Smaż kostki w dwóch partiach, po mniej więcej 5 minut, i obracaj, aż będą złote i chrupiące. Odsącz i trzymaj w cieple."]},
+  {"timer": 10,
+   "en": ["Grill the skewers", "Thread the beef onto 4 metal skewers, leaving small gaps, and sprinkle with the coarse salt. Grill over very hot embers or on a smoking-hot grill pan for 8–10 minutes, turning every 2 minutes. At 55°C in the middle the meat is pink and juicy."],
+   "pl": ["Grilluj szaszłyki", "Nabij mięso na 4 metalowe szpadki, zostawiając między kostkami małe odstępy, i posyp grubą solą. Piecz nad mocnym żarem albo na dymiącej patelni grillowej 8–10 minut, obracając co 2 minuty. Przy 55°C w środku mięso jest różowe i soczyste."]},
+  {"timer": 3,
+   "en": ["Rest and serve", "Melt the butter. Lift the skewers off, knock away loose salt and large bits of bay, brush with the butter and rest for 3 minutes. Serve on a board with the hot cornmeal cubes."],
+   "pl": ["Posmaruj masłem i podaj", "Roztop masło. Zdejmij szaszłyki z ognia, strząśnij nadmiar soli i większe kawałki liści, posmaruj mięso masłem i odczekaj 3 minuty. Podaj na desce, z gorącymi kostkami milho frito."]}
+ ]
+}

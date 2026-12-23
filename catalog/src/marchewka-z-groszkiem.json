@@ -1,0 +1,64 @@
+{
+ "slug": "marchewka-z-groszkiem",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 20, "rest": 0},
+ "serves": 6,
+ "kcal_est": 145,
+ "en": {
+  "title": "Carrots and peas in butter (marchewka z groszkiem)",
+  "subtitle": "Diced carrots and green peas in a light, buttery sauce with dill",
+  "cuisine": "Polish",
+  "tags": ["vegetables", "family dinner", "quick", "budget"],
+  "intro": "Anyone who had school lunches in Poland knows this one, often in a sad, overcooked version. Made at home it is a different thing: the carrots keep a little bite, the peas stay green, and a spoonful of flour in butter turns the cooking water into a thin, glossy sauce.",
+  "chef_tip": "Cut the carrots into dice the size of the peas or slightly larger. They cook evenly and quickly, and the dish looks far better.",
+  "make_ahead": "It keeps for 2 days in the fridge. Reheat gently with a splash of water and add the dill fresh. It does not freeze well once thickened.",
+  "pairing": "Roast chicken, meatballs or a breaded pork cutlet, with mashed potatoes.",
+  "inspired_by": "Polish home lunches"
+ },
+ "pl": {
+  "title": "Marchewka z groszkiem",
+  "subtitle": "Na maśle, z lekką zasmażką i koperkiem",
+  "cuisine": "polska",
+  "tags": ["warzywa", "rodzinny obiad", "szybkie", "tanie"],
+  "intro": "Wielu z nas pamięta ją ze stołówki, rozgotowaną i zaklejoną mąką. Domowa jest zupełnie inna: marchewka zostaje lekko jędrna, groszek zielony, a łyżka mąki wystarcza, żeby woda z gotowania zamieniła się w błyszczący, maślany sos.",
+  "chef_tip": "Pokrój marchewkę w kostkę wielkości groszku albo odrobinę większą. Ugotuje się szybko i równo, no i dużo lepiej to wygląda.",
+  "make_ahead": "W lodówce wytrzyma 2 dni. Podgrzej ją na małym ogniu z odrobiną wody i dosyp świeżego koperku. Z zasmażką lepiej jej nie mrozić.",
+  "pairing": "Pieczony kurczak, mielone albo schabowy, do tego tłuczone ziemniaki.",
+  "inspired_by": "polski domowy obiad"
+ },
+ "ingredients": [
+  {"en": "Vegetables", "pl": "Warzywa", "items": [
+   [6, "", "carrots", "about 100 g each", "marchewek", "po ok. 100 g"],
+   [300, "g", "frozen peas", "no need to thaw", "groszek mrożony", "bez rozmrażania"],
+   [250, "ml", "water", "", "woda", ""],
+   [20, "g", "unsalted butter", "for the carrots", "masło", "do marchewki"],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [0.75, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [10, "g", "fresh dill", "chopped", "koperek", "posiekany"]
+  ]},
+  {"en": "Roux", "pl": "Zasmażka", "items": [
+   [20, "g", "unsalted butter", "", "masło", ""],
+   [15, "g", "plain flour", "about 1 tbsp", "mąka pszenna", "ok. 1 łyżki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Dice the carrots", "Peel the carrots. Cut them lengthways into slices 1 cm thick, then into sticks, and then into even 1 cm dice."],
+   "pl": ["Pokrój marchewkę", "Obierz marchewki. Pokrój je wzdłuż na plastry grubości 1 cm, potem w słupki, a na koniec w równą kostkę o boku 1 cm."]},
+  {"timer": 10,
+   "en": ["Simmer the carrots", "Put the carrots in a pan with the water, 20 g of butter, the sugar and salt. Bring to the boil, cover and cook over low heat for about 10 minutes, until almost tender."],
+   "pl": ["Uduś marchewkę", "Włóż marchewkę do garnka, wlej wodę, dodaj 20 g masła, cukier i sól. Zagotuj, przykryj i duś na małym ogniu około 10 minut, aż będzie prawie miękka."]},
+  {"timer": 4,
+   "en": ["Add the peas", "Tip in the frozen peas and bring back to the boil. Cook uncovered for 3–4 minutes; with the lid on, the peas lose their colour."],
+   "pl": ["Dodaj groszek", "Wsyp zamrożony groszek i znowu zagotuj. Gotuj 3–4 minuty bez przykrycia, bo pod pokrywką groszek straci kolor."]},
+  {"timer": 2,
+   "en": ["Make the roux", "Meanwhile melt the other 20 g of butter in a small pan, stir in the flour and cook over low heat for 1–2 minutes. It should foam but stay pale. Take off the heat and stir in 4 tbsp of liquid from the vegetables until smooth."],
+   "pl": ["Zrób zasmażkę", "W tym czasie rozpuść w rondelku drugie 20 g masła, wsyp mąkę i mieszaj 1–2 minuty na małym ogniu. Zasmażka ma się pienić, ale zostać jasna. Zdejmij ją z ognia i rozprowadź na gładko 4 łyżkami płynu z warzyw."]},
+  {"timer": 2,
+   "en": ["Thicken and serve", "Stir the roux into the vegetables and simmer for 2 minutes, until the sauce lightly coats them. If it is too thick, add a spoonful of water. Take off the heat, stir in the dill and serve hot."],
+   "pl": ["Zagęść i podaj", "Wlej zasmażkę do warzyw, wymieszaj i gotuj 2 minuty na małym ogniu, aż sos lekko je oblepi. Za gęsty rozrzedź łyżką wody. Zdejmij z ognia, wsyp koperek i podawaj gorące."]}
+ ]
+}

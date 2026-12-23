@@ -1,0 +1,75 @@
+{
+ "slug": "sojka-mazowiecka",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 60, "cook": 100, "rest": 90},
+ "serves": 8,
+ "kcal_est": 470,
+ "en": {
+  "title": "Sójka mazowiecka",
+  "subtitle": "Large baked yeast-dough pie with sauerkraut, millet, bacon and mushrooms, from Cegłów",
+  "cuisine": "Polish",
+  "tags": ["pie", "fermented", "make ahead"],
+  "intro": "Sójka is the Polish word for a jay, but here it means a baked pieróg from the villages around Cegłów, east of Warsaw. This version is bigger than your hand: thin yeast dough around sour cabbage, millet and smoked bacon, with plenty of pepper. People used to make sójki on bread-baking days, when the oven was hot anyway.",
+  "chef_tip": "The filling must be dry and completely cold. If it is wet or warm, the thin dough goes soggy and tears while you are sealing it.",
+  "make_ahead": "The filling can be made 2 days ahead and kept in the fridge. Baked pies keep for 3 days in the fridge; reheat them for 12–15 minutes at 170°C, or slice and fry the slices in a little butter.",
+  "pairing": "Soured milk or clear beetroot soup from a mug.",
+  "inspired_by": "village baking around Cegłów in eastern Mazovia"
+ },
+ "pl": {
+  "title": "Sójka mazowiecka",
+  "subtitle": "Wielki pieczony pieróg z Cegłowa: cienkie ciasto drożdżowe, kapusta, kasza jaglana i boczek",
+  "cuisine": "polska",
+  "tags": ["tarta i pieróg", "z kiszonką", "do zrobienia wcześniej"],
+  "intro": "Te sójki są większe od dłoni, mają cienkie ciasto i dużo farszu. W Cegłowie i sąsiednich wsiach piekło się je przy okazji pieczenia chleba, skoro piec i tak był gorący. W środku jest to, co było w domu: kiszona kapusta, kasza jaglana, wędzony boczek, garść suszonych grzybów i sporo pieprzu.",
+  "chef_tip": "Farsz musi być suchy i zupełnie zimny. Mokry albo ciepły rozmoczy cienkie ciasto i pieróg pęknie przy zlepianiu.",
+  "make_ahead": "Farsz możesz przygotować 2 dni wcześniej i trzymać w lodówce. Upieczone sójki wytrzymają tam 3 dni. Odgrzewaj je 12–15 minut w 170°C albo pokrój w plastry i podsmaż na maśle.",
+  "pairing": "Zsiadłe mleko albo czysty barszcz w kubku.",
+  "inspired_by": "wiejskie wypieki z okolic Cegłowa"
+ },
+ "ingredients": [
+  {"en": "Filling", "pl": "Farsz", "items": [
+   [15, "g", "dried wild mushrooms", "", "suszone grzyby leśne", ""],
+   [500, "ml", "boiling water", "plus a little to rinse the millet", "wrzątek", "i trochę do przelania kaszy"],
+   [150, "g", "millet", "", "kasza jaglana", ""],
+   [200, "g", "smoked bacon", "in small cubes", "wędzony boczek", "pokrojony w drobną kostkę"],
+   [1, "", "large onion", "finely chopped", "duża cebula", "drobno posiekana"],
+   [500, "g", "sauerkraut", "squeezed dry and chopped", "kiszona kapusta", "mocno odciśnięta i posiekana"],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "Dough", "pl": "Ciasto", "items": [
+   [500, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "typ 500 lub 550, i trochę do podsypania"],
+   [15, "g", "fresh yeast", "or 5 g instant dried yeast", "świeże drożdże", "albo 5 g drożdży instant"],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [260, "ml", "warm water", "about 35°C", "ciepła woda", "ok. 35°C"],
+   [3, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "", "egg", "beaten, for glazing", "jajko", "roztrzepane, do posmarowania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Cook the mushrooms", "Pour 500 ml boiling water over the mushrooms and soak for 30 minutes. Simmer them in the same water, covered, for 20 minutes. Lift out and chop. Strain the liquid through a fine sieve and keep it."],
+   "pl": ["Ugotuj grzyby", "Zalej grzyby 500 ml wrzątku i mocz 30 minut. Potem gotuj je w tej samej wodzie 20 minut na małym ogniu, pod przykryciem. Wyjmij i posiekaj, a wywar przecedź przez gęste sitko i zachowaj."]},
+  {"timer": 15,
+   "en": ["Cook the millet", "Rinse the millet in a sieve with boiling water to take away its bitterness. Cook it in 350 ml of the mushroom liquid, topped up with water if needed, covered, over low heat for 15 minutes. Take off the heat, leave covered for 10 minutes, then fluff with a fork."],
+   "pl": ["Ugotuj kaszę", "Kaszę przelej na sitku wrzątkiem, żeby nie była gorzka. Odmierz 350 ml wywaru z grzybów (jeśli jest go mniej, dolej wody) i gotuj w nim kaszę 15 minut na małym ogniu, pod przykryciem. Zdejmij z ognia, zostaw pod przykryciem na 10 minut i rozdziel ziarna widelcem."]},
+  {"timer": 30,
+   "en": ["Fry the filling", "Fry the bacon in a large dry pan over medium heat for 8 minutes, until the fat runs. Add the onion and fry for 5 minutes. Add the sauerkraut and mushrooms and fry for 15 minutes, stirring, until the pan is dry. Mix in the millet and pepper, spread on a tray and cool completely."],
+   "pl": ["Podsmaż farsz", "Na dużą suchą patelnię wrzuć boczek i smaż 8 minut na średnim ogniu, aż wytopi się tłuszcz. Dodaj cebulę i smaż 5 minut. Dorzuć kapustę z grzybami i smaż 15 minut, mieszając, aż cały płyn odparuje. Wymieszaj z kaszą i pieprzem, rozłóż na blasze i zupełnie wystudź."]},
+  {"timer": 60,
+   "en": ["Make the dough", "While the filling cools, dissolve the yeast and sugar in the warm water and wait 10 minutes, until it froths. Pour into the flour mixed with the salt, add the rapeseed oil and knead for 8 minutes into a soft, smooth dough. Cover and leave in a warm place for 1 hour, until doubled."],
+   "pl": ["Zagnieć ciasto", "Kiedy farsz stygnie, rozpuść drożdże z cukrem w ciepłej wodzie i poczekaj 10 minut, aż się spienią. Wlej do mąki wymieszanej z solą, dodaj olej i wyrabiaj 8 minut na miękkie, gładkie ciasto. Przykryj i zostaw w cieple na 1 godzinę, aż podwoi objętość."]},
+  {"timer": null,
+   "en": ["Shape the pies", "Heat the oven to 180°C fan. Divide the dough into 4 and roll each piece on a floured worktop into a 26 cm round, about 3 mm thick. Put a quarter of the filling on one half, fold over, press the edges together firmly and pleat them into a rope-like border."],
+   "pl": ["Ulep sójki", "Nagrzej piekarnik do 180°C z termoobiegiem. Podziel ciasto na 4 części i każdą rozwałkuj na podsypanym blacie na koło o średnicy 26 cm, grube na około 3 mm. Na jednej połowie rozłóż ćwierć farszu, przykryj drugą, mocno zlep brzeg i zawiń go w falbankę."]},
+  {"timer": 35,
+   "en": ["Bake", "Lay the pies flat on two trays lined with baking paper. Brush with the beaten egg and prick each a few times with a fork. Bake for 30–35 minutes, swapping the trays halfway through, until deep golden."],
+   "pl": ["Upiecz", "Ułóż sójki płasko na dwóch blachach wyłożonych papierem. Posmaruj jajkiem i nakłuj każdą kilka razy widelcem. Piecz 30–35 minut na mocno złoty kolor, w połowie czasu zamień blachy miejscami."]},
+  {"timer": null,
+   "en": ["Rest and serve", "Leave the pies on a rack for 10 minutes, so that the filling settles. Cut each one in half; half a pie is a portion. They are good hot, and just as good cold."],
+   "pl": ["Podaj", "Zostaw sójki na kratce na 10 minut, żeby farsz się nie wysypywał przy krojeniu. Każdą przekrój na pół, połówka to jedna porcja. Dobre są i na gorąco, i na zimno."]}
+ ]
+}

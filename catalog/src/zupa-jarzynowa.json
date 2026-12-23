@@ -1,0 +1,69 @@
+{
+ "slug": "zupa-jarzynowa",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 40, "rest": 0},
+ "serves": 6,
+ "kcal_est": 245,
+ "en": {
+  "title": "Polish vegetable soup",
+  "subtitle": "Root vegetables, cauliflower, green beans and peas in a lightly creamed broth",
+  "cuisine": "Polish",
+  "tags": ["vegetables", "light", "one pot", "family dinner"],
+  "intro": "Every vegetable goes into the pot at its own moment: roots first, then potatoes, then cauliflower and beans, with peas for the last few minutes. Done that way, the carrots are sweet, the beans still have some bite, and no two spoonfuls are the same. Butter at the start and sour cream at the end make it a proper lunch.",
+  "chef_tip": "Swap the vegetables with the season: kohlrabi in June, Brussels sprouts in winter. Keep the order the same, with the slowest ones first.",
+  "make_ahead": "Without the cream it keeps for 3 days in the fridge. Add cream and dill to the hot soup when you serve it.",
+  "pairing": "Rye bread and butter, and strawberry kompot.",
+  "inspired_by": "Polish everyday cooking"
+ },
+ "pl": {
+  "title": "Zupa jarzynowa",
+  "subtitle": "Z włoszczyzną, kalafiorem, fasolką i groszkiem, lekko zabielana śmietaną",
+  "cuisine": "polska",
+  "tags": ["warzywa", "lekkie", "z jednego garnka", "rodzinny obiad"],
+  "intro": "W jarzynowej wszystko zależy od kolejności. Najpierw na maśle duszą się por i warzywa korzeniowe, potem dochodzą ziemniaki, po nich kalafior z fasolką, a groszek dopiero na ostatnie minuty. Wtedy marchewka jest słodka, fasolka jędrna i nic się nie rozpada. Skład możesz zmieniać co tydzień, zależnie od tego, co jest na targu.",
+  "chef_tip": "W czerwcu dorzuć kalarepę, zimą brukselkę. Kolejność zostaje ta sama: najpierw to, co mięknie najwolniej.",
+  "make_ahead": "Bez śmietany wytrzyma w lodówce 3 dni. Zabielaj i posypuj koperkiem dopiero po podgrzaniu.",
+  "pairing": "Kromka żytniego chleba z masłem i kompot truskawkowy.",
+  "inspired_by": "polska kuchnia codzienna"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "leek", "about 150 g, white and pale green part, sliced", "por", "ok. 150 g, biała i jasnozielona część, w plasterkach"],
+   [3, "", "carrots", "about 80 g each, sliced", "marchewki", "po ok. 80 g, w plasterkach"],
+   [100, "g", "parsley root", "or parsnip, sliced", "korzeń pietruszki", "w plasterkach"],
+   [120, "g", "celeriac", "in 1 cm cubes", "seler korzeniowy", "w kostce 1 cm"],
+   [1600, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [3, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [400, "g", "potatoes", "in 1.5 cm cubes", "ziemniaki", "w kostce 1,5 cm"],
+   [300, "g", "cauliflower", "in small florets", "kalafior", "podzielony na małe różyczki"],
+   [150, "g", "green beans", "trimmed, in 3 cm pieces", "fasolka szparagowa", "bez końcówek, w kawałkach 3 cm"],
+   [150, "g", "frozen peas", "or fresh", "groszek mrożony", "albo świeży"],
+   [150, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [20, "g", "fresh dill", "chopped", "koperek", "posiekany"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Sweat the roots", "Melt the butter in a large pot. Add the leek, carrots, parsley root and celeriac and cook over a low heat for 10 minutes, stirring now and then, until glossy and beginning to soften. They should not brown."],
+   "pl": ["Podduś por i warzywa korzeniowe", "W dużym garnku rozpuść masło. Wrzuć por, marchewki, pietruszkę i seler i duś na małym ogniu 10 minut, od czasu do czasu mieszając. Warzywa mają lekko zmięknąć, ale się nie zrumienić."]},
+  {"timer": 8,
+   "en": ["Add the potatoes", "Pour in the stock, add the bay leaf, allspice and potatoes and bring to the boil. Simmer for 8 minutes."],
+   "pl": ["Dodaj ziemniaki", "Wlej bulion, dodaj liść laurowy, ziele angielskie i ziemniaki. Zagotuj, a potem gotuj na małym ogniu 8 minut."]},
+  {"timer": 8,
+   "en": ["Add the cauliflower and beans", "Drop in the cauliflower and green beans and cook, uncovered, for 8 minutes, until the potatoes are soft and the beans are tender with a little bite."],
+   "pl": ["Dorzuć kalafior i fasolkę", "Wrzuć kalafior i fasolkę szparagową. Gotuj 8 minut bez przykrycia, aż ziemniaki będą miękkie, a fasolka jędrna, ale już nie twarda."]},
+  {"timer": 3,
+   "en": ["Add the peas", "Tip in the peas and cook for 3 minutes more. Take the pot off the heat and remove the bay leaf and allspice."],
+   "pl": ["Wsyp groszek", "Wsyp groszek i gotuj jeszcze 3 minuty. Zdejmij garnek z ognia, wyjmij liść laurowy i ziele angielskie."]},
+  {"timer": null,
+   "en": ["Finish with cream and dill", "Mix the sour cream with a ladleful of hot broth, then stir it into the soup. Season with salt and pepper, scatter in the dill and serve."],
+   "pl": ["Zabiel i posyp koperkiem", "Zahartuj śmietanę chochlą gorącego wywaru, wlej do zupy i wymieszaj. Dopraw solą i pieprzem, wsyp koperek i podawaj."]}
+ ]
+}

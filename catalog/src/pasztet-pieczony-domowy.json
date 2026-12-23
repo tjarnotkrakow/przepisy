@@ -1,0 +1,86 @@
+{
+ "slug": "pasztet-pieczony-domowy",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 60, "cook": 165, "rest": 540},
+ "serves": 12,
+ "kcal_est": 300,
+ "en": {
+  "title": "Polish baked pâté (pasztet)",
+  "subtitle": "Loaf of braised pork, belly, chicken and liver, sliced cold",
+  "cuisine": "Polish",
+  "tags": ["pork", "offal", "for guests", "make ahead"],
+  "intro": "Polish pasztet is a pâté to slice, not to spread. The meats simmer until they fall apart, go through the mincer twice with the liver and a stock-soaked roll, and are baked in a loaf tin. Marjoram, nutmeg and allspice give it the taste of Christmas and Easter breakfast.",
+  "chef_tip": "The raw mixture should be as soft as thick porridge. If it stands stiffly on the spoon, stir in more stock, because a dry mixture bakes into a crumbly loaf.",
+  "make_ahead": "Bake it 1–2 days before you need it. It keeps for up to 4 days wrapped in the fridge, or 2 months in the freezer, in slices.",
+  "pairing": "Plain black tea at breakfast, a dry red wine with supper.",
+  "inspired_by": "Polish Christmas and Easter tables"
+ },
+ "pl": {
+  "title": "Pasztet pieczony domowy",
+  "subtitle": "Z łopatki, boczku, kurczaka i wątróbki, z majerankiem i gałką",
+  "cuisine": "polska",
+  "tags": ["wieprzowina", "podroby", "dla gości", "do zrobienia wcześniej"],
+  "intro": "Dobry pasztet kroi się w równe plastry, a mimo to jest wilgotny. Potrzebuje więc boczku, bułki namoczonej w wywarze i mięsa gotowanego tak długo, aż samo się rozpada. Mielenie dwa razy daje gładką masę, a wątróbki jest tu tyle, żeby było ją czuć, ale żeby nie zagłuszyła reszty.",
+  "chef_tip": "Surowa masa ma być luźna jak gęsta owsianka. Jeśli stoi na łyżce, dolej wywaru, bo z suchej wyjdzie pasztet, który się kruszy.",
+  "make_ahead": "Upiecz go 1–2 dni wcześniej. Zawinięty w papier wytrzyma w lodówce do 4 dni, a pokrojony w plastry i zamrożony 2 miesiące.",
+  "pairing": "Do śniadania mocna herbata, do kolacji wytrawne czerwone wino.",
+  "inspired_by": "świąteczny stół, Boże Narodzenie i Wielkanoc"
+ },
+ "ingredients": [
+  {"en": "For the meat and stock", "pl": "Mięso i wywar", "items": [
+   [500, "g", "pork shoulder", "in 5 cm pieces", "łopatka wieprzowa", "w kawałkach 5 cm"],
+   [250, "g", "pork belly", "rindless, in 5 cm pieces", "surowy boczek", "bez skóry, w kawałkach 5 cm"],
+   [250, "g", "boneless chicken thighs", "", "filety z udek kurczaka", ""],
+   [1, "", "carrot", "about 100 g", "marchewka", "ok. 100 g"],
+   [80, "g", "parsley root", "or parsnip", "korzeń pietruszki", "albo pasternak"],
+   [80, "g", "celeriac", "", "seler korzeniowy", ""],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [5, "", "allspice berries", "", "ziaren ziela angielskiego", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1500, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "For the pâté", "pl": "Masa", "items": [
+   [2, "", "white rolls", "stale, about 100 g in total", "kajzerki", "czerstwe, razem ok. 100 g"],
+   [2, "", "onions", "about 200 g in total, chopped", "cebule", "razem ok. 200 g, posiekane"],
+   [2, "tbsp", "lard", "", "smalec", ""],
+   [250, "g", "chicken livers", "trimmed, patted dry", "wątróbka drobiowa", "oczyszczona, osuszona"],
+   [3, "", "eggs", "", "jajka", ""],
+   [2, "tsp", "dried marjoram", "", "suszony majeranek", ""],
+   [0.5, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [0.5, "tsp", "ground allspice", "", "ziele angielskie mielone", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the tin and to serve", "pl": "Forma i podanie", "items": [
+   [15, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [2, "tbsp", "breadcrumbs", "", "bułka tarta", ""],
+   [null, "", "grated horseradish", "to serve", "chrzan tarty", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 90,
+   "en": ["Simmer the meat", "Put the shoulder and belly in a pan with the water, bay leaves, allspice berries and 1 tsp salt. Bring to the boil, skim, and simmer over low heat for 90 minutes. After 45 minutes add the chicken, carrot, parsley root and celeriac. The pork should fall apart when pressed with a fork."],
+   "pl": ["Ugotuj mięso", "Łopatkę i boczek zalej w garnku odmierzoną wodą, dodaj liście laurowe, ziele angielskie w ziarnach i 1 łyżeczkę soli. Zagotuj, zbierz szumowiny i gotuj na małym ogniu 90 minut. Po 45 minutach dołóż kurczaka, marchewkę, pietruszkę i seler. Wieprzowina ma się rozpadać pod widelcem."]},
+  {"timer": 10,
+   "en": ["Fry the onion and liver", "Fry the onions in the lard over medium heat for 6–7 minutes, until golden. Add the livers and fry for 3 minutes, turning once, only until they are firm outside. They will finish cooking in the oven."],
+   "pl": ["Usmaż cebulę i wątróbkę", "Smaż cebulę na smalcu 6–7 minut na średnim ogniu, aż się zezłoci. Dorzuć wątróbkę i smaż 3 minuty, raz ją przewracając, żeby ścięła się tylko z wierzchu. Resztę załatwi piekarnik."]},
+  {"timer": null,
+   "en": ["Soak the rolls", "Lift out the meat and vegetables, discard the spices and strain the stock. Pour 250 ml of the hot stock over the torn rolls and leave until soft. Keep the remaining stock. Let the meat cool until you can handle it."],
+   "pl": ["Namocz bułki", "Wyjmij z wywaru mięso i warzywa, wyrzuć liście i ziele, a płyn przecedź. Porwane kajzerki zalej 250 ml gorącego wywaru i zostaw, aż zmiękną. Resztę wywaru zachowaj. Mięso przestudź, żeby nie parzyło w ręce."]},
+  {"timer": null,
+   "en": ["Mince twice", "Pass the meat, carrot, parsley root, celeriac, onions, livers and soaked rolls through the fine plate of a mincer twice. The second pass is what makes the pâté smooth."],
+   "pl": ["Zmiel dwa razy", "Mięso, marchewkę, pietruszkę, seler, cebulę, wątróbkę i namoczone bułki przepuść dwa razy przez maszynkę z drobnym sitkiem. Dopiero po drugim mieleniu masa jest naprawdę gładka."]},
+  {"timer": null,
+   "en": ["Season the mixture", "Heat the oven to 170°C fan. Beat the marjoram, nutmeg, ground allspice, 2 tsp salt and the pepper into the meat. The livers are still half raw, so fry a teaspoonful before you taste. Cold pâté tastes milder, so season boldly. Mix in the eggs and 50–100 ml stock, until soft."],
+   "pl": ["Dopraw masę", "Nagrzej piekarnik do 170°C z termoobiegiem. Dodaj do masy majeranek, gałkę, mielone ziele, 2 łyżeczki soli i pieprz. Wątróbka jest jeszcze półsurowa, więc na próbę usmaż łyżeczkę masy. Przypraw śmiało, bo na zimno wszystko smakuje łagodniej. Na koniec wmieszaj jajka i 50–100 ml wywaru, tyle, żeby masa była miękka."]},
+  {"timer": 60,
+   "en": ["Bake", "Butter a 30 × 11 cm loaf tin and dust it with the breadcrumbs. Fill it, knock it on the worktop to drive out air and smooth the top. Bake for about 60 minutes, until browned and springy, with at least 74°C in the middle."],
+   "pl": ["Upiecz", "Keksówkę 30 × 11 cm wysmaruj masłem i wysyp bułką tartą. Przełóż masę, postukaj formą o blat, żeby pozbyć się powietrza, i wyrównaj wierzch. Piecz około 60 minut, aż pasztet się zrumieni i będzie sprężysty, a w środku osiągnie co najmniej 74°C."]},
+  {"timer": 540,
+   "en": ["Cool and slice", "Leave the pâté in the tin for 1 hour at room temperature, then chill it for at least 8 hours. Turn out, cut into 24 slices a little over 1 cm thick and serve 2 per person, with horseradish."],
+   "pl": ["Ostudź i pokrój", "Zostaw pasztet w formie na 1 godzinę w temperaturze pokojowej, a potem wstaw do lodówki na co najmniej 8 godzin. Wyjmij z formy, pokrój na 24 plastry, każdy trochę grubszy niż 1 cm, i podaj z chrzanem, po 2 na osobę."]}
+ ]
+}

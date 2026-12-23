@@ -1,0 +1,71 @@
+{
+ "slug": "sernik-na-zimno-z-galaretka",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 40, "cook": 5, "rest": 300},
+ "serves": 12,
+ "kcal_est": 275,
+ "en": {
+  "title": "No-bake cheesecake with strawberry jelly",
+  "subtitle": "Light twaróg cheesecake on sponge fingers, with strawberries set in jelly",
+  "cuisine": "Polish",
+  "tags": ["no-bake", "cheese", "fruit", "summer"],
+  "intro": "This is the cheesecake of hot June days, when nobody in Poland wants to turn the oven on and strawberries are cheap. The filling is lighter than a baked one: smooth twaróg loosened with whipped cream and set with just enough gelatine to slice. Clear red jelly on top keeps the fruit fresh.",
+  "chef_tip": "Everything that meets the gelatine should be at room temperature; fridge-cold cheese sets it in strings. Swap strawberries for raspberries or peaches if you like, but not for raw kiwi or pineapple, which stop jelly from setting.",
+  "make_ahead": "Make it the evening before. It keeps for 3 days in the fridge, covered.",
+  "pairing": "Iced tea with lemon or homemade fruit kompot.",
+  "inspired_by": "Polish summer kitchens"
+ },
+ "pl": {
+  "title": "Sernik na zimno z galaretką",
+  "subtitle": "Lekka masa z twarogu na biszkoptach, z truskawkami w galaretce",
+  "cuisine": "polska",
+  "tags": ["bez pieczenia", "ser", "owoce", "lato"],
+  "intro": "Czerwiec, upał i kobiałka truskawek: wtedy nikomu nie chce się włączać piekarnika. Gładki twaróg z bitą śmietanką jest lżejszy od pieczonego sernika, a żelatyny jest w nim tylko tyle, żeby dał się równo pokroić. Smakuje serem i wanilią, a nie samym cukrem.",
+  "chef_tip": "Twaróg musi mieć temperaturę pokojową, bo w zimnym żelatyna od razu zetnie się w nitki. Truskawki możesz zamienić na maliny albo brzoskwinie, ale nie na surowe kiwi czy ananasa: galaretka z nimi nie stężeje.",
+  "make_ahead": "Zrób go wieczorem na następny dzień. Pod przykryciem postoi w lodówce 3 dni.",
+  "pairing": "Mrożona herbata z cytryną albo kompot.",
+  "inspired_by": "letnie desery z polskich domów"
+ },
+ "ingredients": [
+  {"en": "For the base and filling", "pl": "Spód i masa serowa", "items": [
+   [16, "", "sponge fingers", "about 8 g each; round sponge biscuits also work", "podłużnych biszkoptów", "po ok. 8 g; mogą być okrągłe"],
+   [16, "g", "powdered gelatine", "", "żelatyna w proszku", ""],
+   [70, "ml", "cold water", "", "zimna woda", ""],
+   [800, "g", "creamy twaróg", "thick, at room temperature", "twaróg sernikowy z wiaderka", "gęsty, w temperaturze pokojowej"],
+   [100, "g", "icing sugar", "", "cukier puder", ""],
+   [2, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [200, "ml", "double cream", "well chilled", "śmietanka 36%", "mocno schłodzona"]
+  ]},
+  {"en": "For the top", "pl": "Na wierzch", "items": [
+   [75, "g", "strawberry jelly powder", "1 packet, meant for 500 ml of water", "galaretka truskawkowa w proszku", "1 opakowanie na 500 ml wody"],
+   [400, "ml", "boiling water", "", "wrzątek", ""],
+   [400, "g", "strawberries", "hulled and halved", "truskawki", "bez szypułek, przekrojone na pół"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the jelly", "Dissolve the jelly powder in the boiling water; use only 400 ml, so that it sets firmly. Leave to cool to room temperature while you make the filling."],
+   "pl": ["Rozpuść galaretkę", "Wsyp galaretkę do wrzątku i mieszaj, aż się rozpuści. Weź tylko 400 ml, wtedy będzie bardziej zwarta. Odstaw, żeby wystygła do temperatury pokojowej."]},
+  {"timer": null,
+   "en": ["Line the tin", "Line the base of a 24 cm springform tin with baking paper. Cover it with a single layer of sponge fingers, trimming them to fit and filling the gaps with the offcuts."],
+   "pl": ["Wyłóż formę", "Dno tortownicy o średnicy 24 cm wyłóż papierem do pieczenia. Ułóż na nim warstwę biszkoptów. Przytnij je do kształtu formy, a luki wypełnij skrawkami."]},
+  {"timer": 10,
+   "en": ["Bloom the gelatine", "Sprinkle the gelatine over the cold water in a small pan and leave for 10 minutes to swell. Warm over low heat, stirring, until clear. Do not let it boil. Set aside until lukewarm."],
+   "pl": ["Przygotuj żelatynę", "Do małego rondelka wlej zimną wodę, wsyp żelatynę i zostaw na 10 minut, żeby napęczniała. Podgrzewaj na małym ogniu, mieszając, aż się rozpuści, ale nie zagotuj. Odstaw, żeby była letnia."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Beat the twaróg with the icing sugar and vanilla until smooth. Stir 4 tbsp of it into the lukewarm gelatine, then pour this back into the twaróg with the mixer running. Whip the cold cream to soft peaks and fold it in with a spatula."],
+   "pl": ["Zrób masę serową", "Zmiksuj na gładko twaróg z cukrem pudrem i wanilią. Do letniej żelatyny dodaj 4 łyżki tej masy, wymieszaj i wlej z powrotem do sera, cały czas miksując. Zimną śmietankę ubij, ale nie całkiem na sztywno, i delikatnie wmieszaj szpatułką."]},
+  {"timer": 60,
+   "en": ["Set the filling", "Spread the filling over the sponge fingers, smooth the top and chill for 1 hour, until firm to the touch."],
+   "pl": ["Schłodź masę", "Wyłóż masę na biszkopty, wyrównaj wierzch i wstaw do lodówki na 1 godzinę, aż stężeje."]},
+  {"timer": 240,
+   "en": ["Add fruit and jelly", "Arrange the strawberries on the filling. When the jelly is cold and just starting to thicken, spoon it gently over the fruit; if it is still runny, chill it briefly first. Chill for at least 4 hours."],
+   "pl": ["Dodaj truskawki i galaretkę", "Ułóż truskawki na masie. Gdy galaretka będzie zimna i zacznie gęstnieć, wylewaj ją po łyżce na owoce. Jeśli jest jeszcze rzadka, wstaw ją najpierw na chwilę do lodówki. Sernik chłodź potem co najmniej 4 godziny."]},
+  {"timer": null,
+   "en": ["Slice", "Run a hot, dry knife around the edge, open the ring and cut into 12 slices."],
+   "pl": ["Pokrój", "Obkrój brzeg nożem ogrzanym w gorącej wodzie i wytartym do sucha, zdejmij obręcz i pokrój sernik na 12 kawałków."]}
+ ]
+}

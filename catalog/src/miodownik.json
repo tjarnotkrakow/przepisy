@@ -1,0 +1,77 @@
+{
+ "slug": "miodownik",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 75, "cook": 55, "rest": 1560},
+ "serves": 20,
+ "kcal_est": 420,
+ "en": {
+  "title": "Polish honey layer cake (miodownik)",
+  "subtitle": "Four thin honey sheets with semolina buttercream, plum butter and walnuts",
+  "cuisine": "Polish",
+  "tags": ["cake", "honey", "make ahead", "for guests"],
+  "intro": "Straight from the oven the sheets are as hard as biscuits, and that is how they should be. Over a day in the fridge they take up moisture from the semolina cream and turn soft enough to cut with a fork. Plum butter in the middle layer is sharp enough to balance the honey.",
+  "chef_tip": "Use a strong-tasting honey, such as buckwheat or multifloral; pale acacia honey gets lost. The semolina and the butter must both be at room temperature, or the cream will split.",
+  "make_ahead": "The cake needs a full day before you cut it and is best on days 2–4. Keep it covered in the fridge. The plain honey sheets can be baked a week ahead and stored in a dry place.",
+  "pairing": "Black tea with lemon, or coffee without sugar.",
+  "inspired_by": "Polish home baking for Christmas and name days"
+ },
+ "pl": {
+  "title": "Miodownik",
+  "subtitle": "Cztery cienkie miodowe placki z kremem z kaszy manny, powidłami i orzechami",
+  "cuisine": "polska",
+  "tags": ["ciasto", "miód", "do zrobienia wcześniej", "dla gości"],
+  "intro": "Zaraz po upieczeniu placki są twarde jak herbatniki i niejeden uznał, że coś poszło nie tak. Trzeba je tylko przełożyć i zostawić w spokoju. Po dobie w lodówce miękną od kremu z kaszy manny i kroją się bez kruszenia, a dzięki kwaskowym powidłom całość nie jest za słodka.",
+  "chef_tip": "Weź miód o wyraźnym smaku, na przykład gryczany albo wielokwiatowy; akacjowego prawie nie będzie czuć. Kasza i masło muszą mieć temperaturę pokojową, inaczej krem się zwarzy.",
+  "make_ahead": "Ciasto musi odstać dobę, a najlepsze jest od 2. do 4. dnia. Trzymaj je pod przykryciem w lodówce. Same placki możesz upiec tydzień wcześniej i przechować w suchym miejscu.",
+  "pairing": "Herbata z cytryną albo gorzka kawa.",
+  "inspired_by": "domowe wypieki na święta i imieniny"
+ },
+ "ingredients": [
+  {"en": "For the honey sheets", "pl": "Placki miodowe", "items": [
+   [150, "g", "unsalted butter", "", "masło", ""],
+   [100, "g", "honey", "preferably buckwheat or multifloral", "miód", "najlepiej gryczany lub wielokwiatowy"],
+   [120, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1.5, "tsp", "bicarbonate of soda", "", "soda oczyszczona", ""],
+   [2, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [500, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "typ 450, i trochę do podsypania"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the semolina cream", "pl": "Krem z kaszy manny", "items": [
+   [1000, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [100, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [2, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [120, "g", "semolina", "fine", "kasza manna", "błyskawiczna lub zwykła"],
+   [250, "g", "unsalted butter", "soft, at room temperature", "masło", "miękkie, w temperaturze pokojowej"]
+  ]},
+  {"en": "For the filling and top", "pl": "Przełożenie i wierzch", "items": [
+   [300, "g", "plum butter", "thick and tart", "powidła śliwkowe", "gęste, kwaskowe"],
+   [100, "g", "walnuts", "finely chopped", "orzechy włoskie", "drobno posiekane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Melt the honey and butter", "Warm the 150 g of butter with the honey and 120 g sugar in a large pan over low heat, stirring until melted; do not let it boil. Take off the heat and stir in the bicarbonate of soda. The mixture will foam up. Leave for 20 minutes, until barely warm."],
+   "pl": ["Rozpuść miód z masłem", "W dużym rondlu podgrzewaj 150 g masła z miodem i 120 g cukru na małym ogniu, aż się rozpuszczą. Nie doprowadzaj do wrzenia. Zdejmij z ognia i wmieszaj sodę, masa mocno się spieni. Zostaw na 20 minut, żeby była ledwo ciepła."]},
+  {"timer": 40,
+   "en": ["Make the dough", "Beat in the eggs, then add the flour and salt and stir to a soft, slightly sticky dough. Divide into 4 equal pieces, about 240 g each. Flatten, wrap and chill for 40 minutes, until firm enough to roll."],
+   "pl": ["Zrób ciasto", "Wmieszaj jajka, potem wsyp mąkę z solą i wymieszaj na miękkie, trochę lepkie ciasto. Podziel je na 4 równe części, po około 240 g. Spłaszcz, zawiń i wstaw na 40 minut do lodówki, żeby dało się wałkować."]},
+  {"timer": 10,
+   "en": ["Cook the semolina", "Bring the milk to the boil with 100 g sugar and the vanilla extract. Pour in the semolina in a thin stream, whisking all the time, and cook over low heat for 4–5 minutes, until thick. Press cling film onto the surface and leave for about 2 hours, to reach room temperature."],
+   "pl": ["Ugotuj kaszę", "Zagotuj mleko ze 100 g cukru i ekstraktem waniliowym. Wsypuj kaszę cienkim strumieniem, cały czas mieszając trzepaczką, i gotuj na małym ogniu 4–5 minut, aż zgęstnieje. Przykryj folią tak, żeby dotykała kaszy, i studź około 2 godzin do temperatury pokojowej."]},
+  {"timer": 36,
+   "en": ["Bake four sheets", "Heat the oven to 170°C fan. Roll each piece on a lightly floured sheet of baking paper to 25 × 35 cm and prick all over with a fork. Slide the paper onto a tray and bake one sheet at a time for 8–9 minutes, until evenly golden brown. Cool flat; the sheets will harden."],
+   "pl": ["Upiecz cztery placki", "Nagrzej piekarnik do 170°C z termoobiegiem. Każdą część rozwałkuj na oprószonym mąką papierze do pieczenia na prostokąt 25 × 35 cm i gęsto ponakłuwaj widelcem. Przesuń z papierem na blachę i piecz pojedynczo 8–9 minut na równy, złotobrązowy kolor. Studź na płasko, placki stwardnieją."]},
+  {"timer": null,
+   "en": ["Beat the cream", "Beat the 250 g of soft butter for 5 minutes, until pale and fluffy. Keep beating and add the cooled semolina one spoonful at a time, until the cream is smooth. Set aside 5 tbsp for the top."],
+   "pl": ["Utrzyj krem", "250 g miękkiego masła ucieraj 5 minut, aż zbieleje i będzie puszyste. Cały czas miksując, dodawaj po łyżce wystudzonej kaszy, aż krem będzie gładki. Odłóż 5 łyżek na wierzch."]},
+  {"timer": null,
+   "en": ["Layer the cake", "Toast the walnuts in a dry pan for 3–4 minutes and cool. Line a 25 × 35 cm tin with paper. Lay in one sheet, half the cream, the second sheet, all the plum butter, the third sheet, the rest of the cream and the last sheet. Press gently, spread with the reserved cream and scatter with the walnuts."],
+   "pl": ["Przełóż ciasto", "Upraż orzechy na suchej patelni 3–4 minuty i ostudź. Blaszkę 25 × 35 cm wyłóż papierem. Układaj kolejno: placek, połowę kremu, drugi placek, całe powidła, trzeci placek, resztę kremu i ostatni placek. Lekko dociśnij, posmaruj odłożonym kremem i posyp orzechami."]},
+  {"timer": 1440,
+   "en": ["Leave to soften", "Cover the tin and put it in the fridge for 24 hours. Trim the edges if you like them neat, cut into 20 pieces and take out of the fridge 20 minutes before serving."],
+   "pl": ["Odstaw, żeby zmiękło", "Przykryj blaszkę i wstaw na 24 godziny do lodówki. Jeśli zależy ci na równych kawałkach, odkrój brzegi. Podziel ciasto na 20 porcji i wyjmij z lodówki 20 minut przed podaniem."]}
+ ]
+}

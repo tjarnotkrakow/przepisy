@@ -1,0 +1,82 @@
+{
+ "slug": "kaczka-po-krakowsku",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 145, "rest": 525},
+ "serves": 4,
+ "kcal_est": 1250,
+ "en": {
+  "title": "Kraków-style duck",
+  "subtitle": "Roast duck with buckwheat and a creamy porcini sauce",
+  "cuisine": "Polish",
+  "tags": ["duck", "roast", "mushrooms", "for guests"],
+  "intro": "No apples here. This duck is rubbed with marjoram and garlic, basted with the water in which dried porcini were cooked, and brushed with honey at the end. The rest of that mushroom stock goes into a cream sauce. Buckwheat belongs on the plate too: it is nutty and slightly bitter, and it soaks up sauce better than any potato.",
+  "chef_tip": "Do not throw away the duck fat. Strain it into a jar and keep it in the fridge for frying potatoes; a spoonful in the buckwheat is a good start.",
+  "make_ahead": "Salt the duck the evening before. The mushroom sauce can be made up to the cream stage a day ahead; add the cream and the pan juices while the duck rests.",
+  "pairing": "A pinot noir, or a dark, malty beer.",
+  "inspired_by": "Kraków and the Małopolska region"
+ },
+ "pl": {
+  "title": "Kaczka po krakowsku",
+  "subtitle": "Pieczona z majerankiem i miodem, z kaszą gryczaną i sosem z borowików",
+  "cuisine": "polska",
+  "tags": ["kaczka", "pieczeń", "grzyby", "dla gości"],
+  "intro": "Tym razem bez jabłek. Kaczkę naciera się czosnkiem i majerankiem, podczas pieczenia polewa wywarem z suszonych borowików, a na koniec smaruje miodem. Reszta wywaru trafia do sosu grzybowego ze śmietanką. Do tego kasza gryczana, bo żaden ziemniak nie wypije tyle sosu.",
+  "chef_tip": "Tłuszczu z kaczki nie wylewaj. Przecedź go do słoika i trzymaj w lodówce do smażenia ziemniaków, a łyżkę dodaj od razu do kaszy.",
+  "make_ahead": "Kaczkę natrzyj poprzedniego wieczoru. Sos możesz ugotować dzień wcześniej, ale bez śmietanki. Dodaj ją razem z sokiem z brytfanny, kiedy kaczka odpoczywa.",
+  "pairing": "Pinot noir albo ciemne, słodowe piwo.",
+  "inspired_by": "Kraków i Małopolska"
+ },
+ "ingredients": [
+  {"en": "For the duck", "pl": "Kaczka", "items": [
+   [1, "", "whole duck", "about 2200 g, without giblets", "kaczka (cała)", "ok. 2200 g, bez podrobów"],
+   [1, "tbsp", "coarse sea salt", "", "gruba sól morska", ""],
+   [1, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1, "", "onion", "thickly sliced", "cebula", "w grubych plastrach"],
+   [2, "tbsp", "honey", "", "miód", ""]
+  ]},
+  {"en": "For the mushroom sauce", "pl": "Sos grzybowy", "items": [
+   [40, "g", "dried porcini", "", "suszone borowiki", ""],
+   [700, "ml", "warm water", "", "ciepła woda", ""],
+   [20, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [300, "g", "wild mushrooms", "frozen porcini or bay boletes", "grzyby leśne", "mrożone borowiki lub podgrzybki"],
+   [1, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [150, "ml", "whipping cream", "", "śmietanka 30%", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]},
+  {"en": "For the buckwheat", "pl": "Kasza", "items": [
+   [300, "g", "buckwheat groats", "", "kasza gryczana palona", ""],
+   [600, "ml", "water", "", "woda", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 480,
+   "en": ["Season the duck", "The evening before, dry the duck well and prick the skin around the legs and under the wings without piercing the meat. Rub it inside and out with the coarse salt, marjoram, garlic and pepper. Leave uncovered in the fridge for at least 8 hours."],
+   "pl": ["Natrzyj kaczkę", "Poprzedniego wieczoru dokładnie osusz kaczkę. Ponakłuwaj skórę przy udkach i pod skrzydłami, ale tak, żeby nie przebić mięsa. Natrzyj w środku i z wierzchu grubą solą, majerankiem, czosnkiem i pieprzem. Wstaw do lodówki bez przykrycia na co najmniej 8 godzin."]},
+  {"timer": 50,
+   "en": ["Make the mushroom stock", "Soak the porcini in 700 ml of warm water for 30 minutes, then simmer them in the same water for 20 minutes. Strain through a fine sieve lined with kitchen paper. Chop the porcini and keep the stock: 200 ml is for basting, the rest for the sauce."],
+   "pl": ["Ugotuj wywar z grzybów", "Borowiki mocz 30 minut w 700 ml ciepłej wody, a potem gotuj je w tej samej wodzie 20 minut na małym ogniu. Przecedź przez gęste sitko wyłożone ręcznikiem papierowym. Grzyby posiekaj. Z wywaru odlej 200 ml do polewania kaczki, reszta będzie do sosu."]},
+  {"timer": 100,
+   "en": ["Roast the duck", "Heat the oven to 170°C fan. Spread the sliced onion in a roasting tin, set the duck on top, breast side up, and pour a few spoonfuls of the basting stock into the tin. Roast for 100 minutes, basting every 20 minutes with the rest of the 200 ml of stock."],
+   "pl": ["Upiecz kaczkę", "Nagrzej piekarnik do 170°C z termoobiegiem. Na dnie brytfanny rozłóż cebulę w plastrach, na niej połóż kaczkę piersią do góry i wlej kilka łyżek odlanego wywaru. Piecz 100 minut i co 20 minut polewaj resztą z 200 ml."]},
+  {"timer": 20,
+   "en": ["Glaze with honey", "Pour the juices from the tin into a jug. Brush the duck with the honey, raise the oven to 190°C fan and roast for 20 minutes more, until dark gold. The thickest part of the thigh should read at least 80°C. Rest the duck for 15 minutes before carving."],
+   "pl": ["Posmaruj miodem", "Zlej tłuszcz i sok z brytfanny do dzbanka. Posmaruj kaczkę miodem, zwiększ temperaturę do 190°C i piecz jeszcze 20 minut na ciemnozłoty kolor. Udko w najgrubszym miejscu ma mieć co najmniej 80°C. Zanim pokroisz kaczkę, odstaw ją na 15 minut."]},
+  {"timer": 25,
+   "en": ["Cook the buckwheat", "While the duck is glazing, bring 600 ml of water to the boil with 1 tsp of salt. Add the buckwheat (roasted groats, sold as kasha) and 1 tbsp of duck fat from the jug, cover and cook over the lowest heat for 15 minutes. Take off the heat and leave covered for 10 minutes, then fork through."],
+   "pl": ["Ugotuj kaszę", "Gdy kaczka się dopieka, zagotuj 600 ml wody z 1 łyżeczką soli. Wsyp kaszę, dodaj 1 łyżkę kaczego tłuszczu z dzbanka, przykryj i gotuj 15 minut na najmniejszym ogniu. Zdejmij z kuchenki i zostaw pod przykryciem na 10 minut, potem rozrusz widelcem."]},
+  {"timer": 30,
+   "en": ["Make the sauce", "Melt the butter and fry the chopped onion for 5 minutes. Add the frozen mushrooms and fry for 10 minutes, until their water has gone. Stir in the porcini and flour, then the remaining stock and 0.5 tsp of salt. Simmer for 10 minutes. Skim the fat off the duck juices, add the juices with the cream and cook for 5 minutes."],
+   "pl": ["Zrób sos", "Na maśle smaż posiekaną cebulę 5 minut. Dorzuć mrożone grzyby i smaż 10 minut, aż woda odparuje. Dodaj posiekane borowiki i mąkę, zamieszaj, wlej resztę wywaru i wsyp 0,5 łyżeczki soli. Gotuj 10 minut na małym ogniu. Z soku z kaczki zbierz tłuszcz, sam sok wlej do sosu razem ze śmietanką i gotuj jeszcze 5 minut."]},
+  {"timer": null,
+   "en": ["Carve and serve", "Stir the parsley into the sauce and taste it. Cut the duck into four portions. Pile the buckwheat on a platter, arrange the duck on top and spoon some sauce around it, not over the crisp skin. Pass the rest separately."],
+   "pl": ["Podziel i podaj", "Wsyp do sosu natkę i spróbuj, czy nie trzeba go dosolić. Kaczkę podziel na cztery porcje. Na półmisku usyp kaszę, ułóż na niej kaczkę i polej sosem dookoła. Skórki nie polewaj, żeby została chrupiąca. Resztę sosu podaj osobno."]}
+ ]
+}

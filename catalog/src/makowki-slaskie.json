@@ -1,0 +1,74 @@
+{
+ "slug": "makowki-slaskie",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 35, "cook": 20, "rest": 780},
+ "serves": 12,
+ "kcal_est": 400,
+ "en": {
+  "title": "Silesian makówki",
+  "subtitle": "Layers of bread roll and poppy seed milk with honey, nuts and raisins, served cold",
+  "cuisine": "Polish",
+  "tags": ["christmas", "no-bake", "nuts", "make ahead"],
+  "intro": "In Silesia, Christmas Eve supper ends with a glass bowl of makówki. Slices of day-old roll are layered with hot, loose poppy seed milk, and overnight the bread drinks it up until you can lift it out with a spoon in black and white stripes. Every family has its own rule about the bread and the dried fruit, and none of them bake it.",
+  "chef_tip": "The poppy mixture should pour like thin semolina. It looks too wet in the pan, but the rolls and the seeds go on soaking up milk all night, and a stiff mixture gives a dry pudding.",
+  "make_ahead": "Make it the day before; it has to chill overnight anyway. It keeps for 2 days in the fridge, covered.",
+  "pairing": "Dried fruit compote or black tea.",
+  "inspired_by": "Christmas Eve in Upper Silesia"
+ },
+ "pl": {
+  "title": "Makówki śląskie",
+  "subtitle": "Bułka przekładana makiem na mleku, z miodem i bakaliami, podawana na zimno",
+  "cuisine": "polska",
+  "tags": ["Boże Narodzenie", "bez pieczenia", "orzechy", "do zrobienia wcześniej"],
+  "intro": "Na Śląsku Wigilia kończy się miską makówek, najlepiej szklaną, żeby było widać czarno-białe warstwy. Czerstwą bułkę przekłada się gorącym, rzadkim makiem na mleku i zostawia na noc. Bułka czy chałka, z figami czy bez – w każdym domu robi się je trochę inaczej, ale nigdzie się ich nie piecze.",
+  "chef_tip": "Mak ma się lać jak rzadka kasza manna. W garnku wydaje się za luźny, ale bułka i mak przez całą noc wciągają mleko. Z gęstej masy makówki wyjdą suche.",
+  "make_ahead": "Zrób je dzień wcześniej, i tak muszą przestać noc w lodówce. Pod przykryciem postoją 2 dni.",
+  "pairing": "Kompot z suszu albo czarna herbata.",
+  "inspired_by": "wigilijny stół na Górnym Śląsku"
+ },
+ "ingredients": [
+  {"en": "For the poppy seed milk", "pl": "Masa makowa", "items": [
+   [250, "g", "poppy seeds", "ground dry, or bought ground", "mak", "zmielony na sucho albo kupiony już mielony"],
+   [1100, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [50, "g", "granulated sugar", "", "cukier", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [100, "g", "honey", "", "miód", ""]
+  ]},
+  {"en": "Fruit and nuts", "pl": "Bakalie", "items": [
+   [80, "g", "raisins", "rinsed in hot water", "rodzynki", "sparzone"],
+   [80, "g", "dried figs", "cut into small pieces", "suszone figi", "drobno pokrojone"],
+   [80, "g", "walnuts", "chopped", "orzechy włoskie", "posiekane"],
+   [50, "g", "blanched almonds", "chopped", "migdały blanszowane", "posiekane"]
+  ]},
+  {"en": "For the layers", "pl": "Do przełożenia", "items": [
+   [4, "", "white rolls", "a day old, about 60 g each; or 240 g challah", "kajzerki", "wczorajsze, po ok. 60 g; albo 240 g chałki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Slice the rolls", "Cut the rolls into slices about 1 cm thick. If they are fresh, leave the slices on a rack while you cook the poppy seeds, so that they dry out and do not turn to paste."],
+   "pl": ["Pokrój bułki", "Pokrój bułki na kromki grubości około 1 cm. Jeśli są świeże, rozłóż je na kratce, niech obeschną, zanim ugotujesz mak. Inaczej zrobi się z nich papka."]},
+  {"timer": null,
+   "en": ["Heat the milk", "Bring 1000 ml of the milk to the boil in a large, heavy pan with the butter, sugar and salt. Keep an eye on it, as it boils over in a moment."],
+   "pl": ["Zagotuj mleko", "W dużym garnku z grubym dnem zagotuj 1000 ml mleka z masłem, cukrem i solą. Nie odchodź od kuchenki, bo mleko lubi wykipieć."]},
+  {"timer": 10,
+   "en": ["Cook the poppy seeds", "Rain in the ground poppy seeds, stirring with a whisk, and simmer over low heat for 10 minutes, stirring often. The mixture should thicken slightly but still pour."],
+   "pl": ["Ugotuj mak", "Wsyp zmielony mak, mieszając trzepaczką. Gotuj 10 minut na małym ogniu i często mieszaj, żeby się nie przypalił. Masa ma lekko zgęstnieć, ale nadal się lać."]},
+  {"timer": null,
+   "en": ["Add honey and fruit", "Take the pan off the heat and stir in the honey, raisins, figs, most of the walnuts and most of the almonds. If the mixture is thicker than runny semolina, add some of the remaining 100 ml of milk, heated."],
+   "pl": ["Dodaj miód i bakalie", "Zdejmij garnek z ognia. Wmieszaj miód, rodzynki, figi oraz większość orzechów i migdałów. Jeśli masa jest gęstsza niż rzadka kasza manna, rozrzedź ją częścią pozostałych 100 ml mleka, najpierw podgrzanego."]},
+  {"timer": null,
+   "en": ["Layer the bowl", "Spread a ladleful of hot poppy mixture in a glass bowl of about 3 litres. Cover with a third of the bread and pour over enough of the mixture to wet every slice. Repeat twice and finish with a thicker layer of poppy seeds on top."],
+   "pl": ["Układaj warstwami", "Na dno szklanej miski o pojemności około 3 litrów wlej chochlę gorącego maku. Ułóż na nim jedną trzecią bułki i zalej ją częścią masy, tak żeby każda kromka była mokra. Powtórz jeszcze dwa razy i zakończ grubszą warstwą maku."]},
+  {"timer": 720,
+   "en": ["Chill overnight", "Leave for about 1 hour to cool, then cover and put in the fridge for 12 hours. If any milk still stands on top in the evening, press the bread down gently with a spoon."],
+   "pl": ["Wstaw na noc do lodówki", "Studź około 1 godziny, przykryj i wstaw do lodówki na 12 godzin. Jeśli wieczorem na wierzchu stoi jeszcze mleko, delikatnie dociśnij bułkę łyżką."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Scatter with the remaining walnuts and almonds. Serve cold, digging the spoon right to the bottom so that everyone gets both the white and the black layers."],
+   "pl": ["Posyp i podaj", "Posyp resztą orzechów i migdałów. Podawaj na zimno i nabieraj łyżką aż do dna, żeby każdy dostał i białe, i czarne warstwy."]}
+ ]
+}

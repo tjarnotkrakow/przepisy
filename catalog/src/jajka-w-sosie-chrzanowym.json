@@ -1,0 +1,73 @@
+{
+ "slug": "jajka-w-sosie-chrzanowym",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 610,
+ "en": {
+  "title": "Eggs in horseradish sauce",
+  "subtitle": "Hard-boiled eggs in a warm white sauce with sour cream, over mashed potatoes",
+  "cuisine": "Polish",
+  "tags": ["eggs", "budget", "weeknight", "sauce"],
+  "intro": "A cheap, meat-free Polish dinner that many people first met in the school canteen. The sauce starts as an ordinary white one, made with vegetable stock, then takes a good few spoonfuls of horseradish and some sour cream. Lemon and a little sugar round it off, and the mash soaks up whatever is left on the plate.",
+  "chef_tip": "Horseradish loses its heat when it boils, so stir it in off the stove. Jars differ a lot in strength: add half, taste, then add the rest.",
+  "make_ahead": "The eggs can be boiled a day ahead and kept in the fridge in their shells. The sauce keeps for 2 days; warm it slowly with a splash of stock and do not let it boil.",
+  "pairing": "Grated carrot and apple salad or pickled beetroot, with a glass of kefir.",
+  "inspired_by": "Polish home cooking and the school canteen"
+ },
+ "pl": {
+  "title": "Jajka w sosie chrzanowym",
+  "subtitle": "Jajka na twardo w ciepłym sosie ze śmietaną, podane z puree i koperkiem",
+  "cuisine": "polska",
+  "tags": ["jajka", "tanie", "na co dzień", "z sosem"],
+  "intro": "Tani obiad bez mięsa, który wielu z nas pamięta ze szkolnej stołówki. W domu wychodzi lepszy, bo można nie żałować chrzanu. Sos robi się na zwykłej zasmażce i bulionie warzywnym, a śmietana, cytryna i odrobina cukru pilnują, żeby był ostry, ale nie gryzący.",
+  "chef_tip": "Chrzan gotowany traci ostrość, dlatego dodaj go po zdjęciu garnka z ognia. Jeden słoik bywa łagodny, inny wyciska łzy, więc zacznij od połowy i spróbuj.",
+  "make_ahead": "Jajka możesz ugotować dzień wcześniej i trzymać w lodówce w skorupkach. Sos postoi 2 dni; podgrzej go powoli z odrobiną bulionu i nie zagotowuj.",
+  "pairing": "Surówka z marchewki i jabłka albo buraczki, do picia kefir.",
+  "inspired_by": "kuchnia domowa i szkolna stołówka"
+ },
+ "ingredients": [
+  {"en": "For the eggs and mash", "pl": "Jajka i puree", "items": [
+   [8, "", "large eggs", "", "dużych jajek", ""],
+   [1000, "g", "floury potatoes", "peeled, cut into even chunks", "ziemniaki mączyste", "obrane, pokrojone na równe kawałki"],
+   [null, "", "water", "for the eggs and potatoes", "woda", "do jajek i ziemniaków"],
+   [100, "ml", "whole milk", "hot", "mleko 3,2%", "gorące"],
+   [30, "g", "unsalted butter", "for the mash", "masło", "do puree"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "For the horseradish sauce", "pl": "Sos chrzanowy", "items": [
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [500, "ml", "vegetable stock", "warm", "bulion warzywny", "ciepły"],
+   [150, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [80, "g", "grated horseradish", "from a jar, about 4 tbsp", "chrzan tarty", "ze słoika, ok. 4 łyżek"],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [1, "pinch", "ground white pepper", "", "biały pieprz mielony", ""],
+   [10, "g", "fresh dill", "chopped", "koperek", "posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Boil the potatoes", "Put the potatoes in a pan, cover with cold water, add salt and bring to the boil. Cook for about 20 minutes, until a knife slides in easily."],
+   "pl": ["Ugotuj ziemniaki", "Zalej ziemniaki zimną wodą, posól i zagotuj. Gotuj około 20 minut, aż nóż będzie w nie wchodził bez oporu."]},
+  {"timer": 9,
+   "en": ["Boil the eggs", "Meanwhile lower the eggs into a pan of boiling water and cook for 9 minutes. Cool them under cold running water and peel."],
+   "pl": ["Ugotuj jajka", "W tym czasie włóż jajka łyżką do wrzącej wody i gotuj 9 minut. Przelej je zimną wodą i obierz."]},
+  {"timer": 5,
+   "en": ["Start the sauce", "Melt the 40 g of butter in a saucepan, stir in the flour and cook for 1 minute over medium heat without letting it brown. Pour in the warm stock in stages, whisking each time until smooth, then simmer for 5 minutes until thickened."],
+   "pl": ["Zrób zasmażkę", "Roztop w rondlu 40 g masła, wsyp mąkę i smaż na średnim ogniu 1 minutę; ma zostać jasna. Wlewaj ciepły bulion partiami i za każdym razem rozmieszaj sos trzepaczką na gładko. Gotuj 5 minut na małym ogniu, aż zgęstnieje."]},
+  {"timer": null,
+   "en": ["Add cream and horseradish", "Stir a few spoonfuls of hot sauce into the sour cream, pour it back into the pan and heat until it just steams. Take off the stove and stir in the horseradish, lemon juice, sugar and white pepper. Taste and add salt."],
+   "pl": ["Dodaj śmietanę i chrzan", "Zahartuj śmietanę kilkoma łyżkami gorącego sosu, wlej ją do rondla i podgrzej, ale nie zagotuj. Zdejmij z ognia, dodaj chrzan, sok z cytryny, cukier i biały pieprz. Spróbuj i dosól."]},
+  {"timer": null,
+   "en": ["Mash the potatoes", "Drain the potatoes and let them steam dry for a minute. Mash with the hot milk and the 30 g of butter until smooth, then season with salt."],
+   "pl": ["Utłucz ziemniaki", "Odcedź ziemniaki i odparuj je chwilę w gorącym garnku. Utłucz na gładkie puree z gorącym mlekiem i 30 g masła, dopraw solą."]},
+  {"timer": null,
+   "en": ["Serve", "Cut the eggs in half. Divide the mash between 4 plates, set 4 egg halves on each and spoon over plenty of warm sauce. Scatter with the dill and serve at once."],
+   "pl": ["Podaj", "Przekrój jajka na pół. Rozłóż puree na 4 talerze, na każdym ułóż 4 połówki i polej je obficie ciepłym sosem. Posyp koperkiem i od razu podawaj."]}
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "slug": "boczniaki-panierowane",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 40, "rest": 0},
+ "serves": 4,
+ "kcal_est": 590,
+ "en": {
+  "title": "Breaded oyster mushrooms",
+  "subtitle": "Pan-fried like a Polish schabowy, with dill potatoes and sauerkraut salad",
+  "cuisine": "Polish",
+  "tags": ["mushrooms", "fried", "weeknight", "family dinner"],
+  "intro": "Large oyster mushrooms get the treatment Poles usually keep for a pork cutlet: flour, egg, breadcrumbs and a hot pan. The caps are naturally flat, so there is nothing to pound, and inside the crisp coating they stay juicy and pleasantly chewy. Potatoes with dill and a sharp sauerkraut salad complete the plate.",
+  "chef_tip": "Salt the caps only just before coating them. Salted earlier, they release water and the breadcrumbs slide off in the pan.",
+  "make_ahead": "The salad can be made a few hours ahead. Leftover cutlets keep for 2 days in the fridge and crisp up in 8 minutes at 180°C fan; they are good cold in a sandwich too.",
+  "pairing": "Kefir or buttermilk, as with any breaded cutlet, or a light lager.",
+  "inspired_by": "Polish weekday dinners"
+ },
+ "pl": {
+  "title": "Boczniaki panierowane",
+  "subtitle": "Smażone jak schabowe, z ziemniakami z koperkiem i surówką z kiszonej kapusty",
+  "cuisine": "polska",
+  "tags": ["grzyby", "smażone", "na co dzień", "rodzinny obiad"],
+  "intro": "Duży kapelusz boczniaka jest płaski jak rozbity kotlet, więc aż się prosi o panierkę. Mąka, jajko, bułka, gorący tłuszcz i po kilku minutach na talerzu leży coś chrupiącego z wierzchu, soczystego i sprężystego w środku. Dodatki te same co do schabowego: ziemniaki z koperkiem i surówka.",
+  "chef_tip": "Sól kapelusze tuż przed panierowaniem. Posolone wcześniej puszczą wodę i bułka zsunie się z nich na patelni.",
+  "make_ahead": "Surówkę możesz zrobić kilka godzin wcześniej. Usmażone boczniaki postoją 2 dni w lodówce; w 180°C z termoobiegiem odzyskają chrupkość po 8 minutach. Na zimno są dobre do kanapki.",
+  "pairing": "Kefir albo maślanka, jak do schabowego, ewentualnie jasny lager.",
+  "inspired_by": "polski obiad na co dzień"
+ },
+ "ingredients": [
+  {"en": "For the mushrooms", "pl": "Boczniaki", "items": [
+   [600, "g", "oyster mushrooms", "large caps, 8–12 pieces", "boczniaki", "duże kapelusze, 8–12 sztuk"],
+   [1, "tsp", "fine sea salt", "plus more for the potatoes", "drobna sól morska", "i trochę do ziemniaków"],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [60, "g", "plain flour", "", "mąka pszenna", ""],
+   [2, "", "large eggs", "", "duże jajka", ""],
+   [120, "g", "breadcrumbs", "", "bułka tarta", ""],
+   [150, "ml", "rapeseed oil", "for frying", "olej rzepakowy", "do smażenia"]
+  ]},
+  {"en": "For the potatoes", "pl": "Ziemniaki", "items": [
+   [1000, "g", "potatoes", "peeled, halved if large", "ziemniaki", "obrane, większe przekrojone"],
+   [null, "", "water", "for the potatoes", "woda", "do ziemniaków"],
+   [20, "g", "unsalted butter", "", "masło", ""],
+   [10, "g", "fresh dill", "chopped", "koperek", "posiekany"]
+  ]},
+  {"en": "For the salad", "pl": "Surówka", "items": [
+   [300, "g", "sauerkraut", "lightly squeezed and chopped", "kiszona kapusta", "lekko odciśnięta i pokrojona"],
+   [1, "", "carrot", "coarsely grated", "marchewka", "starta na grubych oczkach"],
+   [1, "", "tart apple", "coarsely grated", "kwaśne jabłko", "starte na grubych oczkach"],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [1, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the salad", "Toss the sauerkraut with the carrot, apple, sugar and 1 tbsp of oil. If the cabbage is very sour, add another pinch of sugar. Leave the salad to stand while you cook the rest."],
+   "pl": ["Zrób surówkę", "Wymieszaj kapustę z marchewką, jabłkiem, cukrem i 1 łyżką oleju. Jeśli kapusta jest bardzo kwaśna, dosyp szczyptę cukru. Odstaw surówkę na czas gotowania reszty."]},
+  {"timer": 20,
+   "en": ["Boil the potatoes", "Cover the potatoes with cold water, add salt and bring to the boil. Cook for about 20 minutes, until tender. Drain, then toss with the butter and dill."],
+   "pl": ["Ugotuj ziemniaki", "Zalej ziemniaki zimną wodą, posól i zagotuj. Gotuj około 20 minut do miękkości. Odcedź i wymieszaj z masłem oraz koperkiem."]},
+  {"timer": null,
+   "en": ["Prepare the mushrooms", "Wipe the mushrooms with a damp cloth instead of washing them. Cut off the tough stems and press each cap flat with your palm. Small tears do not matter, the coating will hold them together."],
+   "pl": ["Przygotuj boczniaki", "Nie myj boczniaków, tylko przetrzyj je wilgotną ściereczką. Odetnij twarde trzony i rozpłaszcz kapelusze dłonią. Jeśli któryś się naderwie, nic nie szkodzi, panierka go sklei."]},
+  {"timer": null,
+   "en": ["Coat the caps", "Put the flour and the breadcrumbs on two plates and beat the eggs in a shallow bowl. Season the caps on both sides with the salt, pepper and paprika. Turn them in the flour, then the egg, then the breadcrumbs, pressing the crumbs into the gills."],
+   "pl": ["Opanieruj", "Na jeden talerz wsyp mąkę, na drugi bułkę tartą, a w głębokim talerzu roztrzep jajka. Oprósz kapelusze z obu stron solą, pieprzem i papryką. Obtaczaj je w mące, jajku i bułce, którą dobrze dociśnij do blaszek."]},
+  {"timer": 15,
+   "en": ["Fry until golden", "Heat half of the 150 ml of oil in a wide pan to about 170°C; a breadcrumb should sizzle at once. Fry the mushrooms in batches for 3 minutes on each side over medium heat, until deep golden. Top up with the remaining oil between batches."],
+   "pl": ["Usmaż na złoto", "Na szerokiej patelni rozgrzej połowę ze 150 ml oleju do około 170°C; okruszek bułki ma od razu zaskwierczeć. Smaż boczniaki partiami na średnim ogniu, po 3 minuty z każdej strony, aż mocno się zrumienią. Między partiami dolewaj resztę oleju."]},
+  {"timer": null,
+   "en": ["Drain and serve", "Leave the mushrooms on a rack or kitchen paper for a minute so that the coating stays crisp. Serve straight away with the dill potatoes and the sauerkraut salad."],
+   "pl": ["Odsącz i podaj", "Odłóż boczniaki na minutę na kratkę lub ręcznik papierowy, żeby panierka nie nasiąkła tłuszczem. Podawaj od razu z ziemniakami i surówką."]}
+ ]
+}

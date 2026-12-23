@@ -1,0 +1,78 @@
+{
+ "slug": "pasztet-z-soczewicy",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 85, "rest": 600},
+ "serves": 10,
+ "kcal_est": 250,
+ "en": {
+  "title": "Red lentil pâté",
+  "subtitle": "A vegetarian loaf with carrot, celeriac, leek and marjoram, served cold in slices",
+  "cuisine": "Polish",
+  "tags": ["lentils", "make ahead", "oven", "budget"],
+  "intro": "Poles bake pasztet for Christmas and Easter, and this is the version for a table where not everyone eats meat. Red lentils cook down to a thick purée by themselves, while the vegetables are fried until their water is gone. Marjoram, nutmeg and allspice give it the flavour people expect from a pasztet.",
+  "chef_tip": "A wet mixture spoils this pâté. The lentils should be as thick as mashed potato and the vegetables fried until dry, otherwise the loaf will not slice. A spoonful of raw mixture should hold its shape.",
+  "make_ahead": "Bake it the day before, because it only slices cleanly once cold. It keeps for 4 days in the fridge, and slices can be frozen for 2 months.",
+  "pairing": "Rye bread, gherkins and tea; on a festive table, a dry cider.",
+  "inspired_by": "Polish festive table, meat-free version"
+ },
+ "pl": {
+  "title": "Pasztet z soczewicy",
+  "subtitle": "Z marchewką, selerem, porem i majerankiem, na zimno, do krojenia w plastry",
+  "cuisine": "polska",
+  "tags": ["soczewica", "do zrobienia wcześniej", "z piekarnika", "tanie"],
+  "intro": "Na świąteczny stół, przy którym ktoś nie je mięsa, i na kanapki przez resztę tygodnia. Czerwona soczewica sama rozgotowuje się na gęste puree, a warzywa smaży się tak długo, aż odparuje z nich woda. Majeranek, gałka i ziele angielskie doprawiają go jak prawdziwy pasztet.",
+  "chef_tip": "Pasztetowi szkodzi woda. Soczewica ma być gęsta jak puree ziemniaczane, a warzywa usmażone do sucha, inaczej plastry się rozpadną. Łyżka surowej masy powinna trzymać kształt.",
+  "make_ahead": "Upiecz go dzień wcześniej, bo ładnie kroi się dopiero zimny. W lodówce postoi 4 dni, a pokrojony w plastry możesz zamrozić na 2 miesiące.",
+  "pairing": "Żytni chleb, ogórki konserwowe i herbata, a od święta wytrawny cydr.",
+  "inspired_by": "świąteczny stół w wersji bez mięsa"
+ },
+ "ingredients": [
+  {"en": "For the pâté", "pl": "Pasztet", "items": [
+   [300, "g", "red lentils", "rinsed", "czerwona soczewica", "przepłukana"],
+   [650, "ml", "water", "", "woda", ""],
+   [4, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [1, "", "leek", "white part only, about 120 g, finely sliced", "por", "tylko biała część, ok. 120 g, w cienkich plasterkach"],
+   [2, "", "carrots", "coarsely grated, about 200 g in total", "marchewki", "starte na grubych oczkach, razem ok. 200 g"],
+   [150, "g", "celeriac", "coarsely grated", "seler korzeniowy", "starty na grubych oczkach"],
+   [1, "", "parsley root", "coarsely grated, about 80 g", "korzeń pietruszki", "starty na grubych oczkach, ok. 80 g"],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [1, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [0.5, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [0.5, "tsp", "ground allspice", "", "ziele angielskie mielone", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "", "large eggs", "", "duże jajka", ""],
+   [60, "g", "breadcrumbs", "", "bułka tarta", ""]
+  ]},
+  {"en": "For the tin and to serve", "pl": "Forma i podanie", "items": [
+   [10, "g", "unsalted butter", "for the tin", "masło", "do formy"],
+   [1, "tbsp", "breadcrumbs", "for the tin", "bułka tarta", "do formy"],
+   [2, "tbsp", "sunflower seeds", "for the top", "łuskany słonecznik", "na wierzch"],
+   [null, "", "grated horseradish", "or cranberry preserve, to serve", "chrzan tarty", "albo żurawina ze słoika, do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Cook the lentils", "Put the lentils and water in a pan, bring to the boil and skim off the foam. Simmer for 15–20 minutes, stirring often towards the end, until the lentils collapse into a thick purée with no loose water. Take off the heat and leave uncovered."],
+   "pl": ["Ugotuj soczewicę", "Zalej soczewicę wodą, zagotuj i zbierz pianę. Gotuj 15–20 minut na małym ogniu, pod koniec często mieszając, bo lubi przywrzeć. Ma się rozpaść na gęste puree, bez wody na dnie. Zdejmij z ognia i zostaw bez przykrycia."]},
+  {"timer": 17,
+   "en": ["Fry the vegetables", "Meanwhile heat the oil in a wide pan and soften the onion and leek for 5 minutes. Add the carrots, celeriac and parsley root and fry over medium heat for 12 minutes, stirring, until soft and dry. Stir in the garlic for the last minute."],
+   "pl": ["Usmaż warzywa", "Tymczasem rozgrzej olej na szerokiej patelni i smaż cebulę z porem 5 minut, aż się zeszklą. Dodaj marchewki, seler i pietruszkę. Smaż na średnim ogniu 12 minut, mieszając, aż zmiękną i nie będą już puszczać wody. W ostatniej minucie dorzuć czosnek."]},
+  {"timer": null,
+   "en": ["Season the mixture", "Mix the lentils and vegetables in a large bowl with the marjoram, nutmeg, allspice, pepper and salt. For a smoother pâté, blend half the mixture. Taste now, before the eggs go in, and leave until just warm."],
+   "pl": ["Dopraw masę", "W dużej misce połącz soczewicę z warzywami, majerankiem, gałką, zielem angielskim, pieprzem i solą. Jeśli wolisz gładszy pasztet, zmiksuj połowę masy. Spróbuj teraz, póki nie ma w niej surowych jajek, i odstaw, aż będzie tylko lekko ciepła."]},
+  {"timer": null,
+   "en": ["Bind it", "Heat the oven to 170°C fan. Stir the eggs and the 60 g of breadcrumbs into the mixture and leave for 5 minutes, so that the crumbs swell. Butter a 25 × 11 cm loaf tin and coat it with 1 tbsp of breadcrumbs."],
+   "pl": ["Dodaj jajka i bułkę", "Nagrzej piekarnik do 170°C z termoobiegiem. Wmieszaj do masy jajka i 60 g bułki tartej, odstaw na 5 minut, żeby bułka napęczniała. Keksówkę 25 × 11 cm wysmaruj masłem i wysyp 1 łyżką bułki tartej."]},
+  {"timer": 60,
+   "en": ["Bake", "Press the mixture into the tin so that no air pockets remain, smooth the top and scatter with the sunflower seeds. Bake for 60 minutes, until browned, firm in the middle and starting to come away from the sides."],
+   "pl": ["Upiecz", "Przełóż masę do formy i dociśnij łyżką, żeby nie zostały w niej dziury. Wyrównaj wierzch i posyp słonecznikiem. Piecz 60 minut, aż pasztet się zrumieni, zetnie w środku i zacznie odchodzić od ścianek."]},
+  {"timer": null,
+   "en": ["Cool and slice", "Cool in the tin for 2 hours, then cover and chill for at least 8 hours. Turn out, cut into 10 thick slices with a sharp knife and serve with horseradish or cranberry preserve."],
+   "pl": ["Wystudź i pokrój", "Studź w formie 2 godziny, potem przykryj i wstaw do lodówki na co najmniej 8 godzin. Wyjmij z formy, pokrój ostrym nożem na 10 grubych plastrów i podaj z chrzanem lub żurawiną."]}
+ ]
+}

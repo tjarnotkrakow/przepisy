@@ -1,0 +1,77 @@
+{
+ "slug": "carrillada",
+ "category": "Main",
+ "country": "Spain",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 165, "rest": 0},
+ "serves": 4,
+ "kcal_est": 780,
+ "en": {
+  "title": "Carrillada",
+  "subtitle": "Andalusian pork cheeks braised in red wine, with olive oil mash",
+  "cuisine": "Spanish",
+  "tags": ["pork", "slow-cooked", "sauce", "make ahead"],
+  "intro": "Pork cheeks are small, hard-working muscles, and after two hours in wine they are soft enough to cut with a spoon. In the bars of Seville they come as a tapa, one piece in a little dish with a few fried potatoes. The sauce has no flour: the onion and carrot from the pan are blended back into it, and cumin and paprika give it its southern flavour.",
+  "chef_tip": "Ask for cheeks already trimmed (policzki wieprzowe in Poland), or cut off the silvery membrane yourself, as it never softens. Beef cheeks work too, but they need 3–4 hours and an extra 200 ml of stock.",
+  "make_ahead": "The cheeks keep for 3 days in the fridge in their sauce and are better on the second day. They also freeze well, without the mash.",
+  "pairing": "A glass of dry oloroso, or the red wine used in the pan.",
+  "inspired_by": "tapas bars of Seville"
+ },
+ "pl": {
+  "title": "Carrillada",
+  "subtitle": "Andaluzyjskie policzki wieprzowe w czerwonym winie, z purée ziemniaczanym na oliwie",
+  "cuisine": "hiszpańska",
+  "tags": ["wieprzowina", "długo gotowane", "z sosem", "do zrobienia wcześniej"],
+  "intro": "Policzki to małe, mocno pracujące mięśnie, które po dwóch godzinach w winie da się kroić łyżką. W barach Sewilli podaje się je jako tapas: jeden kawałek na małym talerzyku i kilka smażonych ziemniaków. W sosie nie ma mąki. Zagęszcza go zmiksowana cebula z marchewką, a kumin i papryka nadają mu andaluzyjski smak.",
+  "chef_tip": "Policzki wieprzowe najlepiej zamówić u rzeźnika, już oczyszczone. Jeśli nie są, odetnij srebrzystą błonę, bo nigdy nie zmięknie. Możesz też wziąć policzki wołowe, ale wtedy duś je 3–4 godziny i dolej 200 ml bulionu.",
+  "make_ahead": "W sosie wytrzymają w lodówce 3 dni i drugiego dnia są jeszcze lepsze. Dobrze się też mrożą, ale bez purée.",
+  "pairing": "Kieliszek wytrawnego oloroso albo to samo czerwone wino, które poszło do garnka.",
+  "inspired_by": "bary tapas w Sewilli"
+ },
+ "ingredients": [
+  {"en": "Pork cheeks", "pl": "Policzki", "items": [
+   [1000, "g", "pork cheeks", "trimmed, about 8 pieces", "policzki wieprzowe", "oczyszczone, ok. 8 sztuk"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [2, "", "onions", "chopped", "cebule", "posiekane"],
+   [2, "", "carrots", "sliced", "marchewki", "w plasterkach"],
+   [4, "", "garlic cloves", "sliced", "ząbki czosnku", "w plasterkach"],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [0.5, "tsp", "ground cumin", "", "kmin rzymski mielony (kumin)", ""],
+   [400, "ml", "dry red wine", "", "czerwone wino wytrawne", ""],
+   [300, "ml", "chicken stock", "", "bulion drobiowy", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "Mash", "pl": "Purée", "items": [
+   [800, "g", "floury potatoes", "peeled, in large chunks", "ziemniaki mączyste", "obrane, w dużych kawałkach"],
+   [1, "tsp", "fine sea salt", "for the cooking water", "drobna sól morska", "do gotowania ziemniaków"],
+   [120, "ml", "whole milk", "hot", "mleko 3,2%", "gorące"],
+   [3, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Brown the cheeks", "Pat the cheeks dry and season with 1½ tsp salt and some pepper. Heat 3 tbsp olive oil in a wide casserole and brown them whole for 4–5 minutes on each side. Move to a plate."],
+   "pl": ["Obsmaż policzki", "Osusz policzki, posól 1½ łyżeczki soli i oprósz pieprzem. W szerokim garnku rozgrzej 3 łyżki oliwy i obsmaż je w całości, po 4–5 minut z każdej strony. Przełóż na talerz."]},
+  {"timer": 15,
+   "en": ["Soften the vegetables", "Add the onions and carrots to the same fat and cook over medium heat for 13 minutes, until golden. Add the garlic, paprika and cumin and stir for 1–2 minutes; do not let the paprika burn."],
+   "pl": ["Podsmaż warzywa", "Na tym samym tłuszczu smaż cebulę i marchewkę 13 minut na średnim ogniu, aż się zezłocą. Dodaj czosnek, paprykę i kumin i mieszaj 1–2 minuty. Pilnuj, żeby papryka się nie przypaliła."]},
+  {"timer": 5,
+   "en": ["Reduce the wine", "Pour in the red wine, scrape up everything stuck to the bottom and boil for 5 minutes, until about a third has evaporated."],
+   "pl": ["Odparuj wino", "Wlej wino, zeskrob to, co przywarło do dna, i gotuj na dużym ogniu 5 minut, aż odparuje mniej więcej jedna trzecia."]},
+  {"timer": 120,
+   "en": ["Braise the cheeks", "Return the cheeks with their juices and add the stock and bay leaves. Cover and simmer very gently for 2 hours, turning them once. They are ready when a spoon goes through without effort."],
+   "pl": ["Duś do miękkości", "Włóż policzki razem z sokiem, wlej bulion i dodaj liście laurowe. Przykryj i duś na bardzo małym ogniu 2 godziny, w połowie odwróć. Są gotowe, gdy łyżka wchodzi w mięso bez oporu."]},
+  {"timer": 25,
+   "en": ["Make the mash", "For the last 25 minutes boil the potatoes in water with 1 tsp salt until soft. Drain, leave to steam dry for a minute and mash with the hot milk. Beat in 3 tbsp extra virgin olive oil."],
+   "pl": ["Zrób purée", "Na 25 minut przed końcem ugotuj ziemniaki do miękkości w wodzie z 1 łyżeczką soli. Odcedź, daj im minutę odparować i utłucz z gorącym mlekiem. Na koniec wmieszaj 3 łyżki oliwy extra virgin."]},
+  {"timer": 10,
+   "en": ["Blend the sauce", "Lift out the cheeks and discard the bay leaves. Blend the sauce until smooth and boil it uncovered for 5–10 minutes, until it coats the back of a spoon. Taste, adjust the pepper and salt, and warm the cheeks in the sauce."],
+   "pl": ["Zmiksuj sos", "Wyjmij policzki i wyrzuć liście laurowe. Zmiksuj sos na gładko i gotuj bez przykrycia 5–10 minut, aż będzie oblepiał łyżkę. Spróbuj, w razie potrzeby dopraw solą i pieprzem, i podgrzej w nim mięso."]},
+  {"timer": null,
+   "en": ["Serve", "Spoon the mash onto warm plates, set two cheeks on each and pour over the sauce."],
+   "pl": ["Podaj", "Nałóż purée na podgrzane talerze, na każdym połóż dwa policzki i polej sosem."]}
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "slug": "oponki-serowe",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 40, "cook": 25, "rest": 20},
+ "serves": 10,
+ "kcal_est": 440,
+ "en": {
+  "title": "Polish curd cheese ring doughnuts (oponki)",
+  "subtitle": "Soft fried rings of twaróg dough, dusted with icing sugar",
+  "cuisine": "Polish",
+  "tags": ["carnival", "fried", "cheese"],
+  "intro": "Oponki, “little tyres”, are what you fry on Fat Thursday when there is no time for yeast. Curd cheese keeps the dough moist and gives it a faint tang, bicarbonate of soda makes it rise, and the first batch is ready in a little over an hour. The holes go into the oil too, and are usually eaten before anyone sits down.",
+  "chef_tip": "Keep the oil at 170–175°C. In cooler oil the rings soak up fat, and in hotter oil they brown before the middle is done. Fry one ring first and break it open to check.",
+  "make_ahead": "Eat them the same day. You can make the dough in the morning and keep it wrapped in the fridge for up to 6 hours; roll it out cold.",
+  "pairing": "Strong tea without sugar, or coffee with milk.",
+  "inspired_by": "Polish home frying for Fat Thursday"
+ },
+ "pl": {
+  "title": "Oponki serowe",
+  "subtitle": "Smażone krążki z ciasta twarogowego, bez drożdży, oprószone cukrem pudrem",
+  "cuisine": "polska",
+  "tags": ["karnawał", "smażone", "ser"],
+  "intro": "Ratunek na tłusty czwartek, kiedy nie ma czasu na drożdże. Ciasto z twarogu zagniata się jak na kopytka, wykrawa szklanką i kieliszkiem, a po godzinie z kawałkiem pierwsze oponki stygną już na papierze. Są miękkie i lekko kwaskowe. Kulki ze środka też się smaży i zwykle to one znikają pierwsze.",
+  "chef_tip": "Pilnuj, żeby olej miał 170–175°C. W chłodniejszym oponki nasiąkną tłuszczem, w gorętszym zbrązowieją, zanim środek się usmaży. Najpierw usmaż jedną na próbę i ją przełam.",
+  "make_ahead": "Zjedz je tego samego dnia. Ciasto możesz zagnieść rano i trzymać zawinięte w lodówce do 6 godzin. Wałkuj je zimne.",
+  "pairing": "Mocna herbata bez cukru albo kawa z mlekiem.",
+  "inspired_by": "domowe smażenie na tłusty czwartek"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "twaróg", "semi-fat, well drained", "twaróg półtłusty", "dobrze odsączony"],
+   [450, "g", "plain flour", "plus a little for the board", "mąka pszenna", "typ 450 lub 500, i trochę do podsypania"],
+   [1, "tsp", "bicarbonate of soda", "level", "soda oczyszczona", "płaska"],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [4, "", "egg yolks", "", "żółtka", ""],
+   [150, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [80, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [1, "tbsp", "vodka", "or white vinegar", "wódka", "albo ocet spirytusowy"]
+  ]},
+  {"en": "For frying and dusting", "pl": "Smażenie i posypanie", "items": [
+   [1000, "ml", "rapeseed oil", "for deep frying", "olej rzepakowy", "do głębokiego smażenia"],
+   [4, "tbsp", "icing sugar", "", "cukier puder", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mince the cheese", "Mince the twaróg twice or press it through a potato ricer. Mix with the egg yolks, sour cream, caster sugar, vanilla extract and vodka until there are no large lumps."],
+   "pl": ["Zmiel twaróg", "Twaróg zmiel dwa razy albo przeciśnij przez praskę do ziemniaków. Wymieszaj z żółtkami, śmietaną, drobnym cukrem, ekstraktem waniliowym i wódką, aż znikną większe grudki."]},
+  {"timer": 20,
+   "en": ["Bring the dough together", "Sift in the flour, bicarbonate of soda and salt. Knead briefly, just until smooth; the dough should be soft and slightly sticky. Wrap and chill for 20 minutes, which makes it easier to roll."],
+   "pl": ["Zagnieć ciasto", "Przesiej do masy mąkę z sodą i solą. Zagniataj krótko, tylko do połączenia. Ciasto ma być miękkie i trochę lepkie. Zawiń je i wstaw na 20 minut do lodówki, będzie się łatwiej wałkować."]},
+  {"timer": null,
+   "en": ["Cut out the rings", "Roll out the dough 1 cm thick on a floured board. Cut out circles with a 6.5 cm glass and a hole in each with a 2.5 cm shot glass or cutter. Reroll the scraps. You should have about 30 rings and as many holes. Brush off loose flour, which would burn in the oil."],
+   "pl": ["Wykrój oponki", "Rozwałkuj ciasto na podsypanej stolnicy na grubość 1 cm. Wykrawaj krążki szklanką o średnicy 6,5 cm, a w nich dziurki małym kieliszkiem, około 2,5 cm. Skrawki zagnieć jeszcze raz. Wyjdzie około 30 oponek i tyle samo kulek. Strzepnij z nich nadmiar mąki, bo przypali się w oleju."]},
+  {"timer": null,
+   "en": ["Heat the oil", "Pour the rapeseed oil into a wide, heavy pan, no more than half full, and heat to 175°C. Without a thermometer, drop in a scrap of dough: it should rise almost at once and sizzle steadily."],
+   "pl": ["Rozgrzej olej", "Wlej olej do szerokiego garnka z grubym dnem, najwyżej do połowy wysokości, i rozgrzej do 175°C. Jeśli nie masz termometru, wrzuć skrawek ciasta. Powinien prawie od razu wypłynąć i równo skwierczeć."]},
+  {"timer": 20,
+   "en": ["Fry in batches", "Fry 6 rings at a time for 1.5–2 minutes on each side, until evenly golden brown. Lift out with a slotted spoon and drain on kitchen paper. Let the oil heat up again before the next batch. Fry the holes last, for about 2 minutes, turning them often."],
+   "pl": ["Usmaż partiami", "Smaż po 6 oponek naraz, 1,5–2 minuty z każdej strony, na równy, złotobrązowy kolor. Wyjmij łyżką cedzakową i osącz na ręczniku papierowym. Przed następną partią poczekaj, aż olej znów się rozgrzeje. Kulki smaż na końcu, około 2 minut, często je obracając."]},
+  {"timer": null,
+   "en": ["Dust and serve", "Leave the oponki until barely warm, then dust thickly with the icing sugar. On hot rings the sugar melts and disappears."],
+   "pl": ["Oprósz cukrem", "Poczekaj, aż oponki będą ledwo ciepłe, i dopiero wtedy obficie oprósz je cukrem pudrem. Na gorących cukier się rozpuści."]}
+ ]
+}

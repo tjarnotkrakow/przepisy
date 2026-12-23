@@ -1,0 +1,70 @@
+{
+ "slug": "moskole",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 35, "cook": 65, "rest": 40},
+ "serves": 6,
+ "kcal_est": 480,
+ "en": {
+  "title": "Moskole",
+  "subtitle": "Thick potato flatbreads from Podhale, baked in a dry pan and served with garlic butter",
+  "cuisine": "Polish",
+  "tags": ["potatoes", "flatbread", "comfort food"],
+  "intro": "In the Tatra foothills these went straight onto the hot plate of the kitchen stove, with no fat at all. A heavy dry pan does the same job: brown, slightly smoky spots outside, soft potato inside. Split one while it is hot, put garlic butter in the middle and add salty bryndza.",
+  "chef_tip": "Use floury potatoes and let them steam dry before mashing. The wetter the potato, the more flour it takes, and too much flour makes moskole rubbery.",
+  "make_ahead": "Boil and mash the potatoes a day ahead, but mix in the flour only just before baking, because the dough goes slack as it stands. Leftover moskole keep for a day in the fridge and reheat well in a dry pan.",
+  "pairing": "Buttermilk or soured milk; in winter, black tea with raspberry syrup.",
+  "inspired_by": "mountain farmhouse cooking of Podhale"
+ },
+ "pl": {
+  "title": "Moskole",
+  "subtitle": "Grube placki z gotowanych ziemniaków, pieczone bez tłuszczu i podane z masłem czosnkowym",
+  "cuisine": "polska",
+  "tags": ["ziemniaki", "placki", "comfort food"],
+  "intro": "Na Podhalu moskole piekło się prosto na blasze kuchennego pieca, bez kropli tłuszczu. W domu wystarczy ciężka, sucha patelnia: placki łapią na niej ciemne plamki, a w środku zostają miękkie. Rozerwij gorącego moskola, włóż do środka masło czosnkowe i dorzuć trochę bryndzy.",
+  "chef_tip": "Wybierz mączyste ziemniaki (typ C) i dobrze je odparuj. Im bardziej mokre, tym więcej mąki wciągną, a od nadmiaru mąki moskole robią się gumowate.",
+  "make_ahead": "Ziemniaki możesz ugotować i utłuc dzień wcześniej, ale mąkę dodaj dopiero przed pieczeniem, bo ciasto szybko rzednie. Upieczone placki wytrzymają dobę w lodówce. Odgrzej je na suchej patelni.",
+  "pairing": "Maślanka albo zsiadłe mleko, a zimą herbata z sokiem malinowym.",
+  "inspired_by": "góralska kuchnia Podhala"
+ },
+ "ingredients": [
+  {"en": "Dough", "pl": "Ciasto", "items": [
+   [1000, "g", "floury potatoes", "weighed unpeeled", "ziemniaki mączyste", "waga przed obraniem"],
+   [2000, "ml", "water", "for the potatoes", "woda", "do gotowania ziemniaków"],
+   [2.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [340, "g", "plain flour", "40 g of it for shaping", "mąka pszenna", "typ 500, w tym 40 g do podsypania"],
+   [1, "", "egg", "", "jajko", ""]
+  ]},
+  {"en": "Garlic butter and topping", "pl": "Masło czosnkowe i dodatki", "items": [
+   [100, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [10, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [100, "g", "bryndza", "crumbled", "bryndza", "pokruszona"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Boil the potatoes", "Peel the potatoes, cut them into even pieces and cover with the water. Add 1 tsp salt, bring to the boil and cook for 20–25 minutes, until a knife slides in easily. Drain, return to the hot pan and shake over low heat for a minute to dry them."],
+   "pl": ["Ugotuj ziemniaki", "Ziemniaki obierz, pokrój na równe kawałki i zalej wodą. Dodaj 1 łyżeczkę soli i gotuj 20–25 minut od zagotowania, aż nóż będzie w nie łatwo wchodził. Odcedź i przez chwilę odparuj w garnku na małym ogniu, potrząsając nim."]},
+  {"timer": 40,
+   "en": ["Mash and cool", "Mash the potatoes while they are hot, or put them through a ricer, until there are no lumps. Spread the mash out in a wide bowl and leave for about 40 minutes, until cool."],
+   "pl": ["Utłucz i wystudź", "Gorące ziemniaki utłucz albo przeciśnij przez praskę, tak żeby nie było grudek. Rozłóż je w szerokiej misce i zostaw na około 40 minut, aż wystygną."]},
+  {"timer": null,
+   "en": ["Make the garlic butter", "Mash the soft butter with the garlic, parsley and 0.25 tsp salt. Keep it at room temperature so that it melts quickly on the hot flatbreads."],
+   "pl": ["Utrzyj masło z czosnkiem", "Miękkie masło rozetrzyj z czosnkiem, natką i 0,25 łyżeczki soli. Nie chowaj go do lodówki, wtedy od razu roztopi się na gorących plackach."]},
+  {"timer": null,
+   "en": ["Mix the dough", "Add 300 g of the flour, the egg and the remaining 1.25 tsp salt to the cold potatoes. Work together quickly by hand, only until the dough holds. It should be soft and slightly sticky; long kneading makes it wet."],
+   "pl": ["Zagnieć ciasto", "Do zimnych ziemniaków dodaj 300 g mąki, jajko i pozostałe 1,25 łyżeczki soli. Zagnieć szybko, tylko do połączenia składników. Ciasto ma być miękkie i trochę się kleić, a od długiego wyrabiania zrobi się rzadkie."]},
+  {"timer": null,
+   "en": ["Shape the rounds", "Dust the worktop with the remaining 40 g of flour. Divide the dough into 12 pieces, roll them into balls and pat each into a round about 10 cm across and 1 cm thick. Brush off loose flour, which would burn in the pan."],
+   "pl": ["Uformuj placki", "Blat podsyp resztą mąki (40 g). Podziel ciasto na 12 części, zrób z nich kulki i rozpłaszcz dłonią na placki o średnicy około 10 cm i grubości 1 cm. Strzepnij nadmiar mąki, bo przypaliłby się na patelni."]},
+  {"timer": 39,
+   "en": ["Bake in a dry pan", "Heat a heavy frying pan over medium heat, without fat. Bake 4 moskole at a time for 6–7 minutes on each side, until they have dark brown spots and feel firm in the middle. Turn the heat down if they colour too fast. Keep the finished ones warm in a cloth."],
+   "pl": ["Upiecz na sucho", "Rozgrzej na średnim ogniu ciężką patelnię, bez tłuszczu. Piecz po 4 moskole, 6–7 minut z każdej strony, aż będą miały ciemnobrązowe plamki, a środek zrobi się sprężysty. Jeśli rumienią się za szybko, zmniejsz ogień. Gotowe zawijaj w ściereczkę, żeby nie wystygły."]},
+  {"timer": null,
+   "en": ["Serve hot", "Split the moskole or leave them whole, spread with the garlic butter and scatter with the bryndza. Eat at once, two each."],
+   "pl": ["Podaj gorące", "Posmaruj moskole masłem czosnkowym, po wierzchu albo w środku, i posyp bryndzą. Jedz od razu, po dwa na osobę."]}
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "slug": "zajac-w-smietanie",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 50, "cook": 150, "rest": 2880},
+ "serves": 4,
+ "kcal_est": 650,
+ "en": {
+  "title": "Hare in sour cream",
+  "subtitle": "Buttermilk-marinated saddle and legs, larded, roasted and finished in cream sauce",
+  "cuisine": "Polish",
+  "tags": ["game", "roast", "festive", "sauce"],
+  "intro": "Hare is dark, lean and stronger in taste than any rabbit. Two days in buttermilk make it milder, thin strips of pork fat keep it from drying out, and slow roasting under a lid does the rest. The pan juices and sour cream turn into a sauce with juniper and a little lemon. Old Polish cookery books serve it with hot grated beetroot, and nothing suits it better.",
+  "chef_tip": "Ask the butcher for saddle and hind legs, sold frozen from late autumn, and thaw them slowly in the fridge. Run your fingers over the meat before cooking: there may be shot or bone splinters in it.",
+  "make_ahead": "The finished dish keeps for 2 days in the fridge. Reheat it covered, over a low heat, with a few spoonfuls of stock, and do not let the sauce boil hard.",
+  "pairing": "A medium-bodied red such as pinot noir, or blackcurrant juice diluted with water.",
+  "inspired_by": "Old Polish hunting cuisine"
+ },
+ "pl": {
+  "title": "Zając w śmietanie",
+  "subtitle": "Comber i udka marynowane w maślance, szpikowane słoniną i pieczone powoli",
+  "cuisine": "polska",
+  "tags": ["dziczyzna", "pieczeń", "na święta", "z sosem"],
+  "intro": "Mięso zająca jest ciemne, chude i ma mocny smak dziczyzny. Dwie doby w maślance go łagodzą, słonina chroni je przed wyschnięciem, a resztę robi długie pieczenie w niskiej temperaturze. Na końcu sos spod mięsa łączy się ze śmietaną, jałowcem i odrobiną cytryny. Do tego gorące buraczki, jak każą stare książki kucharskie.",
+  "chef_tip": "Comber i udka kupisz mrożone, najłatwiej od późnej jesieni. Rozmrażaj je powoli w lodówce. Przed pieczeniem przesuń palcami po mięsie i sprawdź, czy nie został w nim śrut albo odłamki kości.",
+  "make_ahead": "Gotowe danie postoi 2 dni w lodówce. Podgrzewaj je pod przykryciem na małym ogniu, z kilkoma łyżkami bulionu, i nie doprowadzaj sosu do mocnego wrzenia.",
+  "pairing": "Niezbyt ciężkie czerwone wino, na przykład pinot noir, albo sok z czarnej porzeczki z wodą.",
+  "inspired_by": "staropolska kuchnia myśliwska"
+ },
+ "ingredients": [
+  {"en": "For the marinade", "pl": "Marynata", "items": [
+   [1400, "g", "hare", "saddle and 2 hind legs, thawed if frozen", "zając", "comber i 2 tylne udka; mrożone wcześniej rozmroź"],
+   [1000, "ml", "buttermilk", "", "maślanka", ""],
+   [1, "", "onion", "sliced", "cebula", "pokrojona w plastry"],
+   [6, "", "juniper berries", "crushed", "jagód jałowca", "rozgniecionych"],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""]
+  ]},
+  {"en": "For roasting", "pl": "Pieczenie", "items": [
+   [100, "g", "pork back fat", "smoked if possible", "słonina", "najlepiej wędzona"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [2, "", "onions", "about 250 g in total, sliced", "cebule", "razem ok. 250 g, pokrojone w półplasterki"],
+   [4, "", "juniper berries", "crushed", "jagody jałowca", "rozgniecione"],
+   [300, "ml", "beef stock", "hot", "bulion wołowy", "gorący"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [250, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [1, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "beetroot", "cooked, grated and heated with butter", "buraki", "ugotowane, starte i podgrzane z masłem"],
+   [null, "", "potatoes", "boiled", "ziemniaki", "z wody"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 2880,
+   "en": ["Marinate for two days", "Trim the thin silvery membrane off the hare. Put the meat in a deep dish with the sliced onion, 6 juniper berries, allspice and bay leaves, and pour over the buttermilk so that it is covered. Keep in the fridge for 48 hours, turning the pieces once a day."],
+   "pl": ["Zamarynuj", "Obierz mięso z cienkich srebrzystych błonek. Włóż je do głębokiego naczynia razem z cebulą, 6 jagodami jałowca, zielem angielskim i liśćmi laurowymi, i zalej maślanką tak, żeby je przykryła. Trzymaj w lodówce 48 godzin, raz dziennie obracając kawałki."]},
+  {"timer": null,
+   "en": ["Lard the meat", "Cut half the back fat into thin strips and freeze them for 20 minutes to firm up. Lift the hare out, discard the marinade and pat the meat dry. Pierce it along the grain with a narrow knife and push in the strips every 3 cm. Rub with the salt and pepper."],
+   "pl": ["Naszpikuj słoniną", "Połowę słoniny pokrój w cienkie słupki i włóż na 20 minut do zamrażarki, żeby stwardniały. Wyjmij zająca, marynatę wylej, a mięso osusz. Nakłuwaj je wąskim nożem wzdłuż włókien i co 3 cm wciskaj słupek słoniny. Natrzyj solą i pieprzem."]},
+  {"timer": 20,
+   "en": ["Brown the pieces", "Heat the oven to 150°C fan. Dice the rest of the back fat and melt it slowly with the butter in a roasting pan or wide casserole. Brown the legs and saddle for about 10 minutes, then lift them out and fry the 2 sliced onions in the same fat for 10 minutes, until golden."],
+   "pl": ["Obsmaż mięso i cebulę", "Nagrzej piekarnik do 150°C z termoobiegiem. Resztę słoniny pokrój w kostkę i powoli wytop z masłem w brytfannie lub szerokim żeliwnym garnku. Obsmażaj udka i comber około 10 minut, wyjmij, a na tym samym tłuszczu przez 10 minut smaż na złoto 2 pokrojone cebule."]},
+  {"timer": 60,
+   "en": ["Roast the legs first", "Lay the legs on the onions, add the other 4 juniper berries and the hot stock, cover tightly and roast for 60 minutes. The legs need longer than the saddle, so keep the saddle in the fridge for now."],
+   "pl": ["Najpierw upiecz udka", "Ułóż udka na cebuli, dorzuć pozostałe 4 jagody jałowca, wlej gorący bulion i szczelnie przykryj. Piecz 60 minut. Comber mięknie szybciej, więc na razie wstaw go do lodówki."]},
+  {"timer": 45,
+   "en": ["Add the saddle", "Put the saddle in the pan, baste everything with the juices, cover and roast for 45 minutes more. The meat should come away from the leg bone easily and reach 74°C at the thickest point. An old hare may need another 30 minutes."],
+   "pl": ["Dołóż comber", "Włóż comber do brytfanny, polej wszystko sosem, przykryj i piecz jeszcze 45 minut. Mięso udek powinno łatwo odchodzić od kości, a w najgrubszym miejscu mieć 74°C. Stary zając może potrzebować dodatkowych 30 minut."]},
+  {"timer": 15,
+   "en": ["Finish with cream", "Whisk the sour cream with the flour until smooth, then loosen it with a few spoonfuls of the hot juices. Pour it around the meat, stir it into the sauce and return the pan to the oven, uncovered, for 15 minutes, basting twice."],
+   "pl": ["Dodaj śmietanę", "Rozmieszaj śmietanę z mąką na gładko i zahartuj kilkoma łyżkami gorącego sosu. Wlej ją do brytfanny i połącz z sosem spod pieczeni. Wstaw bez przykrycia na 15 minut do piekarnika i dwa razy polej w tym czasie mięso."]},
+  {"timer": null,
+   "en": ["Season and carve", "Lift out the meat. Stir the lemon juice into the sauce, taste for salt and strain if you want it smooth. Cut the saddle off the bone in thick slices, divide the legs, and serve in the sauce with potatoes and hot grated beetroot."],
+   "pl": ["Dopraw i podziel", "Wyjmij mięso. Dodaj do sosu sok z cytryny, spróbuj, czy nie trzeba soli, i przetrzyj przez sito, jeśli wolisz gładki. Comber zdejmij z kości i pokrój w grube plastry, udka podziel. Podaj w sosie, z ziemniakami i gorącymi buraczkami."]}
+ ]
+}

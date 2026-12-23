@@ -1,0 +1,71 @@
+{
+ "slug": "swiezonka-podlaska",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 130, "rest": 0},
+ "serves": 6,
+ "kcal_est": 650,
+ "en": {
+  "title": "Podlasie świeżonka",
+  "subtitle": "Fresh pork and onions braised in their own fat, eaten with rye bread",
+  "cuisine": "Polish",
+  "tags": ["pork", "one pot", "family dinner", "comfort food"],
+  "intro": "On the day a pig was slaughtered, this was the first thing to reach the table: fresh meat straight into the pan, with no marinade and no flour. Three cuts do three jobs. Jowl gives the fat, neck stays juicy and shoulder is leaner and meatier. After an hour and a half with onions, the juices are thick enough to mop up with bread.",
+  "chef_tip": "Brown the meat in batches and give it room. If the pan is crowded, the pork stews in its own water and the gravy stays pale.",
+  "make_ahead": "It keeps for 3 days in the fridge, under its own layer of fat, and is just as good reheated. It also freezes well for up to 3 months.",
+  "pairing": "Bread kvass or a light lager; a small glass of chilled vodka is the old custom.",
+  "inspired_by": "pig-slaughter day in the villages of Podlasie"
+ },
+ "pl": {
+  "title": "Świeżonka podlaska",
+  "subtitle": "Łopatka, karkówka i podgardle duszone z cebulą we własnym tłuszczu",
+  "cuisine": "polska",
+  "tags": ["wieprzowina", "z jednego garnka", "rodzinny obiad", "comfort food"],
+  "intro": "Pierwsze danie po świniobiciu: świeże mięso od razu na patelnię, bez marynaty i bez mąki. Podgardle daje tłuszcz, karkówka zostaje soczysta, a łopatka daje więcej chudego mięsa. Po półtorej godziny duszenia z cebulą sos robi się tak gęsty, że najlepiej zbierać go kromką żytniego chleba.",
+  "chef_tip": "Obsmażaj mięso partiami, żeby kawałki się nie stykały. Stłoczone puści wodę, zacznie się gotować, a sos wyjdzie blady.",
+  "make_ahead": "W lodówce, pod warstwą zastygłego tłuszczu, postoi 3 dni i po odgrzaniu jest równie dobra. Można ją też zamrozić, najdłużej na 3 miesiące.",
+  "pairing": "Kwas chlebowy albo jasne piwo, a po staremu – kieliszek zimnej wódki.",
+  "inspired_by": "świniobicie na podlaskiej wsi"
+ },
+ "ingredients": [
+  {"en": "For the pork", "pl": "Świeżonka", "items": [
+   [250, "g", "pork jowl", "skinless, or raw pork belly", "podgardle wieprzowe", "bez skóry; może być surowy boczek"],
+   [500, "g", "pork shoulder", "", "łopatka wieprzowa", ""],
+   [500, "g", "pork neck", "", "karkówka wieprzowa", ""],
+   [3, "", "onions", "about 400 g in total, cut into thick wedges", "cebule", "razem ok. 400 g, pokrojone w grube piórka"],
+   [3, "", "garlic cloves", "sliced", "ząbki czosnku", "w plasterkach"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [300, "ml", "water", "hot, plus a little more if needed", "woda", "gorąca; w razie potrzeby trochę więcej"],
+   [1, "tsp", "dried marjoram", "", "suszony majeranek", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "rye bread", "to serve", "chleb żytni", "do podania"],
+   [null, "", "fermented cucumbers", "to serve", "ogórki kiszone", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Cut the meat", "Pat all the pork dry. Cut the jowl into 1.5 cm cubes and the shoulder and neck into larger, 4 cm chunks. Leave the fat on, as nothing else is used for frying."],
+   "pl": ["Pokrój mięso", "Osusz mięso. Podgardle pokrój w kostkę 1,5 cm, a łopatkę i karkówkę w większe kawałki, około 4 cm. Nie odcinaj tłuszczu, bo na nim wszystko się usmaży."]},
+  {"timer": 10,
+   "en": ["Render the jowl", "Put the jowl in a large cast-iron pan or casserole and set it over a medium-low heat. Fry for about 10 minutes, stirring, until plenty of fat has run out and the cubes are golden. Lift them out with a slotted spoon."],
+   "pl": ["Wytop podgardle", "Wrzuć podgardle do dużego żeliwnego garnka albo na głęboką patelnię. Wytapiaj na niezbyt dużym ogniu około 10 minut, mieszając, aż puści sporo tłuszczu i się zezłoci. Wyjmij skwarki łyżką cedzakową."]},
+  {"timer": 20,
+   "en": ["Brown the pork", "Raise the heat. Brown the shoulder and neck in the hot fat in two batches, about 10 minutes each, turning the chunks only when they come away from the pan by themselves. Move the meat to a bowl."],
+   "pl": ["Obsmaż mięso", "Zwiększ ogień. Obsmaż łopatkę i karkówkę na gorącym tłuszczu w dwóch partiach, każdą około 10 minut. Obracaj kawałki dopiero wtedy, gdy same odchodzą od dna. Przełóż mięso do miski."]},
+  {"timer": 10,
+   "en": ["Fry the onions", "Turn the heat down and fry the onions in the same fat for 8 minutes, scraping the bottom, until soft and golden at the edges. Add the garlic and fry for 2 minutes more."],
+   "pl": ["Podsmaż cebulę", "Zmniejsz ogień i na tym samym tłuszczu smaż cebulę 8 minut, aż zmięknie i zezłoci się na brzegach. Zeskrobuj z dna wszystko, co przywarło. Dodaj czosnek i smaż jeszcze 2 minuty."]},
+  {"timer": 90,
+   "en": ["Braise gently", "Return all the meat and the jowl cubes to the pan with the salt, pepper, bay leaves and allspice. Pour in the hot water, cover and cook over a low heat for 90 minutes, stirring now and then. Add a splash of water only if the pan is drying out."],
+   "pl": ["Duś na małym ogniu", "Włóż z powrotem mięso i skwarki, dodaj sól, pieprz, liście laurowe i ziele angielskie. Wlej gorącą wodę, przykryj i duś na małym ogniu 90 minut, co jakiś czas mieszając. Podlewaj tylko wtedy, gdy zaczyna przywierać."]},
+  {"timer": null,
+   "en": ["Finish and serve", "The pork is ready when a chunk falls apart under a fork. If the juices are thin, take the lid off and boil them down for a few minutes. Rub the marjoram between your palms, stir it in and bring the pan to the table with thick slices of rye bread and fermented cucumbers."],
+   "pl": ["Dopraw i podaj", "Świeżonka jest gotowa, gdy mięso rozpada się pod widelcem. Jeśli sos jest za rzadki, zdejmij pokrywkę i odparuj go przez kilka minut. Dodaj majeranek roztarty w dłoniach. Postaw garnek na stole, a obok grube kromki żytniego chleba i ogórki kiszone."]}
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "slug": "zupa-migdalowa",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 35, "rest": 120},
+ "serves": 6,
+ "kcal_est": 480,
+ "en": {
+  "title": "Christmas Eve almond soup",
+  "subtitle": "Warm almond milk with rice, raisins and cinnamon",
+  "cuisine": "Polish",
+  "tags": ["christmas", "nuts", "festive"],
+  "intro": "This is a sweet soup from old Polish manor-house cooking, and 19th-century cookbooks already gave it a place on the Christmas Eve table. Ground almonds are steeped in hot milk and squeezed out, so the soup is smooth and white. Rice and raisins wait in the bowl, and the soup goes over them at the last moment.",
+  "chef_tip": "Old recipes used a few bitter almonds for their scent. Raw bitter almonds are poisonous, so use shop-bought almond extract instead, a drop at a time, because too much makes the soup taste of cheap marzipan.",
+  "make_ahead": "The strained soup, without rice, keeps for 2 days in the fridge. Stir it well as you reheat it, since the almond part sinks to the bottom, and cook the rice fresh.",
+  "pairing": "Black tea with a slice of orange, or dried fruit compote.",
+  "inspired_by": "old Polish manor-house Christmas Eve cooking"
+ },
+ "pl": {
+  "title": "Zupa migdałowa wigilijna",
+  "subtitle": "Słodka zupa na mleku i mielonych migdałach, z ryżem, rodzynkami i cynamonem",
+  "cuisine": "polska",
+  "tags": ["Boże Narodzenie", "orzechy", "na święta"],
+  "intro": "Dziś częściej podaje się barszcz albo grzybową, ale w dziewiętnastowiecznych książkach kucharskich zupa migdałowa należała do wigilijnego stołu. Zmielone migdały zaparza się w gorącym mleku i mocno odciska, dzięki czemu zupa jest biała i gładka. Ryż i rodzynki czekają w talerzach, a zupą zalewa się je dopiero przy stole.",
+  "chef_tip": "Dawniej dorzucano dla zapachu kilka gorzkich migdałów. Surowe są trujące, więc użyj aromatu ze sklepu i dodawaj go po kropli, bo łatwo przesadzić.",
+  "make_ahead": "Przecedzoną zupę bez ryżu możesz trzymać w lodówce 2 dni. Przy podgrzewaniu dobrze ją mieszaj, bo migdały opadają na dno. Ryż ugotuj na świeżo.",
+  "pairing": "Herbata z plasterkiem pomarańczy albo kompot z suszu.",
+  "inspired_by": "wigilia w dawnym polskim dworze"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [250, "g", "blanched almonds", "whole", "migdały blanszowane", "całe"],
+   [700, "ml", "boiling water", "500 ml for the almonds, 200 ml for the raisins", "wrzątek", "500 ml do migdałów, 200 ml do rodzynek"],
+   [1000, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [60, "g", "granulated sugar", "", "cukier", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [0.25, "tsp", "almond extract", "", "aromat migdałowy", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [120, "g", "long-grain rice", "rinsed", "ryż długoziarnisty", "przepłukany"],
+   [300, "ml", "water", "for the rice", "woda", "do ryżu"],
+   [80, "g", "raisins", "", "rodzynki", ""],
+   [30, "g", "flaked almonds", "", "płatki migdałów", ""],
+   [0.5, "tsp", "ground cinnamon", "", "cynamon mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Soak the almonds", "Cover the blanched almonds with 500 ml of boiling water and leave for 2 hours, or overnight in the fridge. They should swell and snap easily."],
+   "pl": ["Namocz migdały", "Zalej migdały 500 ml wrzątku i odstaw na 2 godziny, a jeśli wolisz, na całą noc do lodówki. Mają napęcznieć i łatwo się łamać."]},
+  {"timer": null,
+   "en": ["Grind them", "Tip the almonds and their soaking water into a blender. Blend for 2–3 minutes, stopping to scrape down the sides, until you have a fine white paste with no pieces left."],
+   "pl": ["Zmiel migdały", "Przełóż migdały razem z wodą z moczenia do blendera. Miksuj 2–3 minuty, co jakiś czas zgarniając masę ze ścianek, aż będzie biała i drobno zmielona, bez kawałków."]},
+  {"timer": 15,
+   "en": ["Steep in milk", "Put the almond paste and the milk in a heavy pan. Heat slowly, stirring often because it catches easily, until it is just about to boil. Take off the heat, cover and leave for 15 minutes."],
+   "pl": ["Zaparz w mleku", "Wymieszaj masę migdałową z mlekiem w garnku z grubym dnem. Podgrzewaj powoli i często mieszaj, bo łatwo się przypala. Tuż przed zagotowaniem zdejmij z ognia, przykryj i zostaw na 15 minut."]},
+  {"timer": 15,
+   "en": ["Cook the rice", "Meanwhile bring the 300 ml of water to the boil, add the rice and cook, covered, over the lowest heat for about 15 minutes, until the water is absorbed. Fluff with a fork. Cover the raisins with 200 ml of boiling water for 10 minutes, then drain."],
+   "pl": ["Ugotuj ryż", "W tym czasie zagotuj 300 ml wody, wsyp ryż i gotuj pod przykryciem na najmniejszym ogniu około 15 minut, aż wchłonie wodę. Rozluźnij go widelcem. Rodzynki zalej 200 ml wrzątku na 10 minut i odcedź."]},
+  {"timer": null,
+   "en": ["Strain the soup", "Pour the almond milk through a sieve lined with muslin. Gather up the cloth and squeeze hard: most of the flavour is in the last few spoonfuls. The dry pulp can go into biscuits or a cake."],
+   "pl": ["Przecedź zupę", "Przelej zupę przez sitko wyłożone gazą. Zbierz brzegi gazy i mocno wyciśnij, bo w ostatnich łyżkach jest najwięcej smaku. Odciśnięte migdały wykorzystaj do ciasteczek albo ciasta."]},
+  {"timer": 5,
+   "en": ["Sweeten and toast", "Return the soup to the pan with the sugar and salt and heat until steaming, without boiling. Take off the heat and add the almond extract drop by drop, tasting. Toast the flaked almonds in a dry frying pan for 3–4 minutes, until golden."],
+   "pl": ["Posłódź zupę i upraż płatki", "Wlej zupę z powrotem do garnka, dodaj cukier i sól, podgrzej, ale nie gotuj. Zdejmij z ognia i po kropli dolewaj aromat, próbując po drodze. Płatki migdałów praż na suchej patelni 3–4 minuty na złoty kolor."]},
+  {"timer": null,
+   "en": ["Serve", "Divide the rice and raisins between 6 bowls, pour over the hot soup, scatter with the flaked almonds and dust with cinnamon. It is also good cold."],
+   "pl": ["Podaj", "Rozłóż ryż i rodzynki do 6 talerzy i zalej gorącą zupą. Posyp płatkami migdałów i oprósz cynamonem. Na zimno też jest dobra."]}
+ ]
+}

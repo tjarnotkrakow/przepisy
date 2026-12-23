@@ -1,0 +1,72 @@
+{
+ "slug": "kluski-slaskie",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 50, "rest": 30},
+ "serves": 4,
+ "kcal_est": 630,
+ "en": {
+  "title": "Silesian potato dumplings (kluski śląskie)",
+  "subtitle": "Smooth potato dumplings with a thumb dimple and a creamy mushroom gravy",
+  "cuisine": "Polish",
+  "tags": ["potatoes", "mushrooms", "family dinner"],
+  "intro": "Two things make these dumplings: well-dried mashed potato and potato starch, which makes them smooth and springy. The dimple is there to hold gravy. In Silesia they go with beef roulades and red cabbage on Sunday; here a sauce of dried and fresh mushrooms takes the place of the meat gravy.",
+  "chef_tip": "Cook one test dumpling before you shape the rest. If it falls apart, work in another tablespoon or two of starch; if it is rubbery, there is too much already, so add a little more mashed potato next time.",
+  "make_ahead": "Shaped raw dumplings dry out and crack, so boil them all at once. Cooked ones keep for 2 days in the fridge and are very good fried in butter. The gravy also keeps for 2 days.",
+  "pairing": "Sauerkraut salad or braised red cabbage on the side, and a light lager or fruit kompot to drink.",
+  "inspired_by": "Sunday lunch in Upper Silesia"
+ },
+ "pl": {
+  "title": "Kluski śląskie",
+  "subtitle": "Z dołkiem pełnym kremowego sosu z suszonych grzybów i pieczarek",
+  "cuisine": "polska",
+  "tags": ["ziemniaki", "grzyby", "rodzinny obiad"],
+  "intro": "Gładkie, sprężyste i z dołkiem, w którym zbiera się sos. Mąki ziemniaczanej nie trzeba odmierzać co do grama, wystarczy stara metoda z podziałem ciasta na ćwiartki. Na Śląsku kluski podaje się w niedzielę z roladą i modrą kapustą, a tu dostają gęsty sos z suszonych grzybów i pieczarek.",
+  "chef_tip": "Zanim ulepisz wszystkie kluski, ugotuj jedną na próbę. Jeśli się rozpada, dosyp łyżkę lub dwie skrobi. Jeśli jest gumowata, skrobi jest za dużo i przyda się więcej ziemniaków.",
+  "make_ahead": "Surowe kluski obsychają i pękają, więc ugotuj od razu wszystkie. Ugotowane przechowasz w lodówce 2 dni; najlepiej odsmażyć je na maśle. Sos też wytrzyma 2 dni.",
+  "pairing": "Surówka z kiszonej kapusty albo modra kapusta, a do picia jasne piwo lub kompot.",
+  "inspired_by": "niedzielny obiad na Górnym Śląsku"
+ },
+ "ingredients": [
+  {"en": "For the dumplings", "pl": "Kluski", "items": [
+   [1000, "g", "floury potatoes", "peeled weight", "ziemniaki mączyste", "typ C, waga po obraniu"],
+   [240, "g", "potato starch", "about, measured by volume in step 4", "skrobia ziemniaczana", "mniej więcej, sposób odmierzania w kroku 4"],
+   [1, "", "egg", "", "jajko", ""],
+   [1, "tsp", "fine sea salt", "plus more for the cooking water", "drobna sól morska", "plus sól do gotowania"]
+  ]},
+  {"en": "For the mushroom gravy", "pl": "Sos grzybowy", "items": [
+   [20, "g", "dried wild mushrooms", "", "suszone grzyby leśne", ""],
+   [400, "ml", "water", "hot, for soaking", "woda", "gorąca, do namoczenia grzybów"],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [300, "g", "button mushrooms", "sliced", "pieczarki", "pokrojone w plasterki"],
+   [2, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [100, "ml", "whipping cream", "", "śmietanka 30%", ""],
+   [10, "g", "fresh dill", "chopped", "koperek", "posiekany"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the mushrooms", "Pour the hot water over the dried mushrooms and leave for 30 minutes. Lift them out and chop them, then strain the soaking water through a coffee filter and keep it."],
+   "pl": ["Namocz grzyby", "Suszone grzyby zalej gorącą wodą i odstaw na 30 minut. Wyjmij je i posiekaj, a wodę przecedź przez filtr do kawy i zachowaj do sosu."]},
+  {"timer": 25,
+   "en": ["Boil and rice the potatoes", "While the mushrooms soak, boil the potatoes in salted water for about 25 minutes, until a knife slides in easily. Drain well and let them steam dry in the pan for 2 minutes. Press them hot through a ricer into a wide bowl, level the surface and leave until barely warm."],
+   "pl": ["Ugotuj ziemniaki", "Kiedy grzyby się moczą, gotuj ziemniaki w osolonej wodzie około 25 minut, aż będą całkiem miękkie. Dokładnie odcedź i odparuj 2 minuty w gorącym garnku. Jeszcze gorące przeciśnij przez praskę do szerokiej miski, wyrównaj wierzch i zostaw do przestudzenia."]},
+  {"timer": 20,
+   "en": ["Make the gravy", "Fry the onion in the butter for 5 minutes, add the button mushrooms and fry until their liquid has gone and they brown. Stir in the flour, then the chopped dried mushrooms and the soaking water. Simmer for 10 minutes, add the cream and season with salt and pepper."],
+   "pl": ["Zrób sos", "Cebulę smaż na maśle 5 minut, dorzuć pieczarki i smaż dalej, aż odparuje z nich woda i zaczną się rumienić. Oprósz mąką, wymieszaj, dodaj posiekane grzyby i wodę z moczenia. Gotuj na małym ogniu 10 minut, wlej śmietankę i dopraw solą i pieprzem."]},
+  {"timer": null,
+   "en": ["Measure the starch and mix", "Mark the levelled potato into quarters, lift out one quarter and fill the gap with potato starch: this is about 240 g. Put the potato back, add the egg and 1 tsp salt and knead briefly into a smooth dough that does not stick to your hands."],
+   "pl": ["Odmierz skrobię i zagnieć ciasto", "Podziel ziemniaki w misce na cztery ćwiartki i jedną wyjmij. W puste miejsce wsyp skrobię, do wysokości ziemniaków; wejdzie jej około 240 g. Włóż wyjętą ćwiartkę z powrotem, dodaj jajko i 1 łyżeczkę soli. Krótko zagnieć na gładkie ciasto, które nie klei się do rąk."]},
+  {"timer": null,
+   "en": ["Shape the dumplings", "Roll the dough into ropes and cut it into about 40 walnut-sized pieces. Roll each into a ball between your palms and press a dimple into the middle with your thumb. Keep the waiting dough covered."],
+   "pl": ["Ulep kluski", "Z ciasta uformuj wałki i pokrój je na około 40 kawałków wielkości orzecha włoskiego. Każdy utocz w dłoniach na kulkę i zrób kciukiem dołek pośrodku. Ciasto, które czeka na swoją kolej, trzymaj pod przykryciem."]},
+  {"timer": 3,
+   "en": ["Boil and serve", "Cook in 3 batches in a wide pan of salted, gently boiling water, moving them off the bottom with a wooden spoon at the start. Once they float, give them 3 minutes. Lift out with a slotted spoon, spoon over the hot gravy and scatter with dill."],
+   "pl": ["Ugotuj i podaj", "Gotuj w 3 partiach w szerokim garnku z osoloną, lekko wrzącą wodą. Zaraz po wrzuceniu poruszaj kluski drewnianą łyżką, żeby nie przywarły do dna. Od wypłynięcia gotuj 3 minuty i wyjmij łyżką cedzakową. Polej gorącym sosem i posyp koperkiem."]}
+ ]
+}

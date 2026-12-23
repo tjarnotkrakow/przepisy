@@ -1,0 +1,71 @@
+{
+ "slug": "turogomboc",
+ "category": "Dessert",
+ "country": "Hungary",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 25, "rest": 60},
+ "serves": 4,
+ "kcal_est": 600,
+ "en": {
+  "title": "Túrógombóc",
+  "subtitle": "Hungarian curd cheese dumplings in buttered breadcrumbs with sour cream",
+  "cuisine": "Hungarian",
+  "tags": ["dumplings", "cheese", "comfort food", "family dinner"],
+  "intro": "Túró is Hungarian curd cheese, very close to Polish twaróg, and gombóc means a round dumpling. Semolina holds the mixture together in place of flour, so the dumplings stay light and a little grainy. They are rolled in breadcrumbs toasted in butter, then topped with cold sour cream and icing sugar. In Hungary they often follow a bowl of soup and make a whole lunch.",
+  "chef_tip": "Boil one dumpling first as a test. If it falls apart, work another tablespoon of semolina into the rest and chill it for 15 minutes more.",
+  "make_ahead": "The mixture can wait in the fridge overnight, covered. Cooked dumplings keep for 2 days in the fridge; warm them in a buttered pan over low heat.",
+  "pairing": "Coffee, or a glass of late-harvest Tokaj. Apricot jam is good in place of the icing sugar.",
+  "inspired_by": "Hungarian home and canteen cooking"
+ },
+ "pl": {
+  "title": "Túrógombóc",
+  "subtitle": "Węgierskie knedle z twarogu w bułce tartej z masłem, z kwaśną śmietaną",
+  "cuisine": "węgierska",
+  "tags": ["pierożki", "ser", "comfort food", "rodzinny obiad"],
+  "intro": "Trochę jak nasze leniwe, tylko okrągłe i bez mąki. Twaróg wiąże kasza manna, dlatego knedle są lekkie i delikatnie ziarniste. Ugotowane obtacza się w bułce tartej zrumienionej na maśle, a na to idzie zimna śmietana i cukier puder. Na Węgrzech podaje się je na deser albo po talerzu zupy, jako drugie danie.",
+  "chef_tip": "Na próbę ugotuj jeden knedel. Jeśli się rozpada, dodaj do masy jeszcze łyżkę kaszy manny i wstaw ją na 15 minut do lodówki.",
+  "make_ahead": "Masa może przeleżeć pod przykryciem całą noc w lodówce. Ugotowane knedle wytrzymają w lodówce 2 dni. Odgrzej je na maśle, na małym ogniu.",
+  "pairing": "Kawa albo kieliszek słodkiego tokaju z późnego zbioru. Zamiast cukru pudru dobry jest dżem morelowy.",
+  "inspired_by": "węgierskie domy i stołówki"
+ },
+ "ingredients": [
+  {"en": "For the dumplings", "pl": "Knedle", "items": [
+   [500, "g", "twaróg", "medium-fat, well drained", "twaróg półtłusty", "dobrze odsączony"],
+   [2, "", "eggs", "medium", "jajka", "rozmiar M"],
+   [80, "g", "semolina", "", "kasza manna", ""],
+   [1, "", "lemon", "finely grated zest only", "cytryna", "tylko otarta skórka"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [3000, "ml", "water", "for boiling", "woda", "do gotowania"],
+   [2, "tsp", "fine sea salt", "for the boiling water", "drobna sól morska", "do wody"]
+  ]},
+  {"en": "For the crumbs", "pl": "Bułka tarta z masłem", "items": [
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [100, "g", "breadcrumbs", "", "bułka tarta", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [200, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [3, "tbsp", "icing sugar", "", "cukier puder", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the cheese", "Mash the twaróg with a fork or press it through a potato ricer, so that no large lumps are left. Add the eggs, semolina, lemon zest and 0.5 tsp salt and mix briefly. The mixture will be soft and sticky at this stage."],
+   "pl": ["Wymieszaj masę", "Rozgnieć twaróg widelcem albo przeciśnij przez praskę, żeby nie było dużych grudek. Dodaj jajka, kaszę mannę, skórkę z cytryny i 0,5 łyżeczki soli i krótko wymieszaj. Na tym etapie masa jest miękka i lepka."]},
+  {"timer": 60,
+   "en": ["Chill", "Cover and put in the fridge for 60 minutes. The semolina swells and binds the mixture; without this rest the dumplings are gritty and break up in the water."],
+   "pl": ["Schłodź masę", "Przykryj i wstaw na 60 minut do lodówki. Kasza napęcznieje i zwiąże masę. Bez tego będzie chrupać w zębach, a knedle rozpadną się w wodzie."]},
+  {"timer": 7,
+   "en": ["Toast the crumbs", "Melt the butter in a wide frying pan, add the breadcrumbs and stir over medium heat for 5–7 minutes, until golden brown and nutty. Take the pan off the heat."],
+   "pl": ["Zrumień bułkę", "Na szerokiej patelni rozpuść masło, wsyp bułkę tartą i mieszaj na średnim ogniu 5–7 minut, aż będzie złotobrązowa i zacznie pachnieć orzechami. Zdejmij z ognia."]},
+  {"timer": null,
+   "en": ["Shape the dumplings", "Bring the water to the boil with 2 tsp salt. With wet hands roll the mixture into 12 balls of about 55 g each, a little larger than a walnut in its shell. Keep them smooth, because cracks open up in the water."],
+   "pl": ["Uformuj knedle", "Zagotuj wodę z 2 łyżeczkami soli. Mokrymi dłońmi uformuj 12 kulek po około 55 g, trochę większych od orzecha włoskiego w łupinie. Mają być gładkie, bo w wodzie każde pęknięcie się powiększy."]},
+  {"timer": 10,
+   "en": ["Simmer gently", "Lower the dumplings into the water and nudge them with a spoon so that they do not stick to the bottom. Simmer over low heat for 9–10 minutes in all; they float after about 4. The water should only tremble. Lift out with a slotted spoon."],
+   "pl": ["Ugotuj na małym ogniu", "Włóż knedle do wody i delikatnie porusz łyżką, żeby nie przywarły do dna. Gotuj na małym ogniu w sumie 9–10 minut, po około 4 wypłyną. Woda ma tylko lekko pyrkać. Wyjmij je łyżką cedzakową."]},
+  {"timer": null,
+   "en": ["Coat and serve", "Drain the dumplings well and roll them in the warm crumbs until covered. Serve 3 per person, with cold sour cream and icing sugar dusted over."],
+   "pl": ["Obtocz i podaj", "Odsączone knedle obtocz w ciepłej bułce tartej, aż pokryje je z każdej strony. Podaj po 3 na osobę, z zimną śmietaną i oprószone cukrem pudrem."]}
+ ]
+}

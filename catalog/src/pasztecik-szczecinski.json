@@ -1,0 +1,75 @@
+{
+ "slug": "pasztecik-szczecinski",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 50, "cook": 40, "rest": 100},
+ "serves": 6,
+ "kcal_est": 740,
+ "en": {
+  "title": "Szczecin pasztecik",
+  "subtitle": "Deep-fried yeast roll with a peppery meat filling, eaten with a cup of barszcz",
+  "cuisine": "Polish",
+  "tags": ["street food", "fried", "pork", "snack"],
+  "intro": "Szczecin owes its favourite street food to a machine: in 1969 the city got a Soviet army-surplus device that shaped and fried filled rolls, and it stayed. The pasztecik that comes out of it is brown and crisp outside and very airy inside. At home your hands and a deep pan do the same work.",
+  "chef_tip": "The seams have to be pinched thoroughly and free of grease, or the filling escapes into the oil. If one does open, take it out at once, because loose bits of meat burn and spoil the fat.",
+  "make_ahead": "Eat them within an hour of frying: reheated or frozen they lose their crispness. The filling can be made a day ahead and kept in the fridge.",
+  "pairing": "The cup of hot, peppery barszcz, as in Szczecin.",
+  "inspired_by": "Szczecin snack bars"
+ },
+ "pl": {
+  "title": "Pasztecik szczeciński",
+  "subtitle": "Smażona bułeczka drożdżowa z pieprznym farszem mięsnym, do kubka barszczu",
+  "cuisine": "polska",
+  "tags": ["street food", "smażone", "wieprzowina", "przekąska"],
+  "intro": "Szczecin zawdzięcza go maszynie: w 1969 roku trafił tu radziecki automat z demobilu, który sam formował, nadziewał i smażył paszteciki. Z wierzchu są brązowe i chrupiące, w środku puszyste jak pączek. W domu automat zastąpią ręce i głęboki garnek, a kubek barszczu do popicia jest obowiązkowy.",
+  "chef_tip": "Brzegi zlepiaj bardzo dokładnie i pilnuj, żeby nie dostał się na nie tłuszcz z farszu. Jeśli któryś pasztecik mimo to się otworzy, od razu go wyłów, bo resztki mięsa przypalą się w oleju.",
+  "make_ahead": "Paszteciki zjedz w ciągu godziny od usmażenia; odgrzewane ani mrożone nie są już chrupiące. Dzień wcześniej możesz zrobić sam farsz i trzymać go w lodówce.",
+  "pairing": "Gorący, dobrze doprawiony barszcz z kubka, tak jak w Szczecinie.",
+  "inspired_by": "szczecińskie bary z pasztecikami"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [450, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "typ 550, plus trochę do podsypania"],
+   [25, "g", "fresh yeast", "or 8 g instant dried yeast", "świeże drożdże", "albo 8 g drożdży instant"],
+   [230, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [1, "", "egg", "at room temperature", "jajko", "w temperaturze pokojowej"],
+   [2, "tsp", "fine sea salt", "divided", "drobna sól morska", "podzielona"],
+   [40, "g", "unsalted butter", "melted and cooled", "masło", "roztopione i przestudzone"]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [1, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [1, "", "onion", "very finely chopped", "cebula", "bardzo drobno posiekana"],
+   [350, "g", "pork and beef mince", "", "mięso mielone wieprzowo-wołowe", ""],
+   [100, "ml", "beef stock", "", "bulion wołowy", ""],
+   [3, "tbsp", "breadcrumbs", "", "bułka tarta", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "To fry and serve", "pl": "Smażenie i podanie", "items": [
+   [1000, "ml", "rapeseed oil", "for deep-frying", "olej rzepakowy", "do głębokiego smażenia"],
+   [1500, "ml", "clear red barszcz", "hot, homemade or from a carton", "barszcz czerwony czysty", "gorący, domowy lub z kartonu"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Make the dough", "Stir the yeast and sugar into the milk and leave for 10 minutes. Add the flour, egg and 1 tsp salt and knead for 5 minutes. Add the butter and knead for 8 minutes more; the dough should be soft and slightly tacky. Cover and leave to rise for 60 minutes, until doubled."],
+   "pl": ["Wyrób ciasto", "Rozmieszaj w mleku drożdże i cukier, odstaw na 10 minut. Dodaj mąkę, jajko i 1 łyżeczkę soli, wyrabiaj 5 minut. Wlej masło i wyrabiaj jeszcze 8 minut. Ciasto powinno być miękkie i lekko klejące. Przykryj i odstaw na 60 minut, aż podwoi objętość."]},
+  {"timer": 18,
+   "en": ["Cook the filling", "Fry the onion in 1 tbsp rapeseed oil for 5 minutes. Add the mince and fry for about 8 minutes, breaking it up finely, until no pink is left. Pour in the stock, cook for 3–4 minutes, then stir in the breadcrumbs, pepper and the other 1 tsp of salt. The filling should be moist, with no loose liquid."],
+   "pl": ["Usmaż farsz", "Cebulę smaż 5 minut na 1 łyżce oleju. Dodaj mięso i smaż około 8 minut, dokładnie rozdrabniając grudki, aż nigdzie nie będzie różowe. Wlej bulion i gotuj 3–4 minuty. Wmieszaj bułkę tartą, pieprz i pozostałą 1 łyżeczkę soli. Farsz ma być wilgotny, ale nic nie może z niego wyciekać."]},
+  {"timer": 20,
+   "en": ["Cool the filling", "For a very fine filling, as in the original, give it a few short pulses in a food processor. Spread it on a plate and chill for at least 20 minutes. Divide it into 12 portions."],
+   "pl": ["Ostudź farsz", "W oryginale farsz jest bardzo drobny, więc możesz go jeszcze krótko, pulsacyjnie zmiksować. Rozłóż na talerzu, wstaw do lodówki na co najmniej 20 minut i podziel na 12 porcji."]},
+  {"timer": 20,
+   "en": ["Shape the rolls", "Divide the dough into 12 pieces of about 65 g. Flatten each into a 12 × 9 cm oval, put a strip of filling down the middle and pinch the edges firmly together. Roll lightly on the worktop into a cylinder 12 cm long. Cover and leave seam side down for 20 minutes."],
+   "pl": ["Uformuj paszteciki", "Podziel ciasto na 12 części, po około 65 g. Każdą rozpłaszcz na owal 12 × 9 cm, wzdłuż środka ułóż farsz i mocno zlep brzegi. Poturlaj po blacie, żeby powstał równy wałek długości 12 cm. Odstaw pod przykryciem na 20 minut, złączeniem w dół."]},
+  {"timer": 18,
+   "en": ["Fry", "Pour 1000 ml oil into a deep pan; it should be no more than half full. Heat to 170°C; without a thermometer, test with a scrap of dough, which should float up at once and brown in about a minute. Fry 4 rolls at a time for 5–6 minutes, turning often, until evenly brown. Let the oil come back to 170°C before the next batch and never leave the pan unattended."],
+   "pl": ["Usmaż", "Wlej 1000 ml oleju do głębokiego garnka; może sięgać najwyżej do połowy. Rozgrzej do 170°C. Bez termometru wrzuć na próbę kawałek ciasta: powinien od razu wypłynąć i zrumienić się w mniej więcej minutę. Smaż po 4 paszteciki przez 5–6 minut, często je obracając, aż równo zbrązowieją. Przed kolejną partią poczekaj, aż olej znów będzie miał 170°C. Nie odchodź od garnka."]},
+  {"timer": null,
+   "en": ["Serve", "Drain the rolls on a rack for a few minutes; the filling is very hot. Serve 2 per person, in a paper napkin, with a cup of hot barszcz."],
+   "pl": ["Podaj", "Odsącz paszteciki na kratce i daj im kilka minut, bo farsz parzy. Podawaj po 2 na osobę, w papierowej serwetce, z kubkiem gorącego barszczu."]}
+ ]
+}

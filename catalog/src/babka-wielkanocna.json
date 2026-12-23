@@ -1,0 +1,78 @@
+{
+ "slug": "babka-wielkanocna",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 40, "rest": 200},
+ "serves": 12,
+ "kcal_est": 340,
+ "en": {
+  "title": "Easter babka",
+  "subtitle": "A tall yeast cake rich in egg yolks, with raisins, orange peel and lemon icing",
+  "cuisine": "Polish",
+  "tags": ["easter", "cake", "festive", "for guests"],
+  "intro": "Six yolks and a good amount of butter give this babka its yellow, airy crumb that pulls apart in strands. It needs patience more than skill: warm ingredients, long kneading and two unhurried rises. The icing goes on last and runs down the flutes by itself.",
+  "chef_tip": "Do not add flour when the dough sticks. It should be soft and slightly tacky, and it comes together after the butter has been kneaded in. Extra flour makes a dry babka.",
+  "make_ahead": "Best on the day and the day after; well wrapped, it keeps for 3 days. Without icing it freezes for 2 months. Stale slices are very good toasted with butter.",
+  "pairing": "Coffee with milk, tea, or cocoa for the children.",
+  "inspired_by": "Polish Easter baking"
+ },
+ "pl": {
+  "title": "Babka wielkanocna",
+  "subtitle": "Drożdżowa, na sześciu żółtkach, z rodzynkami, skórką pomarańczową i lukrem",
+  "cuisine": "polska",
+  "tags": ["Wielkanoc", "ciasto", "na święta", "dla gości"],
+  "intro": "Dzięki sześciu żółtkom i sporej porcji masła miękisz jest żółty, puszysty i daje się rwać na długie pasma. Drożdżowa babka nie jest trudna, tylko nie lubi pośpiechu ani przeciągów: składniki mają być ciepłe, wyrabianie długie, a ciasto musi wyrosnąć dwa razy. Na koniec lukier, który sam spłynie po żłobkach.",
+  "chef_tip": "Ciasto się klei? Nie dosypuj mąki. Ma być miękkie i lekko lepkie, a po wrobieniu masła samo zacznie odchodzić od miski. Od nadmiaru mąki babka wychodzi sucha.",
+  "make_ahead": "Najlepsza jest w dniu pieczenia i nazajutrz, a dobrze zawinięta postoi 3 dni. Bez lukru możesz ją zamrozić na 2 miesiące. Czerstwe plastry podpiecz i posmaruj masłem.",
+  "pairing": "Kawa z mlekiem, herbata, a dla dzieci kakao.",
+  "inspired_by": "domowe wypieki wielkanocne"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [30, "g", "fresh yeast", "or 10 g instant dried yeast", "świeże drożdże", "albo 10 g instant"],
+   [150, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [400, "g", "plain flour", "sifted", "mąka pszenna", "typ 550, przesiana"],
+   [100, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [6, "", "egg yolks", "from large eggs, at room temperature", "żółtek", "z dużych jajek, w temperaturze pokojowej"],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [1, "tsp", "lemon zest", "from a scrubbed lemon", "skórka otarta z cytryny", "wyszorowanej i sparzonej"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [100, "g", "unsalted butter", "melted and cooled", "masło", "roztopione i przestudzone"],
+   [80, "g", "raisins", "rinsed in hot water and dried", "rodzynki", "sparzone i osuszone"],
+   [40, "g", "candied orange peel", "finely chopped", "kandyzowana skórka pomarańczowa", "drobno posiekana"]
+  ]},
+  {"en": "For the tin", "pl": "Forma", "items": [
+   [10, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [1, "tbsp", "breadcrumbs", "", "bułka tarta", ""]
+  ]},
+  {"en": "For the icing", "pl": "Lukier", "items": [
+   [150, "g", "icing sugar", "sifted", "cukier puder", "przesiany"],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Wake up the yeast", "Crumble the yeast into a bowl and stir with 1 tbsp of the sugar until liquid. Add 100 ml of the milk and 3 tbsp of the flour, mix and leave in a warm place for 15 minutes, until the sponge is foamy and has clearly risen."],
+   "pl": ["Zrób rozczyn", "Pokrusz drożdże do miski i rozetrzyj z 1 łyżką cukru, aż zrobią się płynne. Dodaj 100 ml mleka i 3 łyżki mąki, wymieszaj i odstaw w ciepłe miejsce na 15 minut, aż rozczyn się spieni i wyraźnie urośnie."]},
+  {"timer": 5,
+   "en": ["Beat the yolks", "Beat the egg yolks with the rest of the sugar and the vanilla for 5 minutes, until pale and thick. This is where much of the lightness of the crumb comes from."],
+   "pl": ["Utrzyj żółtka", "Żółtka ubijaj z resztą cukru i ekstraktem waniliowym przez 5 minut, aż masa będzie jasna i gęsta. Dzięki temu babka wyjdzie lżejsza."]},
+  {"timer": 15,
+   "en": ["Knead the dough", "Put the rest of the flour, the lemon zest, salt, sponge, yolks and remaining milk in a mixer bowl and knead for 10 minutes with a dough hook. Pour in the 100 g of melted butter in a thin stream and knead for another 5 minutes, until elastic and shiny. Work in the raisins and orange peel."],
+   "pl": ["Wyrób ciasto", "Do misy miksera wsyp resztę mąki, skórkę z cytryny i sól, dodaj rozczyn, żółtka oraz pozostałe mleko. Wyrabiaj hakiem 10 minut. Cienkim strumieniem wlej 100 g roztopionego masła i wyrabiaj jeszcze 5 minut, aż ciasto będzie elastyczne i lśniące. Na koniec wmieszaj rodzynki i skórkę pomarańczową."]},
+  {"timer": 75,
+   "en": ["Let it rise", "Cover the bowl and leave the dough in a warm place, away from draughts, for about 75 minutes, until doubled in size."],
+   "pl": ["Odstaw do wyrośnięcia", "Przykryj miskę ściereczką i postaw w ciepłym miejscu bez przeciągów na około 75 minut. Ciasto ma podwoić objętość."]},
+  {"timer": 50,
+   "en": ["Fill the tin", "Grease a fluted ring tin of about 2.5 litres (22–24 cm) with the 10 g of soft butter, getting into every groove, and coat with the breadcrumbs. Knock back the dough and lay it in as an even ring; it should fill half the tin. Leave for 45–50 minutes, until it is about 2 cm below the rim."],
+   "pl": ["Przełóż do formy", "Formę z kominem o pojemności około 2,5 litra (22–24 cm) wysmaruj 10 g miękkiego masła, dokładnie w każdym żłobku, i wysyp bułką tartą. Odgazuj ciasto i ułóż je w formie równym pierścieniem, powinno sięgać do połowy. Zostaw na 45–50 minut, aż do brzegu będzie brakowało około 2 cm."]},
+  {"timer": 40,
+   "en": ["Bake", "Heat the oven to 160°C fan about 15 minutes before the dough has finished rising. Bake the babka on a low shelf for 35–40 minutes, until a skewer comes out dry. If the top darkens too quickly, cover it with foil after 20 minutes."],
+   "pl": ["Upiecz", "Około 15 minut przed końcem wyrastania nagrzej piekarnik do 160°C z termoobiegiem. Piecz babkę na niskim poziomie 35–40 minut, do suchego patyczka. Jeśli wierzch za szybko ciemnieje, po 20 minutach przykryj go folią aluminiową."]},
+  {"timer": 60,
+   "en": ["Cool and ice", "Leave in the tin for 10 minutes, then turn out onto a rack and cool for about 1 hour. Mix the icing sugar with the lemon juice to a thick icing that runs slowly from the spoon, and pour it over the top so that it trickles down the sides."],
+   "pl": ["Wystudź i polukruj", "Po 10 minutach wyjmij babkę z formy na kratkę i studź około 1 godziny. Utrzyj cukier puder z sokiem z cytryny na gęsty lukier, który powoli spływa z łyżki. Polej nim wierzch babki, niech sam ścieknie po bokach."]}
+ ]
+}

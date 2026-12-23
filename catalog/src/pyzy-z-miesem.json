@@ -1,0 +1,78 @@
+{
+ "slug": "pyzy-z-miesem",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 75, "cook": 130, "rest": 30},
+ "serves": 4,
+ "kcal_est": 730,
+ "en": {
+  "title": "Pyzy with meat",
+  "subtitle": "Round potato dumplings filled with pork and beef, with crackling and fried onion",
+  "cuisine": "Polish",
+  "tags": ["potatoes", "pork", "beef", "comfort food"],
+  "intro": "Raw grated potato gives the dough its grey tinge and springy bite, and boiled potato keeps it soft. Inside is meat that has been simmered until tender, minced and seasoned with marjoram. Warsaw market sellers used to serve pyzy hot from the jar; at home a plate, a fork and plenty of crackling will do.",
+  "chef_tip": "Squeeze the raw potato as hard as you can, because wet dough splits in the pan. Do not throw the liquid away: the white starch that settles at the bottom belongs in the dough.",
+  "make_ahead": "The filling can be made 2 days ahead and kept in the fridge. Cooked pyzy keep for 2 days as well; fry them in slices in lard until brown, or reheat them in simmering water.",
+  "pairing": "Sauerkraut salad and a cold lager, or a glass of kefir.",
+  "inspired_by": "the street markets of old Warsaw"
+ },
+ "pl": {
+  "title": "Pyzy z mięsem",
+  "subtitle": "Ziemniaczane, z farszem z gotowanej wieprzowiny i wołowiny, ze skwarkami i cebulką",
+  "cuisine": "polska",
+  "tags": ["ziemniaki", "wieprzowina", "wołowina", "comfort food"],
+  "intro": "Do ciasta idą dwa rodzaje ziemniaków: starte na surowo, dzięki którym jest sprężyste, i gotowane, żeby nie było twarde. W środku jest długo gotowane, zmielone mięso z majerankiem. Na warszawskich bazarach pyzy sprzedawano gorące, prosto ze słoika. W domu lepszy będzie talerz, byle nie zabrakło skwarków.",
+  "chef_tip": "Surowe ziemniaki odciśnij z całej siły, bo z mokrego ciasta pyzy pękają podczas gotowania. Soku nie wylewaj od razu: biała skrobia, która osiądzie na dnie, wraca do ciasta.",
+  "make_ahead": "Farsz możesz zrobić 2 dni wcześniej i trzymać w lodówce. Ugotowane pyzy też wytrzymają w niej 2 dni. Pokrój je w plastry i odsmaż na smalcu albo podgrzej w lekko wrzącej wodzie.",
+  "pairing": "Surówka z kiszonej kapusty i zimny lager albo szklanka kefiru.",
+  "inspired_by": "dawne warszawskie bazary"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [250, "g", "pork shoulder", "in large pieces", "łopatka wieprzowa", "w dużych kawałkach"],
+   [250, "g", "beef chuck", "in large pieces", "łopatka wołowa", "w dużych kawałkach"],
+   [1200, "ml", "water", "", "woda", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [3, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [2, "tsp", "fine sea salt", "divided, plus more for the cooking water", "drobna sól morska", "podzielona, plus sól do gotowania"],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [1, "tbsp", "lard", "", "smalec", ""],
+   [2, "tsp", "dried marjoram", "", "suszony majeranek", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [1500, "g", "floury potatoes", "peeled weight", "ziemniaki mączyste", "typ C, waga po obraniu"],
+   [60, "g", "potato starch", "", "skrobia ziemniaczana", ""],
+   [1, "", "egg", "", "jajko", ""]
+  ]},
+  {"en": "For the topping", "pl": "Okrasa", "items": [
+   [100, "g", "pork back fat", "in small cubes", "słonina", "pokrojona w drobną kostkę"],
+   [1, "", "onion", "diced", "cebula", "pokrojona w kostkę"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 90,
+   "en": ["Simmer the meat", "Cover the pork and beef with the water, add the bay leaves, allspice and 1 tsp salt and bring to the boil. Skim, then simmer over low heat for about 90 minutes, until the meat comes apart with a fork. Lift it out and keep the broth."],
+   "pl": ["Ugotuj mięso", "Zalej wieprzowinę i wołowinę wodą, dodaj liście laurowe, ziele angielskie i 1 łyżeczkę soli. Zagotuj, zbierz szumowiny i gotuj na małym ogniu około 90 minut, aż mięso będzie się rozpadać pod widelcem. Wyjmij je, a wywar zachowaj."]},
+  {"timer": 30,
+   "en": ["Make the filling", "Fry the onion for the filling in the lard until golden. Mince the meat twice, or chop it very finely, and mix with the onion, marjoram, pepper and 4 tbsp of the broth. Taste for salt. Chill for 30 minutes, then roll into 16 balls."],
+   "pl": ["Zrób farsz", "Cebulę do farszu zrumień na smalcu. Mięso zmiel dwa razy albo bardzo drobno posiekaj. Wymieszaj je z cebulą, majerankiem, pieprzem i 4 łyżkami wywaru, spróbuj, czy nie trzeba dosolić. Wstaw farsz do lodówki na 30 minut, potem ulep z niego 16 kulek."]},
+  {"timer": 20,
+   "en": ["Boil a third of the potatoes", "Meanwhile boil 500 g of the potatoes in salted water for about 20 minutes, until tender. Drain, let them steam dry, press through a ricer and cool completely."],
+   "pl": ["Ugotuj część ziemniaków", "Gdy farsz się chłodzi, ugotuj 500 g ziemniaków w osolonej wodzie, zajmie to około 20 minut. Odcedź, odparuj, przeciśnij przez praskę i całkowicie wystudź."]},
+  {"timer": 5,
+   "en": ["Grate the rest and mix the dough", "Grate the other 1000 g of potatoes finely and squeeze hard in a cloth over a bowl. Leave the liquid for 5 minutes, pour it off and keep the white starch at the bottom. Add the grated and boiled potatoes, potato starch, egg and 1 tsp salt and knead quickly into an even dough."],
+   "pl": ["Zetrzyj resztę i zagnieć ciasto", "Pozostałe 1000 g ziemniaków zetrzyj na drobnych oczkach i mocno odciśnij przez ściereczkę nad miską. Odczekaj 5 minut, zlej sok, a biały osad zostaw. Dodaj do niego ziemniaki tarte i gotowane, skrobię, jajko i 1 łyżeczkę soli. Szybko zagnieć na jednolite ciasto."]},
+  {"timer": null,
+   "en": ["Shape the pyzy", "Divide the dough into 16 pieces of about 75 g. Flatten each on a damp palm, put a ball of filling in the middle, close the dough around it and roll until round and smooth. There must be no cracks. Work quickly, because the dough softens as it stands."],
+   "pl": ["Ulep pyzy", "Podziel ciasto na 16 części, po około 75 g. Każdą rozpłaszcz na wilgotnej dłoni, połóż na środku kulkę farszu, zlep brzegi i utocz gładką kulę bez pęknięć. Nie zwlekaj, bo ciasto z czasem rzednie."]},
+  {"timer": 12,
+   "en": ["Render the crackling", "Put the back fat in a cold frying pan and heat gently for about 8 minutes, until the fat runs and the cubes turn golden. Add the diced onion for the topping and fry together for a few minutes, until brown at the edges."],
+   "pl": ["Wytop skwarki", "Wrzuć słoninę na zimną patelnię i wytapiaj na małym ogniu około 8 minut, aż skwarki się zezłocą. Dodaj cebulę przeznaczoną na okrasę i smaż razem jeszcze kilka minut, aż zrumieni się na brzegach."]},
+  {"timer": 10,
+   "en": ["Boil and serve", "Lower 8 pyzy at a time into a wide pan of salted, barely bubbling water and nudge them off the bottom. From the moment they float, cook for 10 minutes. Lift out with a slotted spoon and pour over the hot fat, crackling and onion."],
+   "pl": ["Ugotuj i podaj", "Wkładaj po 8 pyz do szerokiego garnka z osoloną wodą, która tylko lekko pyrka. Porusz je delikatnie, żeby nie przywarły do dna. Od wypłynięcia gotuj 10 minut. Wyjmij łyżką cedzakową i polej gorącym tłuszczem ze skwarkami i cebulą."]}
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "slug": "zwiebelrostbraten",
+ "category": "Main",
+ "country": "Germany",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 45, "rest": 0},
+ "serves": 4,
+ "kcal_est": 580,
+ "en": {
+  "title": "Zwiebelrostbraten",
+  "subtitle": "Swabian sirloin steaks with red wine gravy and a pile of crisp fried onions",
+  "cuisine": "German",
+  "tags": ["beef", "fried", "sauce", "for guests"],
+  "intro": "In Swabia this is the Sunday order: sirloin steak in dark gravy, buried under fried onions, with a heap of spätzle to soak everything up. Vienna also has a braised version; here the meat is seared and stays pink. The onions appear twice, soft in the sauce and crisp on top.",
+  "chef_tip": "Dredge the onion rings only just before frying. If they wait in the flour, they get wet and stick together. And do not cover the fried ones, or they will turn soft within minutes.",
+  "make_ahead": "The onions can be fried 2 hours ahead and left uncovered on kitchen paper. Crisp them up for 3 minutes in the oven at 160°C.",
+  "pairing": "Trollinger or Lemberger, the red wines of Württemberg, or a dark lager. Spätzle or fried potatoes on the side.",
+  "inspired_by": "Swabian inns"
+ },
+ "pl": {
+  "title": "Zwiebelrostbraten",
+  "subtitle": "Szwabski stek z rostbefu w sosie z czerwonego wina, z górą smażonej cebuli",
+  "cuisine": "niemiecka",
+  "tags": ["wołowina", "smażone", "z sosem", "dla gości"],
+  "intro": "Szwabska klasyka niedzielnego obiadu w gospodzie: różowy w środku rostbef w ciemnym sosie, przykryty stertą smażonej cebuli, a obok spätzle, żeby nic z sosu się nie zmarnowało. W Wiedniu robi się też wersję duszoną, ale tutaj mięso jest tylko obsmażone. Cebula pojawia się dwa razy: miękka w sosie i chrupiąca na wierzchu.",
+  "chef_tip": "Obtaczaj cebulę w mące tuż przed smażeniem. Jeśli poczeka, puści sok i krążki się posklejają. Usmażonej niczym nie przykrywaj, bo w kilka minut zmięknie.",
+  "make_ahead": "Cebulę możesz usmażyć 2 godziny wcześniej i zostawić bez przykrycia na ręczniku papierowym. Przed podaniem wstaw ją na 3 minuty do piekarnika nagrzanego do 160°C.",
+  "pairing": "Trollinger albo lemberger, czyli czerwone wina z Wirtembergii, lub ciemny lager. Do tego spätzle albo smażone ziemniaki.",
+  "inspired_by": "szwabskie gospody"
+ },
+ "ingredients": [
+  {"en": "For the crisp onions", "pl": "Chrupiąca cebula", "items": [
+   [3, "", "onions", "about 120 g each, in rings 3 mm thick", "cebule", "po ok. 120 g, w krążkach grubości 3 mm"],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [400, "ml", "rapeseed oil", "for frying", "olej rzepakowy", "do smażenia"]
+  ]},
+  {"en": "For the steaks and gravy", "pl": "Mięso i sos", "items": [
+   [720, "g", "sirloin steak", "4 slices about 2 cm thick, 180 g each", "rostbef wołowy", "4 plastry grubości ok. 2 cm, po 180 g"],
+   [1.25, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [30, "g", "clarified butter", "", "masło klarowane", ""],
+   [1, "", "onion", "about 120 g, finely chopped", "cebula", "ok. 120 g, drobno posiekana"],
+   [10, "g", "plain flour", "", "mąka pszenna", ""],
+   [150, "ml", "dry red wine", "", "czerwone wino wytrawne", ""],
+   [300, "ml", "beef stock", "low in salt", "bulion wołowy", "mało słony"],
+   [1, "tbsp", "Dijon mustard", "or medium-hot German mustard", "musztarda dijon", "albo niemiecka średnio ostra"],
+   [20, "g", "unsalted butter", "cold, cubed", "masło", "zimne, w kostkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Fry the onions", "Heat the rapeseed oil to 170°C in a wide saucepan, filling it no more than a third. Separate the onion rings, toss them with 40 g flour and the paprika and shake off the excess. Fry in 3 batches for 3–4 minutes each, until golden brown. Drain on kitchen paper and sprinkle with 0.25 tsp of the salt."],
+   "pl": ["Usmaż cebulę", "W szerokim garnku, napełnionym najwyżej do jednej trzeciej, rozgrzej olej do 170°C. Rozdziel krążki cebuli, obtocz w 40 g mąki wymieszanej z papryką i strząśnij nadmiar. Smaż w 3 partiach po 3–4 minuty, na złotobrązowo. Osącz na ręczniku papierowym i posyp 0,25 łyżeczki soli."]},
+  {"timer": null,
+   "en": ["Prepare the steaks", "Heat the oven to 80°C fan with a rack and tray inside. Cut through the fat edge of each steak every 3 cm, so that the meat does not curl up in the pan. Pat dry and season with 0.75 tsp of the salt and the pepper."],
+   "pl": ["Przygotuj steki", "Rozgrzej piekarnik do 80°C z termoobiegiem, w środku ustaw kratkę nad blachą. Ponacinaj co 3 cm tłuszcz na brzegu steków, żeby mięso nie wygięło się na patelni. Osusz je i posyp 0,75 łyżeczki soli i pieprzem."]},
+  {"timer": 10,
+   "en": ["Sear the steaks", "Heat half the clarified butter in a heavy frying pan over high heat. Sear 2 steaks for 2 minutes on each side, until well browned. Move them to the rack in the oven and fry the other 2 in the rest of the clarified butter. They will finish slowly while you make the gravy; 55–57°C in the middle means pink."],
+   "pl": ["Obsmaż steki", "Na ciężkiej patelni mocno rozgrzej połowę masła klarowanego. Smaż 2 steki po 2 minuty z każdej strony, aż porządnie się zrumienią. Przełóż je na kratkę do piekarnika, a na reszcie masła klarowanego usmaż pozostałe 2. Dojdą powoli, kiedy będziesz robić sos. Przy 55–57°C w środku są różowe."]},
+  {"timer": 7,
+   "en": ["Start the gravy", "Lower the heat to medium, add the chopped onion to the same pan and fry for 5 minutes, until soft and light brown. Dust with 10 g flour and stir for 1 minute."],
+   "pl": ["Zacznij sos", "Zmniejsz ogień do średniego, wrzuć na tę samą patelnię posiekaną cebulę i smaż 5 minut, aż zmięknie i lekko się zrumieni. Oprósz 10 g mąki i mieszaj jeszcze 1 minutę."]},
+  {"timer": 10,
+   "en": ["Reduce", "Pour in the wine, scrape up everything stuck to the pan and boil down by half. Add the stock and simmer for 6–8 minutes, until the gravy coats a spoon."],
+   "pl": ["Zredukuj", "Wlej wino, zeskrob z dna to, co przywarło, i odparuj o połowę. Dolej bulion i gotuj na małym ogniu 6–8 minut, aż sos zacznie oblepiać łyżkę."]},
+  {"timer": null,
+   "en": ["Finish and serve", "Take the gravy off the heat, stir in the mustard, cold butter and the juices from the tray, and taste before adding the last 0.25 tsp salt. Spoon it onto warm plates, set the steaks on top and pile the crisp onions over them just before they go to the table."],
+   "pl": ["Dokończ i podaj", "Zdejmij sos z ognia, wmieszaj musztardę, zimne masło i sok, który zebrał się na blasze. Spróbuj, zanim dodasz ostatnie 0,25 łyżeczki soli. Rozlej sos na podgrzane talerze, połóż steki, a na nie, już przed samym podaniem, dużo chrupiącej cebuli."]}
+ ]
+}

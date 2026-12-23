@@ -1,0 +1,59 @@
+{
+ "slug": "mujdei",
+ "category": "Starter",
+ "country": "Romania",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 0, "rest": 10},
+ "serves": 6,
+ "kcal_est": 125,
+ "en": {
+  "title": "Mujdei",
+  "subtitle": "Romanian garlic sauce with sunflower oil and a drop of vinegar",
+  "cuisine": "Romanian",
+  "tags": ["vegan", "sauce", "quick", "no-cook"],
+  "intro": "A whole head of garlic, salt, oil and water: that is all Romanian mujdei needs, along with ten minutes at the mortar. The paste turns pale and creamy as the oil goes in, then loose enough to spoon over fried fish, grilled chicken, chips or a slice of mămăligă. It is raw garlic at full strength, so everybody at the table should have some.",
+  "chef_tip": "Remove the green shoots from the garlic, as they taste bitter. No mortar? Grate the cloves finely and rub them with the salt under the flat of a knife.",
+  "make_ahead": "Make it on the day you need it. Leftovers keep in the fridge, covered, until the next day; never leave garlic in oil at room temperature.",
+  "pairing": "Fried or grilled fish with mămăligă, or a cold wheat beer alongside a bowl of chips.",
+  "inspired_by": "Romanian home cooking"
+ },
+ "pl": {
+  "title": "Mujdei",
+  "subtitle": "Rumuński sos czosnkowy z olejem słonecznikowym i odrobiną octu",
+  "cuisine": "rumuńska",
+  "tags": ["wegańskie", "z sosem", "szybkie", "bez gotowania"],
+  "intro": "Główka czosnku, sól, olej i woda, do tego moździerz i dziesięć minut pracy. Czosnek ucierany z olejem robi się jasny i kremowy, a po dolaniu wody na tyle rzadki, że można nim polać smażoną rybę, kurczaka z grilla, frytki albo plaster mămăligi. To surowy czosnek bez żadnej taryfy ulgowej, więc najlepiej, żeby jedli wszyscy przy stole.",
+  "chef_tip": "Usuń z ząbków zielone kiełki, bo są gorzkie. Nie masz moździerza? Zetrzyj czosnek na drobnej tarce i rozetrzyj z solą płaską stroną noża.",
+  "make_ahead": "Zrób mujdei tego dnia, kiedy jest potrzebny. Resztę trzymaj w lodówce pod przykryciem i zużyj najpóźniej następnego dnia. Czosnku w oleju nigdy nie zostawiaj w temperaturze pokojowej.",
+  "pairing": "Ryba smażona lub z grilla z mămăligą albo miska frytek i zimne piwo pszeniczne.",
+  "inspired_by": "rumuńska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [10, "", "garlic cloves", "1 large head, about 45 g peeled", "ząbków czosnku", "1 duża główka, ok. 45 g po obraniu"],
+   [0.75, "tsp", "coarse sea salt", "", "gruba sól morska", ""],
+   [80, "ml", "sunflower oil", "at room temperature", "olej słonecznikowy", "w temperaturze pokojowej"],
+   [60, "ml", "warm water", "", "ciepła woda", ""],
+   [2, "tsp", "white wine vinegar", "or lemon juice", "ocet z białego wina", "albo sok z cytryny"],
+   [1, "tbsp", "flat-leaf parsley", "very finely chopped, optional", "natka pietruszki", "bardzo drobno posiekana, opcjonalnie"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Peel the garlic", "Peel the garlic cloves, cut them in half lengthways and pick out any green shoots. Slice the garlic roughly, so that the pieces do not jump out of the mortar."],
+   "pl": ["Obierz czosnek", "Obierz ząbki czosnku, przekrój wzdłuż i usuń zielone kiełki. Pokrój czosnek na grube plasterki, żeby kawałki nie wyskakiwały z moździerza."]},
+  {"timer": 5,
+   "en": ["Crush with salt", "Put the garlic and coarse salt in a mortar and pound, then grind in circles for about 5 minutes, until you have a sticky, smooth paste. The salt acts as sandpaper and draws out the juice."],
+   "pl": ["Utrzyj z solą", "Wrzuć czosnek i grubą sól do moździerza. Najpierw rozbij ząbki tłuczkiem, potem ucieraj okrężnymi ruchami około 5 minut, aż powstanie gładka, klejąca pasta. Sól pomaga rozetrzeć czosnek i wyciąga z niego sok."]},
+  {"timer": null,
+   "en": ["Beat in the oil", "Add the sunflower oil drop by drop at first, stirring all the time in one direction. When the paste turns pale and thick, pour in the rest in a very thin stream. If it separates, stop pouring and stir in a teaspoon of the warm water."],
+   "pl": ["Dodaj olej", "Wlewaj olej słonecznikowy, na początku kropla po kropli, i cały czas ucieraj w jedną stronę. Kiedy pasta zbieleje i zgęstnieje, wlej resztę bardzo cienkim strumieniem. Jeśli olej zacznie się oddzielać, przestań go dolewać i wmieszaj łyżeczkę ciepłej wody."]},
+  {"timer": null,
+   "en": ["Thin and sharpen", "Stir in the warm water a spoonful at a time, until the sauce runs slowly off the spoon; you may not need all of it. Add the vinegar, taste and correct the salt."],
+   "pl": ["Rozrzedź i zakwaś", "Dolewaj po łyżce ciepłej wody i mieszaj, aż sos będzie powoli spływał z łyżki. Może się okazać, że nie zużyjesz całej. Dodaj ocet, spróbuj i w razie potrzeby dosól."]},
+  {"timer": 10,
+   "en": ["Rest and serve", "Cover the sauce and leave it for 10 minutes, so that the sharpest edge of the garlic softens. Stir in the parsley and serve, about 2 tbsp per person."],
+   "pl": ["Odstaw i podaj", "Przykryj sos i odstaw na 10 minut, żeby czosnek trochę złagodniał. Wmieszaj natkę i podaj, po około 2 łyżki na osobę."]}
+ ]
+}

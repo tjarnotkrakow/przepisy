@@ -1,0 +1,80 @@
+{
+ "slug": "kulebiak-z-kapusta",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 95, "rest": 140},
+ "serves": 10,
+ "kcal_est": 330,
+ "en": {
+  "title": "Kulebiak with sauerkraut and mushrooms",
+  "subtitle": "A long yeast loaf filled with sauerkraut, wild mushrooms and hard-boiled eggs",
+  "cuisine": "Polish",
+  "tags": ["pie", "mushrooms", "christmas", "for guests"],
+  "intro": "Kulebiak is what you bake when there is barszcz on the stove and a tableful of people waiting. Under the shiny, buttery crust there is more filling than bread: sauerkraut fried down with dried mushrooms and onions, and chopped egg to soften the sourness. It holds its shape in thick slices, hot or cold.",
+  "chef_tip": "Only cold, dry filling goes on the dough. Anything warm melts the butter in it, and anything wet leaves a raw layer under the crust.",
+  "make_ahead": "Make the filling 2 days ahead, without the eggs. The baked loaf keeps for 2 days in the fridge; warm the slices for 8 minutes at 160°C fan.",
+  "pairing": "Hot, clear barszcz in a cup, and a dry cider for those who want one.",
+  "inspired_by": "Polish Christmas baking"
+ },
+ "pl": {
+  "title": "Kulebiak z kapustą i grzybami",
+  "subtitle": "Drożdżowy, z farszem z kiszonej kapusty, suszonych grzybów i jajek na twardo",
+  "cuisine": "polska",
+  "tags": ["tarta i pieróg", "grzyby", "Boże Narodzenie", "dla gości"],
+  "intro": "Farszu jest tu więcej niż ciasta i tak ma być. Kiszona kapusta długo dusi się z suszonymi grzybami, dostaje dużo pieprzu i zrumienionej cebuli, a jajka na twardo łagodzą jej kwaśny smak. Kulebiak kroi się w grube plastry, więc wystarczy na duży stół, i smakuje także na zimno.",
+  "chef_tip": "Na ciasto wykładaj tylko zimny i suchy farsz. Ciepły roztopi masło w cieście, a po mokrym zostanie pod skórką zakalec.",
+  "make_ahead": "Farsz, jeszcze bez jajek, przygotuj nawet 2 dni wcześniej. Upieczony kulebiak wytrzyma 2 dni w lodówce. Plastry podgrzewaj 8 minut w 160°C z termoobiegiem.",
+  "pairing": "Czysty barszcz w filiżance albo kieliszek wytrawnego cydru.",
+  "inspired_by": "polskie wypieki świąteczne"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [400, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "typ 550, plus trochę do podsypania"],
+   [20, "g", "fresh yeast", "or 7 g instant dried yeast", "świeże drożdże", "albo 7 g drożdży instant"],
+   [150, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [2, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [1, "tsp", "fine sea salt", "plus more for the filling", "drobna sól morska", "plus trochę do farszu"],
+   [70, "g", "unsalted butter", "soft", "masło", "miękkie"]
+  ]},
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [40, "g", "dried wild mushrooms", "", "suszone grzyby leśne", ""],
+   [500, "ml", "water", "hot, for soaking", "woda", "gorąca, do namoczenia grzybów"],
+   [600, "g", "sauerkraut", "drained weight", "kiszona kapusta", "waga po odciśnięciu"],
+   [2, "", "onions", "finely chopped", "cebule", "drobno posiekane"],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [4, "", "eggs", "", "jajka", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "To finish and serve", "pl": "Na wierzch i do podania", "items": [
+   [1, "", "egg", "beaten", "jajko", "rozbełtane"],
+   [1, "tsp", "caraway seeds", "", "kminek", ""],
+   [2000, "ml", "clear red barszcz", "made with vegetable stock, hot, homemade or from a carton", "barszcz czerwony czysty", "na wywarze warzywnym, gorący, domowy lub z kartonu"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the mushrooms", "Pour the hot water over the dried mushrooms and leave for 30 minutes. Lift them out and chop them, then strain the soaking water through a coffee filter. Chop the sauerkraut."],
+   "pl": ["Namocz grzyby", "Suszone grzyby zalej gorącą wodą na 30 minut. Wyjmij i posiekaj, a wodę przecedź przez filtr do kawy. Kapustę pokrój, żeby nie ciągnęła się w długich nitkach."]},
+  {"timer": 60,
+   "en": ["Make the dough", "Stir the yeast into the milk with the sugar and leave for 10 minutes. Mix with the flour, 2 eggs and 1 tsp salt. Knead for 5 minutes, add the 70 g of soft butter bit by bit and knead for 8 minutes more, until smooth. Cover and leave to rise for 60 minutes, until doubled."],
+   "pl": ["Wyrób ciasto", "Rozpuść drożdże w mleku z cukrem i odstaw na 10 minut. Wlej do mąki, dodaj 2 jajka i 1 łyżeczkę soli. Wyrabiaj 5 minut, potem po kawałku dodawaj 70 g miękkiego masła i wyrabiaj jeszcze 8 minut, aż ciasto będzie gładkie. Przykryj i zostaw na 60 minut, aż podwoi objętość."]},
+  {"timer": 55,
+   "en": ["Cook the filling", "While the dough rises, cover the sauerkraut, mushrooms and mushroom water and simmer for 40 minutes. Fry the onions in the 40 g of butter until golden, stir them in and cook uncovered for about 15 minutes, until dry. Season with the pepper and a little salt, spread on a tray and leave until cold. If the dough has doubled before then, put it in the fridge."],
+   "pl": ["Uduś farsz", "Gdy ciasto rośnie, duś kapustę z grzybami i wodą z moczenia 40 minut pod przykryciem. Cebule zrumień na 40 g masła, dodaj do kapusty i smaż bez pokrywki około 15 minut, aż płyn zniknie. Dopraw pieprzem i odrobiną soli. Rozłóż farsz na tacy i całkowicie wystudź. Jeśli ciasto wyrośnie wcześniej, wstaw je do lodówki."]},
+  {"timer": 10,
+   "en": ["Add the eggs", "Boil 4 eggs for 10 minutes, cool them in cold water, peel and chop. Fold them into the cold sauerkraut and taste: the filling should be well peppered."],
+   "pl": ["Dodaj jajka", "Ugotuj 4 jajka na twardo, 10 minut od zagotowania wody. Ostudź je, obierz i posiekaj. Wymieszaj z zimną kapustą i spróbuj farszu: pieprz ma być wyraźnie wyczuwalny."]},
+  {"timer": 30,
+   "en": ["Shape the loaf", "Set aside about 100 g of dough for decoration. Roll the rest on baking paper into a 38 × 32 cm rectangle. Pile the filling down the middle in a strip 10 cm wide, fold in the short ends, then the long sides, and pinch the seam. Turn seam side down onto a lined tray and leave for 30 minutes."],
+   "pl": ["Uformuj kulebiak", "Odłóż około 100 g ciasta na ozdoby. Resztę rozwałkuj na papierze do pieczenia na prostokąt 38 × 32 cm. Przez środek usyp z farszu wałek szerokości 10 cm. Załóż krótkie brzegi, potem długie i mocno je zlep. Przełóż złączeniem w dół na blachę z papierem i odstaw na 30 minut."]},
+  {"timer": 40,
+   "en": ["Decorate and bake", "Heat the oven to 170°C fan. Brush the loaf with the beaten egg, lay thin strips of the reserved dough across it in a lattice, brush again and sprinkle with caraway. Pierce 4 steam holes with a skewer. Bake for about 40 minutes, until deep golden brown."],
+   "pl": ["Ozdób i upiecz", "Nagrzej piekarnik do 170°C z termoobiegiem. Posmaruj ciasto rozbełtanym jajkiem, z odłożonego kawałka zrób cienkie paski i ułóż je w kratkę. Posmaruj jeszcze raz, posyp kminkiem i zrób patyczkiem 4 otwory na parę. Piecz około 40 minut na ciemnozłoty kolor."]},
+  {"timer": 20,
+   "en": ["Rest and slice", "Leave the loaf on a rack for 20 minutes; straight from the oven it crumbles. Cut into 10 thick slices with a serrated knife and serve with cups of hot barszcz."],
+   "pl": ["Odczekaj i pokrój", "Zostaw kulebiak na kratce na 20 minut, bo prosto z pieca się kruszy. Pokrój nożem z ząbkami na 10 grubych plastrów i podaj z filiżankami gorącego barszczu."]}
+ ]
+}

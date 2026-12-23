@@ -1,0 +1,71 @@
+{
+ "slug": "chleb-zytni-na-zakwasie",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 60, "rest": 1620},
+ "serves": 12,
+ "kcal_est": 215,
+ "en": {
+  "title": "Polish sourdough rye bread",
+  "subtitle": "A dense, moist loaf of light and wholemeal rye, with sunflower seeds and caraway",
+  "cuisine": "Polish",
+  "tags": ["bread", "fermented", "make ahead"],
+  "intro": "All rye and no commercial yeast. Rye has little of the stretchy gluten that wheat has, so there is nothing to knead: you stir the dough with a spoon, scrape it into a tin and wait. The work takes less than half an hour, spread over two days, and the loaf stays fresh for most of a week.",
+  "chef_tip": "Watch the dough, not the clock. In a cool kitchen the final rise can take 7 hours, at 27°C hardly 4. Small holes on the surface mean it is time to bake; if the top starts to sink, it has waited too long.",
+  "make_ahead": "The bread is best from the second day and keeps for 5–6 days wrapped in a cloth or in a bread bin. Sliced, it can be frozen for 3 months.",
+  "pairing": "Salted butter and radishes, herring, or a bowl of żurek.",
+  "inspired_by": "Polish country baking"
+ },
+ "pl": {
+  "title": "Chleb żytni na zakwasie",
+  "subtitle": "Zwarty i wilgotny, z mąki jasnej i razowej, ze słonecznikiem i kminkiem",
+  "cuisine": "polska",
+  "tags": ["pieczywo", "z kiszonką", "do zrobienia wcześniej"],
+  "intro": "Bez drożdży i bez grama mąki pszennej. Żytniego ciasta się nie wyrabia: mieszasz je łyżką, przekładasz do keksówki i czekasz. Pracy jest na niecałe pół godziny, tyle że rozłożonej na dwa dni. Za to bochenek nie wysycha prawie przez tydzień.",
+  "chef_tip": "Patrz na ciasto, nie na zegarek. W chłodnej kuchni rośnie nawet 7 godzin, a w 27°C ledwie 4. Gdy na wierzchu widać drobne dziurki, pora piec. Jeśli środek zaczął się zapadać, ciasto stało za długo.",
+  "make_ahead": "Najlepszy jest od drugiego dnia. Zawinięty w ściereczkę albo w chlebaku wytrzyma 5–6 dni, a pokrojony w kromki możesz zamrozić na 3 miesiące.",
+  "pairing": "Masło i rzodkiewki, śledź albo talerz żurku.",
+  "inspired_by": "domowe wypieki na zakwasie"
+ },
+ "ingredients": [
+  {"en": "Starter, the evening before", "pl": "Zaczyn, wieczorem", "items": [
+   [20, "g", "rye sourdough starter", "from the fridge", "zakwas żytni", "z lodówki"],
+   [100, "g", "rye flour", "wholemeal, type 2000", "mąka żytnia", "razowa typ 2000"],
+   [100, "ml", "warm water", "about 30°C", "ciepła woda", "ok. 30°C"]
+  ]},
+  {"en": "Dough", "pl": "Ciasto właściwe", "items": [
+   [350, "g", "rye flour", "light, type 720", "mąka żytnia", "jasna typ 720"],
+   [150, "g", "rye flour", "wholemeal, type 2000", "mąka żytnia", "razowa typ 2000"],
+   [400, "ml", "warm water", "about 35°C", "ciepła woda", "ok. 35°C"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "caraway seeds", "", "kminek", ""],
+   [60, "g", "sunflower seeds", "", "łuskany słonecznik", ""]
+  ]},
+  {"en": "For baking", "pl": "Do pieczenia", "items": [
+   [1, "tbsp", "rapeseed oil", "for the tin", "olej rzepakowy", "do formy"],
+   [200, "ml", "boiling water", "for steam", "wrzątek", "do naparowania piekarnika"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 600,
+   "en": ["Feed the starter", "In the evening, stir the starter with 100 g wholemeal rye flour and 100 ml warm water in a large jar. Cover loosely and leave at room temperature for 8–12 hours. In the morning it should be domed, full of bubbles and smell pleasantly sour. Put 20 g back in the fridge for the next loaf."],
+   "pl": ["Dokarm zakwas", "Wieczorem wymieszaj w dużym słoiku zakwas ze 100 g mąki razowej i 100 ml ciepłej wody. Przykryj luźno i zostaw w temperaturze pokojowej na 8–12 godzin. Rano ma być wyrośnięty, pełen bąbelków i przyjemnie kwaśno pachnieć. Odłóż 20 g do lodówki na następny chleb."]},
+  {"timer": null,
+   "en": ["Stir the dough", "In a large bowl mix both flours for the dough with the salt, caraway and 45 g of the sunflower seeds. Add the rest of the starter and 400 ml warm water and stir hard with a wooden spoon for 2–3 minutes, until no dry flour is left. It will be sticky and heavy, like wet mortar."],
+   "pl": ["Wymieszaj ciasto", "W dużej misce połącz obie mąki na ciasto właściwe z solą, kminkiem i 45 g słonecznika. Dodaj resztę zaczynu i 400 ml ciepłej wody. Mieszaj energicznie drewnianą łyżką 2–3 minuty, aż nie będzie suchej mąki. Ciasto wyjdzie klejące i ciężkie, jak mokra zaprawa."]},
+  {"timer": null,
+   "en": ["Fill the tin", "Grease a 25 × 11 cm loaf tin with the rapeseed oil. Spoon in the dough, pressing out air pockets, and smooth the top with a wet hand. Scatter over the remaining 15 g of sunflower seeds and press them in lightly. The tin should be about two thirds full."],
+   "pl": ["Przełóż do formy", "Keksówkę 25 × 11 cm wysmaruj olejem rzepakowym. Nakładaj ciasto łyżką i dociskaj, żeby nie zostały puste miejsca. Wierzch wygładź mokrą dłonią, posyp resztą słonecznika (15 g) i lekko go wciśnij. Forma powinna być pełna mniej więcej w dwóch trzecich."]},
+  {"timer": 300,
+   "en": ["Let it rise", "Cover the tin with a damp cloth and leave in a warm place, 24–26°C, for about 5 hours. The dough is ready when it has risen by about half, comes close to the rim and small holes show on the surface."],
+   "pl": ["Zostaw do wyrośnięcia", "Przykryj formę wilgotną ściereczką i odstaw w ciepłe miejsce (24–26°C) na około 5 godzin. Ciasto jest gotowe, kiedy urosło mniej więcej o połowę, prawie sięga brzegu, a na wierzchu pojawiły się drobne dziurki."]},
+  {"timer": 60,
+   "en": ["Bake with steam", "Put an empty metal tray on the oven floor and heat the oven to 220°C fan. Put in the bread, pour the boiling water into the tray and close the door quickly. Bake for 15 minutes, take out the water tray, lower to 190°C and bake for 45 minutes more, the last 10 without the tin."],
+   "pl": ["Upiecz z parą", "Na dnie piekarnika postaw pustą metalową blaszkę i nagrzej go do 220°C z termoobiegiem. Wstaw chleb, do blaszki wlej wrzątek i szybko zamknij drzwiczki. Po 15 minutach wyjmij blaszkę z wodą, zmniejsz temperaturę do 190°C i piecz jeszcze 45 minut, z czego ostatnie 10 bez formy."]},
+  {"timer": 720,
+   "en": ["Wait before slicing", "The loaf is done when it sounds hollow if tapped underneath, or reads 97°C in the middle. Cool on a rack, wrap in a cloth and leave for 12 hours. Cut any earlier, rye bread is gummy and sticks to the knife."],
+   "pl": ["Poczekaj z krojeniem", "Chleb jest gotowy, gdy postukany od spodu wydaje głuchy odgłos, a termometr w środku pokazuje 97°C. Ostudź go na kratce, zawiń w ściereczkę i odłóż na 12 godzin. Pokrojony wcześniej będzie gliniasty i oblepi nóż."]}
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "slug": "smalec-ze-skwarkami",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 65, "rest": 180},
+ "serves": 20,
+ "kcal_est": 300,
+ "en": {
+  "title": "Smalec with cracklings",
+  "subtitle": "Rendered pork fat with crisp cracklings, onion, apple and marjoram, for rye bread",
+  "cuisine": "Polish",
+  "tags": ["pork", "sharing", "make ahead", "budget"],
+  "intro": "Country inns in Poland often bring this to the table before you have opened the menu: a stoneware pot of seasoned pork fat, rye bread and sour pickles. Back fat gives clean, white lard and smoked bacon gives the flavour. Onion and a tart apple add a little sweetness, garlic and marjoram the rest.",
+  "chef_tip": "Low heat all the way. Once the fat smokes or the cracklings turn dark brown, the whole pot tastes bitter and cannot be rescued.",
+  "make_ahead": "Keeps for 2 weeks in a clean, lidded jar in the fridge; the onion and apple make it spoil sooner than plain lard. Freeze part of it for up to 3 months.",
+  "pairing": "Cold lager, or a small glass of chilled vodka.",
+  "inspired_by": "Polish country inns"
+ },
+ "pl": {
+  "title": "Smalec ze skwarkami",
+  "subtitle": "Domowy, ze słoniny i wędzonego boczku, z cebulą, jabłkiem i majerankiem",
+  "cuisine": "polska",
+  "tags": ["wieprzowina", "do dzielenia się", "do zrobienia wcześniej", "tanie"],
+  "intro": "Kamionka smalcu, pajda chleba i ogórek kiszony: tyle wystarczy, żeby goście przestali pytać, kiedy obiad. Słonina daje czysty, biały tłuszcz, a wędzony boczek smak. Kwaśne jabłko i cebula lekko go słodzą, czosnek i majeranek dochodzą na końcu, żeby się nie przypaliły.",
+  "chef_tip": "Cały czas mały ogień. Jeśli tłuszcz zacznie dymić albo skwarki zrobią się ciemnobrązowe, smalec zgorzknieje i nic mu już nie pomoże.",
+  "make_ahead": "W czystym, zamkniętym słoiku postoi w lodówce 2 tygodnie. Z cebulą i jabłkiem psuje się szybciej niż czysty. Część możesz zamrozić na 3 miesiące.",
+  "pairing": "Zimny lager albo kieliszek zmrożonej wódki.",
+  "inspired_by": "wiejskie karczmy"
+ },
+ "ingredients": [
+  {"en": "For the smalec", "pl": "Smalec", "items": [
+   [600, "g", "pork back fat", "rindless, well chilled", "słonina", "bez skóry, dobrze schłodzona"],
+   [50, "ml", "water", "", "woda", ""],
+   [250, "g", "smoked bacon", "rindless, in a piece", "wędzony boczek", "w kawałku, bez skóry"],
+   [2, "", "onions", "about 200 g in total, finely diced", "cebule", "razem ok. 200 g, w drobnej kostce"],
+   [1, "", "tart apple", "about 180 g, such as Bramley", "kwaśne jabłko", "ok. 180 g, np. antonówka albo szara reneta"],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [1, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "rye bread", "sourdough, to serve", "chleb żytni", "na zakwasie, do podania"],
+   [null, "", "fermented cucumbers", "to serve", "ogórki kiszone", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Cut the fat", "Cut the cold back fat into 5 mm cubes and the bacon into slightly larger ones. Even pieces brown at the same time. If the fat slides under the knife, put it in the freezer for 20 minutes."],
+   "pl": ["Pokrój słoninę i boczek", "Zimną słoninę pokrój w równą kostkę 5 mm, a boczek w trochę większą. Jeśli słonina ucieka spod noża, włóż ją na 20 minut do zamrażarki."]},
+  {"timer": 30,
+   "en": ["Render the back fat", "Put the back fat and the water in a heavy pan over low heat. The water stops the fat from catching before it starts to melt, and then boils away. Cook for about 30 minutes, stirring now and then, until the cubes float in clear fat and are just starting to colour."],
+   "pl": ["Wytop słoninę", "Słoninę włóż do garnka z grubym dnem i wlej wodę. Dzięki niej tłuszcz nie przywrze na początku, a potem woda sama odparuje. Wytapiaj na małym ogniu około 30 minut, od czasu do czasu mieszając, aż kostki będą pływać w klarownym tłuszczu i zaczną się rumienić."]},
+  {"timer": 15,
+   "en": ["Add the bacon", "Tip in the bacon and cook for 15 minutes, stirring more often now, until all the cracklings are light gold."],
+   "pl": ["Dodaj boczek", "Wrzuć boczek i smaż 15 minut. Teraz mieszaj już częściej, aż wszystkie skwarki będą jasnozłote."]},
+  {"timer": 18,
+   "en": ["Cook the onion and apple", "Add the onion, taking care as the fat will foam, and cook for 10 minutes, until soft and golden. Peel and core the apple, cut it into small cubes, add it and cook for another 8 minutes, until it is soft and the foam has died down."],
+   "pl": ["Dodaj cebulę i jabłko", "Wsyp cebulę, ale ostrożnie, bo tłuszcz się spieni. Smaż 10 minut, aż będzie miękka i złota. Jabłko obierz, usuń gniazdo nasienne, pokrój w małą kostkę i dorzuć do garnka. Po kolejnych 8 minutach powinno być miękkie, a piana opaść."]},
+  {"timer": null,
+   "en": ["Season off the heat", "Take the pan off the heat and wait 5 minutes. Stir in the garlic, the marjoram rubbed between your palms, the salt and the pepper. Let a little cool on a piece of bread before you taste it, because the fat is still very hot."],
+   "pl": ["Dopraw", "Zdejmij garnek z ognia i odczekaj 5 minut. Dodaj czosnek, majeranek roztarty w dłoniach, sól i pieprz. Zanim spróbujesz, ostudź odrobinę na kawałku chleba, bo tłuszcz jest jeszcze bardzo gorący."]},
+  {"timer": 180,
+   "en": ["Cool and stir", "Leave to cool for about 3 hours, first at room temperature and then in the fridge. As soon as the fat turns cloudy and thick, stir it every few minutes until it is white and the cracklings stay evenly spread instead of sinking."],
+   "pl": ["Studź i mieszaj", "Studź smalec około 3 godzin, najpierw w kuchni, potem w lodówce. Kiedy zmętnieje i zacznie gęstnieć, mieszaj go co kilka minut, aż zbieleje. Wtedy skwarki nie opadną na dno."]},
+  {"timer": null,
+   "en": ["Fill the pot and serve", "Spoon into a stoneware pot or clean jars. Take it out of the fridge 20 minutes before serving, so that it spreads easily, and serve with rye bread and fermented cucumbers."],
+   "pl": ["Przełóż i podaj", "Przełóż do kamionki albo czystych słoików. Wyjmij z lodówki 20 minut przed podaniem, żeby dał się rozsmarować. Podaj z żytnim chlebem i ogórkami kiszonymi."]}
+ ]
+}

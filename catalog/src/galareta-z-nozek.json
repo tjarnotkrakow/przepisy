@@ -1,0 +1,75 @@
+{
+ "slug": "galareta-z-nozek",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 275, "rest": 720},
+ "serves": 10,
+ "kcal_est": 260,
+ "en": {
+  "title": "Pork trotters in aspic (zimne nogi)",
+  "subtitle": "Trotters and knuckle set in their own garlicky stock, with no added gelatine",
+  "cuisine": "Polish",
+  "tags": ["pork", "slow-cooked", "make ahead", "party"],
+  "intro": "Four hours of slow simmering draw enough collagen from the trotters to set the stock on its own, so no gelatine is needed. The knuckle is there for the meat. A few drops of vinegar at the table are part of the dish, and so is a small glass of cold vodka when the party runs late.",
+  "chef_tip": "Check the set before you fill the moulds: put a spoonful of stock on a saucer in the fridge. If it is still liquid after 10 minutes, boil the stock down a little further.",
+  "make_ahead": "Keeps for 3 days, covered, in the fridge. Do not freeze it, because the jelly goes watery on thawing.",
+  "pairing": "Well-chilled plain vodka, or a light lager.",
+  "inspired_by": "Polish home cooking and name-day tables"
+ },
+ "pl": {
+  "title": "Galareta z nóżek (zimne nogi)",
+  "subtitle": "Z golonką, czosnkiem i marchewką, na własnym wywarze, bez żelatyny",
+  "cuisine": "polska",
+  "tags": ["wieprzowina", "długo gotowane", "do zrobienia wcześniej", "na imprezę"],
+  "intro": "Nóżki gotowane cztery godziny na małym ogniu oddają tyle kolagenu, że wywar zastyga sam, bez żelatyny. Golonka jest po to, żeby w galarecie było co jeść. Na imieniny jest w sam raz, bo całą robotę odrabia się dzień wcześniej. Przy stole każdy skrapia ją sobie octem albo cytryną.",
+  "chef_tip": "Zanim rozlejesz galaretę, zrób próbę: łyżkę wywaru wstaw na spodku do lodówki. Jeśli po 10 minutach wciąż jest płynny, odparuj go jeszcze trochę.",
+  "make_ahead": "Pod przykryciem wytrzyma w lodówce 3 dni. Nie zamrażaj jej, bo po rozmrożeniu puści wodę.",
+  "pairing": "Mocno zmrożona czysta wódka albo jasne piwo.",
+  "inspired_by": "kuchnia domowa i stół imieninowy"
+ },
+ "ingredients": [
+  {"en": "For the stock", "pl": "Wywar", "items": [
+   [1200, "g", "pig's trotters", "cleaned, split lengthways", "nóżki wieprzowe", "oczyszczone, przecięte wzdłuż"],
+   [1000, "g", "pork knuckle", "raw, bone in, with skin", "golonka wieprzowa", "surowa, z kością i skórą"],
+   [3000, "ml", "cold water", "", "zimna woda", ""],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [6, "", "allspice berries", "", "ziaren ziela angielskiego", ""],
+   [10, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""],
+   [1, "tbsp", "fine sea salt", "plus more to taste", "drobna sól morska", "i trochę do smaku"],
+   [1, "", "onion", "about 100 g, halved", "cebula", "ok. 100 g, przekrojona na pół"],
+   [2, "", "carrots", "about 200 g in total", "marchewki", "razem ok. 200 g"],
+   [100, "g", "parsley root", "or parsnip", "korzeń pietruszki", "albo pasternak"],
+   [100, "g", "celeriac", "", "seler korzeniowy", ""]
+  ]},
+  {"en": "To finish", "pl": "Wykończenie", "items": [
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [10, "g", "flat-leaf parsley", "leaves only", "natka pietruszki", "same listki"],
+   [null, "", "white vinegar", "to serve, or lemon", "ocet spirytusowy", "do podania, albo cytryna"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Blanch the meat", "Put the trotters and knuckle in a large pan, cover with plenty of water and boil for 5 minutes. Drain, rinse off the scum under the tap and wash the pan. This keeps the jelly clear."],
+   "pl": ["Obgotuj mięso", "Nóżki i golonkę włóż do dużego garnka, zalej wodą i gotuj 5 minut od zagotowania. Odlej wodę, opłucz mięso z szumowin i umyj garnek. Dzięki temu galareta nie będzie mętna."]},
+  {"timer": 180,
+   "en": ["Simmer slowly", "Return the meat to the pan with the measured cold water, bay leaves, allspice, peppercorns and 1 tbsp salt. Bring slowly to the boil, skim, and cook with the lid ajar for 3 hours over the lowest heat. The surface should only tremble; hard boiling makes the stock cloudy."],
+   "pl": ["Gotuj powoli", "Zalej mięso odmierzoną zimną wodą, dodaj liście laurowe, ziele angielskie, pieprz w ziarnach i 1 łyżkę soli. Powoli zagotuj, zbierz pianę i gotuj 3 godziny pod uchyloną pokrywką, na najmniejszym ogniu. Wywar ma ledwie pyrkać, bo od mocnego gotowania mętnieje."]},
+  {"timer": 60,
+   "en": ["Add the vegetables", "Char the onion halves in a dry pan until dark on the cut side. Add them to the stock with the carrots, parsley root and celeriac and simmer for 1 more hour, until the meat slides off the bones."],
+   "pl": ["Dodaj warzywa", "Połówki cebuli przypal na suchej patelni od strony przecięcia. Włóż je do wywaru razem z marchewką, pietruszką i selerem i gotuj jeszcze 1 godzinę, aż mięso będzie samo odchodzić od kości."]},
+  {"timer": null,
+   "en": ["Pick the meat", "Lift out the meat and carrots and strain the stock through a fine sieve. Take the meat off the bones while still warm, feeling for the many small ones in the trotters. Chop the meat with some of the skin into 1 cm pieces and slice the carrots."],
+   "pl": ["Obierz mięso", "Wyjmij mięso i marchewkę, a wywar przecedź przez gęste sitko. Jeszcze ciepłe mięso obierz z kości i uważaj na drobne kostki, bo w nóżkach jest ich mnóstwo. Pokrój je z częścią skórek w kostkę 1 cm, a marchewkę w plasterki."]},
+  {"timer": 10,
+   "en": ["Season the stock", "Skim the fat off the stock. You need about 1400 ml; if there is more, boil it down, which can take 20 minutes. Stir in the garlic and simmer for 2 minutes. Taste: it should be slightly too salty, as cold food tastes blander. Test the set on a cold saucer for 10 minutes."],
+   "pl": ["Dopraw wywar", "Zbierz tłuszcz z wierzchu. Potrzebujesz około 1400 ml wywaru, więc jeśli jest go więcej, odparuj nadmiar. Może to potrwać 20 minut. Dodaj czosnek i gotuj 2 minuty. Spróbuj: wywar powinien być odrobinę za słony, bo na zimno sól czuć słabiej. Sprawdź na spodku w lodówce, czy w 10 minut zastygnie."]},
+  {"timer": 720,
+   "en": ["Fill and chill", "Divide the carrot slices and parsley leaves between 10 bowls of about 300 ml, or lay them in one large dish. Add the meat and ladle in the stock. Cool for no more than 2 hours, then chill until the next day, 12 hours in all."],
+   "pl": ["Rozlej i schłodź", "Na dnie 10 miseczek o pojemności około 300 ml albo jednego dużego naczynia ułóż marchewkę i listki natki. Dodaj mięso i zalej wywarem. Studź najwyżej 2 godziny, potem wstaw do lodówki do następnego dnia. Łącznie potrzeba 12 godzin."]},
+  {"timer": null,
+   "en": ["Turn out", "Scrape off any fat from the top, dip each bowl in hot water for a few seconds and turn it out on to a plate. Serve with vinegar or lemon."],
+   "pl": ["Wyjmij z miseczek", "Zdejmij z wierzchu zastygły tłuszcz. Zanurz miseczkę na kilka sekund w gorącej wodzie i odwróć nad talerzem. Podaj z octem albo cytryną."]}
+ ]
+}

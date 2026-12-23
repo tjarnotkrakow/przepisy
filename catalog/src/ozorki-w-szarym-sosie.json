@@ -1,0 +1,83 @@
+{
+ "slug": "ozorki-w-szarym-sosie",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 165, "rest": 0},
+ "serves": 4,
+ "kcal_est": 850,
+ "en": {
+  "title": "Pork tongues in grey sauce",
+  "subtitle": "Tender pork tongues in a brown sweet-and-sour sauce with raisins, almonds and red wine",
+  "cuisine": "Polish",
+  "tags": ["offal", "pork", "sweet and sour", "sauce"],
+  "intro": "Grey sauce is not grey at all: it is a glossy brown, coloured with caramel, and tastes of red wine, lemon, raisins and butter. Old Polish cooks poured it over carp and beef tongue. Pork tongues suit it just as well and are ready in two hours. Simmered slowly, they turn soft and fine-grained, closer to good boiled ham than to what most people expect from offal.",
+  "chef_tip": "Peel the tongues while they are hot. Dip each one in cold water for a few seconds, just long enough to hold it, and the skin comes off in strips. Once cold, it clings and has to be cut away.",
+  "make_ahead": "Cook and peel the tongues up to 2 days ahead and keep them in the fridge in their stock. The sauce can wait a day; thin it with a spoonful of stock when reheating. The spare stock makes a good barley soup.",
+  "pairing": "The same dry red wine that goes into the sauce, or a dark beer.",
+  "inspired_by": "Old Polish cooking"
+ },
+ "pl": {
+  "title": "Ozorki w szarym sosie",
+  "subtitle": "Wieprzowe ozorki w słodko-kwaśnym sosie z czerwonym winem, rodzynkami i migdałami",
+  "cuisine": "polska",
+  "tags": ["podroby", "wieprzowina", "słodko-kwaśne", "z sosem"],
+  "intro": "Szary sos jest szary tylko z nazwy. Naprawdę ma kolor karmelu, błyszczy i smakuje winem, cytryną i rodzynkami. W kuchni staropolskiej podawano go do karpia i do ozora wołowego. Ozorki wieprzowe pasują do niego tak samo, a gotują się tylko dwie godziny. Kto boi się podrobów, niech zacznie od nich, bo smakują jak delikatna gotowana szynka.",
+  "chef_tip": "Ozorki obieraj, póki są gorące. Zanurz każdy na kilka sekund w zimnej wodzie, tylko tyle, żeby dało się go utrzymać. Skórka zejdzie płatami. Z wystudzonych trzeba ją ścinać nożem.",
+  "make_ahead": "Ugotowane i obrane ozorki wytrzymają 2 dni w lodówce, zalane wywarem. Sos zrób najwyżej dzień wcześniej, a przy podgrzewaniu rozrzedź go łyżką wywaru. Na reszcie wywaru ugotuj krupnik.",
+  "pairing": "To samo wytrawne czerwone wino, które poszło do sosu, albo ciemne piwo.",
+  "inspired_by": "kuchnia staropolska"
+ },
+ "ingredients": [
+  {"en": "For the tongues", "pl": "Ozorki", "items": [
+   [4, "", "pork tongues", "about 250 g each", "ozorki wieprzowe", "po ok. 250 g"],
+   [2000, "ml", "water", "", "woda", ""],
+   [1, "", "carrot", "peeled", "marchewka", "obrana"],
+   [100, "g", "parsley root", "peeled", "korzeń pietruszki", "obrany"],
+   [100, "g", "celeriac", "peeled", "seler korzeniowy", "obrany"],
+   [1, "", "onion", "halved", "cebula", "przekrojona na pół"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [6, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the grey sauce", "pl": "Szary sos", "items": [
+   [30, "g", "plain flour", "", "mąka pszenna", ""],
+   [2, "tbsp", "granulated sugar", "", "cukier", ""],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [150, "ml", "dry red wine", "", "czerwone wino wytrawne", ""],
+   [40, "g", "raisins", "", "rodzynki", ""],
+   [40, "g", "blanched almonds", "cut into slivers", "migdały blanszowane", "pokrojone w słupki"],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [800, "g", "potatoes", "peeled, halved", "ziemniaki", "obrane, przekrojone na pół"],
+   [1, "tsp", "fine sea salt", "for the potato water", "drobna sól morska", "do gotowania ziemniaków"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 70,
+   "en": ["Start the tongues", "Scrub the tongues under running water and trim off any glands and fat at the root. Put them in a pan with the water, bring to the boil and skim. Add the bay leaves, allspice and peppercorns, cover and simmer over low heat for 1 hour."],
+   "pl": ["Nastaw ozorki", "Ozorki wyszoruj pod bieżącą wodą i odkrój ślinianki oraz tłuszcz u nasady. Zalej je w garnku wodą, zagotuj i zbierz szumowiny. Dodaj liście laurowe, ziele angielskie i ziarna pieprzu. Gotuj pod przykryciem na małym ogniu przez 1 godzinę."]},
+  {"timer": 60,
+   "en": ["Add the vegetables", "Add the carrot, parsley root, celeriac, onion and 2 tsp of salt and simmer for another 60 minutes. The tongues are ready when a fork slides easily into the thickest part."],
+   "pl": ["Dodaj warzywa", "Dorzuć marchewkę, pietruszkę, seler i cebulę, wsyp 2 łyżeczki soli i gotuj jeszcze 60 minut. Ozorki są gotowe, gdy widelec bez oporu wchodzi w najgrubsze miejsce."]},
+  {"timer": null,
+   "en": ["Peel and slice", "Lift out the tongues, dip them briefly in cold water and pull off the white skin while they are still hot. Slice them diagonally, 1 cm thick, and keep covered in a little stock. Strain the rest of the stock and measure out 350 ml for the sauce."],
+   "pl": ["Obierz i pokrój", "Wyjmij ozorki, zanurz na chwilę w zimnej wodzie i jeszcze gorące obierz z białej skórki. Pokrój ukośnie w plastry grubości 1 cm i przykryj odrobiną wywaru, żeby nie obeschły. Resztę wywaru przecedź i odmierz 350 ml na sos."]},
+  {"timer": 20,
+   "en": ["Boil the potatoes", "Cover the potatoes with cold water, add 1 tsp of salt, bring to the boil and cook for 20 minutes, until tender. Make the sauce while they cook."],
+   "pl": ["Ugotuj ziemniaki", "Ziemniaki zalej zimną wodą, wsyp 1 łyżeczkę soli i zagotuj. Gotuj 20 minut do miękkości. W tym czasie zrób sos."]},
+  {"timer": null,
+   "en": ["Brown the flour and make the caramel", "Stir the flour in a dry pan over medium heat for about 3 minutes, until it is beige and smells of nuts, then tip it out. In a small pan melt the sugar without stirring until amber. Take it off the heat and carefully add 3 tbsp of the measured stock: it will spit. Stir until dissolved."],
+   "pl": ["Zrumień mąkę i zrób karmel", "Mąkę praż na suchej patelni około 3 minut na średnim ogniu, cały czas mieszając, aż zbeżowieje i zapachnie orzechami. Przesyp ją na talerz. W małym rondlu rozpuść cukier na bursztynowy karmel, nie mieszając. Zdejmij z ognia i ostrożnie, bo pryska, wlej 3 łyżki odmierzonego wywaru. Mieszaj, aż karmel się rozpuści."]},
+  {"timer": 10,
+   "en": ["Cook the sauce", "Melt the butter, stir in the browned flour and gradually whisk in the rest of the stock. Add the caramel, wine, raisins and almonds and simmer for 10 minutes, until the sauce is glossy and coats a spoon. Season with the lemon juice and salt; it should be sweet and sour in equal measure."],
+   "pl": ["Ugotuj sos", "Rozpuść masło, wsyp zrumienioną mąkę i powoli wlej resztę wywaru, mieszając trzepaczką. Dodaj karmel, wino, rodzynki i migdały. Gotuj 10 minut na małym ogniu, aż sos zacznie błyszczeć i oblepiać łyżkę. Dopraw sokiem z cytryny i solą. Ma być tak samo słodki jak kwaśny."]},
+  {"timer": 5,
+   "en": ["Warm the tongues in the sauce", "Lay the slices in the sauce and warm them over low heat for 5 minutes, until hot right through. Drain the potatoes and serve them with the tongues and plenty of sauce."],
+   "pl": ["Podgrzej ozorki w sosie", "Włóż plastry do sosu i trzymaj 5 minut na małym ogniu, aż będą całkiem gorące. Odcedź ziemniaki i podaj z ozorkami i dużą ilością sosu."]}
+ ]
+}

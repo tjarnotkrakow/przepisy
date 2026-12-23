@@ -1,0 +1,76 @@
+{
+ "slug": "krzonowka",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 80, "rest": 0},
+ "serves": 6,
+ "kcal_est": 550,
+ "en": {
+  "title": "Krzonówka (Easter horseradish soup)",
+  "subtitle": "Whey soup with pork, smoked meats, fresh horseradish and hard-boiled eggs",
+  "cuisine": "Polish",
+  "tags": ["easter", "pork", "eggs", "festive"],
+  "intro": "In Sułkowice, south of Kraków, horseradish used to be called krzan or krzon, and this is the soup the town cooks for Easter. The sour base is whey, not cream or rye starter, so it stays pale and light under all that smoked meat. The grated root goes in off the heat, when it still makes your eyes water.",
+  "chef_tip": "Whey is sold by small dairies and is left over whenever you make curd cheese at home. Without it, cook the meat with 1 litre more water and stir in 500 ml of buttermilk at the end; do not let it boil, or it will curdle.",
+  "make_ahead": "Cook the meat with the whey a day ahead and keep it in the fridge. Reheat it to boiling, take it off the heat and only then add freshly grated horseradish.",
+  "pairing": "Bread kvass or a dry cider.",
+  "inspired_by": "the Easter table in Sułkowice, Małopolska"
+ },
+ "pl": {
+  "title": "Krzonówka sułkowicka",
+  "subtitle": "Wielkanocna zupa chrzanowa na serwatce, z wędzonką, łopatką i jajkiem",
+  "cuisine": "polska",
+  "tags": ["Wielkanoc", "wieprzowina", "jajka", "na święta"],
+  "intro": "W Sułkowicach chrzan to po dawnemu krzan albo krzon, a krzonówkę je się tu na Wielkanoc. Gotuje się ją na serwatce, dlatego jest jasna, kwaskowata i lżejsza, niż można by się spodziewać po takiej ilości wędzonki. Tarty chrzan trafia do garnka już po zdjęciu z ognia i ma kręcić w nosie.",
+  "chef_tip": "Serwatkę kupisz w małych mleczarniach, zostaje też po robieniu domowego twarogu. Jeśli jej nie masz, wlej do garnka o 1 litr wody więcej, a na sam koniec dodaj 500 ml maślanki. Potem już nie gotuj, bo maślanka się zwarzy.",
+  "make_ahead": "Mięso z serwatką możesz ugotować dzień wcześniej i wstawić do lodówki. Zupę zagotuj przed podaniem, zdejmij z ognia i dopiero wtedy dodaj świeżo starty chrzan.",
+  "pairing": "Kwas chlebowy albo wytrawny cydr.",
+  "inspired_by": "wielkanocny stół w Sułkowicach"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [250, "g", "pork shoulder", "cut into 2 cm cubes", "łopatka wieprzowa", "pokrojona w kostkę 2 cm"],
+   [300, "g", "smoked pork ribs", "in one or two pieces", "wędzone żeberka", "w jednym lub dwóch kawałkach"],
+   [200, "g", "smoked bacon", "raw-smoked, cut into small cubes", "wędzony boczek", "surowy wędzony, pokrojony w drobną kostkę"],
+   [700, "ml", "water", "", "woda", ""],
+   [200, "g", "smoked sausage", "good country sausage, cut into cubes", "kiełbasa wędzona", "dobra wiejska, pokrojona w kostkę"],
+   [1500, "ml", "whey", "from curd cheese", "serwatka", "z twarogu"],
+   [100, "g", "horseradish root", "peeled", "korzeń chrzanu", "obrany"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [5, "g", "lovage", "1 sprig", "świeży lubczyk", "1 gałązka"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [6, "", "eggs", "", "jajek", ""],
+   [15, "g", "chives", "finely chopped", "szczypiorek", "drobno posiekany"],
+   [null, "", "country bread", "to serve", "chleb wiejski", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 50,
+   "en": ["Cook the meat", "Put the pork shoulder, ribs and bacon in a large pan with the water. Bring to the boil, skim, cover and simmer over low heat for 50 minutes, until the pork is tender and the meat starts to come away from the ribs."],
+   "pl": ["Ugotuj mięso", "Łopatkę, żeberka i boczek włóż do dużego garnka i zalej wodą. Zagotuj, zbierz pianę, przykryj i gotuj na małym ogniu 50 minut, aż łopatka zmięknie, a mięso zacznie odchodzić od żeberek."]},
+  {"timer": null,
+   "en": ["Strip the ribs", "Lift out the ribs, pull off the meat and cut it into pieces. Throw the bones away and put the meat back in the pan."],
+   "pl": ["Zdejmij mięso z żeberek", "Wyjmij żeberka, oddziel mięso od kości i pokrój je na mniejsze kawałki. Wrzuć z powrotem do garnka, a kości wyrzuć."]},
+  {"timer": 20,
+   "en": ["Pour in the whey", "Cut off half of the horseradish and leave it in one piece. Add it to the pan with the sausage, whey, bay leaves, allspice and lovage. Bring slowly to the boil and simmer for 20 minutes. A few fine white flakes are normal: this is protein from the whey."],
+   "pl": ["Wlej serwatkę", "Odetnij połowę chrzanu i w jednym kawałku włóż do garnka razem z kiełbasą, liśćmi laurowymi, zielem angielskim i lubczykiem. Wlej serwatkę, powoli zagotuj i trzymaj na małym ogniu 20 minut. Drobne białe kłaczki to białko z serwatki, tak ma być."]},
+  {"timer": 9,
+   "en": ["Boil the eggs", "Meanwhile, boil the eggs for 9 minutes from the moment the water comes to the boil. Cool them in cold water, peel and cut into quarters."],
+   "pl": ["Ugotuj jajka", "W tym czasie ugotuj jajka na twardo: 9 minut od zagotowania wody. Przelej je zimną wodą, obierz i pokrój w ćwiartki."]},
+  {"timer": 2,
+   "en": ["Grate the horseradish", "Finely grate the other half of the horseradish by an open window. Pour a ladleful of the hot soup over it at once and leave for 2 minutes; this keeps it white and takes away the bitterness."],
+   "pl": ["Zetrzyj chrzan", "Drugą połowę chrzanu zetrzyj na drobnej tarce, najlepiej przy otwartym oknie. Od razu zalej go chochlą gorącej zupy i odstaw na 2 minuty. Dzięki temu nie ściemnieje i nie będzie gorzki."]},
+  {"timer": null,
+   "en": ["Finish off the heat", "Take the soup off the heat and remove the piece of horseradish, the bay leaves, allspice and lovage. Stir in the grated horseradish spoon by spoon, tasting as you go. Season with pepper, and with salt only if needed. Do not boil it again, or the heat of the horseradish will be gone."],
+   "pl": ["Dodaj chrzan", "Zdejmij garnek z ognia, wyłów kawałek chrzanu, liście laurowe, ziele i lubczyk. Dodawaj tarty chrzan po łyżce i próbuj, aż zupa będzie tak ostra, jak lubisz. Dopraw pieprzem i ewentualnie solą. Już nie gotuj, bo chrzan straci moc."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle into deep plates, making sure everyone gets some of each meat. Put four egg quarters on top, scatter with chives and serve with fresh country bread."],
+   "pl": ["Podaj", "Rozlej zupę do głębokich talerzy tak, żeby każdy dostał po trochu wszystkich mięs. Na wierzchu ułóż po cztery ćwiartki jajka, posyp szczypiorkiem i podaj ze świeżym wiejskim chlebem."]}
+ ]
+}

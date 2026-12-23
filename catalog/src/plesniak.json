@@ -1,0 +1,73 @@
+{
+ "slug": "plesniak",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 57, "rest": 105},
+ "serves": 15,
+ "kcal_est": 415,
+ "en": {
+  "title": "Pleśniak (jam and meringue tray bake)",
+  "subtitle": "Shortcrust layered with blackcurrant jam, cocoa dough and meringue",
+  "cuisine": "Polish",
+  "tags": ["cake", "fruit", "make ahead"],
+  "intro": "The name means something close to 'mouldy one', a joke about the mottled top; elsewhere in Poland it is called skubaniec, from plucking the dough into bits. Pale base, sharp jam, dark cocoa crumbs, meringue, pale crumbs: every square shows the stripes. The recipe uses whole eggs with nothing left over.",
+  "chef_tip": "Buy the thickest, least sweet blackcurrant jam you can find. Thin jam soaks the base, and there is enough sugar in the meringue already. Thick plum butter works too.",
+  "make_ahead": "It keeps for 3 days, covered, in a cool room. The meringue softens after the first night, which many people prefer.",
+  "pairing": "Black tea without sugar.",
+  "inspired_by": "cakes from our mothers' recipe notebooks"
+ },
+ "pl": {
+  "title": "Pleśniak",
+  "subtitle": "Kruche ciasto z dżemem porzeczkowym, warstwą kakaową i pianką z białek",
+  "cuisine": "polska",
+  "tags": ["ciasto", "owoce", "do zrobienia wcześniej"],
+  "intro": "Skubaniec, pleśniak, a w niektórych domach po prostu ciasto z pianką. Na kruchym spodzie leży kwaśny dżem, na nim starte ciasto kakaowe, bezowa pianka i jeszcze raz ciasto, tym razem jasne. Żółtka idą do ciasta, białka do pianki, więc nic nie zostaje.",
+  "chef_tip": "Kup dżem jak najgęstszy i niskosłodzony. Rzadki rozmoczy spód, a cukru wystarczy z samej pianki. Zamiast porzeczkowego dobre są też powidła śliwkowe.",
+  "make_ahead": "W chłodnym miejscu, pod przykryciem, postoi 3 dni. Po pierwszej nocy pianka mięknie i wiele osób woli go właśnie wtedy.",
+  "pairing": "Herbata bez cukru.",
+  "inspired_by": "domowe ciasta z zeszytów naszych mam"
+ },
+ "ingredients": [
+  {"en": "For the shortcrust", "pl": "Kruche ciasto", "items": [
+   [450, "g", "plain flour", "soft white flour", "mąka pszenna", "krupczatka albo typ 450"],
+   [2, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [80, "g", "icing sugar", "", "cukier puder", ""],
+   [250, "g", "unsalted butter", "cold, cubed", "masło", "zimne, pokrojone w kostkę"],
+   [5, "", "egg yolks", "keep the whites for the meringue", "żółtek", "białka zostaw na piankę"],
+   [1, "tbsp", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [2, "tbsp", "unsweetened cocoa powder", "", "kakao", ""]
+  ]},
+  {"en": "For the jam and meringue", "pl": "Dżem i pianka", "items": [
+   [500, "g", "blackcurrant jam", "thick, low in sugar", "dżem z czarnej porzeczki", "gęsty, niskosłodzony"],
+   [5, "", "egg whites", "left over from the pastry, at room temperature", "białek", "zostały z ciasta, w temperaturze pokojowej"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [200, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "tbsp", "potato starch", "", "skrobia ziemniaczana", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the shortcrust", "Mix the flour, baking powder and icing sugar and rub in the cold butter until it looks like breadcrumbs. Add the yolks and sour cream and bring together quickly into a smooth dough."],
+   "pl": ["Zagnieć ciasto", "Mąkę, proszek do pieczenia i cukier puder posiekaj z zimnym masłem na drobną kruszonkę. Dodaj żółtka i śmietanę i szybko zagnieć gładkie ciasto."]},
+  {"timer": 45,
+   "en": ["Divide and freeze", "Line a 25 × 35 cm tin with baking paper and press half of the dough over the base. Divide the other half in two and knead the cocoa into one piece. Wrap both, put them in the freezer for 45 minutes and the tin in the fridge."],
+   "pl": ["Podziel i zmroź", "Formę 25 × 35 cm wyłóż papierem i wylep dno połową ciasta. Drugą połowę podziel na dwie części i w jedną wgnieć kakao. Obie zawiń w folię i włóż na 45 minut do zamrażarki, a formę wstaw do lodówki."]},
+  {"timer": 12,
+   "en": ["Bake the base", "Heat the oven to 180°C fan. Prick the base with a fork and bake for 12 minutes, until it starts to colour. Lower the oven to 160°C."],
+   "pl": ["Podpiecz spód", "Nagrzej piekarnik do 180°C z termoobiegiem. Nakłuj spód widelcem i piecz 12 minut, aż zacznie się rumienić. Zmniejsz temperaturę do 160°C."]},
+  {"timer": null,
+   "en": ["Add jam and cocoa dough", "Spread the jam over the warm base. Coarsely grate the frozen cocoa dough evenly on top. Leave the pale dough in the freezer for now."],
+   "pl": ["Dodaj dżem i ciasto kakaowe", "Posmaruj ciepły spód dżemem. Na wierzch zetrzyj na grubych oczkach zmrożone ciasto kakaowe, tak żeby równo przykryło dżem. Jasne niech jeszcze zostanie w zamrażarce."]},
+  {"timer": null,
+   "en": ["Whisk the meringue", "Whisk the egg whites with the salt until stiff. Add the caster sugar a spoonful at a time and keep whisking until the meringue is thick and glossy. Whisk in the starch briefly."],
+   "pl": ["Ubij piankę", "Białka ubij z solą na sztywno. Dodawaj po łyżce drobny cukier i ubijaj dalej, aż piana będzie gęsta i lśniąca. Na koniec krótko wmiksuj skrobię."]},
+  {"timer": 45,
+   "en": ["Top and bake", "Spread the meringue over the cocoa layer and grate the frozen pale dough on top. Bake at 160°C for 40–45 minutes, until the top is golden and dry to the touch."],
+   "pl": ["Wykończ i upiecz", "Rozsmaruj piankę na warstwie kakaowej i zetrzyj na nią zmrożone jasne ciasto. Piecz 40–45 minut w 160°C, aż wierzch się zezłoci i będzie suchy w dotyku."]},
+  {"timer": 60,
+   "en": ["Cool and cut", "Cool in the tin for at least 1 hour. Cut into 15 pieces with a serrated knife."],
+   "pl": ["Ostudź i pokrój", "Studź w formie co najmniej 1 godzinę. Pokrój nożem z ząbkami na 15 kawałków."]}
+ ]
+}

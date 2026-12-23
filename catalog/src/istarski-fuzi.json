@@ -1,0 +1,80 @@
+{
+ "slug": "istarski-fuzi",
+ "category": "Main",
+ "country": "Croatia",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 70, "cook": 85, "rest": 30},
+ "serves": 4,
+ "kcal_est": 840,
+ "en": {
+  "title": "Istarski fuži",
+  "subtitle": "Hand-rolled Istrian pasta quills with chicken stewed in white wine",
+  "cuisine": "Croatian",
+  "tags": ["pasta", "chicken", "family dinner", "for guests"],
+  "intro": "Fuži are small diamonds of egg dough wrapped around a stick so that two corners meet, which leaves a tube with two pointed ends. In Istria they were long kept for holidays and special occasions, because shaping them one by one takes time. The classic partner is žgvacet, a stew of chicken with onion, wine and rosemary, and the sauce runs right inside the pasta.",
+  "chef_tip": "Roll and cut the dough in portions and keep the rest wrapped. If the edges have dried and will not stick, touch one corner with a wet fingertip.",
+  "make_ahead": "The stew keeps for 3 days in the fridge and tastes even better reheated. Shaped fuži can dry on a floured tray for 2 hours, or go straight into the freezer and be boiled from frozen.",
+  "pairing": "Istrian Malvasia, ideally the same bottle you cooked with.",
+  "inspired_by": "feast-day cooking in the Istrian countryside"
+ },
+ "pl": {
+  "title": "Istarski fuži",
+  "subtitle": "Ręcznie zwijany makaron z Istrii z potrawką z kurczaka w białym winie",
+  "cuisine": "chorwacka",
+  "tags": ["makaron", "kurczak", "rodzinny obiad", "dla gości"],
+  "intro": "Fuži to małe romby z jajecznego ciasta, które owija się wokół patyczka i skleja dwoma rogami. Lepi się je po jednym, więc w Istrii długo były makaronem od święta. Podaje się je z žgvacetem, czyli kurczakiem długo duszonym z cebulą, winem i rozmarynem. Sos wpływa do środka rurek i o to właśnie chodzi.",
+  "chef_tip": "Wałkuj i krój ciasto partiami, resztę trzymaj pod przykryciem. Jeśli brzegi przeschły i nie chcą się skleić, zwilż jeden róg mokrym palcem.",
+  "make_ahead": "Potrawka wytrzyma w lodówce 3 dni i po odgrzaniu jest jeszcze lepsza. Gotowe fuži mogą poleżeć 2 godziny na tacy posypanej mąką. Możesz je też zamrozić i wrzucać na wrzątek bez rozmrażania.",
+  "pairing": "Malvazija z Istrii, najlepiej ta sama, która poszła do sosu.",
+  "inspired_by": "świąteczna kuchnia istryjskiej wsi"
+ },
+ "ingredients": [
+  {"en": "For the fuži", "pl": "Fuži", "items": [
+   [300, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "typ 450 lub 500, i trochę do podsypania"],
+   [3, "", "large eggs", "", "duże jajka", ""],
+   [1, "tbsp", "olive oil", "", "oliwa z oliwek", ""]
+  ]},
+  {"en": "For the chicken stew", "pl": "Potrawka z kurczaka", "items": [
+   [4, "", "chicken legs", "about 1000 g in total, cut into thighs and drumsticks", "ćwiartki z kurczaka", "łącznie ok. 1000 g, podzielone na udo i podudzie"],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [2, "", "onions", "about 300 g in total, finely chopped", "cebule", "łącznie ok. 300 g, drobno posiekane"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [200, "ml", "dry white wine", "", "białe wino wytrawne", ""],
+   [400, "ml", "chicken stock", "hot", "bulion drobiowy", "gorący"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [1, "", "rosemary sprig", "", "gałązka rozmarynu", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "To cook and serve", "pl": "Gotowanie i podanie", "items": [
+   [3000, "ml", "water", "for the pasta", "woda", "do makaronu"],
+   [3, "tsp", "fine sea salt", "for the pasta water", "drobna sól morska", "do wody"],
+   [40, "g", "Parmesan", "or another hard cheese, finely grated", "parmezan", "albo inny twardy ser, drobno starty"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Knead the dough", "Heap the flour on the worktop, make a well and add the eggs and 1 tbsp olive oil. Work together and knead for 10 minutes, until the dough is smooth, firm and no longer sticky. Wrap and leave to rest for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Wsyp mąkę na blat, zrób w środku dołek, wbij jajka i wlej 1 łyżkę oliwy. Zagniataj 10 minut, aż ciasto będzie gładkie, zwarte i przestanie się kleić. Zawiń je i odstaw na 30 minut."]},
+  {"timer": 15,
+   "en": ["Brown the chicken", "Season the chicken with 1 tsp of the salt and the pepper. Heat 2 tbsp olive oil in a wide casserole and brown the pieces over medium-high heat, first skin-side down, for 12–15 minutes in all. Move them to a plate and leave about 2 tbsp of fat in the pan."],
+   "pl": ["Obsmaż kurczaka", "Natrzyj kurczaka 1 łyżeczką soli i pieprzem. W szerokim garnku rozgrzej 2 łyżki oliwy i smaż kawałki na dość dużym ogniu, zaczynając od strony ze skórą, w sumie 12–15 minut. Przełóż na talerz. W garnku zostaw około 2 łyżek tłuszczu, resztę zlej."]},
+  {"timer": 15,
+   "en": ["Build the sauce", "Cook the onions in the fat with the remaining 0.5 tsp salt over medium heat for 12 minutes, until soft and golden. Stir in the garlic and tomato purée for 1 minute. Pour in the wine and boil for 2 minutes, scraping the bottom."],
+   "pl": ["Zrób bazę sosu", "Wrzuć do garnka cebulę z pozostałą 0,5 łyżeczki soli i smaż na średnim ogniu 12 minut, aż będzie miękka i złota. Dodaj czosnek i koncentrat, mieszaj 1 minutę. Wlej wino i gotuj 2 minuty, zeskrobując z dna to, co przywarło."]},
+  {"timer": 45,
+   "en": ["Simmer the stew", "Return the chicken with its juices, add the stock, bay leaves and rosemary, and bring to the boil. Cover, leaving a small gap, and simmer over low heat for 45 minutes. The meat should come away from the bone and be well past 74°C."],
+   "pl": ["Uduś kurczaka", "Włóż kurczaka z powrotem razem z sokiem, wlej bulion, dodaj liście laurowe i rozmaryn. Zagotuj, przykryj, zostawiając małą szparę, i duś na małym ogniu 45 minut. Mięso powinno odchodzić od kości i mieć w środku dużo ponad 74°C."]},
+  {"timer": null,
+   "en": ["Shape the fuži", "While the stew cooks, roll the dough in portions to about 1 mm. Cut it into strips 4 cm wide, then cut these on the slant into diamonds. Wrap each diamond around the handle of a wooden spoon so that two opposite corners overlap, press and slide off onto a floured tray."],
+   "pl": ["Zwiń fuži", "Kiedy kurczak się dusi, rozwałkuj ciasto partiami na grubość około 1 mm. Pokrój na paski szerokości 4 cm, a paski na ukos, w romby. Każdy romb owiń wokół trzonka drewnianej łyżki, tak żeby dwa przeciwległe rogi zaszły na siebie. Dociśnij i zsuń na tacę posypaną mąką."]},
+  {"timer": 5,
+   "en": ["Pull the meat", "Lift out the chicken, bay leaves and rosemary. Discard the skin and bones and tear the meat into large pieces. Boil the sauce uncovered for 5 minutes, until it coats a spoon, then return the meat."],
+   "pl": ["Obierz mięso", "Wyjmij z sosu kurczaka, liście laurowe i rozmaryn. Usuń skórę i kości, mięso podziel na duże kawałki. Gotuj sos 5 minut bez przykrycia, aż zacznie oblepiać łyżkę, i włóż do niego mięso."]},
+  {"timer": 4,
+   "en": ["Boil and toss", "Bring the water to the boil with 3 tsp salt and cook the fuži for 3–4 minutes, until tender but firm in the folded part. Lift them into the stew with a slotted spoon, add a splash of the cooking water and toss for a moment. Serve with the grated Parmesan."],
+   "pl": ["Ugotuj i wymieszaj", "Zagotuj wodę z 3 łyżeczkami soli i gotuj fuži 3–4 minuty, aż będą miękkie, ale w miejscu sklejenia jeszcze sprężyste. Przełóż je łyżką cedzakową do sosu, dolej odrobinę wody z gotowania i chwilę mieszaj. Podaj z tartym parmezanem."]}
+ ]
+}

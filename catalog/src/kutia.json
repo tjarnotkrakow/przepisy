@@ -1,0 +1,74 @@
+{
+ "slug": "kutia",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 80, "rest": 1500},
+ "serves": 10,
+ "kcal_est": 375,
+ "en": {
+  "title": "Kutia",
+  "subtitle": "Christmas Eve wheat berries with poppy seeds, honey, nuts and dried fruit",
+  "cuisine": "Polish",
+  "tags": ["christmas", "honey", "nuts", "make ahead"],
+  "intro": "In Podlasie, and in families with roots further east, Christmas Eve supper is not complete without a bowl of kutia. Soft wheat berries are mixed with ground poppy seeds and honey, then with a generous amount of nuts and dried fruit. It is eaten cold, by the spoonful, and is better after a night in the fridge.",
+  "chef_tip": "Undercooked wheat hardens again in the cold, so boil it until the grains split and are completely soft. No mincer? Use 200 g of ready-ground poppy seeds, pour over 400 ml of boiling water and leave for 30 minutes, then drain.",
+  "make_ahead": "Make it a day before Christmas Eve and keep it covered in the fridge, where it is good for 3 days. If it stiffens, loosen it with a few spoonfuls of boiled water or milk.",
+  "pairing": "Dried fruit compote, as on Christmas Eve.",
+  "inspired_by": "Christmas Eve in Podlasie and the old eastern borderlands"
+ },
+ "pl": {
+  "title": "Kutia",
+  "subtitle": "Pszenica z makiem, miodem, orzechami i bakaliami, na zimno",
+  "cuisine": "polska",
+  "tags": ["Boże Narodzenie", "miód", "orzechy", "do zrobienia wcześniej"],
+  "intro": "Na Podlasiu i w rodzinach z Kresów bez kutii nie ma Wigilii. Miękka pszenica, drobno mielony mak, miód i tyle bakalii, ile się zmieści. Kutia ma być ciemna, wilgotna i wyraźnie miodowa, a najlepiej smakuje po nocy w lodówce.",
+  "chef_tip": "Niedogotowana pszenica w lodówce znów stwardnieje, więc gotuj ją, aż ziarna popękają i będą zupełnie miękkie. Nie masz maszynki? Weź 200 g mielonego maku, zalej 400 ml wrzątku i odstaw na 30 minut, potem odsącz.",
+  "make_ahead": "Przygotuj ją dzień przed Wigilią. Przykryta postoi w lodówce 3 dni. Jeśli zgęstnieje, rozrzedź ją kilkoma łyżkami przegotowanej wody lub mleka.",
+  "pairing": "Kompot z suszu, jak to w Wigilię.",
+  "inspired_by": "wigilijny stół Podlasia i Kresów"
+ },
+ "ingredients": [
+  {"en": "For the wheat", "pl": "Pszenica", "items": [
+   [250, "g", "wheat berries", "hulled", "pszenica (ziarno)", "łuskana, na kutię"],
+   [1500, "ml", "water", "for boiling, plus more for soaking", "woda", "do gotowania i dodatkowa do namoczenia"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the poppy seeds", "pl": "Mak", "items": [
+   [200, "g", "poppy seeds", "whole", "mak", "niemielony"],
+   [800, "ml", "water", "", "woda", ""],
+   [150, "g", "honey", "runny", "miód", "płynny"]
+  ]},
+  {"en": "Fruit and nuts", "pl": "Bakalie", "items": [
+   [80, "g", "raisins", "rinsed in hot water", "rodzynki", "sparzone"],
+   [80, "g", "dried figs", "cut into small pieces", "suszone figi", "drobno pokrojone"],
+   [80, "g", "walnuts", "chopped", "orzechy włoskie", "posiekane"],
+   [50, "g", "blanched almonds", "chopped", "migdały blanszowane", "posiekane"],
+   [40, "g", "candied orange peel", "finely chopped", "kandyzowana skórka pomarańczowa", "drobno posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the wheat", "Rinse the wheat berries, cover with plenty of cold water and leave for 12 hours, or overnight, in a cool place."],
+   "pl": ["Namocz pszenicę", "Przepłucz pszenicę, zalej dużą ilością zimnej wody i zostaw w chłodnym miejscu na 12 godzin, najwygodniej na noc."]},
+  {"timer": 75,
+   "en": ["Boil the wheat", "Drain the wheat, add 1500 ml of fresh water and the salt and bring to the boil. Simmer under a lid for 60–90 minutes, until the grains split and feel soft right through. Top up with boiling water if they stick out. Save 100 ml of the cooking water and drain the rest."],
+   "pl": ["Ugotuj pszenicę", "Odcedź pszenicę, zalej 1500 ml świeżej wody, posól i zagotuj. Gotuj na małym ogniu pod przykryciem 60–90 minut, aż ziarna popękają i będą całkiem miękkie. Gdyby wystawały ponad wodę, dolej wrzątku. Odlej 100 ml wywaru, resztę odcedź."]},
+  {"timer": 20,
+   "en": ["Simmer the poppy seeds", "Meanwhile cover the poppy seeds with 800 ml of water, bring to the boil and simmer for 20 minutes, until a seed crushes easily between your fingers. Tip into a sieve lined with muslin and drain very well, squeezing at the end."],
+   "pl": ["Ugotuj mak", "W tym czasie zalej mak 800 ml wody, zagotuj i trzymaj na małym ogniu 20 minut, aż ziarenka dadzą się rozetrzeć w palcach. Przelej na sito wyłożone gazą, dobrze odsącz i na koniec odciśnij."]},
+  {"timer": null,
+   "en": ["Grind the poppy seeds", "Put the poppy seeds through a mincer with a fine plate 2–3 times. They are ready when the mass turns from blue-grey to almost black, looks moist and no longer grates between the teeth."],
+   "pl": ["Zmiel mak", "Przepuść mak 2–3 razy przez maszynkę z drobnym sitkiem. Jest gotowy, gdy z niebieskawego zrobi się prawie czarny i wilgotny, a rozgryziony nie zgrzyta."]},
+  {"timer": 60,
+   "en": ["Mix wheat and dried fruit", "Stir the raisins and figs into the hot drained wheat; they soften in the steam. Leave for about 1 hour, until just warm."],
+   "pl": ["Wymieszaj pszenicę z owocami", "Do gorącej, odcedzonej pszenicy wsyp rodzynki i figi, zmiękną od pary. Zostaw na około 1 godzinę, aż wszystko będzie letnie."]},
+  {"timer": null,
+   "en": ["Bring it together", "Add the poppy seeds, honey, orange peel and most of the walnuts and almonds to the wheat. Mix well and loosen with the saved cooking water, a few spoonfuls at a time: kutia should be moist and heavy, not stiff."],
+   "pl": ["Połącz wszystko", "Dodaj do pszenicy mak, miód, skórkę pomarańczową oraz większość orzechów i migdałów. Dokładnie wymieszaj i dolewaj po kilka łyżek odlanego wywaru. Kutia ma być gęsta, ale wilgotna."]},
+  {"timer": 720,
+   "en": ["Chill", "Cover and leave in the fridge for 12 hours. Stir before serving, taste for honey, spoon into a bowl and scatter with the remaining nuts."],
+   "pl": ["Schłodź", "Przykryj i wstaw do lodówki na 12 godzin. Przed podaniem zamieszaj, sprawdź, czy nie brakuje miodu, przełóż do miski i posyp resztą orzechów i migdałów."]}
+ ]
+}

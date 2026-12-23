@@ -1,0 +1,68 @@
+{
+ "slug": "zupa-dyniowa-na-mleku",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 35, "rest": 0},
+ "serves": 4,
+ "kcal_est": 420,
+ "en": {
+  "title": "Pumpkin milk soup with zacierki",
+  "subtitle": "Mild, slightly sweet soup of pumpkin and hot milk with tiny rubbed dumplings",
+  "cuisine": "Polish",
+  "tags": ["comfort food", "autumn", "breakfast", "budget"],
+  "intro": "In the Kurpie region this soup is called malon, in Kuyavia bania z zacirkami, and it was cooked long before anyone in Poland blended pumpkin with ginger and coconut milk. The pumpkin is only mashed with a fork, the milk is hardly sweetened, and tiny lumps of dough rubbed between the palms make it filling. It suits an autumn breakfast or a quiet supper.",
+  "chef_tip": "For an older, darker version, replace half the wheat flour with rye. If the dough is too sticky to rub, dust it with flour and leave it for 10 minutes to firm up.",
+  "make_ahead": "Rub the zacierki in the morning, let them dry for 30 minutes on a floured cloth and keep them in the fridge until evening. The finished soup keeps for 1 day in the fridge; loosen it with milk and do not let it boil.",
+  "pairing": "A slice of buttered bread and a mug of roasted-grain coffee (kawa zbożowa).",
+  "inspired_by": "country cooking in Kurpie and Kuyavia"
+ },
+ "pl": {
+  "title": "Zupa dyniowa na mleku z zacierkami",
+  "subtitle": "Łagodna, lekko słodka, z dynią rozgniecioną widelcem i domowymi zacierkami",
+  "cuisine": "polska",
+  "tags": ["comfort food", "jesień", "na śniadanie", "tanie"],
+  "intro": "Na Kurpiach mówią na nią malon, na Kujawach bania z zacirkami. To nie jest krem z dyni z imbirem i mleczkiem kokosowym, tylko zwykła mleczna zupa: dynia rozgnieciona widelcem, gorące mleko, masło i drobne kluseczki zacierane w dłoniach. Dobra na jesienne śniadanie albo spokojną kolację.",
+  "chef_tip": "Dawniej zacierki robiono też z mąki żytniej. Spróbuj zamienić na nią połowę pszennej: będą ciemniejsze i wyraźniejsze w smaku. Jeśli ciasto się lepi, podsyp je mąką i odstaw na 10 minut.",
+  "make_ahead": "Zacierki możesz zrobić rano: podsusz je 30 minut na ściereczce oprószonej mąką i do wieczora trzymaj w lodówce. Gotowa zupa postoi w lodówce 1 dzień. Przy odgrzewaniu dolej mleka i nie gotuj.",
+  "pairing": "Chleb z masłem i kubek kawy zbożowej.",
+  "inspired_by": "wiejska kuchnia Kurpi i Kujaw"
+ },
+ "ingredients": [
+  {"en": "For the zacierki", "pl": "Zacierki", "items": [
+   [150, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "i trochę do podsypania"],
+   [1, "", "egg", "medium", "jajko", "rozmiar M"],
+   [1, "tbsp", "cold water", "if needed", "zimna woda", "w razie potrzeby"]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [600, "g", "pumpkin", "peeled and deseeded weight, in 2 cm cubes", "dynia", "waga bez skóry i pestek, w kostce 2 cm"],
+   [150, "ml", "water", "", "woda", ""],
+   [1000, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1.5, "tbsp", "granulated sugar", "or to taste", "cukier", "albo do smaku"],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [1, "pinch", "ground cinnamon", "optional, to serve", "cynamon mielony", "do podania, jeśli lubisz"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Cook the pumpkin", "Put the pumpkin and the 150 ml of water in a saucepan, cover and cook over low heat for about 15 minutes, until it falls apart when pressed. Mash it with a fork, leaving some small pieces."],
+   "pl": ["Ugotuj dynię", "Włóż dynię do rondla, wlej 150 ml wody i gotuj pod przykryciem na małym ogniu około 15 minut, aż będzie się rozpadać. Rozgnieć ją widelcem, ale nie na gładko."]},
+  {"timer": null,
+   "en": ["Make the dough", "Meanwhile, mix the flour with a pinch of the salt and the egg. Knead briefly to a stiff, rather dry dough, adding the cold water by drops only if it will not hold together."],
+   "pl": ["Zagnieć ciasto", "Tymczasem wymieszaj mąkę ze szczyptą soli i jajkiem. Krótko zagnieć. Ciasto ma być twarde i dość suche. Zimną wodę dodawaj po kropli i tylko wtedy, gdy nie chce się skleić."]},
+  {"timer": null,
+   "en": ["Rub the zacierki", "Pinch off bits of dough and rub them between floured palms, or grate the piece on a coarse grater, until you have crumbs about the size of peas. Toss them with a little flour and spread them out so that they do not stick together."],
+   "pl": ["Zrób zacierki", "Odrywaj kawałki ciasta i zacieraj je w oprószonych mąką dłoniach na kluseczki wielkości groszku. Możesz też zetrzeć ciasto na tarce o grubych oczkach. Oprósz zacierki mąką i rozłóż luźno, żeby się nie posklejały."]},
+  {"timer": 8,
+   "en": ["Cook them in the milk", "Rinse a heavy pot with cold water so that the milk is less likely to catch, pour in the milk, add the rest of the salt and bring to the boil. Sprinkle in the zacierki, stirring, and cook over low heat for 6–8 minutes, until they are tender right through."],
+   "pl": ["Ugotuj zacierki na mleku", "Garnek z grubym dnem przepłucz zimną wodą, wtedy mleko mniej przywiera. Wlej mleko, dodaj resztę soli i zagotuj. Wsypuj zacierki, cały czas mieszając. Gotuj na małym ogniu 6–8 minut, aż będą miękkie także w środku."]},
+  {"timer": 2,
+   "en": ["Add the pumpkin", "Stir in the hot mashed pumpkin, sugar and butter and warm over the lowest heat for 2 minutes without boiling. Taste: the soup should be mild and only just sweet."],
+   "pl": ["Dodaj dynię", "Przełóż do mleka gorącą dynię, dodaj cukier i masło. Podgrzewaj 2 minuty na najmniejszym ogniu, ale nie gotuj. Spróbuj: zupa ma być łagodna i tylko lekko słodka."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle into bowls straight away, before the zacierki soak up the milk, and dust with cinnamon if you like."],
+   "pl": ["Podaj", "Rozlej zupę do talerzy od razu, bo zacierki szybko piją mleko. Jeśli lubisz, oprósz cynamonem."]}
+ ]
+}

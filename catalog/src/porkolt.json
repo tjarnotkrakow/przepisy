@@ -1,0 +1,78 @@
+{
+ "slug": "porkolt",
+ "category": "Main",
+ "country": "Hungary",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 185, "rest": 0},
+ "serves": 6,
+ "kcal_est": 740,
+ "en": {
+  "title": "Marhapörkölt",
+  "subtitle": "Thick Hungarian beef and paprika stew with nokedli dumplings",
+  "cuisine": "Hungarian",
+  "tags": ["beef", "stew", "slow-cooked", "comfort food"],
+  "intro": "What the rest of the world calls goulash is pörkölt in Hungary; gulyás there is a soup. Beef shin cooks slowly in its own juice with a lot of onion, and water goes in only a splash at a time. The onions dissolve and the gelatine from the shin does the rest, so the dark red gravy needs no flour.",
+  "chef_tip": "Paprika burns in seconds and turns bitter, so always take the pan off the heat before you add it. Buy good Hungarian sweet paprika and use it within a few months of opening.",
+  "make_ahead": "Pörkölt is better the next day. It keeps for 4 days in the fridge and 3 months in the freezer; boil the nokedli fresh.",
+  "pairing": "Kékfrankos or a Szekszárd red, or a cold lager.",
+  "inspired_by": "Hungarian Sunday lunches and village cauldrons"
+ },
+ "pl": {
+  "title": "Marhapörkölt",
+  "subtitle": "Gęsty węgierski gulasz z pręgi wołowej z papryką, podany z nokedli",
+  "cuisine": "węgierska",
+  "tags": ["wołowina", "gulasz", "długo gotowane", "comfort food"],
+  "intro": "To, co u nas nazywa się gulaszem, na Węgrzech jest pörköltem, bo gulyás to zupa. Pręga dusi się powoli we własnym sosie z dużą ilością cebuli, a wodę dolewa się tylko po trochu. Cebula zupełnie się rozpada, mięso oddaje kolagen i ciemnoczerwony sos gęstnieje sam, bez grama mąki.",
+  "chef_tip": "Mielona papryka przypala się w kilka sekund i robi się gorzka, dlatego zawsze zdejmuj garnek z ognia, zanim ją wsypiesz. Kup dobrą węgierską, a otwartą torebkę zużyj w ciągu kilku miesięcy.",
+  "make_ahead": "Najlepszy jest na drugi dzień. W lodówce wytrzyma 4 dni, w zamrażarce 3 miesiące. Nokedli ugotuj świeże.",
+  "pairing": "Kékfrankos, czerwone wino z Szekszárdu albo zimny lager.",
+  "inspired_by": "węgierskie niedzielne obiady i gotowanie w kociołku"
+ },
+ "ingredients": [
+  {"en": "For the pörkölt", "pl": "Pörkölt", "items": [
+   [1200, "g", "beef shin", "boneless, in 3 cm cubes", "pręga wołowa", "bez kości, w kostce 3 cm"],
+   [70, "g", "lard", "", "smalec", ""],
+   [4, "", "onions", "about 500 g in total, finely chopped", "cebule", "łącznie ok. 500 g, drobno posiekane"],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [3, "tbsp", "sweet paprika", "good Hungarian", "papryka słodka mielona", "dobra węgierska"],
+   [1, "tsp", "ground caraway", "", "kminek mielony", ""],
+   [2, "", "tomatoes", "about 250 g in total, peeled and diced", "pomidory", "łącznie ok. 250 g, obrane i pokrojone w kostkę"],
+   [2, "", "pale green sweet peppers", "about 200 g in total, diced, or 1 green pepper", "papryki białe węgierskie", "łącznie ok. 200 g, w kostce, albo 1 zielona papryka"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [300, "ml", "water", "hot, added in splashes", "woda", "gorąca, dolewana po trochu"]
+  ]},
+  {"en": "For the nokedli", "pl": "Nokedli", "items": [
+   [400, "g", "plain flour", "", "mąka pszenna", ""],
+   [4, "", "large eggs", "", "duże jajka", ""],
+   [220, "ml", "cold water", "", "zimna woda", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [3000, "ml", "water", "for boiling", "woda", "do gotowania"],
+   [3, "tsp", "fine sea salt", "for the boiling water", "drobna sól morska", "do wody"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "gherkins", "", "ogórki konserwowe", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Soften the onions", "Melt the lard in a heavy pan. Add the onions with 0.5 tsp of the salt and cook over medium-low heat for 20 minutes, stirring often, until completely soft and golden, but not brown."],
+   "pl": ["Zeszklij cebulę", "W garnku z grubym dnem rozpuść smalec. Wrzuć cebulę z 0,5 łyżeczki soli i smaż na niezbyt dużym ogniu 20 minut, często mieszając, aż będzie zupełnie miękka i złota, ale nie brązowa."]},
+  {"timer": 10,
+   "en": ["Add the paprika and beef", "Take the pan off the heat and stir in the paprika, caraway and garlic. Add the beef and the remaining 1.5 tsp salt straight away, turn until every piece is red, and return to medium heat. Cook for 8–10 minutes, stirring, until the meat has lost its raw colour and released its juice."],
+   "pl": ["Wsyp paprykę, dodaj mięso", "Zdejmij garnek z ognia i wmieszaj mieloną paprykę, kminek i czosnek. Od razu dodaj mięso i pozostałe 1,5 łyżeczki soli, wymieszaj, żeby każdy kawałek był czerwony, i postaw z powrotem na średnim ogniu. Smaż 8–10 minut, mieszając, aż mięso straci surowy kolor i puści sok."]},
+  {"timer": 135,
+   "en": ["Braise in very little liquid", "Stir in the tomatoes, the fresh peppers and 100 ml of the hot water. Cover and simmer over the lowest heat for about 2 hours 15 minutes. Stir now and then, and add the remaining water in splashes only when the bottom begins to look dry. The beef should be stewing, never swimming."],
+   "pl": ["Duś prawie bez wody", "Dodaj pomidory, świeżą paprykę i 100 ml gorącej wody. Duś pod przykryciem na najmniejszym ogniu około 2 godzin i 15 minut. Od czasu do czasu zamieszaj, a resztę wody dolewaj po trochu, dopiero gdy na dnie robi się sucho. Mięso ma się dusić, a nie pływać."]},
+  {"timer": 15,
+   "en": ["Reduce the gravy", "When a piece of beef gives way to a spoon, take off the lid and cook for 10–15 minutes over a slightly higher heat, until the gravy is thick and glossy and the red fat shows at the edges. Taste for salt."],
+   "pl": ["Odparuj sos", "Gdy kawałek mięsa da się rozgnieść łyżką, zdejmij pokrywkę i gotuj 10–15 minut na trochę większym ogniu, aż sos będzie gęsty i błyszczący, a przy brzegach pokaże się czerwony tłuszcz. Sprawdź, czy nie brakuje soli."]},
+  {"timer": null,
+   "en": ["Mix the nokedli batter", "While the gravy reduces, mix the flour with 1 tsp salt, the eggs and the cold water. Stir only until you have a thick, sticky batter with no dry flour; beaten for long it turns rubbery."],
+   "pl": ["Wymieszaj ciasto na nokedli", "Kiedy sos odparowuje, wymieszaj mąkę z 1 łyżeczką soli, jajkami i zimną wodą. Mieszaj tylko do chwili, gdy ciasto będzie gęste, lepkie i bez suchej mąki. Długo wyrabiane zrobi się gumowate."]},
+  {"timer": 6,
+   "en": ["Boil and serve", "Bring the 3000 ml of water to the boil with 3 tsp salt. Push the batter through a spaetzle maker or a coarse grater in 2 batches and cook each for 2 minutes after the dumplings float. Drain, toss with the butter and serve with the pörkölt and gherkins."],
+   "pl": ["Ugotuj nokedli i podaj", "Zagotuj 3000 ml wody z 3 łyżeczkami soli. Przetrzyj ciasto przez tarkę do szpecli albo zwykłą tarkę o dużych oczkach, w 2 partiach. Każdą gotuj 2 minuty od wypłynięcia. Odcedź, wymieszaj z masłem i podaj z pörköltem i ogórkami konserwowymi."]}
+ ]
+}

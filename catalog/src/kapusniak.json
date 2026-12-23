@@ -1,0 +1,69 @@
+{
+ "slug": "kapusniak",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 100, "rest": 0},
+ "serves": 6,
+ "kcal_est": 310,
+ "en": {
+  "title": "Sauerkraut soup (kapuśniak)",
+  "subtitle": "Smoked rib and sauerkraut soup with potatoes, carrots and caraway",
+  "cuisine": "Polish",
+  "tags": ["comfort food", "pork", "potatoes", "budget"],
+  "intro": "Smoked ribs give the broth, sauerkraut the sourness, and potatoes and carrots keep the two in balance. The cabbage is braised in its own pan, because potatoes put into a sour broth stay hard for ages. Caraway and marjoram finish a thick soup that needs nothing but a slice of bread.",
+  "chef_tip": "Buy sauerkraut made with cabbage and salt only, no vinegar. Do not rinse it: if it is very sour, use less of the juice at the end instead.",
+  "make_ahead": "It keeps for 3 days in the fridge and is better on the second. Freeze it without the potatoes, which turn mealy.",
+  "pairing": "Rye bread and a glass of light beer or apple juice.",
+  "inspired_by": "Polish everyday cooking"
+ },
+ "pl": {
+  "title": "Kapuśniak z kiszonej kapusty",
+  "subtitle": "Na wędzonych żeberkach, z ziemniakami, marchewką i kminkiem",
+  "cuisine": "polska",
+  "tags": ["comfort food", "wieprzowina", "ziemniaki", "tanie"],
+  "intro": "Dobry kapuśniak zaczyna się od wędzonych żeberek i porządnie ukiszonej kapusty. Marchewka i ziemniaki łagodzą kwas, a kminku i majeranku nie warto żałować. Kapusta dusi się w osobnym rondlu, bo w kwaśnym wywarze ziemniaki długo byłyby twarde.",
+  "chef_tip": "Szukaj kapusty, która w składzie ma tylko kapustę i sól, bez octu. Nie płucz jej. Jeśli jest bardzo kwaśna, po prostu dolej na końcu mniej soku.",
+  "make_ahead": "W lodówce postoi 3 dni, a na drugi dzień jest najlepszy. Do zamrożenia odlej porcję bez ziemniaków, bo po rozmrożeniu robią się mączyste.",
+  "pairing": "Chleb żytni, do picia jasne piwo albo sok jabłkowy.",
+  "inspired_by": "polska kuchnia codzienna"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [600, "g", "smoked pork ribs", "cut between the bones", "wędzone żeberka", "pocięte między kośćmi"],
+   [2000, "ml", "cold water", "", "zimna woda", ""],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [5, "", "allspice berries", "", "ziaren ziela angielskiego", ""]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1, "tbsp", "lard", "or rapeseed oil", "smalec", "albo olej rzepakowy"],
+   [1, "", "onion", "about 150 g, finely diced", "cebula", "ok. 150 g, drobno posiekana"],
+   [600, "g", "sauerkraut", "drained, juice kept, coarsely chopped", "kiszona kapusta", "odciśnięta, z grubsza posiekana; sok zachowaj"],
+   [1, "tsp", "caraway seeds", "", "kminek", ""],
+   [500, "g", "potatoes", "in 1.5 cm cubes", "ziemniaki", "w kostce 1,5 cm"],
+   [2, "", "carrots", "about 80 g each, in small cubes", "marchewki", "po ok. 80 g, w drobnej kostce"],
+   [80, "g", "parsley root", "or parsnip, in small cubes", "korzeń pietruszki", "w drobnej kostce"],
+   [1, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Simmer the ribs", "Put the ribs in a large pot with the cold water, bring slowly to the boil and skim. Add the bay leaves and allspice, cover partly and simmer over low heat for 60 minutes, until the meat comes away from the bone."],
+   "pl": ["Ugotuj wywar", "Żeberka zalej w dużym garnku zimną wodą, powoli zagotuj i zbierz pianę. Dodaj liście laurowe i ziele angielskie. Gotuj pod uchyloną pokrywką na małym ogniu 60 minut, aż mięso zacznie odchodzić od kości."]},
+  {"timer": 40,
+   "en": ["Braise the sauerkraut", "Meanwhile, melt the lard in a wide saucepan and soften the onion for 6 minutes. Add the sauerkraut and caraway, pour in about 400 ml of the simmering broth, cover and braise over low heat for 40 minutes, until tender."],
+   "pl": ["Uduś kapustę", "Tymczasem rozgrzej w szerokim rondlu smalec i smaż cebulę 6 minut, aż się zeszkli. Dodaj kapustę i kminek, wlej ok. 400 ml wywaru z żeberek i duś pod przykryciem na małym ogniu 40 minut, do miękkości."]},
+  {"timer": 15,
+   "en": ["Cook the potatoes", "Lift out the ribs. Put the potatoes, carrots and parsley root in the broth and cook for 15 minutes, until soft. Crush a few potato cubes against the side of the pot; that is all the thickening the soup needs."],
+   "pl": ["Ugotuj ziemniaki", "Wyjmij żeberka. Do wywaru wrzuć ziemniaki, marchewki i pietruszkę i gotuj 15 minut, aż zmiękną. Kilka kostek ziemniaka rozgnieć o ściankę garnka. Zupa zgęstnieje bez zasmażki."]},
+  {"timer": 10,
+   "en": ["Bring it together", "Pull the meat off the bones and cut it into pieces. Add it to the pot with the braised sauerkraut and the marjoram, and cook gently for 10 minutes."],
+   "pl": ["Połącz wszystko", "Obierz mięso z kości i pokrój na kawałki. Włóż je do garnka razem z uduszoną kapustą i majerankiem. Gotuj na małym ogniu 10 minut."]},
+  {"timer": null,
+   "en": ["Adjust the sourness", "Taste, then add the reserved sauerkraut juice a spoonful at a time until the soup is as sour as you like it. Take out the bay leaves and allspice, season with pepper, and add salt only if it still needs any."],
+   "pl": ["Dopraw sokiem z kapusty", "Spróbuj i dolewaj po łyżce zachowany sok, aż zupa będzie tak kwaśna, jak lubisz. Wyłów liście laurowe i ziele angielskie, dopraw pieprzem. Posól dopiero teraz i ostrożnie, bo żeberka i kapusta są już słone."]}
+ ]
+}

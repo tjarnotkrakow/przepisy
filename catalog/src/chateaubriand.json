@@ -1,0 +1,74 @@
+{
+ "slug": "chateaubriand",
+ "category": "Main",
+ "country": "France",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 15, "cook": 35, "rest": 55},
+ "serves": 2,
+ "kcal_est": 700,
+ "en": {
+  "title": "Châteaubriand",
+  "subtitle": "Centre-cut beef fillet for two with a shallot, white wine and tarragon sauce",
+  "cuisine": "French",
+  "tags": ["beef", "for guests", "sauce", "festive"],
+  "intro": "A steak for two people who agree on how they like their beef: one thick piece from the middle of the fillet, seared in a pan, finished in the oven and carved at the last moment. The name is usually linked to the writer and diplomat François-René de Chateaubriand. Fillet is very tender but mild in flavour, so the sauce of wine, stock and tarragon matters as much as the meat.",
+  "chef_tip": "Buy a probe thermometer before you buy the fillet. The middle of a piece this thick goes from rosy to grey in about 5 minutes, and no finger test is as reliable.",
+  "make_ahead": "The shallots, tarragon and butter can be prepared in the morning. The meat and the sauce have to be made just before eating.",
+  "pairing": "A mature red Bordeaux or another Cabernet blend. Serve with small butter-roasted potatoes and green beans.",
+  "inspired_by": "French bistro and restaurant cooking"
+ },
+ "pl": {
+  "title": "Châteaubriand",
+  "subtitle": "Gruby kawałek polędwicy wołowej dla dwojga, z sosem z szalotek, białego wina i estragonu",
+  "cuisine": "francuska",
+  "tags": ["wołowina", "dla gości", "z sosem", "na święta"],
+  "intro": "Stek na dwie osoby, które lubią mięso wysmażone tak samo: jeden gruby kawałek ze środka polędwicy, obsmażony na patelni, dopieczony w piekarniku i pokrojony tuż przed podaniem. Nazwę wiąże się zwykle z pisarzem i dyplomatą François-René de Chateaubriandem. Polędwica jest bardzo miękka, ale łagodna w smaku, dlatego sos z wina, bulionu i estragonu jest tu równie ważny jak mięso.",
+  "chef_tip": "Zanim kupisz polędwicę, kup termometr z sondą. Środek tak grubego kawałka w jakieś 5 minut z różowego robi się szary, a naciskanie palcem niewiele powie.",
+  "make_ahead": "Szalotki, estragon i masło przygotuj rano. Mięso i sos trzeba zrobić tuż przed jedzeniem.",
+  "pairing": "Dojrzałe czerwone bordeaux albo inne wino z cabernet sauvignon. Do tego małe ziemniaki pieczone na maśle i fasolka szparagowa.",
+  "inspired_by": "francuskie bistra i restauracje"
+ },
+ "ingredients": [
+  {"en": "For the beef", "pl": "Mięso", "items": [
+   [450, "g", "beef fillet", "centre cut, trimmed, in one piece about 6 cm thick", "polędwica wołowa", "ze środka, oczyszczona, w jednym kawałku grubości ok. 6 cm"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "coarsely ground", "czarny pieprz mielony", "grubo"],
+   [1, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [20, "g", "unsalted butter", "", "masło", ""],
+   [2, "", "garlic cloves", "unpeeled, lightly crushed", "ząbki czosnku", "w łupinach, lekko zgniecione"],
+   [4, "", "thyme sprigs", "", "gałązki tymianku", ""]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [2, "", "shallots", "about 30 g each, finely chopped", "szalotki", "po ok. 30 g, drobno posiekane"],
+   [150, "ml", "dry white wine", "", "białe wino wytrawne", ""],
+   [200, "ml", "beef stock", "unsalted or low in salt", "bulion wołowy", "niesolony albo mało słony"],
+   [40, "g", "unsalted butter", "cold, cubed", "masło", "zimne, w kostkach"],
+   [5, "g", "tarragon", "leaves only, chopped", "świeży estragon", "same listki, posiekane"],
+   [1, "tsp", "lemon juice", "", "sok z cytryny", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 45,
+   "en": ["Take the chill off", "Take the fillet out of the fridge 45 minutes before cooking. If it is uneven, tie it with string in 2 or 3 places so that it cooks at the same speed all over. Heat the oven to 180°C fan. Just before frying, pat the meat very dry and season it on all sides with 0.75 tsp of the salt and all the pepper."],
+   "pl": ["Wyjmij mięso z lodówki", "Wyjmij polędwicę z lodówki 45 minut przed smażeniem. Jeśli jest nierówna, obwiąż ją sznurkiem w 2 lub 3 miejscach, żeby upiekła się równomiernie. Rozgrzej piekarnik do 180°C z termoobiegiem. Tuż przed smażeniem dokładnie osusz mięso i natrzyj je ze wszystkich stron 0,75 łyżeczki soli i całym pieprzem."]},
+  {"timer": 6,
+   "en": ["Sear and baste", "Heat the rapeseed oil in a heavy ovenproof pan until it shimmers. Brown the fillet for 2 minutes on each of the two broad sides, then for about 1 minute around the edges. Lower the heat, add 20 g butter, the garlic and the thyme, and spoon the foaming butter over the meat for 1 minute."],
+   "pl": ["Obsmaż i polej masłem", "Na ciężkiej patelni, którą można wstawić do piekarnika, mocno rozgrzej olej. Smaż polędwicę po 2 minuty z obu szerokich stron, potem około 1 minuty po bokach. Zmniejsz ogień, dodaj 20 g masła, czosnek i tymianek i przez 1 minutę polewaj mięso pieniącym się masłem."]},
+  {"timer": 12,
+   "en": ["Finish in the oven", "Move the pan to the oven and roast for 10–14 minutes, until the middle of the meat reaches 50°C. Start checking after 8 minutes, because the time depends on the thickness."],
+   "pl": ["Dopiecz w piekarniku", "Wstaw patelnię do piekarnika i piecz 10–14 minut, aż środek mięsa będzie miał 50°C. Zacznij sprawdzać po 8 minutach, bo wszystko zależy od grubości kawałka."]},
+  {"timer": 10,
+   "en": ["Rest the meat", "Lift the fillet onto a warm plate, cover it loosely with foil and rest for 10 minutes. It will climb to about 55°C, which means pink from edge to edge. Remember that the pan handle is hot: wrap it in a cloth."],
+   "pl": ["Daj mięsu odpocząć", "Przełóż polędwicę na podgrzany talerz, przykryj luźno folią aluminiową i zostaw na 10 minut. Temperatura dojdzie do około 55°C i mięso będzie równo różowe. Uważaj na gorącą rączkę patelni, najlepiej owiń ją ściereczką."]},
+  {"timer": 10,
+   "en": ["Make the sauce", "While the meat rests, throw away the garlic and thyme and pour off all but 1 tbsp of the fat. Soften the shallots in it for 2 minutes. Add the wine, scrape up the brown bits and boil down to about a third. Pour in the stock and reduce by half, until the sauce lightly coats a spoon."],
+   "pl": ["Zrób sos", "Kiedy mięso odpoczywa, wyrzuć z patelni czosnek i tymianek i odlej tłuszcz, zostawiając tylko 1 łyżkę. Zeszklij na nim szalotki, 2 minuty wystarczą. Wlej wino, zeskrob z dna to, co przywarło, i odparuj do jednej trzeciej. Dolej bulion i zredukuj o połowę, aż sos zacznie lekko oblepiać łyżkę."]},
+  {"timer": null,
+   "en": ["Finish with butter", "Take the pan off the heat and whisk in 40 g cold butter, a few cubes at a time, until the sauce is glossy. Stir in the tarragon, lemon juice and the juices from the meat plate. Taste and add the remaining salt only if it needs it."],
+   "pl": ["Wmieszaj masło", "Zdejmij patelnię z ognia i trzepaczką wmieszaj 40 g zimnego masła, po kilka kostek, aż sos zacznie się błyszczeć. Dodaj estragon, sok z cytryny i sok, który wyciekł z mięsa. Spróbuj i dopiero wtedy zdecyduj, czy dodać resztę soli."]},
+  {"timer": null,
+   "en": ["Carve and serve", "Remove the string and carve the fillet across the grain into slices 2 cm thick. Divide between two warm plates and spoon some of the sauce around the meat. Serve the rest in a jug."],
+   "pl": ["Pokrój i podaj", "Zdejmij sznurek i pokrój polędwicę w poprzek włókien na plastry grubości 2 cm. Rozłóż na dwóch podgrzanych talerzach, polej częścią sosu, a resztę podaj w sosjerce."]}
+ ]
+}

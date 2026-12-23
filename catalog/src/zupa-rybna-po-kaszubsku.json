@@ -1,0 +1,73 @@
+{
+ "slug": "zupa-rybna-po-kaszubsku",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 50, "rest": 0},
+ "serves": 4,
+ "kcal_est": 410,
+ "en": {
+  "title": "Kashubian fish soup",
+  "subtitle": "Cod and potatoes in a pale, sour-creamy broth with dill",
+  "cuisine": "Polish",
+  "tags": ["fish", "potatoes", "family dinner"],
+  "intro": "On the Kashubian coast it is made with cod, inland with small lake fish such as perch and roach. Either way the soup is pale, gently sour and thickened with cream and an egg yolk. The fish poaches for only a few minutes, so it stays in large, juicy flakes.",
+  "chef_tip": "Do not mix sea fish and freshwater fish in one pot, say the Kashubians. For the lake version use about 1 kg of small perch, scaled and gutted; simmer them whole for 10–15 minutes, then take the flesh off the bones and strain the broth with care.",
+  "make_ahead": "Cook the vegetable broth with the potatoes up to a day ahead. Add the fish, cream and yolk just before serving, because reheated cod turns dry and the soup may curdle.",
+  "pairing": "White bread with butter, and a dry white wine or a light lager.",
+  "inspired_by": "fishing villages and lakes of Kashubia"
+ },
+ "pl": {
+  "title": "Zupa rybna po kaszubsku",
+  "subtitle": "Dorsz i ziemniaki w kwaskowatej, zabielanej zupie z koperkiem",
+  "cuisine": "polska",
+  "tags": ["ryby", "ziemniaki", "rodzinny obiad"],
+  "intro": "Nad morzem gotuje się ją z dorsza, a nad jeziorami z okoni i płotek. W obu wersjach jest jasna, lekko kwaśna, zaciągnięta śmietaną i żółtkiem. Ryba gotuje się tylko kilka minut, dzięki czemu jest soczysta i zostaje w dużych kawałkach.",
+  "chef_tip": "Kaszubi radzą nie łączyć ryb morskich ze słodkowodnymi. Do wersji jeziornej weź ok. 1 kg małych okoni, oskrobanych i wypatroszonych. Gotuj je w całości 10–15 minut, potem obierz mięso z ości, a wywar starannie przecedź.",
+  "make_ahead": "Wywar z warzywami i ziemniakami możesz ugotować dzień wcześniej. Rybę, śmietanę i żółtko dodaj tuż przed podaniem, bo odgrzewany dorsz robi się suchy, a zupa może się zwarzyć.",
+  "pairing": "Pszenny chleb z masłem, do tego białe wytrawne wino albo jasny lager.",
+  "inspired_by": "rybackie wsie i jeziora Kaszub"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1500, "ml", "water", "", "woda", ""],
+   [2, "", "carrots", "sliced", "marchewki", "pokrojone w plasterki"],
+   [100, "g", "parsley root", "or parsnip, sliced", "korzeń pietruszki", "pokrojony w plasterki"],
+   [1, "", "onion", "finely diced", "cebula", "drobno pokrojona"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [500, "g", "potatoes", "peeled, cut into 1.5 cm cubes", "ziemniaki", "obrane, pokrojone w kostkę 1,5 cm"],
+   [600, "g", "cod fillet", "skinless, cut into 4 pieces", "filet z dorsza", "bez skóry, pokrojony na 4 kawałki"]
+  ]},
+  {"en": "To finish", "pl": "Wykończenie", "items": [
+   [200, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [1, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [1, "", "egg yolk", "", "żółtko", ""],
+   [1, "tbsp", "white vinegar", "10%, or 2 tbsp lemon juice", "ocet spirytusowy", "10%, albo 2 łyżki soku z cytryny"],
+   [15, "g", "fresh dill", "chopped", "koperek", "posiekany"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Make the broth", "Put the water, carrots, parsley root, onion, bay leaves, allspice and salt in a wide pot. Bring to the boil and simmer over low heat, half covered, for 20 minutes."],
+   "pl": ["Ugotuj wywar", "Do szerokiego garnka wlej wodę, włóż marchewki, pietruszkę i cebulę, dodaj liście laurowe, ziele angielskie i sól. Zagotuj i gotuj 20 minut na małym ogniu, pod uchyloną pokrywką."]},
+  {"timer": 12,
+   "en": ["Cook the potatoes", "Add the potatoes and cook for about 12 minutes, until just soft. They must be done before any vinegar goes in, because acid keeps them hard."],
+   "pl": ["Dodaj ziemniaki", "Wrzuć ziemniaki i gotuj około 12 minut, aż będą miękkie. Muszą dojść, zanim dodasz ocet, bo w kwaśnym twardnieją."]},
+  {"timer": 7,
+   "en": ["Poach the cod", "Lay the cod on the vegetables, just under the surface, and turn the heat right down. Poach for 6–7 minutes without boiling, until the flesh is white all the way through and flakes when pressed."],
+   "pl": ["Ugotuj dorsza", "Połóż dorsza na warzywach, tak żeby wywar go przykrył, i zmniejsz ogień do minimum. Trzymaj 6–7 minut, nie dopuszczając do wrzenia. Mięso ma być w środku białe i rozdzielać się na płatki."]},
+  {"timer": null,
+   "en": ["Bone the fish", "Lift the cod out with a slotted spoon. Break it into large flakes, running your fingers over them to find any bones. Take the bay leaves and allspice out of the pot."],
+   "pl": ["Sprawdź ości", "Wyjmij dorsza łyżką cedzakową. Podziel go na duże kawałki i przejrzyj palcami, czy nie zostały w nim ości. Z garnka wyłów liście laurowe i ziele angielskie."]},
+  {"timer": null,
+   "en": ["Add the cream", "Whisk the sour cream with the flour and egg yolk until smooth, then whisk in 2 ladlefuls of hot broth, a little at a time. Pour into the pot in a thin stream, stirring. Heat gently for 3–4 minutes, until it thickens slightly, but do not let it boil."],
+   "pl": ["Zabiel zupę", "Rozetrzyj śmietanę z mąką i żółtkiem na gładko. Zahartuj ją 2 chochlami gorącego wywaru, dolewając po trochu. Wlej do garnka cienkim strumieniem i mieszaj. Podgrzewaj 3–4 minuty na małym ogniu, aż zupa lekko zgęstnieje. Nie może się zagotować."]},
+  {"timer": null,
+   "en": ["Sour and serve", "Stir in the vinegar, taste, and season with pepper. Return the fish to the pot and leave for a minute to warm through. Serve with the dill on top."],
+   "pl": ["Zakwaś i podaj", "Dodaj ocet, spróbuj i dopraw pieprzem. Włóż rybę z powrotem do garnka i daj jej minutę, żeby się zagrzała. Podawaj posypaną koperkiem."]}
+ ]
+}

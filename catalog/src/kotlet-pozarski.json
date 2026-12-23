@@ -1,0 +1,76 @@
+{
+ "slug": "kotlet-pozarski",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 40, "rest": 30},
+ "serves": 4,
+ "kcal_est": 880,
+ "en": {
+  "title": "Pozharsky cutlets (kotlet pożarski)",
+  "subtitle": "Light minced chicken and veal cutlets with cold butter, fried in crumbs",
+  "cuisine": "Polish",
+  "tags": ["chicken", "veal", "fried", "family dinner"],
+  "intro": "Small cubes of cold butter are folded into minced chicken and veal, and they melt only in the pan, so the cutlets stay juicy although the meat is lean. Whipped egg whites make them light. The recipe came from Russia and is usually linked with an innkeeper called Pozharsky; in Poland it has long been on the menu in restaurants and milk bars.",
+  "chef_tip": "Everything has to be cold: the meat, the butter and your hands. If the mixture becomes too soft to shape, put it back in the fridge for 15 minutes instead of adding breadcrumbs.",
+  "make_ahead": "Coated cutlets keep in the fridge for up to 6 hours. You can also freeze them raw for a month; thaw them overnight in the fridge before frying.",
+  "pairing": "A crisp, unoaked chardonnay, or a glass of cold kefir. Add mizeria on the side.",
+  "inspired_by": "Polish restaurants and milk bars, after a Russian original"
+ },
+ "pl": {
+  "title": "Kotlet pożarski",
+  "subtitle": "Puszyste kotlety z mielonego kurczaka i cielęciny, z zimnym masłem w środku",
+  "cuisine": "polska",
+  "tags": ["kurczak", "cielęcina", "smażone", "rodzinny obiad"],
+  "intro": "Pożarski ma być lżejszy i bardziej soczysty niż zwykły mielony. Do kurczaka i cielęciny dodaje się kostki zimnego masła, które topią się dopiero na patelni, oraz pianę z białek. Przepis przyszedł z Rosji, a nazwę wiąże się najczęściej z karczmarzem Pożarskim. U nas od dawna jest w kartach restauracji i barów mlecznych.",
+  "chef_tip": "Mięso, masło i ręce muszą być zimne. Jeśli masa zrobi się za miękka, wstaw ją na 15 minut do lodówki, a bułki tartej już nie dosypuj.",
+  "make_ahead": "Obtoczone kotlety poczekają w lodówce do 6 godzin. Surowe można też zamrozić na miesiąc; przed smażeniem rozmrażaj je przez noc w lodówce.",
+  "pairing": "Rześkie chardonnay niestarzone w beczce albo szklanka zimnego kefiru. Do kotletów podaj też mizerię.",
+  "inspired_by": "polskie restauracje i bary mleczne, rosyjski pierwowzór"
+ },
+ "ingredients": [
+  {"en": "For the cutlets", "pl": "Kotlety", "items": [
+   [2, "", "white rolls", "stale, about 50 g each", "kajzerki", "czerstwe, po ok. 50 g"],
+   [120, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [300, "g", "chicken breast", "cold, cubed", "filet z piersi kurczaka", "zimny, pokrojony w kostkę"],
+   [200, "g", "veal mince", "cold", "mielona cielęcina", "zimna"],
+   [2, "", "eggs", "separated", "jajka", "osobno białka i żółtka"],
+   [50, "g", "unsalted butter", "very cold, in 5 mm cubes", "masło", "bardzo zimne, w kostkach 5 mm"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.25, "tsp", "ground white pepper", "", "biały pieprz mielony", ""],
+   [80, "g", "breadcrumbs", "for coating", "bułka tarta", "do panierowania"],
+   [60, "g", "clarified butter", "for frying", "masło klarowane", "do smażenia"]
+  ]},
+  {"en": "For the mashed potatoes", "pl": "Purée ziemniaczane", "items": [
+   [800, "g", "floury potatoes", "peeled, in even pieces", "ziemniaki mączyste", "obrane, w równych kawałkach"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [100, "ml", "whole milk", "hot", "mleko 3,2%", "gorące"],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [10, "g", "fresh dill", "chopped", "koperek", "posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Soak the rolls and mince the meat", "Cut the crusts off the rolls and soak the crumb in 120 ml of milk for 10 minutes. Mince the chicken, or chop it finely in short bursts in a food processor. Mix it with the veal, the squeezed-out bread, egg yolks, 1 tsp of salt and the pepper."],
+   "pl": ["Namocz bułki i zmiel mięso", "Odkrój skórkę z kajzerek, a miąższ mocz 10 minut w 120 ml mleka. Kurczaka zmiel w maszynce albo posiekaj krótkimi impulsami w malakserze. Wymieszaj z cielęciną, odciśniętą bułką, żółtkami, 1 łyżeczką soli i pieprzem."]},
+  {"timer": 30,
+   "en": ["Add butter and egg whites", "Stir the cubes of cold butter into the meat. Whisk the egg whites to firm peaks and fold them in with a spoon in two additions. Chill the mixture for 30 minutes."],
+   "pl": ["Dodaj masło i pianę", "Wmieszaj w mięso kostki zimnego masła. Białka ubij na sztywną pianę i dodaj w dwóch porcjach, mieszając łyżką, nie mikserem. Wstaw masę do lodówki na 30 minut."]},
+  {"timer": null,
+   "en": ["Shape and coat", "Heat the oven to 160°C fan. With wet hands form 8 oval cutlets about 2 cm thick. Roll them in the breadcrumbs straight away and pat off the excess. Work quickly so that the butter does not soften."],
+   "pl": ["Uformuj kotlety", "Nagrzej piekarnik do 160°C z termoobiegiem. Mokrymi rękami uformuj 8 owalnych kotletów grubości około 2 cm. Od razu obtocz je w bułce tartej i otrzep. Nie rób tego zbyt długo, bo masło w środku zmięknie."]},
+  {"timer": 20,
+   "en": ["Boil the potatoes", "Cover the potatoes with cold water, add 1 tsp of salt and bring to the boil. Cook for 20 minutes, until a knife slides in easily. Start frying the cutlets as soon as the water boils, and everything will be ready together."],
+   "pl": ["Ugotuj ziemniaki", "Ziemniaki zalej zimną wodą, wsyp 1 łyżeczkę soli i zagotuj. Gotuj 20 minut, aż nóż będzie w nie wchodził bez oporu. Kotlety zacznij smażyć, gdy tylko woda się zagotuje, wtedy wszystko będzie gotowe naraz."]},
+  {"timer": 12,
+   "en": ["Fry until golden", "Heat half the clarified butter in a large pan over medium heat. Fry 4 cutlets for about 3 minutes on each side, until evenly golden. Move them to a baking tray and fry the other 4 in the rest of the clarified butter."],
+   "pl": ["Usmaż na złoto", "Rozgrzej na dużej patelni połowę masła klarowanego. Smaż 4 kotlety na średnim ogniu, po około 3 minuty z każdej strony, aż będą równo złote. Przełóż na blachę i na reszcie masła klarowanego usmaż kolejne 4."]},
+  {"timer": 8,
+   "en": ["Finish in the oven", "Put the tray in the oven for about 8 minutes. The cutlets are ready when the middle reaches 74°C and the juice that runs out is clear."],
+   "pl": ["Dopiecz w piekarniku", "Wstaw blachę do piekarnika na około 8 minut. Kotlety są gotowe, gdy w środku mają 74°C, a wypływający z nich sok jest przezroczysty."]},
+  {"timer": null,
+   "en": ["Mash and serve", "Drain the potatoes and mash them with 100 ml of hot milk and 30 g of butter. Stir in the dill. Serve two cutlets per person with the mash."],
+   "pl": ["Utłucz ziemniaki i podaj", "Odcedź ziemniaki i utłucz ze 100 ml gorącego mleka i 30 g masła. Wmieszaj koperek. Podaj po dwa kotlety na osobę, obok purée."]}
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "slug": "pierogi-z-kasza-gryczana",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 80, "cook": 55, "rest": 40},
+ "serves": 6,
+ "kcal_est": 690,
+ "en": {
+  "title": "Pierogi with buckwheat and curd cheese",
+  "subtitle": "Boiled dumplings with roasted buckwheat, twaróg and fried onion",
+  "cuisine": "Polish",
+  "tags": ["dumplings", "cheese", "comfort food", "make ahead"],
+  "intro": "Roasted buckwheat brings a nutty, slightly smoky taste, and fresh curd cheese makes it creamy and a little sour. Families who moved west from the former eastern borderlands after the war brought this filling with them, and it is still cooked in the Lubusz region. Some add dried mint. Try half a batch with it before you decide.",
+  "chef_tip": "Cook the buckwheat dry and loose rather than soft, and let it cool completely. Warm groats melt the cheese and the filling turns sticky.",
+  "make_ahead": "Make the filling a day ahead and keep it in the fridge. Raw pierogi freeze well for 3 months; boil them from frozen, about 2 minutes longer. Boiled ones are very good fried in butter the next day.",
+  "pairing": "Cold kefir, or a light lager.",
+  "inspired_by": "borderland cooking in the Lubusz region"
+ },
+ "pl": {
+  "title": "Pierogi z kaszą gryczaną i twarogiem",
+  "subtitle": "Pierogi z paloną gryką, białym serem i rumianą cebulą",
+  "cuisine": "polska",
+  "tags": ["pierożki", "ser", "comfort food", "do zrobienia wcześniej"],
+  "intro": "Palona gryka ma mocny, trochę orzechowy smak, a twaróg go łagodzi i dodaje lekkiej kwaśności. Ten farsz przyjechał na zachód Polski z rodzinami przesiedlonymi z Kresów i w Lubuskiem gotuje się go do dziś. W niektórych domach dodaje się suszoną miętę. Kto nie zna tego połączenia, niech doda ją najpierw do połowy farszu.",
+  "chef_tip": "Ugotuj kaszę na sypko i całkiem ją wystudź. Ciepła rozpuszcza ser i farsz robi się klejący.",
+  "make_ahead": "Farsz możesz zrobić dzień wcześniej i trzymać w lodówce. Surowe pierogi mrożą się dobrze przez 3 miesiące; gotuj je bez rozmrażania, około 2 minut dłużej. Ugotowane następnego dnia odsmaż na maśle.",
+  "pairing": "Zimny kefir albo lekkie jasne piwo.",
+  "inspired_by": "kresowa kuchnia w Lubuskiem"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [150, "g", "buckwheat groats", "roasted", "kasza gryczana palona", ""],
+   [300, "ml", "water", "for the buckwheat", "woda", "do ugotowania kaszy"],
+   [2, "", "onions", "finely chopped", "cebule", "drobno posiekane"],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [300, "g", "twaróg", "semi-fat, in a block, well drained", "twaróg półtłusty", "w kostce, dobrze odciśnięty"],
+   [1, "tsp", "dried mint", "optional", "suszona mięta", "można pominąć"],
+   [1, "tsp", "fine sea salt", "or to taste", "drobna sól morska", "lub do smaku"],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [450, "g", "plain flour", "plus extra for dusting", "mąka pszenna", "typ 500, plus trochę do podsypywania"],
+   [1, "tsp", "fine sea salt", "plus more for the cooking water", "drobna sól morska", "plus sól do gotowania"],
+   [230, "ml", "water", "hot, about 80°C", "woda", "gorąca, około 80°C"],
+   [30, "g", "unsalted butter", "melted", "masło", "roztopione"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [60, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "large, diced", "cebula", "duża, pokrojona w kostkę"],
+   [200, "g", "sour cream", "", "kwaśna śmietana 18%", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Cook the buckwheat", "Bring 300 ml of water to the boil with half the salt for the filling, tip in the buckwheat, cover and cook over low heat for 15 minutes without stirring. Take off the heat and leave covered for 10 minutes. Fluff up with a fork, spread on a plate and cool completely."],
+   "pl": ["Ugotuj kaszę", "Zagotuj 300 ml wody z połową soli przeznaczonej do farszu i wsyp kaszę. Przykryj i gotuj 15 minut na małym ogniu, bez mieszania. Zdejmij z ognia i zostaw pod przykryciem na 10 minut. Spulchnij widelcem, rozłóż na talerzu i całkiem wystudź."]},
+  {"timer": 12,
+   "en": ["Make the filling", "Fry the 2 finely chopped onions in 40 g of butter over medium heat for 10–12 minutes, until golden, and let them cool. Crumble the twaróg, mix it with the buckwheat, onions, butter and mint and season with pepper and the rest of the salt. Press a little in your hand: it should hold together."],
+   "pl": ["Zrób farsz", "Smaż 2 drobno posiekane cebule na 40 g masła, na średnim ogniu, 10–12 minut na złoto. Ostudź. Rozkrusz twaróg, dodaj kaszę, cebulę z masłem i miętę, dopraw pieprzem i resztą soli. Ściśnij trochę farszu w dłoni: powinien się trzymać."]},
+  {"timer": 30,
+   "en": ["Knead the dough", "Mix the flour with 1 teaspoon of salt. Add the 30 g of melted butter and pour in 230 ml of hot water, stirring with a spoon until it is cool enough to touch. Knead for 8 minutes, until smooth and soft, then cover with a bowl and leave for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z 1 łyżeczką soli. Dodaj 30 g roztopionego masła, wlej 230 ml gorącej wody i mieszaj łyżką, aż ciasto przestanie parzyć w ręce. Wyrabiaj 8 minut, aż będzie gładkie i miękkie. Przykryj miską i odstaw na 30 minut."]},
+  {"timer": null,
+   "en": ["Roll, fill and seal", "Divide the dough into 3 pieces and keep the waiting ones covered. Roll out to about 2 mm and cut circles 8 cm across; with the re-rolled scraps you should get around 55. Put a heaped teaspoon of filling on each, fold in half and pinch the edges, keeping stray groats out of the seam. Lay on a floured cloth and cover."],
+   "pl": ["Ulep pierogi", "Podziel ciasto na 3 części, te czekające trzymaj pod przykryciem. Rozwałkuj na grubość około 2 mm i wykrawaj krążki o średnicy 8 cm; razem ze skrawkami wyjdzie ich około 55. Na każdy nałóż czubatą łyżeczkę farszu, złóż na pół i mocno zlep. Pilnuj, żeby kasza nie dostała się między brzegi. Odkładaj na ściereczkę oprószoną mąką i przykrywaj."]},
+  {"timer": 12,
+   "en": ["Fry the topping", "Melt 60 g of butter in a frying pan and fry the diced onion over medium heat for 10–12 minutes, until golden brown."],
+   "pl": ["Zrumień cebulę", "Rozpuść na patelni 60 g masła i smaż na nim cebulę pokrojoną w kostkę, na średnim ogniu, 10–12 minut, aż będzie złotobrązowa."]},
+  {"timer": 4,
+   "en": ["Boil and serve", "Cook the pierogi in batches in a wide pan of gently boiling salted water, stirring once so that they do not stick. Give them 3–4 minutes after they float. Lift out with a slotted spoon, pour over the onion butter and serve with sour cream."],
+   "pl": ["Ugotuj i podaj", "Gotuj pierogi partiami w szerokim garnku, w lekko wrzącej osolonej wodzie. Na początku raz zamieszaj, żeby nie przywarły do dna. Od wypłynięcia licz 3–4 minuty. Wyjmuj łyżką cedzakową, polej masłem z cebulą i podaj ze śmietaną."]}
+ ]
+}

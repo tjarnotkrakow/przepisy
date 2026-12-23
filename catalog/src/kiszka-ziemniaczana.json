@@ -1,0 +1,76 @@
+{
+ "slug": "kiszka-ziemniaczana",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 50, "cook": 95, "rest": 60},
+ "serves": 4,
+ "kcal_est": 700,
+ "en": {
+  "title": "Kiszka ziemniaczana (baked potato sausage)",
+  "subtitle": "Grated potato, smoked bacon and marjoram baked in a natural casing",
+  "cuisine": "Polish",
+  "tags": ["potatoes", "oven", "pork", "fermented"],
+  "intro": "Podlasie makes sausage out of potatoes. The mixture is close to the one for babka ziemniaczana, but a thin pork casing gives every slice a crisp, brown edge. Most of the work lies in filling the casing loosely, because the potato swells in the oven and a tight one splits. With a sharp sauerkraut salad it is a whole meal.",
+  "chef_tip": "A split is no disaster: the filling that escapes simply bakes into a crust. For a neat ring keep the casings only about two thirds full and prick any bubble you see.",
+  "make_ahead": "It keeps for 2 days in the fridge. Slice it and fry in a dry pan until brown on both sides; many people like it better that way.",
+  "pairing": "Cold kefir, or bread kvass.",
+  "inspired_by": "home cooking in Podlasie"
+ },
+ "pl": {
+  "title": "Kiszka ziemniaczana",
+  "subtitle": "Ziemniaki z wędzonym boczkiem i majerankiem pieczone w jelicie",
+  "cuisine": "polska",
+  "tags": ["ziemniaki", "z piekarnika", "wieprzowina", "z kiszonką"],
+  "intro": "Farsz jest prawie taki jak na babkę ziemniaczaną, ale upieczony w cienkim jelicie ma chrupiącą skórkę dookoła każdego plastra. Najważniejsze to nie upychać. Ziemniaki pęcznieją w piekarniku i ciasno nabita kiszka pęka. Na Podlasiu je się ją z surówką z kiszonej kapusty, a to, co zostanie, odsmaża na patelni.",
+  "chef_tip": "Nie martw się, jeśli kiszka gdzieś pęknie, bo farsz w tym miejscu po prostu się przypiecze. Żeby wyszła równa, napełniaj jelita najwyżej w dwóch trzecich i nakłuwaj pęcherze powietrza.",
+  "make_ahead": "W lodówce wytrzyma 2 dni. Pokrój ją w plastry i zrumień z obu stron na suchej patelni. Wielu osobom taka smakuje najbardziej.",
+  "pairing": "Zimny kefir albo kwas chlebowy.",
+  "inspired_by": "kuchnia domowa Podlasia"
+ },
+ "ingredients": [
+  {"en": "For the kiszka", "pl": "Kiszka", "items": [
+   [60, "g", "salted pork casings", "about 3 m, 32–36 mm wide", "solone jelita wieprzowe", "około 3 m, kaliber 32–36 mm"],
+   [250, "g", "smoked bacon", "cut into small cubes", "wędzony boczek", "pokrojony w drobną kostkę"],
+   [2, "", "onions", "finely chopped", "cebule", "drobno posiekane"],
+   [1500, "g", "floury potatoes", "peeled weight", "ziemniaki mączyste", "waga po obraniu"],
+   [1, "", "egg", "", "jajko", ""],
+   [3, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [1, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [1, "tbsp", "lard", "melted", "smalec", "roztopiony"]
+  ]},
+  {"en": "For the salad", "pl": "Surówka", "items": [
+   [400, "g", "sauerkraut", "lightly drained", "kiszona kapusta", "lekko odciśnięta"],
+   [1, "", "carrot", "coarsely grated", "marchewka", "starta na grubych oczkach"],
+   [1, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [1, "tsp", "sugar", "", "cukier", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Soak the casings", "Rinse the salt off the casings, run cold water through them and leave them in a bowl of lukewarm water for 60 minutes. Cut into 4 lengths of about 75 cm and tie one end of each with kitchen string."],
+   "pl": ["Namocz jelita", "Opłucz jelita z soli, przepuść przez nie zimną wodę i zostaw na 60 minut w misce z letnią wodą. Potnij na 4 odcinki po około 75 cm i każdy zawiąż z jednej strony nicią kuchenną."]},
+  {"timer": 15,
+   "en": ["Fry the bacon and onions", "Fry the bacon over medium heat for 8 minutes, until the fat runs. Add the onions and cook for another 7 minutes, until golden. Leave to cool in the fat."],
+   "pl": ["Podsmaż boczek z cebulą", "Smaż boczek na średnim ogniu 8 minut, aż wytopi się tłuszcz. Dodaj cebulę i smaż jeszcze 7 minut na złoto. Ostudź razem z tłuszczem."]},
+  {"timer": 10,
+   "en": ["Grate the potatoes", "Grate the potatoes finely, tip them into a sieve over a bowl and let them drain for 10 minutes, pressing lightly; they should stay moist. Pour the liquid away and scrape the white starch back into the potatoes."],
+   "pl": ["Zetrzyj ziemniaki", "Zetrzyj ziemniaki na drobnych oczkach, przełóż na sito nad miską i zostaw na 10 minut. Lekko je dociśnij, ale nie wyciskaj do sucha. Zlej sok, a skrobię z dna miski dodaj z powrotem do ziemniaków."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Add the bacon and onions with their fat, the egg, flour, garlic, marjoram, salt and pepper to the potatoes. Mix well and heat the oven to 160°C fan. Grease a large roasting tin with half of the melted lard."],
+   "pl": ["Wymieszaj farsz", "Do ziemniaków dodaj boczek i cebulę z tłuszczem, jajko, mąkę, czosnek, majeranek, sól i pieprz. Dokładnie wymieszaj. Nagrzej piekarnik do 160°C z termoobiegiem, a dużą blachę posmaruj połową smalcu."]},
+  {"timer": null,
+   "en": ["Fill the casings", "Pull each casing over a wide funnel or a piping nozzle and push in the filling, keeping it about two thirds full and still floppy. Tie the open end, spread the filling evenly with your hands and coil the sausages loosely in the tin so that they hardly touch. Brush with the rest of the lard and prick every 5 cm with a needle."],
+   "pl": ["Napełnij jelita", "Naciągaj jelita na szeroki lejek albo końcówkę rękawa cukierniczego i wpychaj farsz. Wypełnij je mniej więcej w dwóch trzecich, tak żeby zostały wiotkie. Zawiąż drugi koniec, wyrównaj farsz dłonią i ułóż kiszki na blasze w luźne ślimaki, tak żeby prawie się nie stykały. Posmaruj resztą smalcu i nakłuj igłą co 5 cm."]},
+  {"timer": 80,
+   "en": ["Bake", "Bake for 60 minutes at 160°C, turning the sausages over carefully after 40. Raise the oven to 180°C and bake for another 15–20 minutes, until the skin is brown and crisp and the centre is firm and at least 74°C."],
+   "pl": ["Upiecz", "Piecz 60 minut w 160°C, a po 40 minutach ostrożnie odwróć kiszki. Zwiększ temperaturę do 180°C i piecz jeszcze 15–20 minut, aż skórka będzie brązowa i chrupiąca, a środek zwarty (co najmniej 74°C)."]},
+  {"timer": 5,
+   "en": ["Make the salad and serve", "While the kiszka bakes, mix the sauerkraut with the carrot, oil and sugar. Let the kiszka stand for 5 minutes, then cut it into thick slices and serve with the salad."],
+   "pl": ["Zrób surówkę i podaj", "Kiedy kiszka się piecze, wymieszaj kapustę z marchewką, olejem i cukrem. Upieczoną kiszkę odstaw na 5 minut, pokrój w grube plastry i podaj z surówką."]}
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "sledzie-po-kaszubsku",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 20, "rest": 900},
+ "serves": 6,
+ "kcal_est": 360,
+ "en": {
+  "title": "Kashubian-style herring",
+  "subtitle": "Salted herring in a sweet-and-sour sauce of onion, tomato and raisins",
+  "cuisine": "Polish",
+  "tags": ["fish", "sweet and sour", "make ahead", "christmas"],
+  "intro": "Plenty of onion, cooked slowly until sweet, then tomato purée, vinegar and a little sugar: the sauce is thick enough to hold on to every piece of herring. Every family in Kashubia has its own balance of sweet and sour, and some use prunes instead of raisins. It is made a day ahead, which suits Christmas Eve well.",
+  "chef_tip": "Season the sauce once it has cooled, because cold food tastes less sweet and less sour than warm. Do not add salt; the herring brings enough of its own.",
+  "make_ahead": "Best on the second and third day. It keeps for 4 days in the fridge, covered, in a glass or ceramic dish. Do not freeze it.",
+  "pairing": "Chilled vodka or a light wheat beer.",
+  "inspired_by": "home cooking in Kashubia, on the Baltic coast"
+ },
+ "pl": {
+  "title": "Śledzie po kaszubsku",
+  "subtitle": "W słodko-kwaśnym sosie z cebuli i koncentratu, z rodzynkami",
+  "cuisine": "polska",
+  "tags": ["ryby", "słodko-kwaśne", "do zrobienia wcześniej", "Boże Narodzenie"],
+  "intro": "Najważniejsza jest cebula: dużo, smażona powoli, aż będzie miękka i słodka, ale nie brązowa. Do tego koncentrat, ocet i cukier, czyli sos gęsty na tyle, że trzyma się każdego kawałka śledzia. Na Kaszubach co dom, to inne proporcje, a zamiast rodzynek bywają suszone śliwki. Robi się je dzień wcześniej, więc w Wigilię jest o jedną rzecz mniej do zrobienia.",
+  "chef_tip": "Sos doprawiaj dopiero po wystudzeniu, bo na zimno słodycz i kwas czuć słabiej. Soli nie dodawaj, śledzie mają jej dość.",
+  "make_ahead": "Najlepsze są drugiego i trzeciego dnia. W lodówce, w szklanym albo ceramicznym naczyniu pod przykryciem, postoją 4 dni. Nie zamrażaj.",
+  "pairing": "Zmrożona wódka albo jasne piwo pszeniczne.",
+  "inspired_by": "domowa kuchnia Kaszub"
+ },
+ "ingredients": [
+  {"en": "For the herring", "pl": "Śledzie", "items": [
+   [500, "g", "salted herring fillets", "skinless", "solone filety śledziowe", "np. à la matjas, bez skóry"],
+   [1500, "ml", "cold water", "for soaking, in 2 changes", "zimna woda", "do moczenia, na 2 razy"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [60, "ml", "rapeseed oil", "", "olej rzepakowy", ""],
+   [4, "", "onions", "about 100 g each, halved and sliced", "cebule", "po ok. 100 g, w piórkach"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [100, "g", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [100, "ml", "water", "", "woda", ""],
+   [2, "tbsp", "white vinegar", "10% strength; or 4 tbsp of cider vinegar", "ocet spirytusowy", "10%; albo 4 łyżki jabłkowego"],
+   [2, "tbsp", "granulated sugar", "", "cukier", ""],
+   [50, "g", "raisins", "or chopped prunes", "rodzynki", "albo pokrojone suszone śliwki"],
+   [0.25, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "dark rye bread", "to serve", "ciemny chleb żytni", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Soak the herring", "Rinse the fillets, cover with half the cold water and leave in the fridge for 1 hour. Change the water and soak for up to 1 hour more, tasting as you go; the fish should stay distinctly salty."],
+   "pl": ["Wymocz śledzie", "Opłucz filety, zalej połową zimnej wody i wstaw do lodówki na 1 godzinę. Zmień wodę i mocz najwyżej jeszcze 1 godzinę, próbując po drodze. Śledzie mają pozostać wyraźnie słone, bo sos jest słodki."]},
+  {"timer": 12,
+   "en": ["Soften the onions", "Heat the rapeseed oil in a wide pan and add the onions, bay leaves and allspice. Cook over a low heat for 12 minutes, stirring often, until the onions are soft and glassy. They should not turn brown."],
+   "pl": ["Zeszklij cebulę", "W szerokim rondlu rozgrzej olej, wrzuć cebulę, liście laurowe i ziele angielskie. Smaż na małym ogniu 12 minut, często mieszając, aż cebula będzie miękka i szklista. Nie może się zrumienić."]},
+  {"timer": 8,
+   "en": ["Simmer the sauce", "Stir in the tomato purée and fry it for 1 minute. Add the water, vinegar, sugar, raisins and pepper and simmer for 7 minutes, until the sauce is thick and the oil starts to separate at the edges."],
+   "pl": ["Ugotuj sos", "Dodaj koncentrat i smaż go 1 minutę z cebulą. Wlej wodę i ocet, wsyp cukier, rodzynki i pieprz. Gotuj na małym ogniu 7 minut, aż sos zgęstnieje, a olej zacznie się oddzielać przy brzegach."]},
+  {"timer": 60,
+   "en": ["Cool completely", "Take the sauce off the heat and leave for about 1 hour, until cold. Warm sauce would make the herring soft and cloudy. Take out the bay leaves and allspice, then taste and adjust the sugar and vinegar."],
+   "pl": ["Wystudź sos", "Zdejmij rondel z ognia i studź około 1 godziny. Sos musi być zimny, bo w ciepłym śledzie zmiękną i zmętnieją. Wyłów liście laurowe i ziele angielskie, spróbuj i w razie potrzeby dodaj cukru albo octu."]},
+  {"timer": null,
+   "en": ["Layer with the herring", "Drain the fillets, dry them well and cut into 3 cm pieces. Layer the fish and sauce in a glass or ceramic dish, starting and finishing with sauce."],
+   "pl": ["Przełóż śledzie sosem", "Odsącz filety, dobrze je osusz i pokrój na kawałki szerokości 3 cm. Układaj warstwami z sosem w szklanym albo ceramicznym naczyniu. Zacznij od sosu i na nim skończ."]},
+  {"timer": 720,
+   "en": ["Chill overnight", "Cover and chill for at least 12 hours. Take the dish out 15 minutes before serving and serve with dark rye bread."],
+   "pl": ["Wstaw na noc do lodówki", "Przykryj i chłodź co najmniej 12 godzin. Wyjmij z lodówki 15 minut przed podaniem i podaj z ciemnym żytnim chlebem."]}
+ ]
+}

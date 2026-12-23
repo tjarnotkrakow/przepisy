@@ -1,0 +1,73 @@
+{
+ "slug": "zapiekanka-ziemniaczana",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 75, "rest": 10},
+ "serves": 6,
+ "kcal_est": 670,
+ "en": {
+  "title": "Polish potato and sausage bake",
+  "subtitle": "Layered potatoes, smoked sausage, onion and egg under melted cheese",
+  "cuisine": "Polish",
+  "tags": ["potatoes", "oven", "family dinner", "make ahead"],
+  "intro": "Not the baguette from the snack bar, but the potato bake that feeds a Polish family on a Tuesday. Smoked sausage seasons the potatoes, hard-boiled egg makes it filling, and sour cream with garlic and marjoram soaks into every layer. The corners, where the cheese goes brown and crisp, are always eaten first.",
+  "chef_tip": "Buy a sausage with a proper smoky smell, such as śląska or podwawelska, and fry it first. The fat it releases flavours the onions and, through them, the whole dish.",
+  "make_ahead": "Assemble it a day ahead without the cheese and keep it in the fridge; bake for 10 minutes longer. Leftovers keep for 2 days and reheat well in slices in a frying pan.",
+  "pairing": "Fermented cucumbers or sauerkraut salad, and a light lager or kefir.",
+  "inspired_by": "Polish home cooking"
+ },
+ "pl": {
+  "title": "Zapiekanka ziemniaczana z kiełbasą",
+  "subtitle": "Warstwy ziemniaków, kiełbasy, cebuli i jajek pod przypieczonym żółtym serem",
+  "cuisine": "polska",
+  "tags": ["ziemniaki", "z piekarnika", "rodzinny obiad", "do zrobienia wcześniej"],
+  "intro": "Obiad z tego, co zwykle jest w domu: ziemniaki, kiełbasa, cebula, jajka i resztka żółtego sera. Śmietana z czosnkiem i majerankiem wsiąka w ziemniaki, więc środek jest miękki i kremowy, a ser na wierzchu się przypieka. O przyrumienione rogi trzeba się zwykle pokłócić.",
+  "chef_tip": "Weź porządnie uwędzoną kiełbasę, na przykład śląską albo podwawelską, i najpierw ją podsmaż. Na wytopionym tłuszczu usmażysz cebulę i cała zapiekanka będzie miała więcej smaku.",
+  "make_ahead": "Możesz ułożyć ją dzień wcześniej, bez sera, i wstawić do lodówki. Piecz wtedy 10 minut dłużej. Upieczona wytrzyma w lodówce 2 dni; najlepiej pokroić ją w plastry i odsmażyć na patelni.",
+  "pairing": "Ogórki kiszone albo surówka z kiszonej kapusty, do picia kefir lub jasne piwo.",
+  "inspired_by": "polska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the layers", "pl": "Warstwy", "items": [
+   [1400, "g", "potatoes", "peeled weight, in 5 mm slices", "ziemniaki", "typ B, waga po obraniu, w plastrach 5 mm"],
+   [4, "", "eggs", "", "jajka", ""],
+   [400, "g", "smoked sausage", "sliced", "kiełbasa wędzona", "pokrojona w plasterki"],
+   [1, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [2, "", "onions", "sliced into half-moons", "cebule", "pokrojone w piórka"],
+   [10, "g", "unsalted butter", "for the dish", "masło", "do formy"],
+   [150, "g", "Gouda", "coarsely grated", "gouda", "grubo starta"],
+   [10, "g", "chives", "snipped", "szczypiorek", "posiekany"]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [300, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [100, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [1, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [2, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [2, "tsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1, "tsp", "fine sea salt", "plus more for the cooking water", "drobna sól morska", "plus sól do gotowania"],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Boil the eggs and potatoes", "Boil the eggs for 10 minutes, cool them in cold water, peel and slice. In another pan cover the potato slices with cold salted water, bring to the boil and cook for 5–6 minutes, until just tender but whole. Drain and let them steam dry."],
+   "pl": ["Ugotuj jajka i ziemniaki", "Jajka gotuj na twardo 10 minut, ostudź w zimnej wodzie, obierz i pokrój w plasterki. Plastry ziemniaków zalej w drugim garnku zimną, osoloną wodą. Od zagotowania gotuj 5–6 minut: mają być prawie miękkie, ale się nie rozpadać. Odcedź i odparuj."]},
+  {"timer": 15,
+   "en": ["Fry the sausage and onions", "Fry the sausage in the rapeseed oil over medium heat for about 5 minutes, until it browns and gives up some fat. Lift it out. Add the onions to the same pan and cook for 10 minutes, until soft and golden."],
+   "pl": ["Podsmaż kiełbasę i cebulę", "Kiełbasę smaż na oleju na średnim ogniu około 5 minut, aż się zrumieni i puści tłuszcz. Wyjmij ją, a na tę samą patelnię wrzuć cebule. Smaż 10 minut, aż będą miękkie i złote."]},
+  {"timer": null,
+   "en": ["Mix the sauce", "Whisk the flour into the milk until no lumps are left. Add the sour cream, garlic, marjoram, 1 tsp salt and the pepper and whisk until smooth. The flour stops the cream from splitting in the oven."],
+   "pl": ["Wymieszaj sos", "Rozprowadź mąkę w mleku, żeby nie było grudek. Dodaj śmietanę, czosnek, majeranek, 1 łyżeczkę soli i pieprz, wymieszaj na gładko. Dzięki mące śmietana nie zwarzy się w piekarniku."]},
+  {"timer": null,
+   "en": ["Layer the dish", "Heat the oven to 180°C fan and butter a deep 20 × 30 cm dish. Lay in a third of the potatoes, then half of the sausage, onions and eggs and a third of the sauce. Repeat, and finish with the remaining potatoes and sauce."],
+   "pl": ["Ułóż warstwy", "Nagrzej piekarnik do 180°C z termoobiegiem. Głębokie naczynie 20 × 30 cm wysmaruj masłem. Ułóż jedną trzecią ziemniaków, na nich połowę kiełbasy, cebuli i jajek, polej jedną trzecią sosu. Powtórz warstwy, a na koniec daj resztę ziemniaków i sosu."]},
+  {"timer": 45,
+   "en": ["Bake", "Bake for 25 minutes. Sprinkle with the Gouda and bake for another 20 minutes, until it is browned, the sauce is bubbling at the sides and a knife goes through the potatoes without resistance."],
+   "pl": ["Upiecz", "Piecz 25 minut. Posyp serem i wstaw na kolejne 20 minut, aż ser się zrumieni, sos zacznie bulgotać przy brzegach, a nóż gładko wejdzie w ziemniaki."]},
+  {"timer": 10,
+   "en": ["Rest and serve", "Leave the dish to stand for 10 minutes, so that the layers settle and it can be cut neatly. Scatter with the chives and cut into 6 portions."],
+   "pl": ["Odstaw i podaj", "Daj zapiekance postać 10 minut, wtedy warstwy się zwiążą i łatwiej będzie ją pokroić. Posyp szczypiorkiem i podziel na 6 porcji."]}
+ ]
+}

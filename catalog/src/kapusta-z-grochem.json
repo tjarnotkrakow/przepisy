@@ -1,0 +1,66 @@
+{
+ "slug": "kapusta-z-grochem",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 75, "rest": 0},
+ "serves": 6,
+ "kcal_est": 345,
+ "en": {
+  "title": "Sauerkraut with split peas (kapusta z grochem)",
+  "subtitle": "Braised sauerkraut and soft yellow peas with marjoram, caraway and golden onions",
+  "cuisine": "Polish",
+  "tags": ["christmas", "fermented", "vegan", "budget"],
+  "intro": "Sour cabbage and mild, floury peas need each other: one is too sharp alone, the other too bland. A third of the peas is mashed, so they thicken the juices and no flour is needed. This is the Christmas Eve version, cooked in oil, without meat or mushrooms.",
+  "chef_tip": "Cook the peas and the sauerkraut in separate pans. In a sour liquid the peas would stay hard however long you simmered them.",
+  "make_ahead": "Cook it 1 or 2 days ahead and keep it in the fridge. It thickens as it stands, so reheat it slowly with a splash of water. Fry the onions for the top on the day.",
+  "pairing": "Rye bread, and dried-fruit kompot on Christmas Eve.",
+  "inspired_by": "Polish Christmas Eve cooking"
+ },
+ "pl": {
+  "title": "Kapusta z grochem",
+  "subtitle": "Postna, na oleju, z majerankiem, kminkiem i rumianą cebulką",
+  "cuisine": "polska",
+  "tags": ["Boże Narodzenie", "z kiszonką", "wegańskie", "tanie"],
+  "intro": "Kapusta jest kwaśna, groch łagodny i mączysty, dlatego razem smakują lepiej niż osobno. Część grochu się rozgniata, więc kapusta jest gęsta bez zasmażki. To wersja na Wigilię, bez grzybów i bez skwarków. Po świętach nikt nie zabroni dorzucić boczku.",
+  "chef_tip": "Groch i kapustę gotuj w osobnych garnkach. W kwaśnym groch nie zmięknie, choćby stał na ogniu pół dnia.",
+  "make_ahead": "Ugotuj ją 1–2 dni wcześniej i trzymaj w lodówce. Zgęstnieje, więc przy odgrzewaniu podlej ją wodą. Cebulkę na wierzch usmaż dopiero w dniu podania.",
+  "pairing": "Żytni chleb, a w Wigilię kompot z suszu.",
+  "inspired_by": "polska kuchnia wigilijna"
+ },
+ "ingredients": [
+  {"en": "Sauerkraut and peas", "pl": "Kapusta i groch", "items": [
+   [1000, "g", "sauerkraut", "drained", "kiszona kapusta", "odsączona z soku"],
+   [300, "g", "yellow split peas", "rinsed", "żółty groch łuskany", "w połówkach, przepłukany"],
+   [1500, "ml", "water", "", "woda", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [5, "", "allspice berries", "", "ziaren ziela angielskiego", ""],
+   [1, "tsp", "caraway seeds", "", "kminek", ""],
+   [2, "tsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "Fried onions", "pl": "Cebulka", "items": [
+   [3, "", "onions", "diced", "cebule", "pokrojone w kostkę"],
+   [5, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Braise the sauerkraut", "Taste the sauerkraut; if it is very sour, rinse it once and squeeze it. Chop it roughly and put it in a large pan with 500 ml of the water, the bay leaves, allspice and caraway. Bring to the boil, cover and simmer over low heat for 60 minutes, until soft."],
+   "pl": ["Uduś kapustę", "Spróbuj kapusty. Jeśli jest bardzo kwaśna, raz ją przepłucz i odciśnij. Pokrój z grubsza, włóż do dużego garnka, wlej 500 ml wody, dodaj liście laurowe, ziele angielskie i kminek. Zagotuj i duś pod przykryciem na małym ogniu 60 minut, aż zmięknie."]},
+  {"timer": 45,
+   "en": ["Cook the peas", "Meanwhile bring the peas to the boil in the other 1000 ml of water and skim off the foam. Simmer with the lid ajar for 40–45 minutes, stirring now and then, until they fall apart when pressed. Drain, but keep 200 ml of the liquid."],
+   "pl": ["Ugotuj groch", "W drugim garnku zalej groch pozostałymi 1000 ml wody, zagotuj i zbierz pianę. Gotuj na małym ogniu pod uchyloną pokrywką 40–45 minut, od czasu do czasu mieszając, aż da się łatwo rozgnieść. Odcedź, ale zostaw 200 ml wywaru."]},
+  {"timer": 15,
+   "en": ["Fry the onions", "Heat the oil in a wide frying pan and fry the onions with a pinch of salt over medium heat for about 15 minutes, stirring often, until golden brown. Set a third aside for the top."],
+   "pl": ["Zrumień cebulę", "Rozgrzej olej na szerokiej patelni. Wrzuć cebulę, posól ją szczyptą soli i smaż na średnim ogniu około 15 minut, często mieszając, aż się zrumieni. Jedną trzecią odłóż na wierzch."]},
+  {"timer": 15,
+   "en": ["Bring it together", "Mash about a third of the peas with a fork. Stir all the peas and the larger part of the onions, with their oil, into the sauerkraut. Add the marjoram and pepper and simmer uncovered for 15 minutes over low heat, stirring from the bottom, because peas catch easily. Loosen with the pea liquid if needed."],
+   "pl": ["Połącz wszystko", "Mniej więcej jedną trzecią grochu rozgnieć widelcem. Cały groch i większą część cebuli razem z olejem dodaj do kapusty. Wsyp majeranek i pieprz. Gotuj bez przykrycia 15 minut na małym ogniu i mieszaj od samego dna, bo groch lubi się przypalić. Gdy zrobi się za gęsto, dolej wywaru z grochu."]},
+  {"timer": null,
+   "en": ["Season and serve", "Take out the bay leaves and allspice. Taste before adding salt, as sauerkraut brings plenty of its own. Spoon into a warm dish and top with the reserved onions."],
+   "pl": ["Dopraw i podaj", "Wyjmij liście laurowe i ziele angielskie. Najpierw spróbuj, potem sól, bo kapusta jest już słona. Przełóż do podgrzanej miski i posyp odłożoną cebulką."]}
+ ]
+}

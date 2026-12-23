@@ -1,0 +1,76 @@
+{
+ "slug": "krokiety-z-kapusta-i-grzybami",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 60, "cook": 85, "rest": 60},
+ "serves": 4,
+ "kcal_est": 780,
+ "en": {
+  "title": "Krokiety with sauerkraut and mushrooms",
+  "subtitle": "Breadcrumbed crepes with a sauerkraut and wild mushroom filling, fried until crisp",
+  "cuisine": "Polish",
+  "tags": ["mushrooms", "fried", "christmas", "make ahead"],
+  "intro": "Polish krokiety are rolled crepes, closed like a parcel, dipped in egg and breadcrumbs and fried. The crumb crackles, the crepe under it stays soft, and the filling tastes of sauerkraut, dried mushrooms and pepper. A cup of hot, clear barszcz belongs next to the plate, at Christmas and on any other day.",
+  "chef_tip": "Cook the filling until no liquid is left in the pan. A dry filling can be packed tightly, and the krokiety will not burst or turn soggy while frying.",
+  "make_ahead": "Breadcrumbed krokiety keep for a day in the fridge or 3 months in the freezer. Fry them from the fridge; bake frozen ones, brushed with oil, for 25 minutes at 190°C fan.",
+  "pairing": "The cup of barszcz is enough. If you want something else, take dried-fruit kompot or a light lager.",
+  "inspired_by": "Polish Christmas and party tables"
+ },
+ "pl": {
+  "title": "Krokiety z kapustą i grzybami",
+  "subtitle": "Naleśniki z farszem z kiszonej kapusty i suszonych grzybów, panierowane i smażone",
+  "cuisine": "polska",
+  "tags": ["grzyby", "smażone", "Boże Narodzenie", "do zrobienia wcześniej"],
+  "intro": "Chrupiąca bułka tarta, pod nią cienki naleśnik, a w środku kapusta z grzybami, mocno pieprzna i bez śladu wody. Najlepsze są prosto z patelni, z kubkiem gorącego barszczu. Jest przy nich trochę roboty, ale prawie wszystko da się zrobić dzień wcześniej, a usmażyć tuż przed podaniem.",
+  "chef_tip": "Smaż kapustę tak długo, aż na dnie garnka nie będzie ani kropli płynu. Suchy farsz da się ciasno zawinąć, a krokiety nie rozmiękną i nie pękną na patelni.",
+  "make_ahead": "Opanierowane krokiety mogą dzień poczekać w lodówce, a w zamrażarce wytrzymają 3 miesiące. Te z lodówki usmaż, a zamrożone posmaruj olejem i piecz 25 minut w 190°C z termoobiegiem.",
+  "pairing": "Kubek barszczu w zupełności wystarczy, a poza nim kompot z suszu albo jasne piwo.",
+  "inspired_by": "polska kuchnia świąteczna i przyjęcia rodzinne"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [40, "g", "dried wild mushrooms", "", "suszone grzyby leśne", ""],
+   [500, "ml", "water", "hot, for soaking", "woda", "gorąca, do namoczenia grzybów"],
+   [700, "g", "sauerkraut", "drained weight", "kiszona kapusta", "waga po odciśnięciu"],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [2, "", "onions", "finely chopped", "cebule", "drobno posiekane"],
+   [1, "tsp", "black pepper", "or more to taste", "czarny pieprz mielony", "albo więcej, do smaku"]
+  ]},
+  {"en": "For the crepes", "pl": "Naleśniki", "items": [
+   [150, "g", "plain flour", "", "mąka pszenna", ""],
+   [2, "", "eggs", "", "jajka", ""],
+   [200, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [150, "ml", "sparkling water", "", "woda gazowana", ""],
+   [0.5, "tsp", "fine sea salt", "plus more for the filling", "drobna sól morska", "plus trochę do farszu"],
+   [1, "tbsp", "rapeseed oil", "plus a little for the pan", "olej rzepakowy", "plus odrobina na patelnię"]
+  ]},
+  {"en": "To coat, fry and serve", "pl": "Panierka i podanie", "items": [
+   [2, "", "eggs", "beaten", "jajka", "rozbełtane"],
+   [100, "g", "breadcrumbs", "", "bułka tarta", ""],
+   [80, "ml", "rapeseed oil", "for frying", "olej rzepakowy", "do smażenia"],
+   [1000, "ml", "clear red barszcz", "made with vegetable stock, hot, homemade or from a carton", "barszcz czerwony czysty", "na wywarze warzywnym, gorący, domowy lub z kartonu"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the mushrooms", "Pour the hot water over the dried mushrooms and leave for 30 minutes. Lift them out and chop them finely, then strain the water through a coffee filter. Rinse the sauerkraut if it is very sour, squeeze it and chop it."],
+   "pl": ["Namocz grzyby", "Zalej suszone grzyby gorącą wodą i odstaw na 30 minut. Wyjmij je i drobno posiekaj, a wodę przecedź przez filtr do kawy. Jeśli kapusta jest bardzo kwaśna, przepłucz ją i odciśnij. Potem posiekaj."]},
+  {"timer": null,
+   "en": ["Mix the batter", "While the mushrooms soak, whisk the flour, 2 eggs, milk and 0.5 tsp salt until smooth. Whisk in the sparkling water and 1 tbsp rapeseed oil. The batter should be as thin as single cream. Let it stand until you need it."],
+   "pl": ["Zrób ciasto naleśnikowe", "Kiedy grzyby się moczą, zmiksuj mąkę, 2 jajka, mleko i 0,5 łyżeczki soli na gładką masę. Wmieszaj wodę gazowaną i 1 łyżkę oleju. Ciasto powinno być rzadkie jak śmietanka do kawy. Niech poczeka, aż farsz będzie gotowy."]},
+  {"timer": 45,
+   "en": ["Cook the filling", "Put the sauerkraut, mushrooms and mushroom water in a wide pan, cover and simmer for 30 minutes. Fry the onions in the butter until golden and add them. Cook uncovered for about 15 minutes more, stirring, until completely dry. Season with 1 tsp pepper, and salt if needed, then cool for 30 minutes."],
+   "pl": ["Ugotuj farsz", "Włóż kapustę i grzyby do szerokiego garnka, wlej wodę z moczenia i duś pod przykryciem 30 minut. Cebule zrumień na maśle i dodaj do kapusty. Smaż bez pokrywki jeszcze około 15 minut, mieszając, aż płyn całkiem zniknie. Dopraw 1 łyżeczką pieprzu, w razie potrzeby też solą. Studź 30 minut."]},
+  {"timer": 24,
+   "en": ["Fry the crepes", "Lightly oil a 24 cm frying pan and heat it well. Fry 8 thin crepes, about 2 minutes on the first side and 1 minute on the second. They should stay pale and bendy. Stack them on a plate."],
+   "pl": ["Usmaż naleśniki", "Patelnię o średnicy 24 cm posmaruj odrobiną oleju i dobrze rozgrzej. Usmaż 8 cienkich naleśników, około 2 minut z pierwszej strony i 1 minutę z drugiej. Mają zostać jasne i elastyczne. Układaj je jeden na drugim, wtedy nie wyschną."]},
+  {"timer": null,
+   "en": ["Roll and coat", "Spread an eighth of the filling in a strip near the lower edge of a crepe. Fold that edge over it, fold in both sides and roll up tightly. Repeat with the rest. Turn each parcel in the beaten eggs, then in the breadcrumbs, covering the ends too."],
+   "pl": ["Zwiń i opanieruj", "Na każdy naleśnik, bliżej dolnego brzegu, nałóż pasek z jednej ósmej farszu. Przykryj go brzegiem ciasta, złóż boki do środka i ciasno zwiń. Obtocz krokiety w rozbełtanych jajkach, a potem w bułce tartej. Nie pomiń końców."]},
+  {"timer": 16,
+   "en": ["Fry and serve", "Heat half of the 80 ml of oil in a large frying pan over medium heat. Put in 4 krokiety, seam side down, and fry for about 8 minutes, turning, until golden all round. Drain on kitchen paper. Add the rest of the oil and fry the other 4. Serve 2 per person with cups of hot barszcz."],
+   "pl": ["Usmaż i podaj", "Na dużej patelni rozgrzej na średnim ogniu połowę z 80 ml oleju. Ułóż 4 krokiety złączeniem w dół i smaż około 8 minut, obracając, aż zezłocą się z każdej strony. Odsącz na papierowym ręczniku. Dolej resztę oleju i usmaż pozostałe 4. Podaj po 2 na osobę, z gorącym barszczem w kubkach."]}
+ ]
+}

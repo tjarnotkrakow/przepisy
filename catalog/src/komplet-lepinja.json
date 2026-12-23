@@ -1,0 +1,64 @@
+{
+ "slug": "komplet-lepinja",
+ "category": "Main",
+ "country": "Serbia",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 15, "rest": 0},
+ "serves": 4,
+ "kcal_est": 930,
+ "en": {
+  "title": "Komplet lepinja",
+  "subtitle": "Flatbread baked with kajmak and egg, then soaked in hot roasting juices",
+  "cuisine": "Serbian",
+  "tags": ["breakfast", "eggs", "oven", "comfort food"],
+  "intro": "A komplet, or \"complete\", lepinja is breakfast in Užice and on Mount Zlatibor in western Serbia. Bread is opened like a box, filled with egg and salty aged kajmak, baked and then soaked with pretop, the fat and juices from roast pork or lamb. You tear off the lid, dip it in the middle and need no lunch.",
+  "chef_tip": "Save the fat and juices whenever you roast pork or lamb; they keep for 3 days in the fridge and for 3 months in the freezer. If you have no aged kajmak, mash 120 g mascarpone with 40 g feta.",
+  "make_ahead": "It cannot be made ahead, because the bread goes soggy. You can hollow out the lepinje and heat the oven before your guests get up, and fill them at the last moment.",
+  "pairing": "Drinking yoghurt, always. Sliced tomatoes or cucumbers go well with it too.",
+  "inspired_by": "bakeries of Užice and Zlatibor"
+ },
+ "pl": {
+  "title": "Komplet lepinja",
+  "subtitle": "Chlebek zapiekany z kajmakiem i jajkiem, polany gorącym sosem spod pieczeni",
+  "cuisine": "serbska",
+  "tags": ["na śniadanie", "jajka", "z piekarnika", "comfort food"],
+  "intro": "Komplet, czyli „ze wszystkim”, je się na śniadanie w Użicach i na Zlatiborze, w zachodniej Serbii. Chlebek otwiera się jak pudełko, napełnia jajkiem i słonym, dojrzałym kajmakiem, zapieka, a na koniec polewa pretopem, czyli tłuszczem i sosem spod pieczeni. Je się rękami: odrywasz kawałek i maczasz w środku. Obiad można sobie potem darować.",
+  "chef_tip": "Gdy pieczesz karkówkę albo jagnięcinę, zlej z brytfanny tłuszcz z sosem. W lodówce postoi 3 dni, w zamrażarce 3 miesiące. Zamiast dojrzałego kajmaku możesz rozetrzeć 120 g mascarpone z 40 g fety.",
+  "make_ahead": "Gotowa nie może czekać, bo chlebek rozmięknie. Możesz tylko wcześniej wydrążyć lepinje i rozgrzać piekarnik, a napełnić je w ostatniej chwili.",
+  "pairing": "Koniecznie jogurt pitny. Pasuje też pomidor albo ogórek w plastrach.",
+  "inspired_by": "piekarnie w Użicach i na Zlatiborze"
+ },
+ "ingredients": [
+  {"en": "For the filled bread", "pl": "Chlebki z nadzieniem", "items": [
+   [4, "", "pitta breads", "thick, about 130 g each; ideally lepinja", "chlebki pita", "grube, po ok. 130 g; najlepiej lepinja"],
+   [160, "g", "kaymak", "aged and salty, at room temperature", "kajmak bałkański (kaymak)", "dojrzały, słony, w temperaturze pokojowej"],
+   [4, "", "large eggs", "", "duże jajka", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [160, "ml", "pork roasting juices with fat", "strained; or 60 g lard melted in 100 ml strong meat stock", "sos z tłuszczem spod pieczeni wieprzowej", "przecedzony; albo 60 g smalcu rozpuszczone w 100 ml mocnego bulionu mięsnego"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [800, "g", "plain yoghurt", "the drinking kind, cold", "jogurt naturalny", "pitny, zimny"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Open the breads", "Heat the oven to 200°C fan. Cut a thin lid off the top of each bread. Pull some of the crumb out of the base to make a hollow, but leave the bottom and sides at least 1 cm thick, so that nothing leaks."],
+   "pl": ["Otwórz chlebki", "Rozgrzej piekarnik do 200°C z termoobiegiem. Z każdego chlebka odetnij wierzch, tak żeby powstała cienka pokrywka. Z dolnej części wyjmij trochę miąższu, żeby powstało wgłębienie, ale zostaw spód i boki grube na co najmniej 1 cm, bo inaczej nadzienie wycieknie."]},
+  {"timer": 3,
+   "en": ["Crisp them lightly", "Set the bases and lids side by side on a tray, cut side up, and put them in the oven for 3 minutes. The dried surface will hold the egg better."],
+   "pl": ["Podpiecz je lekko", "Ułóż spody i pokrywki obok siebie na blasze, przecięciem do góry, i wstaw do piekarnika na 3 minuty. Obsuszony chlebek nie rozmięknie od jajka."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Mash the kaymak with a fork, beat in the eggs and add the pinch of salt; leave the salt out if the kaymak is very salty. A few lumps are fine, as they melt in the oven. Divide the mixture between the bases."],
+   "pl": ["Wymieszaj nadzienie", "Rozgnieć kajmak widelcem, wbij jajka, dodaj szczyptę soli i roztrzep. Jeśli kajmak jest bardzo słony, sól pomiń. Grudki nie przeszkadzają, bo stopią się w piekarniku. Rozlej masę do wydrążonych spodów."]},
+  {"timer": 12,
+   "en": ["Bake", "Bake the filled bases for 10–12 minutes, until the egg is set at the edges and creamy, but no longer runny, in the middle. Add the lids for the last 2 minutes, to warm them."],
+   "pl": ["Zapiecz", "Piecz napełnione spody 10–12 minut, aż jajko zetnie się przy brzegach, a w środku będzie kremowe, ale już nie płynne. Na ostatnie 2 minuty dołóż na blachę pokrywki, żeby się podgrzały."]},
+  {"timer": null,
+   "en": ["Heat the roasting juices", "While the bread is in the oven, bring the roasting juices and fat to the boil in a small pan and stir well. They must be very hot when they meet the bread."],
+   "pl": ["Podgrzej sos", "Kiedy chlebki się pieką, zagotuj w małym rondelku sos z tłuszczem spod pieczeni i dobrze zamieszaj. Musi być bardzo gorący, kiedy polejesz nim chlebki."]},
+  {"timer": 2,
+   "en": ["Soak and serve", "Spoon 2 tbsp of the hot juices over each filling and drizzle what is left over the cut side of the lids. Close the breads, wait 2 minutes and serve with a glass of cold yoghurt. Eat with your hands."],
+   "pl": ["Polej i podaj", "Nadzienie w każdym chlebku polej 2 łyżkami gorącego sosu, a resztą skrop pokrywki od środka. Zamknij chlebki, odczekaj 2 minuty i podaj ze szklanką zimnego jogurtu. Sztućce nie są potrzebne."]}
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "slug": "siemieniotka",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 125, "rest": 720},
+ "serves": 6,
+ "kcal_est": 390,
+ "en": {
+  "title": "Siemieniotka (Silesian hemp seed soup)",
+  "subtitle": "Creamy Christmas Eve soup of boiled hemp seeds and milk, with buckwheat",
+  "cuisine": "Polish",
+  "tags": ["christmas", "festive", "winter"],
+  "intro": "In Upper Silesia hemp seed soup opens the Christmas Eve supper in many homes. The seeds are boiled until they split, then crushed and squeezed to give a creamy, nutty liquid that is whitened with milk. It takes patience rather than skill. Some families make it sweet, others salty; this one sits in between.",
+  "chef_tip": "Hulled hemp seeds save most of the work: blend 200 g with 1500 ml of hot water until smooth, strain, and go straight to the roux. The flavour is milder. Either way buy seeds sold as food, never seed for sowing, which may be treated.",
+  "make_ahead": "Strained hemp milk keeps for 1 day in the fridge, so the boiling and squeezing can be done the day before. Add the milk and the roux on Christmas Eve, and stir well while reheating.",
+  "pairing": "Dried fruit compote, as at a Silesian Christmas Eve supper.",
+  "inspired_by": "Upper Silesian Christmas Eve"
+ },
+ "pl": {
+  "title": "Siemieniotka",
+  "subtitle": "Śląska zupa wigilijna z siemienia konopnego i mleka, z kaszą gryczaną",
+  "cuisine": "polska",
+  "tags": ["Boże Narodzenie", "na święta", "zima"],
+  "intro": "Na Górnym Śląsku w wielu domach to od niej zaczyna się wigilijna kolacja. Konopie gotuje się tak długo, aż popękają, potem rozdrabnia i wyciska z nich kremowy, orzechowy wywar, który zabiela się mlekiem. Trudne to nie jest, trzeba tylko mieć czas. Jedni robią siemieniotkę na słodko, inni na słono, ta jest pośrodku.",
+  "chef_tip": "Z łuskanymi konopiami pójdzie dużo szybciej: 200 g zmiksuj na gładko z 1500 ml gorącej wody, przecedź i od razu przejdź do zasmażki. Smak będzie łagodniejszy. Zawsze kupuj konopie spożywcze, bo ziarno do siewu bywa zaprawiane.",
+  "make_ahead": "Konopie możesz ugotować i wycisnąć dzień wcześniej, a wywar trzymać w lodówce. W Wigilię dodaj mleko i zasmażkę. Przy podgrzewaniu dobrze mieszaj.",
+  "pairing": "Kompot z suszu.",
+  "inspired_by": "Wigilia na Górnym Śląsku"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [300, "g", "whole hemp seeds", "unhulled, sold as food", "siemię konopne", "całe, niełuskane, spożywcze"],
+   [1000, "ml", "cold water", "for soaking", "zimna woda", "do namoczenia"],
+   [2000, "ml", "water", "1500 ml for boiling the seeds, 500 ml hot for the second pressing", "woda", "1500 ml do gotowania konopi, 500 ml gorącej do drugiego wyciskania"],
+   [700, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [30, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1.5, "tsp", "fine sea salt", "1 tsp for the soup, 0.5 tsp for the buckwheat", "drobna sól morska", "1 łyżeczka do zupy, 0,5 łyżeczki do kaszy"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [150, "g", "buckwheat groats", "or millet", "kasza gryczana palona", "albo jaglana"],
+   [300, "ml", "boiling water", "for the buckwheat", "wrzątek", "do kaszy"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the seeds", "Rinse the hemp seeds in several changes of water, skimming off any empty husks that float. Cover with the 1000 ml of cold water and leave overnight, about 12 hours. Drain."],
+   "pl": ["Namocz konopie", "Wypłucz konopie w kilku wodach i zbierz puste łuski, które wypłyną. Zalej 1000 ml zimnej wody i zostaw na noc, na około 12 godzin. Odcedź."]},
+  {"timer": 90,
+   "en": ["Boil until they split", "Cover the seeds with 1500 ml of fresh water, bring to the boil and simmer over low heat, covered, for about 90 minutes. They are ready when most of the husks have split and show white inside."],
+   "pl": ["Ugotuj konopie", "Zalej konopie 1500 ml świeżej wody, zagotuj i gotuj pod przykryciem na małym ogniu około 90 minut. Są gotowe, gdy większość łupinek popęka i widać białe środki."]},
+  {"timer": null,
+   "en": ["Crush and squeeze", "Blend the seeds with their cooking water in short bursts, about 1 minute in all; long blending grinds up the husks and makes the soup bitter. Strain through a sieve lined with muslin and squeeze well. Pour 500 ml of hot water over the husks, stir and squeeze again."],
+   "pl": ["Rozdrobnij i wyciśnij", "Miksuj konopie z wodą z gotowania pulsacyjnie, łącznie około 1 minuty. Nie dłużej, bo zmielone łupiny dają goryczkę. Przelej przez sitko wyłożone gazą i mocno wyciśnij. Łupiny zalej 500 ml gorącej wody, wymieszaj i wyciśnij jeszcze raz."]},
+  {"timer": 18,
+   "en": ["Cook the buckwheat", "Put the buckwheat in a pan with the 300 ml of boiling water and 0.5 tsp salt. Cover and cook over the lowest heat for about 18 minutes, until the water has gone. Leave covered until needed."],
+   "pl": ["Ugotuj kaszę", "Wsyp kaszę do garnka z 300 ml wrzątku i 0,5 łyżeczki soli. Gotuj pod przykryciem na najmniejszym ogniu około 18 minut, aż wchłonie wodę. Nie odkrywaj jej aż do podania."]},
+  {"timer": null,
+   "en": ["Make the roux", "Melt the butter in a large pot, stir in the flour and cook for 2 minutes without letting it colour. Whisk in the cold milk a little at a time, until smooth."],
+   "pl": ["Zrób zasmażkę", "W dużym garnku rozpuść masło, wsyp mąkę i smaż 2 minuty, tak żeby się nie zrumieniła. Po trochu wlewaj zimne mleko i mieszaj trzepaczką, aż znikną grudki."]},
+  {"timer": 8,
+   "en": ["Finish the soup", "Pour in the hemp liquid, bring slowly to the boil, stirring along the bottom, and simmer gently for 5 minutes. Season with the sugar and 1 tsp salt. The soup should be about as thick as single cream."],
+   "pl": ["Dokończ zupę", "Wlej wywar z konopi. Zagotuj powoli, cały czas mieszając po dnie, i gotuj na małym ogniu jeszcze 5 minut. Dodaj cukier i 1 łyżeczkę soli. Zupa ma być gęsta mniej więcej jak śmietanka."]},
+  {"timer": null,
+   "en": ["Serve", "Put a mound of buckwheat in each bowl and ladle the hot soup around it. In some houses cubes of buttered, toasted sweet roll take the place of the groats."],
+   "pl": ["Podaj", "Nałóż kaszę na środek talerzy i nalej wokół gorącą zupę. W niektórych domach zamiast kaszy daje się grzanki ze słodkiej bułki, zrumienione na maśle."]}
+ ]
+}

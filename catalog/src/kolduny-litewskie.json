@@ -1,0 +1,77 @@
+{
+ "slug": "kolduny-litewskie",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 100, "cook": 40, "rest": 30},
+ "serves": 6,
+ "kcal_est": 480,
+ "en": {
+  "title": "Lithuanian kołduny in beef broth",
+  "subtitle": "Tiny dumplings with a juicy beef, lamb and suet filling, in clear broth with lovage",
+  "cuisine": "Polish",
+  "tags": ["dumplings", "clear soup", "beef", "for guests"],
+  "intro": "Kołduny are small enough to eat whole, and they have to be, because the raw meat and suet inside cook into a spoonful of broth of their own. That is what separates them from pierogi, whose filling is already cooked. Marjoram is essential. In homes with roots in the old eastern borderlands they are served in a deep plate of clear beef broth.",
+  "chef_tip": "Keep the meat, suet and dough cool and the pastry thin. Pinch each edge twice: a dumpling that opens in the water loses all its juice.",
+  "make_ahead": "Freeze the raw kołduny on a floured tray as soon as they are shaped, then bag them; they keep for 2 months. Cook from frozen, 2–3 minutes longer. Do not leave them raw in the fridge overnight, because the dough turns soggy.",
+  "pairing": "A small glass of chilled plain vodka, or more hot broth.",
+  "inspired_by": "the Polish-Lithuanian borderland"
+ },
+ "pl": {
+  "title": "Kołduny litewskie w rosole",
+  "subtitle": "Małe pierożki z wołowiną, jagnięciną i łojem w czystym rosole z lubczykiem",
+  "cuisine": "polska",
+  "tags": ["pierożki", "zupa czysta", "wołowina", "dla gości"],
+  "intro": "Kołduny są małe, bo je się je w całości: surowy farsz z mięsa i łoju gotuje się dopiero w cieście i puszcza sok, którego szkoda uronić. Do tego cienkie ciasto, dużo majeranku i mocny, czysty rosół. Lepienia jest sporo, dlatego dobrze posadzić przy stole kogoś do pomocy.",
+  "chef_tip": "Mięso i łój trzymaj w chłodzie, a ciasto wałkuj cienko. Brzegi zlepiaj dwa razy, bo z kołduna, który otworzy się w garnku, ucieknie cały sok.",
+  "make_ahead": "Surowe kołduny zamroź zaraz po ulepieniu na tacce oprószonej mąką i przesyp do woreczka; wytrzymają 2 miesiące. Gotuj je zamrożone, 2–3 minuty dłużej. Nie zostawiaj surowych na noc w lodówce, bo ciasto rozmięknie.",
+  "pairing": "Kieliszek zimnej czystej wódki albo dolewka gorącego rosołu.",
+  "inspired_by": "pogranicze polsko-litewskie"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [200, "g", "beef mince", "fatty, from the chuck, finely minced", "mielona wołowina", "tłustsza, np. z łopatki, drobno zmielona"],
+   [150, "g", "lamb mince", "or minced mutton", "mielona jagnięcina", "albo mielona baranina"],
+   [80, "g", "beef suet", "well chilled, finely grated", "łój wołowy", "dobrze schłodzony, drobno starty"],
+   [1, "", "onion", "small, finely grated", "cebula", "mała, starta na drobnych oczkach"],
+   [2, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [1, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [300, "g", "plain flour", "plus extra for dusting", "mąka pszenna", "typ 500, plus trochę do podsypywania"],
+   [1, "", "egg", "", "jajko", ""],
+   [120, "ml", "warm water", "", "ciepła woda", ""],
+   [0.5, "tsp", "fine sea salt", "plus more for the cooking water", "drobna sól morska", "plus sól do gotowania"]
+  ]},
+  {"en": "For the broth", "pl": "Rosół", "items": [
+   [1800, "ml", "beef stock", "clear, preferably home-made", "bulion wołowy", "czysty, najlepiej domowy rosół"],
+   [10, "g", "lovage", "chopped; or parsley", "świeży lubczyk", "posiekany; może być natka pietruszki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Knead the dough", "Mix the flour with 0.5 teaspoon of salt, add the egg and work in the warm water little by little. Knead for 8–10 minutes, until smooth and elastic. Cover with a bowl and leave for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z 0,5 łyżeczki soli, wbij jajko i stopniowo wlewaj ciepłą wodę. Wyrabiaj 8–10 minut, aż ciasto będzie gładkie i sprężyste. Przykryj miską i odstaw na 30 minut."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Put the beef, lamb, suet, onion, garlic, marjoram, 1 teaspoon of salt and the pepper in a bowl. Add 60 ml of cold stock and mix with your hand until it is absorbed and the filling is sticky. Chill until the dough is ready."],
+   "pl": ["Wyrób farsz", "Włóż do miski wołowinę, jagnięcinę, łój, cebulę, czosnek, majeranek, 1 łyżeczkę soli i pieprz. Wlej 60 ml zimnego bulionu i wyrabiaj ręką, aż mięso go wchłonie i zacznie się kleić. Wstaw do lodówki, aż ciasto odpocznie."]},
+  {"timer": null,
+   "en": ["Roll and cut", "Divide the dough into 4 and keep the waiting pieces covered. Roll each one out very thinly, to 1–1.5 mm, using as little flour as you can. Cut out circles 5 cm across and re-roll the scraps; you need about 96."],
+   "pl": ["Rozwałkuj ciasto", "Podziel ciasto na 4 części; te, które czekają, trzymaj pod przykryciem. Każdą rozwałkuj bardzo cienko, na 1–1,5 mm, podsypując jak najmniej. Wykrawaj krążki o średnicy 5 cm, skrawki zagnieć i rozwałkuj jeszcze raz. Potrzeba około 96 krążków."]},
+  {"timer": null,
+   "en": ["Shape the kołduny", "Put a level teaspoon of filling, about 6 g, on each circle, fold it over and press out the air. Pinch the edge once, then once more. Spread them in one layer on a floured cloth, cover and work quickly; if the kitchen is warm, put the finished ones in the fridge."],
+   "pl": ["Ulep kołduny", "Na każdy krążek nałóż płaską łyżeczkę farszu, około 6 g, złóż na pół i wyciśnij powietrze. Zlep brzeg, a potem dociśnij go drugi raz. Układaj w jednej warstwie na ściereczce oprószonej mąką, przykrywaj i nie zwlekaj. Jeśli w kuchni jest ciepło, gotowe wstawiaj do lodówki."]},
+  {"timer": 10,
+   "en": ["Heat the broth", "Bring the rest of the stock slowly to a simmer, taste it for salt and keep it hot but not boiling. Bring a separate wide pan of salted water to the boil; flour from the dumplings would cloud the broth."],
+   "pl": ["Podgrzej rosół", "Resztę bulionu powoli podgrzej, sprawdź, czy jest dość słony, i trzymaj gorący, ale nie gotuj. W drugim, szerokim garnku zagotuj osoloną wodę. Kołduny gotuje się osobno, bo mąka zmąciłaby rosół."]},
+  {"timer": 5,
+   "en": ["Cook the kołduny", "Cook the kołduny in 4 batches in gently simmering water. Stir once, wait until they float and give them 5 minutes more. Cut one open: the meat must be grey-brown all through, with clear juice and no pink, at least 74°C."],
+   "pl": ["Ugotuj kołduny", "Gotuj kołduny w 4 partiach, w lekko wrzącej wodzie. Raz zamieszaj, poczekaj, aż wypłyną, i licz od tej chwili 5 minut. Przekrój jeden na próbę: mięso musi być w całości szarobrązowe, bez różowego środka, a sok przejrzysty (co najmniej 74°C)."]},
+  {"timer": null,
+   "en": ["Serve", "Lift the kołduny into warm deep plates with a slotted spoon, about 16 per person. Ladle the hot broth over them and scatter with lovage. Warn everyone to eat them whole and to mind the hot juice."],
+   "pl": ["Podaj", "Przełóż kołduny łyżką cedzakową do podgrzanych głębokich talerzy, po około 16 na osobę. Zalej gorącym rosołem i posyp lubczykiem. Je się je w całości, ale ostrożnie, bo sok w środku parzy."]}
+ ]
+}

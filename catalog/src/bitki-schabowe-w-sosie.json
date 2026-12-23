@@ -1,0 +1,73 @@
+{
+ "slug": "bitki-schabowe-w-sosie",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 80, "rest": 0},
+ "serves": 4,
+ "kcal_est": 680,
+ "en": {
+  "title": "Pork loin in onion gravy (bitki schabowe)",
+  "subtitle": "Floured pork loin slices braised until tender, with buckwheat and fermented cucumber",
+  "cuisine": "Polish",
+  "tags": ["pork", "sauce", "budget", "family dinner"],
+  "intro": "Pork loin does not always need breadcrumbs. Here it gets a dusting of flour, a quick browning and nearly an hour in the pan with onions. The flour from the meat thickens the gravy and the onions almost melt into it. Serve it on buckwheat, which soaks the gravy up.",
+  "chef_tip": "Keep the gravy barely moving. Loin has very little fat, and at a hard boil it goes stringy before it goes tender.",
+  "make_ahead": "Bitki reheat well: they keep for 3 days in the fridge, covered with their gravy. Warm them slowly with a splash of water.",
+  "pairing": "Kompot or a glass of kefir.",
+  "inspired_by": "Polish canteens and weekday kitchens"
+ },
+ "pl": {
+  "title": "Bitki schabowe w sosie cebulowym",
+  "subtitle": "Schab bez panierki, duszony do miękkości, z kaszą gryczaną i kiszonym ogórkiem",
+  "cuisine": "polska",
+  "tags": ["wieprzowina", "z sosem", "tanie", "rodzinny obiad"],
+  "intro": "Schab nie zawsze musi być w panierce. Tu wystarczy oprószyć go mąką, szybko obsmażyć i dusić z cebulą prawie godzinę. Mąka z mięsa zagęści sos, a cebula zmięknie tak, że prawie zniknie. Podaj z kaszą gryczaną, bo dobrze wciąga sos.",
+  "chef_tip": "Sos ma ledwo pyrkać. Schab jest chudy i na dużym ogniu robi się łykowaty, zanim zdąży zmięknąć.",
+  "make_ahead": "Bitki dobrze się odgrzewają. Zalane sosem wytrzymają w lodówce 3 dni. Podgrzewaj je powoli, z odrobiną wody.",
+  "pairing": "Kompot albo szklanka kefiru.",
+  "inspired_by": "stołówki i domowe obiady na co dzień"
+ },
+ "ingredients": [
+  {"en": "For the pork", "pl": "Bitki", "items": [
+   [700, "g", "pork loin", "boneless, cut into 8 slices", "schab bez kości", "pokrojony na 8 plastrów"],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [40, "g", "lard", "or 3 tbsp of rapeseed oil", "smalec", "albo 3 łyżki oleju rzepakowego"],
+   [4, "", "onions", "about 500 g in total, cut into half-rings", "cebule", "razem ok. 500 g, pokrojone w półplasterki"],
+   [500, "ml", "beef stock", "or chicken stock, hot", "bulion wołowy", "lub drobiowy, gorący"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [1, "tsp", "fine sea salt", "plus 0.5 tsp for the buckwheat", "drobna sól morska", "i 0,5 łyżeczki do kaszy"],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [240, "g", "buckwheat groats", "", "kasza gryczana palona", ""],
+   [480, "ml", "water", "for the buckwheat", "woda", "do kaszy"],
+   [4, "", "fermented cucumbers", "about 60 g each", "ogórki kiszone", "po ok. 60 g"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Beat and flour the pork", "Beat the slices with a mallet to a thickness of about 8 mm. Season on both sides with 1 tsp of salt and the pepper. Turn them in the flour, shake off the excess and keep the flour that is left."],
+   "pl": ["Rozbij i oprósz schab", "Plastry schabu rozbij tłuczkiem na grubość około 8 mm. Dopraw z obu stron 1 łyżeczką soli i pieprzem. Obtocz w mące i strząśnij nadmiar, a mąkę, która została, zachowaj."]},
+  {"timer": 10,
+   "en": ["Brown the pork", "Heat 25 g of the lard in a large frying pan. Brown the pork in two batches over fairly high heat, about 2 minutes on each side, and move it to a wide, heavy pan."],
+   "pl": ["Obsmaż mięso", "Na dużej patelni rozgrzej 25 g smalcu. Obsmaż schab w dwóch partiach na dość dużym ogniu, po około 2 minuty z każdej strony. Przełóż do szerokiego garnka z grubym dnem."]},
+  {"timer": 12,
+   "en": ["Fry the onions", "Add the remaining 15 g of lard and the onions to the frying pan. Fry over medium heat for about 12 minutes, until golden. Stir in 1 tbsp of the leftover flour and cook for a minute."],
+   "pl": ["Usmaż cebulę", "Na tę samą patelnię dodaj pozostałe 15 g smalcu i cebulę. Smaż na średnim ogniu około 12 minut, aż się zezłoci. Wsyp 1 łyżkę mąki, która została, i smaż jeszcze minutę."]},
+  {"timer": null,
+   "en": ["Add the stock", "Pour in the hot stock a little at a time, stirring and scraping the bottom of the pan. Bring to the boil and pour over the pork. Add the bay leaves and allspice."],
+   "pl": ["Wlej bulion", "Wlewaj po trochu gorący bulion, mieszaj i zeskrobuj z dna to, co przywarło. Zagotuj i zalej sosem mięso. Dodaj liście laurowe i ziele angielskie."]},
+  {"timer": 50,
+   "en": ["Braise", "Cover and cook over the lowest heat for about 50 minutes. Move the slices around now and then so that they do not catch. They are ready when a fork goes in without resistance."],
+   "pl": ["Uduś bitki", "Przykryj i duś na najmniejszym ogniu około 50 minut. Co jakiś czas porusz mięsem, żeby nie przywarło. Bitki są gotowe, gdy widelec wchodzi w nie bez oporu."]},
+  {"timer": 15,
+   "en": ["Cook the buckwheat", "About 25 minutes before the end, bring 480 ml of water to the boil with 0.5 tsp of salt. Add the buckwheat, cover and cook over low heat for 15 minutes, until the water is absorbed. Leave covered for another 10 minutes."],
+   "pl": ["Ugotuj kaszę", "Jakieś 25 minut przed końcem duszenia zagotuj 480 ml wody z 0,5 łyżeczki soli. Wsyp kaszę, przykryj i gotuj na małym ogniu 15 minut, aż wchłonie wodę. Zostaw pod przykryciem jeszcze na 10 minut."]},
+  {"timer": null,
+   "en": ["Serve", "Fish out the bay leaves and allspice. If the gravy is thin, take off the lid and let it bubble for a few minutes. Serve 2 slices per person on the buckwheat, with plenty of gravy and a fermented cucumber."],
+   "pl": ["Podaj", "Wyłów liście i ziele. Jeśli sos jest za rzadki, zdejmij pokrywkę i odparuj go przez kilka minut. Podaj po 2 plastry na porcję, na kaszy, z dużą ilością sosu i kiszonym ogórkiem."]}
+ ]
+}

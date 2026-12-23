@@ -1,0 +1,77 @@
+{
+ "slug": "gombapaprikas",
+ "category": "Main",
+ "country": "Hungary",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 40, "rest": 0},
+ "serves": 4,
+ "kcal_est": 640,
+ "en": {
+  "title": "Gombapaprikás",
+  "subtitle": "Hungarian mushroom paprikash with sour cream and nokedli dumplings",
+  "cuisine": "Hungarian",
+  "tags": ["mushrooms", "comfort food", "weeknight", "stew"],
+  "intro": "This is chicken paprikash with mushrooms in place of the meat, and Hungarians cook it on ordinary weekdays all year round. The mushrooms stew in the juice they release, so the sauce needs no stock. Sour cream stirred in at the end makes it pale orange, slightly tart and thick enough to cling to the dumplings.",
+  "chef_tip": "Do not cut the mushrooms too thin, because they shrink by half. You can replace some of the button mushrooms with shop-bought oyster mushrooms or, in season, chanterelles.",
+  "make_ahead": "Without the sour cream the stew keeps for 3 days in the fridge. Reheat it and stir in the cream just before serving. It does not freeze well once the cream is in.",
+  "pairing": "A dry Furmint, or sparkling water with raspberry syrup, as Hungarians drink it.",
+  "inspired_by": "everyday Hungarian home cooking"
+ },
+ "pl": {
+  "title": "Gombapaprikás",
+  "subtitle": "Paprykarz z pieczarek z kwaśną śmietaną, podany z nokedli",
+  "cuisine": "węgierska",
+  "tags": ["grzyby", "comfort food", "na co dzień", "gulasz"],
+  "intro": "Paprykarz jak z kurczaka, tylko z samych pieczarek. Węgrzy gotują go przez cały rok, na zwykły obiad w środku tygodnia. Grzyby duszą się w soku, który same puszczą, więc bulion nie jest potrzebny. Na koniec dochodzi kwaśna śmietana, a sos robi się jasnopomarańczowy, lekko kwaskowy i na tyle gęsty, że oblepia kluski.",
+  "chef_tip": "Nie krój pieczarek zbyt cienko, bo po uduszeniu zostaje ich połowa. Część możesz zastąpić boczniakami, a w sezonie kurkami ze sklepu.",
+  "make_ahead": "Paprykarz bez śmietany wytrzyma w lodówce 3 dni. Odgrzej go i zabiel tuż przed podaniem. Ze śmietaną nie nadaje się do mrożenia.",
+  "pairing": "Wytrawny furmint albo po węgiersku: woda sodowa z syropem malinowym.",
+  "inspired_by": "codzienna kuchnia węgierska"
+ },
+ "ingredients": [
+  {"en": "For the mushroom paprikash", "pl": "Paprykarz", "items": [
+   [800, "g", "button mushrooms", "halved, or quartered if large", "pieczarki", "przekrojone na pół, duże na ćwiartki"],
+   [2, "", "onions", "about 250 g in total, finely chopped", "cebule", "łącznie ok. 250 g, drobno posiekane"],
+   [3, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [2, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [1.5, "tbsp", "sweet paprika", "good Hungarian", "papryka słodka mielona", "dobra węgierska"],
+   [1, "", "green pepper", "diced", "zielona papryka", "w kostce"],
+   [1, "", "tomato", "about 120 g, diced", "pomidor", "ok. 120 g, w kostce"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.25, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [200, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [1, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]},
+  {"en": "For the nokedli", "pl": "Nokedli", "items": [
+   [300, "g", "plain flour", "", "mąka pszenna", ""],
+   [3, "", "large eggs", "", "duże jajka", ""],
+   [160, "ml", "cold water", "", "zimna woda", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [20, "g", "unsalted butter", "", "masło", ""],
+   [3000, "ml", "water", "for boiling", "woda", "do gotowania"],
+   [3, "tsp", "fine sea salt", "for the boiling water", "drobna sól morska", "do wody"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Soften the onions", "Heat the sunflower oil in a wide, heavy pan. Add the onions with 0.5 tsp of the salt and cook over medium heat for 10 minutes, until soft and lightly golden."],
+   "pl": ["Zeszklij cebulę", "W szerokim garnku z grubym dnem rozgrzej olej. Wrzuć cebulę z 0,5 łyżeczki soli i smaż na średnim ogniu 10 minut, aż będzie miękka i lekko złota."]},
+  {"timer": null,
+   "en": ["Add paprika and mushrooms", "Take the pan off the heat and stir in the garlic and ground paprika. Tip in the mushrooms at once, followed by the green pepper, tomato, black pepper and the remaining 1 tsp salt from the stew ingredients. Mix well and put the pan back on the heat."],
+   "pl": ["Dodaj paprykę i pieczarki", "Zdejmij garnek z ognia, wmieszaj czosnek i mieloną paprykę. Od razu wrzuć pieczarki, a po nich zieloną paprykę, pomidor, pieprz i pozostałą 1 łyżeczkę soli przeznaczonej do paprykarza. Dobrze wymieszaj i postaw z powrotem na ogniu."]},
+  {"timer": 20,
+   "en": ["Stew the mushrooms", "Cover and cook over medium heat for 10 minutes, until the mushrooms are sitting in their own juice. Take off the lid and simmer for another 10 minutes, until the sauce has reduced by about half."],
+   "pl": ["Uduś pieczarki", "Duś pod przykryciem na średnim ogniu 10 minut, aż pieczarki puszczą dużo soku. Zdejmij pokrywkę i gotuj kolejne 10 minut, aż odparuje mniej więcej połowa sosu."]},
+  {"timer": null,
+   "en": ["Mix the nokedli batter", "Meanwhile mix 300 g flour with 1 tsp salt, the eggs and the cold water to a thick, sticky batter. Stop as soon as no dry flour is left. Bring the 3000 ml of water to the boil with 3 tsp salt."],
+   "pl": ["Wymieszaj ciasto na nokedli", "Tymczasem wymieszaj 300 g mąki z 1 łyżeczką soli, jajkami i zimną wodą na gęste, lepkie ciasto. Przestań, gdy tylko zniknie sucha mąka. Zagotuj 3000 ml wody z 3 łyżeczkami soli."]},
+  {"timer": 4,
+   "en": ["Add the sour cream", "Stir the sour cream with 1 tbsp flour until smooth, then loosen it with a ladleful of the hot sauce. Pour it into the pan, stir and cook over low heat for 3–4 minutes, until the sauce thickens. It should barely bubble."],
+   "pl": ["Zabiel śmietaną", "Wymieszaj śmietanę z 1 łyżką mąki na gładko i zahartuj chochlą gorącego sosu. Wlej do garnka, wymieszaj i gotuj na małym ogniu 3–4 minuty, aż sos zgęstnieje. Ma ledwo pyrkać."]},
+  {"timer": 6,
+   "en": ["Boil the nokedli and serve", "Push the batter through a spaetzle maker or a coarse grater into the boiling water, in 2 batches. Cook each for 2 minutes after the dumplings float, lift out and toss with the butter. Spoon the mushroom paprikash over and scatter with parsley."],
+   "pl": ["Ugotuj nokedli i podaj", "Przetrzyj ciasto do wrzątku przez tarkę do szpecli albo zwykłą tarkę o dużych oczkach, w 2 partiach. Każdą gotuj 2 minuty od wypłynięcia, wyjmij i wymieszaj z masłem. Na nokedli nałóż paprykarz i posyp natką."]}
+ ]
+}

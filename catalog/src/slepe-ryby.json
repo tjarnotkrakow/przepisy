@@ -1,0 +1,72 @@
+{
+ "slug": "slepe-ryby",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 40, "rest": 0},
+ "serves": 4,
+ "kcal_est": 340,
+ "en": {
+  "title": "Ślepe ryby (Poznań potato soup)",
+  "subtitle": "Meatless potato soup with root vegetables, marjoram and a butter roux",
+  "cuisine": "Polish",
+  "tags": ["budget", "potatoes", "weeknight", "vegetables"],
+  "intro": "The name means blind fish, but there is no fish in the pot. One explanation is that a meatless soup has no eyes of fat floating on it. The potatoes are cut into good-sized cubes, and at the end comes the myrdyrda, a roux of butter, flour and onion that turns water and vegetables into a proper dinner.",
+  "chef_tip": "Choose potatoes that hold their shape, since the cubes should stay whole in a clear, lightly thickened soup. Let the roux turn the colour of straw: that is where the nutty taste comes from.",
+  "make_ahead": "It keeps for 2 days in the fridge without the cream. The potatoes soak up liquid, so add a splash of hot water when you reheat it.",
+  "pairing": "Rye bread with butter, and a glass of buttermilk.",
+  "inspired_by": "Poznań home cooking on meatless days"
+ },
+ "pl": {
+  "title": "Ślepe ryby",
+  "subtitle": "Poznańska zupa ziemniaczana bez mięsa, zagęszczona myrdyrdą",
+  "cuisine": "polska",
+  "tags": ["tanie", "ziemniaki", "na co dzień", "warzywa"],
+  "intro": "Ryb w tej zupie nie ma. Nazwę tłumaczy się czasem tak: zupa jest ślepa, bo gotowana bez mięsa nie ma oczek tłuszczu. Pyry kroi się w porządną kostkę, a na koniec dodaje myrdyrdę, czyli zasmażkę z masła, mąki i cebuli. To ona sprawia, że z wody i warzyw robi się obiad.",
+  "chef_tip": "Wybierz ziemniaki, które się nie rozgotowują, bo kostka ma zostać cała, a zupa ma być tylko lekko zagęszczona. Zasmażkę rumień na słomkowy kolor, wtedy ma przyjemny, orzechowy smak.",
+  "make_ahead": "Bez śmietany postoi w lodówce 2 dni. Ziemniaki wciągają płyn, więc przy odgrzewaniu dolej trochę gorącej wody.",
+  "pairing": "Chleb z masłem i szklanka maślanki.",
+  "inspired_by": "poznańska kuchnia na dni bez mięsa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [1600, "ml", "water", "", "woda", ""],
+   [2, "", "carrots", "diced small", "marchewki", "pokrojone w drobną kostkę"],
+   [100, "g", "parsley root", "or parsnip, diced small", "korzeń pietruszki", "pokrojony w drobną kostkę"],
+   [100, "g", "celeriac", "diced small", "seler korzeniowy", "pokrojony w drobną kostkę"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [3, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [800, "g", "waxy potatoes", "peeled, cut into 2 cm cubes", "ziemniaki sałatkowe", "obrane, pokrojone w kostkę 2 cm"],
+   [2, "tsp", "dried marjoram", "", "suszony majeranek", ""],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "For the roux", "pl": "Myrdyrda", "items": [
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "finely diced", "cebula", "drobno posiekana"],
+   [30, "g", "plain flour", "", "mąka pszenna", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [100, "g", "sour cream", "at room temperature, optional", "kwaśna śmietana 18%", "w temperaturze pokojowej, opcjonalnie"],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 12,
+   "en": ["Start the vegetables", "Put the water, carrots, parsley root, celeriac, bay leaves, allspice and salt in a pot. Bring to the boil and simmer, half covered, for about 12 minutes."],
+   "pl": ["Ugotuj włoszczyznę", "Do garnka z wodą włóż marchewki, pietruszkę i seler, dodaj liście laurowe, ziele angielskie i sól. Zagotuj i gotuj pod uchyloną pokrywką około 12 minut."]},
+  {"timer": 15,
+   "en": ["Add the potatoes", "Add the potatoes and cook gently for about 15 minutes. A knife should slip into the cubes easily, but they should not fall apart."],
+   "pl": ["Dodaj ziemniaki", "Wrzuć ziemniaki i gotuj na małym ogniu około 15 minut. Nóż ma w nie łatwo wchodzić, ale kostka nie może się rozpadać."]},
+  {"timer": 8,
+   "en": ["Make the roux", "While the potatoes cook, melt the butter in a small frying pan and soften the onion over low heat for about 5 minutes. Stir in the flour and cook for 2–3 minutes more, stirring, until straw-coloured."],
+   "pl": ["Zrób myrdyrdę", "Gdy ziemniaki się gotują, rozpuść masło na małej patelni i szklij na nim cebulę około 5 minut na małym ogniu. Wsyp mąkę i smaż jeszcze 2–3 minuty, mieszając, aż nabierze słomkowego koloru."]},
+  {"timer": 5,
+   "en": ["Thicken the soup", "Take the frying pan off the heat and stir in 2 ladlefuls of the soup, one after the other, until smooth. Pour this into the pot, stir gently and simmer for 5 minutes."],
+   "pl": ["Zagęść zupę", "Zdejmij patelnię z ognia i rozprowadź zasmażkę 2 chochlami zupy, wlewanymi po kolei, aż będzie gładka. Wlej wszystko do garnka, delikatnie zamieszaj i gotuj 5 minut."]},
+  {"timer": null,
+   "en": ["Season and serve", "Take out the bay leaves and allspice. Add the marjoram, rubbed between your palms, and plenty of pepper. Serve with a spoonful of sour cream and the parsley in each bowl."],
+   "pl": ["Dopraw i podaj", "Wyłów liście laurowe i ziele angielskie. Dodaj majeranek roztarty w dłoniach i sporo pieprzu. Do każdego talerza dodaj łyżkę śmietany i posyp zupę natką."]}
+ ]
+}

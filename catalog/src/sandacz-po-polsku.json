@@ -1,0 +1,77 @@
+{
+ "slug": "sandacz-po-polsku",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 50, "rest": 0},
+ "serves": 4,
+ "kcal_est": 600,
+ "en": {
+  "title": "Polish-style zander with egg butter",
+  "subtitle": "Zander poached in vegetable stock under chopped egg, butter and parsley",
+  "cuisine": "Polish",
+  "tags": ["fish", "eggs", "family dinner", "potatoes"],
+  "intro": "Polish cookery books from before the Second World War already have this one: poached fish under chopped egg in melted butter, with lemon and parsley. Zander suits it best because its flesh is white, lean and almost free of bones. Do boil potatoes to go with it, or the butter will be left on the plate.",
+  "chef_tip": "The stock must never boil once the fish is in it. A bubble now and then is enough; at a full boil the fillets break up and turn dry.",
+  "make_ahead": "The stock and the hard-boiled eggs can be made a day ahead. Poach the fish and make the egg butter just before eating. Strained, the leftover stock makes a good fish soup the next day.",
+  "pairing": "A dry Riesling or Grüner Veltliner.",
+  "inspired_by": "old Polish bourgeois cooking"
+ },
+ "pl": {
+  "title": "Sandacz po polsku",
+  "subtitle": "Gotowany w wywarze z warzyw, podany z jajkiem, masłem i natką",
+  "cuisine": "polska",
+  "tags": ["ryby", "jajka", "rodzinny obiad", "ziemniaki"],
+  "intro": "Klasyka z przedwojennych książek kucharskich: ryba z wody, a na niej siekane jajko w roztopionym maśle, z cytryną i natką. Sandacz nadaje się do tego najlepiej, bo mięso ma białe, chude i prawie bez ości. Koniecznie ugotuj do niego ziemniaki, bo szkoda, żeby masło zostało na talerzu.",
+  "chef_tip": "Gdy ryba jest już w garnku, wywar nie może wrzeć, co najwyżej lekko pyrkać. Przy mocnym gotowaniu filety się rozpadną i będą suche.",
+  "make_ahead": "Wywar i jajka na twardo możesz przygotować dzień wcześniej. Rybę i masło z jajkiem zrób tuż przed obiadem. Przecedzonego wywaru nie wylewaj, następnego dnia będzie z niego zupa rybna.",
+  "pairing": "Wytrawny riesling albo grüner veltliner.",
+  "inspired_by": "dawna polska kuchnia mieszczańska"
+ },
+ "ingredients": [
+  {"en": "For the stock and fish", "pl": "Wywar i ryba", "items": [
+   [1500, "ml", "water", "", "woda", ""],
+   [2, "", "carrots", "about 100 g each, sliced", "marchewki", "po ok. 100 g, w plasterkach"],
+   [100, "g", "parsley root", "sliced", "korzeń pietruszki", "w plasterkach"],
+   [100, "g", "celeriac", "cut into sticks", "seler korzeniowy", "w słupkach"],
+   [1, "", "onion", "about 100 g, halved", "cebula", "ok. 100 g, przekrojona na pół"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [700, "g", "zander fillet", "with skin, in 4 pieces", "filet z sandacza", "ze skórą, w 4 kawałkach"]
+  ]},
+  {"en": "For the egg butter", "pl": "Masło z jajkiem", "items": [
+   [4, "", "large eggs", "", "duże jajka", ""],
+   [100, "g", "unsalted butter", "", "masło", ""],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [20, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.25, "tsp", "ground white pepper", "", "biały pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [800, "g", "floury potatoes", "peeled", "ziemniaki mączyste", "obrane"],
+   [1, "tsp", "fine sea salt", "for the potato water", "drobna sól morska", "do wody na ziemniaki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Simmer the stock", "Put the water, carrots, parsley root, celeriac, onion, bay leaves, allspice and 2 tsp of salt in a wide pan. Bring to the boil, cover and simmer for 25 minutes, until the vegetables are tender."],
+   "pl": ["Ugotuj wywar", "Do szerokiego garnka wlej wodę, włóż marchewki, pietruszkę, seler, cebulę, liście laurowe i ziele angielskie, wsyp 2 łyżeczki soli. Zagotuj, przykryj i gotuj na małym ogniu 25 minut, aż warzywa zmiękną."]},
+  {"timer": 20,
+   "en": ["Boil the potatoes", "Meanwhile cover the potatoes with water, add 1 tsp of salt and boil for about 20 minutes, until tender. Drain, cover and keep warm."],
+   "pl": ["Ugotuj ziemniaki", "Tymczasem zalej ziemniaki wodą, wsyp 1 łyżeczkę soli i gotuj około 20 minut, do miękkości. Odcedź i trzymaj pod przykryciem, żeby nie wystygły."]},
+  {"timer": 9,
+   "en": ["Boil the eggs", "Lower the eggs into boiling water and cook for 9 minutes. Cool under cold water, peel and chop, not too finely."],
+   "pl": ["Ugotuj jajka", "Włóż jajka do wrzątku i gotuj 9 minut na twardo. Przelej zimną wodą, obierz i posiekaj, ale nie na miazgę."]},
+  {"timer": 12,
+   "en": ["Poach the zander", "Turn the heat under the stock right down and slide in the fish, skin side down, so that it is just covered. Poach for 10–12 minutes without letting it boil. The flesh should be white all through and separate into flakes when pressed."],
+   "pl": ["Ugotuj sandacza", "Zmniejsz ogień pod wywarem do minimum i włóż rybę skórą do dołu, tak żeby była ledwo przykryta. Trzymaj ją w wywarze 10–12 minut, nie dopuszczając do wrzenia. Mięso ma być w środku białe i pod naciskiem rozdzielać się na płatki."]},
+  {"timer": 4,
+   "en": ["Make the egg butter", "While the fish is poaching, melt the butter in a small pan over a low heat without letting it brown. Add 3 tablespoons of the hot stock, the lemon juice, ½ tsp of salt and the pepper, then stir in the eggs and parsley. Warm through for 1 minute."],
+   "pl": ["Przygotuj masło z jajkiem", "Gdy ryba się gotuje, rozpuść masło w małym rondelku na małym ogniu, tylko go nie zrumień. Dodaj 3 łyżki gorącego wywaru, sok z cytryny, ½ łyżeczki soli i pieprz. Wrzuć jajka i natkę, wymieszaj i podgrzewaj 1 minutę."]},
+  {"timer": null,
+   "en": ["Serve", "Lift the fish out with a wide slotted spatula, let it drain and put it on warm plates. Spoon the egg butter over the top and serve with the potatoes and some of the vegetables from the stock."],
+   "pl": ["Podaj", "Wyjmij rybę szeroką łopatką, poczekaj, aż ścieknie z niej wywar, i ułóż na podgrzanych talerzach. Polej masłem z jajkiem. Podaj z ziemniakami i warzywami wyłowionymi z wywaru."]}
+ ]
+}

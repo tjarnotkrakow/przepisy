@@ -1,0 +1,80 @@
+{
+ "slug": "placek-po-wegiersku",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 140, "rest": 0},
+ "serves": 4,
+ "kcal_est": 1050,
+ "en": {
+  "title": "Potato pancake with goulash (placek po węgiersku)",
+  "subtitle": "A large crisp potato pancake folded over thick pork and paprika goulash",
+  "cuisine": "Polish",
+  "tags": ["potatoes", "stew", "pork", "comfort food"],
+  "intro": "The name says Hungarian, but this is a Polish restaurant dish through and through: a potato pancake as big as the frying pan, folded over pork goulash with red peppers. The goulash has to be thick, so that the pancake stays crisp at least until you are halfway through. Sour cream and a fermented cucumber go with it.",
+  "chef_tip": "Sweet paprika burns in seconds and turns bitter. Take the pan off the heat before you add it, stir, and pour in the stock at once.",
+  "make_ahead": "Goulash is better on the second day and keeps for 3 days in the fridge, so make it ahead. Fry the pancakes just before eating, because the raw mixture darkens and goes watery.",
+  "pairing": "A cold lager, or a dry red wine with some spice, such as Kékfrankos.",
+  "inspired_by": "Polish roadside inns and restaurants"
+ },
+ "pl": {
+  "title": "Placek po węgiersku",
+  "subtitle": "Duży, chrupiący placek ziemniaczany z gęstym gulaszem wieprzowym i papryką",
+  "cuisine": "polska",
+  "tags": ["ziemniaki", "gulasz", "wieprzowina", "comfort food"],
+  "intro": "Węgierski jest tylko z nazwy, bo to klasyk polskich restauracji i zajazdów. Placek ma być wielki jak patelnia i dobrze wysmażony, a gulasz na tyle gęsty, żeby placek od razu nie rozmiękł. Do tego łyżka śmietany i ogórek kiszony. Porcja jest solidna, zupy przed nią nie potrzeba.",
+  "chef_tip": "Papryka w proszku przypala się w kilka sekund i robi się gorzka. Zdejmij garnek z ognia, wsyp ją, zamieszaj i od razu wlej bulion.",
+  "make_ahead": "Gulasz ugotuj dzień wcześniej, będzie jeszcze lepszy; w lodówce wytrzyma 3 dni. Placki smaż tuż przed podaniem, bo surowa masa ciemnieje i puszcza wodę.",
+  "pairing": "Zimny lager albo czerwone wytrawne wino, na przykład węgierski kékfrankos.",
+  "inspired_by": "polskie zajazdy i restauracje"
+ },
+ "ingredients": [
+  {"en": "For the goulash", "pl": "Gulasz", "items": [
+   [600, "g", "pork shoulder", "in 2 cm cubes", "łopatka wieprzowa", "pokrojona w kostkę 2 cm"],
+   [2, "tbsp", "lard", "", "smalec", ""],
+   [2, "", "onions", "diced", "cebule", "pokrojone w kostkę"],
+   [2, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [2, "tbsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [0.5, "tsp", "hot paprika", "or more, to taste", "papryka ostra mielona", "albo więcej, do smaku"],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [500, "ml", "beef stock", "hot", "bulion wołowy", "gorący"],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [2, "", "red peppers", "cut into strips", "czerwone papryki", "pokrojone w paski"]
+  ]},
+  {"en": "For the pancakes", "pl": "Placki", "items": [
+   [1000, "g", "floury potatoes", "peeled weight", "ziemniaki mączyste", "typ C, waga po obraniu"],
+   [1, "", "onion", "small, about 80 g", "cebula", "mała, ok. 80 g"],
+   [2, "", "eggs", "", "jajka", ""],
+   [4, "tbsp", "plain flour", "divided", "mąka pszenna", "podzielona"],
+   [1, "tsp", "fine sea salt", "plus more for the goulash", "drobna sól morska", "plus trochę do gulaszu"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"],
+   [8, "tbsp", "rapeseed oil", "for frying", "olej rzepakowy", "do smażenia"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [120, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [4, "", "fermented cucumbers", "about 60 g each, sliced", "ogórki kiszone", "po ok. 60 g, pokrojone w plasterki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 18,
+   "en": ["Brown the pork", "Heat the lard in a heavy pan over high heat and brown the pork in two batches, about 5 minutes each. Lift it out. Lower the heat, add the diced onions and fry in the same fat until soft and golden."],
+   "pl": ["Obsmaż mięso", "W garnku z grubym dnem mocno rozgrzej smalec i obsmaż łopatkę w dwóch partiach, po około 5 minut. Wyjmij mięso, zmniejsz ogień i w tym samym tłuszczu zeszklij pokrojone cebule, aż zaczną się złocić."]},
+  {"timer": 70,
+   "en": ["Simmer the goulash", "Add the garlic and 1 tbsp of the flour to the onions and stir for a minute. Take the pan off the heat, stir in both kinds of paprika and the tomato purée, and pour in the hot stock. Return the pork, add the bay leaf and simmer, covered, over low heat for 70 minutes."],
+   "pl": ["Uduś gulasz", "Dodaj do cebuli czosnek i 1 łyżkę mąki, mieszaj przez minutę. Zdejmij garnek z ognia, wsyp obie papryki, dołóż koncentrat i od razu wlej gorący bulion. Włóż mięso i liść laurowy. Duś pod przykryciem na małym ogniu 70 minut."]},
+  {"timer": 15,
+   "en": ["Add the peppers", "Stir in the pepper strips and cook uncovered for 15 minutes, until the pork is tender and the sauce thick enough to coat a spoon. Take out the bay leaf, season with salt and pepper and keep warm."],
+   "pl": ["Dodaj paprykę", "Dorzuć paski papryki i gotuj bez przykrycia 15 minut, aż mięso będzie miękkie, a sos na tyle gęsty, że oblepi łyżkę. Wyjmij liść laurowy, dopraw solą i pieprzem. Trzymaj gulasz w cieple."]},
+  {"timer": 5,
+   "en": ["Mix the pancake batter", "Grate the potatoes and the small onion finely and squeeze them firmly in a cloth over a bowl. After 5 minutes pour off the liquid but keep the starch at the bottom. Mix it with the potatoes, eggs, the remaining 3 tbsp flour, 1 tsp salt and some pepper."],
+   "pl": ["Przygotuj masę na placki", "Ziemniaki i małą cebulę zetrzyj na drobnych oczkach i mocno odciśnij przez ściereczkę nad miską. Po 5 minutach zlej sok, a skrobię z dna zostaw. Wymieszaj ją z ziemniakami, jajkami, pozostałymi 3 łyżkami mąki, 1 łyżeczką soli i pieprzem."]},
+  {"timer": 36,
+   "en": ["Fry four large pancakes", "Heat 2 tbsp of the rapeseed oil in a 24 cm frying pan. Spread a quarter of the batter over the whole base, about 5 mm thick, and fry over medium heat for 4–5 minutes on each side, until deep golden. Turn it with the help of a plate. Fry 3 more, with 2 tbsp oil each, keeping the finished ones on a rack in the oven at 100°C fan."],
+   "pl": ["Usmaż cztery duże placki", "Na patelni o średnicy 24 cm rozgrzej 2 łyżki oleju. Rozprowadź na całym dnie ćwierć masy, na grubość około 5 mm. Smaż na średnim ogniu po 4–5 minut z każdej strony, na mocno złoty kolor; odwróć placek, pomagając sobie talerzem. Tak samo usmaż 3 następne, na każdy wlewając 2 łyżki oleju. Gotowe trzymaj na kratce w piekarniku, w 100°C z termoobiegiem."]},
+  {"timer": null,
+   "en": ["Fill and serve", "Put each pancake on a warm plate, ladle a quarter of the goulash over one half and fold the other half on top. Add a spoonful of sour cream, scatter with parsley and serve with the sliced cucumbers."],
+   "pl": ["Złóż i podaj", "Ułóż placek na podgrzanym talerzu, na jedną połowę nałóż ćwierć gulaszu i przykryj drugą. Na wierzch daj łyżkę śmietany, posyp natką, a obok połóż ogórki."]}
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "slug": "hekele-slaskie",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 10, "rest": 180},
+ "serves": 6,
+ "kcal_est": 360,
+ "en": {
+  "title": "Hekele, Silesian herring spread",
+  "subtitle": "Finely chopped salted herring with egg, pickled cucumber, onion and mustard",
+  "cuisine": "Polish",
+  "tags": ["fish", "eggs", "budget", "dip"],
+  "intro": "Upper Silesia is a long way from the sea, but salted herring was cheap and kept well, so it was eaten on ordinary days as well as fast days. Hekele stretches a few fillets into supper for the whole family. Everything is chopped by hand, so you can still see cubes of egg white and cucumber, and mustard and egg yolk hold the spread together. It needs no mayonnaise.",
+  "chef_tip": "Do not use a food processor: it turns the herring into a grey paste within seconds. A large, sharp knife and ten minutes of patience give the right texture.",
+  "make_ahead": "Hekele improves after a few hours, when the flavours have mixed. Keep it covered in the fridge and eat within 2 days.",
+  "pairing": "A Silesian lager, or strong black tea if it is supper.",
+  "inspired_by": "home cooking in Upper Silesia"
+ },
+ "pl": {
+  "title": "Hekele śląskie",
+  "subtitle": "Drobno siekany śledź z jajkiem, ogórkiem kiszonym, cebulą i musztardą",
+  "cuisine": "polska",
+  "tags": ["ryby", "jajka", "tanie", "pasta i dip"],
+  "intro": "Do morza ze Śląska daleko, ale solony śledź był tani, dobrze się przechowywał i trafiał na stół nie tylko w poście. W hekele kilka filetów wystarcza na kolację dla całej rodziny. Wszystko sieka się nożem: w paście ma być widać kostki białka, ogórka i cebuli, a spaja ją żółtko z musztardą. Majonez nie jest tu potrzebny.",
+  "chef_tip": "Nie wrzucaj śledzi do malaksera, bo w kilka sekund zrobi się z nich szara papka. Duży, ostry nóż i dziesięć minut cierpliwości wystarczą.",
+  "make_ahead": "Po kilku godzinach w lodówce hekele jest jeszcze lepsze. Trzymaj je pod przykryciem i zjedz w ciągu 2 dni.",
+  "pairing": "Śląski lager, a do zwykłej kolacji mocna czarna herbata.",
+  "inspired_by": "domowa kuchnia Górnego Śląska"
+ },
+ "ingredients": [
+  {"en": "For the spread", "pl": "Hekele", "items": [
+   [300, "g", "salted herring fillets", "skinless", "solone filety śledziowe", "np. à la matjas, bez skóry"],
+   [1000, "ml", "cold water", "for soaking, in 2 changes", "zimna woda", "do moczenia, na 2 razy"],
+   [3, "", "large eggs", "", "duże jajka", ""],
+   [1, "", "onion", "about 100 g", "cebula", "ok. 100 g"],
+   [2, "", "fermented cucumbers", "about 80 g each", "ogórki kiszone", "po ok. 80 g"],
+   [1.5, "tbsp", "Polish sarepska mustard", "or another medium-hot one", "musztarda sarepska", "albo inna średnio ostra"],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "rye bread", "in 6 slices", "chleb żytni", "6 kromek"],
+   [50, "g", "unsalted butter", "soft", "masło", "miękkie"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Soak the herring", "Rinse the fillets and soak them in the cold water in the fridge for 2 hours, changing the water once. Drain, dry well with kitchen paper and pull out any bones you can feel."],
+   "pl": ["Wymocz śledzie", "Opłucz filety i mocz je w lodówce w zimnej wodzie 2 godziny, raz zmień wodę. Odsącz, dobrze osusz papierowym ręcznikiem i wyciągnij wyczuwalne ości."]},
+  {"timer": 10,
+   "en": ["Boil the eggs", "Lower the eggs into boiling water and cook for 10 minutes, until hard. Cool completely in cold water and peel."],
+   "pl": ["Ugotuj jajka", "Włóż jajka do wrzątku i gotuj 10 minut na twardo. Całkowicie wystudź w zimnej wodzie i obierz."]},
+  {"timer": null,
+   "en": ["Chop the vegetables", "Cut the onion into the finest dice you can manage. Dice the cucumbers to the same size, about 3 mm, and squeeze them out in your hand so that the spread is not watery."],
+   "pl": ["Posiekaj warzywa", "Cebulę pokrój w jak najdrobniejszą kostkę. Tak samo, w kostkę o boku około 3 mm, pokrój ogórki i odciśnij je w dłoni, żeby pasta nie była wodnista."]},
+  {"timer": null,
+   "en": ["Chop the herring and eggs", "Slice the herring into thin strips, turn the board and chop across them until the pieces are very small but still separate. Chop the eggs finely; the yolks may crumble."],
+   "pl": ["Posiekaj śledzie i jajka", "Śledzie pokrój w cienkie paski, a potem siekaj w poprzek, aż kawałki będą bardzo drobne, ale jeszcze wyczuwalne. Drobno posiekaj jajka; żółtka mogą się pokruszyć."]},
+  {"timer": 60,
+   "en": ["Mix and chill", "Mix the herring, eggs, onion and cucumbers with the mustard and pepper. The spread should hold on a knife without being smooth. Cover and chill for 1 hour, then taste; it rarely needs salt."],
+   "pl": ["Wymieszaj i schłodź", "Połącz śledzie, jajka, cebulę i ogórki z musztardą i pieprzem. Pasta ma się trzymać noża, ale nie może być gładka. Przykryj, wstaw na 1 godzinę do lodówki i dopiero wtedy spróbuj. Soli zwykle już nie trzeba."]},
+  {"timer": null,
+   "en": ["Serve on buttered bread", "Butter the slices of rye bread and pile the hekele on thickly. Put any extra in a bowl in the middle of the table."],
+   "pl": ["Podaj z chlebem i masłem", "Posmaruj kromki żytniego chleba masłem i nałóż na nie grubą warstwę hekele. Resztę postaw w miseczce na środku stołu."]}
+ ]
+}

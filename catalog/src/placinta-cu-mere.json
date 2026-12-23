@@ -1,0 +1,76 @@
+{
+ "slug": "placinta-cu-mere",
+ "category": "Dessert",
+ "country": "Romania",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 60, "rest": 120},
+ "serves": 12,
+ "kcal_est": 370,
+ "en": {
+  "title": "Plăcintă cu mere",
+  "subtitle": "Romanian apple pie with grated apples and cinnamon between two sheets of sour cream pastry",
+  "cuisine": "Romanian",
+  "tags": ["pie", "fruit", "autumn", "family dinner"],
+  "intro": "This is the apple pie of Romanian grandmothers: baked in a tray, cut into squares and buried in icing sugar. The apples are grated and cooked down until almost dry, so the filling is dense and tart and the base stays crisp. Sour cream makes the pastry tender and easy to roll, even for people who avoid rolling pins.",
+  "chef_tip": "Choose sharp cooking apples such as Bramley; in Poland use Szara Reneta or Antonówka. Cook the filling until a spoon leaves a clean track in the pan, and let it cool completely, or it will melt the butter in the pastry.",
+  "make_ahead": "The dough and the filling can both be made a day ahead and kept in the fridge. The baked pie keeps for 3 days in a cool place, covered with a cloth, and softens slightly.",
+  "pairing": "Black tea or strong coffee; on a cold evening, mulled apple juice with cinnamon.",
+  "inspired_by": "home baking in Romania"
+ },
+ "pl": {
+  "title": "Plăcintă cu mere",
+  "subtitle": "Rumuńska szarlotka z tartymi jabłkami między dwoma płatami ciasta na śmietanie",
+  "cuisine": "rumuńska",
+  "tags": ["tarta i pieróg", "owoce", "jesień", "rodzinny obiad"],
+  "intro": "Tak pieką szarlotkę rumuńskie babcie: w prostokątnej blasze, krojoną w kwadraty i mocno obsypaną cukrem pudrem. Od naszej różni się tym, że obie warstwy ciasta są cienkie, a jabłek jest dużo: kwaśnych, startych, usmażonych prawie do sucha i doprawionych cynamonem. Ciasto na maśle i śmietanie jest kruche i łatwo się wałkuje.",
+  "chef_tip": "Najlepsze będą szare renety albo antonówki. Smaż jabłka tak długo, aż łyżka zostawi na dnie czysty ślad, i całkiem je wystudź. Ciepłe roztopią masło w cieście.",
+  "make_ahead": "Ciasto i jabłka możesz przygotować dzień wcześniej i trzymać w lodówce. Upieczona szarlotka postoi 3 dni w chłodnym miejscu, przykryta ściereczką, tylko trochę zmięknie.",
+  "pairing": "Czarna herbata albo mocna kawa, a w zimny wieczór grzany sok jabłkowy z cynamonem.",
+  "inspired_by": "rumuńskie domowe wypieki"
+ },
+ "ingredients": [
+  {"en": "For the pastry", "pl": "Ciasto", "items": [
+   [400, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "typ 450 lub 500, i trochę do podsypania"],
+   [1, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [70, "g", "icing sugar", "", "cukier puder", ""],
+   [180, "g", "unsalted butter", "cold, cubed", "masło", "zimne, pokrojone w kostkę"],
+   [1, "", "egg", "separated", "jajko", "osobno żółtko i białko"],
+   [100, "g", "sour cream", "cold", "kwaśna śmietana 18%", "zimna"]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [8, "", "tart apples", "about 1400 g in total", "kwaśnych jabłek", "razem ok. 1400 g"],
+   [100, "g", "granulated sugar", "", "cukier", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [1.5, "tsp", "ground cinnamon", "", "cynamon mielony", ""],
+   [3, "tbsp", "semolina", "", "kasza manna", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [2, "tbsp", "icing sugar", "", "cukier puder", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the pastry", "Mix the flour, baking powder, salt and 70 g of icing sugar. Rub in the butter with your fingertips until it looks like coarse crumbs. Add the egg yolk and sour cream and bring the dough together quickly. Keep the egg white for later."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę, proszek do pieczenia, sól i 70 g cukru pudru. Rozetrzyj z masłem w palcach, aż powstaną grube okruchy. Dodaj żółtko i śmietanę i szybko zagnieć, tylko do połączenia składników. Białko zachowaj na później."]},
+  {"timer": 60,
+   "en": ["Chill", "Divide the dough into 2 equal parts, flatten them into rectangles, wrap and put in the fridge for 60 minutes. Cold dough rolls out thinly without sticking."],
+   "pl": ["Schłodź", "Podziel ciasto na 2 równe części, spłaszcz je na kształt prostokątów, zawiń w folię i włóż do lodówki na 60 minut. Schłodzone da się cienko rozwałkować i nie będzie się kleić."]},
+  {"timer": 20,
+   "en": ["Cook the apples", "Peel the apples and grate them coarsely. Put them in a wide pan with the granulated sugar and lemon juice and cook over medium heat for 15–20 minutes, stirring, until the juice has gone. Stir in the cinnamon and 2 tbsp of the semolina, spread on a large plate and leave to cool."],
+   "pl": ["Usmaż jabłka", "Obierz jabłka i zetrzyj na grubych oczkach tarki. Wrzuć na szeroką patelnię z cukrem i sokiem z cytryny i smaż na średnim ogniu 15–20 minut, mieszając, aż cały sok odparuje. Dodaj cynamon i 2 łyżki kaszy manny, rozłóż na dużym talerzu i wystudź."]},
+  {"timer": null,
+   "en": ["Line the tin", "Heat the oven to 170°C fan and line a 20 × 30 cm tin with baking paper. Roll out one piece of dough on a little flour to the size of the tin, lay it in and prick it with a fork. Sprinkle with the remaining 1 tbsp of semolina, which will soak up the juice."],
+   "pl": ["Wyłóż formę", "Rozgrzej piekarnik do 170°C z termoobiegiem, a blaszkę 20 × 30 cm wyłóż papierem. Jedną część ciasta rozwałkuj na lekko oprószonym mąką blacie na wielkość blaszki, włóż do środka i nakłuj widelcem. Posyp pozostałą 1 łyżką kaszy manny, która wciągnie sok."]},
+  {"timer": null,
+   "en": ["Fill and cover", "Spread the cold apples evenly over the base. Roll out the second piece of dough, wind it round the rolling pin and unroll it over the filling. Prick the top all over, so the steam can escape, and brush it with the lightly beaten egg white."],
+   "pl": ["Przełóż jabłkami", "Rozłóż zimne jabłka równą warstwą na spodzie. Rozwałkuj drugą część ciasta, nawiń na wałek i rozwiń nad jabłkami. Ponakłuwaj wierzch w wielu miejscach, żeby para miała ujście, i posmaruj lekko roztrzepanym białkiem."]},
+  {"timer": 40,
+   "en": ["Bake", "Bake on a low shelf for 35–40 minutes, until the top is golden and the edges come away from the paper."],
+   "pl": ["Upiecz", "Piecz na niższym poziomie piekarnika 35–40 minut, aż wierzch się zezłoci, a brzegi zaczną odstawać od papieru."]},
+  {"timer": 60,
+   "en": ["Cool and dust", "Leave the pie in the tin for at least 60 minutes, because it falls apart if you cut it hot. Cut into 12 squares and dust thickly with the 2 tbsp of icing sugar."],
+   "pl": ["Wystudź i oprósz", "Zostaw szarlotkę w blaszce co najmniej na 60 minut, bo gorąca rozpadnie się przy krojeniu. Pokrój na 12 kwadratów i obficie oprósz 2 łyżkami cukru pudru."]}
+ ]
+}

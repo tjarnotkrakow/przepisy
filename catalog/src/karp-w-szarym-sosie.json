@@ -1,0 +1,75 @@
+{
+ "slug": "karp-w-szarym-sosie",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 65, "rest": 0},
+ "serves": 4,
+ "kcal_est": 640,
+ "en": {
+  "title": "Carp in grey sauce",
+  "subtitle": "Poached carp in a sweet-and-sour gingerbread sauce with raisins and almonds",
+  "cuisine": "Polish",
+  "tags": ["fish", "sweet and sour", "christmas", "sauce"],
+  "intro": "The sauce is called grey but is really a glossy dark brown. Crumbled gingerbread thickens it and brings the spices, red wine and lemon keep it sharp, and honey rounds it off. It is an old Polish way of serving carp at Christmas, and one that suits people who are tired of fried fish: the carp is poached gently and stays moist.",
+  "chef_tip": "Use plain, dry gingerbread without icing, chocolate or jam. Brands differ in sweetness, so add half of the honey first and decide about the rest when the sauce is ready.",
+  "make_ahead": "The stock and the sauce can be made a day ahead and kept in the fridge; the sauce thickens, so thin it with stock. Poach the fish just before serving.",
+  "pairing": "The same dry red wine that went into the sauce, or dried-fruit compote.",
+  "inspired_by": "Old Polish Christmas Eve cooking"
+ },
+ "pl": {
+  "title": "Karp w szarym sosie",
+  "subtitle": "Gotowany w wywarze z warzyw, w słodko-kwaśnym sosie piernikowym z bakaliami",
+  "cuisine": "polska",
+  "tags": ["ryby", "słodko-kwaśne", "Boże Narodzenie", "z sosem"],
+  "intro": "Szary sos jest tak naprawdę brązowy i błyszczący. Zagęszcza go i przyprawia pokruszony piernik, kwasu dodają wino i cytryna, a miód wszystko łagodzi. To staropolski sposób na wigilijnego karpia, dobry dla tych, którym znudził się smażony: ryba powoli dochodzi w wywarze i zostaje soczysta.",
+  "chef_tip": "Weź zwykły, suchy piernik, bez lukru, czekolady i nadzienia. Pierniki bywają mniej lub bardziej słodkie, więc dodaj najpierw połowę miodu, a o reszcie zdecyduj, gdy sos będzie gotowy.",
+  "make_ahead": "Wywar i sos możesz ugotować dzień wcześniej i trzymać w lodówce. Sos zgęstnieje, więc rozrzedź go wywarem. Rybę gotuj tuż przed podaniem.",
+  "pairing": "To samo wytrawne czerwone wino, które trafiło do sosu, albo kompot z suszu.",
+  "inspired_by": "staropolska Wigilia"
+ },
+ "ingredients": [
+  {"en": "For the carp and stock", "pl": "Karp i wywar", "items": [
+   [1200, "g", "carp", "8 steaks, about 2.5 cm thick, scaled", "karp", "8 dzwonek grubości ok. 2,5 cm, bez łusek"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "", "carrots", "about 200 g in total, sliced", "marchewki", "razem ok. 200 g, pokrojone w plasterki"],
+   [100, "g", "parsley root", "sliced", "korzeń pietruszki", "pokrojony w plasterki"],
+   [150, "g", "celeriac", "diced", "seler korzeniowy", "pokrojony w kostkę"],
+   [1, "", "onion", "quartered", "cebula", "pokrojona w ćwiartki"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [6, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""],
+   [1200, "ml", "water", "cold", "woda", "zimna"]
+  ]},
+  {"en": "For the grey sauce", "pl": "Szary sos", "items": [
+   [50, "g", "raisins", "", "rodzynki", ""],
+   [150, "ml", "dry red wine", "or dark beer", "czerwone wino wytrawne", "albo ciemne piwo"],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [120, "g", "gingerbread", "plain and dry, finely grated or crumbled", "piernik", "zwykły, suchy, drobno starty albo pokruszony"],
+   [2, "tbsp", "honey", "", "miód", ""],
+   [50, "g", "blanched almonds", "cut into slivers", "migdały blanszowane", "pokrojone w słupki"],
+   [2, "tbsp", "lemon juice", "plus more to taste", "sok z cytryny", "i więcej do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Cook the stock", "Put the carrots, parsley root, celeriac, onion, bay leaves, allspice and peppercorns in a wide pan. Add the cold water and 1 tsp of the salt, bring to the boil and simmer over a low heat for 30 minutes. Soak the raisins in the wine."],
+   "pl": ["Ugotuj wywar", "Włóż do szerokiego garnka marchewki, pietruszkę, seler, cebulę, liście laurowe, ziele angielskie i pieprz. Wlej zimną wodę, dodaj 1 łyżeczkę soli, zagotuj i gotuj 30 minut na małym ogniu. Rodzynki zalej winem."]},
+  {"timer": null,
+   "en": ["Prepare the fish", "While the stock cooks, rinse the carp steaks and scrape away any dark blood by the backbone. Pat dry, rub with the other 1 tsp of salt and keep in the fridge."],
+   "pl": ["Przygotuj rybę", "W tym czasie opłucz dzwonka i usuń ciemną krew przy kręgosłupie. Osusz je, natrzyj pozostałą 1 łyżeczką soli i trzymaj w lodówce."]},
+  {"timer": 20,
+   "en": ["Poach the carp", "Lay the fish in the hot stock in one layer, on top of the vegetables. Cook over a very low heat for 15–20 minutes, without letting it boil, until the flesh at the bone is white. Lift the steaks onto a warm dish, cover with foil and strain the stock, keeping the vegetables."],
+   "pl": ["Ugotuj karpia", "Ułóż rybę w gorącym wywarze w jednej warstwie, na warzywach. Trzymaj na bardzo małym ogniu 15–20 minut, tak żeby wywar nie wrzał, aż mięso przy ości będzie białe. Przełóż dzwonka na ciepły półmisek, przykryj folią, a wywar przecedź. Warzyw nie wyrzucaj."]},
+  {"timer": 3,
+   "en": ["Toast the gingerbread", "Melt the butter in a saucepan over a medium heat. Add the gingerbread and stir for 2–3 minutes, until it darkens and smells of spice. Watch it, because the sugar in it burns fast."],
+   "pl": ["Zrumień piernik", "Rozpuść masło w rondlu na średnim ogniu. Wsyp piernik i mieszaj 2–3 minuty, aż ściemnieje i mocno zapachnie przyprawami. Pilnuj go, bo ma dużo cukru i łatwo się przypala."]},
+  {"timer": 10,
+   "en": ["Simmer the sauce", "Pour in the wine with the raisins, whisking, and then 450 ml of the strained stock. Add half of the honey and the almonds and simmer for 8–10 minutes, stirring, until the sauce is smooth and coats a spoon. Thin with more stock if it gets too thick."],
+   "pl": ["Ugotuj sos", "Wlej wino z rodzynkami, cały czas mieszając trzepaczką, a potem 450 ml przecedzonego wywaru. Dodaj połowę miodu i migdały. Gotuj na małym ogniu 8–10 minut, mieszając, aż sos będzie gładki i zacznie oblepiać łyżkę. Jeśli wyjdzie za gęsty, dolej wywaru."]},
+  {"timer": null,
+   "en": ["Balance and serve", "Stir in the lemon juice and taste. The sauce should be sweet and sour in equal measure, so add the rest of the honey or more lemon as needed. Pour it hot over the fish and serve at once, 2 steaks each, with some of the carrots from the stock."],
+   "pl": ["Dopraw i podaj", "Dodaj sok z cytryny i spróbuj. Sos ma być tak samo słodki jak kwaśny, więc według potrzeby dołóż resztę miodu albo więcej cytryny. Polej rybę gorącym sosem i od razu podaj, po 2 dzwonka na osobę, z marchewką z wywaru."]}
+ ]
+}

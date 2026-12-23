@@ -1,0 +1,74 @@
+{
+ "slug": "bela-corba",
+ "category": "Soup",
+ "country": "Serbia",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 55, "rest": 0},
+ "serves": 6,
+ "kcal_est": 320,
+ "en": {
+  "title": "Bela čorba",
+  "subtitle": "Pale Serbian chicken soup with vegetables, sour cream, egg yolk and lemon",
+  "cuisine": "Serbian",
+  "tags": ["chicken", "family dinner", "comfort food"],
+  "intro": "The name simply means white soup. It is a standard on the menus of Serbian kafanas and at Sunday lunch: chicken, carrots and potatoes in a broth lightly thickened with flour, then finished with egg yolks and sour cream. Lemon at the end keeps it fresh, and the vegetables stay in pieces, so it is filling but not heavy.",
+  "chef_tip": "For a stronger broth, simmer 500 g of chicken wings in the water for an hour before you start, then strain it. The soup must not boil once the yolks are in, or it will split.",
+  "make_ahead": "Cook the soup without the cream, yolks and lemon up to 2 days ahead and keep it in the fridge. Reheat it and add them just before serving.",
+  "pairing": "Fresh white bread and sparkling water with lemon; for the adults, a glass of dry Welschriesling.",
+  "inspired_by": "Serbian kafanas and Sunday lunches"
+ },
+ "pl": {
+  "title": "Bela čorba",
+  "subtitle": "Serbska biała zupa z kurczakiem i warzywami, zabielana śmietaną i żółtkami, z cytryną",
+  "cuisine": "serbska",
+  "tags": ["kurczak", "rodzinny obiad", "comfort food"],
+  "intro": "Bela čorba to po prostu biała zupa. W Serbii jest w karcie prawie każdej kafany, często też na niedzielnym stole. Kurczak, marchewka i ziemniaki pływają w wywarze lekko zagęszczonym zasmażką, a śmietana z żółtkami dochodzi na końcu, razem z sokiem z cytryny. Zupa jest sycąca, ale nie ciężka.",
+  "chef_tip": "Jeśli chcesz mocniejszy wywar, najpierw gotuj w wodzie przez godzinę 500 g skrzydełek, a potem go przecedź. Po dodaniu żółtek zupa nie może się już zagotować, bo się zwarzy.",
+  "make_ahead": "Zupę bez śmietany, żółtek i cytryny możesz ugotować 2 dni wcześniej i trzymać w lodówce. Podgrzej ją i zabiel tuż przed podaniem.",
+  "pairing": "Świeży biały chleb i woda gazowana z cytryną, a dla dorosłych kieliszek wytrawnego rieslinga włoskiego.",
+  "inspired_by": "serbskie kafany i niedzielne obiady"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [500, "g", "chicken breast", "in 2 or 3 large pieces", "filet z piersi kurczaka", "w 2–3 dużych kawałkach"],
+   [1200, "ml", "cold water", "", "zimna woda", ""],
+   [500, "ml", "chicken stock", "low in salt", "bulion drobiowy", "mało słony"],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [1, "tsp", "fine sea salt", "plus more to taste", "drobna sól morska", "i jeszcze trochę do smaku"],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [2, "", "carrots", "about 200 g in total, diced small", "marchewki", "razem ok. 200 g, w drobnej kostce"],
+   [80, "g", "parsley root", "diced small", "korzeń pietruszki", "w drobnej kostce"],
+   [3, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [300, "g", "potatoes", "in 1.5 cm cubes", "ziemniaki", "w kostce 1,5 cm"]
+  ]},
+  {"en": "To finish", "pl": "Zabielenie", "items": [
+   [200, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [2, "", "egg yolks", "", "żółtka", ""],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [0.25, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Poach the chicken", "Put the chicken in a pan with the cold water, stock, bay leaf and 1 tsp of salt. Bring slowly to a simmer, skim and cook over low heat for 15–20 minutes, until the meat reaches 74°C in the thickest part. Lift it out, discard the bay leaf and keep the broth hot."],
+   "pl": ["Ugotuj kurczaka", "Włóż kurczaka do garnka, dodaj zimną wodę, bulion, liść laurowy i 1 łyżeczkę soli. Powoli doprowadź do wrzenia, zbierz pianę i gotuj na małym ogniu 15–20 minut, aż mięso w najgrubszym miejscu osiągnie 74°C. Wyjmij je, liść wyrzuć, a wywar trzymaj na małym ogniu."]},
+  {"timer": 8,
+   "en": ["Soften the vegetables", "Melt the butter in a large, heavy pot over medium heat. Add the onion, carrots and parsley root and cook for 8 minutes, stirring, until soft. They should not brown, or the soup will not be white."],
+   "pl": ["Zeszklij warzywa", "W dużym garnku z grubym dnem roztop masło na średnim ogniu. Wrzuć cebulę, marchewki i pietruszkę i smaż 8 minut, mieszając, aż zmiękną. Nie mogą się zrumienić, bo zupa straci jasny kolor."]},
+  {"timer": 2,
+   "en": ["Stir in the flour", "Sprinkle in the flour and stir for 1–2 minutes over low heat. Pour in a ladleful of the hot broth and stir until smooth, then add the rest in 3 or 4 parts."],
+   "pl": ["Zrób zasmażkę", "Wsyp mąkę i mieszaj 1–2 minuty na małym ogniu. Wlej chochlę gorącego wywaru i rozprowadź zasmażkę na gładko, a potem dolej resztę w 3 lub 4 porcjach."]},
+  {"timer": 15,
+   "en": ["Cook the potatoes", "Add the potatoes, bring to the boil and simmer for about 15 minutes, until they are tender but still in cubes. Cut the chicken into small pieces, return it to the pot and warm through."],
+   "pl": ["Ugotuj ziemniaki", "Wrzuć ziemniaki, zagotuj i gotuj na małym ogniu około 15 minut, aż będą miękkie, ale się nie rozpadną. Kurczaka pokrój w drobne kawałki, włóż z powrotem do garnka i podgrzej."]},
+  {"timer": null,
+   "en": ["Temper the cream", "Whisk the sour cream with the egg yolks in a bowl. Add 3 ladlefuls of hot soup, one at a time, whisking constantly, so that the cream warms up without curdling."],
+   "pl": ["Zahartuj śmietanę", "W misce wymieszaj trzepaczką śmietanę z żółtkami. Dodaj po kolei 3 chochle gorącej zupy, cały czas mieszając, żeby śmietana ogrzała się powoli i nie zwarzyła."]},
+  {"timer": 4,
+   "en": ["Finish the soup", "Take the pot off the heat and pour in the cream mixture, stirring. Warm over low heat for 3–4 minutes, to about 80°C, without letting it boil. Add the lemon juice and pepper, taste for salt and scatter with the parsley."],
+   "pl": ["Zabiel i dopraw", "Zdejmij garnek z ognia i wlej śmietanę, mieszając. Podgrzewaj na małym ogniu 3–4 minuty, do około 80°C, ale nie zagotuj. Dodaj sok z cytryny i pieprz, spróbuj, w razie potrzeby dosól. Posyp natką."]}
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "slug": "murzynek",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 55, "rest": 90},
+ "serves": 12,
+ "kcal_est": 325,
+ "en": {
+  "title": "Murzynek (Polish cocoa loaf cake)",
+  "subtitle": "Moist cocoa loaf with a glaze from the same saucepan",
+  "cuisine": "Polish",
+  "tags": ["cake", "chocolate", "budget"],
+  "intro": "One saucepan makes both the cake and its glaze. Butter, sugar, milk and cocoa are boiled together, some is kept aside for the top, and flour and eggs go into the rest. It is the cake people in Poland bake on a Sunday when they have nothing special in the house, and it stays moist for days.",
+  "chef_tip": "Set the glaze aside before any egg or flour goes in, and let the rest cool until it is barely warm. Hot cocoa mixture scrambles the yolks.",
+  "make_ahead": "Wrapped or under a cover it keeps for 4 days at room temperature, and it is moister on the second day.",
+  "pairing": "A glass of milk or black tea.",
+  "inspired_by": "everyday Polish home baking"
+ },
+ "pl": {
+  "title": "Murzynek",
+  "subtitle": "Wilgotne ciasto kakaowe z polewą z tego samego garnka",
+  "cuisine": "polska",
+  "tags": ["ciasto", "czekolada", "tanie"],
+  "intro": "Masło, cukier, mleko i kakao gotuje się w jednym garnku. Część tej masy odlewa się na polewę, a do reszty trafiają mąka i jajka. Nie trzeba czekolady ani wyprawy do sklepu, a ciasto przez kilka dni jest wilgotne.",
+  "chef_tip": "Polewę odlej, zanim dodasz jajka i mąkę. Resztę masy ostudź tak, żeby była ledwie ciepła, bo w gorącej żółtka się zetną.",
+  "make_ahead": "Pod przykryciem wytrzyma 4 dni w temperaturze pokojowej, a drugiego dnia jest jeszcze bardziej wilgotny.",
+  "pairing": "Szklanka mleka albo czarna herbata.",
+  "inspired_by": "ciasta pieczone w domu na niedzielę"
+ },
+ "ingredients": [
+  {"en": "For the cocoa mixture", "pl": "Masa kakaowa", "items": [
+   [200, "g", "unsalted butter", "cubed, plus a little for the tin", "masło", "pokrojone w kostkę, plus trochę do formy"],
+   [200, "g", "granulated sugar", "", "cukier", ""],
+   [125, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [40, "g", "unsweetened cocoa powder", "sifted", "kakao", "przesiane"]
+  ]},
+  {"en": "For the cake", "pl": "Ciasto", "items": [
+   [250, "g", "plain flour", "soft white flour", "mąka pszenna", "typ 450 lub 500"],
+   [2, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [4, "", "eggs", "separated", "jajka", "żółtka i białka osobno"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [40, "g", "walnuts", "chopped; optional", "orzechy włoskie", "posiekane; opcjonalnie"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Boil the cocoa mixture", "Put the butter, sugar, milk and cocoa in a saucepan. Heat gently, stirring, until the butter and sugar have melted, then let it bubble over low heat for 2 minutes."],
+   "pl": ["Zagotuj masę kakaową", "Włóż do garnka masło, cukier, mleko i kakao. Podgrzewaj na małym ogniu, mieszając, aż masło i cukier się rozpuszczą. Potem pogotuj jeszcze 2 minuty."]},
+  {"timer": 30,
+   "en": ["Set the glaze aside", "Pour 150 ml of the mixture into a cup; this is the glaze. Leave the rest in the pan for about 30 minutes, until barely warm, stirring occasionally."],
+   "pl": ["Odlej polewę", "Odlej do kubka 150 ml masy, to będzie polewa. Resztę zostaw w garnku na około 30 minut, żeby była ledwie ciepła. Co jakiś czas ją zamieszaj."]},
+  {"timer": null,
+   "en": ["Make the batter", "Heat the oven to 160°C fan. Butter a loaf tin about 30 × 11 cm and line it with baking paper. Stir the yolks into the cooled mixture, then the flour mixed with the baking powder. The batter will be thick."],
+   "pl": ["Wymieszaj ciasto", "Nagrzej piekarnik do 160°C z termoobiegiem. Keksówkę o wymiarach około 30 × 11 cm posmaruj masłem i wyłóż papierem. Do ostudzonej masy wmieszaj żółtka, a potem mąkę połączoną z proszkiem do pieczenia. Ciasto będzie gęste."]},
+  {"timer": null,
+   "en": ["Fold in the whites", "Whisk the egg whites with the salt until stiff. Beat a third of them into the batter to loosen it, then fold in the rest gently."],
+   "pl": ["Dodaj pianę", "Białka ubij z solą na sztywno. Jedną trzecią piany wymieszaj z ciastem, żeby je rozluźnić, a resztę wmieszaj delikatnie szpatułką."]},
+  {"timer": 50,
+   "en": ["Bake", "Scrape into the tin and bake for 45–50 minutes, until a skewer comes out dry. Cool in the tin for 10 minutes, then on a rack for 30 minutes."],
+   "pl": ["Upiecz", "Przełóż ciasto do keksówki i piecz 45–50 minut, do suchego patyczka. Zostaw na 10 minut w formie, potem wyjmij i studź 30 minut na kratce."]},
+  {"timer": 20,
+   "en": ["Glaze", "Stir the reserved mixture; if it has set, warm it for a moment. Spread it over the cake, scatter with the walnuts and leave for 20 minutes to firm up. Cut into 12 slices."],
+   "pl": ["Polej", "Zamieszaj odlaną polewę, a jeśli stężała, chwilę ją podgrzej. Rozprowadź na cieście, posyp orzechami i odczekaj 20 minut, aż zastygnie. Pokrój na 12 plastrów."]}
+ ]
+}

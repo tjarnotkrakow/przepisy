@@ -1,0 +1,81 @@
+{
+ "slug": "kluski-na-parze",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 50, "cook": 155, "rest": 85},
+ "serves": 4,
+ "kcal_est": 1000,
+ "en": {
+  "title": "Steamed yeast dumplings (kluski na parze)",
+  "subtitle": "Fluffy steamed dumplings with roast duck legs, gravy and red cabbage",
+  "cuisine": "Polish",
+  "tags": ["steamed", "duck", "autumn", "family dinner"],
+  "intro": "In Greater Poland these big yeast dumplings are called pyzy or kluchy na łachu, dumplings on a rag, because they steam on a cloth tied over a pan of boiling water. The dough is barely sweet and soaks up gravy better than any potato. In Poznań the classic plate is dumplings, duck and braised red cabbage.",
+  "chef_tip": "Do not lift the lid while they steam, or they will sink. When they are done, tear them open with two forks; a knife squashes the crumb.",
+  "make_ahead": "The red cabbage is as good or better after 2 days in the fridge. Cooked dumplings freeze well for 2 months. Steam them again to serve: 5 minutes from the fridge, 8 from the freezer.",
+  "pairing": "A dry red wine such as Pinot Noir, a dark lager or cherry kompot.",
+  "inspired_by": "Sunday lunch in Poznań and Greater Poland"
+ },
+ "pl": {
+  "title": "Kluski na parze",
+  "subtitle": "Puszyste pyzy drożdżowe z pieczoną kaczką, sosem i modrą kapustą",
+  "cuisine": "polska",
+  "tags": ["na parze", "kaczka", "jesień", "rodzinny obiad"],
+  "intro": "W Wielkopolsce to pyzy albo kluchy na łachu, bo gotuje się je na płótnie naciągniętym na garnek z wrzątkiem. Ciasto jest prawie niesłodkie, lekkie i chłonie sos jak gąbka. Najbardziej poznański zestaw to pyzy, kaczka i modra kapusta. Kluski, które zostaną, następnego dnia możesz odgrzać i zjeść z jagodami.",
+  "chef_tip": "Nie podnoś pokrywki w trakcie parowania, bo kluski opadną. Na talerzu rozrywaj je dwoma widelcami; pod nożem ciasto się zbija.",
+  "make_ahead": "Modrą kapustę możesz ugotować 2 dni wcześniej. Ugotowane kluski można zamrozić na 2 miesiące. Odgrzewaj je na parze: z lodówki 5 minut, prosto z zamrażarki 8.",
+  "pairing": "Pinot noir, ciemny lager albo kompot z wiśni.",
+  "inspired_by": "niedzielny obiad w Poznaniu i Wielkopolsce"
+ },
+ "ingredients": [
+  {"en": "For the duck and gravy", "pl": "Kaczka i sos", "items": [
+   [4, "", "duck legs", "about 250 g each", "nogi z kaczki", "po ok. 250 g"],
+   [2, "tsp", "dried marjoram", "", "suszony majeranek", ""],
+   [3, "tsp", "fine sea salt", "divided", "drobna sól morska", "podzielona"],
+   [1, "", "onion", "thickly sliced", "cebula", "pokrojona w grube plastry"],
+   [400, "ml", "chicken stock", "", "bulion drobiowy", ""],
+   [1, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "For the dumplings", "pl": "Kluski", "items": [
+   [400, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "typ 500 lub 550, plus trochę do podsypania"],
+   [20, "g", "fresh yeast", "or 7 g instant dried yeast", "świeże drożdże", "albo 7 g drożdży instant"],
+   [200, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [1, "", "egg", "at room temperature", "jajko", "w temperaturze pokojowej"],
+   [40, "g", "unsalted butter", "melted and cooled", "masło", "roztopione i przestudzone"],
+   [2, "tbsp", "granulated sugar", "divided", "cukier", "podzielony"]
+  ]},
+  {"en": "For the red cabbage", "pl": "Modra kapusta", "items": [
+   [600, "g", "red cabbage", "finely shredded", "czerwona kapusta", "drobno poszatkowana"],
+   [1, "", "tart apple", "peeled and coarsely grated", "kwaśne jabłko", "obrane i grubo starte"],
+   [2, "", "cloves", "", "goździki", ""],
+   [2, "tbsp", "apple cider vinegar", "", "ocet jabłkowy", ""],
+   [150, "ml", "water", "plus more for steaming", "woda", "plus woda do parowania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Roast the duck", "Heat the oven to 160°C fan. Rub the duck legs with the marjoram, 1.5 tsp of the salt and some pepper. Lay them skin side up on the onion in a roasting tin and pour the stock around them. Cover with foil and roast for 90 minutes, then uncover and roast for 30 minutes more, until brown and so tender that the meat comes away from the bone."],
+   "pl": ["Upiecz kaczkę", "Nagrzej piekarnik do 160°C z termoobiegiem. Nogi natrzyj majerankiem, 1,5 łyżeczki soli i pieprzem. W brytfannie rozłóż cebulę, na niej kaczkę skórą do góry, a obok wlej bulion. Piecz 90 minut pod folią aluminiową, a potem jeszcze 30 minut bez niej, aż skóra się zrumieni, a mięso będzie łatwo odchodzić od kości."]},
+  {"timer": 60,
+   "en": ["Make the dough", "Once the duck is in the oven, crumble the yeast into the milk with 1 tbsp of the sugar and leave for 10 minutes. Add the 400 g of flour, egg and 1 tsp salt and knead for 8 minutes. Work in the butter and knead until smooth and elastic. Cover and leave to rise for 60 minutes, until doubled."],
+   "pl": ["Zrób ciasto drożdżowe", "Kiedy kaczka jest już w piecu, rozkrusz drożdże do mleka z 1 łyżką cukru i zostaw na 10 minut. Dodaj 400 g mąki, jajko i 1 łyżeczkę soli, wyrabiaj 8 minut. Wlej masło i wyrabiaj dalej, aż ciasto będzie gładkie i elastyczne. Przykryj i odstaw na 60 minut, żeby podwoiło objętość."]},
+  {"timer": 40,
+   "en": ["Braise the cabbage", "Put the cabbage, apple, cloves, vinegar, 150 ml water, the remaining 1 tbsp of sugar and 0.5 tsp salt in a pan. Cover and cook over low heat for about 40 minutes, stirring from time to time, until soft and glossy. Take out the cloves."],
+   "pl": ["Uduś kapustę", "Włóż do garnka kapustę, jabłko i goździki, dodaj ocet, 150 ml wody, pozostałą 1 łyżkę cukru i 0,5 łyżeczki soli. Duś pod przykryciem na małym ogniu około 40 minut, od czasu do czasu mieszając. Kapusta ma być miękka i błyszcząca. Wyjmij goździki."]},
+  {"timer": 25,
+   "en": ["Shape and prove", "Knock back the dough and divide it into 12 pieces of about 60 g. Roll each into a tight ball and lay them well apart on a floured cloth. Cover and leave for 25 minutes, until puffy."],
+   "pl": ["Uformuj kluski", "Krótko zagnieć wyrośnięte ciasto i podziel na 12 części, po około 60 g. Utocz z nich gładkie kulki i ułóż na oprószonej mąką ściereczce, w sporych odstępach. Przykryj i zostaw na 25 minut, aż wyraźnie się napuszą."]},
+  {"timer": 36,
+   "en": ["Steam the dumplings", "Half fill a wide pan with water, tie a thin cotton cloth tightly over the top and tuck up the corners, away from the heat. Bring to the boil. Lay 4 dumplings on the cloth, cover with a large upturned bowl and steam for 12 minutes without looking. Cook the rest in 2 more batches, keeping the finished ones under a clean cloth."],
+   "pl": ["Ugotuj na parze", "Szeroki garnek napełnij do połowy wodą i ciasno obwiąż cienkim płótnem albo gazą. Rogi materiału zawiń do góry, z dala od palnika. Gdy woda zawrze, ułóż na płótnie 4 kluski, przykryj dużą odwróconą miską i paruj 12 minut bez zaglądania. Resztę ugotuj tak samo, w 2 partiach. Gotowe kluski trzymaj pod czystą ściereczką."]},
+  {"timer": 5,
+   "en": ["Finish the gravy", "Keep the duck warm under foil. Strain the roasting juices into a pan and skim off most of the fat. Stir 1 tbsp flour into a little cold water, whisk it in and simmer for 5 minutes, until lightly thickened. Taste and season."],
+   "pl": ["Zrób sos", "Kaczkę trzymaj w cieple pod folią. Sos z pieczenia przecedź do rondla i zbierz większość tłuszczu. Rozmieszaj 1 łyżkę mąki w odrobinie zimnej wody, wlej do sosu i gotuj 5 minut, aż lekko zgęstnieje. Dopraw do smaku."]},
+  {"timer": null,
+   "en": ["Serve", "Put 3 dumplings and a duck leg on each plate, tear the dumplings open and pour plenty of hot gravy into them. Serve with the red cabbage."],
+   "pl": ["Podaj", "Na każdym talerzu ułóż 3 kluski i nogę z kaczki. Rozerwij kluski i nie żałuj im gorącego sosu. Obok nałóż modrą kapustę."]}
+ ]
+}

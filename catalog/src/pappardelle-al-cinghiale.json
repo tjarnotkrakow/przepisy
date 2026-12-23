@@ -1,0 +1,85 @@
+{
+ "slug": "pappardelle-al-cinghiale",
+ "category": "Main",
+ "country": "Italy",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 190, "rest": 720},
+ "serves": 6,
+ "kcal_est": 680,
+ "en": {
+  "title": "Pappardelle al Cinghiale",
+  "subtitle": "Wide egg pasta with a slow Tuscan ragù of wild boar, red wine and juniper",
+  "cuisine": "Italian",
+  "tags": ["pasta", "game", "slow-cooked", "make ahead"],
+  "intro": "Wild boar is lean and tastes of the forest, so Tuscan cooks give it a night in red wine and then hours on a low flame. The meat ends up in shreds, in a dark sauce scented with rosemary and juniper. Pappardelle suit it best: the broad ribbons can carry a ragù this chunky.",
+  "chef_tip": "Boar must be cooked through, to at least 74°C and never pink. Buy it from a shop or take only meat that has been tested for trichinella, and do not rely on freezing to make it safe. Farmed or hunted venison works in the same recipe.",
+  "make_ahead": "The ragù is better on the second day. It keeps for 3 days in the fridge and 3 months in the freezer, so it pays to make a double batch.",
+  "pairing": "Chianti Classico or Morellino di Scansano; open the same wine you used for the ragù.",
+  "inspired_by": "autumn cooking in Tuscany and the Maremma"
+ },
+ "pl": {
+  "title": "Pappardelle al cinghiale",
+  "subtitle": "Szerokie wstążki z toskańskim ragù z dzika, na czerwonym winie i jałowcu",
+  "cuisine": "włoska",
+  "tags": ["makaron", "dziczyzna", "długo gotowane", "do zrobienia wcześniej"],
+  "intro": "Dzik jest chudy i ma mocny smak, dlatego w Toskanii marynuje się go przez noc w czerwonym winie, a potem dusi parę godzin na małym ogniu. Mięso w końcu samo rozpada się na włókna, a ciemny sos pachnie rozmarynem i jałowcem. Do takiego ragù potrzebny jest szeroki makaron, bo na cienkim się nie utrzyma.",
+  "chef_tip": "Dzika trzeba dobrze dogotować: w środku ma mieć co najmniej 74°C i nie może być różowy. Kupuj go w sklepie albo bierz tylko mięso przebadane na włośnie, bo mrożenie nie daje pewności, że pasożyty zginą. Tak samo przyrządzisz sarnę lub jelenia.",
+  "make_ahead": "Drugiego dnia ragù jest jeszcze lepsze. W lodówce wytrzyma 3 dni, w zamrażarce 3 miesiące, więc opłaca się zrobić podwójną porcję.",
+  "pairing": "Chianti classico albo morellino di Scansano, najlepiej to samo wino, które trafiło do garnka.",
+  "inspired_by": "jesienna kuchnia Toskanii i Maremmy"
+ },
+ "ingredients": [
+  {"en": "Meat and marinade", "pl": "Mięso i marynata", "items": [
+   [900, "g", "wild boar shoulder", "boneless, trimmed, cut into 2 cm cubes; tested for trichinella", "łopatka z dzika", "bez kości i błon, w kostce 2 cm; mięso przebadane na włośnie"],
+   [500, "ml", "dry red wine", "for the marinade, such as Chianti", "czerwone wino wytrawne", "do marynaty, np. chianti"],
+   [1, "", "onion", "sliced", "cebula", "pokrojona w plastry"],
+   [6, "", "juniper berries", "crushed", "ziaren jałowca", "rozgniecionych"],
+   [6, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""]
+  ]},
+  {"en": "Ragù", "pl": "Ragù", "items": [
+   [5, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [1, "", "carrot", "finely diced", "marchewka", "pokrojona w drobną kostkę"],
+   [1, "", "celery stick", "finely diced", "łodyga selera naciowego", "pokrojona w drobną kostkę"],
+   [3, "", "garlic cloves", "chopped", "ząbki czosnku", "posiekane"],
+   [2, "", "rosemary sprigs", "", "gałązki rozmarynu", ""],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [250, "ml", "dry red wine", "the rest of the bottle", "czerwone wino wytrawne", "reszta butelki"],
+   [400, "g", "passata", "", "passata pomidorowa", ""],
+   [400, "ml", "beef stock", "", "bulion wołowy", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4500, "ml", "water", "for the pasta", "woda", "na makaron"],
+   [30, "g", "coarse sea salt", "for the pasta water", "gruba sól morska", "do wody na makaron"],
+   [480, "g", "pappardelle", "dried egg pasta, or 600 g fresh", "makaron pappardelle", "jajeczny, suchy albo 600 g świeżego"],
+   [50, "g", "Parmesan", "or mature Tuscan pecorino, finely grated", "parmezan", "albo dojrzałe toskańskie pecorino, drobno starty"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Marinate the boar", "Put the boar in a bowl with the sliced onion, juniper, peppercorns and bay leaves. Pour in 500 ml of the wine, cover and refrigerate for at least 12 hours, or up to 24."],
+   "pl": ["Zamarynuj dzika", "Włóż mięso do miski, dodaj cebulę w plastrach, jałowiec, ziarna pieprzu i liście laurowe. Wlej 500 ml wina, przykryj i wstaw do lodówki na co najmniej 12 godzin, najdłużej na 24."]},
+  {"timer": 15,
+   "en": ["Brown the meat", "Drain the boar. Throw away the marinade with its onion and spices, as it has drawn out the strongest gamey taste, but keep the 2 bay leaves. Pat the meat very dry. Heat 3 tablespoons of the olive oil in a heavy casserole and brown the meat in batches, about 15 minutes in all. Lift it out."],
+   "pl": ["Obsmaż mięso", "Odcedź mięso. Marynatę wylej razem z cebulą i przyprawami, bo przejęła najostrzejszy zapach dziczyzny. Zostaw tylko 2 liście laurowe. Dokładnie osusz kawałki papierowym ręcznikiem. W garnku z grubym dnem rozgrzej 3 łyżki oliwy i obsmażaj mięso partiami, w sumie około 15 minut. Wyjmij je na talerz."]},
+  {"timer": 10,
+   "en": ["Cook the soffritto", "Lower the heat, add the other 2 tablespoons of oil and the chopped onion, carrot and celery. Cook for 8 minutes, scraping up the brown bits. Add the garlic and tomato purée and fry for 2 minutes more."],
+   "pl": ["Zrób soffritto", "Zmniejsz ogień i wlej pozostałe 2 łyżki oliwy. Wrzuć posiekaną cebulę, marchewkę i seler. Smaż 8 minut, zeskrobując z dna to, co przywarło. Dodaj czosnek i koncentrat i smaż jeszcze 2 minuty."]},
+  {"timer": 5,
+   "en": ["Reduce the wine", "Return the meat and its juices to the pan and pour in the remaining 250 ml of wine. Boil for about 5 minutes, until reduced by half."],
+   "pl": ["Odparuj wino", "Włóż mięso z powrotem do garnka razem z sokiem, który puściło, i wlej pozostałe 250 ml wina. Gotuj na dużym ogniu około 5 minut, aż połowa odparuje."]},
+  {"timer": 150,
+   "en": ["Braise slowly", "Add the passata, stock, rosemary, the reserved bay leaves and the fine salt. Cover, leaving a gap, and simmer very gently for two and a half hours, stirring now and then and adding a little water if it catches. The meat is done when it falls apart under a spoon."],
+   "pl": ["Duś na małym ogniu", "Dodaj passatę, bulion, rozmaryn, odłożone liście laurowe i drobną sól. Zostaw pokrywkę lekko uchyloną i duś na najmniejszym ogniu dwie i pół godziny. Mieszaj od czasu do czasu, a jeśli sos zacznie przywierać, dolej trochę wody. Mięso jest gotowe, gdy rozpada się pod naciskiem łyżki."]},
+  {"timer": null,
+   "en": ["Break up the meat", "Take out the rosemary stalks and bay leaves. Crush about two thirds of the meat against the side of the pan and leave the rest in pieces. Taste, season with pepper and, if the sauce is thin, boil it uncovered for a few minutes."],
+   "pl": ["Rozdrobnij mięso", "Wyjmij gałązki rozmarynu i liście laurowe. Mniej więcej dwie trzecie mięsa rozgnieć łyżką o ściankę garnka, resztę zostaw w kawałkach. Spróbuj i dopraw pieprzem. Jeśli sos jest za rzadki, odparuj go kilka minut bez przykrycia."]},
+  {"timer": 8,
+   "en": ["Boil the pasta and toss", "Bring the water to the boil with the coarse salt and cook the pappardelle until just firm, usually 6–8 minutes for dried. Save a cup of the water. Toss the pasta with the ragù over a medium heat for 1 minute, loosening with the cooking water, and serve with the Parmesan."],
+   "pl": ["Ugotuj makaron i podaj", "Zagotuj wodę z grubą solą i ugotuj pappardelle al dente; suche potrzebują zwykle 6–8 minut. Zostaw szklankę wody z gotowania. Wymieszaj makaron z ragù na średnim ogniu przez 1 minutę, w razie potrzeby rozrzedź sos odłożoną wodą. Podaj z parmezanem."]}
+ ]
+}

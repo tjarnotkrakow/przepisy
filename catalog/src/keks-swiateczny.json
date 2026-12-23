@@ -1,0 +1,76 @@
+{
+ "slug": "keks-swiateczny",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 65, "rest": 165},
+ "serves": 14,
+ "kcal_est": 360,
+ "en": {
+  "title": "Polish Christmas fruit cake (keks)",
+  "subtitle": "Buttery loaf cake with raisins, figs, apricots, orange peel and nuts",
+  "cuisine": "Polish",
+  "tags": ["cake", "christmas", "nuts", "make ahead"],
+  "intro": "Keks is paler and lighter than a British Christmas cake: a butter sponge baked in a long, narrow tin, with enough fruit and nuts to dot every slice. It needs no feeding and no marzipan. After a day it cuts cleanly, and it stays moist right through the holiday.",
+  "chef_tip": "Take the butter and eggs out of the fridge 2 hours ahead. If the batter still splits after an egg, beat in a spoonful of the measured flour and it will come together. Fruit sinks in a runny batter, not in a stiff one.",
+  "make_ahead": "Bake it 2–3 days ahead, wrap in baking paper and keep in a tin; it holds for a week. It also freezes well for 2 months, whole or sliced.",
+  "pairing": "Black tea with orange, or a small glass of sweet mead.",
+  "inspired_by": "the Polish Christmas table"
+ },
+ "pl": {
+  "title": "Keks świąteczny",
+  "subtitle": "Maślane ciasto z keksówki, pełne bakalii",
+  "cuisine": "polska",
+  "tags": ["ciasto", "Boże Narodzenie", "orzechy", "do zrobienia wcześniej"],
+  "intro": "W dobrym keksie bakalie są w każdym plasterku, a nie na dnie. Pomaga w tym gęste, porządnie utarte ciasto i odrobina mąki, w której obtacza się owoce. Upiecz go dzień wcześniej, bo świeży się kruszy, a następnego dnia kroi się równo i cienko.",
+  "chef_tip": "Masło i jajka wyjmij z lodówki 2 godziny wcześniej. Jeśli masa po dodaniu jajka się zwarzy, wmiksuj łyżkę odmierzonej mąki i wszystko wróci do normy.",
+  "make_ahead": "Upiecz keks 2–3 dni przed świętami, zawiń w papier do pieczenia i schowaj do puszki. Będzie dobry przez tydzień. Można go też zamrozić na 2 miesiące, w całości albo pokrojony.",
+  "pairing": "Herbata z pomarańczą albo kieliszek miodu pitnego.",
+  "inspired_by": "polski stół na Boże Narodzenie"
+ },
+ "ingredients": [
+  {"en": "For the fruit and nuts", "pl": "Bakalie", "items": [
+   [100, "g", "raisins", "", "rodzynki", ""],
+   [2, "tbsp", "dark rum", "or orange juice", "ciemny rum", "albo sok pomarańczowy"],
+   [80, "g", "dried apricots", "diced", "suszone morele", "pokrojone w kostkę"],
+   [60, "g", "dried figs", "diced", "suszone figi", "pokrojone w kostkę"],
+   [60, "g", "candied orange peel", "", "kandyzowana skórka pomarańczowa", ""],
+   [60, "g", "walnuts", "roughly chopped", "orzechy włoskie", "grubo posiekane"],
+   [40, "g", "blanched almonds", "roughly chopped", "migdały blanszowane", "grubo posiekane"]
+  ]},
+  {"en": "For the batter", "pl": "Ciasto", "items": [
+   [200, "g", "unsalted butter", "soft, plus a little for the tin", "masło", "miękkie, i trochę do formy"],
+   [180, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [4, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [1, "tsp", "lemon zest", "", "skórka otarta z cytryny", ""],
+   [230, "g", "plain flour", "soft wheat flour", "mąka pszenna", "typ 450"],
+   [50, "g", "potato starch", "", "skrobia ziemniaczana", ""],
+   [1.5, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [2, "tbsp", "icing sugar", "", "cukier puder", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the raisins", "Mix the raisins with the rum, cover and leave for 30 minutes. Butter a 30 × 11 cm loaf tin and line it with baking paper."],
+   "pl": ["Namocz rodzynki", "Zalej rodzynki rumem, przykryj i odstaw na 30 minut. Keksówkę 30 × 11 cm posmaruj masłem i wyłóż papierem do pieczenia."]},
+  {"timer": 8,
+   "en": ["Cream the butter", "Heat the oven to 160°C fan. Beat the soft butter with the caster sugar for 8 minutes, until almost white and fluffy. Add the eggs one at a time, beating well after each, then the lemon zest."],
+   "pl": ["Utrzyj masło", "Nagrzej piekarnik do 160°C z termoobiegiem. Miękkie masło ucieraj z drobnym cukrem 8 minut, aż będzie prawie białe i puszyste. Wbijaj po jednym jajku i po każdym dobrze miksuj. Dodaj skórkę z cytryny."]},
+  {"timer": null,
+   "en": ["Flour the fruit", "Take 2 tbsp of the plain flour. Drain the raisins, keeping any rum, and toss them with the apricots, figs, orange peel, walnuts, almonds and this flour until every piece is coated and separate."],
+   "pl": ["Obtocz bakalie w mące", "Odłóż 2 łyżki mąki. Rodzynki odsącz, a rum zachowaj. Do rodzynek dodaj morele, figi, skórkę pomarańczową, orzechy, migdały i odłożoną mąkę. Mieszaj, aż kawałki przestaną się sklejać."]},
+  {"timer": null,
+   "en": ["Finish the batter", "Sift the rest of the flour with the potato starch, baking powder and salt. Fold into the butter mixture on the lowest speed with the leftover rum, just until no dry flour shows. The batter should be thick. Fold in the fruit and nuts with a spatula."],
+   "pl": ["Dokończ ciasto", "Resztę mąki przesiej ze skrobią, proszkiem do pieczenia i solą. Wsyp do masy razem z rumem po rodzynkach i mieszaj na najniższych obrotach, tylko do połączenia. Ciasto ma być gęste. Szpatułką wmieszaj bakalie."]},
+  {"timer": 65,
+   "en": ["Bake", "Spoon the batter into the tin, smooth the top and draw a wet knife down the middle, about 1 cm deep, so that it cracks neatly. Bake for about 65 minutes. If it browns too fast, cover with baking paper after 40 minutes. A skewer should come out dry."],
+   "pl": ["Upiecz", "Przełóż ciasto do formy, wyrównaj i natnij środek wzdłuż mokrym nożem na głębokość 1 cm, wtedy ładnie pęknie. Piecz około 65 minut. Jeśli za szybko się rumieni, po 40 minutach przykryj papierem do pieczenia. Wbity patyczek ma być suchy."]},
+  {"timer": 120,
+   "en": ["Cool and dust", "Leave the cake in the tin for 15 minutes, then lift it out onto a rack and leave for about 2 hours, until completely cold. Dust with the icing sugar and cut into 14 slices with a serrated knife."],
+   "pl": ["Wystudź i oprósz", "Zostaw keks w formie na 15 minut, potem wyjmij na kratkę i studź około 2 godzin, aż będzie całkiem zimny. Oprósz cukrem pudrem i pokrój nożem z ząbkami na 14 plastrów."]}
+ ]
+}

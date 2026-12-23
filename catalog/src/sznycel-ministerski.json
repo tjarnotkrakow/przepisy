@@ -1,0 +1,75 @@
+{
+ "slug": "sznycel-ministerski",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 40, "rest": 30},
+ "serves": 4,
+ "kcal_est": 800,
+ "en": {
+  "title": "Minister's schnitzel (sznycel ministerski)",
+  "subtitle": "Minced veal cutlet in a crust of thin bread-roll matchsticks",
+  "cuisine": "Polish",
+  "tags": ["veal", "fried", "family dinner"],
+  "intro": "The coating is what sets this minced cutlet apart. The veal is mixed with a milk-soaked roll and egg yolks, shaped into an oblong and then coated in little sticks cut from a bread roll instead of plain breadcrumbs. They fry into a rough, very crunchy crust, while the meat stays pale and tender. Fry it slowly: the bread browns long before the middle is done.",
+  "chef_tip": "Cut the rolls the day before, or dry the matchsticks for a few minutes in the oven at 100°C. Fresh bread soaks up fat and squashes instead of crunching.",
+  "make_ahead": "Shape and coat the schnitzels up to 6 hours ahead and keep them in the fridge, uncovered. They are best straight from the pan; leftovers crisp up again in 10 minutes at 170°C fan.",
+  "pairing": "A light lager, or sparkling water with lemon.",
+  "inspired_by": "Polish restaurant menus of the communist years"
+ },
+ "pl": {
+  "title": "Sznycel ministerski",
+  "subtitle": "Mielona cielęcina w panierce ze słupków bułki",
+  "cuisine": "polska",
+  "tags": ["cielęcina", "smażone", "rodzinny obiad"],
+  "intro": "O tym sznyclu decyduje panierka. Zamiast bułki tartej są w niej cienkie słupki pokrojone z kajzerki, które na patelni robią się złote, nierówne i bardzo chrupiące. Pod spodem jest delikatna cielęcina z namoczoną bułką i żółtkami. Trzeba tylko smażyć powoli, bo bułka rumieni się szybciej, niż mięso dochodzi w środku.",
+  "chef_tip": "Bułkę na słupki pokrój dzień wcześniej albo podsusz przez kilka minut w piekarniku w 100°C. Świeża pije tłuszcz i zamiast chrupać, robi się gumowata.",
+  "make_ahead": "Sznycle możesz uformować i obtoczyć do 6 godzin wcześniej, a potem trzymać bez przykrycia w lodówce. Najlepsze są prosto z patelni, ale w piekarniku w 170°C z termoobiegiem po 10 minutach znowu będą chrupiące.",
+  "pairing": "Jasny lager albo woda gazowana z cytryną.",
+  "inspired_by": "restauracyjne karty z czasów PRL-u"
+ },
+ "ingredients": [
+  {"en": "For the schnitzels", "pl": "Sznycle", "items": [
+   [1, "", "white roll", "stale, about 50 g", "kajzerka", "czerstwa, ok. 50 g"],
+   [100, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [500, "g", "veal mince", "or lean minced pork", "mielona cielęcina", "albo chuda mielona wieprzowina"],
+   [2, "", "eggs", "separated", "jajka", "osobno białka i żółtka"],
+   [30, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.25, "tsp", "ground white pepper", "", "biały pieprz mielony", ""]
+  ]},
+  {"en": "For the coating", "pl": "Panierka", "items": [
+   [2, "", "white rolls", "a day old, about 50 g each", "kajzerki", "wczorajsze, po ok. 50 g"],
+   [2, "tbsp", "breadcrumbs", "", "bułka tarta", ""],
+   [80, "g", "clarified butter", "for frying", "masło klarowane", "do smażenia"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [800, "g", "potatoes", "peeled, halved", "ziemniaki", "obrane, przekrojone na pół"],
+   [1, "tsp", "fine sea salt", "for the potato water", "drobna sól morska", "do gotowania ziemniaków"],
+   [300, "g", "frozen peas", "", "groszek mrożony", ""],
+   [20, "g", "unsalted butter", "", "masło", ""],
+   [10, "g", "fresh dill", "chopped", "koperek", "posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Mix the meat", "Soak the stale roll in the milk for 10 minutes, squeeze it out and mash it. Mix with the veal, egg yolks, 30 g of soft butter, 1 tsp of salt and the white pepper. Knead for 3 minutes, until the mixture is smooth and sticky."],
+   "pl": ["Wyrób mięso", "Czerstwą kajzerkę mocz w mleku 10 minut, odciśnij i rozgnieć. Dodaj cielęcinę, żółtka, 30 g miękkiego masła, 1 łyżeczkę soli i biały pieprz. Wyrabiaj 3 minuty, aż masa będzie gładka i zacznie się kleić."]},
+  {"timer": null,
+   "en": ["Cut the bread sticks", "Slice the other 2 rolls thinly and cut the slices into matchsticks about 2 cm long and 3–5 mm thick. Spread them on a plate and mix with the breadcrumbs."],
+   "pl": ["Pokrój bułkę w słupki", "Pozostałe 2 kajzerki pokrój w cienkie kromki, a potem w słupki długości ok. 2 cm i grubości 3–5 mm. Rozsyp je na talerzu i wymieszaj z bułką tartą."]},
+  {"timer": 30,
+   "en": ["Shape, coat and chill", "With wet hands shape the meat into 4 oblong schnitzels about 1.5 cm thick. Beat the egg whites lightly with a fork and brush them over the meat. Press each schnitzel into the bread sticks on all sides. Chill for 30 minutes so that the coating holds."],
+   "pl": ["Uformuj i obtocz", "Mokrymi rękami uformuj 4 podłużne sznycle grubości około 1,5 cm. Białka lekko roztrzep widelcem i posmaruj nimi mięso. Obtocz sznycle w słupkach bułki i mocno je dociśnij z każdej strony. Wstaw do lodówki na 30 minut, wtedy panierka się nie obsypie."]},
+  {"timer": 20,
+   "en": ["Boil the potatoes", "Cover the potatoes with cold water, add 1 tsp of salt, bring to the boil and cook for 20 minutes, until tender. Drain and leave uncovered for a minute so that they steam dry."],
+   "pl": ["Ugotuj ziemniaki", "Ziemniaki zalej zimną wodą, wsyp 1 łyżeczkę soli i zagotuj. Gotuj 20 minut do miękkości, odcedź i zostaw na chwilę bez przykrycia, żeby odparowały."]},
+  {"timer": 20,
+   "en": ["Fry slowly", "Heat half the clarified butter in a large pan over medium-low heat. Fry 2 schnitzels for 5 minutes on each side, turning them once with a wide spatula. They should be deep golden and reach 74°C in the middle. Drain on kitchen paper, wipe the pan and fry the other 2 in the rest of the butter."],
+   "pl": ["Usmaż powoli", "Na dużej patelni rozgrzej połowę masła klarowanego na ogniu trochę mniejszym niż średni. Smaż 2 sznycle po 5 minut z każdej strony i obróć je tylko raz, szeroką łopatką. Mają być ciemnozłote, a w środku mieć 74°C. Osącz je na papierze, wytrzyj patelnię i na reszcie masła usmaż następne 2."]},
+  {"timer": 3,
+   "en": ["Finish the vegetables and serve", "Cook the peas in boiling water for 3 minutes, drain and toss with 20 g of butter. Scatter the dill over the potatoes and serve both with the schnitzels, while the crust is still crisp."],
+   "pl": ["Dokończ dodatki i podaj", "Groszek gotuj 3 minuty we wrzątku, odcedź i wymieszaj z 20 g masła. Ziemniaki posyp koperkiem. Podaj wszystko od razu, póki panierka jest chrupiąca."]}
+ ]
+}

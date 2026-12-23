@@ -1,0 +1,67 @@
+{
+ "slug": "kifli",
+ "category": "Starter",
+ "country": "Hungary",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 16, "rest": 105},
+ "serves": 10,
+ "kcal_est": 240,
+ "en": {
+  "title": "Kifli",
+  "subtitle": "Hungarian crescent rolls with caraway and coarse salt",
+  "cuisine": "Hungarian",
+  "tags": ["bread", "breakfast", "picnic", "lunchbox"],
+  "intro": "Every Hungarian bakery sells kifli, and most breakfasts involve one, split and buttered or dipped in cocoa. It has nothing to do with a croissant: this is a plain milk bread roll, soft inside, with a thin golden crust. A triangle of dough is rolled up tightly, which gives the crumb its layers and lets you pull it apart in a spiral.",
+  "chef_tip": "Pull gently on the point of the triangle with one hand while you roll from the wide end with the other. The tighter the roll, the clearer the layers and the better it holds its shape.",
+  "make_ahead": "Best on the day of baking. Freeze the cooled rolls and warm them from frozen for 8 minutes at 160°C fan.",
+  "pairing": "Butter and ham, or körözött, the Hungarian paprika cheese spread, and a mug of cocoa.",
+  "inspired_by": "neighbourhood bakeries in Hungary"
+ },
+ "pl": {
+  "title": "Kifli",
+  "subtitle": "Węgierskie rogale śniadaniowe z kminkiem i grubą solą",
+  "cuisine": "węgierska",
+  "tags": ["pieczywo", "na śniadanie", "na piknik", "do pudełka"],
+  "intro": "Kifli są dla Węgrów tym, czym dla nas kajzerki: rano kupuje się je w piekarni, a potem smaruje masłem albo macza w kakao. Z croissantem łączy je tylko kształt. To zwykłe mleczne pieczywo, miękkie w środku, z cienką złotą skórką. Ciasto jest ciasno zwinięte, więc gotowy rogal da się rozwijać warstwa po warstwie.",
+  "chef_tip": "Jedną ręką zwijaj trójkąt od szerokiego boku, a drugą lekko naciągaj czubek. Im ciaśniej zwiniesz, tym wyraźniejsze będą warstwy i tym lepiej rogal zachowa kształt.",
+  "make_ahead": "Najlepsze są w dniu pieczenia. Wystudzone rogale możesz zamrozić, a potem bez rozmrażania podgrzać 8 minut w 160°C z termoobiegiem.",
+  "pairing": "Masło i szynka albo körözött, czyli węgierska pasta z twarogu i papryki, do tego kubek kakao.",
+  "inspired_by": "osiedlowe piekarnie na Węgrzech"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "typ 550, i trochę do podsypania"],
+   [7, "g", "instant dried yeast", "or 20 g fresh yeast", "drożdże instant", "albo 20 g świeżych"],
+   [1, "tsp", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [290, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [50, "g", "unsalted butter", "soft", "masło", "miękkie"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [1, "", "large egg", "beaten", "duże jajko", "roztrzepane"],
+   [1, "tsp", "coarse sea salt", "", "gruba sól morska", ""],
+   [2, "tsp", "caraway seeds", "or poppy seeds", "kminek", "albo mak"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Knead the dough", "Mix the flour with the yeast, sugar and fine salt. Pour in the lukewarm milk, bring together and work in the soft butter. Knead for 10 minutes, until the dough is smooth, elastic and comes away from the bowl."],
+   "pl": ["Wyrób ciasto", "Wymieszaj mąkę z drożdżami, cukrem i drobną solą. Wlej letnie mleko, połącz i wgnieć miękkie masło. Wyrabiaj 10 minut, aż ciasto będzie gładkie, elastyczne i zacznie odchodzić od miski."]},
+  {"timer": 60,
+   "en": ["Let it rise", "Cover the bowl and leave in a warm place for about 60 minutes, until the dough has doubled in size."],
+   "pl": ["Odstaw do wyrośnięcia", "Przykryj miskę i zostaw w ciepłym miejscu na około 60 minut, aż ciasto podwoi objętość."]},
+  {"timer": 15,
+   "en": ["Divide and rest", "Divide the dough into 10 pieces of about 85 g and roll them into balls. Cover and leave for 15 minutes; rested dough is easy to stretch."],
+   "pl": ["Podziel i daj odpocząć", "Podziel ciasto na 10 kawałków po około 85 g i uformuj kulki. Przykryj i zostaw na 15 minut, wtedy ciasto łatwo się rozwałkuje."]},
+  {"timer": null,
+   "en": ["Roll up the crescents", "On a lightly floured surface roll each ball into a long triangle, about 25 cm tall and 12 cm wide at the base. Roll it up tightly from the base to the point, then roll it a little under your palms so that the ends taper. Bend into a crescent and set on two lined trays with the point underneath."],
+   "pl": ["Zwiń rogale", "Na lekko posypanym mąką blacie rozwałkuj każdą kulkę na długi trójkąt, wysoki na około 25 cm i szeroki u podstawy na 12 cm. Zwiń go ciasno od podstawy do czubka i chwilę poturlaj dłońmi, żeby końce zrobiły się cieńsze. Wygnij w rogal i ułóż na dwóch blachach z papierem, czubkiem pod spodem."]},
+  {"timer": 30,
+   "en": ["Prove again", "Cover with a cloth and leave for 30 minutes, until visibly puffed. Meanwhile heat the oven to 200°C fan."],
+   "pl": ["Odstaw jeszcze raz do wyrośnięcia", "Przykryj ściereczką i odstaw na 30 minut, aż rogale wyraźnie urosną. W tym czasie nagrzej piekarnik do 200°C z termoobiegiem."]},
+  {"timer": 16,
+   "en": ["Brush and bake", "Brush the crescents with the beaten egg and sprinkle with the coarse salt and caraway. Bake both trays for 14–16 minutes, swapping them halfway, until golden brown. Cool on a rack for at least 15 minutes."],
+   "pl": ["Posmaruj i upiecz", "Posmaruj rogale roztrzepanym jajkiem, posyp grubą solą i kminkiem. Piecz obie blachy 14–16 minut, w połowie czasu zamieniając je miejscami, aż rogale się zrumienią. Studź na kratce co najmniej 15 minut."]}
+ ]
+}

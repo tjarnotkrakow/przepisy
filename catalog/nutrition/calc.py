@@ -10,6 +10,8 @@ for f in sorted(here.glob("map-*.json")): MAP.update({k.lower().strip(): v for k
 FAT = re.compile(r"\b(oil|lard|ghee|dripping|shortening|butter)\b", re.I)
 NOTE_G = re.compile(r"(\d+(?:\.\d+)?)\s*g\b")
 FRY = re.compile(r"fry|frying", re.I)
+# (recipe, ingredient) -> share really eaten, where it differs from the usual use of that ingredient
+EATEN = {("tonkotsu-ramen", "pork back fat"): 0.3, ("krolik-w-smietanie", "buttermilk"): 0.05}   # simmered for broth; soak poured away
 
 
 def note_grams(q, note):
@@ -39,7 +41,7 @@ def nutrition(r, detail=False):
         for q, u, name, note, *_ in g["items"]:
             k = name.lower().strip(); m = MAP.get(k)
             if not m: missing.add(k); continue
-            w = grams(q, u, note, m) * m.get("eaten", 1)
+            w = grams(q, u, note, m) * EATEN.get((r["slug"], k), m.get("eaten", 1))
             # deep or shallow frying in a lot of fat: only part is absorbed by the food
             if FAT.search(k) and FRY.search(f"{k} {note} {g['en']}") and w >= 150: w *= 0.12
             per = USDA[m["fdc"]] if m.get("fdc") else m["custom"]

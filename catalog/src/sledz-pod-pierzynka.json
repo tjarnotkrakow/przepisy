@@ -1,0 +1,71 @@
+{
+ "slug": "sledz-pod-pierzynka",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 60, "rest": 480},
+ "serves": 8,
+ "kcal_est": 470,
+ "en": {
+  "title": "Herring under a blanket",
+  "subtitle": "Layered salad of herring, potato, carrot, beetroot and egg with mayonnaise",
+  "cuisine": "Polish",
+  "tags": ["fish", "salad", "make ahead", "christmas"],
+  "intro": "In a glass bowl it looks like a striped cake: silver herring, white potato, orange carrot, dark pink beetroot and yellow egg yolk on top. Similar salads are made all over Eastern Europe, and in Poland this one comes out at Christmas and New Year. Fermented cucumber and raw onion keep it from tasting sweet and heavy.",
+  "chef_tip": "All the vegetables must be cold before you grate them. Warm potatoes turn sticky and make the mayonnaise run, and the layers blur.",
+  "make_ahead": "Make it the day before serving. It keeps for 2 days in the fridge; do not leave it out on the buffet for longer than 2 hours.",
+  "pairing": "Chilled vodka or a dry sparkling wine at New Year.",
+  "inspired_by": "the Polish Christmas and New Year buffet"
+ },
+ "pl": {
+  "title": "Śledź pod pierzynką",
+  "subtitle": "Warstwowa sałatka z ziemniakami, marchewką, burakami i jajkiem",
+  "cuisine": "polska",
+  "tags": ["ryby", "sałatka", "do zrobienia wcześniej", "Boże Narodzenie"],
+  "intro": "Najładniej wygląda w szklanej misce, bo widać wszystkie warstwy: śledzia, ziemniaki, marchewkę, buraki i żółtko na wierzchu. Ogórek kiszony i cebula są tu po to, żeby buraki z majonezem nie wyszły zbyt słodkie. Sałatka musi postać w lodówce, więc zrób ją dzień przed Wigilią albo sylwestrem i masz spokój.",
+  "chef_tip": "Warzywa ścieraj dopiero, gdy są zupełnie zimne. Ciepłe ziemniaki robią się kleiste, majonez spływa i warstwy się rozmazują.",
+  "make_ahead": "Zrób ją dzień wcześniej. W lodówce postoi 2 dni, ale na stole nie trzymaj jej dłużej niż 2 godziny, bo jest w niej majonez i jajka.",
+  "pairing": "Zmrożona wódka, a w sylwestra wytrawne wino musujące.",
+  "inspired_by": "świąteczny i sylwestrowy stół"
+ },
+ "ingredients": [
+  {"en": "For the base", "pl": "Spód", "items": [
+   [400, "g", "salted herring fillets", "skinless", "solone filety śledziowe", "np. à la matjas, bez skóry"],
+   [1500, "ml", "cold water", "for soaking, in 2 changes", "zimna woda", "do moczenia, na 2 razy"],
+   [1, "", "onion", "about 100 g, finely diced", "cebula", "ok. 100 g, w drobnej kostce"],
+   [2, "", "fermented cucumbers", "about 70 g each, finely diced", "ogórki kiszone", "po ok. 70 g, w drobnej kostce"]
+  ]},
+  {"en": "For the blanket", "pl": "Pierzynka", "items": [
+   [500, "g", "beetroot", "of similar size, unpeeled", "buraki", "podobnej wielkości, nieobrane"],
+   [400, "g", "waxy potatoes", "of similar size, unpeeled", "ziemniaki sałatkowe", "podobnej wielkości, nieobrane"],
+   [3, "", "carrots", "about 100 g each, unpeeled", "marchewki", "po ok. 100 g, nieobrane"],
+   [4, "", "large eggs", "", "duże jajka", ""],
+   [250, "g", "mayonnaise", "", "majonez", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Boil the vegetables", "Put the beetroot in one pan of water and the potatoes and carrots in another. Simmer the beetroot for about 60 minutes and the potatoes and carrots for 20–25 minutes, until a knife goes in easily. Drain and leave until cold."],
+   "pl": ["Ugotuj warzywa", "Buraki gotuj w osobnym garnku około 60 minut, a ziemniaki razem z marchewkami 20–25 minut. Są gotowe, gdy nóż wchodzi w nie bez oporu. Odcedź i zostaw do całkowitego wystudzenia."]},
+  {"timer": 120,
+   "en": ["Soak the herring", "Meanwhile rinse the fillets and soak them in the cold water in the fridge for 1–2 hours, changing the water halfway through. Dry them well, remove any bones and cut into 1 cm dice."],
+   "pl": ["Wymocz śledzie", "Tymczasem opłucz filety i mocz je w lodówce w zimnej wodzie 1–2 godziny, w połowie zmień wodę. Dobrze osusz, usuń ości i pokrój w kostkę o boku 1 cm."]},
+  {"timer": 10,
+   "en": ["Boil the eggs", "Lower the eggs into boiling water and cook for 10 minutes. Cool in cold water, peel, and separate the whites from the yolks."],
+   "pl": ["Ugotuj jajka", "Włóż jajka do wrzątku i gotuj 10 minut na twardo. Przelej zimną wodą, obierz i oddziel białka od żółtek."]},
+  {"timer": null,
+   "en": ["Lay the base", "Spread the herring over the bottom of a 2.5-litre glass bowl or a 22 cm springform ring set on a plate. Scatter with the onion and the cucumbers, squeezed dry, and spread with 80 g of the mayonnaise."],
+   "pl": ["Ułóż spód", "Rozłóż śledzie na dnie szklanej miski o pojemności 2,5 litra albo w obręczy tortownicy o średnicy 22 cm ustawionej na talerzu. Posyp cebulą i odciśniętymi z soku ogórkami i posmaruj 80 g majonezu."]},
+  {"timer": null,
+   "en": ["Add potato and carrot", "Peel the potatoes and grate them coarsely straight over the base, without pressing them down. Season with half the pepper and spread with 80 g of the mayonnaise. Peel and grate the carrots and scatter them over in an even layer."],
+   "pl": ["Dodaj ziemniaki i marchewkę", "Obierz ziemniaki i zetrzyj na grubych oczkach prosto na spód, nie ugniataj. Oprósz połową pieprzu i posmaruj 80 g majonezu. Obierz i zetrzyj marchewki, rozłóż je równą warstwą."]},
+  {"timer": null,
+   "en": ["Finish with beetroot and egg", "Peel and coarsely grate the beetroot and squeeze it firmly, so that it does not leak into the layers below. Spread it over the carrots, add the rest of the pepper and cover with the remaining 90 g of mayonnaise. Grate the egg whites finely over the top, then the yolks."],
+   "pl": ["Przykryj burakami i jajkiem", "Obierz buraki, zetrzyj na grubych oczkach i mocno odciśnij, żeby sok nie zafarbował niższych warstw. Rozłóż je na marchewce, dodaj resztę pieprzu i posmaruj pozostałymi 90 g majonezu. Na wierzch zetrzyj drobno białka, potem żółtka."]},
+  {"timer": 360,
+   "en": ["Chill", "Cover and chill for at least 6 hours, or overnight. If you used a ring, run a thin knife around the edge before lifting it off. Cut down through all the layers when serving."],
+   "pl": ["Schłodź", "Przykryj i wstaw do lodówki co najmniej na 6 godzin, a najlepiej na noc. Jeśli używasz obręczy, przed zdjęciem objedź brzeg cienkim nożem. Nakładaj tak, żeby każdemu trafiły się wszystkie warstwy."]}
+ ]
+}

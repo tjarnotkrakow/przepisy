@@ -1,0 +1,59 @@
+{
+ "slug": "cwikla-z-chrzanem",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 75, "rest": 780},
+ "serves": 10,
+ "kcal_est": 50,
+ "en": {
+  "title": "Beetroot and horseradish relish (ćwikła)",
+  "subtitle": "Baked beetroot grated with fresh horseradish, lemon and a little caraway",
+  "cuisine": "Polish",
+  "tags": ["easter", "make ahead", "budget"],
+  "intro": "On the Polish Easter table ćwikła stands next to the ham, the white sausage and the roast pork. The beetroot is sweet, the horseradish makes your eyes water, and a night in the fridge brings the two together. Baking the beetroot instead of boiling it keeps the colour dark and the relish thick.",
+  "chef_tip": "Choose a hard, heavy horseradish root; a limp one has little heat left. Without a fresh root, use 120 g of plain grated horseradish from a jar and only half the lemon juice, because it is already sour.",
+  "make_ahead": "Make it at least a day ahead. It keeps for 1 week in a clean, closed jar in the fridge, though the horseradish slowly loses its strength.",
+  "pairing": "Ham, roast pork, white sausage, pâté or hard-boiled eggs.",
+  "inspired_by": "the Polish Easter table"
+ },
+ "pl": {
+  "title": "Ćwikła z chrzanem",
+  "subtitle": "Pieczone buraki ze świeżo tartym chrzanem, cytryną i odrobiną kminku",
+  "cuisine": "polska",
+  "tags": ["Wielkanoc", "do zrobienia wcześniej", "tanie"],
+  "intro": "Do szynki, białej kiełbasy i pieczonego schabu, na Wielkanoc i przez resztę roku. Świeżo tarty chrzan jest o wiele ostrzejszy niż ten ze słoika, a pieczone buraki są słodsze i mniej wodniste od gotowanych. Zrób ćwikłę dzień wcześniej, bo potrzebuje nocy w lodówce.",
+  "chef_tip": "Wybierz twardy, ciężki korzeń, bo zwiędły prawie nie jest ostry. Jeśli świeżego chrzanu nie ma, weź 120 g zwykłego tartego ze słoika i o połowę mniej soku z cytryny, bo taki chrzan jest już zakwaszony.",
+  "make_ahead": "Przygotuj ją co najmniej dzień wcześniej. W czystym, zamkniętym słoiku wytrzyma w lodówce 1 tydzień, tylko chrzan z czasem łagodnieje.",
+  "pairing": "Szynka, pieczony schab, biała kiełbasa, pasztet albo jajka na twardo.",
+  "inspired_by": "polski stół wielkanocny"
+ },
+ "ingredients": [
+  {"en": "Relish", "pl": "Ćwikła", "items": [
+   [1000, "g", "beetroot", "medium, about 150 g each, unpeeled", "buraki", "średnie, po ok. 150 g, nieobrane"],
+   [80, "g", "horseradish root", "weighed after peeling", "korzeń chrzanu", "waga po obraniu"],
+   [3, "tbsp", "lemon juice", "or white wine vinegar", "sok z cytryny", "albo ocet z białego wina"],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "ground caraway", "", "kminek mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 75,
+   "en": ["Bake the beetroot", "Heat the oven to 180°C fan. Wash the beetroot, leave the skin and root on, and wrap each one in foil. Bake for 60–75 minutes, until a thin knife goes into the middle without resistance."],
+   "pl": ["Upiecz buraki", "Nagrzej piekarnik do 180°C z termoobiegiem. Buraki umyj, nie obieraj ani nie odcinaj korzonków, i zawiń każdy w folię aluminiową. Piecz 60–75 minut, aż cienki nóż wejdzie w środek bez oporu."]},
+  {"timer": 60,
+   "en": ["Cool and grate", "Unwrap the beetroot and leave for about 1 hour, until cold. Slip off the skins (gloves help) and grate on the coarse side of the grater. If a lot of juice collects in the bowl, pour it off."],
+   "pl": ["Wystudź i zetrzyj", "Odwiń buraki i zostaw na około 1 godzinę, aż wystygną. Ściągnij skórkę, najlepiej w rękawiczkach, i zetrzyj buraki na grubych oczkach. Jeśli zbierze się dużo soku, odlej go."]},
+  {"timer": null,
+   "en": ["Grate the horseradish", "Grate the peeled horseradish on the finest side of the grater, near an open window and without leaning over the bowl. Leave it for 3–4 minutes to build up heat, then stir in the lemon juice, which fixes the strength and keeps it white."],
+   "pl": ["Zetrzyj chrzan", "Obrany chrzan zetrzyj na najdrobniejszych oczkach, najlepiej przy otwartym oknie, i nie pochylaj się nad miską. Odczekaj 3–4 minuty, aż nabierze ostrości, i wymieszaj z sokiem z cytryny. Dzięki niemu nie ściemnieje i nie straci mocy."]},
+  {"timer": null,
+   "en": ["Mix", "Add the horseradish to the beetroot with the sugar, salt and caraway and stir well. Start with two thirds of the horseradish if you are unsure how strong it is, then taste and add the rest."],
+   "pl": ["Wymieszaj", "Dodaj chrzan do buraków, wsyp cukier, sól i kminek i dobrze wymieszaj. Jeśli nie wiesz, jak mocny jest twój chrzan, zacznij od dwóch trzecich, spróbuj i dołóż resztę."]},
+  {"timer": 720,
+   "en": ["Leave overnight", "Pack the ćwikła into a clean jar, close it and put in the fridge for 12 hours. Taste before serving and add a little more lemon, sugar or salt if it needs it. Serve cold."],
+   "pl": ["Odstaw na noc", "Przełóż ćwikłę do czystego słoika, zamknij i wstaw do lodówki na 12 godzin. Przed podaniem spróbuj i w razie potrzeby dodaj trochę cytryny, cukru albo soli. Podawaj zimną."]}
+ ]
+}

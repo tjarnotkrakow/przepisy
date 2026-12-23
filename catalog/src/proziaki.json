@@ -1,0 +1,65 @@
+{
+ "slug": "proziaki",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 40, "rest": 15},
+ "serves": 6,
+ "kcal_est": 460,
+ "en": {
+  "title": "Proziaki (Podkarpacie soda flatbreads)",
+  "subtitle": "Thick kefir and soda breads from a dry pan, with garlic butter",
+  "cuisine": "Polish",
+  "tags": ["flatbread", "bread", "breakfast", "snack"],
+  "intro": "Proza is the word for baking soda in Podkarpacie, and these flatbreads are named after it. Kefir sets the soda working, so there is no yeast and no long wait: from flour to the first warm bread takes under an hour. They used to be baked straight on the iron top of the kitchen stove, and a dry, heavy pan does the same job.",
+  "chef_tip": "Keep the heat fairly low. Proziaki are thick, and on a hot pan they blacken before the middle is baked. Tear the first one open and adjust the heat if it is still doughy.",
+  "make_ahead": "Best on the day they are made. The next day warm them in a dry pan or toaster. They freeze well for 2 months.",
+  "pairing": "Cold milk or kefir, or a mug of tea with honey.",
+  "inspired_by": "country kitchens of Podkarpacie"
+ },
+ "pl": {
+  "title": "Proziaki",
+  "subtitle": "Podkarpackie placki na sodzie i kefirze z suchej patelni, z masłem czosnkowym",
+  "cuisine": "polska",
+  "tags": ["placki", "pieczywo", "na śniadanie", "przekąska"],
+  "intro": "Proza to po podkarpacku soda i stąd nazwa. Razem z kefirem spulchnia ciasto bez drożdży i bez czekania, więc pierwszy ciepły placek zjesz niecałą godzinę po wsypaniu mąki do miski. Dawniej piekło się je prosto na blasze kuchni węglowej, dziś dobrze zastępuje ją sucha patelnia z grubym dnem.",
+  "chef_tip": "Piecz na dość małym ogniu. Proziaki są grube i na zbyt gorącej patelni przypalą się, zanim środek się upiecze. Pierwszy rozerwij na próbę i w razie potrzeby zmniejsz ogień.",
+  "make_ahead": "Najlepsze są w dniu pieczenia. Następnego dnia podgrzej je na suchej patelni albo w tosterze. Można je też zamrozić na 2 miesiące.",
+  "pairing": "Zimne mleko, kefir albo herbata z miodem.",
+  "inspired_by": "wiejskie kuchnie Podkarpacia"
+ },
+ "ingredients": [
+  {"en": "For the proziaki", "pl": "Proziaki", "items": [
+   [500, "g", "plain flour", "plus extra for dusting", "mąka pszenna", "typ 500 lub 650, plus trochę do podsypywania"],
+   [1, "tsp", "bicarbonate of soda", "level", "soda oczyszczona", "płaska"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "sugar", "", "cukier", ""],
+   [1, "", "egg", "", "jajko", ""],
+   [280, "ml", "kefir", "at room temperature; or soured milk", "kefir", "w temperaturze pokojowej; może być zsiadłe mleko"]
+  ]},
+  {"en": "For the garlic butter", "pl": "Masło czosnkowe", "items": [
+   [100, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [2, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [10, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the garlic butter", "Mash the soft butter with the garlic, parsley and a pinch of salt. Leave it at room temperature so that it melts quickly on the hot bread."],
+   "pl": ["Zrób masło czosnkowe", "Utrzyj miękkie masło z czosnkiem, natką i szczyptą soli. Zostaw w temperaturze pokojowej, wtedy szybko roztopi się na gorących plackach."]},
+  {"timer": 15,
+   "en": ["Make the dough", "Sift the flour with the soda, salt and sugar. Beat the egg into the kefir, pour it in and bring together into a soft dough. Knead for only 2 minutes, until it is even but still slightly sticky; add a spoonful of flour or kefir if needed. Cover and leave for 15 minutes."],
+   "pl": ["Zagnieć ciasto", "Przesiej mąkę z sodą, dodaj sól i cukier. Roztrzep jajko z kefirem, wlej do mąki i połącz w miękkie ciasto. Zagniataj tylko 2 minuty, aż będzie jednolite, ale nadal lekko klejące. W razie potrzeby dodaj łyżkę mąki albo kefiru. Przykryj i odstaw na 15 minut."]},
+  {"timer": null,
+   "en": ["Roll and cut", "Roll out the dough on a floured worktop to a thickness of 1–1.5 cm. Cut out circles 8 cm across with a glass, or simply cut it into squares with a knife. Gather and re-roll the scraps; you should get about 12 pieces."],
+   "pl": ["Wytnij placki", "Rozwałkuj ciasto na podsypanym mąką blacie na grubość 1–1,5 cm. Wykrawaj szklanką krążki o średnicy 8 cm albo po prostu potnij ciasto nożem na kwadraty. Skrawki zagnieć i rozwałkuj jeszcze raz. Wyjdzie około 12 sztuk."]},
+  {"timer": 12,
+   "en": ["Bake in a dry pan", "Heat a heavy pan over medium-low heat without any fat. Dust off the loose flour, lay in 4–6 proziaki and bake for 5–6 minutes on each side. They should rise, turn brown in patches and sound hollow when tapped. Bake the rest in the same way."],
+   "pl": ["Upiecz na suchej patelni", "Rozgrzej patelnię z grubym dnem na dość małym ogniu, bez tłuszczu. Strzepnij z placków nadmiar mąki, połóż 4–6 sztuk i piecz po 5–6 minut z każdej strony. Mają urosnąć, miejscami mocno się zrumienić i wydawać głuchy odgłos, gdy w nie postukasz. Tak samo upiecz resztę."]},
+  {"timer": null,
+   "en": ["Serve warm", "Wrap the finished breads in a cloth so that the crust stays soft. Tear them open rather than cutting them, spread with garlic butter and serve 2 per person while they are warm."],
+   "pl": ["Podaj ciepłe", "Gotowe placki zawijaj w ściereczkę, żeby skórka nie stwardniała. Rozrywaj je, zamiast kroić, smaruj masłem czosnkowym i podawaj ciepłe, po 2 na osobę."]}
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "slug": "kotlety-jajeczne",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 40, "rest": 30},
+ "serves": 4,
+ "kcal_est": 690,
+ "en": {
+  "title": "Polish egg cutlets (kotlety jajeczne)",
+  "subtitle": "Crisp breaded patties of hard-boiled egg, chives and dill, with potatoes and chive cream",
+  "cuisine": "Polish",
+  "tags": ["eggs", "fried", "budget", "family dinner"],
+  "intro": "A Friday lunch from home kitchens and milk bars, and a good use for the eggs left after Easter. The eggs are chopped rather than mashed, so you can still see white and yolk under the crisp crumbs. Fried onion and plenty of herbs keep them from tasting plain.",
+  "chef_tip": "If the mixture falls apart in your hand, chill it for longer before you add more breadcrumbs. Too many crumbs make the cutlets dry.",
+  "make_ahead": "The breaded, uncooked cutlets keep for 1 day in the fridge, covered. Fried ones reheat well in the oven, 10 minutes at 170°C fan.",
+  "pairing": "A simple tomato or cucumber salad, and cold kefir.",
+  "inspired_by": "Polish milk bars and home kitchens"
+ },
+ "pl": {
+  "title": "Kotlety jajeczne",
+  "subtitle": "Ze szczypiorkiem i koperkiem, w chrupiącej panierce, z sosem śmietanowym i ziemniakami",
+  "cuisine": "polska",
+  "tags": ["jajka", "smażone", "tanie", "rodzinny obiad"],
+  "intro": "Piątkowy obiad z baru mlecznego i najlepszy sposób na jajka, które zostały po Wielkanocy. Jajka są posiekane, nie utarte na pastę, dlatego po przekrojeniu widać białko i żółtko. Dużo smaku daje podsmażona cebula, a szczypiorku i koperku nie ma co żałować.",
+  "chef_tip": "Masa się rozpada? Najpierw potrzymaj ją dłużej w lodówce, dopiero potem dosypuj bułki. Od nadmiaru bułki kotlety robią się suche.",
+  "make_ahead": "Surowe, obtoczone w bułce kotlety mogą czekać pod przykryciem w lodówce 1 dzień. Usmażone odgrzejesz w piekarniku: 10 minut w 170°C z termoobiegiem.",
+  "pairing": "Mizeria albo sałatka z pomidorów, do picia zimny kefir.",
+  "inspired_by": "polskie bary mleczne i kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "Cutlets", "pl": "Kotlety", "items": [
+   [9, "", "large eggs", "8 to boil, 1 raw", "dużych jajek", "8 do ugotowania, 1 surowe"],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [20, "g", "unsalted butter", "", "masło", ""],
+   [40, "g", "breadcrumbs", "for the mixture", "bułka tarta", "do masy"],
+   [15, "g", "chives", "finely snipped", "szczypiorek", "drobno posiekany"],
+   [10, "g", "fresh dill", "finely chopped", "koperek", "drobno posiekany"],
+   [0.75, "tsp", "fine sea salt", "for the mixture", "drobna sól morska", "do masy"],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "Coating and frying", "pl": "Panierka i smażenie", "items": [
+   [60, "g", "breadcrumbs", "for coating", "bułka tarta", "do obtoczenia"],
+   [80, "ml", "rapeseed oil", "", "olej rzepakowy", ""]
+  ]},
+  {"en": "Potatoes and sauce", "pl": "Ziemniaki i sos", "items": [
+   [800, "g", "potatoes", "peeled", "ziemniaki", "obrane"],
+   [1500, "ml", "water", "for the potatoes", "woda", "do ziemniaków"],
+   [1.25, "tsp", "fine sea salt", "for the potatoes and the sauce", "drobna sól morska", "do ziemniaków i sosu"],
+   [200, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [10, "g", "chives", "finely snipped", "szczypiorek", "drobno posiekany"],
+   [1, "tsp", "lemon juice", "", "sok z cytryny", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Boil the eggs", "Put 8 eggs in boiling water and cook for 10 minutes. Cool them well in cold water and peel. Meanwhile fry the onion gently in the butter for 6 minutes, until soft and pale gold, then let it cool."],
+   "pl": ["Ugotuj jajka", "Włóż 8 jajek do wrzątku i gotuj 10 minut. Dobrze wystudź w zimnej wodzie i obierz. Tymczasem smaż cebulę na maśle 6 minut na małym ogniu, aż zmięknie i lekko się zezłoci. Ostudź ją."]},
+  {"timer": 30,
+   "en": ["Mix and chill", "Chop the boiled eggs into pieces of about 5 mm. Mix with the onion, the raw egg, 40 g of breadcrumbs, 15 g of chives, the dill, ¾ tsp of salt and the pepper. Press the mixture together and chill for 30 minutes, so that the crumbs swell and bind it."],
+   "pl": ["Wymieszaj masę", "Ugotowane jajka posiekaj na kawałki wielkości około 5 mm. Wymieszaj z cebulą, surowym jajkiem, 40 g bułki tartej, 15 g szczypiorku, koperkiem, ¾ łyżeczki soli i pieprzem. Ugnieć masę i wstaw na 30 minut do lodówki, żeby bułka napęczniała i wszystko związała."]},
+  {"timer": 20,
+   "en": ["Cook the potatoes", "Cut the potatoes into even pieces, cover with 1500 ml of water, add 1 tsp of salt and boil for about 20 minutes, until tender. Drain and let them steam dry in the pan."],
+   "pl": ["Ugotuj ziemniaki", "Pokrój ziemniaki na równe kawałki, zalej 1500 ml wody, wsyp 1 łyżeczkę soli i gotuj około 20 minut do miękkości. Odcedź i odparuj w garnku."]},
+  {"timer": null,
+   "en": ["Shape and coat", "With damp hands shape 8 oval cutlets about 2 cm thick. Press the mixture together firmly, then turn each cutlet in the 60 g of breadcrumbs and pat the crumbs on."],
+   "pl": ["Uformuj kotlety", "Zwilżonymi dłońmi uformuj 8 owalnych kotletów grubości około 2 cm. Mocno ściskaj masę, żeby się trzymała. Obtocz je w 60 g bułki tartej i lekko przyklep panierkę."]},
+  {"timer": 8,
+   "en": ["Fry them", "Heat the oil in a wide frying pan until a crumb sizzles at once. Fry the cutlets over medium heat for 3–4 minutes on each side, in two batches if the pan is small, until deep golden and hot right through, as there is raw egg in the mixture. Turn them once, with a wide spatula. Drain on kitchen paper."],
+   "pl": ["Usmaż na złoto", "Rozgrzej olej na szerokiej patelni; wrzucony okruszek bułki powinien od razu skwierczeć. Smaż kotlety na średnim ogniu po 3–4 minuty z każdej strony, na małej patelni w dwóch partiach. Mają być złote i gorące także w środku, bo w masie jest surowe jajko. Przewracaj tylko raz, szeroką łopatką. Odsącz na ręczniku papierowym."]},
+  {"timer": null,
+   "en": ["Make the sauce and serve", "Stir the sour cream with 10 g of chives, the lemon juice and ¼ tsp of salt. Give each person 2 cutlets with potatoes and a good spoonful of the cold sauce."],
+   "pl": ["Zrób sos i podaj", "Wymieszaj śmietanę z 10 g szczypiorku, sokiem z cytryny i ¼ łyżeczki soli. Nałóż po 2 kotlety na osobę, dodaj ziemniaki i dużą łyżkę zimnego sosu."]}
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "slug": "szczupak-faszerowany",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 80, "cook": 130, "rest": 750},
+ "serves": 10,
+ "kcal_est": 200,
+ "en": {
+  "title": "Jewish-style stuffed pike",
+  "subtitle": "Whole pike filled with its own minced flesh, onion and challah, served cold",
+  "cuisine": "Polish",
+  "tags": ["fish", "for guests", "make ahead", "festive"],
+  "intro": "The skin comes off the pike like a stocking, the flesh is minced with onion and soaked challah, and everything goes back where it came from. This is the grand form of gefilte fish, cooked by Polish Jews for Sabbath and holidays, and it later found a place on Christmas Eve tables too. It takes patience, but it is made a day ahead and slices neatly.",
+  "chef_tip": "Never taste the raw mixture, because pike can carry tapeworm. Poach a teaspoonful in the stock for 3 minutes and check the salt and pepper on that.",
+  "make_ahead": "It has to be made a day ahead. Once cold, it keeps for 2 days in the fridge, covered, with the stock in a separate jar.",
+  "pairing": "A dry, unoaked white wine, or black tea with lemon.",
+  "inspired_by": "the cooking of Polish Jews"
+ },
+ "pl": {
+  "title": "Szczupak faszerowany po żydowsku",
+  "subtitle": "Rybia skóra wypełniona farszem ze szczupaka, cebuli i chałki, podana na zimno",
+  "cuisine": "polska",
+  "tags": ["ryby", "dla gości", "do zrobienia wcześniej", "na święta"],
+  "intro": "Skórę ściąga się ze szczupaka jak pończochę, mięso mieli z cebulą i namoczoną chałką, a potem wszystko wraca na swoje miejsce. Tak wygląda odświętna wersja gefilte fisz, którą w żydowskich domach w Polsce podawano na szabat i święta. Z czasem trafiła też na wigilijne stoły. Pracy jest sporo, ale całą robi się dzień wcześniej, a przed podaniem wystarczy pokroić rybę w plastry.",
+  "chef_tip": "Nie próbuj surowego farszu, bo szczupak bywa zarażony tasiemcem. Ugotuj łyżeczkę masy w wywarze przez 3 minuty i na niej sprawdź, czy nie brakuje soli i pieprzu.",
+  "make_ahead": "Trzeba go zrobić dzień wcześniej. Wystudzony postoi w lodówce 2 dni pod przykryciem, a wywar trzymaj osobno w słoiku.",
+  "pairing": "Wytrawne białe wino bez beczki albo herbata z cytryną.",
+  "inspired_by": "kuchnia polskich Żydów"
+ },
+ "ingredients": [
+  {"en": "For the fish and filling", "pl": "Ryba i farsz", "items": [
+   [2000, "g", "pike", "1 whole fish with its head, scaled, gutted through the smallest possible cut, gills removed", "szczupak", "1 cała ryba z głową, oskrobana, wypatroszona przez jak najmniejsze nacięcie, bez skrzeli"],
+   [150, "g", "challah", "slightly stale, or a plain wheat roll", "chałka", "lekko czerstwa, albo zwykła bułka"],
+   [350, "ml", "cold water", "200 ml for soaking, 150 ml for the filling", "zimna woda", "200 ml do namoczenia chałki, 150 ml do farszu"],
+   [2, "", "onions", "about 100 g each, finely chopped", "cebule", "po ok. 100 g, drobno posiekane"],
+   [2, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [2, "", "eggs", "", "jajka", ""],
+   [2.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "ground white pepper", "", "biały pieprz mielony", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""]
+  ]},
+  {"en": "For the stock", "pl": "Wywar", "items": [
+   [3000, "ml", "water", "", "woda", ""],
+   [3, "", "carrots", "about 100 g each", "marchewki", "po ok. 100 g"],
+   [100, "g", "parsley root", "", "korzeń pietruszki", ""],
+   [100, "g", "celeriac", "", "seler korzeniowy", ""],
+   [1, "", "onion", "about 100 g, halved, skin on", "cebula", "ok. 100 g, w łupinie, przekrojona na pół"],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [1, "tsp", "black peppercorns", "", "ziarna czarnego pieprzu", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [100, "g", "grated horseradish", "", "chrzan tarty", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Skin the pike", "Cut off the head and set it aside. Loosen the skin around the neck with a small knife, then pull it back towards the tail like a stocking, snipping the fins from the inside with scissors. Cut through the backbone just before the tail, so that the tail stays on the skin. Sew up any tears and the cut in the belly with kitchen thread."],
+   "pl": ["Zdejmij skórę", "Odetnij głowę i odłóż. Małym nożem podważ skórę dookoła karku i ściągaj ją w stronę ogona jak pończochę, a płetwy odcinaj od środka nożyczkami. Tuż przed ogonem przetnij kręgosłup, tak żeby ogon został przy skórze. Rozdarcia i nacięcie na brzuchu zaszyj nitką kuchenną."]},
+  {"timer": 40,
+   "en": ["Boil the stock", "Cut the flesh from the bones and chill it. Put the bones in a wide pan with the water, carrots, parsley root, celeriac, halved onion, bay leaves, peppercorns and 2 tsp of salt. Simmer gently for 40 minutes, strain, put the carrots in the fridge and cool the stock until lukewarm."],
+   "pl": ["Ugotuj wywar", "Oddziel mięso od ości i wstaw je do lodówki. Ości włóż do szerokiego garnka, dodaj wodę, marchewki, pietruszkę, seler, cebulę w łupinie, liście laurowe, ziarna pieprzu i 2 łyżeczki soli. Gotuj na małym ogniu 40 minut, przecedź, marchewki wstaw do lodówki, a wywar przestudź, aż będzie letni."]},
+  {"timer": 10,
+   "en": ["Make the filling", "Soften the chopped onions in the rapeseed oil over a low heat for 10 minutes and cool. Soak the challah in 200 ml of the cold water and squeeze it out. Mince the pike twice with the onions and challah, then beat in the eggs, 2½ tsp of salt, the white pepper, sugar and 150 ml of cold water until the mixture is light and sticky."],
+   "pl": ["Zrób farsz", "Posiekane cebule smaż na oleju na małym ogniu 10 minut, aż zmiękną, i wystudź. Chałkę namocz w 200 ml zimnej wody i odciśnij. Mięso szczupaka dwa razy zmiel z cebulą i chałką. Dodaj jajka, 2½ łyżeczki soli, biały pieprz, cukier i 150 ml zimnej wody. Wyrabiaj, aż masa będzie puszysta i klejąca."]},
+  {"timer": null,
+   "en": ["Fill the skin", "Fill the skin loosely with a spoon, because the filling swells as it cooks. Sew the neck opening closed. Wrap the fish in muslin and tie it at both ends. Shape any leftover filling into walnut-sized balls."],
+   "pl": ["Nafaszeruj skórę", "Nakładaj farsz łyżką, dość luźno, bo podczas gotowania spęcznieje i skóra mogłaby pęknąć. Otwór przy głowie zaszyj. Zawiń rybę w gazę i zwiąż na obu końcach. Z farszu, który został, uformuj kulki wielkości orzecha włoskiego."]},
+  {"timer": 60,
+   "en": ["Poach the fish", "Lay the pike in a fish kettle or a deep roasting tin with a lid and pour in the lukewarm stock. Heat slowly, and from the first bubbles cook covered for 60 minutes at a bare simmer; it must not boil hard. Add the head and the fish balls for the last 20 minutes. The centre of the pike should reach 74°C."],
+   "pl": ["Ugotuj szczupaka", "Ułóż szczupaka w wanience do ryb albo w głębokiej brytfannie z pokrywą i zalej letnim wywarem. Powoli podgrzewaj, a gdy pojawią się pierwsze bąbelki, przykryj i gotuj 60 minut, tak żeby wywar tylko pyrkał. Na ostatnie 20 minut dołóż głowę i kulki z farszu. Farsz w środku ryby powinien mieć 74°C."]},
+  {"timer": 750,
+   "en": ["Cool and chill", "Leave the fish in the stock off the heat for 30 minutes. Lift it carefully onto a board, unwrap it, take out the thread and cover. Chill for at least 12 hours, together with the head and the fish balls; a cold pike slices cleanly."],
+   "pl": ["Wystudź i schłodź", "Zdejmij naczynie z ognia i zostaw rybę w wywarze na 30 minut. Ostrożnie przełóż ją na deskę, odwiń, usuń nitki i przykryj. Wstaw razem z głową i kulkami do lodówki co najmniej na 12 godzin. Zimną rybę da się równo pokroić."]},
+  {"timer": 20,
+   "en": ["Reduce the stock", "Meanwhile strain the stock and boil about 1 litre of it hard for 20 minutes, until reduced by half. Cool and chill; it usually sets to a soft jelly."],
+   "pl": ["Odparuj wywar", "Tymczasem przecedź wywar, odlej około 1 litra i gotuj na dużym ogniu 20 minut, aż odparuje połowa. Wystudź i wstaw do lodówki. Zwykle ścina się w delikatną galaretkę."]},
+  {"timer": null,
+   "en": ["Slice and serve", "Cut the pike into slices 2 cm thick with a sharp, wet knife. Put it together again on a long platter with the head in place. Slice the reserved carrots and arrange them on top. Put the fish balls and the jellied stock around it and serve cold with the grated horseradish."],
+   "pl": ["Pokrój i podaj", "Ostrym, zwilżonym nożem pokrój szczupaka w plastry grubości 2 cm. Ułóż je na długim półmisku tak, żeby znów wyglądał jak cała ryba, i dołóż głowę. Na wierzchu rozłóż plasterki marchewki z wywaru, a dookoła kulki z farszu i galaretkę. Podaj na zimno, z tartym chrzanem."]}
+ ]
+}

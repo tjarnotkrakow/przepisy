@@ -1,0 +1,68 @@
+{
+ "slug": "pischinger",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 40, "cook": 10, "rest": 210},
+ "serves": 16,
+ "kcal_est": 320,
+ "en": {
+  "title": "Pischinger",
+  "subtitle": "No-bake wafer cake with chocolate and hazelnut cream and a layer of plum butter",
+  "cuisine": "Polish",
+  "tags": ["no-bake", "chocolate", "nuts", "for guests"],
+  "intro": "Oskar Pischinger was a Viennese confectioner, but his wafer torte settled in Kraków and Galicia for good, because anyone could make it at home without an oven. Thin sheets of plain wafer hold a dense cream of dark chocolate and hazelnuts. This version is made with cream instead of the raw egg yolks found in many family recipes.",
+  "chef_tip": "Spread the cream right to the edge of every sheet, since bare wafer stays dry and breaks when you cut it. If the cream stiffens too soon, stand the bowl in warm water for a minute.",
+  "make_ahead": "It needs at least 3 hours in the fridge and is even better the next day. Wrapped, it keeps in the fridge for 5 days.",
+  "pairing": "A small strong coffee, or a glass of sour cherry liqueur.",
+  "inspired_by": "Kraków and Galician home baking"
+ },
+ "pl": {
+  "title": "Pischinger",
+  "subtitle": "Andruty przełożone masą czekoladowo-orzechową i powidłami, bez pieczenia",
+  "cuisine": "polska",
+  "tags": ["bez pieczenia", "czekolada", "orzechy", "dla gości"],
+  "intro": "Wymyślił go wiedeński cukiernik Oskar Pischinger, ale w Krakowie i całej Galicji szybko zaczęto robić go w domach, bo nie potrzeba do niego piekarnika. Masa jest z gorzkiej czekolady, masła i prażonych orzechów laskowych. Zamiast surowych żółtek, które są w wielu rodzinnych przepisach, jest tu śmietanka.",
+  "chef_tip": "Rozsmaruj masę do samych brzegów, bo suchy wafel łamie się przy krojeniu. Gdyby za szybko stężała, wstaw miskę na minutę do ciepłej wody.",
+  "make_ahead": "Musi postać w lodówce co najmniej 3 godziny, a następnego dnia jest jeszcze lepszy. Zawinięty wytrzyma w lodówce 5 dni.",
+  "pairing": "Mała mocna kawa albo kieliszek wiśniówki.",
+  "inspired_by": "domowe wypieki Krakowa i Galicji"
+ },
+ "ingredients": [
+  {"en": "For the cake", "pl": "Wafle i masa", "items": [
+   [125, "g", "plain wafer sheets (andruty)", "1 pack: 5 round sheets, about 27 cm across", "andruty (wafle tortowe)", "1 opakowanie: 5 okrągłych wafli, ok. 27 cm średnicy"],
+   [150, "g", "hazelnuts", "", "orzechy laskowe", ""],
+   [100, "ml", "double cream", "", "śmietanka 36%", ""],
+   [80, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [150, "g", "dark chocolate", "60–70% cocoa, chopped", "gorzka czekolada", "60–70% kakao, posiekana"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [125, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [100, "g", "plum butter", "or blackcurrant jam", "powidła śliwkowe", "albo dżem z czarnej porzeczki"]
+  ]},
+  {"en": "For the coating", "pl": "Polewa", "items": [
+   [100, "g", "dark chocolate", "chopped", "gorzka czekolada", "posiekana"],
+   [40, "g", "unsalted butter", "", "masło", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Toast and grind the nuts", "Toast the hazelnuts in a dry pan over medium heat for 6–8 minutes, shaking often, until they smell sweet and the skins crack. Rub in a tea towel to remove most of the skins. When cold, grind finely in short bursts, so that they do not turn oily."],
+   "pl": ["Upraż i zmiel orzechy", "Praż orzechy laskowe na suchej patelni 6–8 minut na średnim ogniu, często nią potrząsając, aż zapachną, a skórki popękają. Zawiń w ściereczkę i potrzyj, większość skórek odejdzie. Zimne zmiel drobno, włączając młynek tylko na chwilę, żeby nie puściły tłuszczu."]},
+  {"timer": 30,
+   "en": ["Melt the chocolate", "Heat the cream with the sugar and salt, stirring, until the sugar has dissolved and the cream just starts to steam. Take off the heat, add the 150 g of chocolate, wait 2 minutes and stir until smooth. Cool for about 30 minutes, until no longer warm but still soft."],
+   "pl": ["Rozpuść czekoladę", "Podgrzewaj śmietankę z cukrem i solą, mieszając, aż cukier się rozpuści, a śmietanka zacznie parować. Zdejmij z ognia, wrzuć 150 g czekolady, odczekaj 2 minuty i wymieszaj na gładko. Studź około 30 minut. Ma przestać być ciepła, ale nie może stężeć."]},
+  {"timer": null,
+   "en": ["Beat the filling", "Beat the 125 g of soft butter for 4 minutes, until pale. Add the cooled chocolate one spoonful at a time, still beating, then stir in the ground hazelnuts. The cream should spread easily."],
+   "pl": ["Utrzyj masę", "125 g miękkiego masła ucieraj 4 minuty, aż zbieleje. Cały czas miksując, dodawaj po łyżce wystudzonej czekolady, a na koniec wmieszaj zmielone orzechy. Masa powinna się łatwo rozsmarowywać."]},
+  {"timer": null,
+   "en": ["Stack the wafers", "Lay a wafer on a board lined with baking paper and spread it thinly with a quarter of the cream. Repeat with the second. Spread the third with all the plum butter first, then with cream. Add the fourth, the last of the cream and the fifth wafer, smooth side up."],
+   "pl": ["Przełóż wafle", "Połóż wafel na desce wyłożonej papierem do pieczenia i cienko rozsmaruj na nim jedną czwartą masy. Tak samo zrób z drugim. Trzeci posmaruj najpierw całymi powidłami, a na nich rozłóż masę. Przykryj czwartym, rozsmaruj resztę masy i połóż piąty, gładszą stroną do góry."]},
+  {"timer": 120,
+   "en": ["Press under a weight", "Cover with baking paper, put a second board on top and weigh it down with two or three books or a litre of milk. Chill for 2 hours, so that the layers stick together and stay flat."],
+   "pl": ["Dociśnij", "Przykryj papierem do pieczenia i drugą deską, a na niej postaw karton mleka albo połóż dwie, trzy książki. Wstaw na 2 godziny do lodówki. Warstwy się skleją, a wafle nie powyginają."]},
+  {"timer": 60,
+   "en": ["Coat and cut", "Melt the 100 g of chocolate with the 40 g of butter in a bowl over barely simmering water. Pour over the top and spread down the sides. Chill for 1 hour, until set. Cut into 16 triangles with a long knife dipped in hot water and wiped dry each time."],
+   "pl": ["Oblej polewą i pokrój", "100 g czekolady rozpuść z 40 g masła w misce nad garnkiem z ledwo gotującą się wodą. Wylej na wierzch i rozprowadź po bokach. Chłodź 1 godzinę, aż polewa zastygnie. Pokrój długim nożem na 16 trójkątów. Przed każdym cięciem zanurz nóż w gorącej wodzie i wytrzyj do sucha."]}
+ ]
+}

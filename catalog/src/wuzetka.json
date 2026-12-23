@@ -1,0 +1,83 @@
+{
+ "slug": "wuzetka",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 60, "cook": 30, "rest": 270},
+ "serves": 15,
+ "kcal_est": 435,
+ "en": {
+  "title": "Wuzetka",
+  "subtitle": "Warsaw cocoa sponge with plum butter, whipped cream and dark chocolate glaze",
+  "cuisine": "Polish",
+  "tags": ["cake", "chocolate", "for guests"],
+  "intro": "The name is usually linked to the Trasa W-Z, the east–west road built through Warsaw in the late 1940s. The cake became a fixture of the city's cafés: two layers of cocoa sponge soaked with tea, a thin smear of tart plum butter and a tall layer of cream. Each square is topped with a rosette of cream and a cherry.",
+  "chef_tip": "Whip the cream and mascarpone cold, straight from the fridge, and stop as soon as the whisk leaves firm trails. A few seconds too long and it turns grainy.",
+  "make_ahead": "The sponge can be baked a day earlier and kept wrapped. The finished cake keeps for 2 days in the fridge; add the rosettes and cherries just before serving.",
+  "pairing": "A small black coffee, or tea in a glass.",
+  "inspired_by": "Warsaw cafés"
+ },
+ "pl": {
+  "title": "Wuzetka",
+  "subtitle": "Kakaowy biszkopt z powidłami, bitą śmietaną i czekoladową polewą",
+  "cuisine": "polska",
+  "tags": ["ciasto", "czekolada", "dla gości"],
+  "intro": "Nazwę najczęściej łączy się z warszawską Trasą W-Z z końca lat 40. W wuzetce najważniejsza jest śmietana: gruba warstwa, mało słodka, bez żelatyny, bo trzyma ją mascarpone. Kwaskowate powidła i biszkopt nasączony herbatą z cytryną pilnują, żeby całość nie była mdła.",
+  "chef_tip": "Śmietankę i mascarpone ubijaj prosto z lodówki. Przestań, gdy tylko trzepaczki zostawiają wyraźne ślady, bo kilka sekund dłużej wystarczy, żeby krem się zwarzył.",
+  "make_ahead": "Biszkopt możesz upiec dzień wcześniej i trzymać zawinięty w folię. Gotowe ciasto postoi 2 dni w lodówce; rozetki i wiśnie dodaj przed podaniem.",
+  "pairing": "Mała czarna albo herbata w szklance.",
+  "inspired_by": "warszawskie kawiarnie"
+ },
+ "ingredients": [
+  {"en": "For the sponge", "pl": "Biszkopt", "items": [
+   [5, "", "eggs", "at room temperature, separated", "jajek", "w temperaturze pokojowej, żółtka i białka osobno"],
+   [150, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [110, "g", "plain flour", "soft white flour", "mąka pszenna", "typ 450"],
+   [40, "g", "unsweetened cocoa powder", "", "kakao", ""],
+   [1, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For soaking and spreading", "pl": "Nasączenie i powidła", "items": [
+   [2, "tsp", "black tea", "loose leaf, or 2 bags", "czarna herbata", "liściasta albo 2 torebki"],
+   [150, "ml", "boiling water", "", "wrzątek", ""],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [200, "g", "plum butter", "", "powidła śliwkowe", ""]
+  ]},
+  {"en": "For the cream", "pl": "Krem", "items": [
+   [600, "ml", "double cream", "well chilled", "śmietanka 36%", "mocno schłodzona"],
+   [250, "g", "mascarpone", "well chilled", "mascarpone", "mocno schłodzone"],
+   [70, "g", "icing sugar", "", "cukier puder", ""]
+  ]},
+  {"en": "For the glaze and decoration", "pl": "Polewa i dekoracja", "items": [
+   [120, "g", "dark chocolate", "chopped", "gorzka czekolada", "posiekana"],
+   [100, "ml", "double cream", "", "śmietanka 36%", ""],
+   [20, "g", "unsalted butter", "", "masło", ""],
+   [75, "g", "sour cherries in syrup", "15 cherries, drained", "wiśnie w syropie", "15 sztuk, odsączonych"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Bake the sponge", "Heat the oven to 160°C fan and line the base of a 20 × 30 cm tin with baking paper; leave the sides ungreased. Whisk the egg whites with the salt until stiff, add the caster sugar a spoonful at a time, then the yolks. Sift in the flour, cocoa and baking powder and fold in gently with a spatula. Bake for 25–30 minutes, until a skewer comes out dry."],
+   "pl": ["Upiecz biszkopt", "Nagrzej piekarnik do 160°C z termoobiegiem. Dno formy 20 × 30 cm wyłóż papierem, boków nie smaruj. Ubij białka z solą na sztywno, dosypuj po łyżce drobny cukier, potem dodaj żółtka. Przesiej mąkę, kakao i proszek do pieczenia i delikatnie wmieszaj szpatułką. Piecz 25–30 minut do suchego patyczka."]},
+  {"timer": 120,
+   "en": ["Cool and slice", "Leave the sponge to cool completely, about 2 hours. Loosen the sides with a knife, take it out of the tin and cut horizontally into two even layers with a long serrated knife."],
+   "pl": ["Ostudź i przekrój", "Całkowicie wystudź biszkopt, zajmie to około 2 godzin. Oddziel go nożem od boków formy, wyjmij i przekrój w poziomie długim nożem z ząbkami na dwa równe blaty."]},
+  {"timer": null,
+   "en": ["Soak the layers", "Steep the tea in the boiling water for 5 minutes, strain, stir in the granulated sugar and lemon juice and let it cool. Put the lower layer back in the tin lined with fresh paper. Spoon half of the tea over it and spread with the plum butter."],
+   "pl": ["Nasącz blaty", "Herbatę parz we wrzątku 5 minut, przecedź, wymieszaj ze zwykłym cukrem i sokiem z cytryny i ostudź. Dolny blat włóż z powrotem do formy wyłożonej świeżym papierem. Skrop go połową herbaty i posmaruj powidłami."]},
+  {"timer": null,
+   "en": ["Whip the cream", "Put the 600 ml of cold cream, the mascarpone and icing sugar in a bowl. Whip on medium speed until thick enough to hold its shape. Put about 10 tbsp into a piping bag with a star nozzle and keep it in the fridge."],
+   "pl": ["Ubij krem", "Do miski wlej 600 ml zimnej śmietanki, dodaj mascarpone i cukier puder. Ubijaj na średnich obrotach, aż krem będzie gęsty i sztywny. Około 10 łyżek przełóż do rękawa cukierniczego z ozdobną końcówką i schowaj do lodówki."]},
+  {"timer": 120,
+   "en": ["Assemble and chill", "Spread the rest of the cream evenly over the plum butter. Sprinkle the cut side of the second layer with the remaining tea and lay it on the cream, cut side down. Press lightly and chill for 2 hours."],
+   "pl": ["Złóż ciasto", "Resztę kremu rozsmaruj równo na powidłach. Drugi blat skrop od strony przekroju pozostałą herbatą i tą stroną połóż na kremie. Lekko dociśnij i wstaw do lodówki na 2 godziny."]},
+  {"timer": 30,
+   "en": ["Glaze", "Heat the 100 ml of cream until it steams, pour it over the chocolate and butter, wait 2 minutes and stir until smooth. Cool until lukewarm but still runny, spread over the cake and chill for 30 minutes."],
+   "pl": ["Polej czekoladą", "Podgrzej 100 ml śmietanki, aż zacznie parować. Zalej nią czekoladę i masło, odczekaj 2 minuty i wymieszaj na gładko. Gdy polewa będzie letnia, ale jeszcze płynna, rozprowadź ją na cieście i chłodź 30 minut."]},
+  {"timer": null,
+   "en": ["Cut and decorate", "Lift the cake out and cut into 15 squares with a hot, dry knife, wiping it after each cut. Pipe a rosette of the reserved cream on each and top with a cherry."],
+   "pl": ["Pokrój i udekoruj", "Wyjmij ciasto z formy i pokrój na 15 kostek nożem ogrzanym w gorącej wodzie i wytartym do sucha. Po każdym cięciu wycieraj ostrze. Na każdej kostce wyciśnij rozetkę z odłożonego kremu i połóż wiśnię."]}
+ ]
+}

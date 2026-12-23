@@ -1,0 +1,67 @@
+{
+ "slug": "zupa-koperkowa",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 30, "rest": 0},
+ "serves": 4,
+ "kcal_est": 350,
+ "en": {
+  "title": "Polish dill soup",
+  "subtitle": "Pale green, lightly creamed soup with two bunches of dill and potatoes",
+  "cuisine": "Polish",
+  "tags": ["light", "weeknight", "vegetables", "potatoes"],
+  "intro": "Two whole bunches of dill go into this pot, and nothing else is allowed to compete. The stalks flavour the stock while the potatoes cook; the fronds go in at the very end, half of them blended with sour cream. That is why the soup stays green and smells of the garden rather than of hay.",
+  "chef_tip": "Dill loses its colour within minutes of boiling. If you need to reheat the soup, warm it slowly and stop well before it bubbles.",
+  "make_ahead": "Cook the base up to 2 days ahead and keep it in the fridge. Blend the dill with the cream and add it to the hot soup just before serving.",
+  "pairing": "Cold buttermilk, or a glass of apple kompot.",
+  "inspired_by": "Polish home cooking and milk bars"
+ },
+ "pl": {
+  "title": "Zupa koperkowa",
+  "subtitle": "Lekko zabielana, z ziemniakami i dwoma pęczkami koperku",
+  "cuisine": "polska",
+  "tags": ["lekkie", "na co dzień", "warzywa", "ziemniaki"],
+  "intro": "Dwa pęczki koperku na cztery talerze to nie pomyłka. Łodygi gotują się w bulionie razem z ziemniakami, a listki trafiają do garnka na samym końcu, połowa zmiksowana ze śmietaną, połowa posiekana. Dzięki temu zupa jest naprawdę zielona i pachnie ogrodem, a nie sianem.",
+  "chef_tip": "Od gotowania koperek w kilka minut szarzeje. Jeśli odgrzewasz zupę, rób to powoli i zdejmij ją z ognia, zanim zacznie bulgotać.",
+  "make_ahead": "Samą bazę bez śmietany i koperku możesz ugotować 2 dni wcześniej i trzymać w lodówce. Koperek zmiksuj ze śmietaną i dodaj do gorącej zupy tuż przed podaniem.",
+  "pairing": "Zimna maślanka albo kompot z jabłek.",
+  "inspired_by": "kuchnia domowa i bary mleczne"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [80, "g", "fresh dill", "2 large bunches", "koperek", "2 duże pęczki"],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [2, "", "carrots", "about 80 g each, in small cubes", "marchewki", "po ok. 80 g, w drobnej kostce"],
+   [80, "g", "parsley root", "or parsnip, in small cubes", "korzeń pietruszki", "w drobnej kostce"],
+   [2, "tbsp", "plain flour", "level", "mąka pszenna", "płaskie"],
+   [1200, "ml", "chicken stock", "light", "bulion drobiowy", "lekki"],
+   [400, "g", "potatoes", "in 1.5 cm cubes", "ziemniaki", "w kostce 1,5 cm"],
+   [150, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [1, "tsp", "lemon juice", "or to taste", "sok z cytryny", "albo do smaku"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Sort the dill", "Cut the thick stalks off the dill and tie them in a bundle with kitchen string. Chop the fronds roughly and keep them in two equal piles."],
+   "pl": ["Przebierz koperek", "Odetnij od koperku grube łodygi i zwiąż je nitką kuchenną w pęczek. Listki posiekaj z grubsza i podziel na dwie równe części."]},
+  {"timer": 7,
+   "en": ["Sweat the vegetables", "Melt the butter in a large pot and cook the carrots and parsley root over medium heat for 6 minutes, without browning. Dust with the flour and stir for 1 minute."],
+   "pl": ["Podduś warzywa", "W dużym garnku rozpuść masło. Dodaj marchewki i pietruszkę i duś na średnim ogniu 6 minut, nie rumieniąc. Oprósz mąką i mieszaj 1 minutę."]},
+  {"timer": 15,
+   "en": ["Cook the potatoes", "Pour in the stock a little at a time, stirring so that the flour does not clump. Add the potatoes and the bundle of stalks, bring to the boil and simmer for 15 minutes, until the potatoes are soft."],
+   "pl": ["Ugotuj ziemniaki", "Wlewaj bulion stopniowo, cały czas mieszając, żeby nie zrobiły się grudki. Dodaj ziemniaki i pęczek łodyg, zagotuj i gotuj na małym ogniu 15 minut, aż ziemniaki będą miękkie."]},
+  {"timer": null,
+   "en": ["Blend the dill cream", "While the soup cooks, put the sour cream and half the chopped dill in a tall jug and blend with a stick blender until smooth and green."],
+   "pl": ["Zmiksuj koperek ze śmietaną", "Kiedy zupa się gotuje, przełóż śmietanę i połowę posiekanego koperku do wysokiego naczynia. Zmiksuj blenderem na gładki, zielony sos."]},
+  {"timer": null,
+   "en": ["Add the cream", "Take out the stalks and move the pot off the heat. Loosen the dill cream with a ladleful of hot soup, then stir it into the pot. Do not boil the soup again."],
+   "pl": ["Zabiel zupę", "Wyjmij łodygi i zdejmij garnek z ognia. Zahartuj zieloną śmietanę chochlą gorącej zupy, wlej do garnka i wymieszaj. Od tej chwili zupa nie może się już zagotować."]},
+  {"timer": null,
+   "en": ["Season and serve", "Stir in the rest of the dill and the lemon juice, season with salt and pepper and serve at once."],
+   "pl": ["Dopraw i podaj", "Wsyp resztę koperku, dodaj sok z cytryny, dopraw solą i pieprzem. Podawaj od razu, póki zupa jest zielona."]}
+ ]
+}

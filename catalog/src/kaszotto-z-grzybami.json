@@ -1,0 +1,72 @@
+{
+ "slug": "kaszotto-z-grzybami",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 55, "rest": 30},
+ "serves": 4,
+ "kcal_est": 530,
+ "en": {
+  "title": "Pearl barley kaszotto with mushrooms",
+  "subtitle": "Pearl barley cooked like risotto, with chestnut and dried wild mushrooms",
+  "cuisine": "Polish",
+  "tags": ["mushrooms", "porridge", "comfort food", "autumn"],
+  "intro": "Kaszotto borrows its method from risotto and its flavour from a Polish larder: barley instead of rice, dried forest mushrooms instead of wine. The grains stay springy even when the sauce around them turns creamy, so there is no anxious last minute at the stove. It makes a full meatless dinner, and apart from the fresh mushrooms most of it is usually in the kitchen already.",
+  "chef_tip": "Fry the fresh mushrooms in a wide pan and leave them alone for the first few minutes. Crowded or stirred too soon, they stew in their own juice and never brown.",
+  "make_ahead": "It keeps for 3 days in the fridge and sets firm. Loosen it with a good splash of stock or water as you reheat it, and add the parsley fresh.",
+  "pairing": "Dry cider, or an amber lager with a little malt sweetness.",
+  "inspired_by": "Polish barley cooking and autumn mushroom baskets"
+ },
+ "pl": {
+  "title": "Kaszotto z pęczaku z grzybami",
+  "subtitle": "Kremowy pęczak z pieczarkami, suszonymi grzybami i tymiankiem",
+  "cuisine": "polska",
+  "tags": ["grzyby", "kasza", "comfort food", "jesień"],
+  "intro": "Gotuje się je jak risotto, tylko spokojniej: pęczak nie rozgotuje się w minutę i nawet w kremowym sosie zostaje sprężysty. Najwięcej smaku dają suszone grzyby i woda z ich moczenia, a do tego mocno zrumienione pieczarki. To porządny obiad bez mięsa: pieczarki trzeba dokupić, ale reszta zwykle i tak czeka w kuchni.",
+  "chef_tip": "Pieczarki smaż w szerokim garnku i przez pierwsze minuty ich nie ruszaj. Ściśnięte albo ciągle mieszane puszczą sok i zamiast się zrumienić, uduszą się.",
+  "make_ahead": "W lodówce wytrzyma 3 dni, ale mocno zgęstnieje. Przy odgrzewaniu dolej sporo bulionu lub wody, a natkę dodaj świeżą.",
+  "pairing": "Wytrawny cydr albo bursztynowy lager.",
+  "inspired_by": "polskie kasze i jesienne grzybobranie"
+ },
+ "ingredients": [
+  {"en": "For the kaszotto", "pl": "Kaszotto", "items": [
+   [20, "g", "dried wild mushrooms", "", "suszone grzyby leśne", ""],
+   [300, "ml", "water", "hot, for soaking the mushrooms", "woda", "gorąca, do namoczenia grzybów"],
+   [300, "g", "barley groats", "pearled (pęczak)", "pęczak", ""],
+   [900, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [400, "g", "chestnut mushrooms", "thickly sliced", "pieczarki brązowe", "pokrojone w grube plasterki"],
+   [2, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "large, finely chopped", "cebula", "duża, drobno posiekana"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [4, "", "thyme sprigs", "leaves only", "gałązki tymianku", "same listki"]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [50, "g", "hard cheese", "mature, made with microbial rennet, finely grated", "żółty ser", "twardy, dojrzewający, na podpuszczce mikrobiologicznej, drobno starty"],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the dried mushrooms", "Pour 300 ml of hot water over the dried mushrooms and leave for 30 minutes. Lift them out and chop them finely. Strain the liquid through a coffee filter or a very fine sieve and keep it."],
+   "pl": ["Namocz grzyby", "Zalej suszone grzyby 300 ml gorącej wody i odstaw na 30 minut. Wyjmij je i drobno posiekaj. Wodę przecedź przez filtr do kawy albo bardzo gęste sitko i zachowaj."]},
+  {"timer": null,
+   "en": ["Rinse the barley", "Rinse the barley in a sieve until the water runs almost clear, then let it drain. Bring the stock to the boil in a small pan and keep it hot on the lowest heat."],
+   "pl": ["Przepłucz pęczak", "Płucz pęczak na sicie, aż woda będzie prawie czysta, i zostaw do odcieknięcia. W małym garnku zagotuj bulion i trzymaj go gorącego na najmniejszym ogniu."]},
+  {"timer": 10,
+   "en": ["Brown the mushrooms", "Heat 1 tablespoon of oil with 20 g of butter in a wide, heavy pan over high heat. Add the chestnut mushrooms and fry for about 10 minutes, stirring only now and then, until their juice has gone and they are well browned. Season with salt and pepper and tip onto a plate."],
+   "pl": ["Zrumień pieczarki", "W szerokim garnku z grubym dnem rozgrzej 1 łyżkę oleju z 20 g masła. Wrzuć pieczarki i smaż na dużym ogniu około 10 minut, mieszając tylko od czasu do czasu, aż sok odparuje, a one porządnie się zrumienią. Dopraw solą i pieprzem, przełóż na talerz."]},
+  {"timer": 7,
+   "en": ["Start the base", "Lower the heat to medium, add the second tablespoon of oil and soften the onion for 5 minutes. Stir in the garlic, thyme, chopped wild mushrooms and barley and fry for 2 minutes, until the grains are glossy."],
+   "pl": ["Podsmaż cebulę z kaszą", "Zmniejsz ogień do średniego, wlej drugą łyżkę oleju i szklij cebulę 5 minut. Dodaj czosnek, tymianek, posiekane grzyby i pęczak. Smaż jeszcze 2 minuty, aż ziarna zaczną się błyszczeć."]},
+  {"timer": 35,
+   "en": ["Add the stock", "Pour in the mushroom liquid and let it bubble until almost gone. Add the hot stock a ladleful or two at a time and stir often, waiting until most of it has been absorbed before adding more. After about 35 minutes the barley should be tender with a little spring, in a loose, creamy sauce. If the stock runs out first, carry on with hot water."],
+   "pl": ["Podlewaj bulionem", "Wlej wodę z grzybów i gotuj, aż prawie cała odparuje. Potem dolewaj po jednej lub dwie chochle gorącego bulionu i często mieszaj; następną porcję dodaj, gdy kasza wchłonie poprzednią. Po około 35 minutach pęczak powinien być miękki, ale sprężysty, w luźnym, kremowym sosie. Jeśli bulion skończy się wcześniej, dolej wrzątku."]},
+  {"timer": 3,
+   "en": ["Finish and serve", "Take the pan off the heat and stir in the browned mushrooms, the remaining 30 g of butter and the cheese. Cover for 3 minutes, taste for salt and pepper, add the parsley and serve straight away."],
+   "pl": ["Dokończ i podaj", "Zdejmij garnek z ognia. Wmieszaj pieczarki, pozostałe 30 g masła i ser, przykryj na 3 minuty. Spróbuj, dopraw solą i pieprzem, dodaj natkę i od razu podawaj."]}
+ ]
+}

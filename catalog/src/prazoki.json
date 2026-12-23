@@ -1,0 +1,67 @@
+{
+ "slug": "prazoki",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 45, "rest": 0},
+ "serves": 4,
+ "kcal_est": 730,
+ "en": {
+  "title": "Prażoki with cracklings and onion",
+  "subtitle": "Potatoes beaten with steamed rye flour, served with pork cracklings",
+  "cuisine": "Polish",
+  "tags": ["potatoes", "comfort food", "budget", "pork"],
+  "intro": "Rye flour goes on top of the boiled potatoes, steams under the lid and is then beaten in with a wooden spoon. The result is heavier than mash and lighter than a dumpling, with a faint taste of bread. Around Sieradz and Łódź it is scooped out with a spoon dipped in fat, covered with cracklings and eaten with cold soured milk.",
+  "chef_tip": "Beat hard and fast while everything is very hot; that is when the lumps disappear. A solid wooden spoon and somebody to hold the pot are more use than a mixer, which turns potatoes to glue.",
+  "make_ahead": "Best straight from the pot. Leftovers keep for 2 days in the fridge: slice the cold prażoki and fry them in lard until they have a brown crust.",
+  "pairing": "The kefir on the table is enough; stewed sauerkraut goes well on the side.",
+  "inspired_by": "village cooking around Sieradz and Łódź"
+ },
+ "pl": {
+  "title": "Prażoki",
+  "subtitle": "Ziemniaki ubite z zaparzoną mąką żytnią, ze skwarkami i cebulą",
+  "cuisine": "polska",
+  "tags": ["ziemniaki", "comfort food", "tanie", "wieprzowina"],
+  "intro": "Mąkę sypie się na ugotowane ziemniaki, zaparza pod pokrywką, a potem wszystko ubija drewnianą łyżką. Prażoki są cięższe od purée, lżejsze od klusek i przez mąkę żytnią smakują trochę chlebem. W Sieradzkiem i pod Łodzią nabiera się je łyżką maczaną w tłuszczu, polewa skwarkami i popija zsiadłym mlekiem.",
+  "chef_tip": "Ubijaj szybko i mocno, póki masa jest gorąca, bo wtedy grudki znikają najłatwiej. Przyda się solidna drewniana łyżka i ktoś do trzymania garnka. Mikser odpada, zrobi z ziemniaków klej.",
+  "make_ahead": "Najlepsze są prosto z garnka. Resztę trzymaj w lodówce do 2 dni, pokrój w plastry i odsmaż na smalcu na rumiano.",
+  "pairing": "Kefir w zupełności wystarczy. Do prażoków pasuje też duszona kiszona kapusta.",
+  "inspired_by": "wiejska kuchnia Sieradzkiego i okolic Łodzi"
+ },
+ "ingredients": [
+  {"en": "For the prażoki", "pl": "Prażoki", "items": [
+   [1200, "g", "floury potatoes", "peeled weight", "ziemniaki mączyste", "waga po obraniu"],
+   [100, "g", "rye flour", "or plain wheat flour", "mąka żytnia", "typ 720; może być też pszenna"],
+   [2, "tsp", "fine sea salt", "for the cooking water", "drobna sól morska", "do gotowania"]
+  ]},
+  {"en": "For the topping", "pl": "Okrasa", "items": [
+   [150, "g", "pork back fat", "unsmoked or smoked, cut into small cubes", "słonina", "świeża lub wędzona, pokrojona w drobną kostkę"],
+   [3, "", "onions", "diced", "cebule", "pokrojone w kostkę"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [800, "ml", "kefir", "cold, or soured milk (zsiadłe mleko)", "kefir", "zimny, albo zsiadłe mleko"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 25,
+   "en": ["Boil the potatoes", "Cut the potatoes into even pieces, put them in a heavy pan with the salt and just cover with water. Boil for 20–25 minutes, until they are completely soft."],
+   "pl": ["Ugotuj ziemniaki", "Pokrój ziemniaki na równe kawałki, włóż do garnka z grubym dnem, posól i zalej wodą tylko tyle, żeby je przykryła. Gotuj 20–25 minut, aż będą zupełnie miękkie."]},
+  {"timer": 15,
+   "en": ["Render the cracklings", "Meanwhile, cook the back fat in a frying pan over medium-low heat for about 15 minutes, stirring now and then, until the cubes are golden and crisp. Lift them out and leave the fat in the pan."],
+   "pl": ["Wytop skwarki", "W tym czasie wytapiaj słoninę na patelni, na dość małym ogniu, około 15 minut. Mieszaj od czasu do czasu, aż skwarki będą złote i chrupiące. Wyjmij je, a tłuszcz zostaw na patelni."]},
+  {"timer": 12,
+   "en": ["Fry the onions", "Fry the onions in the hot fat over medium heat for 10–12 minutes, until golden brown. Season with pepper and keep warm."],
+   "pl": ["Zrumień cebulę", "Smaż cebulę na gorącym tłuszczu 10–12 minut, na średnim ogniu, aż będzie złotobrązowa. Dopraw pieprzem i trzymaj w cieple."]},
+  {"timer": 10,
+   "en": ["Steam the flour", "Pour the potato water into a jug, leaving about 150 ml in the pan. Heap the flour over the potatoes without stirring and make a few holes down to the bottom with the handle of a wooden spoon, so that the steam can rise. Cover and leave over the lowest heat for 10 minutes; if you smell scorching, add a splash of the potato water."],
+   "pl": ["Zaparz mąkę", "Zlej wodę z ziemniaków do dzbanka, ale w garnku zostaw około 150 ml. Wsyp mąkę na ziemniaki i nie mieszaj. Trzonkiem drewnianej łyżki zrób w niej kilka dziur aż do dna, żeby para mogła przejść. Przykryj i trzymaj 10 minut na najmniejszym ogniu. Jeśli poczujesz, że się przypala, podlej odrobiną odlanej wody."]},
+  {"timer": 5,
+   "en": ["Beat until smooth", "Mash everything in the pan, then beat with a wooden spoon for about 5 minutes over very low heat. The mass should be thick, shiny and free of dry flour. Loosen it with the reserved potato water, a spoonful at a time, if it is too stiff to stir."],
+   "pl": ["Ubij masę", "Rozgnieć wszystko tłuczkiem prosto w garnku, a potem ubijaj drewnianą łyżką około 5 minut na bardzo małym ogniu. Masa ma być gęsta, lśniąca i bez śladu suchej mąki. Jeśli nie da się jej mieszać, dolewaj po łyżce wody z ziemniaków."]},
+  {"timer": null,
+   "en": ["Shape and serve", "Dip a tablespoon in the onion fat and scoop out big oval pieces of the hot mass onto warm plates, dipping the spoon again each time. Top with the onions, their fat and the cracklings. Serve with cups of cold kefir."],
+   "pl": ["Nałóż i podaj", "Maczaj łyżkę w tłuszczu z cebuli i nabieraj duże, podłużne porcje gorącej masy. Układaj je na podgrzanych talerzach, polej tłuszczem z cebulą i posyp skwarkami. Podaj z kubkiem zimnego kefiru."]}
+ ]
+}

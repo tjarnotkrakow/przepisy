@@ -1,0 +1,83 @@
+{
+ "slug": "indyk-nadziewany",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 50, "cook": 190, "rest": 750},
+ "serves": 10,
+ "kcal_est": 820,
+ "en": {
+  "title": "Polish stuffed turkey",
+  "subtitle": "Roast turkey with a liver, veal, raisin and almond stuffing, basted with butter",
+  "cuisine": "Polish",
+  "tags": ["turkey", "roast", "festive", "for guests"],
+  "intro": "The stuffing is what makes this turkey Polish: chicken livers and veal bound with a milk-soaked roll, with raisins, almonds and enough nutmeg to notice. It is faintly sweet, sets firm enough to slice, and soaks up the juices of the bird from inside. A small turkey of four to five kilos is easier to roast evenly than a giant and still feeds ten.",
+  "chef_tip": "Do not guess, use a thermometer. The bird is ready only when both the thickest part of the thigh and the middle of the stuffing show 74°C.",
+  "make_ahead": "Salt the turkey and chop the almonds the day before. Mix the stuffing and put it in only just before roasting. Take leftover stuffing out of the bird, chill it separately and eat within 2 days; it is very good cold.",
+  "pairing": "A dry white wine with some body, such as chardonnay, or dry cider.",
+  "inspired_by": "Old Polish manor-house cooking"
+ },
+ "pl": {
+  "title": "Indyk nadziewany po polsku",
+  "subtitle": "Pieczony z masłem i majerankiem, z farszem z wątróbki, cielęciny, rodzynek i migdałów",
+  "cuisine": "polska",
+  "tags": ["indyk", "pieczeń", "na święta", "dla gości"],
+  "intro": "Najlepszy w tym indyku jest farsz: wątróbka i cielęcina z bułką namoczoną w mleku, do tego rodzynki, migdały i sporo gałki muszkatołowej. Jest lekko słodki, daje się kroić w plastry, a podczas pieczenia nasiąka sosem z mięsa. Wybierz indyczkę ważącą cztery do pięciu kilogramów. Zmieści się w domowym piekarniku i wystarczy dla dziesięciu osób.",
+  "chef_tip": "Nie zgaduj, użyj termometru. Indyk jest gotowy dopiero wtedy, gdy 74°C ma i udko w najgrubszym miejscu, i sam środek farszu.",
+  "make_ahead": "Dzień wcześniej natrzyj indyka solą i posiekaj migdały. Farsz wymieszaj i włóż dopiero przed samym pieczeniem. Jeśli coś zostanie, wyjmij farsz ze środka, schowaj do lodówki osobno i zjedz w ciągu 2 dni. Na zimno, z chlebem, jest świetny.",
+  "pairing": "Białe wino o pełniejszym smaku, na przykład chardonnay, albo wytrawny cydr.",
+  "inspired_by": "kuchnia staropolska i dworska"
+ },
+ "ingredients": [
+  {"en": "For the turkey", "pl": "Indyk", "items": [
+   [4500, "g", "whole turkey", "ready to cook, fully thawed if it was frozen", "indyk (cały)", "wypatroszony; mrożony musi być całkiem rozmrożony"],
+   [2, "tbsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [100, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [400, "ml", "chicken stock", "unsalted or only lightly salted", "bulion drobiowy", "niesolony lub lekko solony"]
+  ]},
+  {"en": "For the stuffing", "pl": "Farsz", "items": [
+   [2, "", "white rolls", "stale, about 50 g each", "kajzerki", "czerstwe, po ok. 50 g"],
+   [150, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [250, "g", "chicken livers", "trimmed", "wątróbka drobiowa", "oczyszczona"],
+   [300, "g", "veal mince", "", "mielona cielęcina", ""],
+   [60, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [2, "", "eggs", "separated", "jajka", "osobno białka i żółtka"],
+   [60, "g", "raisins", "", "rodzynki", ""],
+   [60, "g", "blanched almonds", "roughly chopped", "migdały blanszowane", "grubo posiekane"],
+   [2, "tbsp", "breadcrumbs", "", "bułka tarta", ""],
+   [15, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"],
+   [0.5, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [250, "g", "lingonberry jam", "or cranberry sauce", "konfitura z borówki brusznicy", "albo żurawina ze słoika"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Salt the turkey", "The evening before, pat the turkey dry inside and out; do not rinse it. Mix 2 tbsp of salt with the marjoram and 1 tsp of pepper and rub it over the skin and inside. Leave in the fridge, loosely covered, for 12 hours."],
+   "pl": ["Natrzyj indyka", "Poprzedniego wieczoru osusz indyka ręcznikiem papierowym w środku i z wierzchu. Nie płucz go. Wymieszaj 2 łyżki soli z majerankiem i 1 łyżeczką pieprzu, natrzyj skórę i wnętrze. Wstaw do lodówki pod luźnym przykryciem na 12 godzin."]},
+  {"timer": 10,
+   "en": ["Prepare the base of the stuffing", "Take the turkey out of the fridge. Soak the rolls in the milk for 10 minutes, squeeze them out lightly and blend with the livers to a coarse paste. Beat 60 g of butter until fluffy and work in the egg yolks one at a time."],
+   "pl": ["Przygotuj bazę farszu", "Wyjmij indyka z lodówki. Bułki mocz w mleku 10 minut, lekko odciśnij i zmiksuj z wątróbką na niezbyt gładką pastę. 60 g masła utrzyj na puszystą masę, dodając po jednym żółtku."]},
+  {"timer": null,
+   "en": ["Finish the stuffing", "Mix the liver paste and the veal into the butter. Add the raisins, almonds, breadcrumbs, parsley, nutmeg, 1.5 tsp of salt and 0.5 tsp of pepper. Whisk the egg whites to soft peaks and fold them in. The mixture should be soft but hold its shape on a spoon."],
+   "pl": ["Wymieszaj farsz", "Do utartego masła dodaj pastę z wątróbki i cielęcinę, potem rodzynki, migdały, bułkę tartą, natkę, gałkę, 1,5 łyżeczki soli i 0,5 łyżeczki pieprzu. Białka ubij na niezbyt sztywną pianę i delikatnie wmieszaj. Farsz ma być miękki, ale nie powinien spływać z łyżki."]},
+  {"timer": null,
+   "en": ["Stuff and sew up", "Heat the oven to 160°C fan. Spoon some stuffing under the neck skin and the rest into the body, filling it no more than three-quarters full, because the stuffing swells. Sew up both openings with kitchen thread and tie the legs together. Rub the skin with half of the 100 g of butter."],
+   "pl": ["Nadziej i zaszyj", "Nagrzej piekarnik do 160°C z termoobiegiem. Trochę farszu włóż pod skórę szyi, resztę do środka, najwyżej do trzech czwartych objętości, bo farsz urośnie. Zaszyj oba otwory nicią kuchenną i zwiąż nogi. Natrzyj skórę połową ze 100 g masła."]},
+  {"timer": 180,
+   "en": ["Roast and baste", "Set the turkey breast side up in a roasting tin, pour in the stock and cover with foil. Put it in the oven at once and roast for 2 hours. Take off the foil, spread with the remaining butter and roast for about 1 hour more, basting every 15 minutes. The thigh and the centre of the stuffing must both reach at least 74°C; if they have not, keep roasting."],
+   "pl": ["Piecz i polewaj", "Ułóż indyka w brytfannie piersią do góry, wlej bulion i przykryj folią aluminiową. Od razu wstaw do piekarnika i piecz 2 godziny. Zdejmij folię, posmaruj skórę resztą masła i piecz jeszcze około 1 godziny, co 15 minut polewając sosem. I udko, i środek farszu muszą mieć co najmniej 74°C. Jeśli jeszcze nie mają, piecz dalej."]},
+  {"timer": 30,
+   "en": ["Rest and make the gravy", "Move the turkey to a board, cover it loosely and rest for 30 minutes. Pour the juices into a pan, skim off the fat and boil for about 10 minutes, until you have a thin, full-flavoured gravy."],
+   "pl": ["Odstaw i zrób sos", "Przełóż indyka na deskę, przykryj luźno i zostaw na 30 minut. Sok z brytfanny przelej do rondla, zbierz tłuszcz i gotuj około 10 minut, aż sos nabierze mocnego smaku. Nie będzie gęsty."]},
+  {"timer": null,
+   "en": ["Carve", "Pull out the thread. Take off the legs, slice the breast and lift out the stuffing in large pieces, then cut it into slices. Serve each portion with stuffing, gravy and a spoonful of lingonberry jam."],
+   "pl": ["Pokrój i podaj", "Usuń nici. Odetnij udka, pierś pokrój w plastry, a farsz wyjmij w dużych kawałkach i też pokrój. Na każdy talerz nałóż mięso, farsz, sos i łyżkę konfitury z borówek."]}
+ ]
+}

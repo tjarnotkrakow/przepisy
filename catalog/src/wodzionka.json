@@ -1,0 +1,60 @@
+{
+ "slug": "wodzionka",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 18, "rest": 0},
+ "serves": 4,
+ "kcal_est": 370,
+ "en": {
+  "title": "Wodzionka (Silesian bread soup)",
+  "subtitle": "Stale bread and garlic scalded in the bowl, with lard and crisp cracklings",
+  "cuisine": "Polish",
+  "tags": ["quick", "budget", "comfort food"],
+  "intro": "Stale bread, garlic, hot fat and boiling water: that is the whole soup, and it is made in the bowl, not in the pot. In Silesia it was a way to use up the end of the loaf, and people still make it for a cold, after a late evening out or simply because they feel like it. Home-rendered fat with crisp cracklings makes a big difference.",
+  "chef_tip": "Use a proper sourdough loaf, two or three days old. Soft sliced bread turns to paste, while a dense crumb swells and still keeps its shape.",
+  "make_ahead": "Render the fat up to a week ahead and keep it in a jar in the fridge. Make the soup itself only when everyone is at the table.",
+  "pairing": "Black tea, or a small light beer. Put Maggi seasoning on the table too: many Silesians add a few drops.",
+  "inspired_by": "Silesian miners' home cooking"
+ },
+ "pl": {
+  "title": "Wodzionka",
+  "subtitle": "Śląska zupa z czerstwego chleba, czosnku i smalcu ze skwarkami",
+  "cuisine": "polska",
+  "tags": ["szybkie", "tanie", "comfort food"],
+  "intro": "Czerstwy chleb, czosnek, wrzątek i gorące „tłuste”, jak na Śląsku mówi się na smalec ze skwarkami. Wodzionki się nie gotuje, tylko zalewa w misce i na chwilę przykrywa. Kiedyś była sposobem na resztkę bochenka, dziś robi się ją na przeziębienie, po późnym powrocie do domu albo po prostu z ochoty. Słoninę wytop sam, bo dużo zależy tu od chrupiących skwarek.",
+  "chef_tip": "Weź porządny chleb na zakwasie, dwu- lub trzydniowy. Miękki, krojony z torebki rozpadnie się na papkę, a zwarty napęcznieje i zostanie w kawałkach.",
+  "make_ahead": "Smalec ze skwarkami możesz wytopić nawet tydzień wcześniej i trzymać w słoiku w lodówce. Samą zupę zalewaj dopiero wtedy, gdy wszyscy siedzą przy stole.",
+  "pairing": "Herbata albo małe jasne piwo. Postaw na stole maggi, bo wielu Ślązaków dolewa kilka kropel.",
+  "inspired_by": "kuchnia śląskich familoków"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [120, "g", "pork back fat", "cut into 5 mm cubes", "słonina", "pokrojona w kostkę 5 mm"],
+   [240, "g", "rye bread", "stale; a wheat and rye loaf is fine", "chleb żytni", "czerstwy, może być mieszany"],
+   [4, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "dried marjoram", "optional", "suszony majeranek", "jeśli lubisz"],
+   [0.5, "tsp", "black pepper", "freshly ground", "czarny pieprz mielony", "świeżo mielony"],
+   [1400, "ml", "boiling water", "or hot meat stock, then use less salt", "wrzątek", "albo gorący rosół, wtedy daj mniej soli"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Render the fat", "Put the back fat in a cold frying pan and set it over a low to medium heat. Let it melt for about 15 minutes, stirring now and then, until the cubes are golden and crisp. Keep the fat warm."],
+   "pl": ["Wytop słoninę", "Wrzuć słoninę na zimną patelnię i postaw na małym lub średnim ogniu. Wytapiaj około 15 minut, od czasu do czasu mieszając, aż skwarki będą złote i chrupiące. Trzymaj tłuszcz w cieple."]},
+  {"timer": null,
+   "en": ["Cut the bread", "Cut the bread, crust and all, into 2 cm cubes. If it is still fresh, dry the cubes in the oven at 150°C fan for 10 minutes. Divide between 4 deep bowls that hold at least 500 ml each."],
+   "pl": ["Pokrój chleb", "Pokrój chleb ze skórką w kostkę 2 cm. Świeży podsusz 10 minut w piekarniku w 150°C z termoobiegiem. Rozłóż kostki do 4 głębokich misek, każda na co najmniej 500 ml."]},
+  {"timer": null,
+   "en": ["Crush the garlic", "Chop the garlic, sprinkle it with the salt and crush it to a paste with the flat of the knife. Put a quarter of the paste in each bowl, with the marjoram and pepper."],
+   "pl": ["Rozetrzyj czosnek", "Posiekaj czosnek, posyp solą i rozetrzyj płaską stroną noża na pastę. Do każdej miski włóż jedną czwartą pasty, dodaj majeranek i pieprz."]},
+  {"timer": 3,
+   "en": ["Pour on the water", "Spoon the hot fat and cracklings over the bread, keeping back a few cracklings. Pour about 350 ml of boiling water into each bowl. Cover with a plate and leave for 3 minutes."],
+   "pl": ["Zalej wrzątkiem", "Polej chleb gorącym tłuszczem ze skwarkami, kilka skwarek zostaw do posypania. Do każdej miski wlej około 350 ml wrzątku prosto z czajnika, przykryj talerzem i zostaw na 3 minuty."]},
+  {"timer": null,
+   "en": ["Stir and serve", "Stir once from the bottom to spread the garlic, taste for salt and scatter with the remaining cracklings. Eat at once, while the bread is soft at the edges but still whole."],
+   "pl": ["Zamieszaj i podaj", "Zamieszaj raz od dna, żeby rozprowadzić czosnek, i sprawdź, czy nie brakuje soli. Posyp odłożonymi skwarkami. Jedz od razu, póki chleb jest miękki, ale jeszcze się nie rozpadł."]}
+ ]
+}

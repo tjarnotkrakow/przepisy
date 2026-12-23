@@ -1,0 +1,83 @@
+{
+ "slug": "barszcz-bialy",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 60, "rest": 7200},
+ "serves": 6,
+ "kcal_est": 630,
+ "en": {
+  "title": "White borscht (barszcz biały)",
+  "subtitle": "Easter soup soured with wheat starter, with white sausage, egg and horseradish",
+  "cuisine": "Polish",
+  "tags": ["fermented", "easter", "eggs", "festive"],
+  "intro": "Żurek is made with rye, white borscht with wheat, which gives it a paler colour and a softer sourness. The starter is just flour, water and garlic left on the worktop for five days. White sausage poaches in a bacon broth, cream goes in at the end, and the soup comes to the Easter table with an egg in every bowl.",
+  "chef_tip": "In a hurry, use 500 ml of bottled white borscht starter and check on the label that it is made from wheat flour. Many bottles hold the same rye starter as żurek.",
+  "make_ahead": "The strained starter keeps for 7 days in a closed jar in the fridge. The soup without eggs and cream keeps for 2 days with the sausage in it.",
+  "pairing": "Bread kvass or a light lager.",
+  "inspired_by": "the Polish Easter table"
+ },
+ "pl": {
+  "title": "Barszcz biały",
+  "subtitle": "Na domowym zakwasie pszennym, z białą kiełbasą, jajkiem i chrzanem",
+  "cuisine": "polska",
+  "tags": ["z kiszonką", "Wielkanoc", "jajka", "na święta"],
+  "intro": "W wielu domach barszcz biały i żurek to jedno i to samo, ale różnica jest prosta: żurek kisi się na mące żytniej, barszcz na pszennej. Barszcz jest przez to jaśniejszy i łagodniejszy. Zakwas nastaw pięć dni wcześniej, roboty jest przy nim na kwadrans. Reszta to boczek, biała kiełbasa, czosnek, majeranek i chrzan.",
+  "chef_tip": "Nie masz pięciu dni? Kup 500 ml gotowego zakwasu na barszcz biały, ale przeczytaj etykietę. W wielu butelkach jest mąka żytnia, czyli po prostu żurek.",
+  "make_ahead": "Gotowy zakwas postoi 7 dni w lodówce, w zakręconym słoiku. Zupę z kiełbasą, ale bez jajek i śmietanki, możesz ugotować 2 dni wcześniej.",
+  "pairing": "Kwas chlebowy albo jasny lager.",
+  "inspired_by": "wielkanocne śniadanie"
+ },
+ "ingredients": [
+  {"en": "For the wheat starter", "pl": "Zakwas pszenny", "items": [
+   [80, "g", "wholemeal flour", "wheat", "mąka pszenna pełnoziarnista", "typ 1850 lub 2000"],
+   [600, "ml", "warm water", "boiled and cooled to lukewarm", "ciepła woda", "przegotowana, letnia"],
+   [3, "", "garlic cloves", "lightly crushed", "ząbki czosnku", "lekko zgniecione"],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [2, "", "allspice berries", "", "ziarna ziela angielskiego", ""]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [150, "g", "smoked bacon", "in small cubes", "wędzony boczek", "w drobnej kostce"],
+   [1, "", "onion", "about 120 g, finely diced", "cebula", "ok. 120 g, drobno posiekana"],
+   [1500, "ml", "water", "", "woda", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [6, "", "Polish white sausages (biała kiełbasa)", "raw, about 100 g each", "białych kiełbas", "surowych, po ok. 100 g"],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [1, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [200, "ml", "whipping cream", "", "śmietanka 30%", ""],
+   [1, "tbsp", "plain flour", "level", "mąka pszenna", "płaska"],
+   [30, "g", "grated horseradish", "from a jar, plus more to serve", "chrzan tarty", "ze słoika; dodatkowo trochę do podania"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [6, "", "eggs", "", "jajek", ""],
+   [null, "", "white bread", "to serve", "chleb pszenny", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 7200,
+   "en": ["Ferment the starter", "Whisk the wholemeal flour and warm water in a scalded jar, then add the 3 crushed garlic cloves, 1 bay leaf and 2 allspice berries. Cover with a cloth and leave at 20–24°C for 5 days, stirring once a day with a clean spoon. It should smell pleasantly sour. If you see mould or it smells rotten, throw it away."],
+   "pl": ["Nastaw zakwas", "W wyparzonym słoiku rozmieszaj mąkę pełnoziarnistą z letnią wodą. Dorzuć 3 zgniecione ząbki czosnku, 1 liść laurowy i 2 ziarna ziela angielskiego. Przykryj ściereczką i trzymaj 5 dni w temperaturze 20–24°C, raz dziennie mieszając czystą łyżką. Ma pachnieć przyjemnie kwaśno. Jeśli pojawi się pleśń albo zakwas śmierdzi zgnilizną, wyrzuć go."]},
+  {"timer": 15,
+   "en": ["Fry the bacon and onion", "Put the bacon in a large pot and fry over medium heat for 10 minutes, until golden. Add the onion and cook for 5 minutes in the bacon fat, until soft but not brown."],
+   "pl": ["Podsmaż boczek z cebulą", "Boczek wrzuć do dużego garnka i smaż na średnim ogniu 10 minut, aż się wytopi i zezłoci. Dodaj cebulę i smaż jeszcze 5 minut. Ma się zeszklić, ale nie zrumienić."]},
+  {"timer": 25,
+   "en": ["Poach the sausages", "Pour in the 1500 ml of water, add 2 bay leaves and 4 allspice berries and bring to the boil. Turn the heat right down, lower in the sausages and poach for 25 minutes without boiling, until they are hot and firm right through (at least 74°C). Lift them out."],
+   "pl": ["Sparz kiełbasę", "Wlej 1500 ml wody, dodaj 2 liście laurowe i 4 ziarna ziela angielskiego, zagotuj. Zmniejsz ogień do minimum, włóż kiełbasy i parz 25 minut. Woda ma parować, ale nie wrzeć, inaczej osłonki popękają. W środku kiełbasa powinna mieć co najmniej 74°C. Wyjmij ją."]},
+  {"timer": 9,
+   "en": ["Boil the eggs", "While the sausages poach, boil the eggs for 9 minutes. Cool them in cold water, peel and halve."],
+   "pl": ["Ugotuj jajka", "Kiedy kiełbasa się parzy, ugotuj jajka na twardo: 9 minut od zagotowania wody. Ostudź w zimnej wodzie, obierz i przekrój na pół."]},
+  {"timer": 10,
+   "en": ["Add the starter", "Fish the bay leaves, allspice and garlic out of the starter and stir up the flour from the bottom. Pour two thirds of it into the hot broth in a thin stream, stirring. Simmer for 10 minutes, taste, and add the rest if the soup is not sour enough."],
+   "pl": ["Wlej zakwas", "Z zakwasu wyłów czosnek i przyprawy, a mąkę, która osiadła na dnie, dobrze rozmieszaj. Dwie trzecie wlej cienkim strumieniem do gorącego wywaru, cały czas mieszając. Gotuj 10 minut na małym ogniu i spróbuj. Jeśli zupa jest za mało kwaśna, dolej resztę."]},
+  {"timer": 3,
+   "en": ["Add the cream", "Whisk the cream with the plain flour until smooth, then loosen it with a ladleful of hot soup. Pour it into the pot with the garlic, marjoram and horseradish and simmer for 3 minutes. Remove the bay leaves and allspice, then season with salt and pepper."],
+   "pl": ["Zabiel i dopraw", "Śmietankę roztrzep z mąką pszenną, żeby nie było grudek, i zahartuj chochlą gorącej zupy. Wlej do garnka, dodaj czosnek, majeranek i chrzan, gotuj 3 minuty. Wyjmij liście i ziele angielskie, dopraw solą i pieprzem."]},
+  {"timer": null,
+   "en": ["Serve", "Slice the sausages thickly and warm them in the soup. Ladle into bowls, put two egg halves in each and serve with bread and more horseradish."],
+   "pl": ["Podaj", "Kiełbasę pokrój w grube plastry i podgrzej w zupie. Do każdego talerza włóż dwie połówki jajka. Podaj z pieczywem i dodatkowym chrzanem."]}
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "slug": "kielbasa-sloikowa",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 180, "rest": 3120},
+ "serves": 10,
+ "kcal_est": 270,
+ "en": {
+  "title": "Jar sausage (kiełbasa słoikowa)",
+  "subtitle": "Coarse pork, garlic and marjoram cooked in a jar in its own jelly",
+  "cuisine": "Polish",
+  "tags": ["pork", "make ahead", "picnic", "budget"],
+  "intro": "This is sausage without a casing, a mincer nozzle or a smokehouse: seasoned pork goes into a jar and cooks in a pan of water. It comes out firm, garlicky and surrounded by a little jelly, ready to slice on to bread. Boiling the jars on three days cooks the meat thoroughly but does not turn it into tinned food, so it lives in the fridge.",
+  "chef_tip": "Fill the jars only three quarters full and wipe the rims with a clean cloth. Meat and fat expand as they cook, and grease under the lid stops it from sealing.",
+  "make_ahead": "Keep the jars in the fridge at 4°C or below and eat them within 7 days of the last boiling, 2 days once opened. For longer storage, freeze the sausage out of the jar for up to 3 months. Never keep it in a cupboard or cellar: home boiling does not destroy botulism spores.",
+  "pairing": "Black tea at breakfast, a light lager in the evening.",
+  "inspired_by": "Polish home preserving"
+ },
+ "pl": {
+  "title": "Kiełbasa słoikowa",
+  "subtitle": "Grubo mielona wieprzowina z czosnkiem i majerankiem, gotowana w słoikach",
+  "cuisine": "polska",
+  "tags": ["wieprzowina", "do zrobienia wcześniej", "na piknik", "tanie"],
+  "intro": "Domowa wędlina dla tych, którzy nie mają jelit ani wędzarni. Mięso wyrabia się jak na białą kiełbasę, wkłada do słoików i gotuje w garnku z wodą. Po schłodzeniu daje się kroić w plastry, a wokół ma trochę galaretki. Trzykrotne gotowanie nie robi z niej konserwy, dlatego jej miejsce jest w lodówce, a nie w spiżarni.",
+  "chef_tip": "Napełniaj słoiki tylko do trzech czwartych i dokładnie wytrzyj brzegi. Mięso w czasie gotowania puszcza sok i tłuszcz, które muszą się gdzieś zmieścić, a zatłuszczony słoik się nie zamknie.",
+  "make_ahead": "Trzymaj słoiki w lodówce, w temperaturze do 4°C, i zjedz w ciągu 7 dni od ostatniego gotowania, a otwarty słoik w 2 dni. Na zapas zamroź kiełbasę wyjętą ze słoika, najwyżej na 3 miesiące. Nie stawiaj jej w spiżarni ani w piwnicy, bo domowe gotowanie nie niszczy przetrwalników laseczki jadu kiełbasianego.",
+  "pairing": "Do śniadania herbata, wieczorem jasne piwo.",
+  "inspired_by": "domowe przetwory"
+ },
+ "ingredients": [
+  {"en": "For 5 jars of 300 ml", "pl": "5 słoików po 300 ml", "items": [
+   [700, "g", "pork shoulder", "well chilled, in cubes", "łopatka wieprzowa", "mocno schłodzona, w kostce"],
+   [300, "g", "pork belly", "rindless, well chilled, in cubes", "surowy boczek", "bez skóry, mocno schłodzony, w kostce"],
+   [18, "g", "fine sea salt", "1 level tablespoon", "drobna sól morska", "1 płaska łyżka"],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [1, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [100, "ml", "cold water", "from the fridge", "zimna woda", "z lodówki"],
+   [5, "", "bay leaves", "optional, 1 for each jar", "liści laurowych", "opcjonalnie, po 1 do słoika"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "rye bread", "to serve", "chleb żytni", "do podania"],
+   [null, "", "grated horseradish", "or mustard, to serve", "chrzan tarty", "albo musztarda, do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Scald the jars", "Wash 5 jars of 300 ml and their lids in hot water, then boil them for 5 minutes and leave upside down on a clean cloth to dry and cool. Use new lids and throw away any chipped jar."],
+   "pl": ["Wyparz słoiki", "Umyj 5 słoików po 300 ml razem z zakrętkami, gotuj je 5 minut w wodzie i odwróć na czystej ściereczce, żeby wyschły i ostygły. Zakrętki weź nowe, a wyszczerbione słoiki odrzuć."]},
+  {"timer": null,
+   "en": ["Mince and knead", "Mince the shoulder and belly through a coarse plate, about 8 mm. Add the salt, garlic, marjoram and pepper and knead for 8 minutes, adding the cold water gradually, until the meat is sticky and has taken up all the liquid."],
+   "pl": ["Zmiel i wyrób mięso", "Łopatkę i boczek zmiel na grubym sitku, około 8 mm. Dodaj sól, czosnek, majeranek i pieprz. Wyrabiaj 8 minut, stopniowo dolewając zimną wodę, aż mięso wchłonie ją całą i zacznie się kleić."]},
+  {"timer": null,
+   "en": ["Fill the jars", "Put a bay leaf in each jar, if using. Pack in the meat, about 220 g per jar, pressing out air pockets with a spoon. The jars should be no more than three quarters full. Wipe the rims dry and screw on the lids."],
+   "pl": ["Napełnij słoiki", "Do każdego słoika włóż liść laurowy, jeśli go używasz. Nakładaj po około 220 g mięsa i dociskaj łyżką, żeby nie zostały puste miejsca. Słoik ma być pełny najwyżej w trzech czwartych. Wytrzyj brzegi do sucha i zakręć."]},
+  {"timer": 60,
+   "en": ["Boil on day one", "Line a deep pan with a cloth, stand the cold jars on it and pour in cold water to three quarters of their height. Bring to the boil, then cook for 60 minutes, counted from the boil, under a lid. Top up with boiling water if needed."],
+   "pl": ["Ugotuj pierwszy raz", "Na dnie wysokiego garnka połóż ściereczkę i ustaw na niej słoiki. Wlej zimną wodę do trzech czwartych ich wysokości. Zagotuj i gotuj pod przykryciem 60 minut, licząc od wrzenia. Gdy woda się wygotuje, dolej wrzątku."]},
+  {"timer": 1440,
+   "en": ["Cool and chill", "Lift out the jars with tongs and let them cool on a cloth for up to 2 hours, then put them in the fridge until the next day. The lids should be drawn down. If one has not sealed, leave that jar out of the next boilings and eat it within 3 days."],
+   "pl": ["Ostudź i wstaw do lodówki", "Wyjmij słoiki szczypcami i studź na ściereczce najwyżej 2 godziny, a potem wstaw do lodówki do następnego dnia. Wieczka powinny być wklęsłe. Słoika, który się nie zamknął, nie gotuj ponownie, tylko zjedz jego zawartość w ciągu 3 dni."]},
+  {"timer": 60,
+   "en": ["Repeat on days two and three", "On the second day start the jars again in cold water and boil for 60 minutes, then cool and chill as before. Do the same on the third day, for another 60 minutes. The full hour matters, because heat reaches the middle of cold meat slowly."],
+   "pl": ["Powtórz drugiego i trzeciego dnia", "Drugiego dnia znów wstaw słoiki do zimnej wody, zagotuj i gotuj 60 minut, ostudź i schowaj do lodówki. Trzeciego dnia zrób to samo, także przez 60 minut. Nie skracaj tego czasu, bo zimne mięso w słoiku nagrzewa się powoli."]},
+  {"timer": 240,
+   "en": ["Slice and serve", "After the last boiling, cool the jars as before and chill for at least 4 hours. Stand a jar in hot water for a moment, slide out the sausage and slice it with its jelly. Serve on rye bread with horseradish. If a lid bulges, or the contents spurt or smell wrong, throw the jar away without tasting."],
+   "pl": ["Pokrój i podaj", "Po ostatnim gotowaniu ostudź słoiki tak jak poprzednio i wstaw do lodówki na co najmniej 4 godziny. Wstaw słoik na chwilę do gorącej wody, wysuń kiełbasę i pokrój ją razem z galaretką. Podaj na chlebie, z chrzanem. Jeśli wieczko jest wybrzuszone, zawartość tryska przy otwieraniu albo dziwnie pachnie, wyrzuć słoik bez próbowania."]}
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "slug": "tymbaliki-drobiowe",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 80, "rest": 270},
+ "serves": 8,
+ "kcal_est": 170,
+ "en": {
+  "title": "Chicken in aspic (tymbaliki)",
+  "subtitle": "Individual jellies with egg, peas, sweetcorn and carrot",
+  "cuisine": "Polish",
+  "tags": ["chicken", "for guests", "make ahead", "party"],
+  "intro": "These little moulds appear on Polish buffets at Christmas, Easter and every name day in between. The better the stock, the better the jelly, so the chicken cooks gently on the bone and only a measured amount of gelatine is added. Turned out, they show egg and vegetables on top and should wobble, not bounce.",
+  "chef_tip": "Weigh the gelatine: 22 g for 750 ml of liquid holds its shape after unmoulding yet stays soft. More than that gives a rubbery jelly.",
+  "make_ahead": "Make them the day before. They keep for 2 days in the fridge, covered; turn them out just before serving.",
+  "pairing": "Chilled dry white wine, or sparkling water with lemon.",
+  "inspired_by": "Polish name-day buffets"
+ },
+ "pl": {
+  "title": "Tymbaliki drobiowe",
+  "subtitle": "Kurczak w galarecie, z jajkiem, groszkiem, kukurydzą i marchewką",
+  "cuisine": "polska",
+  "tags": ["kurczak", "dla gości", "do zrobienia wcześniej", "na imprezę"],
+  "intro": "Bez tymbalików trudno sobie wyobrazić imieniny u cioci. Smak robi tu rosół, dlatego kurczak gotuje się powoli i z kością, a żelatyny jest tylko tyle, ile trzeba. Galaretka ma stać na talerzu i lekko drżeć, a nie odbijać się od widelca.",
+  "chef_tip": "Żelatynę odważ, nie syp na oko. 22 g na 750 ml płynu wystarczy, żeby tymbaliki trzymały kształt, a galaretka nie była gumowa.",
+  "make_ahead": "Zrób je dzień wcześniej. Pod przykryciem wytrzymają w lodówce 2 dni. Z foremek wyjmuj dopiero przed podaniem.",
+  "pairing": "Schłodzone białe wino wytrawne albo woda gazowana z cytryną.",
+  "inspired_by": "imieninowy zimny bufet"
+ },
+ "ingredients": [
+  {"en": "For the chicken stock", "pl": "Rosół", "items": [
+   [800, "g", "chicken legs", "bone in", "ćwiartki z kurczaka", "z kością"],
+   [1500, "ml", "cold water", "", "zimna woda", ""],
+   [2, "", "carrots", "about 200 g in total, peeled", "marchewki", "razem ok. 200 g, obrane"],
+   [80, "g", "parsley root", "or parsnip", "korzeń pietruszki", "albo pasternak"],
+   [80, "g", "celeriac", "", "seler korzeniowy", ""],
+   [1, "", "onion", "about 100 g, halved", "cebula", "ok. 100 g, przekrojona na pół"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [6, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the jellies", "pl": "Tymbaliki", "items": [
+   [22, "g", "powdered gelatine", "", "żelatyna w proszku", ""],
+   [100, "ml", "cold water", "", "zimna woda", ""],
+   [2, "", "eggs", "", "jajka", ""],
+   [80, "g", "frozen peas", "", "groszek mrożony", ""],
+   [80, "g", "tinned sweetcorn", "drained", "kukurydza z puszki", "odsączona"],
+   [5, "g", "flat-leaf parsley", "small leaves", "natka pietruszki", "małe listki"],
+   [1, "", "lemon", "cut into 8 wedges, to serve", "cytryna", "pokrojona w ósemki, do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Cook the stock", "Put the chicken in a pan with the 1500 ml cold water, bring slowly to the boil and skim. Add the carrots, parsley root, celeriac, onion, bay leaves, allspice, peppercorns and salt. Simmer very gently for 60 minutes; do not let it boil hard or the jelly will be cloudy."],
+   "pl": ["Ugotuj rosół", "Zalej ćwiartki 1500 ml zimnej wody, powoli zagotuj i zbierz szumowiny. Dodaj marchewki, pietruszkę, seler, cebulę, liście laurowe, ziele angielskie, pieprz i sól. Gotuj 60 minut na najmniejszym ogniu, żeby rosół tylko pyrkał, bo inaczej zmętnieje."]},
+  {"timer": 9,
+   "en": ["Prepare the eggs and peas", "Boil the eggs for 9 minutes, cool in cold water, peel and cut 4 neat slices from the middle of each. Cook the peas in boiling water for 2–3 minutes and rinse in cold water so that they stay green."],
+   "pl": ["Przygotuj jajka i groszek", "Jajka gotuj 9 minut, ostudź w zimnej wodzie, obierz i z każdego wykrój ze środka 4 ładne plasterki. Groszek wrzuć na wrzątek na 2–3 minuty i przelej zimną wodą, żeby został zielony."]},
+  {"timer": null,
+   "en": ["Strain and pick", "Lift out the chicken and carrots. Strain the stock through a sieve lined with kitchen paper and skim off the fat. Take the meat off the bones, discard the skin and tear or cut the meat into small pieces. Cut the carrots into thin slices."],
+   "pl": ["Przecedź i obierz", "Wyjmij kurczaka i marchewki. Rosół przecedź przez sitko wyłożone papierowym ręcznikiem i zbierz z niego tłuszcz. Mięso oddziel od kości i skóry i podziel na małe kawałki. Marchewki pokrój w cienkie plasterki."]},
+  {"timer": 10,
+   "en": ["Dissolve the gelatine", "Sprinkle the gelatine over 100 ml cold water and leave for 10 minutes to swell. Measure 650 ml stock, heat it until steaming but not boiling, and stir in the gelatine until it has dissolved. Taste for salt: the jelly should be well seasoned."],
+   "pl": ["Rozpuść żelatynę", "Wsyp żelatynę do 100 ml zimnej wody i zostaw na 10 minut, żeby napęczniała. Odmierz 650 ml rosołu i mocno go podgrzej, ale nie gotuj. Wmieszaj żelatynę, aż całkiem się rozpuści. Spróbuj, czy nie brakuje soli, bo na zimno będzie ją słabiej czuć."]},
+  {"timer": 30,
+   "en": ["Set the decoration", "Pour 1 tbsp of the liquid into each of 8 moulds or cups of about 200 ml. Lay a parsley leaf, a slice of egg and a few carrot slices in it and chill for 30 minutes, until set. Keep the rest of the liquid at room temperature."],
+   "pl": ["Ułóż dekorację", "Do 8 foremek albo filiżanek o pojemności około 200 ml wlej po 1 łyżce płynu. Ułóż w nim listek natki, plasterek jajka i kilka plasterków marchewki. Wstaw na 30 minut do lodówki, żeby dekoracja się nie przesuwała. Resztę płynu trzymaj w temperaturze pokojowej."]},
+  {"timer": 240,
+   "en": ["Fill and chill", "Divide the chicken, peas, sweetcorn and any remaining carrot between the moulds. Pour in the liquid, which should be cool but still runny, and chill for at least 4 hours."],
+   "pl": ["Napełnij i schłodź", "Rozłóż do foremek mięso, groszek, kukurydzę i resztę marchewki. Zalej chłodnym, ale jeszcze płynnym rosołem i wstaw do lodówki na co najmniej 4 godziny."]},
+  {"timer": null,
+   "en": ["Turn out and serve", "Dip each mould in hot water for 5 seconds, loosen the edge with a knife and turn out on to a plate, decorated side up. Serve with lemon wedges."],
+   "pl": ["Wyjmij i podaj", "Zanurz foremkę na 5 sekund w gorącej wodzie, podważ brzeg nożem i odwróć na talerz, dekoracją do góry. Podaj z cytryną."]}
+ ]
+}

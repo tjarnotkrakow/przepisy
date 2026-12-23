@@ -1,0 +1,74 @@
+{
+ "slug": "zeberka-w-miodzie",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 115, "rest": 240},
+ "serves": 4,
+ "kcal_est": 980,
+ "en": {
+  "title": "Honey-roasted pork ribs",
+  "subtitle": "Mustard and marjoram marinade, a sticky honey glaze and roast potatoes on the side",
+  "cuisine": "Polish",
+  "tags": ["pork", "oven", "honey", "family dinner"],
+  "intro": "These are ribs for a Sunday when the oven can do the work. First they bake under foil with onions until the meat gives way, then they get honey and mustard and a hot blast that turns the edges dark and sticky. Marjoram and garlic stop the glaze from tasting like sweets.",
+  "chef_tip": "Keep half of the honey for the end. Under foil it only sweetens the juices; brushed on for the last 25 minutes, it makes a shiny crust.",
+  "make_ahead": "Marinate the ribs up to 24 hours ahead. You can also bake them covered a day earlier, chill them, and do only the glazing before dinner, giving them 10 more minutes to heat through.",
+  "pairing": "An amber lager or a dry cider.",
+  "inspired_by": "Polish Sunday lunch"
+ },
+ "pl": {
+  "title": "Żeberka pieczone w miodzie",
+  "subtitle": "Marynowane w musztardzie, czosnku i majeranku, z lepką glazurą i pieczonymi ziemniakami",
+  "cuisine": "polska",
+  "tags": ["wieprzowina", "z piekarnika", "miód", "rodzinny obiad"],
+  "intro": "Żeberka na niedzielę, kiedy piekarnik może popracować za ciebie. Najpierw dochodzą pod folią na cebuli, aż mięso zmięknie, potem dostają miód z musztardą i wysoką temperaturę, od której brzegi ciemnieją i robią się lepkie. Czosnek i majeranek pilnują, żeby nie było za słodko.",
+  "chef_tip": "Połowę miodu zostaw na koniec. Pod folią tylko dosłodzi sos, a rozsmarowany na ostatnie 25 minut da błyszczącą, lepką skórkę.",
+  "make_ahead": "W marynacie żeberka mogą leżeć do 24 godzin. Możesz je też dzień wcześniej upiec pod folią i schłodzić, a przed obiadem tylko zaglazurować. Dodaj wtedy 10 minut, żeby się zagrzały w środku.",
+  "pairing": "Bursztynowy lager albo wytrawny cydr.",
+  "inspired_by": "polski niedzielny obiad"
+ },
+ "ingredients": [
+  {"en": "For the ribs", "pl": "Żeberka", "items": [
+   [1400, "g", "pork ribs", "meaty spare ribs, in pieces of 2–3 bones", "żeberka wieprzowe", "mięsiste, w kawałkach po 2–3 kości"],
+   [2, "", "onions", "thickly sliced", "cebule", "pokrojone w grube plastry"],
+   [100, "ml", "water", "", "woda", ""]
+  ]},
+  {"en": "For the marinade and glaze", "pl": "Marynata i glazura", "items": [
+   [4, "tbsp", "honey", "runny", "miód", "płynny"],
+   [3, "tbsp", "wholegrain mustard", "or Polish sarepska", "musztarda z całymi ziarnami", "albo sarepska"],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [1, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1, "tbsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [1, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the potatoes", "pl": "Ziemniaki", "items": [
+   [1000, "g", "potatoes", "peeled, cut into large pieces", "ziemniaki", "obrane, pokrojone na duże kawałki"],
+   [2, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [null, "", "fine sea salt", "for the potatoes", "drobna sól morska", "do ziemniaków"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 240,
+   "en": ["Marinate the ribs", "Mix 2 tbsp honey, 2 tbsp mustard, the garlic, marjoram, paprika, 1 tbsp rapeseed oil, the 2 tsp of salt and the pepper. Rub all over the ribs, cover and put in the fridge for at least 4 hours, best overnight."],
+   "pl": ["Zamarynuj żeberka", "Wymieszaj 2 łyżki miodu, 2 łyżki musztardy, czosnek, majeranek, paprykę, 1 łyżkę oleju, 2 łyżeczki soli i pieprz. Natrzyj żeberka ze wszystkich stron, przykryj i wstaw do lodówki na co najmniej 4 godziny, a najlepiej na noc."]},
+  {"timer": 90,
+   "en": ["Bake under foil", "Heat the oven to 160°C fan. Lay the onions in a roasting tin, put the ribs on top, bone side down, and pour the water into the tin. Seal tightly with foil and bake for 90 minutes, until a fork goes into the meat easily."],
+   "pl": ["Upiecz pod folią", "Nagrzej piekarnik do 160°C z termoobiegiem. Wyłóż blaszkę cebulą, połóż na niej żeberka kośćmi do dołu i wlej na dno wodę. Szczelnie przykryj folią i piecz 90 minut, aż widelec będzie łatwo wchodził w mięso."]},
+  {"timer": 8,
+   "en": ["Parboil the potatoes", "After about 45 minutes, put the potatoes in cold salted water, bring to the boil and cook for 8 minutes. Drain, shake the pan so that the edges roughen, and toss with 2 tbsp oil and a little salt."],
+   "pl": ["Podgotuj ziemniaki", "Po około 45 minutach zalej ziemniaki zimną osoloną wodą, zagotuj i gotuj 8 minut. Odcedź i potrząśnij garnkiem, żeby brzegi się obtłukły, bo wtedy będą chrupiące. Wymieszaj z 2 łyżkami oleju i odrobiną soli."]},
+  {"timer": 25,
+   "en": ["Start the potatoes", "Spread the potatoes on a second tray and put it in the oven for the last 25 minutes of the ribs' covered time. Mix the remaining 2 tbsp honey with 1 tbsp mustard for the glaze."],
+   "pl": ["Wstaw ziemniaki", "Rozłóż ziemniaki na drugiej blaszce i wstaw do piekarnika na ostatnie 25 minut pieczenia żeberek pod folią. Resztę miodu (2 łyżki) wymieszaj z 1 łyżką musztardy, to będzie glazura."]},
+  {"timer": 25,
+   "en": ["Glaze until sticky", "Take off the foil and turn the oven up to 200°C fan. Brush the ribs with half of the glaze and roast for 25 minutes, brushing with the rest after 12 minutes. They should be dark gold and sticky. Turn the potatoes and leave them in until crisp."],
+   "pl": ["Zaglazuruj", "Zdejmij folię i zwiększ temperaturę do 200°C z termoobiegiem. Posmaruj żeberka połową glazury i piecz 25 minut, a po 12 minutach posmaruj je resztą. Mają być ciemnozłote i lepkie. Ziemniaki przewróć i zostaw w piekarniku, aż się zrumienią."]},
+  {"timer": null,
+   "en": ["Cut and serve", "Cut the ribs apart between the bones. Skim the fat from the juices in the tin and spoon the juices with the onions over the meat. Serve with the roast potatoes."],
+   "pl": ["Pokrój i podaj", "Rozetnij żeberka między kośćmi. Z sosu w blaszce zbierz tłuszcz, a resztą razem z cebulą polej mięso. Podaj z pieczonymi ziemniakami."]}
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "slug": "ogorki-malosolne",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 5, "rest": 4380},
+ "serves": 5,
+ "kcal_est": 40,
+ "en": {
+  "title": "Half-sour cucumbers (ogórki małosolne)",
+  "subtitle": "Small cucumbers in salt brine with dill, garlic and horseradish, ready in 3 days",
+  "cuisine": "Polish",
+  "tags": ["fermented", "summer", "vegan", "snack"],
+  "intro": "Three days in brine and a cucumber is neither raw nor properly sour: still green, loudly crunchy, salty at the edges and fresh in the middle. There is no vinegar, only salt, water and the bacteria that live on the skins. In July, when field cucumbers are cheap, many Polish kitchens have a jar on the go.",
+  "chef_tip": "Buy firm cucumbers with small bumps, picked that day if possible. If they have softened a little, stand them in very cold water for 2 hours before you start.",
+  "make_ahead": "Once they taste right, close the jar, put it in the fridge and eat them within 7 days. They go on souring slowly, so the last ones will be closer to full pickles.",
+  "pairing": "New potatoes with dill, bread and butter, or a cold beer.",
+  "inspired_by": "Polish summer kitchens"
+ },
+ "pl": {
+  "title": "Ogórki małosolne",
+  "subtitle": "Z koprem, czosnkiem i chrzanem, gotowe po 3 dniach",
+  "cuisine": "polska",
+  "tags": ["z kiszonką", "lato", "wegańskie", "przekąska"],
+  "intro": "Po trzech dniach są akurat: jeszcze zielone i twarde, z wierzchu słone, w środku prawie świeże. Potrzebują tylko wody, soli i kopru z baldachami, a robotę wykonują bakterie ze skórki. Dlatego nie szoruj ogórków do połysku i nie dolewaj octu.",
+  "chef_tip": "Kupuj ogórki małe, twarde, z wyraźnymi brodawkami, najlepiej zerwane tego samego dnia. Jeśli trochę zwiędły, włóż je najpierw na 2 godziny do bardzo zimnej wody.",
+  "make_ahead": "Kiedy smakują tak, jak lubisz, zakręć słój, wstaw do lodówki i zjedz w ciągu 7 dni. Dalej powoli się kiszą, więc ostatnie będą już mocno kwaśne.",
+  "pairing": "Młode ziemniaki z koperkiem, chleb z masłem albo zimne piwo.",
+  "inspired_by": "letnia kuchnia w polskich domach"
+ },
+ "ingredients": [
+  {"en": "Cucumbers", "pl": "Ogórki", "items": [
+   [10, "", "small cucumbers", "firm, about 100 g each", "ogórków gruntowych", "twardych, po ok. 100 g"],
+   [50, "g", "fresh dill", "mature stalks with flower heads", "koperek", "dojrzały, łodygi z baldachami"],
+   [5, "", "garlic cloves", "peeled and halved", "ząbków czosnku", "obranych, przekrojonych na pół"],
+   [20, "g", "horseradish root", "peeled, cut into sticks", "korzeń chrzanu", "obrany, pokrojony w słupki"],
+   [1, "", "horseradish leaf", "optional", "liść chrzanu", "opcjonalnie"],
+   [4, "", "blackcurrant leaves", "or oak or sour cherry leaves, unsprayed", "liście czarnej porzeczki", "albo dębu lub wiśni, niepryskane"]
+  ]},
+  {"en": "Brine", "pl": "Zalewa", "items": [
+   [1000, "ml", "water", "", "woda", ""],
+   [25, "g", "coarse sea salt", "non-iodised, weighed; rock salt is fine", "gruba sól morska", "niejodowana, odważona; może być kamienna"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Make the brine", "Bring the water to the boil, take it off the heat and stir in the salt until it dissolves. Leave for about 1 hour, until just warm to the touch. Weigh the salt, because a spoonful of coarse and a spoonful of fine salt are not the same amount."],
+   "pl": ["Przygotuj zalewę", "Zagotuj wodę, zdejmij z ognia i rozpuść w niej sól. Studź około 1 godziny, aż będzie letnia. Sól odważ, bo łyżka grubej i łyżka drobnej to zupełnie różne ilości."]},
+  {"timer": null,
+   "en": ["Prepare the cucumbers", "Wash the cucumbers in cold water, without scrubbing. Trim a thin slice off the blossom end, the one without a stalk, which helps them stay firm. Scald a 2-litre jar with boiling water."],
+   "pl": ["Przygotuj ogórki", "Umyj ogórki w zimnej wodzie, nie szoruj ich. Od strony kwiatu, czyli tam, gdzie nie ma ogonka, odetnij cienki plasterek, dzięki temu nie zmiękną. Słój o pojemności 2 litrów wyparz wrzątkiem."]},
+  {"timer": null,
+   "en": ["Pack the jar", "Put half the dill, garlic, horseradish root and blackcurrant leaves in the jar. Stand the cucumbers upright, packed tightly, then add the rest of the flavourings and cover with the horseradish leaf if you have one."],
+   "pl": ["Napełnij słój", "Na dno słoja włóż połowę kopru, czosnku, korzenia chrzanu i liści porzeczki. Ogórki ustaw pionowo, ciasno jeden przy drugim. Na wierzch daj resztę przypraw i przykryj liściem chrzanu, jeśli go masz."]},
+  {"timer": null,
+   "en": ["Cover with brine", "Pour in the brine so that everything is under it. Hold the cucumbers down with a small clean glass or a weight, because anything that sticks out goes mouldy. Cover with a saucer, not a tight lid: the gas has to escape. Stand the jar on a plate."],
+   "pl": ["Zalej", "Wlej tyle zalewy, żeby wszystko przykryła. Obciąż ogórki małą czystą szklanką albo kamieniem do kiszenia, bo to, co wystaje, pleśnieje. Połóż na słoju spodek i nie zakręcaj go, gaz musi mieć ujście. Podstaw talerz."]},
+  {"timer": 4320,
+   "en": ["Leave to ferment", "Keep the jar at room temperature, 20–22°C, out of the sun, for 3 days. The brine will turn cloudy and bubble, which is as it should be. Taste one after 2 days if the kitchen is hot, and leave them for 4 days if it is cool. Throw the batch away if you see mould or the cucumbers are slimy."],
+   "pl": ["Odstaw do ukiszenia", "Zostaw słój na 3 dni w temperaturze 20–22°C, z dala od słońca. Zalewa zmętnieje i zacznie bąbelkować, tak ma być. W upał spróbuj ogórka już po 2 dniach, w chłodnej kuchni poczekaj 4 dni. Jeśli pojawi się pleśń albo ogórki będą śliskie, wyrzuć całość."]},
+  {"timer": null,
+   "en": ["Chill and serve", "When the cucumbers are salty, lightly sour and still pale and firm inside, move the jar to the fridge. Serve them cold, whole or cut lengthways, 2 per person."],
+   "pl": ["Schłodź i podaj", "Kiedy ogórki są słone, lekko kwaśne, a w środku nadal jasne i jędrne, przestaw słój do lodówki. Podawaj zimne, w całości albo przekrojone wzdłuż, po 2 na osobę."]}
+ ]
+}

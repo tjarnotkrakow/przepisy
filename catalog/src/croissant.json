@@ -1,0 +1,72 @@
+{
+ "slug": "croissant",
+ "category": "Dessert",
+ "country": "France",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 90, "cook": 18, "rest": 830},
+ "serves": 12,
+ "kcal_est": 290,
+ "en": {
+  "title": "Croissant",
+  "subtitle": "Layered yeast pastry with butter, from a dough that rests overnight",
+  "cuisine": "French",
+  "tags": ["pastry", "breakfast", "brunch", "make ahead"],
+  "intro": "Twelve croissants take two days, but most of that time the dough lies in the fridge and you do something else. Three folds build thin sheets of butter and dough; in the oven the water in them turns to steam and pushes the layers apart. A good one leaves flakes all over your jumper and shows an open honeycomb when you tear it.",
+  "chef_tip": "Butter and dough must be equally firm. If the butter cracks when you roll, let the block stand for 5 minutes; if it feels greasy or shows through, put it in the fridge for 20 minutes.",
+  "make_ahead": "Freeze the shaped, unproved croissants for up to 3 weeks. Move them to the fridge the evening before, then let them prove and bake as usual.",
+  "pairing": "Café au lait, and nothing on the croissant except perhaps apricot jam.",
+  "inspired_by": "French neighbourhood bakeries"
+ },
+ "pl": {
+  "title": "Croissant",
+  "subtitle": "Maślane rogaliki z listkującego się ciasta drożdżowego, które odpoczywa przez noc",
+  "cuisine": "francuska",
+  "tags": ["wypieki", "na śniadanie", "na brunch", "do zrobienia wcześniej"],
+  "intro": "Dwanaście croissantów zajmuje dwa dni, ale przez większość tego czasu ciasto leży w lodówce i nic od ciebie nie chce. Z trzech składań powstają cienkie warstwy ciasta i masła, które w piekarniku rozpycha para. Dobry croissant kruszy się na cały sweter, a rozerwany wygląda w środku jak plaster miodu.",
+  "chef_tip": "Masło i ciasto muszą być tak samo twarde. Jeśli masło pęka przy wałkowaniu, odczekaj 5 minut. Jeśli mięknie i przebija przez ciasto, wstaw całość na 20 minut do lodówki.",
+  "make_ahead": "Uformowane, niewyrośnięte rogaliki możesz zamrozić na najwyżej 3 tygodnie. Wieczorem przełóż je do lodówki, a rano odstaw do wyrośnięcia i upiecz jak zwykle.",
+  "pairing": "Kawa z gorącym mlekiem. Do rogalika nie trzeba nic, najwyżej trochę konfitury morelowej.",
+  "inspired_by": "francuskie piekarnie osiedlowe"
+ },
+ "ingredients": [
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [400, "g", "strong white flour", "11–12% protein, plus a little for dusting", "mąka pszenna chlebowa", "albo pszenna typ 550, 11–12% białka; plus trochę do podsypania"],
+   [40, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [8, "g", "fine sea salt", "about 1.5 tsp", "drobna sól morska", "ok. 1,5 łyżeczki"],
+   [16, "g", "fresh yeast", "or 5 g instant", "świeże drożdże", "albo 5 g instant"],
+   [210, "ml", "whole milk", "cold", "mleko 3,2%", "zimne"],
+   [25, "g", "unsalted butter", "soft", "masło", "miękkie"]
+  ]},
+  {"en": "For the layers", "pl": "Warstwy masła", "items": [
+   [200, "g", "unsalted butter", "at least 82% fat, cold", "masło", "co najmniej 82% tłuszczu, zimne"]
+  ]},
+  {"en": "To glaze", "pl": "Do posmarowania", "items": [
+   [1, "", "egg", "", "jajko", ""],
+   [1, "tbsp", "whole milk", "", "mleko 3,2%", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Make the dough", "Dissolve the yeast in 210 ml milk. Add the flour, sugar, salt and 25 g soft butter and knead for about 5 minutes, just until smooth; the dough should be fairly firm. Cover and leave for 30 minutes. Press it into a flat rectangle, wrap and chill overnight, for at least 8 hours."],
+   "pl": ["Zagnieć ciasto", "Rozpuść drożdże w 210 ml mleka. Dodaj mąkę, cukier, sól i 25 g miękkiego masła i wyrabiaj około 5 minut, tylko do gładkości. Ciasto ma być dość zwarte. Przykryj na 30 minut, potem rozpłaszcz na prostokąt, zawiń w folię i wstaw na noc do lodówki, co najmniej na 8 godzin."]},
+  {"timer": null,
+   "en": ["Shape the butter block", "Lay 200 g cold butter between two sheets of baking paper. Beat it with a rolling pin and roll it into a 19 cm square of even thickness. Keep it in the fridge, but use it while it still bends without breaking."],
+   "pl": ["Uformuj płat masła", "Włóż 200 g zimnego masła między dwa arkusze papieru do pieczenia. Rozbij je wałkiem i rozwałkuj na równy kwadrat o boku 19 cm. Trzymaj w lodówce, ale w chwili użycia masło ma się zginać, a nie łamać."]},
+  {"timer": null,
+   "en": ["Enclose the butter", "On a lightly floured worktop roll the dough into a 20 × 40 cm rectangle. Put the butter on one half, fold the other half over and pinch the three open sides shut. The butter must be sealed in completely."],
+   "pl": ["Zamknij masło w cieście", "Na lekko podsypanym blacie rozwałkuj ciasto na prostokąt 20 × 40 cm. Połóż masło na jednej połowie, przykryj drugą i zlep trzy otwarte boki, żeby masło było szczelnie zamknięte."]},
+  {"timer": 150,
+   "en": ["Fold 3 times", "Roll the dough into a 20 × 50 cm strip, brush off the flour and fold it in three like a letter. Wrap and chill for 45 minutes. Turn it by 90 degrees, roll and fold in the same way and chill for another 45 minutes. Repeat a third time and then chill for 60 minutes."],
+   "pl": ["Złóż 3 razy", "Rozwałkuj ciasto na pas 20 × 50 cm, omieć z mąki i złóż na trzy, jak list. Zawiń i chłodź 45 minut. Obróć o 90 stopni, rozwałkuj i złóż tak samo, znowu chłodź 45 minut. Powtórz trzeci raz i wstaw do lodówki na 60 minut."]},
+  {"timer": null,
+   "en": ["Cut and roll", "Roll the dough into a 28 × 60 cm sheet, 4–5 mm thick. If it shrinks back, let it rest in the fridge for a while. Trim the edges and cut 12 long triangles with a base of 9 cm, pointing up and down in turn. Stretch each one gently and roll it from the base to the tip, without pressing."],
+   "pl": ["Wytnij i zwiń", "Rozwałkuj ciasto na płat 28 × 60 cm, grubości 4–5 mm. Jeśli się kurczy, włóż je na chwilę do lodówki. Wyrównaj brzegi i wytnij 12 wysokich trójkątów o podstawie 9 cm, na przemian czubkiem w górę i w dół. Każdy delikatnie rozciągnij i zwiń od podstawy do czubka, nie dociskając."]},
+  {"timer": 150,
+   "en": ["Prove", "Set the croissants on two lined trays, tips underneath. Beat the egg with 1 tbsp milk and brush them thinly, keeping off the cut edges. Leave for about 2.5 hours at 24–26°C; above 28°C the butter would melt out. They are ready when they are puffy, wobble when you shake the tray and show their layers."],
+   "pl": ["Odstaw do wyrośnięcia", "Ułóż rogaliki na dwóch blachach z papierem, czubkiem pod spód. Rozbełtaj jajko z 1 łyżką mleka i cienko je posmaruj, omijając przekrojone brzegi. Zostaw na około 2,5 godziny w 24–26°C; powyżej 28°C masło zacznie się wytapiać. Mają być napuszone, z widocznymi warstwami, i drżeć, gdy poruszysz blachą."]},
+  {"timer": 17,
+   "en": ["Bake", "Heat the oven to 190°C fan. Brush the croissants a second time and bake for 16–18 minutes, swapping the trays halfway through, until deep golden brown, also at the sides. Cool on a rack for 20 minutes so that the inside can set."],
+   "pl": ["Upiecz", "Rozgrzej piekarnik do 190°C z termoobiegiem. Posmaruj rogaliki drugi raz i piecz 16–18 minut, w połowie zamieniając blachy miejscami. Mają być mocno złotobrązowe, także po bokach. Studź na kratce 20 minut, żeby środek zdążył dojść."]}
+ ]
+}

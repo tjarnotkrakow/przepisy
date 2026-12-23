@@ -1,0 +1,74 @@
+{
+ "slug": "zupa-z-brukwi-na-gesinie",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 165, "rest": 0},
+ "serves": 6,
+ "kcal_est": 340,
+ "en": {
+  "title": "Kashubian swede soup with goose",
+  "subtitle": "Golden goose broth with strips of swede, potatoes and marjoram",
+  "cuisine": "Polish",
+  "tags": ["slow-cooked", "autumn", "winter", "vegetables"],
+  "intro": "Goose legs simmer for two hours to make a golden broth, and then swede, carrots and potatoes cook in it. Swede is slightly sweet and a little peppery, and goose is one of the few meats strong enough to stand next to it. In Kashubia this is a soup for late autumn, when the geese are ready and the swedes are lifted from the fields.",
+  "chef_tip": "Look for yellow-fleshed swede; it is sweeter than the white kind. Instead of legs you can use wings, neck and carcass, which give a fine broth but less meat, so buy about half as much again.",
+  "make_ahead": "Like most soups of this kind it is better the next day and keeps for 3 days in the fridge. The fat sets on top when it is cold: lift off the extra and save it for frying potatoes.",
+  "pairing": "Rye bread and a dark lager, or apple juice for those who prefer it.",
+  "inspired_by": "autumn goose cooking in Kashubia"
+ },
+ "pl": {
+  "title": "Zupa z brukwi na gęsinie",
+  "subtitle": "Zupa na złotym wywarze z gęsi, z brukwią, ziemniakami i majerankiem",
+  "cuisine": "polska",
+  "tags": ["długo gotowane", "jesień", "zima", "warzywa"],
+  "intro": "Nogi z gęsi gotują się powoli dwie godziny, a potem do wywaru idą brukiew, marchewka i ziemniaki. Brukiew jest słodkawa i trochę ostra, więc potrzebuje mięsa o mocnym smaku, a taka właśnie jest gęsina. Na Kaszubach gotuje się tę zupę późną jesienią, w sezonie na gęsi i brukiew.",
+  "chef_tip": "Szukaj brukwi z żółtym miąższem, bo jest słodsza od białej. Zamiast nóg możesz wziąć skrzydła, szyję i korpus. Wywar będzie równie dobry, ale mięsa mniej, więc kup ich o połowę więcej.",
+  "make_ahead": "Następnego dnia smakuje jeszcze lepiej, w lodówce postoi 3 dni. Na zimnej zupie zbierze się tłuszcz: zdejmij nadmiar i zostaw do smażenia ziemniaków.",
+  "pairing": "Żytni chleb i ciemny lager, a bez alkoholu sok jabłkowy.",
+  "inspired_by": "jesienna gęsina na Kaszubach"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [2, "", "goose legs", "about 900 g in total", "nogi z gęsi", "razem ok. 900 g"],
+   [2500, "ml", "cold water", "", "zimna woda", ""],
+   [1, "", "onion", "halved", "cebula", "przekrojona na pół"],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [5, "", "allspice berries", "", "ziaren ziela angielskiego", ""],
+   [8, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [2, "", "carrots", "sliced", "marchewki", "pokrojone w plasterki"],
+   [100, "g", "parsley root", "or parsnip, diced", "korzeń pietruszki", "pokrojony w kostkę"],
+   [100, "g", "celeriac", "diced", "seler korzeniowy", "pokrojony w kostkę"],
+   [800, "g", "swede", "yellow", "brukiew", "żółta"],
+   [1000, "ml", "boiling water", "for scalding the swede", "wrzątek", "do sparzenia brukwi"],
+   [500, "g", "potatoes", "peeled, cut into 1.5 cm cubes", "ziemniaki", "obrane, pokrojone w kostkę 1,5 cm"],
+   [1, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Make the goose broth", "Rinse the goose legs, put them in a large pot and cover with the cold water. Bring slowly to the boil and skim. Add the onion, bay leaves, allspice, peppercorns and salt, half cover and simmer over low heat for about 2 hours, until the meat comes away from the bone."],
+   "pl": ["Ugotuj wywar", "Opłucz nogi z gęsi, włóż do dużego garnka i zalej zimną wodą. Zagotuj powoli i zbierz szumowiny. Dodaj cebulę, liście laurowe, ziele angielskie, ziarna pieprzu i sól. Gotuj pod uchyloną pokrywką na małym ogniu około 2 godzin, aż mięso zacznie odchodzić od kości."]},
+  {"timer": null,
+   "en": ["Scald the swede", "Peel the swede thickly, cutting away anything woody, and slice it into strips about 1 cm thick and 4 cm long. Put them in a colander and pour over the boiling water, which takes away the bitterness."],
+   "pl": ["Sparz brukiew", "Obierz brukiew grubo i odetnij zdrewniałe części. Pokrój ją w słupki grubości około 1 cm i długości 4 cm. Przełóż na durszlak i przelej wrzątkiem, żeby pozbyć się goryczki."]},
+  {"timer": null,
+   "en": ["Strain the broth", "Lift out the legs and leave them to cool. Strain the broth, throw away the onion and spices, and spoon off most of the fat, leaving a few golden pools for flavour. Pour the broth back into the pot."],
+   "pl": ["Przecedź wywar", "Wyjmij nogi i odłóż do przestudzenia. Wywar przecedź, cebulę i przyprawy wyrzuć. Zbierz większość tłuszczu, ale zostaw trochę złotych oczek dla smaku. Przelej wywar z powrotem do garnka."]},
+  {"timer": 20,
+   "en": ["Cook the roots", "Add the carrots, parsley root, celeriac and swede to the broth. Simmer for about 20 minutes, until the swede begins to soften."],
+   "pl": ["Ugotuj warzywa", "Włóż do wywaru marchewki, pietruszkę, seler i brukiew. Gotuj na małym ogniu około 20 minut, aż brukiew zacznie mięknąć."]},
+  {"timer": 15,
+   "en": ["Add the potatoes", "Add the potatoes and cook for about 15 minutes more, until all the vegetables are soft. Swede needs longer than potatoes, which is why it goes in first."],
+   "pl": ["Dodaj ziemniaki", "Dorzuć ziemniaki i gotuj jeszcze około 15 minut, aż wszystko będzie miękkie. Brukiew idzie do garnka pierwsza, bo potrzebuje więcej czasu niż ziemniaki."]},
+  {"timer": 5,
+   "en": ["Return the meat", "Take the goose off the bones, discard the skin and pull the meat into shreds. Put it in the soup with the marjoram, sugar and pepper and heat through for 5 minutes. Taste for salt and serve."],
+   "pl": ["Dodaj mięso", "Obierz mięso z kości i skóry i podziel na kawałki. Włóż do zupy, dodaj majeranek, cukier i pieprz, podgrzewaj 5 minut. Sprawdź, czy nie brakuje soli, i podawaj."]}
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "obwarzanek-krakowski",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 30, "rest": 90},
+ "serves": 8,
+ "kcal_est": 305,
+ "en": {
+  "title": "Obwarzanek krakowski",
+  "subtitle": "Twisted, poached and baked bread rings with poppy seeds, sesame or salt",
+  "cuisine": "Polish",
+  "tags": ["bread", "snack", "street food"],
+  "intro": "On the streets of Kraków obwarzanki are sold from small carts, and by the afternoon the morning's batch is already past its best. The crust is thin and shiny, the crumb white and chewy, and the twist shows clearly under the seeds. The name is protected in the EU, so strictly speaking these are home-made relatives.",
+  "chef_tip": "Work on a bare worktop, without flour. The strands need some grip to roll out long and thin, and floury ends will not stick together.",
+  "make_ahead": "Eat them on the day they are baked. Otherwise freeze them as soon as they are cold, for up to 1 month, and warm from frozen for 5 minutes at 180°C.",
+  "pairing": "Tea or white coffee; butter is optional.",
+  "inspired_by": "the street carts of Kraków"
+ },
+ "pl": {
+  "title": "Obwarzanek krakowski",
+  "subtitle": "Skręcane kółka z ciasta drożdżowego, obgotowane i upieczone z makiem, sezamem albo solą",
+  "cuisine": "polska",
+  "tags": ["pieczywo", "przekąska", "street food"],
+  "intro": "Najlepszy jest rano, prosto z wózka: z cienką, błyszczącą skórką i białym, sprężystym środkiem. Po południu to już nie to samo, więc domowe też piecz w dniu, w którym chcesz je zjeść. Nazwa jest chroniona w Unii i prawdziwy obwarzanek krakowski powstaje tylko w Krakowie i okolicy, ale ten z własnego piekarnika smakuje bardzo podobnie.",
+  "chef_tip": "Blatu nie podsypuj mąką. Na suchym i czystym łatwiej wyturlać długie, cienkie wałeczki, a końce bez mąki dobrze się skleją.",
+  "make_ahead": "Zjedz je w dniu pieczenia. Nadwyżkę zamroź zaraz po wystudzeniu, najwyżej na 1 miesiąc, i odgrzewaj bez rozmrażania 5 minut w 180°C.",
+  "pairing": "Herbata albo kawa z mlekiem. Masło nie jest konieczne.",
+  "inspired_by": "krakowskie wózki z obwarzankami"
+ },
+ "ingredients": [
+  {"en": "Dough", "pl": "Ciasto", "items": [
+   [500, "g", "strong white flour", "type 650 or 750", "mąka pszenna chlebowa", "typ 650 lub 750"],
+   [20, "g", "fresh yeast", "or 7 g instant dried yeast", "świeże drożdże", "albo 7 g drożdży instant"],
+   [20, "g", "granulated sugar", "", "cukier", ""],
+   [250, "ml", "warm water", "about 35°C", "ciepła woda", "ok. 35°C"],
+   [40, "g", "unsalted butter", "melted and cooled", "masło", "roztopione i ostudzone"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For poaching", "pl": "Obgotowanie", "items": [
+   [2500, "ml", "water", "", "woda", ""],
+   [40, "g", "honey", "", "miód", ""]
+  ]},
+  {"en": "Topping", "pl": "Posypka", "items": [
+   [30, "g", "poppy seeds", "blue, dry", "mak", "niebieski, suchy"],
+   [30, "g", "sesame seeds", "", "sezam", ""],
+   [1, "tsp", "coarse sea salt", "", "gruba sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Knead the dough", "Crumble the yeast into the warm water, add the sugar and stir until dissolved. Pour into the flour mixed with the fine salt, add the melted butter and knead for 10 minutes. The dough should be smooth and noticeably firmer than for bread rolls."],
+   "pl": ["Zagnieć ciasto", "Drożdże rozkrusz do ciepłej wody, dodaj cukier i mieszaj, aż się rozpuszczą. Wlej do mąki wymieszanej z drobną solą, dodaj masło i wyrabiaj 10 minut. Ciasto ma być gładkie i wyraźnie twardsze niż na bułki."]},
+  {"timer": 60,
+   "en": ["Let it rise", "Cover the bowl and leave in a warm place for about 1 hour, until the dough has nearly doubled."],
+   "pl": ["Odstaw do wyrośnięcia", "Przykryj miskę i zostaw w ciepłym miejscu na około 1 godzinę, aż ciasto prawie podwoi objętość."]},
+  {"timer": 10,
+   "en": ["Divide and rest", "Knock back the dough and cut it into 16 equal pieces, about 52 g each. Roll each into a short sausage, cover with a cloth and rest for 10 minutes, so that they stretch without springing back."],
+   "pl": ["Podziel ciasto", "Odgazuj ciasto i podziel na 16 równych części, po około 52 g. Z każdej zrób krótki wałeczek. Przykryj ściereczką na 10 minut, żeby ciasto odpoczęło i potem się nie kurczyło."]},
+  {"timer": 20,
+   "en": ["Twist the rings", "Roll the pieces into thin strands 45 cm long. Lay two side by side, twist them together into a rope and close it into a ring about 14 cm across. Overlap the ends and roll them firmly against the worktop to seal. Make 8 rings and leave under a cloth for 20 minutes."],
+   "pl": ["Skręć obwarzanki", "Wyturlaj cienkie wałeczki długości 45 cm. Połóż dwa obok siebie, skręć w spiralę i zamknij w kółko o średnicy około 14 cm. Końce nałóż na siebie i mocno przeturlaj dłonią po blacie, żeby się skleiły. Zrób 8 obwarzanków i zostaw pod ściereczką na 20 minut."]},
+  {"timer": null,
+   "en": ["Poach briefly", "Heat the oven to 200°C fan and line two trays with baking paper. Bring the water and honey to a gentle simmer in a wide pan. Lower in 1–2 rings at a time and poach for 30 seconds on each side; they should float. Lift out with a slotted spoon and drain well."],
+   "pl": ["Obgotuj", "Nagrzej piekarnik do 200°C z termoobiegiem i wyłóż papierem dwie blachy. W szerokim garnku doprowadź wodę z miodem do lekkiego wrzenia. Wkładaj po 1–2 obwarzanki i gotuj po 30 sekund z każdej strony; powinny wypłynąć. Wyjmuj łyżką cedzakową i dobrze osącz."]},
+  {"timer": null,
+   "en": ["Add the topping", "Put the poppy and sesame seeds on two plates. While the rings are still wet, press the tops into the seeds: 3 into poppy, 3 into sesame. Sprinkle the last 2 with coarse salt. Set them on the trays, well apart."],
+   "pl": ["Dodaj posypkę", "Mak i sezam wysyp na dwa talerze. Jeszcze mokre obwarzanki maczaj wierzchem w posypce: 3 w maku, 3 w sezamie. Ostatnie 2 posyp grubą solą. Ułóż na blachach w dużych odstępach."]},
+  {"timer": 20,
+   "en": ["Bake", "Bake for 18–20 minutes, swapping the trays halfway through, until golden and shiny. Cool on a rack for at least 15 minutes; the crumb is still sticky straight from the oven."],
+   "pl": ["Upiecz", "Piecz 18–20 minut na złoty kolor, w połowie zamień blachy miejscami. Studź na kratce co najmniej 15 minut, bo zaraz po wyjęciu z piekarnika środek jest jeszcze kleisty."]}
+ ]
+}

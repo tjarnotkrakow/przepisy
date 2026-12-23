@@ -1,0 +1,71 @@
+{
+ "slug": "bliny-gryczane",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 30, "rest": 90},
+ "serves": 6,
+ "kcal_est": 440,
+ "en": {
+  "title": "Buckwheat blini (bliny gryczane)",
+  "subtitle": "Small, thick yeast pancakes with sour cream, chopped egg and pickled cucumber",
+  "cuisine": "Polish",
+  "tags": ["pancakes", "carnival", "brunch"],
+  "intro": "Buckwheat gives a nutty, slightly bitter taste, wheat flour holds the batter together, and yeast and beaten egg whites make it light. That bitterness is why the toppings are cold, sour and salty. Make a pile of them for the end of carnival and let everyone dress their own.",
+  "chef_tip": "Look for light buckwheat flour milled from unroasted grain if you want a gentle taste; flour from roasted buckwheat is darker and much stronger.",
+  "make_ahead": "The batter without the egg whites can stand overnight in the fridge; bring it to room temperature before folding them in. Fried blini keep for 2 days in the fridge and warm up in 5 minutes in a 160°C oven.",
+  "pairing": "Ice-cold vodka or, without alcohol, bread kvass.",
+  "inspired_by": "Polish carnival cooking"
+ },
+ "pl": {
+  "title": "Bliny gryczane",
+  "subtitle": "Małe, grube placuszki drożdżowe z kwaśną śmietaną, jajkiem i ogórkiem kiszonym",
+  "cuisine": "polska",
+  "tags": ["naleśniki", "karnawał", "na brunch"],
+  "intro": "Mąka gryczana ma orzechowy, lekko gorzkawy smak, dlatego bliny lubią dodatki zimne, kwaśne i słone. Pszenna spaja ciasto, a drożdże i ubite białka sprawiają, że placuszki są puszyste. Usmaż cały stos na ostatki, postaw miseczki na stole i niech każdy nakłada sobie sam.",
+  "chef_tip": "Jeśli wolisz łagodniejszy smak, szukaj jasnej mąki z gryki niepalonej. Ta z palonej jest ciemniejsza i dużo bardziej wyrazista.",
+  "make_ahead": "Ciasto bez białek może stać przez noc w lodówce. Zanim dodasz pianę, poczekaj, aż się ociepli. Usmażone bliny przechowasz w lodówce 2 dni, a odgrzejesz w 5 minut w piekarniku nagrzanym do 160°C.",
+  "pairing": "Mocno zmrożona wódka, a bez alkoholu kwas chlebowy.",
+  "inspired_by": "polska kuchnia karnawałowa"
+ },
+ "ingredients": [
+  {"en": "Batter", "pl": "Ciasto", "items": [
+   [400, "ml", "whole milk", "warm, about 35°C", "mleko 3,2%", "ciepłe, ok. 35°C"],
+   [20, "g", "fresh yeast", "or 7 g instant dried yeast", "świeże drożdże", "albo 7 g drożdży instant"],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [150, "g", "plain flour", "type 450 or 500", "mąka pszenna", "typ 450 lub 500"],
+   [150, "g", "buckwheat flour", "", "mąka gryczana", ""],
+   [2, "", "large eggs", "separated", "duże jajka", "osobno żółtka i białka"],
+   [40, "g", "unsalted butter", "melted and cooled", "masło", "roztopione i ostudzone"],
+   [0.75, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [40, "g", "clarified butter", "for frying", "masło klarowane", "do smażenia"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [3, "", "large eggs", "", "duże jajka", ""],
+   [3, "", "fermented cucumbers", "about 60 g each, finely diced", "ogórki kiszone", "po ok. 60 g, pokrojone w drobną kostkę"],
+   [200, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [15, "g", "chives", "finely chopped", "szczypiorek", "drobno posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Start the yeast", "Crumble the yeast into 100 ml of the warm milk, stir in the sugar and 2 tbsp of the plain flour. Cover and leave in a warm place for 15 minutes, until frothy."],
+   "pl": ["Zrób rozczyn", "Drożdże rozkrusz do 100 ml ciepłego mleka, dodaj cukier i 2 łyżki mąki pszennej. Wymieszaj, przykryj i zostaw w ciepłym miejscu na 15 minut, aż się spieni."]},
+  {"timer": 60,
+   "en": ["Mix the batter", "Put the rest of the plain flour, the buckwheat flour and the salt in a large bowl. Add the frothy yeast, the remaining milk, the egg yolks and the melted butter and whisk until smooth. Cover and leave for 1 hour, until bubbly and about doubled."],
+   "pl": ["Wymieszaj ciasto", "Do dużej miski wsyp resztę mąki pszennej, mąkę gryczaną i sól. Dodaj rozczyn, pozostałe mleko, żółtka i roztopione masło. Wymieszaj trzepaczką na gładko, przykryj i odstaw na 1 godzinę, aż ciasto mniej więcej podwoi objętość i będzie pełne bąbelków."]},
+  {"timer": 9,
+   "en": ["Prepare the toppings", "Boil the 3 eggs for the topping for 9 minutes from when the water boils, cool them in cold water, peel and chop finely. Put the egg, cucumber, sour cream and chives into separate small bowls and keep in the fridge."],
+   "pl": ["Przygotuj dodatki", "3 jajka do podania gotuj 9 minut od zagotowania wody, ostudź w zimnej wodzie, obierz i drobno posiekaj. Jajka, ogórki, śmietanę i szczypiorek przełóż do osobnych miseczek i wstaw do lodówki."]},
+  {"timer": 15,
+   "en": ["Fold in the egg whites", "Whisk the egg whites to soft peaks. Fold them into the batter with a spatula, gently, so that the bubbles survive. Leave for 15 minutes and do not stir again."],
+   "pl": ["Dodaj pianę", "Ubij białka na niezbyt sztywną pianę. Wmieszaj ją do ciasta szpatułką, delikatnie, żeby nie zniszczyć bąbelków. Odstaw na 15 minut i już nie mieszaj."]},
+  {"timer": 20,
+   "en": ["Fry the blini", "Heat a little clarified butter in a large pan over medium heat. Take batter from the edge of the bowl, 2 heaped tablespoons for each, and spread it to 8 cm rounds. Fry for 2–3 minutes, until holes open on top, turn and fry for 1–2 minutes more. You should get about 18; add clarified butter with each batch."],
+   "pl": ["Usmaż bliny", "Na dużej patelni rozgrzej na średnim ogniu trochę masła klarowanego. Nabieraj ciasto od brzegu miski, po 2 czubate łyżki na blin, i rozprowadzaj na placuszki o średnicy 8 cm. Smaż 2–3 minuty, aż na wierzchu pokażą się dziurki, odwróć i smaż jeszcze 1–2 minuty. Wyjdzie około 18 sztuk. Do każdej partii dodawaj masła."]},
+  {"timer": null,
+   "en": ["Serve warm", "Keep the finished blini under a cloth while you fry the rest. Serve them warm, three each, topped with sour cream, egg, cucumber and chives."],
+   "pl": ["Podaj ciepłe", "Gotowe bliny trzymaj pod ściereczką, dopóki nie usmażysz reszty. Podaj ciepłe, po trzy na osobę, ze śmietaną, jajkiem, ogórkiem i szczypiorkiem."]}
+ ]
+}

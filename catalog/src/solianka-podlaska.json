@@ -1,0 +1,77 @@
+{
+ "slug": "solianka-podlaska",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 95, "rest": 0},
+ "serves": 6,
+ "kcal_est": 470,
+ "en": {
+  "title": "Podlasie solyanka",
+  "subtitle": "Sour red soup with pork, sausage, fermented cucumbers, olives and lemon",
+  "cuisine": "Polish",
+  "tags": ["pork", "fermented", "comfort food", "winter"],
+  "intro": "Around Hajnówka, close to the Belarusian border, solyanka is home cooking, thick with pork, sausage and smoked meat. Everything here is sour or salty: fermented cucumbers and their brine, smoked meat, olives, lemon. Potatoes and a spoonful of sour cream bring it back into balance.",
+  "chef_tip": "Add the brine a little at a time and taste. Brines differ in salt and sourness, and the smoked meat gives off salt too, so do not season the broth at the start.",
+  "make_ahead": "It tastes better on the second day and keeps for 3 days in the fridge. Add the lemon and sour cream only on the plate; lemon left in the pan makes the soup bitter.",
+  "pairing": "Bread kvass or a wheat beer.",
+  "inspired_by": "home cooking around Hajnówka in Podlasie"
+ },
+ "pl": {
+  "title": "Solianka podlaska",
+  "subtitle": "Kwaśna, czerwona zupa z karkówką, kiełbasą i kiszonymi ogórkami",
+  "cuisine": "polska",
+  "tags": ["wieprzowina", "z kiszonką", "comfort food", "zima"],
+  "intro": "Pod Hajnówką, blisko granicy z Białorusią, solianka to domowa zupa, gęsta od wieprzowiny, kiełbasy i wędzonki. Kwaśne i słone jest tu prawie wszystko: ogórki i woda spod nich, wędzonka, oliwki, cytryna. Łagodzą to ziemniaki i łyżka śmietany.",
+  "chef_tip": "Wodę z ogórków wlewaj po trochu i próbuj, bo każda jest inaczej słona i kwaśna. Wywaru na początku nie sól, bo swoje dołożą jeszcze wędzonka i ogórki.",
+  "make_ahead": "Następnego dnia jest jeszcze lepsza, a w lodówce postoi 3 dni. Cytrynę i śmietanę dodawaj dopiero na talerzu. Cytryna zostawiona w garnku daje goryczkę.",
+  "pairing": "Kwas chlebowy albo piwo pszeniczne.",
+  "inspired_by": "kuchnia domowa okolic Hajnówki"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [500, "g", "pork neck", "cut into 3 pieces", "karkówka wieprzowa", "pokrojona na 3 kawałki"],
+   [1500, "ml", "water", "", "woda", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [300, "g", "potatoes", "peeled, cut into 1.5 cm cubes", "ziemniaki", "obrane, pokrojone w kostkę 1,5 cm"],
+   [2, "tbsp", "unsalted butter", "", "masło", ""],
+   [2, "", "onions", "chopped", "cebule", "pokrojone w kostkę"],
+   [150, "g", "smoked sausage", "country style, sliced into half-moons", "kiełbasa wędzona", "wiejska, pokrojona w półplasterki"],
+   [150, "g", "smoked pork shoulder", "or smoked ham, cut into strips", "wędzona łopatka wieprzowa", "albo wędzona szynka, pokrojona w paski"],
+   [2, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [60, "g", "tomato purée", "double concentrate", "koncentrat pomidorowy", "30%"],
+   [5, "", "fermented cucumbers", "about 350 g in total, cut into strips", "ogórków kiszonych", "razem ok. 350 g, pokrojonych w słupki"],
+   [150, "ml", "fermented cucumber brine", "from the jar", "woda z ogórków kiszonych", "ze słoika"],
+   [60, "g", "black olives", "pitted, halved; optional", "czarne oliwki", "bez pestek, przekrojone na pół; można pominąć"],
+   [1, "tbsp", "capers", "drained; optional", "kapary", "odsączone; można pominąć"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "", "lemon", "unwaxed, cut into 6 slices", "cytryna", "niewoskowana, pokrojona na 6 plasterków"],
+   [150, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [15, "g", "fresh dill", "chopped", "koperek", "posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 65,
+   "en": ["Make the broth", "Put the pork neck in a large pan with the water, bring to the boil and skim. Add the bay leaves and allspice, cover and simmer over low heat for about 65 minutes, until the meat is tender. Lift it out and cut into bite-sized cubes."],
+   "pl": ["Ugotuj wywar", "Karkówkę zalej w dużym garnku wodą, zagotuj i zbierz pianę. Dodaj liście laurowe i ziele angielskie, przykryj i gotuj na małym ogniu około 65 minut, aż mięso będzie miękkie. Wyjmij je i pokrój w niedużą kostkę."]},
+  {"timer": 12,
+   "en": ["Cook the potatoes", "Drop the potatoes into the broth and cook for 12 minutes, until almost tender. They must go in before anything sour, because they stay hard in an acid soup."],
+   "pl": ["Ugotuj ziemniaki", "Wrzuć ziemniaki do wywaru i gotuj 12 minut, aż będą prawie miękkie. Muszą trafić do garnka przed ogórkami, bo w kwaśnej zupie nie zmiękną."]},
+  {"timer": 10,
+   "en": ["Fry the onions and smoked meat", "While the potatoes cook, melt the butter in a frying pan and soften the onions for 5 minutes. Add the sausage and smoked pork shoulder and fry for another 5 minutes, until lightly browned."],
+   "pl": ["Podsmaż cebulę z wędzonką", "Kiedy ziemniaki się gotują, roztop na patelni masło i szklij na nim cebulę 5 minut. Dodaj kiełbasę i wędzoną łopatkę i smaż jeszcze 5 minut, aż się lekko zrumienią."]},
+  {"timer": 3,
+   "en": ["Add tomato and cucumbers", "Stir the garlic and tomato purée into the pan and fry for 1 minute. Add the cucumbers and a ladleful of broth and let it bubble for 2 minutes."],
+   "pl": ["Dodaj koncentrat i ogórki", "Dodaj na patelnię czosnek i koncentrat, smaż 1 minutę. Wrzuć ogórki, wlej chochlę wywaru i duś 2 minuty."]},
+  {"timer": 10,
+   "en": ["Put the soup together", "Tip the contents of the frying pan into the broth and add the cubed pork neck, olives and capers. Pour in half of the brine, simmer for 10 minutes, then taste and add as much of the rest as you like. Season with pepper and remove the bay leaves."],
+   "pl": ["Połącz wszystko", "Przełóż zawartość patelni do garnka, dodaj pokrojoną karkówkę, oliwki i kapary. Wlej połowę wody z ogórków i gotuj 10 minut. Spróbuj i dolej tyle reszty, ile trzeba. Dopraw pieprzem i wyjmij liście laurowe."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle into deep plates. Put a slice of lemon and a spoonful of sour cream in each and scatter with dill."],
+   "pl": ["Podaj", "Rozlej soliankę do głębokich talerzy. Do każdego włóż plasterek cytryny i łyżkę śmietany, posyp koperkiem."]}
+ ]
+}

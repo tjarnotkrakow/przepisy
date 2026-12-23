@@ -1,0 +1,64 @@
+{
+ "slug": "zagorski-mlinci",
+ "category": "Starter",
+ "country": "Croatia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 25, "rest": 30},
+ "serves": 4,
+ "kcal_est": 320,
+ "en": {
+  "title": "Zagorski mlinci",
+  "subtitle": "Thin sheets of baked dough, broken up, softened and tossed in poultry fat",
+  "cuisine": "Croatian",
+  "tags": ["oven", "christmas", "budget", "family dinner"],
+  "intro": "Mlinci are the usual side to roast turkey, duck or goose in Zagorje, the hills north of Zagreb. Flour, water and salt become a thin, dry flatbread, which is broken up, scalded and tossed with the fat from the roasting tin. The pieces end up soft and slippery like broad noodles, but taste of toasted bread.",
+  "chef_tip": "If you are roasting a bird, use the fat and juices from the tin in place of the goose fat and stock. That is how mlinci are meant to be eaten.",
+  "make_ahead": "The baked sheets must be completely dry and cold before you store them. In a paper bag they keep for 2 weeks; scald and dress them just before the meal.",
+  "pairing": "Graševina, the everyday dry white of northern Croatia, or a light lager.",
+  "inspired_by": "Sunday and Christmas roasts in the Zagorje hills"
+ },
+ "pl": {
+  "title": "Zagorski mlinci",
+  "subtitle": "Cienkie płaty upieczonego ciasta, połamane, sparzone i wymieszane z gęsim tłuszczem",
+  "cuisine": "chorwacka",
+  "tags": ["z piekarnika", "Boże Narodzenie", "tanie", "rodzinny obiad"],
+  "intro": "W Zagorju, na północ od Zagrzebia, do pieczonego indyka, kaczki czy gęsi podaje się właśnie mlinci. Najpierw piecze się suche, cienkie placki z mąki, wody i soli, potem łamie je, parzy wrzątkiem i miesza z tłuszczem z pieczeni. Są miękkie jak łazanki, ale smakują podpieczonym chlebem.",
+  "chef_tip": "Jeśli akurat pieczesz kaczkę, gęś albo indyka, zamiast smalcu i bulionu weź tłuszcz i sos z brytfanny. Tak mlinci smakują najlepiej.",
+  "make_ahead": "Upieczone placki dokładnie wysusz i wystudź. W papierowej torbie wytrzymają 2 tygodnie. Parz je i mieszaj z tłuszczem tuż przed podaniem.",
+  "pairing": "Graševina, czyli chorwacki welschriesling, albo jasny lager.",
+  "inspired_by": "niedzielne i świąteczne obiady w Zagorju"
+ },
+ "ingredients": [
+  {"en": "For the mlinci", "pl": "Mlinci", "items": [
+   [250, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "typ 550, i trochę do podsypania"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [130, "ml", "warm water", "", "ciepła woda", ""]
+  ]},
+  {"en": "To soften and dress", "pl": "Parzenie i tłuszcz", "items": [
+   [2000, "ml", "water", "for scalding", "woda", "do parzenia"],
+   [2, "tsp", "fine sea salt", "for the scalding water", "drobna sól morska", "do wody"],
+   [45, "g", "goose fat", "or fat from roast duck or turkey", "smalec gęsi", "albo tłuszcz z pieczonej kaczki lub indyka"],
+   [100, "ml", "chicken stock", "or juices from the roasting tin", "bulion drobiowy", "albo sos z pieczeni"],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Knead the dough", "Mix the flour with 0.5 tsp salt, pour in the warm water and knead for 8 minutes, until you have a smooth, firm dough. Wrap it up and leave at room temperature for 30 minutes, so that it rolls out without springing back."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z 0,5 łyżeczki soli, wlej ciepłą wodę i zagniataj 8 minut, aż ciasto będzie gładkie i dość twarde. Zawiń je i odstaw na 30 minut w temperaturze pokojowej, wtedy przy wałkowaniu nie będzie się kurczyć."]},
+  {"timer": null,
+   "en": ["Roll it thin", "Put two baking trays in the oven and heat it to 220°C fan. Divide the dough into 4 pieces. On a floured surface roll each one into a sheet about 1 mm thick, no larger than the tray. The shape does not matter, an even thickness does."],
+   "pl": ["Rozwałkuj cienko", "Wstaw do piekarnika dwie blachy i nagrzej go do 220°C z termoobiegiem. Podziel ciasto na 4 części. Na posypanym mąką blacie rozwałkuj każdą na płat grubości około 1 mm, nie większy niż blacha. Kształt jest obojętny, byle grubość była równa."]},
+  {"timer": 16,
+   "en": ["Bake until blistered", "Lay one sheet on each hot tray and bake for 4 minutes, turn over and bake for 3–4 minutes more. They should be dry and stiff, with bubbles and brown spots. Bake the other two in the same way and cool them all on a rack."],
+   "pl": ["Upiecz placki", "Połóż po jednym płacie na każdej gorącej blasze i piecz 4 minuty, potem odwróć i dopiecz jeszcze 3–4 minuty. Placki mają być suche i sztywne, z bąblami i brązowymi plamkami. Tak samo upiecz dwa pozostałe. Wystudź na kratce."]},
+  {"timer": 4,
+   "en": ["Break and scald", "Break the sheets into ragged pieces about 5 cm across and put them in a large bowl. Bring the water to the boil with 2 tsp salt, pour it over and cover. After 3–4 minutes the mlinci should be soft but still in whole pieces. Drain them well."],
+   "pl": ["Połam i sparz", "Połam placki na nierówne kawałki wielkości około 5 cm i wrzuć do dużej miski. Zagotuj wodę z 2 łyżeczkami soli, zalej mlinci i przykryj. Po 3–4 minutach powinny być miękkie, ale jeszcze w całości. Dobrze je odcedź."]},
+  {"timer": 3,
+   "en": ["Toss in the fat", "Melt the goose fat in a wide pan, add the stock and bring to the boil. Tip in the mlinci and turn them gently over medium heat for 2–3 minutes, until they have taken up the liquid and shine. Season with pepper, scatter with parsley and serve at once."],
+   "pl": ["Wymieszaj z tłuszczem", "Na szerokiej patelni rozpuść smalec, wlej bulion i zagotuj. Wrzuć mlinci i delikatnie mieszaj na średnim ogniu 2–3 minuty, aż wchłoną płyn i zaczną błyszczeć. Dopraw pieprzem, posyp natką i od razu podawaj."]}
+ ]
+}

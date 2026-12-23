@@ -1,0 +1,64 @@
+{
+ "slug": "pommes-anna",
+ "category": "Starter",
+ "country": "France",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 65, "rest": 5},
+ "serves": 6,
+ "kcal_est": 330,
+ "en": {
+  "title": "Pommes Anna",
+  "subtitle": "Thinly sliced potatoes baked in clarified butter until they hold together as a cake",
+  "cuisine": "French",
+  "tags": ["potatoes", "oven", "for guests", "festive"],
+  "intro": "Potatoes, butter and salt, with no cream, no cheese and no egg to hold them together. The starch on the cut slices does that job, so they must never be rinsed. The dish comes from nineteenth-century Paris restaurants and is still one of the best things to put next to roast meat: crisp and brown outside, soft and buttery in the middle.",
+  "chef_tip": "The first turn-out is frightening, so make it easy: use a pan you trust, run a thin spatula right round the edge, and if a slice stays behind, press it back into place. Nobody will notice.",
+  "make_ahead": "Bake it a few hours ahead, leave it in the pan, then warm it briefly on the hob and for 10 minutes in a hot oven before turning it out. Do not slice the potatoes in advance; they turn grey, and in water they lose their starch.",
+  "pairing": "Serve with roast lamb, beef or chicken, or with a green salad and a glass of dry Chardonnay.",
+  "inspired_by": "classic Paris restaurant cooking"
+ },
+ "pl": {
+  "title": "Pommes Anna",
+  "subtitle": "Cienkie plasterki ziemniaków upieczone na maśle klarowanym w chrupiący placek",
+  "cuisine": "francuska",
+  "tags": ["ziemniaki", "z piekarnika", "dla gości", "na święta"],
+  "intro": "Ziemniaki, masło i sól. Nie ma tu śmietanki, sera ani jajka, a placek i tak trzyma się w całości, bo plasterki skleja ich własna skrobia. Dlatego nie wolno ich płukać. Przepis pochodzi z dziewiętnastowiecznych paryskich restauracji i do dziś trudno o lepszy dodatek do pieczeni: z wierzchu brązowy i chrupiący, w środku miękki i maślany.",
+  "chef_tip": "Odwracanie placka to jedyny nerwowy moment. Weź patelnię, do której nic nie przywiera, i przejedź cienką łopatką dookoła brzegu. Jeśli jakiś plasterek zostanie na dnie, po prostu wciśnij go na miejsce.",
+  "make_ahead": "Możesz upiec placek kilka godzin wcześniej i zostawić na patelni. Przed podaniem podgrzej go chwilę na kuchence i 10 minut w gorącym piekarniku, dopiero potem odwróć. Nie krój ziemniaków na zapas: ściemnieją, a w wodzie stracą skrobię.",
+  "pairing": "Podaj do pieczonej jagnięciny, wołowiny albo kurczaka, ewentualnie z zieloną sałatą i kieliszkiem wytrawnego chardonnay.",
+  "inspired_by": "klasyczna kuchnia paryskich restauracji"
+ },
+ "ingredients": [
+  {"en": "Ingredients", "pl": "Składniki", "items": [
+   [1200, "g", "waxy potatoes", "similar in size", "ziemniaki sałatkowe", "podobnej wielkości"],
+   [120, "g", "clarified butter", "melted", "masło klarowane", "roztopione"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [4, "", "thyme sprigs", "leaves only, optional", "gałązki tymianku", "same listki, niekoniecznie"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Slice the potatoes", "Heat the oven to 190°C fan. Peel the potatoes and slice them 2 mm thick on a mandoline, using the guard. Do not rinse them. Pat dry with a cloth and mix in a large bowl with the salt, pepper and thyme leaves."],
+   "pl": ["Pokrój ziemniaki", "Rozgrzej piekarnik do 190°C z termoobiegiem. Obierz ziemniaki i pokrój na mandolinie, z osłoną na palce, w plasterki grubości 2 mm. Nie płucz ich. Osusz ściereczką i wymieszaj w dużej misce z solą, pieprzem i listkami tymianku."]},
+  {"timer": null,
+   "en": ["Lay the first layer", "Pour 30 g of the clarified butter into a heavy ovenproof pan 24 cm across, non-stick or well-seasoned cast iron. Starting in the middle, lay the best slices in overlapping circles. This layer will be the top of the cake, so take your time."],
+   "pl": ["Ułóż pierwszą warstwę", "Na ciężką patelnię o średnicy 24 cm, żeliwną albo nieprzywierającą, którą można wstawić do piekarnika, wlej 30 g masła klarowanego. Najładniejsze plasterki układaj na zakładkę w kręgi, zaczynając od środka. Po odwróceniu ta warstwa będzie na wierzchu, więc nie śpiesz się."]},
+  {"timer": null,
+   "en": ["Fill the pan", "Build up the rest of the potatoes in the same way, less carefully, brushing each layer with some of the remaining 90 g butter. Press down firmly with your hands every 2 layers. Pour any butter that is left around the edge."],
+   "pl": ["Dołóż resztę", "Kolejne warstwy możesz układać mniej starannie. Każdą smaruj masłem z pozostałych 90 g, a co 2 warstwy mocno dociśnij całość dłońmi. Jeśli zostanie trochę masła, wlej je przy brzegu."]},
+  {"timer": 5,
+   "en": ["Start on the hob", "Set the pan over medium heat for 5 minutes, until the butter bubbles at the edge and you can hear the bottom frying. Shake the pan gently now and then so that nothing sticks."],
+   "pl": ["Podsmaż na kuchence", "Postaw patelnię na średnim ogniu na 5 minut, aż masło zacznie bulgotać przy brzegu i będzie słychać, że spód się smaży. Od czasu do czasu lekko potrząśnij patelnią, żeby nic nie przywarło."]},
+  {"timer": 30,
+   "en": ["Bake covered", "Cover the potatoes with baking paper and then with a lid or kitchen foil. Bake for 30 minutes on a tray, which catches any butter that spills. The tip of a knife should then go in with little resistance."],
+   "pl": ["Upiecz pod przykryciem", "Przykryj ziemniaki papierem do pieczenia, a potem pokrywką albo folią aluminiową. Pod patelnię podłóż blachę na kapiące masło. Piecz 30 minut, aż czubek noża będzie wchodził prawie bez oporu."]},
+  {"timer": 30,
+   "en": ["Bake until crisp", "Uncover, press the cake flat with the bottom of a small saucepan and bake for another 25–30 minutes, until the edges are deep brown and have come away from the pan."],
+   "pl": ["Przyrumień", "Zdejmij przykrycie, dociśnij placek dnem małego garnka i piecz jeszcze 25–30 minut, aż brzegi mocno zbrązowieją i odejdą od patelni."]},
+  {"timer": 5,
+   "en": ["Turn out and cut", "Rest for 5 minutes. Tilt the pan and pour the loose butter into a bowl; it is good for frying eggs. Loosen the edge with a spatula, cover the pan with a flat plate or board and turn both over in one quick movement. Cut into 6 wedges and serve hot."],
+   "pl": ["Odwróć i pokrój", "Odczekaj 5 minut. Przechyl patelnię i odlej nadmiar masła do miseczki, przyda się do jajecznicy. Obluzuj brzeg łopatką, przykryj patelnię płaskim talerzem albo deską i jednym ruchem odwróć jedno z drugim. Pokrój na 6 trójkątów i podawaj gorące."]}
+ ]
+}

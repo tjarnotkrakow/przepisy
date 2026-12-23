@@ -1,0 +1,74 @@
+{
+ "slug": "steckerlfisch",
+ "category": "Main",
+ "country": "Germany",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 30, "rest": 120},
+ "serves": 4,
+ "kcal_est": 750,
+ "en": {
+  "title": "Steckerlfisch",
+  "subtitle": "Whole mackerel grilled on a stick, the way Bavarian beer gardens do it",
+  "cuisine": "German",
+  "tags": ["fish", "grill", "summer", "smoky"],
+  "intro": "Steckerl is Bavarian for a little stick, and that is all the equipment there is: a whole fish threaded from mouth to tail and grilled slowly beside glowing coals. Beer gardens and folk festivals sell it wrapped in paper, to be eaten with your fingers. Mackerel suits it best, because its fat bastes the flesh and turns the skin crisp and brown.",
+  "chef_tip": "Buy fresh fish, not frozen; thawed mackerel is soft and tends to slide off the stick. Whole trout of about 350 g work just as well and need roughly 5 minutes less.",
+  "make_ahead": "The fish can lie in the marinade for up to 12 hours in the fridge, but then add the lemon juice only 2 hours before grilling, or it will turn the surface mushy. Leftovers, taken off the bone, make a good potato salad the next day.",
+  "pairing": "A litre of Helles in a Bavarian beer garden; at home, half a litre will do. Radler is good too.",
+  "inspired_by": "Bavarian beer gardens and folk festivals"
+ },
+ "pl": {
+  "title": "Steckerlfisch",
+  "subtitle": "Cała makrela z grilla na patyku, jak w bawarskich ogródkach piwnych",
+  "cuisine": "niemiecka",
+  "tags": ["ryby", "z grilla", "lato", "z nutą dymu"],
+  "intro": "Steckerl to po bawarsku patyczek i więcej sprzętu właściwie nie trzeba. Całą rybę nabija się od pyska po ogon i powoli piecze obok żaru, nie nad nim. W ogródkach piwnych i na festynach dostaje się ją zawiniętą w papier i zjada palcami. Najlepsza jest makrela: ma dość tłuszczu, żeby mięso nie wyschło, a skóra zrobiła się brązowa i chrupiąca.",
+  "chef_tip": "Kup świeże ryby, nie mrożone. Rozmrożona makrela jest miękka i lubi zsuwać się z patyka. Tak samo przyrządzisz pstrągi po ok. 350 g, będą gotowe mniej więcej 5 minut wcześniej.",
+  "make_ahead": "Ryby mogą leżeć w marynacie w lodówce do 12 godzin, ale wtedy sok z cytryny dodaj dopiero 2 godziny przed grillowaniem, bo inaczej mięso z wierzchu zrobi się papkowate. Mięso, które zostanie, obierz z ości i następnego dnia dodaj do sałatki ziemniaczanej.",
+  "pairing": "W Bawarii litrowy kufel helles, czyli jasnego lagera, w domu wystarczy pół litra. Dobry jest też radler.",
+  "inspired_by": "bawarskie ogródki piwne i festyny"
+ },
+ "ingredients": [
+  {"en": "For the fish", "pl": "Ryba", "items": [
+   [1600, "g", "mackerel", "4 whole fish, about 400 g each, gutted, gills removed, heads on", "makrela", "4 całe, po ok. 400 g, wypatroszone, z głowami, bez skrzeli"],
+   [2.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [4, "", "bamboo skewers", "thick, about 40 cm long; or flat metal ones", "patyczki do szaszłyków", "grube, długości ok. 40 cm; albo płaskie metalowe szpikulce"]
+  ]},
+  {"en": "For the marinade", "pl": "Marynata", "items": [
+   [60, "ml", "sunflower oil", "", "olej słonecznikowy", ""],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [2, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [2, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [20, "g", "flat-leaf parsley", "leaves chopped, stalks kept whole", "natka pietruszki", "listki posiekane, łodyżki w całości"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "", "lemon", "cut into 4 wedges", "cytryna", "pokrojona na 4 cząstki"],
+   [4, "", "soft pretzels", "", "miękkie precle", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the fish", "Rinse the mackerel inside, scrape out any dark blood along the backbone and pat the fish dry inside and out. Cut 3 slashes in each side, about 5 mm deep. Rub the salt over the skin, into the cuts and into the bellies."],
+   "pl": ["Przygotuj ryby", "Wypłucz makrele w środku, wyskrob ciemną krew wzdłuż kręgosłupa i dokładnie je osusz, także wewnątrz. Każdą natnij 3 razy z obu stron, na głębokość około 5 mm. Natrzyj solą skórę, nacięcia i środek."]},
+  {"timer": 120,
+   "en": ["Marinate", "Mix the sunflower oil, lemon juice, garlic, paprika, pepper and chopped parsley. Set aside 3 tbsp for basting and brush the rest over the fish, inside and out. Put the parsley stalks in the bellies. Cover and chill for 2 hours. Soak wooden skewers in water for the same time."],
+   "pl": ["Zamarynuj", "Wymieszaj olej, sok z cytryny, czosnek, paprykę, pieprz i posiekaną natkę. Odlej 3 łyżki do smarowania w trakcie pieczenia, resztą natrzyj ryby na zewnątrz i w środku. Włóż do brzuchów łodyżki natki. Przykryj i wstaw na 2 godziny do lodówki. Drewniane patyki namocz na ten czas w wodzie."]},
+  {"timer": 30,
+   "en": ["Light the grill", "When the fish has 30 minutes left in the marinade, light the charcoal and let it burn until it is covered in grey ash. Push it to the two sides and leave the middle of the grill free of coals, with a drip tray there. The temperature under the lid should be around 200°C."],
+   "pl": ["Rozpal grill", "Na 30 minut przed końcem marynowania rozpal węgiel i odczekaj, aż pokryje się szarym popiołem. Rozsuń go na dwa boki, a na wolnym środku ustaw tackę na tłuszcz. Pod pokrywą powinno być około 200°C."]},
+  {"timer": null,
+   "en": ["Thread the fish", "Push a skewer in through the mouth of each fish, along the backbone and into the thick part of the tail. The fish must not spin when you turn the stick. Let the extra marinade drip off, or it will flare up."],
+   "pl": ["Nabij na patyki", "Wbij patyk przez pysk każdej ryby i prowadź go wzdłuż kręgosłupa aż do grubej części ogona. Ryba nie może się obracać na patyku. Strząśnij nadmiar marynaty, bo kapiący olej się zapali."]},
+  {"timer": 27,
+   "en": ["Grill slowly", "Lay the fish over the free middle, close the lid and grill for 25–30 minutes. Turn them every 8 minutes and brush with the reserved marinade, for the last time 5 minutes before the end. The fish is done when the flesh by the backbone is opaque, the back fin pulls out easily and the thickest part has reached 63°C."],
+   "pl": ["Piecz powoli", "Połóż ryby nad wolnym środkiem, zamknij pokrywę i piecz 25–30 minut. Co 8 minut obracaj je i smaruj odłożoną marynatą, ostatni raz 5 minut przed końcem. Ryba jest gotowa, gdy mięso przy kręgosłupie nie jest już szkliste, płetwa grzbietowa łatwo wychodzi, a w najgrubszym miejscu jest 63°C."]},
+  {"timer": 3,
+   "en": ["Crisp the skin", "Move the fish directly over the coals for 1–2 minutes on each side, until the skin blisters. Without a charcoal grill, roast them on a rack over a tray in the oven at 200°C fan for 25 minutes and then brown them for 2–3 minutes under the oven grill."],
+   "pl": ["Przypiecz skórę", "Przesuń ryby nad sam żar na 1–2 minuty z każdej strony, aż na skórze pojawią się bąble. Bez grilla upiecz je na kratce nad blachą, 25 minut w piekarniku nagrzanym do 200°C z termoobiegiem, a potem przyrumień 2–3 minuty pod górną grzałką."]},
+  {"timer": null,
+   "en": ["Serve", "Serve the fish on the stick, on a sheet of paper, with a lemon wedge and a pretzel. Lift the flesh off the bones with your fingers and watch out for the small ones near the belly."],
+   "pl": ["Podaj", "Podawaj ryby na patykach, na arkuszu papieru, z cząstką cytryny i preclem. Mięso odrywaj palcami od ości i uważaj na te drobne przy brzuchu."]}
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "czarne-golabki-kruzewnickie",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 130, "rest": 0},
+ "serves": 6,
+ "kcal_est": 590,
+ "en": {
+  "title": "Black cabbage rolls from Krużewniki",
+  "subtitle": "Cabbage rolls with buckwheat, smoked pork and potato, baked until brown",
+  "cuisine": "Polish",
+  "tags": ["rolls", "family dinner", "make ahead", "oven"],
+  "intro": "The filling is dark because it is made with roasted buckwheat and smoked pork, not rice and mince. A few boiled potatoes hold it together, and garlic is used generously. Settlers from the former eastern borderlands brought the dish to Lower Silesia, and film lovers will recognise the name: Krużewniki is the home village of the feuding neighbours in the comedy Sami swoi.",
+  "chef_tip": "Cook the buckwheat so that it is dry and loose. If it is wet, the filling turns heavy and the rolls fall apart when you lift them out.",
+  "make_ahead": "Roll them a day ahead and keep them in the fridge, or bake them and reheat within 3 days. The best way to use leftovers is to brown them in lard in a frying pan.",
+  "pairing": "Clear beetroot soup in a cup, or a glass of bread kvass.",
+  "inspired_by": "cooking of eastern borderland settlers in Lower Silesia"
+ },
+ "pl": {
+  "title": "Czarne gołąbki krużewnickie",
+  "subtitle": "Gołąbki z kaszą gryczaną, wędzonką i ziemniakami, zapiekane na brązowo",
+  "cuisine": "polska",
+  "tags": ["zawijane", "rodzinny obiad", "do zrobienia wcześniej", "z piekarnika"],
+  "intro": "Zamiast ryżu i mielonego mają w środku paloną kaszę gryczaną, wędzonkę, ziemniaki i dużo czosnku. Na Dolny Śląsk przywieźli je osadnicy z Kresów, a Krużewniki zna każdy, kto oglądał „Samych swoich”: to rodzinna wieś Pawlaka i Kargula. Bez sosu pomidorowego, za to dobrze przypieczone, żeby kapusta z wierzchu zbrązowiała.",
+  "chef_tip": "Kasza musi być sypka i sucha. Z rozgotowanej farsz wyjdzie ciężki, a gołąbki rozpadną się przy nakładaniu.",
+  "make_ahead": "Możesz je zawinąć dzień wcześniej i wstawić surowe do lodówki. Upieczone zjedz w ciągu 3 dni; najlepsze są odsmażone na smalcu.",
+  "pairing": "Czysty barszcz czerwony w filiżance albo kwas chlebowy.",
+  "inspired_by": "kuchnia kresowych osadników na Dolnym Śląsku"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [300, "g", "buckwheat groats", "", "kasza gryczana palona", ""],
+   [600, "ml", "water", "for the buckwheat, plus more for the potatoes and cabbage", "woda", "do kaszy; dodatkowa do ziemniaków i kapusty"],
+   [300, "g", "floury potatoes", "peeled", "ziemniaki mączyste", "obrane"],
+   [200, "g", "smoked pork shoulder", "", "wędzona łopatka wieprzowa", ""],
+   [150, "g", "smoked bacon", "finely diced", "wędzony boczek", "pokrojony w drobną kostkę"],
+   [2, "", "onions", "about 250 g in total, finely chopped", "cebule", "razem ok. 250 g, drobno posiekane"],
+   [6, "", "garlic cloves", "crushed", "ząbków czosnku", "przeciśniętych przez praskę"],
+   [2, "", "eggs", "", "jajka", ""],
+   [1.5, "tsp", "fine sea salt", "plus more for cooking", "drobna sól morska", "i dodatkowo do gotowania"],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the rolls", "pl": "Zawijanie i pieczenie", "items": [
+   [1800, "g", "white cabbage", "1 large, rather loose head", "biała kapusta", "1 duża, niezbyt zbita główka"],
+   [50, "g", "lard", "", "smalec", ""],
+   [500, "ml", "pork stock", "hot", "bulion wieprzowy", "gorący"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Cook buckwheat and potatoes", "Bring the 600 ml of water to the boil with a pinch of salt, tip in the buckwheat, cover and cook over the lowest heat for 15 minutes. Spread it on a tray to cool. Meanwhile, boil the potatoes in salted water for about 20 minutes, until tender, then drain and cool."],
+   "pl": ["Ugotuj kaszę i ziemniaki", "Zagotuj 600 ml wody ze szczyptą soli, wsyp kaszę, przykryj i gotuj na najmniejszym ogniu 15 minut. Rozłóż ją na blasze, żeby ostygła. W tym czasie ugotuj ziemniaki w osolonej wodzie, około 20 minut. Odcedź i przestudź."]},
+  {"timer": 20,
+   "en": ["Soften the cabbage", "Cut the core out of the cabbage and lower the head into a large pot of boiling salted water. As the outer leaves soften, peel them off with a fork, until you have 18 leaves; this takes about 20 minutes. Shave down the thick ribs."],
+   "pl": ["Sparz kapustę", "Wytnij głąb i włóż główkę do dużego garnka z osolonym wrzątkiem. Zdejmuj widelcem kolejne liście, gdy tylko zmiękną, aż uzbierasz 18 sztuk. Zajmie to około 20 minut. Zetnij na płasko grube nerwy."]},
+  {"timer": 10,
+   "en": ["Fry the bacon and onion", "Melt 20 g of the lard in a frying pan and fry the bacon for about 4 minutes, until its fat runs. Add the onions and fry for 6 minutes more, until golden. Take off the heat and stir in the garlic."],
+   "pl": ["Podsmaż boczek z cebulą", "Rozpuść na patelni 20 g smalcu i smaż boczek około 4 minut, aż wytopi się z niego tłuszcz. Dodaj cebulę i smaż jeszcze 6 minut na złoto. Zdejmij z ognia i wmieszaj czosnek."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Put the smoked shoulder and the potatoes through a mincer, or chop the meat very finely and mash the potatoes. Mix with the buckwheat, the contents of the pan, the eggs, 1.5 tsp of salt and the pepper. The filling should hold together when you squeeze it."],
+   "pl": ["Wymieszaj farsz", "Wędzoną łopatkę i ziemniaki zmiel w maszynce albo posiekaj mięso bardzo drobno, a ziemniaki rozgnieć. Dodaj kaszę, zawartość patelni, jajka, 1,5 łyżeczki soli i pieprz. Farsz ściśnięty w dłoni powinien trzymać kształt."]},
+  {"timer": null,
+   "en": ["Roll them up", "Heat the oven to 170°C fan. Divide the filling into 18 portions. Lay each one at the base of a leaf, fold in the sides and roll up tightly."],
+   "pl": ["Zawiń gołąbki", "Nagrzej piekarnik do 170°C z termoobiegiem. Podziel farsz na 18 porcji. Każdą połóż przy nasadzie liścia, załóż boki do środka i ciasno zwiń."]},
+  {"timer": 60,
+   "en": ["Bake covered", "Grease a large ovenproof dish with 10 g of the lard and line it with torn leftover cabbage. Pack in the rolls, seam side down, pour over the hot stock and dot with the remaining 20 g of lard. Cover and bake for 60 minutes."],
+   "pl": ["Piecz pod przykryciem", "Wysmaruj duże naczynie żaroodporne 10 g smalcu i wyłóż resztkami kapusty. Ułóż ciasno gołąbki, złączeniem do dołu, zalej gorącym bulionem, a na wierzchu rozłóż pozostałe 20 g smalcu w kawałkach. Przykryj i piecz 60 minut."]},
+  {"timer": 20,
+   "en": ["Brown the tops", "Uncover, spoon some of the liquid over the rolls and turn the oven up to 200°C fan. Bake for about 20 minutes more, until the tops are well browned and the cabbage is soft. Serve 3 rolls each with the juices from the dish."],
+   "pl": ["Przypiecz", "Zdejmij przykrycie, polej gołąbki płynem z dna i zwiększ temperaturę do 200°C z termoobiegiem. Piecz jeszcze około 20 minut, aż mocno się zrumienią, a kapusta będzie miękka. Podaj po 3 na osobę, polane sosem z naczynia."]}
+ ]
+}

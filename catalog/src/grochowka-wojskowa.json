@@ -1,0 +1,73 @@
+{
+ "slug": "grochowka-wojskowa",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 120, "rest": 0},
+ "serves": 8,
+ "kcal_est": 620,
+ "en": {
+  "title": "Army-style pea soup (grochówka)",
+  "subtitle": "Very thick split pea soup with smoked ribs, sausage and marjoram",
+  "cuisine": "Polish",
+  "tags": ["comfort food", "beans", "one pot", "chowder"],
+  "intro": "This is the soup of field kitchens, scout camps and village fairs, ladled from a huge pot into whatever you hold out. The peas have to cook until they fall apart, since nothing else thickens it. Ribs, bacon and sausage supply the smoke, and marjoram goes in by the spoonful.",
+  "chef_tip": "Split peas settle and burn easily once they start to break down. Use a heavy pot, keep the heat low and scrape the bottom with a wooden spoon every few minutes.",
+  "make_ahead": "It keeps for 3 days in the fridge and sets almost solid. Loosen it with hot water as you reheat it, and taste for salt again.",
+  "pairing": "Rye bread and a sour gherkin, with a light lager or black tea.",
+  "inspired_by": "Polish army field kitchens"
+ },
+ "pl": {
+  "title": "Grochówka wojskowa",
+  "subtitle": "Gęsta zupa z grochu na żeberkach i boczku, z kiełbasą i majerankiem",
+  "cuisine": "polska",
+  "tags": ["comfort food", "strączki", "z jednego garnka", "gęsta zupa"],
+  "intro": "Najlepsza jest z kotła, na poligonie, obozie albo festynie, ale w domowym garnku też się uda. Groch musi się rozgotować, bo to on zagęszcza zupę i żadna mąka nie jest tu potrzebna. Do tego żeberka, boczek, podsmażona kiełbasa i dużo majeranku. Małego garnka nie warto nastawiać, więc przepis jest na osiem solidnych porcji.",
+  "chef_tip": "Rozgotowany groch opada na dno i łatwo się przypala. Weź garnek z grubym dnem, gotuj na małym ogniu i co kilka minut przeciągnij po dnie drewnianą łyżką.",
+  "make_ahead": "W lodówce postoi 3 dni i zgęstnieje tak, że można ją kroić. Podgrzewając, rozrzedź ją gorącą wodą i spróbuj, czy nie trzeba dosolić.",
+  "pairing": "Chleb żytni i ogórek kiszony, do picia jasne piwo albo mocna herbata.",
+  "inspired_by": "wojskowa kuchnia polowa"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [150, "g", "smoked bacon", "in small cubes", "wędzony boczek", "w drobnej kostce"],
+   [300, "g", "smoked sausage", "in 5 mm slices", "kiełbasa wędzona", "np. śląska lub wiejska, w plasterkach 5 mm"],
+   [2, "", "onions", "about 120 g each, diced", "cebule", "po ok. 120 g, posiekane"],
+   [500, "g", "yellow split peas", "rinsed", "żółty groch łuskany", "połówki, opłukany"],
+   [500, "g", "smoked pork ribs", "cut between the bones", "wędzone żeberka", "pocięte między kośćmi"],
+   [3000, "ml", "cold water", "", "zimna woda", ""],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [6, "", "allspice berries", "", "ziaren ziela angielskiego", ""],
+   [600, "g", "potatoes", "in 2 cm cubes", "ziemniaki", "w kostce 2 cm"],
+   [2, "", "carrots", "about 100 g each, sliced", "marchewki", "po ok. 100 g, w plasterkach"],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [2, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "rye bread", "to serve", "chleb żytni", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Brown the bacon and sausage", "Fry the bacon in a large, heavy pot over medium heat for 6 minutes, until the fat runs. Add the sausage and fry for 4 minutes more, until browned at the edges. Lift both out and leave the fat in the pot."],
+   "pl": ["Podsmaż boczek i kiełbasę", "W dużym garnku z grubym dnem smaż boczek na średnim ogniu 6 minut, aż puści tłuszcz. Dorzuć kiełbasę i smaż jeszcze 4 minuty, aż się zrumieni. Wyjmij jedno i drugie, a tłuszcz zostaw."]},
+  {"timer": 5,
+   "en": ["Soften the onions", "Add the onions to the same pot and cook for 5 minutes, scraping up the brown bits from the bottom, until soft and light gold."],
+   "pl": ["Zeszklij cebulę", "Do tego samego garnka wrzuć cebule i smaż 5 minut, aż zmiękną i lekko się zezłocą. Drewnianą łyżką zeskrob z dna to, co przywarło po kiełbasie."]},
+  {"timer": 60,
+   "en": ["Cook the peas", "Add the peas, ribs and cold water, bring slowly to the boil and skim well. Add the bay leaves and allspice and simmer over low heat, partly covered, for 60 minutes. Stir often towards the end. The peas should be soft and starting to break up."],
+   "pl": ["Ugotuj groch", "Wsyp groch, włóż żeberka i wlej zimną wodę. Powoli zagotuj i dokładnie zbierz pianę. Dodaj liście laurowe i ziele angielskie. Gotuj na małym ogniu 60 minut, pod uchyloną pokrywką, pod koniec często mieszając. Groch ma być miękki i zacząć się rozpadać."]},
+  {"timer": 25,
+   "en": ["Add the potatoes", "Lift out the ribs. Put in the potatoes and carrots and simmer for 25 minutes, stirring every few minutes, until they are soft and the peas have turned to a thick purée. Add a little hot water if a spoon will not move through it."],
+   "pl": ["Dodaj ziemniaki", "Wyjmij żeberka. Wrzuć ziemniaki i marchewki i gotuj 25 minut, co kilka minut mieszając od dna. Warzywa mają zmięknąć, a groch zupełnie się rozgotować. Jeśli zupa jest za gęsta, dolej trochę gorącej wody."]},
+  {"timer": 5,
+   "en": ["Return the meat", "Strip the meat from the ribs, cut it up and put it back with the bacon and sausage. Stir in the garlic, pepper and marjoram, rubbed between your palms, and cook for 5 minutes. Taste and only then add salt."],
+   "pl": ["Włóż mięso i dopraw", "Obierz mięso z żeberek, pokrój i włóż do zupy razem z boczkiem i kiełbasą. Dodaj czosnek, pieprz i majeranek roztarty w dłoniach. Gotuj 5 minut, spróbuj i dopiero wtedy posól."]},
+  {"timer": null,
+   "en": ["Serve", "Take out the bay leaves and allspice. Ladle the soup into deep bowls, with a few slices of sausage on top of each, and serve with thick slices of rye bread."],
+   "pl": ["Podaj", "Wyłów liście laurowe i ziele angielskie. Rozlej grochówkę do głębokich talerzy, tak żeby na wierzchu każdej porcji było kilka plasterków kiełbasy. Podaj z grubymi kromkami żytniego chleba."]}
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "pierogi-z-miesem",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 90, "cook": 170, "rest": 30},
+ "serves": 6,
+ "kcal_est": 830,
+ "en": {
+  "title": "Pierogi with meat",
+  "subtitle": "Filled with simmered beef and pork, topped with bacon cracklings and onion",
+  "cuisine": "Polish",
+  "tags": ["dumplings", "beef", "pork", "family dinner"],
+  "intro": "The best filling is made from simmered meat, not raw mince, so if you have beef left over from Sunday broth, half the work is done. A stock-soaked roll keeps it moist and well-browned onion gives it sweetness. This batch makes about 54, nine per person.",
+  "chef_tip": "If the filling crumbles when you squeeze it, it will be dry on the plate as well. Add stock a spoonful at a time until it holds together in a soft ball.",
+  "make_ahead": "Freeze raw pierogi in a single layer on a floured tray, then move them to a bag; they keep for 2 months. Boil from frozen, 5 minutes after they float.",
+  "pairing": "A mug of the broth the meat cooked in, or a cold lager.",
+  "inspired_by": "Polish Sunday broth and what is made from it on Monday"
+ },
+ "pl": {
+  "title": "Pierogi z mięsem",
+  "subtitle": "Farsz z gotowanej wołowiny i wieprzowiny, do tego boczek i cebula",
+  "cuisine": "polska",
+  "tags": ["pierożki", "wołowina", "wieprzowina", "rodzinny obiad"],
+  "intro": "Najlepszy farsz robi się z mięsa gotowanego, a nie z surowego mielonego. Jeśli po niedzieli została wołowina z rosołu, połowa pracy jest za tobą. Dzięki bułce namoczonej w wywarze farsz nie jest suchy, a porządnie zrumieniona cebula lekko go słodzi. Wychodzą około 54 pierogi, po dziewięć na osobę.",
+  "chef_tip": "Ściśnij trochę farszu w dłoni. Jeśli się kruszy, w pierogu też będzie suchy. Dolewaj wywar po łyżce, aż da się z niego ulepić miękką kulkę.",
+  "make_ahead": "Surowe pierogi zamroź w jednej warstwie na tacy oprószonej mąką, a potem przesyp do woreczka. Zużyj w ciągu 2 miesięcy. Gotuj bez rozmrażania, 5 minut od wypłynięcia.",
+  "pairing": "Kubek gorącego wywaru z gotowania mięsa albo zimny lager.",
+  "inspired_by": "niedzielny rosół i to, co się z niego robi w poniedziałek"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [500, "g", "beef shin", "or chuck, in 5 cm pieces", "pręga wołowa", "albo łopatka, w kawałkach 5 cm"],
+   [400, "g", "pork shoulder", "in 5 cm pieces", "łopatka wieprzowa", "w kawałkach 5 cm"],
+   [1800, "ml", "water", "", "woda", ""],
+   [1, "", "carrot", "about 100 g", "marchewka", "ok. 100 g"],
+   [80, "g", "parsley root", "or parsnip", "korzeń pietruszki", "albo pasternak"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [2, "tsp", "fine sea salt", "plus more to taste", "drobna sól morska", "i trochę do smaku"],
+   [1, "", "white roll", "stale, about 50 g", "kajzerka", "czerstwa, ok. 50 g"],
+   [2, "", "onions", "about 200 g in total, finely chopped", "cebule", "razem ok. 200 g, drobno posiekane"],
+   [2, "tbsp", "lard", "", "smalec", ""],
+   [2, "tsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "typ 450 lub 500, i trochę do podsypywania"],
+   [0.5, "tsp", "fine sea salt", "plus more for the cooking water", "drobna sól morska", "i trochę do gotowania"],
+   [260, "ml", "warm water", "hot to the touch, about 60°C", "ciepła woda", "gorąca w dotyku, ok. 60°C"],
+   [2, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [200, "g", "smoked bacon", "in small cubes", "wędzony boczek", "w drobnej kostce"],
+   [2, "", "onions", "about 200 g in total, diced", "cebule", "razem ok. 200 g, w kostce"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Simmer the meat", "Put the beef and pork in a pan with the 1800 ml water, bring to the boil and skim. Add the carrot, parsley root, bay leaves, allspice and 2 tsp salt and simmer over low heat for 2 hours, until the meat pulls apart easily. Lift it out and strain the stock."],
+   "pl": ["Ugotuj mięso", "Wołowinę i wieprzowinę zalej 1800 ml wody, zagotuj i zbierz szumowiny. Dodaj marchewkę, pietruszkę, liście laurowe, ziele angielskie i 2 łyżeczki soli. Gotuj na małym ogniu 2 godziny, aż mięso będzie się łatwo rozpadać. Wyjmij je, a wywar przecedź."]},
+  {"timer": 12,
+   "en": ["Make the filling", "Tear up the roll and soak it in 150 ml of the stock. Fry the finely chopped onions in the lard over medium heat for 10–12 minutes, until brown at the edges. Mince the meat, roll and onions through a medium plate. Add the marjoram and pepper, salt to taste and enough stock, 50–100 ml, to make a soft filling. Leave to cool."],
+   "pl": ["Zrób farsz", "Porwaną kajzerkę namocz w 150 ml wywaru. Posiekaną cebulę smaż na smalcu 10–12 minut na średnim ogniu, aż zbrązowieje na brzegach. Mięso, bułkę i cebulę zmiel na średnim sitku. Dodaj majeranek i pieprz, dosól do smaku i wlej 50–100 ml wywaru, tyle, żeby farsz był miękki. Ostudź."]},
+  {"timer": 30,
+   "en": ["Knead and rest the dough", "Mix the flour with 0.5 tsp salt, pour in the warm water and rapeseed oil and stir with a spoon. When it is cool enough, knead for 8 minutes, until soft and smooth. Cover with an upturned bowl and rest for 30 minutes."],
+   "pl": ["Zagnieć ciasto", "Wymieszaj mąkę z 0,5 łyżeczki soli, wlej ciepłą wodę z olejem i zamieszaj łyżką. Gdy masa przestanie parzyć, wyrabiaj ją 8 minut, aż będzie miękka i gładka. Przykryj miską i zostaw na 30 minut."]},
+  {"timer": null,
+   "en": ["Roll, fill and seal", "Working with a quarter of the dough at a time, roll it out 2 mm thick on a floured board and cut out 8 cm circles. Put a heaped teaspoon of filling, about 17 g, on each, fold over and pinch the edges firmly. Reroll the scraps. You should get about 54. Keep them on a floured cloth, covered."],
+   "pl": ["Ulep pierogi", "Bierz po ćwiartce ciasta, resztę trzymaj pod miską. Rozwałkuj je na grubość 2 mm na stolnicy podsypanej mąką i wykrawaj krążki o średnicy 8 cm. Na każdy nałóż czubatą łyżeczkę farszu, około 17 g, złóż i mocno zlep brzegi. Skrawki zagnieć jeszcze raz. Wyjdą około 54 sztuki. Układaj je na oprószonej mąką ściereczce i przykryj."]},
+  {"timer": 20,
+   "en": ["Fry the bacon and onion", "Put the bacon in a cold frying pan and render it over medium-low heat for 8–10 minutes, until golden. Add the diced onions and fry for another 10 minutes, until browned."],
+   "pl": ["Usmaż boczek z cebulą", "Boczek włóż na zimną patelnię i wytapiaj 8–10 minut na niezbyt dużym ogniu, aż się zezłoci. Dodaj pokrojoną w kostkę cebulę i smaż jeszcze 10 minut, aż się zrumieni."]},
+  {"timer": 4,
+   "en": ["Boil the pierogi", "Bring a wide pan of salted water to the boil. Drop in 10–12 pierogi at a time and stir gently so that they do not stick to the bottom. Cook for 3–4 minutes after they float, then lift out with a slotted spoon."],
+   "pl": ["Ugotuj pierogi", "Zagotuj w szerokim garnku osoloną wodę. Wrzucaj po 10–12 pierogów i delikatnie zamieszaj, żeby nie przywarły do dna. Gotuj 3–4 minuty od wypłynięcia i wyjmij łyżką cedzakową."]},
+  {"timer": null,
+   "en": ["Serve", "Put 9 pierogi on each warm plate and spoon over the bacon, onion and hot fat. Leftovers are best fried the next day until the dough is crisp."],
+   "pl": ["Podaj", "Nałóż po 9 pierogów na podgrzane talerze i polej boczkiem z cebulą i gorącym tłuszczem. Te, które zostaną, odsmaż następnego dnia na chrupko."]}
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "jagodzianki",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 20, "rest": 135},
+ "serves": 12,
+ "kcal_est": 340,
+ "en": {
+  "title": "Jagodzianki (Polish bilberry buns)",
+  "subtitle": "Soft yeast buns packed with bilberries, with butter crumble on top",
+  "cuisine": "Polish",
+  "tags": ["pastry", "fruit", "summer", "snack"],
+  "intro": "Bilberries ripen in Polish forests in July, and for a few weeks bakeries sell these buns as fast as they can bake them. The rule is simple: a thin wall of soft, yolk-yellow dough and as many berries as it will hold. They stain fingers, shirts and teeth.",
+  "chef_tip": "Juice leaks through weak seams. Leave a clean 2 cm border around the berries, pinch the edges twice and lay the buns seam side down. Dust the dough with flour only lightly, because floury edges do not stick.",
+  "make_ahead": "Best on the day they are baked. Freeze the rest as soon as they are cold; thaw at room temperature and warm for 5 minutes at 150°C fan.",
+  "pairing": "A glass of cold milk or kefir.",
+  "inspired_by": "Polish summer bakeries"
+ },
+ "pl": {
+  "title": "Jagodzianki",
+  "subtitle": "Miękkie drożdżówki z dużą ilością jagód i maślaną kruszonką",
+  "cuisine": "polska",
+  "tags": ["wypieki", "owoce", "lato", "przekąska"],
+  "intro": "Dobrą jagodziankę poznaje się po przełamaniu: ciasta jest niewiele, za to jagód tyle, że palce od razu robią się fioletowe. Sezon trwa krótko, więc w lipcu warto upiec całą blachę, a nawet dwie. Ciasto na samych żółtkach jest miękkie, maślane i ładnie żółte.",
+  "chef_tip": "Sok wycieka tam, gdzie ciasto jest źle zlepione. Zostaw wokół jagód 2 cm wolnego brzegu, zlep go dokładnie dwa razy i układaj bułki złączeniem do dołu. Podsypuj mało mąki, bo oprószone brzegi się nie skleją.",
+  "make_ahead": "Najlepsze są w dniu pieczenia. Resztę zamroź, gdy tylko ostygnie. Potem rozmroź bułki w temperaturze pokojowej i podgrzej 5 minut w 150°C z termoobiegiem.",
+  "pairing": "Szklanka zimnego mleka albo kefiru.",
+  "inspired_by": "letnie drożdżówki z polskich piekarni"
+ },
+ "ingredients": [
+  {"en": "For the yeast dough", "pl": "Ciasto drożdżowe", "items": [
+   [500, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "typ 550, plus trochę do podsypania"],
+   [25, "g", "fresh yeast", "or 8 g instant dried yeast", "świeże drożdże", "albo 8 g drożdży instant"],
+   [230, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [80, "g", "granulated sugar", "", "cukier", ""],
+   [4, "", "egg yolks", "keep 1 white for brushing", "żółtka", "1 białko zostaw do posmarowania bułek"],
+   [80, "g", "unsalted butter", "melted and cooled", "masło", "roztopione i przestudzone"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [600, "g", "bilberries", "or blueberries; do not thaw frozen ones", "jagody leśne", "albo borówki; mrożonych nie rozmrażaj"],
+   [40, "g", "granulated sugar", "", "cukier", ""],
+   [2, "tbsp", "potato starch", "", "skrobia ziemniaczana", ""]
+  ]},
+  {"en": "For the crumble", "pl": "Kruszonka", "items": [
+   [60, "g", "plain flour", "soft white flour", "mąka pszenna", "typ 550"],
+   [40, "g", "unsalted butter", "cold, cubed", "masło", "zimne, pokrojone w kostkę"],
+   [30, "g", "granulated sugar", "", "cukier", ""],
+   [1, "", "egg white", "left over from the dough, lightly beaten", "białko", "zostało z ciasta, lekko roztrzepane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Wake the yeast", "Crumble the yeast into the lukewarm milk, add 1 tbsp of the dough sugar and 3 tbsp of the dough flour and stir until smooth. Leave in a warm place for 10 minutes, until frothy."],
+   "pl": ["Nastaw rozczyn", "Drożdże pokrusz do letniego mleka. Dodaj 1 łyżkę cukru i 3 łyżki mąki odjęte z porcji na ciasto, rozmieszaj bez grudek i odstaw w ciepłe miejsce na 10 minut, aż rozczyn się spieni."]},
+  {"timer": 75,
+   "en": ["Knead the dough", "Mix the yeast mixture with the rest of the dough flour and sugar, the yolks and salt. Knead for 8 minutes, then work in the 80 g of melted butter and knead for 5 minutes more. The dough should be soft and come away from the bowl. Cover and leave for about 75 minutes, until doubled."],
+   "pl": ["Wyrób ciasto", "Połącz rozczyn z resztą mąki i cukru na ciasto, żółtkami i solą. Wyrabiaj 8 minut, wlej 80 g roztopionego masła i wyrabiaj kolejne 5 minut. Ciasto ma być miękkie, ale powinno odchodzić od ścianek miski. Przykryj i odstaw na około 75 minut, żeby podwoiło objętość."]},
+  {"timer": null,
+   "en": ["Make the crumble", "Rub the 60 g of flour, 40 g of cold butter and 30 g of sugar together until lumpy. Chill until needed. Line two baking trays with baking paper."],
+   "pl": ["Zrób kruszonkę", "60 g mąki, 40 g zimnego masła i 30 g cukru rozetrzyj palcami na grudki. Wstaw kruszonkę do lodówki. Dwie duże blachy wyłóż papierem do pieczenia."]},
+  {"timer": null,
+   "en": ["Fill the buns", "Divide the dough into 12 pieces and press each into a round about 12 cm across. Only now toss the bilberries with 40 g of sugar and the starch. Put 2–3 heaped tablespoons (about 50 g) on each round, bring the edges together and pinch firmly. Shape into ovals and lay seam side down on the trays, well apart."],
+   "pl": ["Nadziej bułki", "Podziel ciasto na 12 części i każdą rozpłaszcz na placek o średnicy około 12 cm. Dopiero teraz wymieszaj jagody z 40 g cukru i skrobią. Na każdy placek nałóż po 2–3 czubate łyżki (około 50 g), zbierz brzegi do góry i mocno zlep. Uformuj podłużne bułki i ułóż na blachach złączeniem do dołu, w sporych odstępach."]},
+  {"timer": 30,
+   "en": ["Let them rise", "Cover the buns and leave them for 30 minutes, until puffy. Heat the oven to 180°C fan. Brush with the egg white and press the crumble on lightly."],
+   "pl": ["Odstaw do wyrośnięcia", "Przykryj bułki i zostaw na 30 minut, żeby się napuszyły. Nagrzej piekarnik do 180°C z termoobiegiem. Posmaruj jagodzianki białkiem i posyp kruszonką, lekko ją dociskając."]},
+  {"timer": 20,
+   "en": ["Bake", "Bake both trays together for 18–20 minutes, swapping them halfway through, until the buns are golden. Cool on a rack for at least 20 minutes, because the filling is scalding hot at first."],
+   "pl": ["Upiecz", "Piecz obie blachy naraz 18–20 minut, a w połowie zamień je miejscami. Bułki mają być złote. Studź na kratce co najmniej 20 minut, bo nadzienie prosto z pieca parzy."]}
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "slug": "gulasz-wieprzowy",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 110, "rest": 0},
+ "serves": 4,
+ "kcal_est": 820,
+ "en": {
+  "title": "Polish pork goulash with buckwheat",
+  "subtitle": "Pork shoulder slowly braised in thick brown gravy, with buckwheat and fermented cucumber",
+  "cuisine": "Polish",
+  "tags": ["stew", "pork", "family dinner", "make ahead"],
+  "intro": "Polish goulash is a thick stew, not the Hungarian soup, and it is made to be soaked up. Pork shoulder braises slowly with onions, carrots and marjoram until the gravy clings to the meat, and roasted buckwheat catches every drop of it. A cold fermented cucumber on the side brings crunch and acidity.",
+  "chef_tip": "Brown the meat properly, in batches and without hurrying. The colour of the gravy comes from the bottom of the pan, not from the paprika.",
+  "make_ahead": "The goulash keeps for 3 days in the fridge and 3 months in the freezer. Cook the buckwheat fresh.",
+  "pairing": "Kefir or a mild lager; if you want wine, a light red.",
+  "inspired_by": "Polish family lunches and milk bars"
+ },
+ "pl": {
+  "title": "Gulasz wieprzowy z kaszą gryczaną",
+  "subtitle": "Łopatka duszona w gęstym brązowym sosie, z paloną kaszą i ogórkiem kiszonym",
+  "cuisine": "polska",
+  "tags": ["gulasz", "wieprzowina", "rodzinny obiad", "do zrobienia wcześniej"],
+  "intro": "Zwykły domowy gulasz, w którym najważniejszy jest sos: brązowy, gęsty, w sam raz do kaszy. Łopatka dusi się powoli z cebulą, marchewką i majerankiem, aż da się ją rozdzielić widelcem. Palona gryczana wchłania sos lepiej niż ziemniaki, a zimny ogórek kiszony robi za surówkę.",
+  "chef_tip": "Obsmażaj mięso partiami i nie spiesz się. Kolor sosu bierze się z tego, co przywarło do dna garnka, a nie z papryki.",
+  "make_ahead": "W lodówce gulasz postoi 3 dni, w zamrażarce 3 miesiące. Kaszę ugotuj świeżą.",
+  "pairing": "Kefir albo łagodny lager, a jeśli wino, to lekkie czerwone.",
+  "inspired_by": "polskie obiady domowe i bary mleczne"
+ },
+ "ingredients": [
+  {"en": "For the goulash", "pl": "Gulasz", "items": [
+   [700, "g", "pork shoulder", "cut into 3 cm cubes", "łopatka wieprzowa", "pokrojona w kostkę 3 cm"],
+   [2, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [2, "tbsp", "rapeseed oil", "or lard", "olej rzepakowy", "albo smalec"],
+   [2, "", "onions", "chopped", "cebule", "pokrojone w kostkę"],
+   [2, "", "carrots", "sliced", "marchewki", "pokrojone w plasterki"],
+   [2, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [1, "tbsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [600, "ml", "pork stock", "or beef stock, hot", "bulion wieprzowy", "albo wołowy, gorący"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [2, "tsp", "dried marjoram", "", "suszony majeranek", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "buckwheat groats", "", "kasza gryczana palona", ""],
+   [600, "ml", "water", "", "woda", ""],
+   [0.5, "tsp", "fine sea salt", "for the buckwheat", "drobna sól morska", "do kaszy"],
+   [4, "", "fermented cucumbers", "", "ogórki kiszone", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 15,
+   "en": ["Brown the pork", "Season the pork with salt and pepper and toss it in the flour. Heat the rapeseed oil in a heavy pan and brown the meat in two or three batches over fairly high heat, about 5 minutes each. Take it out."],
+   "pl": ["Obsmaż mięso", "Oprósz łopatkę solą i pieprzem i obtocz w mące. W garnku z grubym dnem rozgrzej olej i na dość dużym ogniu obsmaż mięso w dwóch lub trzech partiach, każdą około 5 minut. Wyjmij."]},
+  {"timer": 8,
+   "en": ["Soften the vegetables", "Turn the heat down to medium. Put the onions and carrots in the same pan with a splash of the stock, scrape up the brown bits and cook for 8 minutes. Take off the heat and stir in the garlic and paprika."],
+   "pl": ["Podsmaż warzywa", "Zmniejsz ogień do średniego. Wrzuć do garnka cebulę i marchewkę, podlej odrobiną bulionu, zeskrob z dna to, co przywarło, i smaż 8 minut. Zdejmij z ognia, dodaj czosnek i paprykę, wymieszaj."]},
+  {"timer": 80,
+   "en": ["Braise slowly", "Return the pork and pour in the rest of the hot stock. Add the bay leaves and allspice, bring to the boil, cover and braise over the lowest heat for about 80 minutes, stirring now and then, until the meat can be pulled apart with a fork."],
+   "pl": ["Duś powoli", "Włóż mięso z powrotem i wlej resztę gorącego bulionu. Dodaj liście laurowe i ziele angielskie, zagotuj, przykryj i duś na najmniejszym ogniu około 80 minut, aż łopatka da się rozdzielić widelcem. Od czasu do czasu zamieszaj."]},
+  {"timer": 15,
+   "en": ["Cook the buckwheat", "About half an hour before the end, bring the 600 ml of water to the boil with the 0.5 tsp of salt. Add the buckwheat, cover and cook over the lowest heat for 15 minutes without stirring, until the water is gone. Leave covered off the heat for 10 minutes and fluff up with a fork."],
+   "pl": ["Ugotuj kaszę", "Mniej więcej pół godziny przed końcem zagotuj 600 ml wody z 0,5 łyżeczki soli. Wsyp kaszę, przykryj i gotuj na najmniejszym ogniu 15 minut, bez mieszania, aż wchłonie wodę. Zdejmij z ognia, zostaw pod przykryciem na 10 minut i rozdziel widelcem."]},
+  {"timer": 5,
+   "en": ["Reduce and season", "Take the lid off the goulash, add the marjoram and simmer for 5 minutes, until the gravy is thick and glossy. Remove the bay leaves and allspice and season with salt and pepper."],
+   "pl": ["Odparuj i dopraw", "Odkryj gulasz, dodaj majeranek i gotuj jeszcze 5 minut, aż sos będzie gęsty i błyszczący. Wyjmij liście laurowe i ziele, dopraw solą i pieprzem."]},
+  {"timer": null,
+   "en": ["Serve", "Spoon the buckwheat onto plates and ladle the goulash over it. Slice the fermented cucumbers lengthways and serve them on the side, straight from the fridge."],
+   "pl": ["Podaj", "Nałóż kaszę na talerze i polej gulaszem. Obok połóż ogórki kiszone, prosto z lodówki, pokrojone wzdłuż."]}
+ ]
+}

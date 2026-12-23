@@ -1,0 +1,63 @@
+{
+ "slug": "saganaki",
+ "category": "Starter",
+ "country": "Greece",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 6, "rest": 0},
+ "serves": 4,
+ "kcal_est": 560,
+ "en": {
+  "title": "Saganaki",
+  "subtitle": "Pan-fried Greek cheese with a crisp crust and lemon",
+  "cuisine": "Greek",
+  "tags": ["fried", "cheese", "quick", "sharing"],
+  "intro": "A slab of hard, salty cheese gets a thin coat of flour and a few minutes in hot olive oil: crisp outside, soft and stretchy inside. The name comes from the small two-handled pan it is cooked and served in. Eat it at once with lemon and bread, because it turns firm again as it cools. The flaming version is a Greek-American restaurant habit; it is not the custom in Greece.",
+  "chef_tip": "Use a cheese that softens without running: kefalotyri, graviera or kasseri from a Greek shop, or else kashkaval, Gruyère or provolone. Feta and mozzarella will not hold their shape here.",
+  "make_ahead": "You can cut the cheese a day ahead and keep it wrapped in the fridge. Flour and fry it only when everyone is at the table.",
+  "pairing": "Ouzo with ice and water, or a cold assyrtiko.",
+  "inspired_by": "Greek meze tavernas"
+ },
+ "pl": {
+  "title": "Saganaki",
+  "subtitle": "Smażony grecki ser w chrupiącej skórce, z cytryną i oregano",
+  "cuisine": "grecka",
+  "tags": ["smażone", "ser", "szybkie", "do dzielenia się"],
+  "intro": "Gruby plaster twardego, słonego sera obtacza się w mące i smaży parę minut na oliwie, aż z wierzchu będzie chrupiący, a w środku miękki i ciągnący. Nazwę dała mu mała patelnia z dwoma uchwytami, w której często trafia na stół. Trzeba go jeść od razu, bo gdy wystygnie, znowu twardnieje. Podpalanie saganaki wymyśliły greckie restauracje w Ameryce, w Grecji nie ma takiego zwyczaju.",
+  "chef_tip": "Ser ma mięknąć, ale nie może się rozpływać. Kefalotyri, gravierę i kasseri kupisz w sklepach z grecką żywnością, a zamiast nich możesz wziąć kaszkawał, gruyère albo provolone. Feta i mozzarella się nie nadają.",
+  "make_ahead": "Ser możesz pokroić dzień wcześniej i trzymać zawinięty w lodówce. Obtaczaj i smaż dopiero wtedy, gdy wszyscy siedzą już przy stole.",
+  "pairing": "Ouzo z lodem i wodą albo zimne assyrtiko.",
+  "inspired_by": "greckie tawerny z meze"
+ },
+ "ingredients": [
+  {"en": "Cheese", "pl": "Ser", "items": [
+   [300, "g", "kefalotyri", "or graviera or kasseri, in one piece; strict vegetarians should check that it is made without animal rennet", "kefalotyri", "albo graviera lub kasseri, w jednym kawałku; ścisłym wegetarianom posłuży ser na podpuszczce mikrobiologicznej"],
+   [250, "ml", "cold water", "", "zimna woda", ""],
+   [50, "g", "plain flour", "", "mąka pszenna", ""],
+   [3, "tbsp", "olive oil", "", "oliwa z oliwek", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1, "", "lemon", "halved", "cytryna", "przekrojona na pół"],
+   [0.5, "tsp", "dried oregano", "", "suszone oregano", ""],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"],
+   [200, "g", "country bread", "sliced", "chleb wiejski", "pokrojony"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Cut the cheese", "Trim any hard rind off the kefalotyri and cut it into 2 slabs about 1.5 cm thick. Thinner ones melt before the crust is ready, and thicker ones stay cold in the middle."],
+   "pl": ["Pokrój ser", "Odetnij z kefalotyri twardą skórkę i pokrój ser na 2 plastry grubości około 1,5 cm. Cieńszy roztopi się, zanim zrobi się skórka, a grubszy zostanie w środku zimny."]},
+  {"timer": null,
+   "en": ["Wet and flour", "Put the cold water in one shallow dish and the flour in another. Dip each slab in the water, coat it in flour on all sides, including the edges, then repeat both once more. Shake off the excess."],
+   "pl": ["Zamocz i obtocz w mące", "Do jednego głębokiego talerza wlej zimną wodę, do drugiego wsyp mąkę. Zamocz ser w wodzie i obtocz w mące z każdej strony, także na brzegach. Powtórz to jeszcze raz i strząśnij nadmiar mąki."]},
+  {"timer": 2,
+   "en": ["Heat the oil", "Heat the olive oil in a small, heavy frying pan over a medium-high heat for about 2 minutes. It is ready when a pinch of flour sizzles at once. Cooler oil would soak in, and the cheese would stick."],
+   "pl": ["Rozgrzej oliwę", "Na małej patelni z grubym dnem rozgrzewaj oliwę około 2 minut na dość dużym ogniu. Jest gotowa, gdy szczypta mąki od razu zaskwierczy. W chłodniejszej ser nasiąknie tłuszczem i przywrze."]},
+  {"timer": 4,
+   "en": ["Fry the cheese", "Lay in the slabs and fry for about 2 minutes without touching them, until the underside is deep golden. Turn carefully with a wide spatula and fry for another 1–2 minutes. The cheese should give when you press it."],
+   "pl": ["Usmaż ser", "Połóż plastry na patelni i smaż około 2 minut, nie ruszając, aż spód będzie mocno złoty. Ostrożnie obróć je szeroką łopatką i smaż jeszcze 1–2 minuty. Naciśnięty ser powinien się lekko uginać."]},
+  {"timer": null,
+   "en": ["Serve sizzling", "Take the pan off the heat and squeeze half of the lemon over the cheese. Sprinkle with the oregano and black pepper; no salt is needed. Carry it to the table in the pan with the bread and the other half of the lemon."],
+   "pl": ["Podaj prosto z patelni", "Zdejmij patelnię z ognia i skrop ser sokiem z połówki cytryny. Posyp oregano i pieprzem, soli już nie trzeba. Postaw patelnię na stole, a obok połóż chleb i drugą połówkę cytryny."]}
+ ]
+}

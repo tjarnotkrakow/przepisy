@@ -1,0 +1,72 @@
+{
+ "slug": "bougatsa",
+ "category": "Dessert",
+ "country": "Greece",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 55, "rest": 20},
+ "serves": 10,
+ "kcal_est": 410,
+ "en": {
+  "title": "Bougatsa with Custard",
+  "subtitle": "Crisp filo parcel of warm semolina custard with icing sugar and cinnamon",
+  "cuisine": "Greek",
+  "tags": ["pastry", "custard", "breakfast", "brunch"],
+  "intro": "In Thessaloniki this is breakfast: the baker chops a hot sheet of pastry into small squares, buries them in icing sugar and cinnamon and hands them over with a fork. The filling is a soft semolina custard, only lightly sweet, and there is no syrup, so the filo stays crisp. Shops stretch their own dough by hand; at home bought filo does the job well.",
+  "chef_tip": "Spread the custard while it is still warm. Once cold it sets firm, and you will tear the thin sheets trying to level it.",
+  "make_ahead": "It is best within an hour or two of baking. Leftovers keep for 2 days in the fridge; crisp them for 10 minutes at 160°C fan, and dust with sugar only afterwards.",
+  "pairing": "Greek coffee, or a cold frappé in summer.",
+  "inspired_by": "the bougatsa shops of Thessaloniki"
+ },
+ "pl": {
+  "title": "Bougatsa z kremem",
+  "subtitle": "Ciepły krem z kaszy manny w chrupiącym cieście filo, z cukrem pudrem i cynamonem",
+  "cuisine": "grecka",
+  "tags": ["wypieki", "krem", "na śniadanie", "na brunch"],
+  "intro": "W Salonikach je się ją na śniadanie. Sprzedawca sieka gorące ciasto na małe kwadraciki, sypie na nie górę cukru pudru i cynamonu i podaje z widelczykiem. W środku jest miękki krem na kaszy mannie, niezbyt słodki, a że nie ma syropu, filo pozostaje chrupiące. W tamtejszych piekarniach ciasto rozciąga się ręcznie, ale w domu wystarczy gotowe.",
+  "chef_tip": "Nakładaj krem, póki jest ciepły. Zimny tężeje i trudno go rozsmarować bez podarcia cienkich arkuszy.",
+  "make_ahead": "Najlepsza jest godzinę, dwie po upieczeniu. To, co zostanie, trzymaj w lodówce do 2 dni. Przed podaniem wstaw na 10 minut do piekarnika nagrzanego do 160°C z termoobiegiem i dopiero potem posyp cukrem.",
+  "pairing": "Kawa po grecku, a latem zimne frappé.",
+  "inspired_by": "piekarnie z bougatsą w Salonikach"
+ },
+ "ingredients": [
+  {"en": "Semolina custard", "pl": "Krem z kaszy manny", "items": [
+   [1000, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [150, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "tsp", "lemon zest", "from an unwaxed lemon, finely grated", "skórka otarta z cytryny", "niewoskowanej"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [130, "g", "semolina", "fine", "kasza manna", "zwykła, nie błyskawiczna"],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [2, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [2, "", "eggs", "lightly beaten", "jajka", "roztrzepane"]
+  ]},
+  {"en": "Pastry", "pl": "Ciasto", "items": [
+   [300, "g", "filo pastry", "12 sheets of about 30 × 40 cm, thawed if frozen", "ciasto filo", "12 arkuszy ok. 30 × 40 cm, mrożone wcześniej rozmroź"],
+   [130, "g", "unsalted butter", "melted", "masło", "roztopione"]
+  ]},
+  {"en": "To finish", "pl": "Na wierzch", "items": [
+   [40, "g", "icing sugar", "", "cukier puder", ""],
+   [2, "tsp", "ground cinnamon", "", "cynamon mielony", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Cook the custard", "Heat the milk with the caster sugar, lemon zest and salt in a heavy pan until it is about to boil. Pour in the semolina in a thin stream, whisking all the time. Cook over a medium-low heat for 4–5 minutes, still whisking, until it is as thick as porridge."],
+   "pl": ["Ugotuj krem", "W garnku z grubym dnem podgrzej mleko z drobnym cukrem, skórką z cytryny i solą, prawie do zagotowania. Wsypuj cienkim strumieniem kaszę mannę, cały czas mieszając trzepaczką. Gotuj na dość małym ogniu 4–5 minut, nie przerywając mieszania, aż krem będzie gęsty jak kaszka dla dzieci."]},
+  {"timer": 5,
+   "en": ["Add butter and eggs", "Take the pan off the heat and beat in the 40 g of butter and the vanilla. Leave for 5 minutes, then whisk in the eggs a little at a time, working fast so that they do not scramble. Cover and keep warm."],
+   "pl": ["Dodaj masło i jajka", "Zdejmij garnek z ognia i wmieszaj 40 g masła oraz wanilię. Odczekaj 5 minut, a potem wlewaj po trochu jajka i energicznie mieszaj, żeby się nie ścięły. Przykryj, żeby krem nie wystygł."]},
+  {"timer": null,
+   "en": ["Line the tin", "Heat the oven to 180°C fan and butter a 20 × 30 cm tin. Lay in 7 sheets of filo one by one, brushing each with melted butter and shifting it a little so that the edges hang over all four sides. Keep the rest under a damp cloth."],
+   "pl": ["Wyłóż blaszkę", "Nagrzej piekarnik do 180°C z termoobiegiem i posmaruj masłem blaszkę 20 × 30 cm. Układaj w niej po jednym 7 arkuszy filo. Każdy posmaruj masłem i trochę przesuń względem poprzedniego, żeby ciasto zwisało ze wszystkich czterech stron. Resztę trzymaj pod wilgotną ściereczką."]},
+  {"timer": null,
+   "en": ["Fill and wrap", "Spread the warm custard in the tin and fold the overhanging edges over it. Cover with the other 5 sheets, each brushed with butter, folding in what sticks out or tucking it down the sides. Brush the top with the rest of the butter and pierce it in a few places with a knife to let the steam out."],
+   "pl": ["Nałóż krem i zawiń", "Rozsmaruj ciepły krem i zawiń na niego zwisające brzegi. Przykryj pozostałymi 5 arkuszami, każdy smarując masłem. To, co wystaje, podwiń albo wsuń przy ściankach blaszki. Wierzch posmaruj resztą masła i nakłuj nożem w kilku miejscach, żeby para miała którędy uciec."]},
+  {"timer": 40,
+   "en": ["Bake until golden", "Bake on the lower middle shelf for about 40 minutes, until the top is deep golden and the pastry sounds dry when you tap it."],
+   "pl": ["Upiecz na złoto", "Piecz na drugiej półce od dołu około 40 minut, aż wierzch będzie mocno złoty, a ciasto postukane palcem zaszeleści."]},
+  {"timer": 20,
+   "en": ["Cool, chop and dust", "Leave for 20 minutes, so that the custard is warm but no longer runs. Slide the pie onto a board, cut it into small squares with a pizza wheel or a heavy knife, and dust thickly with the icing sugar and then the cinnamon."],
+   "pl": ["Pokrój i posyp", "Odczekaj 20 minut, aż krem będzie ciepły, ale już nie będzie wypływał. Zsuń ciasto na deskę i pokrój kółkiem do pizzy albo ciężkim nożem na małe kwadraty. Posyp grubo cukrem pudrem, a potem cynamonem."]}
+ ]
+}

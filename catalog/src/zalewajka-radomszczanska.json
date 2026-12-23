@@ -1,0 +1,74 @@
+{
+ "slug": "zalewajka-radomszczanska",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 45, "rest": 30},
+ "serves": 6,
+ "kcal_est": 360,
+ "en": {
+  "title": "Zalewajka from Radomsko",
+  "subtitle": "Potato soup soured with rye starter, with dried mushrooms and cracklings",
+  "cuisine": "Polish",
+  "tags": ["budget", "fermented", "potatoes", "comfort food"],
+  "intro": "The name comes from the verb to pour over: sour rye starter is poured straight onto the potatoes in the water they were boiled in. There is no stock, no sausage and no egg, which sets it apart from żurek. Dried mushrooms, garlic and onion fried in pork fat give it all the flavour it needs. The town of Radomsko is proud enough of it to hold a zalewajka festival.",
+  "chef_tip": "The potatoes must be completely soft before the starter goes in, because acid stops them cooking. Starters differ in strength, so hold back 100 ml and add it after tasting.",
+  "make_ahead": "It keeps for 3 days in the fridge and the potatoes take on more of the sourness. Store the cracklings separately and crisp them up in a dry pan.",
+  "pairing": "Soured milk or kefir, with a slice of country bread.",
+  "inspired_by": "farmhouse cooking around Radomsko"
+ },
+ "pl": {
+  "title": "Zalewajka radomszczańska",
+  "subtitle": "Ziemniaki zalane żurem, z suszonymi grzybami i skwarkami ze słoniny",
+  "cuisine": "polska",
+  "tags": ["tanie", "z kiszonką", "ziemniaki", "comfort food"],
+  "intro": "Zakwas wlewa się prosto do ziemniaków, do wody, w której się gotowały, i stąd nazwa. Nie ma tu rosołu, białej kiełbasy ani jajka, więc to nie jest żurek. Smak dają suszone grzyby, czosnek i cebula usmażona na słoninie. W Radomsku zalewajka ma nawet własny festiwal.",
+  "chef_tip": "Zakwas wlej dopiero wtedy, gdy ziemniaki są zupełnie miękkie, bo w kwaśnym już nie dojdą. Zakwasy mają różną moc, dlatego zostaw 100 ml i zdecyduj po spróbowaniu.",
+  "make_ahead": "W lodówce postoi 3 dni, a ziemniaki z każdym dniem robią się bardziej kwaskowate. Skwarki trzymaj osobno i przed podaniem podgrzej na suchej patelni.",
+  "pairing": "Zsiadłe mleko albo kefir i pajda wiejskiego chleba.",
+  "inspired_by": "wiejska kuchnia ziemi radomszczańskiej"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [20, "g", "dried wild mushrooms", "shop-bought, such as boletes", "suszone grzyby leśne", "kupne, np. borowiki lub podgrzybki"],
+   [1500, "ml", "water", "300 ml of it warm, for the mushrooms", "woda", "w tym 300 ml ciepłej do grzybów"],
+   [900, "g", "potatoes", "peeled, cut into 1.5 cm cubes", "ziemniaki", "obrane, pokrojone w kostkę 1,5 cm"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [500, "ml", "sour rye starter", "shaken well", "zakwas na żurek", "dobrze wstrząśnięty"],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [1, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "For the cracklings", "pl": "Okrasa", "items": [
+   [150, "g", "pork back fat", "or smoked bacon, cut into small cubes", "słonina", "albo wędzony boczek, w drobną kostkę"],
+   [1, "", "onion", "large, finely diced", "cebula", "duża, drobno pokrojona"],
+   [100, "g", "sour cream", "optional, to serve", "kwaśna śmietana 18%", "opcjonalnie, do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the mushrooms", "Pour 300 ml of warm water over the mushrooms and leave for 30 minutes. Lift them out and cut into strips. Strain the liquid through a fine sieve lined with kitchen paper and keep it."],
+   "pl": ["Namocz grzyby", "Zalej grzyby 300 ml ciepłej wody i odstaw na 30 minut. Wyjmij je i pokrój w paski, a wodę przecedź przez gęste sitko wyłożone ręcznikiem papierowym i zachowaj."]},
+  {"timer": 25,
+   "en": ["Boil the potatoes", "Put the potatoes, mushrooms, their liquid and the remaining 1200 ml of water in a large pot. Add the bay leaves, allspice and salt. Bring to the boil and simmer, half covered, for about 25 minutes, until the potatoes are very soft and start to crumble at the edges."],
+   "pl": ["Ugotuj ziemniaki", "Włóż do dużego garnka ziemniaki i grzyby, wlej wodę z moczenia i pozostałe 1200 ml wody. Dodaj liście laurowe, ziele angielskie i sól. Gotuj pod uchyloną pokrywką około 25 minut, aż ziemniaki będą bardzo miękkie i zaczną się rozpadać na brzegach."]},
+  {"timer": 15,
+   "en": ["Render the fat", "While the potatoes boil, put the back fat in a cold frying pan and render over medium heat for about 15 minutes, until the cracklings are golden. Lift them out with a slotted spoon and leave the fat in the pan."],
+   "pl": ["Wytop słoninę", "Gdy ziemniaki się gotują, wrzuć słoninę na zimną patelnię i wytapiaj na średnim ogniu około 15 minut, aż skwarki się zezłocą. Wyjmij je łyżką cedzakową, tłuszcz zostaw na patelni."]},
+  {"timer": 8,
+   "en": ["Fry the onion", "Fry the onion in the hot fat for about 8 minutes, until golden brown at the edges but not burnt. Take off the heat."],
+   "pl": ["Usmaż cebulę", "Na gorący tłuszcz wrzuć cebulę i smaż około 8 minut, aż zrumieni się na brzegach. Pilnuj, żeby się nie przypaliła, i zdejmij patelnię z ognia."]},
+  {"timer": 6,
+   "en": ["Pour in the starter", "Pour the starter into the pot in a thin stream, stirring all the time so that the flour does not form lumps. Bring to the boil and simmer for 5–6 minutes, until the soup thickens slightly."],
+   "pl": ["Zalej żurem", "Wlewaj zakwas do garnka cienkim strumieniem i cały czas mieszaj, żeby mąka nie zbiła się w grudki. Zagotuj i trzymaj na małym ogniu 5–6 minut, aż zupa lekko zgęstnieje."]},
+  {"timer": null,
+   "en": ["Season", "Tip in the onion with all its fat, the garlic and the marjoram, rubbed between your palms. Add pepper, and more salt if it needs it. Cover and leave off the heat for 5 minutes."],
+   "pl": ["Dopraw", "Dodaj cebulę z całym tłuszczem, czosnek i majeranek roztarty w dłoniach. Dopraw pieprzem i w razie potrzeby solą. Zdejmij z ognia i zostaw pod przykryciem na 5 minut."]},
+  {"timer": null,
+   "en": ["Serve", "Take out the bay leaves and allspice. Ladle into bowls and scatter with the cracklings. Put the sour cream on the table for those who like a milder soup."],
+   "pl": ["Podaj", "Wyjmij liście laurowe i ziele angielskie. Rozlej zupę do talerzy i posyp skwarkami. Śmietanę postaw na stole dla tych, którzy wolą łagodniejszą."]}
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "kolocz-slaski",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 50, "cook": 40, "rest": 130},
+ "serves": 15,
+ "kcal_est": 480,
+ "en": {
+  "title": "Silesian cheese kołocz",
+  "subtitle": "Yeast cake filled with sweet twaróg and raisins under a thick butter crumble",
+  "cuisine": "Polish",
+  "tags": ["cake", "cheese", "for guests", "festive"],
+  "intro": "In Silesia this is the wedding cake, and parcels of it go round to neighbours and relatives before the day. Two thin sheets of yeast dough hold a layer of sweet curd cheese, and the crumble on top, called posypka, must be generous. Poppy seed and apple are the other usual fillings.",
+  "chef_tip": "The twaróg has to be dry. If it feels wet, hang it in muslin for a few hours or stir another tablespoon of potato starch into the filling, otherwise the lower sheet turns soggy.",
+  "make_ahead": "Best on the day of baking and the day after. Keep it covered in a cool place for a day, then in the fridge for up to 3 days; it also freezes well, already cut.",
+  "pairing": "Coffee with milk, or black tea.",
+  "inspired_by": "Silesian wedding baking"
+ },
+ "pl": {
+  "title": "Kołocz śląski z serem",
+  "subtitle": "Drożdżowy, z twarogiem, rodzynkami i grubą warstwą maślanej posypki",
+  "cuisine": "polska",
+  "tags": ["ciasto", "ser", "dla gości", "na święta"],
+  "intro": "Na Śląsku kołocz piecze się na wesele, a paczki z ciastem roznosi się wcześniej sąsiadom i rodzinie. Ciasto drożdżowe ma być cienkie, sera dużo, a posypki tyle, żeby zakryła cały wierzch. Oprócz sera klasyczne są jeszcze mak i jabłka.",
+  "chef_tip": "Twaróg musi być suchy. Mokry odsącz przez kilka godzin na gazie albo dodaj do masy jeszcze jedną łyżkę skrobi, bo inaczej spód zrobi się zakalcowaty.",
+  "make_ahead": "Najlepszy jest w dniu pieczenia i nazajutrz. Przez pierwszą dobę trzymaj go pod przykryciem w chłodnym miejscu, potem w lodówce, najwyżej 3 dni. Pokrojony dobrze znosi mrożenie.",
+  "pairing": "Kawa z mlekiem albo czarna herbata.",
+  "inspired_by": "śląskie wypieki weselne"
+ },
+ "ingredients": [
+  {"en": "For the yeast dough", "pl": "Ciasto drożdżowe", "items": [
+   [400, "g", "plain flour", "plus a little for rolling", "mąka pszenna", "typ 550, plus trochę do podsypania"],
+   [20, "g", "fresh yeast", "or 7 g instant dried yeast", "świeże drożdże", "albo 7 g drożdży instant"],
+   [150, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [60, "g", "granulated sugar", "", "cukier", ""],
+   [2, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [80, "g", "unsalted butter", "melted and cooled, plus a little for the tin", "masło", "roztopione i przestudzone, plus trochę do formy"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the cheese filling", "pl": "Masa serowa", "items": [
+   [1000, "g", "twaróg", "semi-fat, ground twice", "twaróg półtłusty", "dwukrotnie zmielony"],
+   [4, "", "egg yolks", "keep 1 white for brushing", "żółtka", "1 białko zostaw do posmarowania ciasta"],
+   [120, "g", "granulated sugar", "", "cukier", ""],
+   [60, "g", "unsalted butter", "melted and cooled", "masło", "roztopione i przestudzone"],
+   [2, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [1, "tbsp", "potato starch", "", "skrobia ziemniaczana", ""],
+   [80, "g", "raisins", "soaked in hot water for 10 minutes, drained", "rodzynki", "sparzone, moczone 10 minut i odsączone"]
+  ]},
+  {"en": "For the crumble", "pl": "Posypka", "items": [
+   [200, "g", "plain flour", "soft white flour", "mąka pszenna", "typ 550"],
+   [130, "g", "unsalted butter", "cold, cubed", "masło", "zimne, pokrojone w kostkę"],
+   [100, "g", "granulated sugar", "", "cukier", ""],
+   [1, "", "egg white", "left over from the filling", "białko", "zostało z masy serowej"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Wake the yeast", "Crumble the yeast into the lukewarm milk, add 1 tsp of the 60 g of sugar and 2 tbsp of the 400 g of flour and stir. Leave in a warm place for 10 minutes, until it froths."],
+   "pl": ["Nastaw rozczyn", "Drożdże pokrusz do letniego mleka, dodaj 1 łyżeczkę cukru z odmierzonych 60 g i 2 łyżki mąki z odmierzonych 400 g. Rozmieszaj i odstaw w ciepłe miejsce na 10 minut, aż się spieni."]},
+  {"timer": 60,
+   "en": ["Knead the dough", "Put the rest of the dough flour and sugar in a bowl with the salt, eggs and yeast mixture. Knead for 8 minutes, pour in the 80 g of melted butter and knead for 5 minutes more, until smooth and elastic. Cover and leave to double in size, about 60 minutes."],
+   "pl": ["Wyrób ciasto", "Do miski wsyp resztę mąki i cukru przeznaczonych na ciasto, dodaj sól, jajka i rozczyn. Wyrabiaj 8 minut, wlej 80 g roztopionego masła i wyrabiaj jeszcze 5 minut, aż ciasto będzie gładkie i sprężyste. Przykryj i odstaw na około 60 minut, żeby podwoiło objętość."]},
+  {"timer": null,
+   "en": ["Mix the filling", "Mix the twaróg with the 4 yolks, 120 g sugar, 60 g melted butter, vanilla and starch until smooth. Fold in the raisins. The filling should be thick enough to hold its shape on the spoon."],
+   "pl": ["Przygotuj masę serową", "Twaróg utrzyj na gładko z 4 żółtkami, 120 g cukru, 60 g roztopionego masła, wanilią i skrobią. Wmieszaj rodzynki. Masa ma być gęsta i nie może spływać z łyżki."]},
+  {"timer": null,
+   "en": ["Make the crumble", "Rub the 200 g of flour, 130 g of cold butter and 100 g of sugar together with your fingertips until you have lumps of different sizes. Put the crumble in the fridge."],
+   "pl": ["Zrób posypkę", "200 g mąki, 130 g zimnego masła i 100 g cukru rozetrzyj palcami, aż powstaną grudki, jedne mniejsze, drugie większe. Wstaw posypkę do lodówki."]},
+  {"timer": 20,
+   "en": ["Assemble the cake", "Butter a 25 × 35 cm tin and line it with baking paper. Roll half of the dough to fit and lay it in the tin, spread with the filling and cover with the other half, rolled out the same way. Seal the edges, prick the top all over with a fork, brush with the egg white and scatter with the crumble. Leave for 20 minutes."],
+   "pl": ["Przełóż ciasto serem", "Formę 25 × 35 cm posmaruj masłem i wyłóż papierem. Połowę ciasta rozwałkuj na wymiar formy, włóż na dno i rozsmaruj na nim ser. Przykryj drugą, tak samo rozwałkowaną połową i zlep brzegi. Ponakłuwaj wierzch widelcem, posmaruj białkiem i posyp grubo posypką. Odstaw na 20 minut."]},
+  {"timer": 40,
+   "en": ["Bake", "Meanwhile heat the oven to 170°C fan. Bake the cake for about 40 minutes, until the crumble is golden and the edges are well browned."],
+   "pl": ["Upiecz", "W tym czasie nagrzej piekarnik do 170°C z termoobiegiem. Piecz kołocz około 40 minut, aż posypka się zezłoci, a brzegi mocno zrumienią."]},
+  {"timer": 40,
+   "en": ["Cool and cut", "Leave in the tin for at least 40 minutes so that the cheese sets. Cut into 15 rectangles."],
+   "pl": ["Ostudź i pokrój", "Zostaw kołocz w formie na co najmniej 40 minut, żeby ser stężał. Pokrój na 15 prostokątów."]}
+ ]
+}

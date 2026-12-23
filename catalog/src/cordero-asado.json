@@ -1,0 +1,72 @@
+{
+ "slug": "cordero-asado",
+ "category": "Main",
+ "country": "Spain",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 160, "rest": 75},
+ "serves": 4,
+ "kcal_est": 800,
+ "en": {
+  "title": "Cordero Asado",
+  "subtitle": "Castilian roast lamb with lard, garlic and a crisp skin",
+  "cuisine": "Spanish",
+  "tags": ["lamb", "roast", "oven", "easter"],
+  "intro": "In the roasting houses of Castile lamb goes into a wood-fired oven in a wide clay dish with salt, lard and a little water, and very little else happens until the skin crackles. The water matters: it keeps the oven moist and becomes the sauce. Spaniards use suckling lamb, but a small shoulder treated the same way, only longer, comes out just as tender. A sharp green salad and bread are all it needs.",
+  "chef_tip": "Restaurants roast milk-fed lamb with nothing but lard, water and salt. Garlic, thyme and lemon are the home version, and they suit the slightly older lamb sold in Poland. A clay or enamelled dish is better than a thin tray, where the juices burn.",
+  "make_ahead": "Rub the lamb with salt and garlic the evening before and leave it uncovered in the fridge; the skin will be crisper. Leftovers, pulled from the bone and warmed in the juices, are good in a sandwich.",
+  "pairing": "A red Ribera del Duero.",
+  "inspired_by": "wood-fired roasting houses of Castile"
+ },
+ "pl": {
+  "title": "Cordero asado",
+  "subtitle": "Pieczona łopatka jagnięca po kastylijsku, ze smalcem, czosnkiem i chrupiącą skórką",
+  "cuisine": "hiszpańska",
+  "tags": ["jagnięcina", "pieczeń", "z piekarnika", "Wielkanoc"],
+  "intro": "W kastylijskich asadores, czyli restauracjach z pieczonym mięsem, jagnięcina trafia do pieca opalanego drewnem w szerokim glinianym naczyniu, z solą, smalcem i odrobiną wody. Woda jest ważna: dzięki niej mięso nie wysycha, a na dnie zbiera się gotowy sos. Hiszpanie pieką jagnięta karmione mlekiem, ale mała łopatka zrobiona tak samo, tylko dłużej, też odchodzi od kości. Do tego sałata z octem i chleb, nic więcej nie trzeba.",
+  "chef_tip": "W restauracjach młodziutkie jagnię piecze się tylko ze smalcem, wodą i solą. Czosnek, tymianek i cytryna to wersja domowa, dobra do nieco starszej jagnięciny, jaką kupisz w Polsce. Weź naczynie gliniane albo emaliowane, bo na cienkiej blasze sos się przypali.",
+  "make_ahead": "Natrzyj mięso solą i czosnkiem poprzedniego wieczoru i zostaw w lodówce bez przykrycia, wtedy skórka będzie bardziej chrupiąca. Resztki oderwij od kości, podgrzej w sosie i włóż do kanapki.",
+  "pairing": "Czerwone wino z Ribera del Duero.",
+  "inspired_by": "kastylijskie asadores z piecami na drewno"
+ },
+ "ingredients": [
+  {"en": "Lamb", "pl": "Jagnięcina", "items": [
+   [1500, "g", "lamb shoulder", "bone-in, one large or two small", "łopatka jagnięca", "z kością, jedna duża albo dwie małe"],
+   [3, "", "garlic cloves", "", "ząbki czosnku", ""],
+   [2, "tsp", "coarse sea salt", "", "gruba sól morska", ""],
+   [40, "g", "lard", "soft", "smalec", "miękki"],
+   [4, "", "thyme sprigs", "", "gałązki tymianku", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [300, "ml", "water", "", "woda", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""]
+  ]},
+  {"en": "Salad and bread", "pl": "Sałata i chleb", "items": [
+   [1, "", "butterhead lettuce", "leaves separated, washed and dried", "sałata masłowa", "podzielona na liście, umyta i osuszona"],
+   [0.5, "", "onion", "cut into thin rings", "cebula", "pokrojona w cienkie krążki"],
+   [2, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [1, "tbsp", "white wine vinegar", "", "ocet z białego wina", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [null, "", "country bread", "to serve", "chleb wiejski", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Season the lamb", "Take the lamb out of the fridge an hour before roasting and heat the oven to 160°C fan. Crush the garlic with the coarse salt and mix it with 30 g of the lard. Rub the paste all over the meat."],
+   "pl": ["Natrzyj mięso", "Wyjmij łopatkę z lodówki godzinę przed pieczeniem. Nagrzej piekarnik do 160°C z termoobiegiem. Rozetrzyj czosnek z grubą solą, wymieszaj z 30 g smalcu i natrzyj mięso ze wszystkich stron."]},
+  {"timer": 70,
+   "en": ["Roast skin side down", "Put the thyme and bay leaves in a wide ovenproof dish and lay the lamb on them, skin (or fat) side down. Pour the water around it, not over it. Roast for 70 minutes."],
+   "pl": ["Piecz skórą do dołu", "Do szerokiego naczynia żaroodpornego włóż tymianek i liście laurowe, a na nich łopatkę, skórą (albo warstwą tłuszczu) do dołu. Wodę wlej obok, nie na mięso. Piecz 70 minut."]},
+  {"timer": 70,
+   "en": ["Turn and baste", "Turn the lamb skin side up, spoon over the juices and roast for another 70 minutes, basting twice. The bottom of the dish should always be covered with liquid; add a splash of hot water if it dries out."],
+   "pl": ["Odwróć i podlewaj", "Odwróć mięso skórą do góry, polej sosem z dna i piecz kolejne 70 minut. W tym czasie podlej je jeszcze dwa razy. Dno naczynia powinno być cały czas przykryte płynem, więc w razie potrzeby dolej trochę gorącej wody."]},
+  {"timer": 20,
+   "en": ["Crisp the skin", "Raise the oven to 200°C. Mix the lemon juice with the remaining 10 g of lard, melted, and brush it over the skin. Roast for 15–20 minutes without basting, until brown and crisp. The meat should have shrunk back from the bone and give way to a fork."],
+   "pl": ["Zrumień skórkę", "Zwiększ temperaturę do 200°C. Roztop pozostałe 10 g smalcu, wymieszaj z sokiem z cytryny i posmaruj skórę. Piecz 15–20 minut, już bez podlewania, aż będzie brązowa i chrupiąca. Mięso powinno odsunąć się od kości i dać się rozdzielić widelcem."]},
+  {"timer": 15,
+   "en": ["Rest the meat", "Leave the lamb in a warm place for 15 minutes, uncovered so that the skin stays crisp. Discard the herbs, skim the fat off the juices and warm them up."],
+   "pl": ["Daj mięsu odpocząć", "Zostaw łopatkę w cieple na 15 minut, bez przykrycia, bo pod folią skórka zmięknie. Wyjmij z sosu zioła, zbierz z wierzchu tłuszcz, a sos podgrzej."]},
+  {"timer": null,
+   "en": ["Dress the salad and serve", "Toss the lettuce and onion with the olive oil, vinegar and fine salt. Cut the lamb into large pieces, spoon over the juices and serve with the salad and bread."],
+   "pl": ["Przypraw sałatę i podaj", "Wymieszaj sałatę i cebulę z oliwą, octem i szczyptą drobnej soli. Podziel mięso na duże kawałki, polej sosem i podaj z sałatą i chlebem."]}
+ ]
+}

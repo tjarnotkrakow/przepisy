@@ -1,0 +1,70 @@
+{
+ "slug": "szare-kluski",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 80, "rest": 0},
+ "serves": 4,
+ "kcal_est": 720,
+ "en": {
+  "title": "Grey potato dumplings with sauerkraut and bacon",
+  "subtitle": "Raw-potato dumplings from Wielkopolska with stewed sauerkraut and smoked bacon",
+  "cuisine": "Polish",
+  "tags": ["potatoes", "dumplings", "fermented", "comfort food"],
+  "intro": "Grated raw potato darkens within minutes, which is how these dumplings get both their grey colour and their name. They are chewier than kopytka and taste more strongly of potato, and their rough edges hold the bacon fat well. In Wielkopolska they come with stewed sauerkraut, and any left over are fried in a pan the next day.",
+  "chef_tip": "Boil one trial dumpling before the rest. If it falls apart, beat in another spoonful of flour; if it is rubbery, stop there and add no more.",
+  "make_ahead": "The sauerkraut can be stewed 3 days ahead. Cooked dumplings keep for 2 days in the fridge; fry them in a little bacon fat until crisp at the edges.",
+  "pairing": "A glass of cold buttermilk, or a pale lager.",
+  "inspired_by": "home cooking in Wielkopolska"
+ },
+ "pl": {
+  "title": "Szare kluski z kapustą i boczkiem",
+  "subtitle": "Kluski z tartych surowych ziemniaków z duszoną kiszoną kapustą",
+  "cuisine": "polska",
+  "tags": ["ziemniaki", "pierożki", "z kiszonką", "comfort food"],
+  "intro": "Szare, bo tarte ziemniaki ciemnieją w oczach i nie ma sensu z tym walczyć. Są twardsze i bardziej ziemniaczane niż kopytka, a na nierównych brzegach dobrze trzyma się tłuszcz z boczku. W Wielkopolsce je się je z duszoną kiszoną kapustą. Warto zrobić więcej, bo odsmażane następnego dnia są równie dobre.",
+  "chef_tip": "Najpierw ugotuj jedną kluskę na próbę. Jeśli się rozpada, dodaj do masy łyżkę mąki. Jeśli jest gumowata, mąki już nie dosypuj.",
+  "make_ahead": "Kapustę możesz udusić 3 dni wcześniej. Ugotowane kluski wytrzymają 2 dni w lodówce; odsmaż je na tłuszczu z boczku, aż brzegi będą chrupiące.",
+  "pairing": "Szklanka zimnej maślanki albo jasne piwo.",
+  "inspired_by": "kuchnia domowa Wielkopolski"
+ },
+ "ingredients": [
+  {"en": "For the sauerkraut", "pl": "Kapusta", "items": [
+   [250, "g", "smoked bacon", "in a piece, cut into small cubes", "wędzony boczek", "w kawałku, pokrojony w drobną kostkę"],
+   [2, "", "onions", "finely chopped", "cebule", "drobno posiekane"],
+   [600, "g", "sauerkraut", "drained and roughly chopped", "kiszona kapusta", "odciśnięta i pokrojona"],
+   [300, "ml", "water", "", "woda", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [1, "tsp", "sugar", "", "cukier", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the dumplings", "pl": "Kluski", "items": [
+   [1200, "g", "floury potatoes", "peeled weight", "ziemniaki mączyste", "waga po obraniu"],
+   [1, "", "egg", "", "jajko", ""],
+   [180, "g", "plain flour", "", "mąka pszenna", "typ 500"],
+   [1, "tsp", "fine sea salt", "plus more for the cooking water", "drobna sól morska", "plus sól do gotowania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Render the bacon", "Put the bacon in a heavy pan and fry over medium heat for about 10 minutes, until the fat has run out and the cubes are browned. Lift out half of the bacon with 2 tablespoons of the fat and keep them for serving."],
+   "pl": ["Wytop boczek", "Wrzuć boczek do garnka z grubym dnem i smaż na średnim ogniu około 10 minut, aż tłuszcz się wytopi, a kostki się zrumienią. Połowę boczku i 2 łyżki tłuszczu odłóż do podania."]},
+  {"timer": 50,
+   "en": ["Stew the sauerkraut", "Soften the onions in the pan for 5 minutes. Add the sauerkraut, water, bay leaves, allspice, sugar and pepper; if the cabbage is very sour, rinse it first. Cover and stew over low heat for 45 minutes, stirring now and then. The cabbage should be soft and moist, with no liquid at the bottom, so take the lid off at the end if you need to."],
+   "pl": ["Uduś kapustę", "Do garnka z boczkiem dodaj cebulę i szklij ją 5 minut. Dorzuć kapustę (bardzo kwaśną najpierw przepłucz), wlej wodę, dodaj liście laurowe, ziele angielskie, cukier i pieprz. Duś pod przykryciem na małym ogniu 45 minut, od czasu do czasu mieszając. Kapusta ma być miękka i soczysta, ale bez płynu na dnie. W razie potrzeby pod koniec zdejmij pokrywkę."]},
+  {"timer": 5,
+   "en": ["Grate and squeeze the potatoes", "While the cabbage cooks, grate the potatoes on the fine side of the grater. Squeeze them hard in a clean cloth over a bowl. Leave the liquid for 5 minutes, pour it off carefully and keep the white starch from the bottom."],
+   "pl": ["Zetrzyj ziemniaki", "Kiedy kapusta się dusi, zetrzyj ziemniaki na drobnych oczkach. Mocno odciśnij je w czystej ściereczce nad miską. Sok zostaw na 5 minut, potem ostrożnie go zlej, a biały osad z dna, czyli skrobię, zachowaj."]},
+  {"timer": null,
+   "en": ["Mix the dough", "Mix the potatoes with their starch, the egg, flour and 1 teaspoon of salt. The dough should be thick and sticky and drop from the spoon only when you push it. Use it at once, before it turns watery."],
+   "pl": ["Wymieszaj ciasto", "Połącz ziemniaki ze skrobią, jajkiem, mąką i 1 łyżeczką soli. Ciasto powinno być gęste, klejące i samo nie spadać z łyżki. Kluski gotuj od razu, bo masa z czasem puszcza wodę."]},
+  {"timer": 5,
+   "en": ["Boil the dumplings", "Bring a wide pan of salted water to the boil. Dip a teaspoon in the water, scrape off small, uneven pieces of dough and drop them in, about a third of the mixture at a time. Stir once from the bottom. When they float, cook for 4–5 minutes more, until there is no raw, floury centre, and lift out with a slotted spoon."],
+   "pl": ["Ugotuj kluski", "Zagotuj osoloną wodę w szerokim garnku. Małą łyżeczką moczoną we wrzątku nabieraj nieduże, nierówne kawałki ciasta i wrzucaj do wody; na raz zużyj około jednej trzeciej masy. Raz zamieszaj od dna. Od wypłynięcia gotuj 4–5 minut, aż w środku nie będzie surowego ciasta. Wyjmij łyżką cedzakową."]},
+  {"timer": null,
+   "en": ["Serve", "Fish the bay leaves and allspice out of the sauerkraut. Fold the drained dumplings into it or serve them side by side. Warm the reserved bacon in its fat and spoon it over the top."],
+   "pl": ["Podaj", "Wyłów z kapusty liście laurowe i ziele angielskie. Wymieszaj ją z odsączonymi kluskami albo podaj obok. Odłożony boczek podgrzej razem z tłuszczem i polej nim kluski."]}
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "pstrag-pieczony-z-koperkiem",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 25, "rest": 0},
+ "serves": 4,
+ "kcal_est": 640,
+ "en": {
+  "title": "Baked trout with dill butter",
+  "subtitle": "Whole trout in a paper parcel with garlic, dill and lemon, with new potatoes",
+  "cuisine": "Polish",
+  "tags": ["fish", "oven", "family dinner", "summer"],
+  "intro": "Fresh trout from a cold-water farm needs very little done to it. Butter with dill, parsley and garlic goes into the belly and the cuts in the skin, and the parcel keeps in the steam. A few minutes uncovered at the end brown the skin. Pour the butter left in the paper over the potatoes.",
+  "chef_tip": "Trout is done when the dorsal fin pulls out easily and the flesh near the bone is no longer glassy. Check the thickest fish first, as a few minutes too long make it dry.",
+  "make_ahead": "The dill butter keeps for 3 days in the fridge or 2 months in the freezer. The fish can be filled in the morning and kept in the fridge, wrapped, until dinner.",
+  "pairing": "Mizeria, the Polish cucumber salad with cream, and a dry Riesling or cold lager.",
+  "inspired_by": "trout farms in the Polish hills and Pomerania"
+ },
+ "pl": {
+  "title": "Pstrąg pieczony z masłem i koperkiem",
+  "subtitle": "Cały, w papilocie, z czosnkiem, cytryną i młodymi ziemniakami",
+  "cuisine": "polska",
+  "tags": ["ryby", "z piekarnika", "rodzinny obiad", "lato"],
+  "intro": "Dobremu pstrągowi niewiele trzeba. Masło z koperkiem, natką i czosnkiem trafia do brzucha i w nacięcia na skórze, a w papierze ryba dusi się we własnej parze i nie wysycha. Na ostatnie minuty papier się rozchyla, żeby skórka się przyrumieniła. Masłem, które zostanie w papierze, polej ziemniaki.",
+  "chef_tip": "Pstrąg jest gotowy, gdy płetwa grzbietowa daje się łatwo wyciągnąć, a mięso przy ości nie jest już szkliste. Zacznij sprawdzać od największej ryby. Kilka minut za długo i będzie sucha.",
+  "make_ahead": "Masło koperkowe wytrzyma 3 dni w lodówce albo 2 miesiące w zamrażarce. Ryby możesz nadziać rano i trzymać zawinięte w lodówce do obiadu.",
+  "pairing": "Mizeria, a do picia wytrawny riesling albo zimny lager.",
+  "inspired_by": "hodowle pstrągów w górach i na Pomorzu"
+ },
+ "ingredients": [
+  {"en": "For the trout", "pl": "Pstrągi", "items": [
+   [4, "", "whole trout", "gutted, about 350 g each", "pstrągi", "całe, wypatroszone, po ok. 350 g"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [2, "", "lemons", "unwaxed, 1 sliced and 1 in wedges", "cytryny", "niewoskowane, 1 w plasterkach, 1 w ćwiartkach"]
+  ]},
+  {"en": "For the dill butter", "pl": "Masło koperkowe", "items": [
+   [100, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [20, "g", "fresh dill", "finely chopped", "koperek", "drobno posiekany"],
+   [10, "g", "flat-leaf parsley", "finely chopped", "natka pietruszki", "drobno posiekana"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [800, "g", "new potatoes", "scrubbed", "młode ziemniaki", "wyszorowane"],
+   [1, "tsp", "fine sea salt", "for the potato water", "drobna sól morska", "do wody na ziemniaki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the dill butter", "Heat the oven to 200°C fan. Mash the butter with the garlic, dill and parsley and ½ tsp of salt."],
+   "pl": ["Przygotuj masło", "Nagrzej piekarnik do 200°C z termoobiegiem. Rozgnieć masło widelcem z czosnkiem, koperkiem, natką i ½ łyżeczki soli."]},
+  {"timer": null,
+   "en": ["Season and score", "Rinse the trout and dry them well, inside and out. Make 3 shallow diagonal cuts in the skin on each side. Rub all over, including the belly, with 1 tsp of salt and the pepper."],
+   "pl": ["Natnij i przypraw ryby", "Opłucz pstrągi i dobrze osusz, także w środku. Na każdym boku zrób po 3 płytkie, ukośne nacięcia. Natrzyj ryby z zewnątrz i wewnątrz 1 łyżeczką soli i pieprzem."]},
+  {"timer": null,
+   "en": ["Fill and wrap", "Put half the butter in the bellies with the lemon slices. Rub the rest over the skin and into the cuts. Lay each trout on a sheet of baking paper, fold it over and twist the ends shut. Put the parcels on a baking tray."],
+   "pl": ["Nadziej i zawiń", "Połowę masła włóż do brzuchów razem z plasterkami cytryny. Resztę wetrzyj w skórę i nacięcia. Połóż każdego pstrąga na arkuszu papieru do pieczenia, zawiń i zakręć końce jak w cukierku. Ułóż paczuszki na blasze."]},
+  {"timer": 20,
+   "en": ["Boil the potatoes", "Cover the new potatoes with water, add 1 tsp of salt and boil for about 20 minutes, until a knife slides in. Drain and keep covered."],
+   "pl": ["Ugotuj ziemniaki", "Zalej młode ziemniaki wodą, wsyp 1 łyżeczkę soli i gotuj około 20 minut, aż nóż wejdzie bez oporu. Odcedź i zostaw pod przykryciem."]},
+  {"timer": 15,
+   "en": ["Bake in the parcel", "As soon as the potatoes are on, put the trout in the oven and bake for 15 minutes."],
+   "pl": ["Upiecz w papierze", "Kiedy tylko nastawisz ziemniaki, wstaw pstrągi do piekarnika i piecz 15 minut. Papieru na razie nie otwieraj."]},
+  {"timer": 8,
+   "en": ["Open and brown", "Open the paper, taking care with the hot steam, and spoon the melted butter over the fish. Raise the heat to 220°C and bake for 6–8 minutes, until the skin is lightly browned and the flesh by the bone is opaque."],
+   "pl": ["Odkryj i zrumień", "Rozchyl papier, uważając na gorącą parę, i polej ryby roztopionym masłem. Zwiększ temperaturę do 220°C i piecz jeszcze 6–8 minut, aż skórka się przyrumieni, a mięso przy ości przestanie być szkliste."]},
+  {"timer": null,
+   "en": ["Serve", "Put a whole trout on each plate with the potatoes. Pour the butter from the paper over everything and serve with the lemon wedges."],
+   "pl": ["Podaj", "Na każdym talerzu połóż całego pstrąga i ziemniaki. Polej wszystko masłem, które zebrało się w papierze, i podaj z ćwiartkami cytryny."]}
+ ]
+}

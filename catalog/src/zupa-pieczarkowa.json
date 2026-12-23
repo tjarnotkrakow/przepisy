@@ -1,0 +1,69 @@
+{
+ "slug": "zupa-pieczarkowa",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 45, "rest": 0},
+ "serves": 6,
+ "kcal_est": 245,
+ "en": {
+  "title": "Polish mushroom soup",
+  "subtitle": "Button mushrooms browned in butter, with potatoes, sour cream and parsley",
+  "cuisine": "Polish",
+  "tags": ["mushrooms", "weeknight", "budget", "comfort food"],
+  "intro": "Ordinary button mushrooms, available all year and never expensive, make a very good soup if they are browned properly first. All the flavour comes from that pan: from the butter, the golden edges and the brown layer on the bottom, which is rinsed into the pot. The mushrooms stay in slices, and sour cream makes the broth pale and creamy.",
+  "chef_tip": "Do not wash the mushrooms in a bowl of water, and salt them only once they are brown. Wet or salted mushrooms stew instead of frying.",
+  "make_ahead": "It keeps for 2 days in the fridge without the cream. Heat it through, then add the sour cream off the heat.",
+  "pairing": "Buttered rye bread and a glass of kefir.",
+  "inspired_by": "Polish weekday lunches"
+ },
+ "pl": {
+  "title": "Zupa pieczarkowa",
+  "subtitle": "Z pieczarkami rumienionymi na maśle, ziemniakami, śmietaną i natką",
+  "cuisine": "polska",
+  "tags": ["grzyby", "na co dzień", "tanie", "comfort food"],
+  "intro": "Pieczarki są tanie i dostępne przez cały rok, a w zupie wychodzą nijakie tylko wtedy, gdy wrzuci się je do garnka surowe. Najpierw trzeba je porządnie zrumienić na maśle, a to, co przywarło do patelni, zalać bulionem i też wlać do zupy. Kostka rosołowa nie będzie wtedy potrzebna.",
+  "chef_tip": "Pieczarek nie mocz w wodzie, wystarczy je przetrzeć. Posól je dopiero, gdy się zrumienią, bo inaczej puszczą sok i zamiast się smażyć, zaczną się dusić.",
+  "make_ahead": "Bez śmietany wytrzyma w lodówce 2 dni. Podgrzej zupę, zdejmij z ognia i dopiero wtedy ją zabiel.",
+  "pairing": "Żytni chleb z masłem i szklanka kefiru.",
+  "inspired_by": "zwykły obiad w środku tygodnia"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [600, "g", "button mushrooms", "wiped clean, sliced 4 mm thick", "pieczarki", "oczyszczone, w plasterkach 4 mm"],
+   [60, "g", "unsalted butter", "", "masło", ""],
+   [1, "", "onion", "about 150 g, finely diced", "cebula", "ok. 150 g, drobno posiekana"],
+   [2, "", "carrots", "about 80 g each, coarsely grated", "marchewki", "po ok. 80 g, starte na grubych oczkach"],
+   [1500, "ml", "vegetable stock", "", "bulion warzywny", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [400, "g", "potatoes", "in 1.5 cm cubes", "ziemniaki", "w kostce 1,5 cm"],
+   [200, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [1, "tbsp", "plain flour", "level", "mąka pszenna", "płaska"],
+   [15, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 16,
+   "en": ["Brown the mushrooms", "Melt 20 g of the butter in a wide frying pan over fairly high heat. When it stops foaming, add half the mushrooms and fry for about 8 minutes, stirring only now and then, until their water has boiled off and they are golden. Fry the second half in another 20 g of butter, then salt them lightly."],
+   "pl": ["Zrumień pieczarki", "Na szerokiej patelni rozpuść 20 g masła na dość dużym ogniu. Gdy przestanie się pienić, wrzuć połowę pieczarek i smaż około 8 minut, tylko od czasu do czasu mieszając. Woda ma odparować, a plasterki się zezłocić. Drugą połowę usmaż tak samo na kolejnych 20 g masła. Na koniec lekko posól."]},
+  {"timer": 6,
+   "en": ["Soften the onion and carrots", "Meanwhile, melt the last 20 g of butter in a large pot and cook the onion and carrots over medium heat for 6 minutes, until soft."],
+   "pl": ["Zeszklij cebulę", "W tym czasie w dużym garnku rozpuść ostatnie 20 g masła. Smaż cebulę z marchewkami na średnim ogniu 6 minut, aż cebula się zeszkli."]},
+  {"timer": null,
+   "en": ["Rinse out the pan", "Tip the mushrooms into the pot. Pour a ladleful of the stock into the hot frying pan, scrape up everything brown from the bottom and add that too, followed by the rest of the stock."],
+   "pl": ["Zalej patelnię bulionem", "Przełóż pieczarki do garnka. Na gorącą patelnię wlej chochlę bulionu, zeskrob drewnianą łyżką wszystko, co przywarło, i też wlej do garnka. Dolej resztę bulionu."]},
+  {"timer": 18,
+   "en": ["Simmer the soup", "Add the bay leaves, allspice and potatoes. Bring to the boil and simmer over low heat for about 18 minutes, partly covered, until the potatoes are soft."],
+   "pl": ["Ugotuj zupę", "Dodaj liście laurowe, ziele angielskie i ziemniaki. Zagotuj, a potem gotuj na małym ogniu około 18 minut pod uchyloną pokrywką, aż ziemniaki zmiękną."]},
+  {"timer": 2,
+   "en": ["Add the cream", "Beat the sour cream with the flour until smooth and loosen it with a ladleful of hot soup. Stir it into the pot and keep it just below boiling for 2 minutes, until slightly thicker."],
+   "pl": ["Zabiel", "Śmietanę rozmieszaj z mąką na gładko i zahartuj chochlą gorącej zupy. Wlej do garnka i trzymaj 2 minuty na małym ogniu, tuż poniżej wrzenia, aż zupa trochę zgęstnieje."]},
+  {"timer": null,
+   "en": ["Season and serve", "Take out the bay leaves and allspice, season with salt and plenty of pepper and stir in the parsley."],
+   "pl": ["Dopraw i podaj", "Wyjmij liście laurowe i ziele angielskie. Dopraw zupę solą i sporą ilością pieprzu, wsyp natkę pietruszki."]}
+ ]
+}

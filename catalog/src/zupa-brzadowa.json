@@ -1,0 +1,69 @@
+{
+ "slug": "zupa-brzadowa",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 45, "rest": 490},
+ "serves": 6,
+ "kcal_est": 260,
+ "en": {
+  "title": "Kashubian dried fruit soup",
+  "subtitle": "Warm soup of prunes, pears and apples with spices and small poured dumplings",
+  "cuisine": "Polish",
+  "tags": ["christmas", "fruit", "festive"],
+  "intro": "Brzad is the Kashubian word for dried fruit, and on Christmas Eve it is made into a soup. It is thicker than compote, amber-brown and a little smoky when some of the plums have been dried over smoke. Soft egg dumplings go straight into the pot.",
+  "chef_tip": "Use some smoked plums, but not only those, or the soup will taste of nothing but smoke. For a paler, creamier version stir in 150 ml of warmed whipping cream at the end.",
+  "make_ahead": "Cook the fruit base up to 2 days ahead and keep it in the fridge; the flavour only gets better. Pour in the dumplings just before serving, since they go soft if they stand.",
+  "pairing": "Many Kashubian families serve it with boiled potatoes. To drink, black tea.",
+  "inspired_by": "Kashubian Christmas Eve"
+ },
+ "pl": {
+  "title": "Zupa brzadowa",
+  "subtitle": "Kaszubska zupa wigilijna z suszonych śliwek, gruszek i jabłek, z lanymi kluskami",
+  "cuisine": "polska",
+  "tags": ["Boże Narodzenie", "owoce", "na święta"],
+  "intro": "Brzad to po kaszubsku suszone owoce. W Wigilię gotuje się z nich brązową zupę z cynamonem i goździkami, lekko dymną, jeśli część śliwek jest wędzona. Od kompotu z suszu różni się tym, że owoców jest w niej dużo i zjada się je łyżką, razem z lanymi kluskami.",
+  "chef_tip": "Weź trochę wędzonych śliwek, ale nie same wędzone, bo dym zagłuszy resztę owoców. Jeśli wolisz zupę zabielaną, na koniec wlej 150 ml podgrzanej śmietanki 30%.",
+  "make_ahead": "Owoce możesz ugotować 2 dni wcześniej i trzymać w lodówce, zupa tylko na tym zyska. Kluski wlej tuż przed podaniem, bo gdy postoją, rozmiękają.",
+  "pairing": "W wielu kaszubskich domach podaje się ją z ziemniakami z wody. Do picia herbata.",
+  "inspired_by": "Wigilia na Kaszubach"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [120, "g", "dried pears", "halved if large", "suszone gruszki", "większe przekrojone"],
+   [80, "g", "dried apples", "", "suszone jabłka", ""],
+   [120, "g", "prunes", "pitted, about a third of them smoked", "suszone śliwki", "bez pestek, w tym około jednej trzeciej wędzonych"],
+   [2000, "ml", "cold water", "", "zimna woda", ""],
+   [1, "", "cinnamon stick", "", "laska cynamonu", ""],
+   [5, "", "cloves", "", "goździków", ""],
+   [2, "tbsp", "granulated sugar", "or to taste", "cukier", "lub do smaku"]
+  ]},
+  {"en": "For the poured dumplings", "pl": "Lane kluski", "items": [
+   [2, "", "eggs", "", "jajka", ""],
+   [120, "g", "plain flour", "", "mąka pszenna", ""],
+   [4, "tbsp", "water", "", "woda", ""],
+   [0.25, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 480,
+   "en": ["Soak the fruit", "Rinse the pears, apples and prunes and check the prunes for stones. Put the fruit in a large pot, cover with the cold water and leave overnight, about 8 hours."],
+   "pl": ["Namocz owoce", "Opłucz gruszki, jabłka i śliwki, sprawdź też, czy w śliwkach nie zostały pestki. Włóż owoce do dużego garnka, zalej zimną wodą i zostaw na noc, na około 8 godzin."]},
+  {"timer": 35,
+   "en": ["Simmer gently", "Add the cinnamon stick and cloves to the pot, with the fruit still in its soaking water. Bring to the boil and simmer over low heat, half covered, for about 35 minutes. The pears take longest and should be soft right through."],
+   "pl": ["Ugotuj owoce", "Nie odlewaj wody z moczenia. Dodaj laskę cynamonu i goździki, zagotuj i gotuj na małym ogniu, pod uchyloną pokrywką, około 35 minut. Najdłużej dochodzą gruszki, mają być całkiem miękkie."]},
+  {"timer": null,
+   "en": ["Sweeten and cut up", "Fish out the cinnamon and cloves. Lift out the larger pieces of fruit, cut them to the size of a spoon and return them. Add the sugar, tasting first, because the prunes may already be sweet enough."],
+   "pl": ["Dosłódź i pokrój", "Wyłów cynamon i goździki. Większe owoce wyjmij, pokrój na kawałki, które zmieszczą się na łyżce, i włóż z powrotem. Spróbuj, zanim dodasz cukier, bo same śliwki są już słodkie."]},
+  {"timer": null,
+   "en": ["Mix the batter", "Beat the eggs with the water and salt. Whisk in the flour until smooth. The batter should run off the spoon in a thick ribbon; add a spoonful of water if it falls in lumps."],
+   "pl": ["Rozrób ciasto", "Roztrzep jajka z wodą i solą, wsyp mąkę i mieszaj na gładko. Ciasto ma spływać z łyżki grubą wstążką. Jeśli spada kluchami, dolej łyżkę wody."]},
+  {"timer": 3,
+   "en": ["Pour in the dumplings", "Bring the soup to a lively boil. Pour in the batter in a thin stream from a jug or a spoon, moving round the pot, and stir once. Cook for 2–3 minutes, until the dumplings float and are firm."],
+   "pl": ["Wlej kluski", "Doprowadź zupę do mocnego wrzenia. Wlewaj ciasto cienkim strumieniem z dzbanka albo z łyżki, za każdym razem w inne miejsce, i raz zamieszaj. Gotuj 2–3 minuty, aż kluski wypłyną i się zetną."]},
+  {"timer": 10,
+   "en": ["Rest and serve", "Take off the heat and leave for 10 minutes. The soup is best warm rather than scalding, with plenty of fruit in every bowl."],
+   "pl": ["Odstaw i podaj", "Zdejmij z ognia i odstaw na 10 minut. Najlepsza jest ciepła, nie wrząca. Do każdego talerza nałóż dużo owoców."]}
+ ]
+}

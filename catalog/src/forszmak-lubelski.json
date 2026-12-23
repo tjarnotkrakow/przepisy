@@ -1,0 +1,77 @@
+{
+ "slug": "forszmak-lubelski",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 95, "rest": 0},
+ "serves": 6,
+ "kcal_est": 520,
+ "en": {
+  "title": "Lublin forszmak",
+  "subtitle": "Thick tomato soup with pork, sausage, bacon and fermented cucumbers, all cut into strips",
+  "cuisine": "Polish",
+  "tags": ["party", "comfort food", "pork", "make ahead"],
+  "intro": "In the Lublin region this is wedding and party food: it comes to the table late in the evening, when the dancing has made everyone hungry again. It sits somewhere between a soup and a goulash, red with tomato and paprika and sharp with fermented cucumbers. It shares only the name with the Jewish herring spread.",
+  "chef_tip": "The cucumbers and tomato purée go in only when the pork is tender. Acid slows the softening of meat, so if you add them at the start you will wait much longer.",
+  "make_ahead": "Cook it a day ahead and keep it in the fridge for up to 3 days. It thickens as it stands, so add a splash of water when you reheat it, and bring it to the boil.",
+  "pairing": "A cold lager or a small glass of chilled vodka; for drivers, tomato juice with pepper.",
+  "inspired_by": "weddings and home parties in the Lublin region"
+ },
+ "pl": {
+  "title": "Forszmak lubelski",
+  "subtitle": "Gęsta zupa pomidorowo-ogórkowa z wieprzowiną, kiełbasą i boczkiem",
+  "cuisine": "polska",
+  "tags": ["na imprezę", "comfort food", "wieprzowina", "do zrobienia wcześniej"],
+  "intro": "Na Lubelszczyźnie forszmak wjeżdża na stół późnym wieczorem, kiedy goście zdążyli już zgłodnieć po tańcach. Trochę zupa, trochę gulasz: czerwony od papryki i koncentratu, kwaśny od kiszonych ogórków, gęsty od mięsa. Ze śledziowym forszmakiem łączy go tylko nazwa.",
+  "chef_tip": "Ogórki i koncentrat dodaj dopiero wtedy, gdy łopatka jest miękka. W kwaśnym wywarze mięso długo pozostaje twarde.",
+  "make_ahead": "Najlepiej ugotuj forszmak dzień przed imprezą. W lodówce postoi do 3 dni. Zgęstnieje, więc przy odgrzewaniu dolej trochę wody i zagotuj go.",
+  "pairing": "Zimny lager albo kieliszek dobrze schłodzonej wódki, a dla kierowców sok pomidorowy z pieprzem.",
+  "inspired_by": "lubelskie wesela i domowe imprezy"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [500, "g", "pork shoulder", "cut into strips about 1 × 4 cm", "łopatka wieprzowa", "pokrojona w paski ok. 1 × 4 cm"],
+   [2, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [150, "g", "smoked bacon", "cut into thin strips", "wędzony boczek", "pokrojony w cienkie słupki"],
+   [1, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [250, "g", "smoked sausage", "cut into strips", "kiełbasa wędzona", "np. śląska, pokrojona w słupki"],
+   [2, "", "onions", "cut into half-moons", "cebule", "pokrojone w piórka"],
+   [1, "", "red pepper", "cut into strips", "czerwona papryka", "pokrojona w paski"],
+   [200, "g", "button mushrooms", "sliced", "pieczarki", "pokrojone w plasterki"],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [1, "tbsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [1200, "ml", "pork stock", "or beef stock, hot", "bulion wieprzowy", "albo wołowy, gorący"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [4, "", "fermented cucumbers", "about 300 g in total, cut into strips", "ogórki kiszone", "razem ok. 300 g, pokrojone w słupki"],
+   [80, "g", "tomato purée", "double concentrate", "koncentrat pomidorowy", "30%"],
+   [1, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "country bread", "to serve", "chleb wiejski", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5,
+   "en": ["Render the bacon", "Fry the bacon in the rapeseed oil in a large, heavy pan over medium heat for 5 minutes, until the fat runs out and the edges are golden. Lift it out with a slotted spoon and leave the fat in the pan."],
+   "pl": ["Wytop boczek", "W dużym garnku z grubym dnem rozgrzej olej i wrzuć boczek. Smaż na średnim ogniu 5 minut, aż wytopi się tłuszcz, a brzegi się zezłocą. Wyjmij go łyżką cedzakową, tłuszcz zostaw w garnku."]},
+  {"timer": 10,
+   "en": ["Brown the pork", "Toss the pork with the flour and a little salt and pepper. Brown it in the hot fat in two batches, about 5 minutes each, so that the strips fry and do not stew. Set aside with the bacon."],
+   "pl": ["Obsmaż łopatkę", "Oprósz łopatkę solą i pieprzem i obtocz w mące. Obsmaż w dwóch partiach na tłuszczu z boczku, każdą około 5 minut. Wrzucone naraz mięso puści sok i zacznie się dusić. Potem odłóż je do boczku."]},
+  {"timer": 10,
+   "en": ["Fry the vegetables", "Put the onions, pepper and mushrooms in the same pan and fry for 10 minutes, scraping the bottom, until the mushroom liquid has gone. Add the garlic and paprika and stir for 30 seconds off the heat; burnt paprika is bitter."],
+   "pl": ["Podsmaż warzywa", "Do tego samego garnka wrzuć cebulę, paprykę i pieczarki. Smaż 10 minut, zdrapując z dna to, co przywarło, aż odparuje sok z pieczarek. Zdejmij garnek z ognia, dodaj czosnek i mieloną paprykę i mieszaj 30 sekund. Przypalona papryka gorzknieje."]},
+  {"timer": 50,
+   "en": ["Simmer the pork", "Return the pork and bacon to the pan, pour in the hot stock and add the bay leaves and allspice. Bring to the boil, cover and simmer over low heat for about 50 minutes, until the pork is tender."],
+   "pl": ["Ugotuj mięso do miękkości", "Włóż z powrotem łopatkę i boczek, wlej gorący bulion, dorzuć liście laurowe i ziele angielskie. Zagotuj, przykryj i gotuj na małym ogniu około 50 minut, aż łopatka zmięknie."]},
+  {"timer": 15,
+   "en": ["Add cucumbers and tomato", "Stir in the cucumbers, sausage and tomato purée. Simmer without a lid for 15 minutes, until the soup is thick enough to coat a spoon."],
+   "pl": ["Dodaj ogórki i koncentrat", "Wrzuć ogórki i kiełbasę, wmieszaj koncentrat. Gotuj bez przykrycia 15 minut, aż zupa zgęstnieje na tyle, że będzie oblepiać łyżkę."]},
+  {"timer": null,
+   "en": ["Season and serve", "Add the marjoram, rubbed between your palms. Taste before you add salt, because the cucumbers, bacon and sausage have plenty of it, and finish with pepper. Remove the bay leaves and serve with thick slices of country bread."],
+   "pl": ["Dopraw i podaj", "Dodaj majeranek roztarty w dłoniach. Najpierw spróbuj, a dopiero potem sól, bo ogórki, boczek i kiełbasa są słone. Dopraw pieprzem, wyjmij liście laurowe i podaj forszmak z grubymi pajdami wiejskiego chleba."]}
+ ]
+}

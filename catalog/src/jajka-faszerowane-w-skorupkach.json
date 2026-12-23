@@ -1,0 +1,66 @@
+{
+ "slug": "jajka-faszerowane-w-skorupkach",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 20, "rest": 0},
+ "serves": 4,
+ "kcal_est": 320,
+ "en": {
+  "title": "Stuffed eggs fried in their shells",
+  "subtitle": "Hot half-shells filled with egg, butter, chives and dill, under a crisp breadcrumb crust",
+  "cuisine": "Polish",
+  "tags": ["easter", "eggs", "brunch"],
+  "intro": "These are nothing like cold devilled eggs. The boiled eggs are cut in half shell and all, the inside is chopped with butter and herbs and packed back, and each half is fried face down in butter. You eat them hot with a teaspoon, straight from the shell, usually at Easter breakfast.",
+  "chef_tip": "Rest the egg in your palm on a folded cloth and saw through the shell with a small serrated knife, without pressing. Boil a spare egg if it is your first time.",
+  "make_ahead": "Fill the shells the evening before, cover and keep in the fridge. Dip them in crumbs just before frying and give them 1–2 minutes longer, because they go into the pan cold.",
+  "pairing": "Rye bread, radishes and grated horseradish; to drink, tea.",
+  "inspired_by": "Polish Easter breakfast"
+ },
+ "pl": {
+  "title": "Jajka faszerowane w skorupkach",
+  "subtitle": "Smażone na maśle, ze szczypiorkiem i koperkiem, na gorąco",
+  "cuisine": "polska",
+  "tags": ["Wielkanoc", "jajka", "na brunch"],
+  "intro": "Z zimnymi jajkami w majonezie nie mają wiele wspólnego. Jajka kroi się razem ze skorupką, środek sieka z masłem i ziołami, wkłada z powrotem i smaży farszem do dołu, aż bułka tarta zrobi się złota. Je się je gorące, łyżeczką prosto ze skorupki, najczęściej na wielkanocne śniadanie.",
+  "chef_tip": "Połóż jajko na złożonej ściereczce i piłuj skorupkę małym nożem z ząbkami, bez naciskania. Jeśli robisz to pierwszy raz, ugotuj jedno jajko na zapas.",
+  "make_ahead": "Skorupki możesz napełnić wieczorem i schować pod przykryciem do lodówki. W bułce obtocz je tuż przed smażeniem i smaż o 1–2 minuty dłużej, bo będą zimne.",
+  "pairing": "Chleb żytni, rzodkiewki i chrzan, a do picia herbata.",
+  "inspired_by": "polskie śniadanie wielkanocne"
+ },
+ "ingredients": [
+  {"en": "Eggs", "pl": "Jajka", "items": [
+   [8, "", "large eggs", "with clean, uncracked shells", "dużych jajek", "z czystymi, całymi skorupkami"],
+   [40, "g", "unsalted butter", "soft, for the filling", "masło", "miękkie, do farszu"],
+   [15, "g", "chives", "finely chopped", "szczypiorek", "drobno posiekany"],
+   [10, "g", "fresh dill", "finely chopped", "koperek", "drobno posiekany"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.25, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For frying", "pl": "Do smażenia", "items": [
+   [40, "g", "breadcrumbs", "fine, plain", "bułka tarta", "drobna"],
+   [30, "g", "unsalted butter", "for the pan", "masło", "na patelnię"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Boil the eggs", "Wash the eggs well, because the shells go to the table. Put them in a pan of cold water, bring to the boil and cook for 10 minutes. Cool completely in cold water and dry with a cloth."],
+   "pl": ["Ugotuj jajka", "Jajka dokładnie umyj, bo skorupki trafią na stół. Włóż do zimnej wody, zagotuj i gotuj 10 minut. Ostudź całkowicie w zimnej wodzie i wytrzyj do sucha."]},
+  {"timer": null,
+   "en": ["Halve them in the shell", "Hold each egg in a folded cloth and saw it in half lengthways with a small serrated knife, shell and all. Scoop out the white and yolk with a teaspoon. Pick off loose splinters and rinse and dry the shells if any bits remain inside."],
+   "pl": ["Przekrój ze skorupką", "Przytrzymaj jajko przez złożoną ściereczkę i przepiłuj je wzdłuż, razem ze skorupką, małym nożem z ząbkami. Łyżeczką wyjmij białko i żółtko. Usuń odpryski, a jeśli w środku zostały okruchy, opłucz skorupki i osusz."]},
+  {"timer": null,
+   "en": ["Make the filling", "Chop the whites very finely and mash the yolks with a fork. Mix both with the 40 g of soft butter, the chives, dill, salt and pepper. Look through the filling once more for bits of shell. Taste: it should be well seasoned."],
+   "pl": ["Przygotuj farsz", "Białka posiekaj bardzo drobno, żółtka rozgnieć widelcem. Wymieszaj jedno i drugie z miękkim masłem (40 g), szczypiorkiem, koperkiem, solą i pieprzem. Przejrzyj jeszcze farsz, czy nie ma w nim kawałków skorupki. Spróbuj, powinien być wyraźnie doprawiony."]},
+  {"timer": null,
+   "en": ["Fill and coat", "Pack the filling into the 16 half-shells, press it down and smooth the top level with the edge, so that all of it touches the pan. Tip the breadcrumbs onto a plate and press the filled side of each half into them."],
+   "pl": ["Napełnij skorupki", "Rozłóż farsz do 16 połówek, dociśnij i wyrównaj z brzegiem skorupki, żeby cała powierzchnia dotykała patelni. Bułkę tartą wysyp na talerz i wciśnij w nią każdą połówkę farszem do dołu."]},
+  {"timer": 8,
+   "en": ["Fry face down", "Melt 15 g of the butter in a large frying pan over medium-low heat. Lay in half of the eggs with the filling down and fry for 3–4 minutes without moving them, until the crumbs are golden and the shells feel hot. Fry the rest in the other 15 g of butter."],
+   "pl": ["Usmaż", "Na dużej patelni rozpuść 15 g masła na niedużym ogniu. Ułóż połowę jajek farszem do dołu i smaż 3–4 minuty, nie ruszając, aż bułka się zezłoci, a skorupki będą gorące. Drugą połowę usmaż na pozostałych 15 g masła."]},
+  {"timer": null,
+   "en": ["Serve hot", "Lift the eggs out with a spatula, turn them golden side up and serve at once, four halves each, with teaspoons for scooping."],
+   "pl": ["Podaj gorące", "Wyjmij jajka łopatką, odwróć rumianą stroną do góry i od razu podaj, po cztery połówki na osobę. Do każdej porcji dołóż łyżeczkę do wyjadania farszu."]}
+ ]
+}

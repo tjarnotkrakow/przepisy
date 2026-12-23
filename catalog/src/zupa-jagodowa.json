@@ -1,0 +1,68 @@
+{
+ "slug": "zupa-jagodowa",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 25, "rest": 180},
+ "serves": 4,
+ "kcal_est": 460,
+ "en": {
+  "title": "Bilberry soup with noodles",
+  "subtitle": "Cold, deep purple fruit soup over egg noodles, with a swirl of cream",
+  "cuisine": "Polish",
+  "tags": ["cold soup", "summer", "fruit", "noodles"],
+  "intro": "Half dessert, half lunch, this soup belongs to July, when bilberries are sold by the jar at the roadside. The berries need only a few minutes of cooking and a little potato starch to give the liquid some body. It is poured cold over wide egg noodles and eaten with cream, and it turns every tongue at the table purple.",
+  "chef_tip": "Cultivated blueberries have pale flesh and give a weaker colour and taste. If they are all you can find, use 600 g and add a little more lemon juice; frozen bilberries are a better choice.",
+  "make_ahead": "The soup keeps for 2 days in the fridge, covered. Store the noodles separately, because they soak up the liquid and go soft.",
+  "pairing": "Nothing sweet: a glass of cold water or milk.",
+  "inspired_by": "Polish summer holidays and school canteens"
+ },
+ "pl": {
+  "title": "Zupa jagodowa z makaronem",
+  "subtitle": "Na zimno, z szerokim makaronem i śmietanką",
+  "cuisine": "polska",
+  "tags": ["chłodnik", "lato", "owoce", "kluski i nudle"],
+  "intro": "Lipiec, wakacje i fioletowy język. Jagodowa jest gotowa w kwadrans, potem musi się tylko porządnie schłodzić. Odrobina skrobi ziemniaczanej sprawia, że nie jest wodnista, a sok z cytryny – że nie jest mdła. W upalny dzień wystarczy za cały obiad.",
+  "chef_tip": "Borówki amerykańskie mają jasny miąższ, więc zupa wyjdzie bledsza i mniej wyrazista. Jeśli nie ma wyboru, daj ich 600 g i więcej soku z cytryny. Lepsze są jednak mrożone jagody.",
+  "make_ahead": "Zupa pod przykryciem postoi w lodówce 2 dni. Makaron trzymaj osobno, bo wypije płyn i zrobi się miękki.",
+  "pairing": "Szklanka zimnej wody albo mleka.",
+  "inspired_by": "wakacje u babci i szkolna stołówka"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [500, "g", "bilberries", "fresh or frozen", "jagody leśne", "świeże lub mrożone"],
+   [1000, "ml", "water", "", "woda", ""],
+   [80, "g", "granulated sugar", "", "cukier", ""],
+   [1, "pinch", "ground cinnamon", "", "cynamon mielony", ""],
+   [20, "g", "potato starch", "", "skrobia ziemniaczana", ""],
+   [1, "tbsp", "lemon juice", "plus more to taste", "sok z cytryny", "i więcej do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [200, "g", "broad egg noodles", "", "wstążki jajeczne", ""],
+   [2000, "ml", "water", "for the noodles", "woda", "do makaronu"],
+   [1, "tsp", "fine sea salt", "for the noodle water", "drobna sól morska", "do wody na makaron"],
+   [120, "ml", "whipping cream", "cold", "śmietanka 30%", "zimna"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Pick over the berries", "Pick out leaves and stalks and rinse fresh bilberries thoroughly under cold running water. Frozen ones can go into the pot as they are. Set 100 g aside."],
+   "pl": ["Przebierz jagody", "Ze świeżych jagód wybierz listki i ogonki, a owoce dokładnie opłucz pod zimną bieżącą wodą. Mrożonych nie musisz rozmrażać. Odłóż 100 g na później."]},
+  {"timer": 6,
+   "en": ["Cook the fruit", "Bring 900 ml of the water to the boil with the sugar and cinnamon. Add the 400 g of bilberries and simmer for 6 minutes, until they burst and colour the water. Blend briefly with a stick blender, so that some pieces remain."],
+   "pl": ["Ugotuj owoce", "Zagotuj 900 ml wody z cukrem i cynamonem. Wsyp 400 g jagód i gotuj na małym ogniu 6 minut, aż popękają i puszczą kolor. Krótko zmiksuj blenderem, nie na gładko."]},
+  {"timer": 2,
+   "en": ["Thicken the soup", "Stir the potato starch into the remaining 100 ml of cold water and pour it into the simmering soup, stirring. Add the reserved bilberries, let it bubble for 2 minutes and take off the heat. Add the lemon juice, then taste for sugar and sourness."],
+   "pl": ["Zagęść", "Skrobię rozmieszaj w pozostałych 100 ml zimnej wody i wlej do gotującej się zupy, cały czas mieszając. Wsyp odłożone jagody, pogotuj 2 minuty i zdejmij z ognia. Dodaj sok z cytryny. Spróbuj, czy zupa jest dość słodka i dość kwaśna."]},
+  {"timer": 180,
+   "en": ["Chill", "Cover the soup and let it cool until lukewarm, then put it in the fridge. In about 3 hours altogether it will be cold and slightly thicker."],
+   "pl": ["Schłodź", "Przykryj zupę, poczekaj, aż będzie letnia, i wstaw do lodówki. Mniej więcej 3 godziny po ugotowaniu będzie zimna i trochę gęstsza."]},
+  {"timer": 8,
+   "en": ["Boil the noodles", "Shortly before serving, bring the 2000 ml of water to the boil with the salt. Cook the noodles until soft, usually 5–8 minutes; check the packet. Drain, rinse with cold water and drain again."],
+   "pl": ["Ugotuj makaron", "Przed samym podaniem zagotuj 2000 ml wody z solą. Ugotuj makaron do miękkości, zwykle trwa to 5–8 minut, ale sprawdź na opakowaniu. Odcedź, przelej zimną wodą i dobrze odsącz."]},
+  {"timer": null,
+   "en": ["Serve", "Divide the noodles between 4 deep plates and ladle the cold soup over them. Pour some of the cream into each plate and swirl it once with a spoon."],
+   "pl": ["Podaj", "Rozłóż makaron na 4 głębokie talerze i zalej zimną zupą. Na każdy talerz wlej trochę śmietanki i raz zakręć łyżką."]}
+ ]
+}

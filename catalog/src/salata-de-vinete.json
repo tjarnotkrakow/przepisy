@@ -1,0 +1,65 @@
+{
+ "slug": "salata-de-vinete",
+ "category": "Starter",
+ "country": "Romania",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 45, "rest": 60},
+ "serves": 6,
+ "kcal_est": 340,
+ "en": {
+  "title": "Salată de vinete",
+  "subtitle": "Smoky spread of charred aubergines beaten with sunflower oil and raw onion",
+  "cuisine": "Romanian",
+  "tags": ["vegan", "dip", "smoky", "summer"],
+  "intro": "On late-summer weekends you can smell this Romanian spread before you see it, because aubergines are being blackened over a flame on balconies and in back gardens. The drained flesh is chopped by hand and beaten with oil until it turns pale and creamy. It goes on thick slices of white bread, with ripe tomato beside it.",
+  "chef_tip": "Do not skip the draining, or the spread will be watery and bitter. For a richer version, common in Romanian homes, beat in 2 tbsp of mayonnaise in place of a third of the oil; then it is no longer vegan.",
+  "make_ahead": "Without the onion it keeps for 3 days in the fridge. Add the onion just before serving, because its taste turns harsh as it stands. The drained aubergine flesh can be frozen for 6 months.",
+  "pairing": "A chilled dry rosé or cold beer, with olives and sheep's cheese on the table.",
+  "inspired_by": "late summer in Romanian homes"
+ },
+ "pl": {
+  "title": "Salată de vinete",
+  "subtitle": "Pasta z opalanych bakłażanów utartych z olejem, z surową cebulą",
+  "cuisine": "rumuńska",
+  "tags": ["wegańskie", "pasta i dip", "z nutą dymu", "lato"],
+  "intro": "Pod koniec lata w Rumunii zapach tej pasty czuć, zanim się ją zobaczy, bo bakłażany opala się na balkonach i w ogrodach. Odsączony miąższ sieka się ręcznie i uciera z olejem, aż zrobi się jasny i kremowy. Potem wystarczy gruba kromka białego chleba i dojrzały pomidor.",
+  "chef_tip": "Dobrze odsącz miąższ, inaczej pasta będzie wodnista i gorzka. W wielu rumuńskich domach zamiast jednej trzeciej oleju dodaje się 2 łyżki majonezu. Jest wtedy łagodniejsza, ale już nie wegańska.",
+  "make_ahead": "Bez cebuli postoi w lodówce 3 dni. Cebulę dodaj tuż przed podaniem, bo z czasem robi się nieprzyjemnie ostra. Sam odsączony miąższ możesz zamrozić na 6 miesięcy.",
+  "pairing": "Schłodzone wytrawne różowe wino albo zimne piwo, a na stole jeszcze oliwki i owczy ser.",
+  "inspired_by": "koniec lata w rumuńskich domach"
+ },
+ "ingredients": [
+  {"en": "For the spread", "pl": "Pasta", "items": [
+   [4, "", "aubergines", "about 1400 g in total", "bakłażany", "razem ok. 1400 g"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [100, "ml", "sunflower oil", "", "olej słonecznikowy", ""],
+   [1, "", "onion", "small, about 70 g, very finely chopped", "cebula", "mała, ok. 70 g, bardzo drobno posiekana"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "white bread", "in thick slices", "chleb pszenny", "w grubych kromkach"],
+   [400, "g", "tomatoes", "sliced", "pomidory", "w plastrach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 45,
+   "en": ["Char the aubergines", "Prick the aubergines in several places. Cook them over charcoal or directly over a gas flame for 20–30 minutes, turning, until the skin is black and the flesh soft right up to the stalk. Or put them under a very hot oven grill for 40–45 minutes, turning 3 times."],
+   "pl": ["Opal bakłażany", "Nakłuj bakłażany w kilku miejscach. Opalaj je na grillu węglowym albo wprost nad płomieniem kuchenki gazowej 20–30 minut, obracając, aż skórka sczernieje, a miąższ zmięknie aż po ogonek. Możesz też wstawić je na 40–45 minut pod mocno rozgrzany grill w piekarniku i obrócić 3 razy."]},
+  {"timer": null,
+   "en": ["Peel them", "Leave the aubergines until you can handle them, then cut them open and scoop out the warm flesh. Remove every bit of burnt skin with wet fingers, but do not rinse the flesh, because the smoke would go down the drain."],
+   "pl": ["Obierz ze skórki", "Poczekaj, aż bakłażany trochę przestygną, przekrój je i wyjmij łyżką ciepły miąższ. Resztki spalonej skórki zbierz mokrymi palcami. Nie płucz miąższu, bo spłuczesz z niego cały zapach dymu."]},
+  {"timer": 60,
+   "en": ["Drain", "Put the flesh in a sieve over a bowl and leave for 60 minutes. Throw away the brown, slightly bitter liquid. About 600 g of flesh should be left."],
+   "pl": ["Odsącz", "Przełóż miąższ na sito ustawione nad miską i zostaw na 60 minut. Brązowy, gorzkawy sok wylej. Powinno zostać około 600 g miąższu."]},
+  {"timer": null,
+   "en": ["Chop by hand", "Chop the aubergine on a board with a large knife until there are no long threads left. Do not use a blender: it breaks the seeds and makes the spread grey and gluey."],
+   "pl": ["Posiekaj nożem", "Posiekaj miąższ na desce dużym nożem, tak żeby nie zostały długie włókna. Blendera nie używaj, bo rozbije pestki, a pasta zrobi się szara i kleista."]},
+  {"timer": 5,
+   "en": ["Beat in the oil", "Move the aubergine to a bowl and stir in the salt and lemon juice. Pour in the sunflower oil in a thin stream, beating with a wooden spoon for about 5 minutes, until the spread is pale and fluffy and no oil lies on top."],
+   "pl": ["Utrzyj z olejem", "Przełóż bakłażana do miski, dodaj sól i sok z cytryny. Wlewaj olej cienkim strumieniem i ucieraj drewnianą łyżką około 5 minut, aż pasta zjaśnieje, zrobi się puszysta i wchłonie cały olej."]},
+  {"timer": null,
+   "en": ["Add the onion and serve", "Fold in the chopped onion just before serving and taste for salt. Spread thickly on the bread and serve with the sliced tomatoes."],
+   "pl": ["Dodaj cebulę i podaj", "Cebulę wmieszaj tuż przed podaniem i sprawdź, czy pasta jest dość słona. Rozsmaruj ją grubo na chlebie i podaj z plastrami pomidorów."]}
+ ]
+}

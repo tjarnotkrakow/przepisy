@@ -1,0 +1,72 @@
+{
+ "slug": "sledz-w-oleju-z-cebula",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 0, "rest": 1560},
+ "serves": 6,
+ "kcal_est": 420,
+ "en": {
+  "title": "Herring in oil with onion",
+  "subtitle": "Salted herring layered with onion, bay and allspice under cold-pressed oil",
+  "cuisine": "Polish",
+  "tags": ["fish", "no-cook", "make ahead", "christmas"],
+  "intro": "With so few ingredients, each of them has to be good. Cold-pressed rapeseed oil brings a nutty taste, linseed oil a pleasantly bitter one, and the onion loses its harshness after a night in the jar. It belongs on the Christmas Eve table, and it was just as useful in Lent, when many households gave up dairy.",
+  "chef_tip": "Taste the herring after an hour of soaking and stop when it is only a little saltier than you like. The onion will draw out a little more salt in the jar, but nothing brings back the flavour of fish left too long in water.",
+  "make_ahead": "It is at its best on the second and third day. Keep it in the fridge, always covered with oil, and eat it within 5 days; do not store it at room temperature.",
+  "pairing": "Ice-cold vodka, or a dry lager if there are hot potatoes on the side.",
+  "inspired_by": "Polish Christmas Eve and Lenten cooking"
+ },
+ "pl": {
+  "title": "Śledź w oleju z cebulą",
+  "subtitle": "Z zielem angielskim i liściem laurowym, na oleju tłoczonym na zimno",
+  "cuisine": "polska",
+  "tags": ["ryby", "bez gotowania", "do zrobienia wcześniej", "Boże Narodzenie"],
+  "intro": "Skoro składników jest tak mało, każdy musi być dobry. Olej rzepakowy tłoczony na zimno smakuje orzechowo, lniany ma lekką goryczkę i to on najbardziej przypomina dawną kuchnię postną. Cebula po nocy w słoiku łagodnieje i znika równie szybko jak śledzie, więc nie warto na niej oszczędzać.",
+  "chef_tip": "Po godzinie moczenia spróbuj śledzia. Wyjmij go z wody, gdy jest jeszcze odrobinę za słony, bo w słoiku trochę soli przejdzie jeszcze do cebuli. Moczony za długo traci smak.",
+  "make_ahead": "Najlepszy jest drugiego i trzeciego dnia. Trzymaj go w lodówce, zawsze całego pod olejem, i zjedz w ciągu 5 dni. Nie przechowuj słoika w temperaturze pokojowej.",
+  "pairing": "Zmrożona wódka, a do śledzia z gorącymi ziemniakami zimny pils.",
+  "inspired_by": "polska kuchnia postna i wigilijna"
+ },
+ "ingredients": [
+  {"en": "For the herring", "pl": "Śledzie", "items": [
+   [500, "g", "salted herring fillets", "skinless", "solone filety śledziowe", "np. à la matjas, bez skóry"],
+   [1500, "ml", "cold water", "for soaking, in 2 changes", "zimna woda", "do moczenia, na 2 razy"]
+  ]},
+  {"en": "For the jar", "pl": "Do słoika", "items": [
+   [2, "", "onions", "about 100 g each, very thinly sliced", "cebule", "po ok. 100 g, w bardzo cienkich piórkach"],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [250, "ml", "rapeseed oil", "cold-pressed; or linseed oil", "olej rzepakowy", "tłoczony na zimno; może być lniany"],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [6, "", "allspice berries", "", "ziaren ziela angielskiego", ""],
+   [1, "tsp", "black peppercorns", "", "ziarna czarnego pieprzu", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "dark rye bread", "to serve", "ciemny chleb żytni", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Soak the herring", "Rinse the fillets, cover with half the cold water and put in the fridge for 1 hour. Taste a small piece, change the water and soak for up to 1 hour more. Matjes-style fillets may be ready after the first hour."],
+   "pl": ["Wymocz śledzie", "Opłucz filety, zalej połową zimnej wody i wstaw do lodówki na 1 godzinę. Spróbuj kawałka, zmień wodę i mocz najwyżej jeszcze 1 godzinę. Łagodnym matjasom często wystarczy ta pierwsza."]},
+  {"timer": null,
+   "en": ["Dry and cut", "Drain the herring and dry it thoroughly with kitchen paper, since water turns the oil cloudy and shortens its life. Pull out any bones and cut the fillets into pieces 2–3 cm wide."],
+   "pl": ["Osusz i pokrój", "Odsącz śledzie i dokładnie osusz papierowym ręcznikiem, bo od wody olej zmętnieje i szybciej się zepsuje. Wyciągnij ości, które zostały, a filety pokrój na kawałki szerokości 2–3 cm."]},
+  {"timer": 10,
+   "en": ["Tame the onion", "Toss the onions with the lemon juice and leave for 10 minutes, until they begin to soften. Drain off the juice they release and pat them dry."],
+   "pl": ["Skrop cebulę", "Wymieszaj cebulę z sokiem z cytryny i zostaw na 10 minut, żeby trochę zmiękła. Odlej sok, który puści, i osusz ją papierowym ręcznikiem."]},
+  {"timer": null,
+   "en": ["Crush the spices", "Crush the allspice berries and peppercorns lightly in a mortar, just enough to crack them. Break each bay leaf in half."],
+   "pl": ["Rozgnieć przyprawy", "Ziele angielskie i ziarna pieprzu lekko rozgnieć w moździerzu, tylko żeby popękały. Liście laurowe przełam na pół."]},
+  {"timer": null,
+   "en": ["Fill the jar", "Put a layer of onion in a clean jar that holds 1 litre, then a layer of herring and a pinch of the spices. Repeat until everything is used, finishing with onion. Pour in the rapeseed oil slowly and slide a knife down the side to release the air. The oil must cover everything."],
+   "pl": ["Napełnij słoik", "W czystym słoiku o pojemności 1 litra ułóż warstwę cebuli, na niej warstwę śledzi i trochę przypraw. Powtarzaj, aż wszystko zużyjesz; na wierzchu ma być cebula. Powoli wlej olej i przesuń nożem po ściankach, żeby wypuścić powietrze. Olej musi wszystko przykryć."]},
+  {"timer": 1440,
+   "en": ["Leave in the fridge", "Close the jar and leave it in the fridge for at least 24 hours, better 48."],
+   "pl": ["Odstaw do lodówki", "Zakręć słoik i wstaw go do lodówki co najmniej na 24 godziny, a jeszcze lepiej na 48."]},
+  {"timer": null,
+   "en": ["Serve", "Take the jar out 15 minutes before serving, so that oil thickened by the cold turns clear again. Lift the herring and onion out with a fork and serve with dark rye bread to mop up the oil."],
+   "pl": ["Podaj", "Wyjmij słoik 15 minut wcześniej, bo zimny olej gęstnieje. Śledzie z cebulą przełóż widelcem na półmisek, polej odrobiną oleju i podaj z ciemnym żytnim chlebem."]}
+ ]
+}

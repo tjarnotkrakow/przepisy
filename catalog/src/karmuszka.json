@@ -1,0 +1,81 @@
+{
+ "slug": "karmuszka",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 100, "rest": 720},
+ "serves": 6,
+ "kcal_est": 510,
+ "en": {
+  "title": "Karmuszka (pork and cabbage goulash soup)",
+  "subtitle": "Thick, reddish soup from Warmia and Mazury with white beans and tomato",
+  "cuisine": "Polish",
+  "tags": ["stew", "pork", "beans", "comfort food"],
+  "intro": "Somewhere between a soup and a goulash, karmuszka fills a plate on its own. Pork shoulder browns in the fat from smoked bacon, then cooks slowly with cabbage and root vegetables. Tomato gives colour and a little sharpness, sweet carrot balances it, and a spoonful of sour cream goes on top.",
+  "chef_tip": "Brown the pork in two batches. If the pot is crowded, the meat stews in its own juice and the soup loses half its flavour.",
+  "make_ahead": "It improves overnight and keeps for 3 days in the fridge. It also freezes well for up to 3 months, as long as you leave the cream out.",
+  "pairing": "Sourdough bread and a light lager.",
+  "inspired_by": "Warmian and Masurian home cooking"
+ },
+ "pl": {
+  "title": "Karmuszka",
+  "subtitle": "Gęsta zupa gulaszowa z Warmii i Mazur: wieprzowina, kapusta i fasola",
+  "cuisine": "polska",
+  "tags": ["gulasz", "wieprzowina", "strączki", "comfort food"],
+  "intro": "Ni to zupa, ni to gulasz, w każdym razie drugiego dania po niej nie trzeba. Łopatkę obsmaża się na tłuszczu z wędzonego boczku i dusi powoli z kapustą, marchewką i selerem. Koncentrat pomidorowy daje kolor i lekką kwasowość, a kleks śmietany ją łagodzi.",
+  "chef_tip": "Łopatkę obsmażaj w dwóch partiach. Wrzucona cała naraz puści sok i zacznie się dusić, zamiast się rumienić, a wtedy zupa będzie nijaka.",
+  "make_ahead": "Następnego dnia jest lepsza, w lodówce postoi 3 dni. Bez śmietany możesz ją też zamrozić na 3 miesiące.",
+  "pairing": "Chleb na zakwasie i jasny lager.",
+  "inspired_by": "kuchnia domowa Warmii i Mazur"
+ },
+ "ingredients": [
+  {"en": "For the beans", "pl": "Fasola", "items": [
+   [150, "g", "dried white beans", "", "biała fasola sucha", ""],
+   [2000, "ml", "cold water", "1000 ml for soaking, 1000 ml for boiling", "zimna woda", "1000 ml do namoczenia, 1000 ml do gotowania"]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [150, "g", "smoked bacon", "cut into small cubes", "wędzony boczek", "pokrojony w drobną kostkę"],
+   [600, "g", "pork shoulder", "cut into 2 cm cubes", "łopatka wieprzowa", "pokrojona w kostkę 2 cm"],
+   [2, "", "onions", "diced", "cebule", "pokrojone w kostkę"],
+   [1, "tsp", "caraway seeds", "", "kminek", ""],
+   [1500, "ml", "hot water", "", "gorąca woda", ""],
+   [300, "g", "white cabbage", "shredded", "biała kapusta", "poszatkowana"],
+   [2, "", "carrots", "sliced", "marchewki", "pokrojone w plasterki"],
+   [150, "g", "celeriac", "diced", "seler korzeniowy", "pokrojony w kostkę"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [80, "g", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [1, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [150, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the beans", "Cover the beans with 1000 ml of cold water and leave overnight, about 12 hours. Drain and rinse."],
+   "pl": ["Namocz fasolę", "Zalej fasolę 1000 ml zimnej wody i zostaw na noc, na około 12 godzin. Potem odcedź i przepłucz."]},
+  {"timer": 70,
+   "en": ["Boil the beans", "Put the beans in a separate pan with another 1000 ml of water. Boil hard for 10 minutes, then simmer for about 60 minutes, until tender but whole. Drain. Get on with the soup while they cook."],
+   "pl": ["Ugotuj fasolę", "Przełóż fasolę do osobnego garnka i wlej kolejne 1000 ml wody. Gotuj 10 minut na dużym ogniu, a potem około 60 minut na małym, aż będzie miękka, ale cała. Odcedź. W tym czasie zajmij się zupą."]},
+  {"timer": 20,
+   "en": ["Brown the meat", "Fry the bacon in a large, heavy pot over medium heat for about 5 minutes, until its fat runs. Lift it out. Turn up the heat and brown the pork in 2 batches in the bacon fat, about 5 minutes each, until dark on all sides."],
+   "pl": ["Obsmaż mięso", "W dużym garnku z grubym dnem smaż boczek na średnim ogniu około 5 minut, aż puści tłuszcz. Wyjmij go. Zwiększ ogień i na tłuszczu z boczku obsmaż łopatkę w 2 partiach, każdą po około 5 minut, aż mocno się zrumieni."]},
+  {"timer": 5,
+   "en": ["Soften the onions", "Take out the last of the pork, lower the heat and fry the onions with the caraway for about 5 minutes. Add a splash of the hot water and scrape up the brown bits from the bottom."],
+   "pl": ["Zeszklij cebulę", "Wyjmij mięso, zmniejsz ogień i wrzuć cebulę z kminkiem. Smaż około 5 minut, aż się zeszkli. Wlej odrobinę gorącej wody i zeskrob to, co przywarło do dna."]},
+  {"timer": 60,
+   "en": ["Simmer until tender", "Return the bacon and pork to the pot. Add the cabbage, carrots, celeriac, bay leaves, allspice, salt and the rest of the hot water. Bring to the boil, cover and simmer over low heat for about 60 minutes, until the pork gives way under a fork."],
+   "pl": ["Gotuj do miękkości", "Włóż boczek i łopatkę z powrotem do garnka. Dodaj kapustę, marchewki, seler, liście laurowe, ziele angielskie i sól, wlej resztę gorącej wody. Zagotuj i trzymaj pod przykryciem na małym ogniu około 60 minut, aż mięso da się łatwo rozdzielić widelcem."]},
+  {"timer": 15,
+   "en": ["Add beans and tomato", "Stir in the beans and the tomato purée. Cook uncovered for 15 minutes, until the soup is thick. Season with the marjoram, rubbed between your palms, and pepper, and take out the bay leaves and allspice."],
+   "pl": ["Dodaj fasolę i koncentrat", "Dodaj fasolę i koncentrat pomidorowy. Gotuj bez przykrycia 15 minut, aż zupa zgęstnieje. Dopraw majerankiem roztartym w dłoniach i pieprzem, wyjmij liście laurowe i ziele angielskie."]},
+  {"timer": null,
+   "en": ["Serve", "Ladle into deep plates, put a spoonful of sour cream on each and scatter with parsley. The cream goes in the bowl, not the pot, so it cannot curdle."],
+   "pl": ["Podaj", "Rozlej do głębokich talerzy, do każdego dodaj łyżkę śmietany i posyp natką. Śmietany nie dodawaj do garnka, wtedy na pewno się nie zwarzy."]}
+ ]
+}

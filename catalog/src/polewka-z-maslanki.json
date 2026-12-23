@@ -1,0 +1,70 @@
+{
+ "slug": "polewka-z-maslanki",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 15, "cook": 40, "rest": 0},
+ "serves": 4,
+ "kcal_est": 490,
+ "en": {
+  "title": "Buttermilk soup with potatoes (polewka)",
+  "subtitle": "Warm, tangy buttermilk soup poured around crushed potatoes and golden onion",
+  "cuisine": "Polish",
+  "tags": ["budget", "potatoes", "comfort food"],
+  "intro": "Hot, white and pleasantly sour, polewka used to be a Friday and Lenten dinner in Wielkopolska. The potatoes are boiled on their own, crushed with buttery onion and heaped in the middle of the plate, with the soup poured around them. Each spoonful should have some of both.",
+  "chef_tip": "Buttermilk curdles if it is heated quickly on its own. Flour whisked in while everything is still cold protects it, and so do low heat and constant stirring. If a few grains do appear, a stick blender puts it right.",
+  "make_ahead": "Best on the day it is made. Leftover soup keeps for 1 day in the fridge; warm it slowly, stirring, and do not let it boil. Keep the potatoes separately and fry them up.",
+  "pairing": "A slice of rye bread with butter is enough; to drink, apple juice or water.",
+  "inspired_by": "Lenten Fridays in Wielkopolska"
+ },
+ "pl": {
+  "title": "Polewka z maślanki z ziemniakami",
+  "subtitle": "Kwaskowata zupa na maślance, z tłuczonymi ziemniakami i cebulką smażoną na maśle",
+  "cuisine": "polska",
+  "tags": ["tanie", "ziemniaki", "comfort food"],
+  "intro": "W Wielkopolsce polewkę jadało się w piątki i w Wielkim Poście. Jest gorąca, biała i przyjemnie kwaskowata. Ziemniaki gotuje się osobno, tłucze z cebulką usmażoną na maśle i układa na środku talerza, a polewką oblewa się je dookoła. Na łyżkę nabiera się jedno i drugie.",
+  "chef_tip": "Maślanka podgrzewana szybko i bez dodatków łatwo się warzy. Dlatego mąkę wmieszaj na zimno, grzej wszystko powoli i nie przestawaj mieszać. Jeśli mimo to pojawią się grudki, pomoże ręczny blender.",
+  "make_ahead": "Najlepsza jest świeża. Resztę możesz trzymać w lodówce 1 dzień i podgrzać powoli, cały czas mieszając, bez gotowania. Ziemniaki przechowaj osobno i odsmaż.",
+  "pairing": "Kromka żytniego chleba z masłem, a do picia woda albo sok jabłkowy.",
+  "inspired_by": "postna kuchnia Wielkopolski"
+ },
+ "ingredients": [
+  {"en": "For the potatoes", "pl": "Ziemniaki", "items": [
+   [800, "g", "floury potatoes", "peeled, cut into large chunks", "ziemniaki mączyste", "obrane, w dużych kawałkach"],
+   [1500, "ml", "cold water", "", "zimna woda", ""],
+   [2, "", "onions", "finely diced", "cebule", "drobno pokrojone"],
+   [50, "g", "unsalted butter", "", "masło", ""]
+  ]},
+  {"en": "For the soup", "pl": "Polewka", "items": [
+   [1200, "ml", "buttermilk", "cold", "maślanka", "zimna"],
+   [200, "g", "sour cream", "cold", "kwaśna śmietana 18%", "zimna"],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [2, "tsp", "fine sea salt", "1 tsp for the potatoes, 1 tsp for the soup", "drobna sól morska", "1 łyżeczka do ziemniaków, 1 łyżeczka do zupy"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [15, "g", "fresh dill", "chopped", "koperek", "posiekany"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Boil the potatoes", "Cover the potatoes with the cold water, add 1 tsp salt and bring to the boil. Cook for about 20 minutes, until they fall apart when pressed with a fork. Drain, let the steam escape for a minute, then cover to keep them hot."],
+   "pl": ["Ugotuj ziemniaki", "Zalej ziemniaki zimną wodą, dodaj 1 łyżeczkę soli i zagotuj. Gotuj około 20 minut, aż będą się rozpadać pod widelcem. Odcedź, daj im chwilę odparować i przykryj, żeby nie wystygły."]},
+  {"timer": 12,
+   "en": ["Fry the onions", "Meanwhile melt the butter in a frying pan and fry the onions over medium to low heat for about 12 minutes, stirring often, until golden and sweet. Do not hurry them, because burnt onion spoils the soup."],
+   "pl": ["Usmaż cebulę", "Tymczasem rozpuść masło na patelni i smaż cebulę na niedużym ogniu około 12 minut, często mieszając, aż będzie złota i słodka. Nie przyspieszaj, bo przypalona zepsuje smak polewki."]},
+  {"timer": null,
+   "en": ["Mix the soup cold", "In a cold, heavy pot whisk the sour cream with the flour until smooth. Add the buttermilk a little at a time, still whisking, so that no lumps are left."],
+   "pl": ["Wymieszaj na zimno", "W zimnym garnku z grubym dnem rozetrzyj trzepaczką śmietanę z mąką na gładko. Po trochu wlewaj maślankę i mieszaj, aż nie będzie żadnych grudek."]},
+  {"timer": 12,
+   "en": ["Heat it slowly", "Set the pot over low heat and warm for about 10 minutes, whisking along the bottom all the time. When the soup thickens and the first bubbles come up, keep it barely moving for 2 minutes. Take off the heat and add 1 tsp salt."],
+   "pl": ["Podgrzej powoli", "Postaw garnek na małym ogniu i podgrzewaj około 10 minut, cały czas mieszając trzepaczką po dnie. Gdy polewka zgęstnieje i pokażą się pierwsze bąbelki, potrzymaj ją jeszcze 2 minuty, tak żeby ledwo pyrkała. Zdejmij z ognia i dodaj 1 łyżeczkę soli."]},
+  {"timer": null,
+   "en": ["Crush the potatoes", "Add half the onions with their butter to the potatoes and crush roughly with a masher, leaving some lumps. Season with pepper."],
+   "pl": ["Utłucz ziemniaki", "Dodaj do ziemniaków połowę cebuli razem z masłem i utłucz je niedbale, tak żeby zostały kawałki. Dopraw pieprzem."]},
+  {"timer": null,
+   "en": ["Serve", "Heap the potatoes in the middle of 4 deep plates and pour the hot soup around them. Top with the rest of the onions and the dill."],
+   "pl": ["Podaj", "Nałóż ziemniaki na środek 4 głębokich talerzy i wlej dookoła gorącą polewkę. Na wierzchu połóż resztę cebuli i posyp koperkiem."]}
+ ]
+}

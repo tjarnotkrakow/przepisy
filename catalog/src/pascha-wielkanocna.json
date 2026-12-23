@@ -1,0 +1,75 @@
+{
+ "slug": "pascha-wielkanocna",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 60, "cook": 15, "rest": 1470},
+ "serves": 16,
+ "kcal_est": 395,
+ "en": {
+  "title": "Easter pascha",
+  "subtitle": "Moulded twaróg dessert with butter, cream, vanilla, nuts and dried fruit",
+  "cuisine": "Polish",
+  "tags": ["easter", "no-bake", "festive", "nuts"],
+  "intro": "Pascha came to Polish tables from the Orthodox Easter of the east, and it is richer than any cheesecake: full-fat twaróg, butter, yolks and cream, with no baking and no gelatine. A night under a weight presses out the whey and sets it firm enough to turn out. Cut it thin, as it is very filling.",
+  "chef_tip": "Buy dry, full-fat twaróg in a block. The smooth kind from a tub holds too much water and the pascha will slump when you unmould it.",
+  "make_ahead": "Make it 1–2 days before Easter. Unmoulded and covered, it keeps in the fridge for up to 3 days; do not leave it on the table for more than 2 hours.",
+  "pairing": "Strong black coffee or unsweetened tea.",
+  "inspired_by": "Easter tables of eastern Poland"
+ },
+ "pl": {
+  "title": "Pascha wielkanocna",
+  "subtitle": "Z tłustego twarogu, masła i śmietanki, pełna bakalii, bez pieczenia",
+  "cuisine": "polska",
+  "tags": ["Wielkanoc", "bez pieczenia", "na święta", "orzechy"],
+  "intro": "Na polskie stoły pascha przyszła z prawosławnej Wielkanocy na wschodzie. To tłusty twaróg utarty z masłem i kremem z żółtek i śmietanki, bez pieczenia i bez żelatyny. Przez noc pod obciążeniem odcieka z niej serwatka, a masa tężeje na tyle, że można ją wyjąć z formy. Kroi się cienko, bo jest bardzo sycąca.",
+  "chef_tip": "Kup suchy, tłusty twaróg w kostce lub klinku. Ten z wiaderka ma za dużo wody i pascha siądzie zaraz po wyjęciu z formy.",
+  "make_ahead": "Zrób ją 1–2 dni przed świętami. Wyjęta z formy i przykryta postoi w lodówce do 3 dni. Na stole nie trzymaj jej dłużej niż 2 godziny.",
+  "pairing": "Mocna czarna kawa albo gorzka herbata.",
+  "inspired_by": "wielkanocny stół na wschodzie Polski"
+ },
+ "ingredients": [
+  {"en": "For the pascha", "pl": "Pascha", "items": [
+   [1000, "g", "twaróg", "full-fat, dry, in a block", "twaróg tłusty", "suchy, w kostce"],
+   [6, "", "egg yolks", "from large eggs", "żółtek", "z dużych jajek"],
+   [180, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [250, "ml", "double cream", "", "śmietanka 36%", ""],
+   [1, "", "vanilla pod", "or 1 tbsp vanilla extract", "laska wanilii", "albo 1 łyżka ekstraktu waniliowego"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [200, "g", "unsalted butter", "soft", "masło", "miękkie"],
+   [80, "g", "raisins", "rinsed in hot water and dried", "rodzynki", "sparzone i osuszone"],
+   [60, "g", "blanched almonds", "chopped", "migdały blanszowane", "posiekane"],
+   [50, "g", "walnuts", "chopped", "orzechy włoskie", "posiekane"],
+   [60, "g", "candied orange peel", "finely chopped", "kandyzowana skórka pomarańczowa", "drobno posiekana"]
+  ]},
+  {"en": "To decorate", "pl": "Do dekoracji", "items": [
+   [20, "g", "blanched almonds", "whole", "migdały blanszowane", "całe"],
+   [20, "g", "walnuts", "halves", "orzechy włoskie", "połówki"],
+   [40, "g", "dried apricots", "cut into strips", "suszone morele", "pokrojone w paski"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mince the twaróg", "Put the twaróg through a fine mincer 2–3 times, or press it through a sieve, until there are no grains left. Leave it out of the fridge while you make the custard, so that it is not ice-cold when it meets the butter."],
+   "pl": ["Zmiel twaróg", "Przepuść twaróg 2–3 razy przez maszynkę z drobnym sitkiem albo przetrzyj go przez sito, aż nie będzie w nim grudek. Zostaw na blacie, dopóki nie zrobisz kremu. Z lodowatego masa mogłaby się zwarzyć."]},
+  {"timer": 10,
+   "en": ["Cook the yolks and cream", "Whisk the egg yolks with the sugar, salt and vanilla seeds in a saucepan, then stir in the cream. Heat gently for about 10 minutes, stirring all the time, to 82°C: the custard should coat a spoon. Do not let it boil or it will scramble."],
+   "pl": ["Zrób krem z żółtek i śmietanki", "W rondlu rozetrzyj żółtka z cukrem, solą i ziarenkami wanilii, potem wlej śmietankę. Podgrzewaj około 10 minut na małym ogniu, cały czas mieszając, do 82°C; krem ma oblepiać łyżkę. Nie może się zagotować, bo żółtka się zetną."]},
+  {"timer": 30,
+   "en": ["Cool the custard", "Pour the custard into a cold bowl at once and leave for about 30 minutes, stirring now and then, until it is at room temperature. Hot custard would melt the butter."],
+   "pl": ["Przestudź krem", "Od razu przelej krem do zimnej miski. Studź około 30 minut, co jakiś czas mieszając, aż będzie miał temperaturę pokojową. W gorącym masło by się roztopiło."]},
+  {"timer": null,
+   "en": ["Beat everything together", "Beat the soft butter for 5 minutes, until pale. Add the twaróg and the custard in turns, a few spoonfuls at a time, beating until smooth. Fold in the raisins, chopped almonds, chopped walnuts and orange peel with a spoon."],
+   "pl": ["Utrzyj masę", "Ucieraj miękkie masło 5 minut, aż zbieleje. Dodawaj na zmianę po kilka łyżek twarogu i kremu, cały czas miksując na gładko. Rodzynki, posiekane migdały i orzechy oraz skórkę pomarańczową wmieszaj już łyżką."]},
+  {"timer": null,
+   "en": ["Fill the mould", "Scald a mould of at least 2 litres with holes in the base, such as a new clay flowerpot or a sieve, and line it with a double layer of damp muslin. Spoon in the mixture, press down so that no gaps remain and fold the muslin over the top."],
+   "pl": ["Napełnij formę", "Weź formę z otworami w dnie, o pojemności co najmniej 2 litrów: nową glinianą doniczkę albo sito. Wyparz ją i wyłóż podwójną warstwą wilgotnej gazy. Włóż masę, dociśnij, żeby nie było w niej dziur, i przykryj brzegami gazy."]},
+  {"timer": 1440,
+   "en": ["Press and chill", "Stand the mould on a rack over a bowl, put a saucer on top and a weight of about 1 kg on the saucer. Leave in the fridge for 24 hours and pour off the whey when it collects."],
+   "pl": ["Obciąż i schłodź", "Postaw formę na kratce nad miską. Na wierzchu połóż talerzyk, a na nim około 1 kg obciążenia, na przykład słoik z wodą. Wstaw do lodówki na 24 godziny i wylewaj serwatkę, gdy się zbierze."]},
+  {"timer": null,
+   "en": ["Turn out and decorate", "Open the muslin, turn the pascha out onto a plate and peel the cloth away. Decorate with the whole almonds, walnut halves and strips of apricot. Cut into thin slices with a knife dipped in hot water."],
+   "pl": ["Wyjmij i udekoruj", "Rozchyl gazę, odwróć formę na talerz i ostrożnie zdejmij materiał. Ułóż na wierzchu całe migdały, połówki orzechów i paski moreli. Krój na cienkie kawałki nożem zanurzonym w gorącej wodzie."]}
+ ]
+}

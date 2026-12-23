@@ -1,0 +1,74 @@
+{
+ "slug": "kielbasa-biala-domowa",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 75, "cook": 30, "rest": 720},
+ "serves": 8,
+ "kcal_est": 370,
+ "en": {
+  "title": "Homemade white sausage (biała kiełbasa)",
+  "subtitle": "Fresh pork sausage with garlic and marjoram, gently poached",
+  "cuisine": "Polish",
+  "tags": ["pork", "easter", "make ahead"],
+  "intro": "Shoulder for the meat, belly for the fat, then garlic, marjoram, salt and pepper: white sausage hides nothing, so it is worth making at home at least once. A night in the fridge lets the seasoning settle, and water kept below boiling keeps the juices inside. In Poland it belongs to Easter breakfast, next to horseradish and eggs.",
+  "chef_tip": "Everything has to be cold: meat, water, even the bowl. In a warm mixture the fat smears, and the cooked sausage turns out dry and grainy.",
+  "make_ahead": "Raw sausages keep for 1 day in the fridge after the overnight rest, or 2 months in the freezer. Poached ones keep for 3 days; warm them in hot water, or brown them in the oven.",
+  "pairing": "A light lager, or strong black tea at the Easter table.",
+  "inspired_by": "Polish Easter breakfast"
+ },
+ "pl": {
+  "title": "Kiełbasa biała domowa",
+  "subtitle": "Z łopatki i boczku, z czosnkiem i majerankiem, parzona na małym ogniu",
+  "cuisine": "polska",
+  "tags": ["wieprzowina", "Wielkanoc", "do zrobienia wcześniej"],
+  "intro": "Mięso, tłuszcz, czosnek, majeranek, sól i pieprz. W białej kiełbasie niczego się nie ukryje, dlatego domowa tak bardzo różni się od tej ze sklepu. Farsz trzeba długo wyrabiać, kiełbasę zostawić na noc w lodówce i parzyć tak, żeby woda ani razu nie zawrzała. Na Wielkanoc podaj ją z chrzanem, a połowę odłóż do żurku.",
+  "chef_tip": "Wszystko musi być zimne: mięso, woda, nawet miska. Kiedy farsz się ogrzeje, tłuszcz zaczyna się mazać i po sparzeniu kiełbasa jest sucha i grudkowata.",
+  "make_ahead": "Po nocy w lodówce surowa kiełbasa może poczekać jeszcze 1 dzień, a w zamrażarce 2 miesiące. Sparzona wytrzyma 3 dni. Podgrzej ją w gorącej wodzie albo zrumień w piekarniku.",
+  "pairing": "Jasny lager, a do wielkanocnego śniadania mocna herbata.",
+  "inspired_by": "wielkanocne śniadanie"
+ },
+ "ingredients": [
+  {"en": "For the sausages", "pl": "Kiełbasa", "items": [
+   [700, "g", "pork shoulder", "well chilled, in cubes", "łopatka wieprzowa", "mocno schłodzona, w kostce"],
+   [300, "g", "pork belly", "rindless, well chilled, in cubes", "surowy boczek", "bez skóry, mocno schłodzony, w kostce"],
+   [18, "g", "fine sea salt", "1 level tablespoon", "drobna sól morska", "1 płaska łyżka"],
+   [3, "", "garlic cloves", "crushed to a paste", "ząbki czosnku", "roztarte na pastę"],
+   [1, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [100, "ml", "iced water", "without the ice", "woda z lodem", "sama woda, bez kostek"],
+   [1, "", "natural pork casing", "28–32 mm wide, about 2 m long", "jelito wieprzowe", "kaliber 28–32 mm, ok. 2 m"]
+  ]},
+  {"en": "For poaching and serving", "pl": "Parzenie i podanie", "items": [
+   [2500, "ml", "water", "", "woda", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [null, "", "grated horseradish", "to serve", "chrzan tarty", "do podania"],
+   [null, "", "rye bread", "to serve", "chleb żytni", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Soak the casing", "Rinse the salt off the casing and soak it in lukewarm water for 30 minutes. Run a little water through it from the tap: it rinses the inside and shows up any holes. Keep it in water until you fill it."],
+   "pl": ["Namocz jelito", "Opłucz jelito z soli i namocz 30 minut w letniej wodzie. Potem przepuść przez nie trochę wody z kranu: wypłucze środek i pokaże, czy nie ma dziur. Do napełniania trzymaj je w wodzie."]},
+  {"timer": null,
+   "en": ["Mince the meat", "Mince two thirds of the shoulder and all the belly through a coarse plate, about 8 mm. Mince the rest of the shoulder through a fine plate, 3–4 mm. The fine part binds the sausage and the coarse part gives it bite."],
+   "pl": ["Zmiel mięso", "Dwie trzecie łopatki i cały boczek zmiel na grubym sitku, około 8 mm. Resztę łopatki przepuść przez drobne, 3–4 mm. Drobno zmielone mięso sklei farsz, a grube sprawi, że kiełbasa nie będzie przypominać parówki."]},
+  {"timer": 8,
+   "en": ["Work the mixture", "Add the salt, garlic, marjoram and pepper to the cold meat and knead by hand for about 8 minutes, pouring in the iced water a little at a time. Stop when the mixture is so sticky that it clings to your upturned palm. Fry a small piece until cooked through and check the seasoning."],
+   "pl": ["Wyrób farsz", "Do zimnego mięsa dodaj sól, czosnek, majeranek i pieprz. Wyrabiaj ręką około 8 minut, dolewając po trochu lodowatej wody. Farsz jest gotowy, kiedy lepi się tak, że nie spada z odwróconej dłoni. Usmaż mały kawałek i sprawdź, czy jest dobrze przyprawiony."]},
+  {"timer": null,
+   "en": ["Fill the casing", "Slide the casing on to the sausage nozzle of the mincer, or on to a wide-necked funnel, and tie the end. Push the mixture in, holding the casing loosely so that it fills evenly but not tightly. Twist it into 8 sausages, turning them alternately in opposite directions. Prick any air bubbles with a thin needle."],
+   "pl": ["Napełnij jelito", "Nasuń jelito na nasadkę do kiełbasy w maszynce albo na zwykły lejek z szeroką szyjką i zawiąż koniec. Wciskaj farsz równo, ale nie na siłę, bo zbyt ciasna kiełbasa pęknie. Poskręcaj ją na 8 sztuk, raz w jedną, raz w drugą stronę. Pęcherzyki powietrza nakłuj cienką igłą."]},
+  {"timer": 720,
+   "en": ["Rest overnight", "Lay the sausages on a tray lined with kitchen paper, cover loosely and leave in the fridge for 12 hours. The seasoning spreads through the meat and the casing dries and tightens."],
+   "pl": ["Zostaw na noc", "Ułóż kiełbasę na tacy wyłożonej papierowym ręcznikiem, luźno przykryj i wstaw na 12 godzin do lodówki. Przyprawy przejdą do mięsa, a jelito obeschnie i lepiej zniesie parzenie."]},
+  {"timer": 30,
+   "en": ["Poach the sausages", "Heat the water with the bay leaves and allspice to 80°C: it should steam, without bubbles. Lower in the sausages and poach for 25–30 minutes, keeping the water close to 80°C. They are done at 74°C in the middle, when the inside is pale grey with no pink."],
+   "pl": ["Sparz kiełbasę", "Podgrzej wodę z liśćmi laurowymi i zielem angielskim do 80°C. Ma parować, ale nie bulgotać. Włóż kiełbasę i parz 25–30 minut, pilnując, żeby woda miała cały czas blisko 80°C. Kiełbasa jest gotowa, kiedy w środku ma 74°C i nie jest już różowa."]},
+  {"timer": null,
+   "en": ["Serve", "Lift out the sausages and leave them for 5 minutes, so that the juice does not run out at the first cut. Serve hot with horseradish and rye bread. For a crisp skin, brown them briefly in a pan."],
+   "pl": ["Podaj", "Wyjmij kiełbasę i odczekaj 5 minut, żeby po przekrojeniu nie wypłynął z niej cały sok. Podaj gorącą, z chrzanem i chlebem. Jeśli wolisz chrupiącą skórkę, na koniec zrumień ją krótko na patelni."]}
+ ]
+}

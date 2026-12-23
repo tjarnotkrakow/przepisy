@@ -1,0 +1,77 @@
+{
+ "slug": "karp-po-zydowsku",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 115, "rest": 720},
+ "serves": 8,
+ "kcal_est": 260,
+ "en": {
+  "title": "Jewish-style carp in jelly",
+  "subtitle": "Cold carp in a sweet onion jelly with raisins and almonds",
+  "cuisine": "Polish",
+  "tags": ["fish", "make ahead", "christmas", "festive"],
+  "intro": "The jelly sets with no gelatine at all, only with what the heads, tails and bones give to the broth. Plenty of onion makes it golden and sweet, and the pepper should be easy to taste. Jewish families ate it cold on the Sabbath, when nothing could be cooked, and many Polish homes now put it on the table on Christmas Eve.",
+  "chef_tip": "Test the broth before you pour it: a spoonful on a cold saucer should set in the fridge within 15 minutes. If it stays runny, boil it down further, or dissolve in it 12 g of soaked gelatine (fish gelatine for a kosher dish).",
+  "make_ahead": "It has to be made a day ahead, and it keeps for 3 days in the fridge. Take it out just before serving, as the jelly softens quickly in a warm room.",
+  "pairing": "A dry white wine, or black tea with lemon.",
+  "inspired_by": "Polish-Jewish cooking"
+ },
+ "pl": {
+  "title": "Karp po żydowsku",
+  "subtitle": "Na zimno, w słodkiej cebulowej galarecie z rodzynkami i migdałami",
+  "cuisine": "polska",
+  "tags": ["ryby", "do zrobienia wcześniej", "Boże Narodzenie", "na święta"],
+  "intro": "Galareta tężeje sama, bez żelatyny, dzięki głowom, ogonom i ościom, które długo się gotują. Złoty kolor i słodycz ma od dużej ilości cebuli, a pieprzu powinno być tyle, żeby dało się go wyczuć. W żydowskich domach jadano takiego karpia na zimno w szabat, kiedy nie wolno było gotować. Dziś w wielu polskich domach stoi na stole w Wigilię.",
+  "chef_tip": "Zanim zalejesz rybę, zrób próbę: łyżka wywaru na zimnym spodku powinna stężeć w lodówce w 15 minut. Jeśli zostanie rzadka, odparuj wywar jeszcze trochę albo rozpuść w nim 12 g namoczonej żelatyny (w wersji koszernej – rybnej).",
+  "make_ahead": "Karpia trzeba zrobić dzień wcześniej, a w lodówce postoi 3 dni. Wyjmij go tuż przed podaniem, bo w cieple galareta szybko mięknie.",
+  "pairing": "Wytrawne białe wino albo herbata z cytryną.",
+  "inspired_by": "kuchnia polskich Żydów"
+ },
+ "ingredients": [
+  {"en": "For the broth", "pl": "Wywar", "items": [
+   [1000, "g", "fish heads and bones", "carp heads without gills, tails and fins", "głowy i ości rybne", "głowy karpia bez skrzeli, ogony i płetwy"],
+   [1500, "ml", "water", "cold", "woda", "zimna"],
+   [3, "", "onions", "about 400 g in total, sliced", "cebule", "razem ok. 400 g, pokrojone w plastry"],
+   [2, "", "carrots", "about 200 g in total, peeled", "marchewki", "razem ok. 200 g, obrane"],
+   [8, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""]
+  ]},
+  {"en": "For the carp", "pl": "Karp", "items": [
+   [1200, "g", "carp", "8 steaks, about 2.5 cm thick, scaled", "karp", "8 dzwonek grubości ok. 2,5 cm, bez łusek"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [2, "", "onions", "about 300 g in total, finely diced", "cebule", "razem ok. 300 g, pokrojone w drobną kostkę"],
+   [60, "g", "raisins", "rinsed in hot water", "rodzynki", "opłukane gorącą wodą"],
+   [60, "g", "blanched almonds", "", "migdały blanszowane", ""],
+   [2, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [null, "", "challah", "to serve", "chałka", "do podania"],
+   [null, "", "grated horseradish", "to serve", "chrzan tarty", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 60,
+   "en": ["Cook the broth", "Rinse the heads, tails and fins well; any gill or eye left in makes the broth bitter or cloudy. Put them in a wide pan with the cold water, sliced onions, whole carrots and peppercorns. Bring slowly to the boil, skim and simmer half-covered for 60 minutes."],
+   "pl": ["Ugotuj wywar", "Głowy, ogony i płetwy dokładnie opłucz. Sprawdź, czy z głów usunięto skrzela i oczy, bo wywar zgorzknieje albo zmętnieje. Włóż wszystko do szerokiego garnka z zimną wodą, cebulą w plastrach, całymi marchewkami i ziarnami pieprzu. Powoli zagotuj, zbierz pianę i gotuj 60 minut na małym ogniu, pod uchyloną pokrywką."]},
+  {"timer": null,
+   "en": ["Salt the fish", "While the broth cooks, rinse the carp steaks, pat them dry and rub them with 1 tsp of the salt. Cover and keep them in the fridge."],
+   "pl": ["Posól rybę", "Kiedy wywar się gotuje, opłucz dzwonka karpia, osusz i natrzyj 1 łyżeczką soli. Przykryj i trzymaj w lodówce."]},
+  {"timer": 15,
+   "en": ["Soften the onions", "Strain the broth and press the onions through the sieve, as they thicken the jelly and give it colour. Keep the carrots. Return the broth to the pan, add the diced onions and the other 1 tsp of salt and cook over a low heat for 15 minutes, until the onion is soft."],
+   "pl": ["Ugotuj cebulę", "Przecedź wywar i przetrzyj cebulę przez sito, bo zagęści galaretę i nada jej kolor. Marchewki odłóż. Wlej wywar z powrotem do garnka, dodaj cebulę w kostkę i pozostałą 1 łyżeczkę soli. Gotuj na małym ogniu 15 minut, aż cebula będzie miękka."]},
+  {"timer": 20,
+   "en": ["Poach the carp", "Lay the steaks in the broth in one layer; they should be just covered, so add a little hot water if not. Cook over a very low heat for 20 minutes without letting it boil, until the flesh at the bone is white. Lift them into a deep dish with a slotted spoon."],
+   "pl": ["Ugotuj karpia", "Ułóż dzwonka w wywarze w jednej warstwie. Powinien je ledwie przykrywać; jeśli go brakuje, dolej gorącej wody. Trzymaj na bardzo małym ogniu 20 minut, nie dopuszczając do wrzenia, aż mięso przy ości będzie białe. Przełóż łyżką cedzakową do głębokiego półmiska."]},
+  {"timer": 20,
+   "en": ["Reduce and season", "Boil the broth down to about 800 ml, which takes around 15 minutes. Add the raisins, almonds, sugar and ground pepper and simmer for 5 minutes. Taste: it should be clearly sweet, salty and peppery, because cold dulls the flavour."],
+   "pl": ["Odparuj i dopraw", "Gotuj wywar na dużym ogniu około 15 minut, aż zostanie go mniej więcej 800 ml. Dodaj rodzynki, migdały, cukier i mielony pieprz, gotuj jeszcze 5 minut. Spróbuj: powinien być wyraźnie słodki, słony i pieprzny, bo na zimno smak słabnie."]},
+  {"timer": 720,
+   "en": ["Pour and chill", "Slice the carrots and lay them on the fish. Pour over the broth with the onions, raisins and almonds. Cool, cover and leave in the fridge for 12 hours, until set."],
+   "pl": ["Zalej i schłodź", "Pokrój marchewki w plasterki i ułóż na rybie. Zalej wywarem razem z cebulą, rodzynkami i migdałami. Ostudź, przykryj i wstaw na 12 godzin do lodówki, aż galareta stężeje."]},
+  {"timer": null,
+   "en": ["Serve cold", "Lift out one steak per person with a good spoonful of jelly. Serve straight from the fridge with slices of challah and grated horseradish, and remind your guests about the bones."],
+   "pl": ["Podaj na zimno", "Nakładaj po jednym dzwonku z solidną porcją galarety. Podawaj prosto z lodówki, z chałką i tartym chrzanem, i uprzedź gości, że w karpiu są ości."]}
+ ]
+}

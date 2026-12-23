@@ -1,0 +1,75 @@
+{
+ "slug": "arroz-con-bogavante",
+ "category": "Main",
+ "country": "Spain",
+ "diet": "classic",
+ "difficulty": "Advanced",
+ "time": {"prep": 40, "cook": 70, "rest": 3},
+ "serves": 4,
+ "kcal_est": 580,
+ "en": {
+  "title": "Arroz con Bogavante",
+  "subtitle": "Soupy Spanish rice with lobster, saffron and ñora peppers",
+  "cuisine": "Spanish",
+  "tags": ["seafood", "rice", "for guests", "festive"],
+  "intro": "Unlike paella, this rice is caldoso: it comes to the table loose, in plenty of orange broth, and you eat it with a spoon. The lobster does its work twice, first as heads and shells boiled in the stock, then as pieces added for the last few minutes. Dried ñora peppers and saffron give the colour. It is what families on the coast around Valencia and Alicante order when there is something to celebrate.",
+  "chef_tip": "Shops in Poland mostly sell frozen lobster that is already cooked. It works too: use the head and legs for the stock, skip the browning and add the pieces 3 minutes before the end, just to heat them. If you cannot find ñoras, use 1 tbsp of sweet paprika instead of 1 tsp.",
+  "make_ahead": "Stock and tomato base can both be made a day ahead and chilled. The rice cannot wait: start it when the guests are at the table.",
+  "pairing": "A chilled dry white, for example a verdejo, or a brut cava.",
+  "inspired_by": "rice restaurants of the Valencian coast"
+ },
+ "pl": {
+  "title": "Arroz con bogavante",
+  "subtitle": "Hiszpański ryż z homarem, szafranem i papryką ñora, podawany z dużą ilością wywaru",
+  "cuisine": "hiszpańska",
+  "tags": ["owoce morza", "ryż", "dla gości", "na święta"],
+  "intro": "To nie paella. Ten ryż jest caldoso, czyli pływa w pomarańczowym wywarze i je się go łyżką. Homara wykorzystuje się dwa razy: głowa i nóżki oddają smak wywarowi, a mięso trafia do garnka dopiero na ostatnie minuty. Kolor dają szafran i suszone papryki ñora. Na wybrzeżu Walencji i Alicante rodziny zamawiają taki garnek na specjalne okazje.",
+  "chef_tip": "W Polsce najłatwiej o mrożonego homara, który jest już ugotowany. Też się nada: z głowy i nóżek ugotuj wywar, pomiń obsmażanie i włóż kawałki 3 minuty przed końcem, tylko żeby się zagrzały. Jeśli nie masz ñor, zamiast 1 łyżeczki papryki słodkiej daj 1 łyżkę.",
+  "make_ahead": "Wywar i sos pomidorowy możesz przygotować dzień wcześniej i schłodzić. Ryż nie poczeka, więc wsyp go dopiero wtedy, gdy goście siadają do stołu.",
+  "pairing": "Dobrze schłodzone białe wytrawne wino, np. verdejo, albo cava brut.",
+  "inspired_by": "arrocerías, czyli restauracje z daniami z ryżu na wybrzeżu Walencji"
+ },
+ "ingredients": [
+  {"en": "Lobster and stock", "pl": "Homar i wywar", "items": [
+   [2, "", "lobsters", "raw, about 500 g each, thawed if frozen", "homary", "surowe, po ok. 500 g; mrożone rozmroź w lodówce"],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1800, "ml", "fish stock", "unsalted or lightly salted", "bulion rybny", "niesolony albo lekko solony"]
+  ]},
+  {"en": "Rice", "pl": "Ryż", "items": [
+   [2, "", "ñora peppers", "about 5 g each", "suszone papryki ñora (choricero)", "po ok. 5 g"],
+   [2, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [3, "", "garlic cloves", "finely chopped", "ząbki czosnku", "drobno posiekane"],
+   [250, "g", "tomatoes", "ripe, halved", "pomidory", "dojrzałe, przekrojone na pół"],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [100, "ml", "dry white wine", "", "białe wino wytrawne", ""],
+   [1, "pinch", "saffron", "a generous one", "szafran", "spora"],
+   [320, "g", "paella rice", "bomba, do not rinse", "ryż do paelli", "bomba, nie płucz go"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [3, "tbsp", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Cut up the lobsters", "Soak the ñoras in a bowl of hot water. Twist off the lobster heads, claws and legs. Halve the heads lengthways and discard the small gritty sac behind the eyes. Cut the tails into 3 pieces each, through the shell, pulling out the dark thread, and crack the claws with the back of a knife."],
+   "pl": ["Podziel homary", "Zalej papryki ñora gorącą wodą w misce. Odkręć homarom głowy, szczypce i nóżki. Głowy przekrój wzdłuż i wyrzuć mały, piaszczysty woreczek zza oczu. Ogony potnij razem z pancerzem na 3 części i usuń ciemną nitkę jelita. Szczypce nadtłucz grzbietem noża."]},
+  {"timer": 4,
+   "en": ["Brown the pieces", "Heat 2 tbsp olive oil in a wide, shallow casserole over high heat. Sear the tail pieces and claws for 2 minutes on each side, until the shells turn red. They should not be cooked through. Move them to a plate and keep in the fridge."],
+   "pl": ["Obsmaż kawałki", "W szerokim, niskim garnku mocno rozgrzej 2 łyżki oliwy. Obsmaż kawałki ogona i szczypce po 2 minuty z każdej strony, aż pancerz się zaczerwieni. W środku mają być jeszcze surowe. Przełóż na talerz i wstaw do lodówki."]},
+  {"timer": 25,
+   "en": ["Make the stock", "Put the heads and legs in the same casserole and fry for 3 minutes, pressing down on the shells. Pour in the fish stock, simmer for 25 minutes and strain. You need 1600 ml of hot stock; top up with water if there is less."],
+   "pl": ["Ugotuj wywar", "Do tego samego garnka włóż głowy i nóżki i smaż 3 minuty, rozgniatając pancerze łyżką. Wlej bulion rybny, gotuj 25 minut na małym ogniu i przecedź. Potrzebujesz 1600 ml gorącego wywaru. Jeśli wyszło mniej, dolej wody."]},
+  {"timer": 18,
+   "en": ["Cook the base", "Wipe out the casserole and soften the onion in the other 2 tbsp olive oil for 8 minutes. Drain the ñoras, scrape the flesh from the skins with a knife and add it with the garlic. Grate in the tomatoes, discarding the skins, and fry for 7 minutes, until dark and thick. Stir in the paprika, then the wine, and boil for 3 minutes."],
+   "pl": ["Usmaż sofrito", "Wytrzyj garnek, wlej pozostałe 2 łyżki oliwy i szklij cebulę 8 minut. Odcedź ñory, nożem zeskrob miąższ ze skórek i dodaj go razem z czosnkiem. Zetrzyj do garnka pomidory, a skórki wyrzuć. Smaż 7 minut, aż masa będzie ciemna i gęsta. Wsyp paprykę, od razu wlej wino i gotuj 3 minuty."]},
+  {"timer": 13,
+   "en": ["Add the rice", "Tip in the rice and stir for a minute. Pour in the 1600 ml hot stock, crumble in the saffron and boil briskly for 8 minutes, then lower the heat and simmer for 5 more. Stir only now and then. Taste the broth and add salt."],
+   "pl": ["Dodaj ryż", "Wsyp ryż i mieszaj minutę. Wlej 1600 ml gorącego wywaru, wkrusz szafran i gotuj 8 minut na dużym ogniu, a potem 5 minut na mniejszym. Mieszaj tylko od czasu do czasu. Spróbuj wywaru i posól."]},
+  {"timer": 5,
+   "en": ["Finish the lobster", "Push the claws into the broth, lay the tail pieces on top with any juices from the plate and cook for 4–5 minutes. The rice should be tender but firm in the middle, and the lobster meat white and opaque."],
+   "pl": ["Włóż homara", "Zanurz szczypce w wywarze, na wierzchu połóż kawałki ogona i wlej sok, który zebrał się na talerzu. Gotuj 4–5 minut. Ryż ma być miękki, ale jeszcze sprężysty, a mięso homara białe i nieprzezroczyste."]},
+  {"timer": 3,
+   "en": ["Rest briefly and serve", "Take the casserole off the heat, scatter with parsley and rest for 3 minutes. Serve in deep plates while the rice still swims, with the claws on top and something to crack them with."],
+   "pl": ["Odczekaj chwilę i podaj", "Zdejmij garnek z ognia, posyp natką i odczekaj 3 minuty. Nałóż do głębokich talerzy, póki ryż pływa w wywarze. Szczypce ułóż na wierzchu i połóż obok dziadka do orzechów."]}
+ ]
+}

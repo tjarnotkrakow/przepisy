@@ -1,0 +1,73 @@
+{
+ "slug": "zrazy-po-nelsonsku",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 85, "rest": 120},
+ "serves": 4,
+ "kcal_est": 690,
+ "en": {
+  "title": "Nelson-style beef with potatoes and porcini",
+  "subtitle": "Beef fillet layered with potatoes, onions and dried porcini, baked in sour cream sauce",
+  "cuisine": "Polish",
+  "tags": ["beef", "potatoes", "mushrooms", "for guests"],
+  "intro": "These zrazy are not rolled. Thin slices of beef are browned for a minute, layered with potatoes, onions and dried porcini, and finished under a lid in sour cream and mushroom stock. The potatoes soak up most of the sauce, so meat and side dish come out of one casserole. Bring it to the table with the lid on.",
+  "chef_tip": "Fillet needs only a short time in the oven. With a cheaper cut, such as topside, braise the browned slices in the mushroom stock for about 90 minutes first, and only then layer them with the potatoes.",
+  "make_ahead": "Cook the mushrooms and potatoes the day before and keep them in the fridge, the mushrooms in their stock. Brown the beef and assemble the dish just before baking.",
+  "pairing": "A dry red wine that is not too heavy, and a cucumber salad or fermented cucumbers.",
+  "inspired_by": "old Polish restaurant and manor cooking"
+ },
+ "pl": {
+  "title": "Zrazy po nelsońsku",
+  "subtitle": "Polędwica wołowa zapiekana z ziemniakami, cebulą i borowikami w śmietanowym sosie",
+  "cuisine": "polska",
+  "tags": ["wołowina", "ziemniaki", "grzyby", "dla gości"],
+  "intro": "Tych zrazów się nie zawija. Cienkie plastry polędwicy krótko się obsmaża, przekłada ziemniakami, cebulą i suszonymi borowikami, a potem dusi w piekarniku w sosie grzybowym ze śmietaną. Ziemniaki wciągają sos, więc dodatek do mięsa jest już w garnku. Pokrywkę zdejmij dopiero przy stole, tak pachnie najlepiej.",
+  "chef_tip": "Polędwica potrzebuje niewiele czasu. Jeśli używasz tańszej zrazowej, najpierw duś obsmażone plastry około 90 minut w wywarze z grzybów, a dopiero potem przełóż je ziemniakami.",
+  "make_ahead": "Grzyby i ziemniaki ugotuj dzień wcześniej i trzymaj w lodówce, grzyby razem z wywarem. Mięso obsmaż i ułóż w garnku tuż przed pieczeniem.",
+  "pairing": "Niezbyt ciężkie czerwone wino wytrawne, a do tego mizeria albo kiszone ogórki.",
+  "inspired_by": "dawna kuchnia polskich dworów i restauracji"
+ },
+ "ingredients": [
+  {"en": "For the beef", "pl": "Zrazy", "items": [
+   [600, "g", "beef fillet", "or trimmed sirloin, cut into 8 slices", "polędwica wołowa", "lub oczyszczony rostbef, pokrojona na 8 plastrów"],
+   [800, "g", "waxy potatoes", "similar in size, unpeeled", "ziemniaki sałatkowe", "podobnej wielkości, w mundurkach"],
+   [3, "", "onions", "about 400 g in total, cut into half-rings", "cebule", "razem ok. 400 g, pokrojone w półplasterki"],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [2, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [30, "g", "dried porcini", "", "suszone borowiki", ""],
+   [600, "ml", "water", "for the mushrooms, plus more to boil the potatoes", "woda", "do grzybów, a osobno jeszcze do ugotowania ziemniaków"],
+   [200, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [1, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [10, "g", "fresh dill", "chopped", "koperek", "posiekany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Cook the mushrooms", "Rinse the porcini and soak them in 600 ml of water for 2 hours. Simmer in the same water, half covered, for 30 minutes. Strain through a fine sieve and keep 300 ml of the stock; if there is less, top it up with water. Slice the mushrooms into strips."],
+   "pl": ["Ugotuj grzyby", "Opłucz borowiki i mocz 2 godziny w 600 ml wody. W tej samej wodzie gotuj je na małym ogniu 30 minut, pod uchyloną pokrywką. Odcedź przez gęste sito i zachowaj 300 ml wywaru, a jeśli jest go mniej, uzupełnij wodą. Grzyby pokrój w paski."]},
+  {"timer": 15,
+   "en": ["Parboil the potatoes", "While the mushrooms simmer, boil the potatoes in their skins for 15 minutes; they should still be firm in the middle. Cool slightly, peel and cut into slices about 5 mm thick."],
+   "pl": ["Podgotuj ziemniaki", "Kiedy grzyby się gotują, wstaw ziemniaki w mundurkach i gotuj 15 minut. W środku mają być jeszcze twardawe. Przestudź, obierz i pokrój w plastry grubości około 5 mm."]},
+  {"timer": 12,
+   "en": ["Fry the onions", "Melt 20 g of the butter in a frying pan and fry the onions for about 12 minutes over medium heat, until soft and golden. Stir in the mushrooms."],
+   "pl": ["Usmaż cebulę", "Rozpuść na patelni 20 g masła i smaż cebulę na średnim ogniu około 12 minut, aż zmięknie i się zezłoci. Wymieszaj ją z grzybami."]},
+  {"timer": 4,
+   "en": ["Brown the beef", "Heat the oven to 170°C fan. Flatten the beef slices with your fist or lightly with a mallet to about 7 mm and season with the pepper. Heat the rapeseed oil in the wiped pan until very hot and brown the beef in two batches, for about 1 minute on each side. Sprinkle with 0.5 tsp of the salt."],
+   "pl": ["Obsmaż mięso", "Nagrzej piekarnik do 170°C z termoobiegiem. Plastry polędwicy rozbij pięścią albo lekko tłuczkiem na grubość około 7 mm i popieprz. Na wytartej patelni mocno rozgrzej olej i obsmaż mięso w dwóch partiach, mniej więcej po 1 minucie z każdej strony. Posól 0,5 łyżeczki soli."]},
+  {"timer": null,
+   "en": ["Mix the sauce", "Whisk the flour into the sour cream until smooth. Add the 300 ml of warm mushroom stock a little at a time, so that the cream does not curdle, and season with the remaining 1 tsp of salt."],
+   "pl": ["Wymieszaj sos", "Rozprowadź mąkę w śmietanie, tak żeby nie było grudek. Po trochu wlewaj 300 ml ciepłego wywaru z grzybów, wtedy śmietana się nie zwarzy. Dopraw pozostałą 1 łyżeczką soli."]},
+  {"timer": null,
+   "en": ["Layer", "Grease a casserole of about 3 litres with the remaining 10 g of butter. Put in half of the potatoes, then half of the beef and half of the onions and mushrooms. Repeat the layers and pour the sauce over everything."],
+   "pl": ["Ułóż warstwami", "Garnek żaroodporny o pojemności około 3 litrów wysmaruj pozostałymi 10 g masła. Ułóż połowę ziemniaków, na nich połowę mięsa i połowę cebuli z grzybami. Powtórz warstwy i zalej wszystko sosem."]},
+  {"timer": 35,
+   "en": ["Bake covered", "Cover and bake for 35 minutes, until the sauce is bubbling at the edges and the potatoes are soft. Scatter with the dill, put the lid back on and serve from the casserole."],
+   "pl": ["Zapiecz pod przykryciem", "Przykryj i piecz 35 minut, aż sos zacznie bulgotać przy brzegach, a ziemniaki będą miękkie. Posyp koperkiem, przykryj z powrotem i podaj w tym samym garnku."]}
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "paszteciki-z-miesem",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 65, "cook": 125, "rest": 90},
+ "serves": 8,
+ "kcal_est": 560,
+ "en": {
+  "title": "Paszteciki with meat for barszcz",
+  "subtitle": "Small oven-baked yeast pastries with beef, pork, marjoram and caraway",
+  "cuisine": "Polish",
+  "tags": ["pastry", "pork", "beef", "christmas"],
+  "intro": "These little pastries exist to be eaten with a cup of clear barszcz: a bite, a sip, a bite. The dough is soft and thin, and the filling is meat simmered until tender and minced with fried onion and marjoram, so it stays juicy after baking. The yield is 32, which sounds a lot and never is.",
+  "chef_tip": "Moisten the filling with some of the broth, because lean boiled meat is dry on its own. Freeze the rest: mixed with beetroot juice or beetroot kvass it makes a very good barszcz.",
+  "make_ahead": "Baked paszteciki keep for 2 days in the fridge and 2 months in the freezer. Warm them for 6–8 minutes at 160°C fan, never in the microwave, which makes them rubbery.",
+  "pairing": "Barszcz comes first. Beyond that, a pale lager or a small glass of chilled vodka.",
+  "inspired_by": "Polish name-day and Christmas tables"
+ },
+ "pl": {
+  "title": "Paszteciki z mięsem do barszczu",
+  "subtitle": "Małe drożdżowe paszteciki z wołowiną, wieprzowiną i majerankiem, posypane kminkiem",
+  "cuisine": "polska",
+  "tags": ["wypieki", "wieprzowina", "wołowina", "Boże Narodzenie"],
+  "intro": "Nieduże, z cienkim, miękkim ciastem i solidną porcją farszu, w sam raz do filiżanki barszczu. Mięso najpierw gotuje się do miękkości, a potem mieli z podsmażoną cebulą, więc po upieczeniu nadal jest soczyste. Z tej porcji wychodzą 32 sztuki. Znikają, zanim barszcz zdąży wystygnąć.",
+  "chef_tip": "Do farszu koniecznie dolej wywaru, bo samo gotowane mięso jest suche. Resztę wywaru zamroź. Z zakwasem z buraków zrobisz na nim porządny barszcz.",
+  "make_ahead": "Upieczone paszteciki wytrzymają 2 dni w lodówce i 2 miesiące w zamrażarce. Odgrzewaj je 6–8 minut w 160°C z termoobiegiem. Po mikrofalówce robią się gumowate.",
+  "pairing": "Przede wszystkim barszcz, a poza tym jasny lager albo kieliszek zimnej wódki.",
+  "inspired_by": "polskie imieniny i święta"
+ },
+ "ingredients": [
+  {"en": "For the filling", "pl": "Farsz", "items": [
+   [300, "g", "beef chuck", "in large pieces", "łopatka wołowa", "w dużych kawałkach"],
+   [300, "g", "pork shoulder", "in large pieces", "łopatka wieprzowa", "w dużych kawałkach"],
+   [1200, "ml", "water", "", "woda", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [3, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [2, "", "onions", "finely chopped", "cebule", "drobno posiekane"],
+   [2, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [1, "", "egg", "", "jajko", ""],
+   [2, "tsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the dough", "pl": "Ciasto", "items": [
+   [500, "g", "plain flour", "plus a little for dusting", "mąka pszenna", "typ 550, plus trochę do podsypania"],
+   [25, "g", "fresh yeast", "or 8 g instant dried yeast", "świeże drożdże", "albo 8 g drożdży instant"],
+   [220, "ml", "whole milk", "lukewarm", "mleko 3,2%", "letnie"],
+   [1, "tbsp", "granulated sugar", "", "cukier", ""],
+   [1, "", "egg", "at room temperature", "jajko", "w temperaturze pokojowej"],
+   [2.5, "tsp", "fine sea salt", "divided", "drobna sól morska", "podzielona"],
+   [80, "g", "unsalted butter", "melted and cooled", "masło", "roztopione i przestudzone"]
+  ]},
+  {"en": "To finish and serve", "pl": "Na wierzch i do podania", "items": [
+   [1, "", "egg", "beaten", "jajko", "rozbełtane"],
+   [1, "tbsp", "caraway seeds", "", "kminek", ""],
+   [2000, "ml", "clear red barszcz", "hot, homemade or from a carton", "barszcz czerwony czysty", "gorący, domowy lub z kartonu"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 90,
+   "en": ["Simmer the meat", "Put the beef and pork in a pan with the water, bay leaves, allspice and 1 tsp of the salt. Bring to the boil, skim and simmer gently for about 90 minutes, until very tender. Lift out the meat and save the broth."],
+   "pl": ["Ugotuj mięso", "Wołowinę i wieprzowinę włóż do garnka z wodą, liśćmi laurowymi, zielem angielskim i 1 łyżeczką soli. Zagotuj, odszumuj i gotuj na małym ogniu około 90 minut, aż mięso będzie bardzo miękkie. Wyjmij je, wywaru nie wylewaj."]},
+  {"timer": 60,
+   "en": ["Make the dough", "When the meat has been simmering for 45 minutes, dissolve the yeast in the milk with the sugar and leave for 10 minutes. Add the flour, 1 egg and 1 tsp salt, knead for 5 minutes, then add the butter and knead for another 5, until soft and smooth. Cover and leave for 60 minutes, until doubled."],
+   "pl": ["Zrób ciasto", "Kiedy mięso gotuje się już 45 minut, rozpuść drożdże w mleku z cukrem i odczekaj 10 minut. Dodaj mąkę, 1 jajko i 1 łyżeczkę soli. Wyrabiaj 5 minut, wlej masło i wyrabiaj kolejne 5, aż ciasto będzie miękkie i gładkie. Przykryj i odstaw na 60 minut do podwojenia objętości."]},
+  {"timer": 10,
+   "en": ["Make the filling", "Fry the onions in the rapeseed oil for about 10 minutes, until golden. Mince the meat with the onions, then mix in 1 egg, the marjoram, pepper, the last 0.5 tsp salt and 5–6 tbsp of the broth. The filling should be moist but hold together. Cool it completely."],
+   "pl": ["Zrób farsz", "Smaż cebule na oleju około 10 minut, aż się zezłocą. Zmiel mięso razem z cebulą, dodaj 1 jajko, majeranek, pieprz, ostatnie 0,5 łyżeczki soli i 5–6 łyżek wywaru. Farsz ma być wilgotny, ale zwarty. Wystudź go do końca."]},
+  {"timer": null,
+   "en": ["Fill and cut", "Divide the dough into 4 and roll each piece into a 36 × 12 cm rectangle. Lay a quarter of the filling along the middle, bring the long sides together over it and pinch firmly. Turn seam side down and cut each roll on the slant into 8 pieces."],
+   "pl": ["Nadziej i pokrój", "Podziel ciasto na 4 części i każdą rozwałkuj na prostokąt 36 × 12 cm. Wzdłuż środka ułóż ćwierć farszu, zbierz nad nim długie brzegi i mocno zlep. Obróć roladę złączeniem w dół i pokrój ukośnie na 8 kawałków."]},
+  {"timer": 30,
+   "en": ["Prove", "Set the paszteciki on two lined trays, 3 cm apart. Cover with a cloth and leave for 30 minutes, until slightly puffed. Heat the oven to 180°C fan."],
+   "pl": ["Zostaw do wyrośnięcia", "Rozłóż paszteciki na dwóch blachach z papierem, co 3 cm. Przykryj ściereczką i zostaw na 30 minut, aż trochę się napuszą. Nagrzej piekarnik do 180°C z termoobiegiem."]},
+  {"timer": 20,
+   "en": ["Bake and serve", "Brush with the beaten egg and sprinkle with caraway. Bake both trays for 18–20 minutes, swapping them halfway, until golden brown. Serve warm, 4 per person, with cups of hot barszcz."],
+   "pl": ["Upiecz i podaj", "Posmaruj paszteciki rozbełtanym jajkiem i posyp kminkiem. Piecz obie blachy naraz 18–20 minut, w połowie zamień je miejscami. Mają być złotobrązowe. Podaj ciepłe, po 4 na osobę, z gorącym barszczem w filiżankach."]}
+ ]
+}

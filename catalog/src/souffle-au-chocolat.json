@@ -1,0 +1,71 @@
+{
+ "slug": "souffle-au-chocolat",
+ "category": "Dessert",
+ "country": "France",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 25, "cook": 20, "rest": 5},
+ "serves": 6,
+ "kcal_est": 330,
+ "en": {
+  "title": "Soufflé au chocolat",
+  "subtitle": "Dark chocolate soufflés with a soft centre, baked in individual ramekins",
+  "cuisine": "French",
+  "tags": ["chocolate", "eggs", "oven", "for guests"],
+  "intro": "Air does the lifting here: egg whites folded into a thick chocolate base swell in the oven and stand well above the rim. A little flour and milk in the base makes them steadier than soufflés made with chocolate and eggs alone. They start to sink after about two minutes, so the guests should be holding their spoons when the oven opens.",
+  "chef_tip": "Butter the ramekins with upward strokes and coat every spot with sugar. The batter climbs up that rough surface; a bare or greasy patch makes it rise crooked.",
+  "make_ahead": "Fill the ramekins up to 4 hours ahead and keep them in the fridge, uncovered. Bake straight from the fridge, 2 minutes longer.",
+  "pairing": "A small glass of Banyuls or port, or a strong espresso.",
+  "inspired_by": "French home and bistro desserts"
+ },
+ "pl": {
+  "title": "Suflet czekoladowy",
+  "subtitle": "Z gorzkiej czekolady, z miękkim środkiem, pieczony w małych kokilkach",
+  "cuisine": "francuska",
+  "tags": ["czekolada", "jajka", "z piekarnika", "dla gości"],
+  "intro": "Całą pracę wykonuje powietrze: piana z białek wmieszana w gęstą masę czekoladową rośnie w piekarniku wysoko ponad brzeg kokilki. Odrobina mąki i mleka sprawia, że suflet jest stabilniejszy niż taki z samej czekolady i jajek. I tak zacznie opadać po jakichś dwóch minutach, więc goście niech czekają na suflet, a nie suflet na gości.",
+  "chef_tip": "Kokilki smaruj masłem pociągnięciami od dna do góry i dokładnie obsyp cukrem. Ciasto wspina się po tej szorstkiej ściance, a w miejscu bez cukru rośnie krzywo.",
+  "make_ahead": "Napełnione kokilki mogą stać w lodówce do 4 godzin, bez przykrycia. Wstaw je do piekarnika prosto z lodówki i piecz 2 minuty dłużej.",
+  "pairing": "Mały kieliszek porto albo banyuls, ewentualnie mocne espresso.",
+  "inspired_by": "francuskie desery domowe i z bistra"
+ },
+ "ingredients": [
+  {"en": "For the ramekins", "pl": "Kokilki", "items": [
+   [15, "g", "unsalted butter", "very soft", "masło", "bardzo miękkie"],
+   [20, "g", "caster sugar", "", "cukier drobny do wypieków", ""]
+  ]},
+  {"en": "For the soufflés", "pl": "Suflety", "items": [
+   [150, "g", "dark chocolate", "60–70% cocoa, finely chopped", "gorzka czekolada", "60–70% kakao, drobno posiekana"],
+   [20, "g", "unsalted butter", "", "masło", ""],
+   [15, "g", "plain flour", "", "mąka pszenna", ""],
+   [150, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [4, "", "eggs", "large, separated, at room temperature", "jajka", "duże, w temperaturze pokojowej, żółtka oddzielone od białek"],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [50, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [1, "tbsp", "icing sugar", "for dusting", "cukier puder", "do oprószenia"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Prepare the ramekins", "Heat the oven to 180°C fan with a baking tray on the lower shelf. Brush six ramekins of about 180 ml each with 15 g soft butter. Coat them with 20 g caster sugar, turning them so that no spot stays bare, and tip out the excess."],
+   "pl": ["Przygotuj kokilki", "Rozgrzej piekarnik do 180°C z termoobiegiem, z blachą na dolnej półce. Sześć kokilek po około 180 ml wysmaruj 15 g miękkiego masła. Obsyp 20 g drobnego cukru, obracając je tak, żeby nigdzie nie zostało gołe miejsce, i wysyp nadmiar."]},
+  {"timer": 4,
+   "en": ["Cook the base", "Melt 20 g butter in a small saucepan, stir in the flour and cook for 1 minute. Pour in the milk a little at a time, whisking, and cook for 2–3 minutes, until you have a thick, smooth sauce."],
+   "pl": ["Ugotuj bazę", "W małym rondlu roztop 20 g masła, wsyp mąkę i smaż 1 minutę. Wlewaj po trochu mleko, cały czas mieszając trzepaczką, i gotuj 2–3 minuty, aż powstanie gęsty, gładki sos."]},
+  {"timer": 5,
+   "en": ["Add chocolate and yolks", "Take the pan off the heat and stir in the chocolate until it has melted. Scrape into a large bowl and cool for 5 minutes. Beat in the egg yolks one at a time; the mixture should be shiny and still a little warm."],
+   "pl": ["Dodaj czekoladę i żółtka", "Zdejmij rondel z ognia, wsyp czekoladę i mieszaj, aż się rozpuści. Przełóż do dużej miski i studź 5 minut. Wmieszaj żółtka, po jednym. Masa ma być lśniąca i jeszcze lekko ciepła."]},
+  {"timer": null,
+   "en": ["Whisk the whites", "In a perfectly clean bowl whisk the egg whites with the salt until foamy. Add 50 g caster sugar in three parts and go on whisking until the peaks are glossy and just bend over at the tip. Stiff, dry whites do not fold in well."],
+   "pl": ["Ubij białka", "W idealnie czystej misce ubij białka z solą na luźną pianę. Dodaj w trzech porcjach 50 g drobnego cukru i ubijaj dalej, aż piana będzie lśniąca, a jej czubek będzie się lekko zaginał. Sztywną, suchą pianę trudno wmieszać."]},
+  {"timer": null,
+   "en": ["Fold and fill", "Stir a third of the whites into the chocolate to loosen it. Fold in the rest with a spatula in two goes, from the bottom up. Fill the ramekins to the brim, level the tops with a knife and run your thumb round the inside of the rims, so that the soufflés rise straight."],
+   "pl": ["Wymieszaj i napełnij", "Jedną trzecią piany wmieszaj w czekoladę, żeby masa się rozluźniła. Resztę dodaj na dwa razy, mieszając szpatułką od dna do góry. Napełnij kokilki po brzegi, wyrównaj wierzch nożem i przeciągnij kciukiem dookoła, przy samej krawędzi. Dzięki temu suflety urosną prosto."]},
+  {"timer": 13,
+   "en": ["Bake", "Set the ramekins on the hot tray and bake for 12–14 minutes without opening the door. The soufflés should stand 2–3 cm above the rim and wobble slightly in the middle. For small children, pregnant women or anyone who should avoid soft eggs, bake 4 minutes longer, until set all through."],
+   "pl": ["Upiecz", "Ustaw kokilki na gorącej blasze i piecz 12–14 minut, nie otwierając drzwiczek. Suflety mają wystawać 2–3 cm ponad brzeg i lekko drżeć na środku. Dla małych dzieci, kobiet w ciąży i osób, które nie powinny jeść nie do końca ściętych jajek, piecz 4 minuty dłużej, aż całkiem się zetną."]},
+  {"timer": null,
+   "en": ["Serve at once", "Dust with the icing sugar and take the ramekins straight to the table, on small plates with a napkin underneath, because they are very hot."],
+   "pl": ["Od razu podaj", "Oprósz suflety cukrem pudrem i natychmiast zanieś na stół. Kokilki są bardzo gorące, więc postaw je na talerzykach z serwetką."]}
+ ]
+}

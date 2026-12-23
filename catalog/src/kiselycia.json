@@ -1,0 +1,74 @@
+{
+ "slug": "kiselycia",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 35, "rest": 5760},
+ "serves": 4,
+ "kcal_est": 420,
+ "en": {
+  "title": "Kisełycia (Lemko sour oat soup)",
+  "subtitle": "Fermented oat soup with caraway, garlic, potatoes and golden onions",
+  "cuisine": "Polish",
+  "tags": ["fermented", "vegan", "budget", "potatoes"],
+  "intro": "Kisełycia is żurek's oat cousin, from the Lemko villages of the Low Beskids. Oat flakes sour in a jar for four days, then the milky liquid is strained into spiced water, where it thickens by itself in minutes. The soup is smooth, gently sour and filling, with nothing in it but potatoes and fried onions.",
+  "chef_tip": "Four days is right for a warm kitchen; in a cool one it may take five. The starter should smell cleanly sour, like yoghurt or bread dough. If you see fuzzy or coloured mould, throw everything away and start again.",
+  "make_ahead": "The strained starter keeps in a closed jar in the fridge for up to 5 days; shake it before use. The finished soup keeps for 2 days and needs a little water when reheated.",
+  "pairing": "Bread kvass, or just a glass of cold buttermilk if the meal need not be vegan.",
+  "inspired_by": "Lemko home cooking in the Low Beskids"
+ },
+ "pl": {
+  "title": "Kisełycia łemkowska",
+  "subtitle": "Łemkowski żur owsiany z ziemniakami i zrumienioną cebulą",
+  "cuisine": "polska",
+  "tags": ["z kiszonką", "wegańskie", "tanie", "ziemniaki"],
+  "intro": "Owsiana krewna żurku z łemkowskich wsi Beskidu Niskiego. Płatki kwaszą się w słoju cztery dni, potem mleczny płyn przecedza się i wlewa do wrzątku z kminkiem i liściem laurowym, gdzie w parę minut sam gęstnieje. Zupa jest gładka, łagodnie kwaśna i sycąca, choć w talerzu są tylko ziemniaki i cebula.",
+  "chef_tip": "W ciepłej kuchni wystarczą cztery dni, w chłodnej może być potrzebny piąty. Zakwas ma pachnieć czysto i kwaśno, jak jogurt albo ciasto chlebowe. Jeśli pojawi się pleśń, wyrzuć całość i nastaw nowy.",
+  "make_ahead": "Przecedzony zakwas postoi w zamkniętym słoiku w lodówce do 5 dni, przed użyciem nim wstrząśnij. Gotową zupę zjedz w ciągu 2 dni, a przy odgrzewaniu dolej trochę wody.",
+  "pairing": "Kwas chlebowy, a jeśli nie musi być wegańsko, szklanka zimnej maślanki.",
+  "inspired_by": "domowa kuchnia Łemków z Beskidu Niskiego"
+ },
+ "ingredients": [
+  {"en": "For the oat starter", "pl": "Zakwas owsiany", "items": [
+   [200, "g", "rolled oats", "not instant", "płatki owsiane", "zwykłe, nie błyskawiczne"],
+   [1000, "ml", "water", "boiled and cooled to lukewarm", "woda", "przegotowana, letnia"],
+   [3, "", "garlic cloves", "lightly crushed", "ząbki czosnku", "lekko zgniecione"],
+   [40, "g", "rye bread", "1 crust of real sourdough bread", "chleb żytni", "1 skórka z chleba na prawdziwym zakwasie"]
+  ]},
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [700, "ml", "water", "plus more for the potatoes", "woda", "plus woda do ziemniaków"],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [5, "", "allspice berries", "", "ziaren ziela angielskiego", ""],
+   [1, "tsp", "caraway seeds", "", "kminek", ""],
+   [600, "g", "potatoes", "peeled, cut into 2 cm cubes", "ziemniaki", "obrane, pokrojone w kostkę 2 cm"],
+   [2, "", "onions", "cut into thin half-moons", "cebule", "pokrojone w cienkie piórka"],
+   [3, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [1, "tsp", "fine sea salt", "plus more for the potatoes", "drobna sól morska", "plus sól do ziemniaków"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 5760,
+   "en": ["Start the oats", "Put the oats, garlic and bread crust in a clean 2-litre jar and pour in the lukewarm water. Stir, cover with a cloth or a loose lid and leave in a warm place for 4 days. Stir once a day with a clean spoon and push everything back under the surface."],
+   "pl": ["Nastaw zakwas", "Do czystego słoja o pojemności 2 litrów wsyp płatki, dodaj czosnek i skórkę chleba, wlej letnią wodę i zamieszaj. Przykryj ściereczką albo luźno położoną pokrywką i zostaw w cieple na 4 dni. Raz dziennie zamieszaj czystą łyżką i zatop to, co wypłynęło."]},
+  {"timer": null,
+   "en": ["Strain the starter", "When the starter smells pleasantly sour, pour it through a sieve into a bowl. Press the oats hard with a spoon to get out all the milky liquid. Discard the oats, garlic and bread."],
+   "pl": ["Przecedź zakwas", "Gdy zakwas przyjemnie kwaśno pachnie, przelej go przez sito do miski. Płatki mocno dociskaj łyżką, żeby oddały cały mleczny płyn. To, co zostało na sicie, wyrzuć."]},
+  {"timer": 15,
+   "en": ["Boil the potatoes", "Put the potatoes in cold salted water, bring to the boil and cook for 12–15 minutes, until tender. Drain and keep warm."],
+   "pl": ["Ugotuj ziemniaki", "Ziemniaki zalej zimną osoloną wodą, zagotuj i gotuj 12–15 minut do miękkości. Odcedź i trzymaj w cieple."]},
+  {"timer": 15,
+   "en": ["Simmer the spices", "Pour the 700 ml of water into a large pan and add the bay leaves, allspice, caraway and 1 tsp salt. Cover and simmer for 15 minutes, then take out the bay leaves and allspice."],
+   "pl": ["Zagotuj wodę z przyprawami", "Do dużego garnka wlej 700 ml wody, wrzuć liście laurowe, ziele angielskie, kminek i 1 łyżeczkę soli. Gotuj pod przykryciem 15 minut, potem wyjmij liście i ziele."]},
+  {"timer": 12,
+   "en": ["Fry the onions", "While the potatoes and spices cook, fry the onions slowly in the rapeseed oil for about 12 minutes, until soft and golden brown at the edges."],
+   "pl": ["Zrumień cebulę", "W tym czasie smaż cebulę na oleju, na niedużym ogniu, około 12 minut. Ma być miękka i rumiana na brzegach."]},
+  {"timer": 8,
+   "en": ["Thicken the soup", "Stir up the starter, because the starch settles at the bottom, and pour it slowly into the simmering water, whisking all the time. Cook over low heat for 8 minutes, stirring often, until the soup is as thick as pouring cream. Season with pepper and salt."],
+   "pl": ["Zagęść zupę", "Zamieszaj zakwas, bo skrobia osiada na dnie, i wlewaj go powoli do lekko wrzącej wody, cały czas mieszając trzepaczką. Gotuj na małym ogniu 8 minut, często mieszając, żeby nie przywarł. Zupa ma być gęsta jak śmietanka. Dopraw pieprzem i solą."]},
+  {"timer": null,
+   "en": ["Serve", "Divide the potatoes between four bowls, pour in the hot soup and spoon the onions with their oil on top."],
+   "pl": ["Podaj", "Rozłóż ziemniaki do czterech misek, zalej gorącą kisełycią, a na wierzch daj cebulę razem z olejem ze smażenia."]}
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "potrawka-z-kurczaka",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 85, "rest": 10},
+ "serves": 4,
+ "kcal_est": 780,
+ "en": {
+  "title": "Chicken potrawka with rice",
+  "subtitle": "Poached chicken in a pale lemon and cream sauce, with carrots, peas and rice",
+  "cuisine": "Polish",
+  "tags": ["chicken", "rice", "comfort food", "family dinner"],
+  "intro": "One pot of broth does three jobs here: it cooks the chicken, goes into the sauce and then boils the rice. The sauce stays pale, because the flour is only warmed in butter and never browned, and lemon and a little nutmeg keep it from being bland. It tastes like the one from a good milk bar, only with more chicken.",
+  "chef_tip": "If you have meat and about 1100 ml of broth left over from Sunday's rosół, start from the sauce: 500 ml goes into it and 600 ml into the rice.",
+  "make_ahead": "Poach the chicken a day ahead and keep the meat in the fridge, covered with some of its broth so that it does not dry out. Make the sauce just before the meal, because the yolks do not like being reheated.",
+  "pairing": "A glass of dried-fruit kompot, or a dry riesling.",
+  "inspired_by": "Polish milk bars and Sunday leftovers"
+ },
+ "pl": {
+  "title": "Potrawka z kurczaka z ryżem",
+  "subtitle": "Gotowany kurczak w jasnym sosie cytrynowo-śmietankowym, z marchewką i groszkiem",
+  "cuisine": "polska",
+  "tags": ["kurczak", "ryż", "comfort food", "rodzinny obiad"],
+  "intro": "Jeden garnek wywaru wystarcza na wszystko: najpierw gotuje się w nim kurczak, potem część idzie na sos, a reszta do ryżu. Sos ma zostać jasny, więc mąkę tylko chwilę podgrzewa się z masłem. Dzięki cytrynie i odrobinie gałki muszkatołowej nie jest mdły. Smakuje jak w dobrym barze mlecznym, tylko kurczaka jest więcej.",
+  "chef_tip": "Został ci niedzielny rosół z mięsem? Zacznij od razu od sosu. Potrzebujesz około 1100 ml: 500 ml na sos i 600 ml do ryżu.",
+  "make_ahead": "Kurczaka ugotuj dzień wcześniej i trzymaj w lodówce zalanego odrobiną wywaru, żeby nie wysechł. Sos zrób tuż przed obiadem, bo z żółtkami źle znosi odgrzewanie.",
+  "pairing": "Kompot z suszu albo wytrawny riesling.",
+  "inspired_by": "bary mleczne i poniedziałkowe obiady po niedzielnym rosole"
+ },
+ "ingredients": [
+  {"en": "For the chicken and broth", "pl": "Kurczak i wywar", "items": [
+   [1200, "g", "chicken legs", "4 pieces", "ćwiartki z kurczaka", "4 sztuki"],
+   [1800, "ml", "cold water", "", "zimna woda", ""],
+   [3, "", "carrots", "peeled", "marchewki", "obrane"],
+   [100, "g", "parsley root", "peeled", "korzeń pietruszki", "obrany"],
+   [100, "g", "celeriac", "peeled", "seler korzeniowy", "obrany"],
+   [1, "", "onion", "halved", "cebula", "przekrojona na pół"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [40, "g", "plain flour", "", "mąka pszenna", ""],
+   [150, "g", "frozen peas", "", "groszek mrożony", ""],
+   [120, "ml", "whipping cream", "", "śmietanka 30%", ""],
+   [2, "", "egg yolks", "", "żółtka", ""],
+   [2, "tbsp", "lemon juice", "more if you like it sharper", "sok z cytryny", "albo więcej, jeśli lubisz kwaśniejszy sos"],
+   [0.25, "tsp", "nutmeg", "freshly grated", "gałka muszkatołowa", "świeżo starta"],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"],
+   [null, "", "ground white pepper", "to taste", "biały pieprz mielony", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "long-grain rice", "rinsed", "ryż długoziarnisty", "przepłukany"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 50,
+   "en": ["Poach the chicken", "Put the chicken legs in a large pan with the cold water, bring slowly to the boil and skim off the foam. Add the carrots, parsley root, celeriac, onion, bay leaves, allspice and salt. Cook at a bare simmer for 50 minutes, until the meat comes away from the bone easily and reads at least 74°C."],
+   "pl": ["Ugotuj kurczaka", "Ćwiartki zalej w dużym garnku zimną wodą, powoli zagotuj i zbierz szumowiny. Dorzuć marchewki, pietruszkę, seler, cebulę, liście laurowe, ziele angielskie i sól. Gotuj 50 minut na małym ogniu, tak żeby tylko pyrkało, aż mięso zacznie łatwo odchodzić od kości i będzie miało co najmniej 74°C."]},
+  {"timer": null,
+   "en": ["Take the meat off the bone", "Lift out the chicken and the carrots and strain the broth. Discard the skin and bones and pull the meat into large pieces. Cut the carrots into cubes. Measure 500 ml of broth for the sauce and 600 ml for the rice; any that is left can be kept for soup."],
+   "pl": ["Obierz mięso", "Wyjmij kurczaka i marchewki, a wywar przecedź. Mięso obierz ze skóry i kości i podziel na duże kawałki. Marchewki pokrój w kostkę. Odmierz 500 ml wywaru na sos i 600 ml do ryżu, a jeśli coś zostanie, zachowaj na zupę."]},
+  {"timer": 25,
+   "en": ["Cook the rice", "Bring the 600 ml of broth to the boil, stir in the rice, cover and cook over the lowest heat for 15 minutes. Take it off the heat and leave it for 10 minutes without lifting the lid."],
+   "pl": ["Ugotuj ryż", "Zagotuj 600 ml wywaru, wsyp ryż, zamieszaj i przykryj. Gotuj 15 minut na najmniejszym ogniu, potem zdejmij garnek z kuchenki i zostaw na 10 minut. Nie podnoś pokrywki."]},
+  {"timer": 8,
+   "en": ["Make the sauce", "While the rice cooks, melt the butter in a wide pan, add the flour and stir over low heat for 2 minutes without letting it colour. Whisk in the 500 ml of broth a little at a time. Simmer for 5 minutes, then add the peas and cook for 1 more minute."],
+   "pl": ["Zrób sos", "Gdy ryż się gotuje, rozpuść masło w szerokim rondlu, wsyp mąkę i mieszaj 2 minuty na małym ogniu. Zasmażka ma zostać jasna. Wlewaj po trochu 500 ml wywaru, cały czas mieszając trzepaczką. Gotuj 5 minut, dodaj groszek i gotuj jeszcze 1 minutę."]},
+  {"timer": 5,
+   "en": ["Warm the chicken through", "Add the chicken, carrots, lemon juice and nutmeg to the sauce and heat gently for 5 minutes, until the meat is steaming hot."],
+   "pl": ["Podgrzej mięso w sosie", "Włóż do sosu kurczaka i marchewkę, dodaj sok z cytryny i gałkę. Podgrzewaj 5 minut na małym ogniu, aż mięso będzie gorące także w środku."]},
+  {"timer": null,
+   "en": ["Finish with yolks and cream", "Mix the yolks with the cream, stir in a ladleful of hot sauce and pour everything back into the pan. Stir over low heat for 1–2 minutes, until the sauce thickens a little. Do not let it boil, or the yolks will curdle. Season with white pepper, add the parsley and serve beside the rice."],
+   "pl": ["Zaciągnij żółtkami", "Żółtka wymieszaj ze śmietanką, zahartuj chochlą gorącego sosu i wlej do rondla. Mieszaj 1–2 minuty na małym ogniu, aż sos trochę zgęstnieje. Nie może się zagotować, bo żółtka się zetną. Dopraw białym pieprzem, wsyp natkę i podaj z ryżem."]}
+ ]
+}

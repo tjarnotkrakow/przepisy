@@ -1,0 +1,82 @@
+{
+ "slug": "rabo-de-toro",
+ "category": "Main",
+ "country": "Spain",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 35, "cook": 270, "rest": 0},
+ "serves": 6,
+ "kcal_est": 900,
+ "en": {
+  "title": "Rabo de Toro",
+  "subtitle": "Córdoba oxtail braised in red wine and sherry until it leaves the bone",
+  "cuisine": "Spanish",
+  "tags": ["beef", "stew", "slow-cooked", "make ahead"],
+  "intro": "This stew comes from Córdoba, where the tails of bulls killed in the ring once ended up in the kitchens nearby. Today it is nearly always made with ordinary oxtail. All that cartilage and bone melts into a sauce so sticky that it needs hardly any flour. There is about an hour of work at the start, the rest is waiting, and a plate of fried potatoes is part of the dish.",
+  "chef_tip": "Ask the butcher to cut the tail through the joints and mix thick and thin pieces. Four hours is not too long if they are large: the stew is ready when the meat slides off with a spoon. For the sherry choose a dry fino or amontillado, never a sweet one.",
+  "make_ahead": "Best cooked a day ahead. Chill the meat in its sauce, lift off the set fat and reheat gently; it keeps for 3 days. Fry the potatoes at the last moment.",
+  "pairing": "A full-bodied red, such as a Ribera del Duero, or a glass of dry amontillado.",
+  "inspired_by": "taverns of Córdoba"
+ },
+ "pl": {
+  "title": "Rabo de toro",
+  "subtitle": "Ogon wołowy z Kordoby, duszony w czerwonym winie i sherry",
+  "cuisine": "hiszpańska",
+  "tags": ["wołowina", "gulasz", "długo gotowane", "do zrobienia wcześniej"],
+  "intro": "Danie pochodzi z Kordoby, gdzie ogony byków zabitych na arenie trafiały kiedyś do okolicznych kuchni. Dziś niemal zawsze robi się je ze zwykłego ogona wołowego. Z kości i chrząstek wygotowuje się żelatyna, od której sos jest gęsty i lepki. Na początku jest około godziny roboty, reszta to czekanie. Smażone ziemniaki to nie dodatek, tylko część dania.",
+  "chef_tip": "Poproś rzeźnika, żeby pociął ogon w stawach, i weź kawałki grubsze i cieńsze. Duże mogą potrzebować nawet 4 godzin: mięso jest gotowe, gdy schodzi z kości pod naciskiem łyżki. Sherry wybierz wytrawne, fino albo amontillado, nigdy słodkie.",
+  "make_ahead": "Najlepiej ugotuj ogon dzień wcześniej. Schłódź go w sosie, zdejmij zastygły tłuszcz i powoli podgrzej. W lodówce wytrzyma 3 dni. Ziemniaki usmaż tuż przed podaniem.",
+  "pairing": "Mocne czerwone wino, np. Ribera del Duero, albo kieliszek wytrawnego amontillado.",
+  "inspired_by": "tawerny Kordoby"
+ },
+ "ingredients": [
+  {"en": "Oxtail", "pl": "Ogon", "items": [
+   [2000, "g", "oxtail", "cut into 4–5 cm rounds", "ogon wołowy", "pocięty na kawałki 4–5 cm"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [4, "tbsp", "olive oil", "", "oliwa z oliwek", ""]
+  ]},
+  {"en": "Sauce", "pl": "Sos", "items": [
+   [2, "", "onions", "roughly chopped", "cebule", "grubo posiekane"],
+   [2, "", "carrots", "sliced", "marchewki", "w plasterkach"],
+   [1, "", "leek", "white part, sliced", "por", "biała część, w plasterkach"],
+   [6, "", "garlic cloves", "peeled", "ząbków czosnku", "obranych"],
+   [300, "g", "tomatoes", "ripe, chopped", "pomidory", "dojrzałe, pokrojone"],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [150, "ml", "dry sherry", "", "sherry wytrawne", ""],
+   [500, "ml", "dry red wine", "", "czerwone wino wytrawne", ""],
+   [600, "ml", "beef stock", "", "bulion wołowy", ""],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [10, "", "black peppercorns", "", "ziaren czarnego pieprzu", ""],
+   [3, "", "cloves", "", "goździki", ""]
+  ]},
+  {"en": "Fried potatoes", "pl": "Smażone ziemniaki", "items": [
+   [1000, "g", "potatoes", "peeled, in batons 1.5 cm thick", "ziemniaki", "obrane, w słupkach grubości 1,5 cm"],
+   [750, "ml", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"],
+   [0.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 20,
+   "en": ["Brown the oxtail", "Pat the oxtail dry, season with 2 tsp salt and dust with the flour. Heat the olive oil in a large casserole and brown the pieces in batches, about 20 minutes in all, turning them until every side is dark. Move them to a plate."],
+   "pl": ["Obsmaż ogon", "Osusz mięso, posól 2 łyżeczkami soli i oprósz mąką. W dużym garnku z grubym dnem rozgrzej oliwę i obsmażaj kawałki partiami, w sumie około 20 minut, aż z każdej strony będą ciemnobrązowe. Przełóż na talerz."]},
+  {"timer": 18,
+   "en": ["Fry the vegetables", "Lower the heat and add the onions, carrots, leek and garlic to the same fat. Cook for 10 minutes, scraping the bottom. Add the tomatoes and cook for 8 minutes, until the juice has gone, then stir in the paprika."],
+   "pl": ["Podsmaż warzywa", "Zmniejsz ogień i na tym samym tłuszczu smaż cebulę, marchewkę, por i czosnek przez 10 minut, zeskrobując to, co przywarło do dna. Dodaj pomidory i smaż 8 minut, aż odparuje sok. Wmieszaj paprykę."]},
+  {"timer": 8,
+   "en": ["Add the wine", "Pour in the sherry and boil for 2 minutes. Add the red wine and boil for 6 minutes more, until it no longer smells sharply of alcohol."],
+   "pl": ["Wlej wino", "Wlej sherry i gotuj 2 minuty na dużym ogniu. Dodaj czerwone wino i gotuj jeszcze 6 minut, aż przestanie ostro pachnieć alkoholem."]},
+  {"timer": 210,
+   "en": ["Braise slowly", "Return the oxtail with its juices, pour in the stock and add the bay leaves, peppercorns and cloves. The liquid should almost cover the meat. Cover and simmer over the lowest heat for 3½ hours, turning the pieces twice, until the meat comes away from the bone."],
+   "pl": ["Duś na małym ogniu", "Włóż ogon razem z sokiem, który puścił, wlej bulion, dodaj liście laurowe, ziarna pieprzu i goździki. Płyn powinien prawie zakrywać mięso. Przykryj i duś na najmniejszym ogniu 3½ godziny, aż mięso zacznie odchodzić od kości. W tym czasie dwa razy je odwróć."]},
+  {"timer": 14,
+   "en": ["Finish the sauce", "Lift out the meat carefully and discard the bay leaves and as many cloves and peppercorns as you can find. Skim off the fat, blend the sauce with the vegetables and press it through a sieve. Boil for 10–14 minutes, until glossy, taste, and put the meat back."],
+   "pl": ["Dokończ sos", "Ostrożnie wyjmij mięso. Wyłów liście laurowe oraz goździki i ziarna pieprzu, ile się da. Zbierz tłuszcz z wierzchu, zmiksuj sos z warzywami i przetrzyj przez sito. Gotuj 10–14 minut, aż zgęstnieje i zacznie się błyszczeć. Spróbuj i włóż mięso z powrotem."]},
+  {"timer": 20,
+   "en": ["Fry the potatoes", "While the sauce reduces, rinse the potatoes and dry them very well. Heat the sunflower oil to 170°C in a deep pan that is at most one third full. Fry in two batches for about 10 minutes each, until golden and soft inside. Drain and season with ½ tsp salt."],
+   "pl": ["Usmaż ziemniaki", "Kiedy sos się gotuje, opłucz ziemniaki i bardzo dokładnie je osusz. W głębokim garnku, napełnionym najwyżej do jednej trzeciej, rozgrzej olej do 170°C. Smaż w dwóch partiach, po około 10 minut, aż będą złote i miękkie w środku. Odsącz i posyp ½ łyżeczki soli."]},
+  {"timer": null,
+   "en": ["Serve", "Put two or three pieces of oxtail on each warm plate, coat them with plenty of sauce and serve with the fried potatoes."],
+   "pl": ["Podaj", "Na podgrzane talerze nałóż po dwa, trzy kawałki ogona, polej obficie sosem i podaj ze smażonymi ziemniakami."]}
+ ]
+}

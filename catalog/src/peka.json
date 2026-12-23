@@ -1,0 +1,70 @@
+{
+ "slug": "peka",
+ "category": "Main",
+ "country": "Croatia",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 150, "rest": 0},
+ "serves": 6,
+ "kcal_est": 820,
+ "en": {
+  "title": "Peka",
+  "subtitle": "Lamb shoulder and potatoes roasted slowly under a lid with rosemary and white wine",
+  "cuisine": "Croatian",
+  "tags": ["lamb", "roast", "slow-cooked", "sharing"],
+  "intro": "Peka is the name of the domed lid that is heaped with embers, and of whatever has been cooked beneath it: lamb, veal or octopus, usually on a bed of potatoes. Meat and vegetables stew in their own juices first and brown at the end. In Dalmatian taverns you order it hours ahead. At home a heavy pot with a lid and an oven will do.",
+  "chef_tip": "Use a wide, shallow casserole or a deep roasting tin sealed with foil. In a tall, narrow pot the potatoes at the bottom boil and nothing browns.",
+  "make_ahead": "Salt the lamb the evening before and keep it in the fridge. Leftovers keep for 3 days; reheat them uncovered at 170°C fan so that the potatoes crisp up again.",
+  "pairing": "Babić or another full-bodied red from Dalmatia, and a plain tomato salad.",
+  "inspired_by": "hearth cooking in the villages of Dalmatia"
+ },
+ "pl": {
+  "title": "Peka",
+  "subtitle": "Łopatka jagnięca z ziemniakami, wolno pieczona pod przykryciem z rozmarynem i białym winem",
+  "cuisine": "chorwacka",
+  "tags": ["jagnięcina", "pieczeń", "długo gotowane", "do dzielenia się"],
+  "intro": "Peka to pokrywa w kształcie dzwonu, na którą sypie się żar, ale też wszystko, co się pod nią upiekło: jagnięcina, cielęcina albo ośmiornica, zwykle z ziemniakami. Mięso i warzywa najpierw duszą się we własnym sosie, a na koniec się rumienią. W dalmatyńskich konobach trzeba ją zamówić kilka godzin wcześniej, w domu wystarczą piekarnik i ciężki garnek.",
+  "chef_tip": "Wybierz szeroki, niski garnek albo głęboką brytfannę szczelnie przykrytą folią aluminiową. W wysokim i wąskim ziemniaki na dnie się ugotują i nic się nie przyrumieni.",
+  "make_ahead": "Mięso możesz posolić poprzedniego wieczoru i wstawić do lodówki. Resztki wytrzymają 3 dni. Odgrzewaj je bez przykrycia w 170°C z termoobiegiem, wtedy ziemniaki znów się przypieką.",
+  "pairing": "Babić albo inne mocne czerwone wino z Dalmacji i prosta sałatka z pomidorów.",
+  "inspired_by": "kuchnia na palenisku w dalmatyńskich wsiach"
+ },
+ "ingredients": [
+  {"en": "For the lamb", "pl": "Mięso", "items": [
+   [1600, "g", "lamb shoulder", "bone-in, sawn by the butcher into 6 large pieces", "łopatka jagnięca", "z kością, porąbana przez rzeźnika na 6 dużych kawałków"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [3, "", "rosemary sprigs", "", "gałązki rozmarynu", ""]
+  ]},
+  {"en": "For the vegetables", "pl": "Warzywa", "items": [
+   [1200, "g", "potatoes", "waxy, peeled, halved or quartered", "ziemniaki", "sałatkowe, obrane, w połówkach lub ćwiartkach"],
+   [3, "", "carrots", "about 300 g in total, in thick slices", "marchewki", "łącznie ok. 300 g, w grubych plastrach"],
+   [2, "", "onions", "about 300 g in total, in wedges", "cebule", "łącznie ok. 300 g, w ósemkach"],
+   [2, "", "red peppers", "about 350 g in total, in wide strips", "czerwone papryki", "łącznie ok. 350 g, w szerokich paskach"],
+   [8, "", "garlic cloves", "whole, peeled", "ząbków czosnku", "całych, obranych"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [4, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [200, "ml", "dry white wine", "", "białe wino wytrawne", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Season the lamb", "Heat the oven to 190°C fan. Pat the lamb dry and rub it with 2 tsp salt and the pepper."],
+   "pl": ["Dopraw mięso", "Nagrzej piekarnik do 190°C z termoobiegiem. Osusz jagnięcinę i natrzyj ją 2 łyżeczkami soli oraz pieprzem."]},
+  {"timer": null,
+   "en": ["Lay out the vegetables", "Put the potatoes, carrots, onions, peppers and garlic in a wide casserole or a deep roasting tin. Add 1 tsp salt and 3 tbsp of the olive oil, mix with your hands and spread out evenly."],
+   "pl": ["Ułóż warzywa", "Do szerokiego garnka albo głębokiej brytfanny włóż ziemniaki, marchewkę, cebulę, paprykę i czosnek. Dodaj 1 łyżeczkę soli i 3 łyżki oliwy, wymieszaj rękami i rozłóż równą warstwą."]},
+  {"timer": 60,
+   "en": ["Roast under the lid", "Arrange the lamb on top, fat side up, tuck in the rosemary and drizzle with the remaining 1 tbsp oil. Cover tightly with a lid or a double layer of foil, and roast for 60 minutes. Do not add any water, the vegetables give enough juice."],
+   "pl": ["Piecz pod przykryciem", "Na warzywach ułóż mięso, tłuszczem do góry, między kawałki wsuń rozmaryn i skrop wszystko pozostałą 1 łyżką oliwy. Przykryj szczelnie pokrywką albo podwójną warstwą folii aluminiowej i piecz 60 minut. Wody nie dolewaj, warzywa puszczą dość soku."]},
+  {"timer": 60,
+   "en": ["Turn and add the wine", "Uncover carefully, because the steam is scalding. Turn the lamb, move the potatoes from the bottom to the edges and pour the wine down the side. Cover again and roast for another 60 minutes, until a fork slides into the meat easily."],
+   "pl": ["Obróć i wlej wino", "Ostrożnie zdejmij pokrywkę, bo para jest bardzo gorąca. Obróć mięso, ziemniaki z dna przesuń na brzegi i wlej z boku wino. Przykryj i piecz kolejne 60 minut, aż widelec będzie łatwo wchodził w mięso."]},
+  {"timer": 30,
+   "en": ["Brown without the lid", "Raise the oven to 210°C fan. Turn the lamb fat side up again, spoon some of the juices over and roast uncovered for 25–30 minutes, until the meat and potatoes are well browned and the juices have thickened."],
+   "pl": ["Zrumień bez pokrywki", "Zwiększ temperaturę do 210°C z termoobiegiem. Odwróć mięso z powrotem tłuszczem do góry, polej sosem z dna i piecz bez przykrycia 25–30 minut, aż jagnięcina i ziemniaki mocno się zrumienią, a sos zgęstnieje."]},
+  {"timer": null,
+   "en": ["Skim and serve", "Take out the rosemary, tilt the pot and spoon off the excess fat. Let it stand for a few minutes, then put it in the middle of the table and spoon the juices over the potatoes."],
+   "pl": ["Zbierz tłuszcz i podaj", "Wyjmij rozmaryn, przechyl garnek i zbierz łyżką nadmiar tłuszczu. Odczekaj kilka minut i postaw garnek na środku stołu. Ziemniaki polewaj sosem z dna."]}
+ ]
+}

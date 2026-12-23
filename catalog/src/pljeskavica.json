@@ -1,0 +1,76 @@
+{
+ "slug": "pljeskavica",
+ "category": "Main",
+ "country": "Serbia",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 20, "rest": 240},
+ "serves": 4,
+ "kcal_est": 950,
+ "en": {
+  "title": "Pljeskavica",
+  "subtitle": "Large, thin grilled patty of beef and pork in flatbread with raw onion and kajmak",
+  "cuisine": "Serbian",
+  "tags": ["grill", "beef", "pork", "street food"],
+  "intro": "This Serbian patty is as wide as a small plate and only a centimetre thick. It comes off the charcoal with a dark crust and is folded into bread with raw onion and kajmak. The best-known version is from Leskovac, a southern town famous for its grills. Paprika, garlic and a few hours in the fridge do most of the work.",
+  "chef_tip": "Do not buy lean mince: the mixture needs about 20 percent fat, or the thin patties dry out. If you have no kajmak, mash 90 g mascarpone with 30 g feta.",
+  "make_ahead": "The seasoned meat keeps for 24 hours in the fridge. Shaped raw patties, layered with baking paper, can be frozen for 2 months; thaw them in the fridge.",
+  "pairing": "A cold lager or drinking yoghurt, and a plain tomato and cucumber salad.",
+  "inspired_by": "the grills of Leskovac in southern Serbia"
+ },
+ "pl": {
+  "title": "Pljeskavica",
+  "subtitle": "Duży, cienki kotlet z grilla z wołowiny i wieprzowiny, w chlebku z cebulą i kajmakiem",
+  "cuisine": "serbska",
+  "tags": ["z grilla", "wołowina", "wieprzowina", "street food"],
+  "intro": "Pljeskavica jest szeroka jak talerzyk, a gruba tylko na centymetr. Prosto z rusztu, mocno przyrumieniona, trafia do chlebka razem z surową cebulą i kajmakiem. Najbardziej znana jest ta z Leskovaca, miasta na południu Serbii, które słynie z grilla. Mięso doprawia się papryką i czosnkiem, a potem zostawia na kilka godzin w lodówce.",
+  "chef_tip": "Nie kupuj chudego mielonego. Mięso powinno mieć około 20 procent tłuszczu, inaczej tak cienkie kotlety wyschną. Jeśli nie masz kajmaku, rozetrzyj 90 g mascarpone z 30 g fety.",
+  "make_ahead": "Doprawione mięso może leżeć w lodówce do 24 godzin. Surowe kotlety przełóż papierem do pieczenia i zamroź, najwyżej na 2 miesiące. Rozmrażaj je w lodówce.",
+  "pairing": "Zimny lager albo jogurt pitny i prosta sałatka z pomidorów i ogórków.",
+  "inspired_by": "bary z grillem w Leskovacu na południu Serbii"
+ },
+ "ingredients": [
+  {"en": "For the patties", "pl": "Kotlety", "items": [
+   [500, "g", "beef mince", "about 20 percent fat, chuck or neck", "mielona wołowina", "ok. 20 procent tłuszczu, z łopatki lub karkówki"],
+   [250, "g", "pork mince", "from the neck", "mielona wieprzowina", "z karkówki"],
+   [1, "", "onion", "about 80 g, grated or very finely chopped", "cebula", "ok. 80 g, starta lub bardzo drobno posiekana"],
+   [2, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [0.5, "tsp", "hot paprika", "", "papryka ostra mielona", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [0.5, "tsp", "bicarbonate of soda", "", "soda oczyszczona", ""],
+   [80, "ml", "sparkling water", "cold", "woda gazowana", "zimna"],
+   [1, "tbsp", "sunflower oil", "for the grill", "olej słonecznikowy", "do posmarowania rusztu"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [4, "", "pitta breads", "thick, about 100 g each; best of all home-baked lepinja", "chlebki pita", "grube, po ok. 100 g; najlepsza będzie domowa lepinja"],
+   [1, "", "white onion", "about 150 g, chopped or thinly sliced", "biała cebula", "ok. 150 g, posiekana lub w cienkich plasterkach"],
+   [120, "g", "kaymak", "", "kajmak bałkański (kaymak)", ""],
+   [4, "tbsp", "ajvar", "", "ajwar", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Season the meat", "Put the beef, pork, grated onion, garlic, salt, both kinds of paprika and the pepper in a large bowl. Dissolve the bicarbonate of soda in the sparkling water and pour it in."],
+   "pl": ["Dopraw mięso", "Do dużej miski włóż wołowinę, wieprzowinę, startą cebulę, czosnek, sól, obie papryki i pieprz. Sodę rozpuść w wodzie gazowanej i wlej do mięsa."]},
+  {"timer": 5,
+   "en": ["Knead well", "Knead by hand for 5 minutes, as if it were bread dough, until the meat has absorbed all the water and turned sticky. That stickiness holds the patties together, so there is no egg and no breadcrumbs."],
+   "pl": ["Wyrób masę", "Wyrabiaj ręką 5 minut, tak jak ciasto na chleb, aż mięso wchłonie całą wodę i zacznie się kleić. Dobrze wyrobiona masa trzyma się sama, bez jajka i bułki tartej."]},
+  {"timer": 240,
+   "en": ["Chill", "Cover the bowl and put it in the fridge for at least 4 hours, or overnight if you can. The mixture firms up and becomes much easier to shape."],
+   "pl": ["Schłodź mięso", "Przykryj miskę i wstaw do lodówki co najmniej na 4 godziny, a najlepiej na całą noc. Zimna, zwarta masa daje się znacznie łatwiej formować."]},
+  {"timer": null,
+   "en": ["Shape wide and flat", "Divide the meat into 4 balls. With wet hands press each one on a square of baking paper into a round 18 cm across and 1 cm thick, a little thinner in the middle, because the patties shrink as they cook."],
+   "pl": ["Uformuj kotlety", "Podziel mięso na 4 kule. Każdą połóż na kawałku papieru do pieczenia i mokrymi dłońmi rozpłaszcz na placek o średnicy 18 cm i grubości 1 cm, w środku trochę cieńszy. Na ruszcie mięso i tak się skurczy."]},
+  {"timer": 16,
+   "en": ["Grill over high heat", "Heat a charcoal grill or cast-iron griddle pan until very hot and brush it with the sunflower oil. Grill 2 patties at a time for about 4 minutes on each side, turning once and never pressing them. They should have a dark crust and 74°C in the middle."],
+   "pl": ["Grilluj na dużym ogniu", "Mocno rozgrzej grill węglowy albo żeliwną patelnię grillową i posmaruj olejem słonecznikowym. Grilluj po 2 kotlety naraz, około 4 minut z każdej strony. Obróć je tylko raz i nie dociskaj. Mają być mocno zrumienione, a w środku mieć 74°C."]},
+  {"timer": 2,
+   "en": ["Warm the bread", "Split the breads along one side and lay them on the grill, where the meat was, for 1–2 minutes. They warm through and pick up some of the fat."],
+   "pl": ["Podgrzej chlebki", "Chlebki rozetnij z boku i połóż na 1–2 minuty na ruszcie, tam gdzie leżało mięso. Będą ciepłe i wciągną trochę tłuszczu."]},
+  {"timer": null,
+   "en": ["Fill and serve", "Spread the inside of each bread with 30 g of kaymak and 1 tbsp of ajvar, add a hot patty and a handful of raw onion. Serve straight away, while the kaymak is melting."],
+   "pl": ["Złóż i podaj", "Każdy chlebek posmaruj w środku 30 g kajmaku i 1 łyżką ajwaru, włóż gorący kotlet i garść surowej cebuli. Podawaj od razu, póki kajmak się topi."]}
+ ]
+}

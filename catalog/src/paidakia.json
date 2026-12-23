@@ -1,0 +1,70 @@
+{
+ "slug": "paidakia",
+ "category": "Main",
+ "country": "Greece",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 35, "rest": 120},
+ "serves": 4,
+ "kcal_est": 930,
+ "en": {
+  "title": "Paidakia",
+  "subtitle": "Thin lamb rib chops grilled with oregano and lemon, with a heap of fried potatoes",
+  "cuisine": "Greek",
+  "tags": ["grill", "lamb", "potatoes", "summer"],
+  "intro": "Village tavernas in Greece sell these chops by the kilo and bring them on one big platter for the whole table. They are cut thin, so three minutes on each side over fierce heat is enough for crisp fat and charred edges. Everyone eats them with their fingers, down to the bone.",
+  "chef_tip": "Ask the butcher for chops no more than 1.5 cm thick, and leave the strip of fat on. Stand them on their fatty edge for the last few seconds so that it browns too.",
+  "make_ahead": "The chops can marinate for up to 12 hours if you leave the lemon juice out until the last 2 hours; longer in the acid makes the surface mealy. Grilled chops do not reheat well.",
+  "pairing": "Cold retsina or a light lager, with tzatziki and a tomato salad.",
+  "inspired_by": "Greek village tavernas"
+ },
+ "pl": {
+  "title": "Paidakia",
+  "subtitle": "Cienkie kotleciki jagnięce z grilla, z oregano, cytryną i górą smażonych ziemniaków",
+  "cuisine": "grecka",
+  "tags": ["z grilla", "jagnięcina", "ziemniaki", "lato"],
+  "intro": "W greckich tawernach zamawia się je na kilogramy i dostaje na jednym wielkim półmisku dla całego stołu. Kotleciki są cienkie, więc na mocnym żarze wystarczą im trzy minuty z każdej strony. Tłuszcz robi się wtedy chrupiący, a brzegi przypieczone. Jada się je palcami i obgryza do samej kości.",
+  "chef_tip": "Poproś rzeźnika o kotleciki nie grubsze niż 1,5 cm i nie odkrawaj paska tłuszczu. Na ostatnie sekundy postaw je na tłustym brzegu, żeby on też się przyrumienił.",
+  "make_ahead": "W samej oliwie z przyprawami kotleciki mogą leżeć w lodówce do 12 godzin. Sok z cytryny dodaj dopiero 2 godziny przed grillowaniem, bo od kwasu mięso z czasem rozmięka z wierzchu. Odgrzewane kotleciki nie są już takie dobre.",
+  "pairing": "Mocno schłodzona retsina albo jasny lager, do tego tzatziki i sałatka z pomidorów.",
+  "inspired_by": "wiejskie tawerny w Grecji"
+ },
+ "ingredients": [
+  {"en": "Lamb", "pl": "Jagnięcina", "items": [
+   [1200, "g", "lamb chops", "rib chops about 1.5 cm thick, 14–16 pieces", "kotleciki jagnięce", "z kostką, grubości ok. 1,5 cm, 14–16 sztuk"],
+   [4, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [2, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [1, "tbsp", "dried oregano", "", "suszone oregano", ""],
+   [1, "tsp", "dried thyme", "", "suszony tymianek", ""],
+   [0.5, "tsp", "freshly ground black pepper", "", "świeżo mielony czarny pieprz", ""],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "Potatoes and to serve", "pl": "Ziemniaki i dodatki", "items": [
+   [1000, "g", "floury potatoes", "a variety good for chips", "ziemniaki mączyste", "typ B lub C"],
+   [750, "ml", "sunflower oil", "for frying", "olej słonecznikowy", "do smażenia"],
+   [0.5, "tsp", "fine sea salt", "for the potatoes", "drobna sól morska", "do ziemniaków"],
+   [1, "", "lemon", "cut into wedges", "cytryna", "pokrojona w ćwiartki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Marinate the lamb", "Mix the olive oil, lemon juice, garlic, thyme, pepper and 2 teaspoons of the oregano. Rub it over the chops, cover and leave in the fridge for 2 hours. Take them out 20 minutes before grilling."],
+   "pl": ["Zamarynuj mięso", "Wymieszaj oliwę, sok z cytryny, czosnek, tymianek, pieprz i 2 łyżeczki oregano. Natrzyj kotleciki, przykryj i wstaw na 2 godziny do lodówki. Wyjmij je 20 minut przed grillowaniem."]},
+  {"timer": null,
+   "en": ["Prepare the potatoes", "Peel the potatoes and cut them into sticks 1.5 cm thick. Rinse off the starch in a bowl of cold water and dry them very well with a cloth, or the oil will spit."],
+   "pl": ["Przygotuj ziemniaki", "Obierz ziemniaki i pokrój w słupki grubości 1,5 cm. Opłucz je w misce zimnej wody ze skrobi i dokładnie osusz ściereczką, inaczej olej będzie pryskał."]},
+  {"timer": 14,
+   "en": ["Fry them once", "Heat the sunflower oil to 150°C in a deep pan, filled no more than halfway. Fry the potatoes in 2 batches, about 7 minutes each, until tender but still pale. Lift out onto a rack."],
+   "pl": ["Usmaż pierwszy raz", "W głębokim garnku, wypełnionym najwyżej do połowy, rozgrzej olej do 150°C. Smaż ziemniaki w 2 partiach, każdą około 7 minut, aż będą miękkie, ale jeszcze blade. Wyłóż na kratkę."]},
+  {"timer": 12,
+   "en": ["Grill the chops", "Heat a charcoal grill or a ridged pan until very hot. Wipe off the garlic, which would burn, and season the chops with the 1½ teaspoons of salt. Grill in 2 batches for about 3 minutes on each side, until well charred at the edges and 63°C inside, or a little longer if you like them well done, as most Greeks do."],
+   "pl": ["Zgrilluj kotleciki", "Mocno rozgrzej grill węglowy albo patelnię grillową. Zetrzyj z mięsa czosnek, bo się przypali, i posól je 1½ łyżeczki soli. Grilluj w 2 partiach, około 3 minut z każdej strony, aż brzegi mocno się przypieką, a w środku będzie 63°C. Możesz też potrzymać je trochę dłużej, bo Grecy zwykle wolą dobrze wypieczone."]},
+  {"timer": 6,
+   "en": ["Crisp the potatoes", "Let the chops rest under foil. Bring the oil up to 185°C and fry the potatoes again in 2 batches, 3 minutes each, until golden and crisp. Drain and toss with the ½ teaspoon of salt and half of the remaining oregano."],
+   "pl": ["Dosmaż ziemniaki", "Przykryj kotleciki folią, niech odpoczną. Rozgrzej olej do 185°C i usmaż ziemniaki jeszcze raz, w 2 partiach po 3 minuty, aż będą złote i chrupiące. Odsącz i wymieszaj z ½ łyżeczki soli i połową oregano, które zostało."]},
+  {"timer": null,
+   "en": ["Serve", "Pile the potatoes and chops on a large platter, sprinkle with the last of the oregano and put the lemon wedges around. Squeeze the lemon over the meat at the table."],
+   "pl": ["Podaj", "Ułóż ziemniaki i kotleciki na dużym półmisku, posyp resztą oregano i obłóż ćwiartkami cytryny. Sok wyciskaj na mięso już przy stole."]}
+ ]
+}

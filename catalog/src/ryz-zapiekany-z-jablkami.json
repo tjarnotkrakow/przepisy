@@ -1,0 +1,74 @@
+{
+ "slug": "ryz-zapiekany-z-jablkami",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 60, "rest": 10},
+ "serves": 4,
+ "kcal_est": 680,
+ "en": {
+  "title": "Baked rice with apples",
+  "subtitle": "Milk rice layered with cinnamon apples, served with sweet sour cream",
+  "cuisine": "Polish",
+  "tags": ["rice", "fruit", "comfort food", "budget"],
+  "intro": "In Poland a sweet dish can be a proper main course, and this one appears in school canteens, milk bars and at grandmothers' tables. Soft milk rice goes into a buttered dish with a thick layer of grated apples cooked with cinnamon. Cold sour cream on a hot square is half the pleasure.",
+  "chef_tip": "Let the apples lose their liquid in the pan. Wet apples make the rice sloppy, and the squares will not hold together. Bramleys or other sharp cooking apples work best.",
+  "make_ahead": "To assemble it a day ahead, stir the eggs in whole instead of whisking the whites, chill, and bake 10 minutes longer. Leftovers keep for 2 days in the fridge and are good fried in butter.",
+  "pairing": "Fruit kompot or a mug of warm milk.",
+  "inspired_by": "Polish school canteens and milk bars"
+ },
+ "pl": {
+  "title": "Ryż zapiekany z jabłkami",
+  "subtitle": "Ryż na mleku, prażone jabłka z cynamonem i słodka śmietana",
+  "cuisine": "polska",
+  "tags": ["ryż", "owoce", "comfort food", "tanie"],
+  "intro": "Słodki obiad, po którym nikt nie pyta o deser. Ryż gotuje się na mleku do miękkości, a jabłka praży z masłem i cynamonem, aż odparuje z nich sok. Dzięki ubitym białkom zapiekanka jest puszysta, a nie zbita.",
+  "chef_tip": "Nie skracaj prażenia jabłek. Mokre rozmoczą ryż i zapiekanka się rozpadnie. Najlepsza jest szara reneta albo antonówka.",
+  "make_ahead": "Zapiekankę możesz złożyć dzień wcześniej i wstawić do lodówki. Dodaj wtedy do ryżu całe jajka, bo piana opadnie przez noc, i piecz 10 minut dłużej. Resztki postoją w lodówce 2 dni i są bardzo dobre odsmażone na maśle.",
+  "pairing": "Kompot albo kubek ciepłego mleka.",
+  "inspired_by": "stołówki szkolne i bary mleczne"
+ },
+ "ingredients": [
+  {"en": "For the rice", "pl": "Ryż", "items": [
+   [220, "g", "pudding rice", "", "ryż okrągłoziarnisty", ""],
+   [250, "ml", "water", "", "woda", ""],
+   [650, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [30, "g", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [2, "", "eggs", "separated", "jajka", "żółtka i białka osobno"],
+   [40, "g", "unsalted butter", "", "masło", ""]
+  ]},
+  {"en": "For the apples", "pl": "Jabłka", "items": [
+   [900, "g", "tart apples", "peeled and coarsely grated", "kwaśne jabłka", "obrane i starte na grubych oczkach"],
+   [30, "g", "granulated sugar", "", "cukier", ""],
+   [1, "tsp", "ground cinnamon", "plus a little to serve", "cynamon mielony", "plus trochę do podania"],
+   [30, "g", "raisins", "optional", "rodzynki", "opcjonalnie"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [150, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [1, "tbsp", "icing sugar", "", "cukier puder", ""]
+  ]}
+ ],
+ "steps": [
+  {"timer": 30,
+   "en": ["Cook the rice", "Rinse the rice, put it in a heavy pan with the water and salt and cook until the water is absorbed, about 5 minutes. Add the milk and simmer over the lowest heat for 25 minutes, stirring often, until soft and thick."],
+   "pl": ["Ugotuj ryż", "Opłucz ryż, wsyp do garnka z grubym dnem, wlej wodę i dodaj sól. Gotuj około 5 minut, aż wchłonie wodę. Dolej mleko i gotuj na najmniejszym ogniu 25 minut, często mieszając, aż ryż będzie miękki i gęsty."]},
+  {"timer": 12,
+   "en": ["Cook the apples", "Meanwhile melt 10 g of the butter in a wide pan. Add the apples, 30 g of sugar and the raisins and cook over medium heat for 10–12 minutes, until the juice has evaporated. Stir in the cinnamon."],
+   "pl": ["Upraż jabłka", "Tymczasem rozpuść na szerokiej patelni 10 g masła. Dodaj jabłka, 30 g cukru i rodzynki i praż na średnim ogniu 10–12 minut, aż sok odparuje. Wmieszaj cynamon."]},
+  {"timer": null,
+   "en": ["Enrich the rice", "Take the rice off the heat and stir in 20 g of the butter, 30 g of sugar and the vanilla. Cool for 5 minutes, then stir in the yolks. Whisk the egg whites until stiff and fold them in. Heat the oven to 180°C fan."],
+   "pl": ["Dodaj masło i jajka", "Zdejmij ryż z ognia i wmieszaj 20 g masła, 30 g cukru i wanilię. Odczekaj 5 minut i dodaj żółtka. Białka ubij na sztywno i delikatnie połącz z ryżem. Nagrzej piekarnik do 180°C z termoobiegiem."]},
+  {"timer": null,
+   "en": ["Layer", "Grease a 20 × 25 cm ovenproof dish with some of the remaining 10 g of butter. Spread in half of the rice, then all the apples, then the rest of the rice. Dot with what is left of the butter."],
+   "pl": ["Ułóż warstwy", "Naczynie żaroodporne 20 × 25 cm posmaruj częścią pozostałych 10 g masła. Wyłóż połowę ryżu, na nią wszystkie jabłka i przykryj resztą ryżu. Na wierzchu rozłóż kawałeczki masła, które zostało."]},
+  {"timer": 30,
+   "en": ["Bake", "Bake for 30 minutes, until the top is lightly golden and the edges are bubbling. Leave to stand for 10 minutes, or the squares will fall apart."],
+   "pl": ["Zapiecz", "Piecz 30 minut, aż wierzch lekko się zezłoci, a brzegi zaczną bulgotać. Odczekaj 10 minut, bo zaraz po upieczeniu zapiekanka się rozpada."]},
+  {"timer": null,
+   "en": ["Serve", "Stir the icing sugar into the sour cream. Cut the bake into 4 pieces, spoon over the cream and dust with a little cinnamon."],
+   "pl": ["Podaj", "Wymieszaj śmietanę z cukrem pudrem. Pokrój zapiekankę na 4 porcje, polej śmietaną i oprósz szczyptą cynamonu."]}
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "slug": "ciorba-de-fasole-cu-afumatura",
+ "category": "Soup",
+ "country": "Romania",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 140, "rest": 720},
+ "serves": 6,
+ "kcal_est": 520,
+ "en": {
+  "title": "Ciorbă de fasole cu afumătură",
+  "subtitle": "Thick, sour Romanian soup of white beans and smoked pork ribs",
+  "cuisine": "Romanian",
+  "tags": ["beans", "pork", "winter", "slow-cooked"],
+  "intro": "Romanians cook this soup when it is cold outside and there is something smoked in the larder. The ribs season the water, some of the beans are crushed to thicken it, and vinegar added at the end, with lovage or tarragon, makes it a ciorbă, a sour soup. Raw red onion on the side is part of the dish, and mountain inns like to serve it in a hollowed-out loaf.",
+  "chef_tip": "To serve it in bread, take round loaves of about 400 g with a thick crust, cut off the lids, pull out the crumb and dry the shells for 10 minutes at 180°C fan before filling them.",
+  "make_ahead": "It is better the next day. It keeps for 3 days in the fridge and 2 months in the freezer; add a splash of water when reheating, because the beans go on absorbing liquid.",
+  "pairing": "A glass of dry Fetească Neagră, or a small țuică before the meal.",
+  "inspired_by": "winter cooking in Transylvania"
+ },
+ "pl": {
+  "title": "Ciorbă de fasole cu afumătură",
+  "subtitle": "Gęsta, kwaskowa zupa z białej fasoli i wędzonych żeberek",
+  "cuisine": "rumuńska",
+  "tags": ["strączki", "wieprzowina", "zima", "długo gotowane"],
+  "intro": "Rumuńska kuzynka naszej fasolówki. Też gotuje się ją na wędzonych żeberkach, ale na końcu zakwasza octem i doprawia lubczykiem albo estragonem. Część fasoli rozgniata się w garnku, więc zupa jest gęsta bez zasmażki. Zagryza się ją surową czerwoną cebulą, a w górskich gospodach podają ją często w wydrążonym chlebie.",
+  "chef_tip": "Jeśli chcesz podać zupę w chlebie, kup okrągłe bochenki po około 400 g, z grubą skórką. Odetnij wierzchy, wyjmij miąższ i przed nalaniem zupy podsusz chleby 10 minut w 180°C z termoobiegiem.",
+  "make_ahead": "Następnego dnia jest jeszcze lepsza. W lodówce postoi 3 dni, w zamrażarce 2 miesiące. Przy odgrzewaniu dolej trochę wody, bo fasola dalej wciąga płyn.",
+  "pairing": "Kieliszek wytrawnej fetească neagră albo mała țuica, rumuńska śliwowica, przed jedzeniem.",
+  "inspired_by": "zimowa kuchnia Transylwanii"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [400, "g", "dried white beans", "", "biała fasola sucha", ""],
+   [700, "g", "smoked pork ribs", "cut into 3 or 4 pieces", "wędzone żeberka", "pocięte na 3–4 kawałki"],
+   [2500, "ml", "water", "plus extra for soaking and the first boil", "woda", "i dodatkowo do moczenia i pierwszego gotowania"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [3, "tbsp", "sunflower oil", "", "olej słonecznikowy", ""],
+   [1, "", "onion", "chopped", "cebula", "posiekana"],
+   [2, "", "carrots", "about 200 g in total, diced", "marchewki", "razem ok. 200 g, w kostce"],
+   [100, "g", "parsley root", "diced", "korzeń pietruszki", "w kostce"],
+   [1, "", "red pepper", "diced", "czerwona papryka", "w kostce"],
+   [2, "tbsp", "tomato purée", "", "koncentrat pomidorowy", ""],
+   [1, "tsp", "dried thyme", "", "suszony tymianek", ""],
+   [3, "tbsp", "white wine vinegar", "", "ocet z białego wina", ""],
+   [15, "g", "lovage", "chopped; or the same amount of tarragon", "świeży lubczyk", "posiekany; albo tyle samo estragonu"],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""]
+  ]},
+  {"en": "For the onion", "pl": "Cebula", "items": [
+   [2, "", "red onions", "about 200 g in total, thinly sliced", "czerwone cebule", "razem ok. 200 g, w cienkich piórkach"],
+   [1, "tbsp", "white wine vinegar", "", "ocet z białego wina", ""],
+   [0.5, "tsp", "fine sea salt", "plus more for the soup, if needed", "drobna sól morska", "i do zupy, jeśli będzie trzeba"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the beans", "Cover the beans with plenty of cold water, at least three times their depth, and leave for 12 hours or overnight. Drain and rinse them."],
+   "pl": ["Namocz fasolę", "Zalej fasolę dużą ilością zimnej wody, tak żeby sięgała co najmniej trzy razy wyżej niż ziarna. Zostaw na 12 godzin albo na noc, a potem odcedź i opłucz."]},
+  {"timer": 10,
+   "en": ["Boil and drain", "Put the beans in a large pot, cover with fresh water, bring to the boil and cook hard for 10 minutes. Drain and throw the water away. This makes the beans easier to digest."],
+   "pl": ["Obgotuj fasolę", "Wsyp fasolę do dużego garnka, zalej świeżą wodą i gotuj 10 minut na dużym ogniu, licząc od zagotowania. Odcedź, a wodę wylej. Dzięki temu fasola będzie lżej strawna."]},
+  {"timer": 90,
+   "en": ["Simmer with the ribs", "Return the beans to the pot with the ribs, bay leaves and 2500 ml of water. Bring to the boil, skim, half-cover and simmer very gently for 75–90 minutes, until the beans are soft and the meat comes away from the bone. Do not add salt yet."],
+   "pl": ["Gotuj z żeberkami", "Włóż do garnka fasolę, żeberka i liście laurowe, wlej 2500 ml wody. Zagotuj, zbierz pianę i gotuj na małym ogniu pod uchyloną pokrywką 75–90 minut, aż fasola zmięknie, a mięso zacznie odchodzić od kości. Jeszcze nie sól."]},
+  {"timer": 12,
+   "en": ["Fry the vegetables", "Towards the end of that time, heat the sunflower oil in a frying pan and fry the onion, carrots, parsley root and red pepper for 10 minutes over medium heat. Stir in the tomato purée and thyme and fry for 2 minutes more."],
+   "pl": ["Podsmaż warzywa", "Pod koniec gotowania rozgrzej na patelni olej i smaż cebulę, marchewki, pietruszkę i paprykę 10 minut na średnim ogniu. Dodaj koncentrat i tymianek, smaż jeszcze 2 minuty."]},
+  {"timer": 20,
+   "en": ["Bring it together", "Lift out the ribs. Add the vegetables to the soup and cook for 20 minutes. Meanwhile take the meat off the bones and cut it up. Crush 2 ladlefuls of beans with a fork, stir them back in to thicken the soup, and return the meat to the pot."],
+   "pl": ["Połącz wszystko", "Wyjmij żeberka, a do zupy wrzuć podsmażone warzywa i gotuj 20 minut. W tym czasie obierz mięso z kości i pokrój. Rozgnieć widelcem 2 chochle fasoli i wmieszaj do garnka, żeby zagęścić zupę. Na koniec włóż mięso."]},
+  {"timer": null,
+   "en": ["Prepare the onion", "Mix the red onions with 0.5 tsp of salt and 1 tbsp of vinegar and rub them lightly with your fingers. By the time the soup is ready they will be softer, pink and less sharp."],
+   "pl": ["Przygotuj cebulę", "Czerwoną cebulę wymieszaj z 0,5 łyżeczki soli i 1 łyżką octu i lekko pognieć palcami. Zanim zupa będzie gotowa, cebula zmięknie, zrobi się różowa i mniej ostra."]},
+  {"timer": 3,
+   "en": ["Sour the soup", "Stir in 2 tbsp of the vinegar, the pepper and most of the lovage and simmer for 3 minutes. Taste; add the third spoonful and salt only if the soup needs them. Serve with the rest of the lovage on top and the red onion on the side."],
+   "pl": ["Zakwaś i podaj", "Wlej 2 łyżki octu, dodaj pieprz i większość lubczyku, gotuj 3 minuty. Spróbuj i dopiero wtedy zdecyduj, czy dodać trzecią łyżkę i sól. Posyp resztą lubczyku, a czerwoną cebulę podaj osobno."]}
+ ]
+}

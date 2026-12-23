@@ -1,0 +1,72 @@
+{
+ "slug": "kopiec-kreta",
+ "category": "Dessert",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 45, "cook": 40, "rest": 240},
+ "serves": 12,
+ "kcal_est": 540,
+ "en": {
+  "title": "Molehill cake (kopiec kreta)",
+  "subtitle": "Cocoa cake with bananas and a dome of cream under cocoa crumbs",
+  "cuisine": "Polish",
+  "tags": ["cake", "chocolate", "fruit", "party"],
+  "intro": "Many Poles know it from the boxed mix, on sale in Poland since 2002; made from scratch it needs only a little more work and tastes much better. The middle of a cocoa cake is scooped out, bananas go into the hollow, cream with grated chocolate is heaped on top, and the crumbs cover everything. It is meant to look like something a mole left on the lawn.",
+  "chef_tip": "Use bananas that are yellow but still firm. Very ripe ones turn watery and the base goes soft. If the crumbs are too moist to scatter, spread them on a tray for 20 minutes.",
+  "make_ahead": "The cocoa base can be baked a day earlier. Once assembled, keep the cake in the fridge and eat it within 2 days, before the bananas darken.",
+  "pairing": "Cold milk for the children, coffee for the rest.",
+  "inspired_by": "Polish children's birthday parties"
+ },
+ "pl": {
+  "title": "Kopiec kreta",
+  "subtitle": "Kakaowe ciasto z bananami i kopułą bitej śmietany pod kakaowymi okruchami",
+  "cuisine": "polska",
+  "tags": ["ciasto", "czekolada", "owoce", "na imprezę"],
+  "intro": "Wielu z nas zna go z pudełka, które trafiło do polskich sklepów w 2002 roku. Domowy wymaga niewiele więcej pracy, a jest w nim prawdziwa śmietanka, porządne kakao i kawałki gorzkiej czekolady. Nie musi być równy, bo to w końcu kretowisko.",
+  "chef_tip": "Kup banany żółte, ale jeszcze twarde. Bardzo dojrzałe puszczają sok i spód rozmięka. Jeśli okruchy są zbyt wilgotne i się kleją, rozłóż je na 20 minut na blasze, żeby przeschły.",
+  "make_ahead": "Kakaowy spód możesz upiec dzień wcześniej. Złożone ciasto trzymaj w lodówce i zjedz w ciągu 2 dni, zanim banany ściemnieją.",
+  "pairing": "Dzieciom zimne mleko, dorosłym kawa.",
+  "inspired_by": "dziecięce urodziny w polskich domach"
+ },
+ "ingredients": [
+  {"en": "For the cocoa cake", "pl": "Ciasto kakaowe", "items": [
+   [200, "g", "plain flour", "soft white flour", "mąka pszenna", "typ 450 lub 500"],
+   [40, "g", "unsweetened cocoa powder", "", "kakao", ""],
+   [2, "tsp", "baking powder", "", "proszek do pieczenia", ""],
+   [1, "pinch", "fine sea salt", "", "drobna sól morska", ""],
+   [3, "", "eggs", "at room temperature", "jajka", "w temperaturze pokojowej"],
+   [150, "g", "granulated sugar", "", "cukier", ""],
+   [120, "ml", "rapeseed oil", "", "olej rzepakowy", ""],
+   [180, "ml", "whole milk", "at room temperature", "mleko 3,2%", "w temperaturze pokojowej"]
+  ]},
+  {"en": "For the filling", "pl": "Nadzienie", "items": [
+   [4, "", "bananas", "firm, about 180 g each", "banany", "twarde, po ok. 180 g"],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""],
+   [500, "ml", "double cream", "well chilled", "śmietanka 36%", "mocno schłodzona"],
+   [250, "g", "mascarpone", "well chilled", "mascarpone", "mocno schłodzone"],
+   [50, "g", "icing sugar", "", "cukier puder", ""],
+   [80, "g", "dark chocolate", "coarsely grated", "gorzka czekolada", "starta na grubych oczkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Mix the batter", "Heat the oven to 160°C fan and line the base of a 24 cm springform tin with baking paper. Whisk the flour, cocoa, baking powder and salt together. Beat the eggs with the granulated sugar for 5 minutes, until pale, then pour in the oil and milk. Stir in the dry ingredients just until smooth."],
+   "pl": ["Wymieszaj ciasto", "Nagrzej piekarnik do 160°C z termoobiegiem, a dno tortownicy o średnicy 24 cm wyłóż papierem. Mąkę wymieszaj z kakao, proszkiem do pieczenia i solą. Jajka ubijaj ze zwykłym cukrem 5 minut na jasną masę, wlej olej i mleko. Dodaj suche składniki i mieszaj tylko do połączenia."]},
+  {"timer": 40,
+   "en": ["Bake and cool", "Pour the batter into the tin and bake for 35–40 minutes, until a skewer comes out dry. Leave to cool completely, about 1 hour."],
+   "pl": ["Upiecz i ostudź", "Przelej ciasto do formy i piecz 35–40 minut, do suchego patyczka. Całkowicie wystudź, około 1 godziny."]},
+  {"timer": null,
+   "en": ["Hollow out the cake", "If the cake has domed, slice the top off. Score a circle 1.5 cm from the edge and scoop out the middle with a spoon, leaving a base about 1.5 cm thick. Rub all the cake you removed into crumbs."],
+   "pl": ["Wydrąż środek", "Jeśli ciasto wyrosło w górkę, zetnij ją. Natnij wierzch dookoła, 1,5 cm od brzegu, i wybierz środek łyżką tak, żeby został spód grubości około 1,5 cm. Wszystko, co wyjmiesz, pokrusz palcami na drobne okruchy."]},
+  {"timer": null,
+   "en": ["Lay the bananas", "Peel the bananas, halve them lengthways and brush with the lemon juice. Pack them into the hollow, cut side down, cutting pieces to fill the gaps."],
+   "pl": ["Ułóż banany", "Obierz banany, przekrój wzdłuż i posmaruj sokiem z cytryny. Ułóż je ciasno w zagłębieniu, płaską stroną do dołu. Luki wypełnij mniejszymi kawałkami."]},
+  {"timer": null,
+   "en": ["Whip the cream", "Whip the cold cream with the mascarpone and icing sugar until stiff. Fold in the grated chocolate with a spatula."],
+   "pl": ["Ubij krem", "Zimną śmietankę ubij na sztywno z mascarpone i cukrem pudrem. Wmieszaj szpatułką startą czekoladę."]},
+  {"timer": 180,
+   "en": ["Shape the molehill", "Pile the cream over the bananas and smooth it into a dome. Cover with the crumbs, pressing them on lightly with your palms. Chill for 3 hours, then cut into 12 slices with a sharp knife, wiping it as you go."],
+   "pl": ["Usyp kopiec", "Wyłóż krem na banany i uformuj kopułę. Obsyp ją okruchami i lekko dociśnij dłońmi, żeby się trzymały. Chłodź 3 godziny. Pokrój na 12 kawałków ostrym nożem, wycierając go po każdym cięciu."]}
+ ]
+}

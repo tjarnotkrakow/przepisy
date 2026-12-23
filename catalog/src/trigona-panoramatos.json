@@ -1,0 +1,76 @@
+{
+ "slug": "trigona-panoramatos",
+ "category": "Dessert",
+ "country": "Greece",
+ "diet": "vegetarian",
+ "difficulty": "Advanced",
+ "time": {"prep": 60, "cook": 45, "rest": 120},
+ "serves": 16,
+ "kcal_est": 390,
+ "en": {
+  "title": "Trigona Panoramatos",
+  "subtitle": "Crisp filo cones dipped in lemon syrup and filled with vanilla custard cream",
+  "cuisine": "Greek",
+  "tags": ["pastry", "custard", "nuts", "for guests"],
+  "intro": "Panorama is a hillside suburb of Thessaloniki, and these cones carry its name. They work because of the contrast: many thin layers of buttery filo that shatter, a quick dip in syrup and a cool, thick custard piped in at the last moment. The parts can all be made the day before, so serving them is mostly a matter of filling a piping bag.",
+  "chef_tip": "Hot pastry, cold syrup: that way the filo takes on a thin glaze and stays crisp. Leave the cones in the syrup for more than 10 seconds and they start to go soft.",
+  "make_ahead": "Syruped but empty cones stay crisp for 2 days in a loosely covered box at room temperature. The custard keeps for 2 days in the fridge; whip and fold in the cream on the day. Filled cones are best within 2 hours.",
+  "pairing": "Greek coffee without sugar, or a glass of cold water, as in Greek pastry shops.",
+  "inspired_by": "the pastry shops of Panorama, above Thessaloniki"
+ },
+ "pl": {
+  "title": "Trigona Panoramatos",
+  "subtitle": "Chrupiące rożki z ciasta filo w cytrynowym syropie, z waniliowym kremem i pistacjami",
+  "cuisine": "grecka",
+  "tags": ["wypieki", "krem", "orzechy", "dla gości"],
+  "intro": "Nazwa pochodzi od Panoramy, podmiejskiej miejscowości na wzgórzach nad Salonikami. Cienkie, maślane warstwy filo piecze się na złoto, na chwilę zanurza w syropie i dopiero przed podaniem napełnia zimnym, gęstym kremem. Wygląda to na cukierniczą robotę, ale rożki, syrop i budyń możesz przygotować dzień wcześniej, a potem zostaje tylko rękaw cukierniczy.",
+  "chef_tip": "Rożki mają być gorące, a syrop zimny. Wtedy filo pokryje się cienką, szklistą warstwą i dalej będzie chrupać. Nie trzymaj ich w syropie dłużej niż 10 sekund, bo zmiękną.",
+  "make_ahead": "Puste rożki, już po syropie, zostaną chrupiące przez 2 dni w luźno przykrytym pudełku, w temperaturze pokojowej. Budyń postoi 2 dni w lodówce, a bitą śmietankę dodaj w dniu podania. Napełnione rożki zjedz w ciągu 2 godzin.",
+  "pairing": "Kawa po grecku bez cukru albo szklanka zimnej wody, jak w greckich cukierniach.",
+  "inspired_by": "cukiernie w Panoramie pod Salonikami"
+ },
+ "ingredients": [
+  {"en": "Custard cream", "pl": "Krem", "items": [
+   [750, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [120, "g", "caster sugar", "", "cukier drobny do wypieków", ""],
+   [6, "", "egg yolks", "from large eggs", "żółtek", "z dużych jajek"],
+   [70, "g", "cornflour", "", "skrobia kukurydziana", ""],
+   [2, "tsp", "vanilla extract", "", "ekstrakt waniliowy", ""],
+   [40, "g", "unsalted butter", "", "masło", ""],
+   [250, "ml", "double cream", "cold", "śmietanka 36%", "zimna"]
+  ]},
+  {"en": "Lemon syrup", "pl": "Syrop cytrynowy", "items": [
+   [400, "g", "granulated sugar", "", "cukier", ""],
+   [250, "ml", "water", "", "woda", ""],
+   [1, "tbsp", "lemon juice", "", "sok z cytryny", ""]
+  ]},
+  {"en": "Filo cones", "pl": "Rożki", "items": [
+   [300, "g", "filo pastry", "12 sheets of about 30 × 40 cm, thawed if frozen", "ciasto filo", "12 arkuszy ok. 30 × 40 cm, mrożone wcześniej rozmroź"],
+   [150, "g", "unsalted butter", "melted", "masło", "roztopione"],
+   [40, "g", "pistachios", "finely chopped", "pistacje niesolone", "drobno posiekane"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 10,
+   "en": ["Cook the custard", "Whisk the yolks with the caster sugar, cornflour and 150 ml of the milk. Heat the remaining 600 ml until it steams and whisk it slowly into the yolks. Return to the pan and cook over a medium heat, whisking all the time, until thick. Once it bubbles, give it 1 more minute. Off the heat, beat in the vanilla and the 40 g of butter."],
+   "pl": ["Ugotuj budyń", "Rozmieszaj trzepaczką żółtka z drobnym cukrem, skrobią i 150 ml mleka. Pozostałe 600 ml podgrzej, aż zacznie parować, i powoli wlej do żółtek, cały czas mieszając. Przelej do garnka i gotuj na średnim ogniu, nie przerywając mieszania, aż masa zgęstnieje. Gdy zabulgocze, trzymaj ją na ogniu jeszcze 1 minutę. Zdejmij i wmieszaj wanilię oraz 40 g masła."]},
+  {"timer": 120,
+   "en": ["Chill it", "Scrape the custard into a wide dish, press cling film onto the surface and cool. Then refrigerate until cold and firm, about 2 hours in all."],
+   "pl": ["Schłodź budyń", "Przełóż budyń do szerokiego naczynia i przykryj folią, tak żeby dotykała powierzchni. Gdy przestygnie, wstaw go do lodówki. W sumie potrzebuje około 2 godzin, żeby był zimny i zwarty."]},
+  {"timer": 3,
+   "en": ["Boil the syrup", "Heat the granulated sugar with the water, stirring until it dissolves, then boil for 3 minutes. Add the lemon juice, pour into a deep bowl and leave to go completely cold."],
+   "pl": ["Ugotuj syrop", "Podgrzewaj cukier z wodą, mieszając, aż się rozpuści, potem gotuj 3 minuty. Dodaj sok z cytryny, przelej do głębokiej miski i zostaw do całkowitego wystudzenia."]},
+  {"timer": null,
+   "en": ["Fold the triangles", "Halve the filo sheets lengthwise to get 24 strips of 15 × 40 cm; keep them under a damp cloth. Brush 3 strips lightly with melted butter and stack them. Fold a bottom corner across to the opposite edge to form a triangle and go on folding it over itself, like a flag, to the end of the strip. Tuck under the short bit that is left. Make 8 triangles in this way."],
+   "pl": ["Złóż trójkąty", "Przekrój arkusze filo wzdłuż, wyjdą 24 paski 15 × 40 cm. Trzymaj je pod wilgotną ściereczką. Posmaruj cienko masłem 3 paski i ułóż jeden na drugim. Dolny róg złóż do przeciwległego brzegu, tak żeby powstał trójkąt, i składaj dalej, raz w jedną, raz w drugą stronę, aż do końca paska. Krótki kawałek, który zostanie, podwiń pod spód. Zrób tak 8 trójkątów."]},
+  {"timer": 30,
+   "en": ["Cut, open and bake", "Heat the oven to 170°C fan. Cut each triangle in half, from the right angle to the middle of the longest side, to make 16. The cut edge shows the layers: part them in the middle with your fingers and push in a walnut-sized ball of foil. Brush with the rest of the melted butter and bake for 25–30 minutes, until deep golden."],
+   "pl": ["Przekrój, otwórz i upiecz", "Nagrzej piekarnik do 170°C z termoobiegiem. Każdy trójkąt przekrój na pół, od kąta prostego do środka najdłuższego boku, będzie ich 16. Na przeciętym brzegu widać warstwy. Rozchyl je palcami pośrodku i włóż kulkę z folii aluminiowej wielkości orzecha włoskiego. Posmaruj resztą masła i piecz 25–30 minut, na mocno złoty kolor."]},
+  {"timer": null,
+   "en": ["Dip in syrup", "Pull out the foil with tongs. While the cones are still hot, dip them one at a time in the cold syrup for 5–10 seconds, turning once. Drain them on a rack with the opening facing down until cool."],
+   "pl": ["Zanurz w syropie", "Wyciągnij folię szczypcami. Gorące rożki zanurzaj po jednym w zimnym syropie na 5–10 sekund i raz obróć. Odłóż je na kratkę otworem w dół, żeby nadmiar spłynął, i zostaw do wystygnięcia."]},
+  {"timer": null,
+   "en": ["Fill and serve", "Whisk the cold custard until smooth. Whip the cream to soft peaks and fold it in. Spoon into a piping bag with a wide nozzle, fill the cones just before serving and scatter with the pistachios."],
+   "pl": ["Napełnij i podaj", "Zimny budyń rozmieszaj trzepaczką na gładko. Śmietankę ubij, ale nie na sztywno, i delikatnie wmieszaj do budyniu. Przełóż krem do rękawa z szeroką końcówką, napełnij rożki tuż przed podaniem i posyp pistacjami."]}
+ ]
+}

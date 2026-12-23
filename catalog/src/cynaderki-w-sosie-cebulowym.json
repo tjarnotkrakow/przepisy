@@ -1,0 +1,75 @@
+{
+ "slug": "cynaderki-w-sosie-cebulowym",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 90, "rest": 120},
+ "serves": 4,
+ "kcal_est": 630,
+ "en": {
+  "title": "Pork kidneys in onion gravy",
+  "subtitle": "Cynaderki, braised slowly with marjoram and served on buckwheat",
+  "cuisine": "Polish",
+  "tags": ["offal", "pork", "stew", "budget"],
+  "intro": "The dish needs very little money and a bit of patience. Two hours in cold water and two short boils take away the strong smell, and after that the kidneys only have to braise until tender. Four onions melt into the gravy, and marjoram and a little sour cream finish it. Many Poles remember it from milk bars or from their grandmother's kitchen.",
+  "chef_tip": "Buy pale, shiny kidneys with no more than a faint smell, and cook them the same day. The white core holds most of the unpleasant taste, so cut it out completely; small scissors do it better than a knife.",
+  "make_ahead": "The dish keeps for 2 days in the fridge and reheats well over a low heat with a splash of water. If you plan to keep it, add the cream only to the portion you are about to serve.",
+  "pairing": "Fermented cucumbers on the side and a glass of kefir or a light lager.",
+  "inspired_by": "Polish milk bars and home cooking"
+ },
+ "pl": {
+  "title": "Cynaderki w sosie cebulowym",
+  "subtitle": "Wieprzowe nerki duszone z cebulą i majerankiem, podane z kaszą gryczaną",
+  "cuisine": "polska",
+  "tags": ["podroby", "wieprzowina", "gulasz", "tanie"],
+  "intro": "O dobrych cynaderkach decyduje to, co zrobisz, zanim trafią na patelnię: trzeba je dokładnie oczyścić, wymoczyć i dwa razy obgotować. Potem duszą się już same, w sosie z czterech cebul, z majerankiem i odrobiną śmietany. Tanie, sycące danie, które wielu z nas pamięta z baru mlecznego albo od babci.",
+  "chef_tip": "Kupuj nerki jasne, błyszczące i prawie bez zapachu, a ugotuj je tego samego dnia. Białe kanaliki ze środka wytnij do czysta, bo to one najmocniej pachną. Najwygodniej robi się to małymi nożyczkami.",
+  "make_ahead": "W lodówce postoją 2 dni. Odgrzewaj je na małym ogniu z odrobiną wody, a śmietanę dodaj dopiero do porcji, którą podajesz.",
+  "pairing": "Ogórki kiszone, a do picia kefir albo jasne piwo.",
+  "inspired_by": "bary mleczne i polska kuchnia domowa"
+ },
+ "ingredients": [
+  {"en": "For the kidneys", "pl": "Cynaderki", "items": [
+   [700, "g", "pork kidneys", "very fresh", "nerki wieprzowe", "bardzo świeże"],
+   [40, "g", "lard", "or clarified butter", "smalec", "albo masło klarowane"],
+   [4, "", "onions", "about 500 g in total, halved and sliced", "cebule", "razem ok. 500 g, pokrojone w półplasterki"],
+   [2, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [500, "ml", "beef stock", "hot, unsalted", "bulion wołowy", "gorący, niesolony"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [1, "tsp", "dried marjoram", "", "suszony majeranek", ""],
+   [60, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [300, "g", "buckwheat groats", "", "kasza gryczana palona", ""],
+   [600, "ml", "water", "for the buckwheat, plus more for soaking and boiling the kidneys", "woda", "do kaszy; dodatkowa do moczenia i gotowania nerek"],
+   [4, "", "fermented cucumbers", "about 60 g each", "ogórki kiszone", "po ok. 60 g"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Clean and soak", "Peel any membrane off the kidneys, halve them lengthwise and cut out all the white core and tubes. Cover with plenty of cold water and leave in the fridge for 2 hours, changing the water three or four times."],
+   "pl": ["Oczyść i namocz", "Zdejmij z nerek błonkę, przekrój je wzdłuż i wytnij ze środka wszystkie białe kanaliki. Zalej dużą ilością zimnej wody i wstaw na 2 godziny do lodówki. W tym czasie trzy albo cztery razy zmień wodę."]},
+  {"timer": 15,
+   "en": ["Blanch twice", "Put the kidneys in a pan of fresh cold water, bring to the boil and cook for 5 minutes. Drain, rinse off the foam and wash the pan, then repeat with new water. Let them cool a little and slice them 5 mm thick."],
+   "pl": ["Obgotuj dwa razy", "Włóż nerki do garnka ze świeżą zimną wodą, zagotuj i gotuj 5 minut. Odcedź, opłucz z piany, umyj garnek i powtórz to jeszcze raz w nowej wodzie. Lekko przestudź i pokrój w plasterki grubości 5 mm."]},
+  {"timer": 15,
+   "en": ["Brown the onions", "Melt the lard in a wide, heavy pan. Fry the onions over a medium heat for about 15 minutes, stirring often, until they are soft and golden brown. This gives the gravy its colour and sweetness, so do not hurry."],
+   "pl": ["Zrumień cebulę", "Rozpuść smalec w szerokim rondlu z grubym dnem. Smaż cebulę na średnim ogniu około 15 minut, często mieszając, aż będzie miękka i złotobrązowa. Nie spiesz się, bo od niej zależy kolor i smak sosu."]},
+  {"timer": null,
+   "en": ["Start the gravy", "Dust the onions with the flour and stir for 1 minute. Pour in the hot stock a little at a time, stirring, so that no lumps form. Add the bay leaves and allspice."],
+   "pl": ["Zrób sos", "Oprósz cebulę mąką i mieszaj 1 minutę. Wlewaj po trochu gorący bulion, cały czas mieszając, żeby nie zrobiły się grudki. Wrzuć liście laurowe i ziele angielskie."]},
+  {"timer": 40,
+   "en": ["Braise until tender", "Put the sliced kidneys into the gravy, cover and simmer gently for about 40 minutes, stirring now and then. They are ready when a slice is easy to cut with the edge of a fork. Add a splash of water if the gravy gets too thick."],
+   "pl": ["Duś do miękkości", "Włóż pokrojone nerki do sosu, przykryj i duś na małym ogniu około 40 minut, od czasu do czasu mieszając. Są gotowe, gdy plasterek łatwo przekroić brzegiem widelca. Jeśli sos za bardzo zgęstnieje, podlej go wodą."]},
+  {"timer": 15,
+   "en": ["Cook the buckwheat", "Meanwhile, bring the 600 ml of water to the boil with a good pinch of salt. Tip in the buckwheat, cover and cook over the lowest heat for 15 minutes, until the water is gone. Leave it covered until the kidneys are ready."],
+   "pl": ["Ugotuj kaszę", "Tymczasem zagotuj 600 ml wody z dużą szczyptą soli. Wsyp kaszę, przykryj i gotuj na najmniejszym ogniu 15 minut, aż wchłonie całą wodę. Trzymaj ją pod przykryciem, aż cynaderki będą gotowe."]},
+  {"timer": null,
+   "en": ["Season and serve", "Mix the sour cream with a few spoonfuls of hot gravy and stir it in. Add the marjoram, rubbed between your palms, plenty of pepper, and salt only now, because it toughens kidneys if added early. Warm through without boiling and serve on the buckwheat with the fermented cucumbers."],
+   "pl": ["Dopraw i podaj", "Zahartuj śmietanę kilkoma łyżkami gorącego sosu i wlej do rondla. Dodaj majeranek roztarty w dłoniach i sporo pieprzu. Posól dopiero teraz, bo solone wcześniej nerki twardnieją. Podgrzej, ale już nie gotuj. Podaj z kaszą i ogórkami kiszonymi."]}
+ ]
+}

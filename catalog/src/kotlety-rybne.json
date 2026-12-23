@@ -1,0 +1,83 @@
+{
+ "slug": "kotlety-rybne",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 40, "cook": 45, "rest": 0},
+ "serves": 4,
+ "kcal_est": 800,
+ "en": {
+  "title": "Polish cod patties",
+  "subtitle": "Crumbed and pan-fried, with mashed potatoes and sauerkraut salad",
+  "cuisine": "Polish",
+  "tags": ["fish", "fried", "family dinner", "potatoes"],
+  "intro": "In many Polish homes and canteens Friday lunch means fish, and minced fish means these patties. A milk-soaked roll and softened onion keep the lean cod moist, and dill makes it taste of more than breadcrumbs. Mince the fish coarsely, or chop it with a knife, so that you can still taste it in the patty.",
+  "chef_tip": "Thaw frozen cod overnight in the fridge and squeeze it hard in a clean cloth before mincing. Water left in the fish is the usual reason patties fall apart.",
+  "make_ahead": "Shaped, uncoated patties keep for up to 8 hours in the fridge. Fried ones keep for a day and are good cold in a roll with pickled cucumber.",
+  "pairing": "Dried fruit kompot or a glass of kefir.",
+  "inspired_by": "Polish Friday lunches at home and in canteens"
+ },
+ "pl": {
+  "title": "Kotlety rybne z dorsza",
+  "subtitle": "Smażone w bułce tartej, z puree ziemniaczanym i surówką z kiszonej kapusty",
+  "cuisine": "polska",
+  "tags": ["ryby", "smażone", "rodzinny obiad", "ziemniaki"],
+  "intro": "Piątkowy obiad, który pamięta się z domu i ze stołówki. Dorsz jest chudy, więc o soczystość dbają bułka namoczona w mleku i zeszklona cebula, a koperek odświeża smak. Rybę najlepiej zmielić na grubych oczkach albo posiekać nożem, wtedy w kotlecie naprawdę ją czuć.",
+  "chef_tip": "Mrożonego dorsza rozmrażaj przez noc w lodówce, a przed mieleniem mocno wyciśnij w ściereczce. Kotlety rozpadają się zwykle dlatego, że w rybie zostało za dużo wody.",
+  "make_ahead": "Uformowane kotlety bez panierki wytrzymają w lodówce do 8 godzin. Usmażone są dobre także następnego dnia, na zimno, w bułce z ogórkiem kiszonym.",
+  "pairing": "Kompot z suszu albo szklanka kefiru.",
+  "inspired_by": "piątkowe obiady domowe i stołówkowe"
+ },
+ "ingredients": [
+  {"en": "For the patties", "pl": "Kotlety", "items": [
+   [1, "", "white roll", "stale, about 50 g", "kajzerka", "czerstwa, ok. 50 g"],
+   [100, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [1, "", "onion", "about 100 g, finely chopped", "cebula", "ok. 100 g, drobno posiekana"],
+   [1, "tbsp", "unsalted butter", "", "masło", ""],
+   [700, "g", "cod fillet", "skinless", "filet z dorsza", "bez skóry"],
+   [1, "", "egg", "", "jajko", ""],
+   [15, "g", "fresh dill", "chopped", "koperek", "posiekany"],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [90, "g", "breadcrumbs", "30 g for the mixture, 60 g for coating", "bułka tarta", "30 g do masy, 60 g do panierowania"],
+   [80, "ml", "rapeseed oil", "for frying", "olej rzepakowy", "do smażenia"]
+  ]},
+  {"en": "For the salad", "pl": "Surówka", "items": [
+   [400, "g", "sauerkraut", "", "kiszona kapusta", ""],
+   [1, "", "carrot", "about 80 g, coarsely grated", "marchewka", "ok. 80 g, starta na grubych oczkach"],
+   [1, "", "tart apple", "about 180 g", "kwaśne jabłko", "ok. 180 g"],
+   [2, "tbsp", "rapeseed oil", "", "olej rzepakowy", ""],
+   [1, "tsp", "granulated sugar", "", "cukier", ""]
+  ]},
+  {"en": "For the mash", "pl": "Puree", "items": [
+   [800, "g", "floury potatoes", "peeled, halved", "ziemniaki mączyste", "obrane, przekrojone na pół"],
+   [100, "ml", "whole milk", "hot", "mleko 3,2%", "gorące"],
+   [30, "g", "unsalted butter", "", "masło", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Make the salad", "Squeeze the sauerkraut lightly and chop it. Grate the apple coarsely and mix it straight away with the sauerkraut, carrot, 2 tbsp oil and the sugar. Leave in the fridge while you make the patties."],
+   "pl": ["Zrób surówkę", "Lekko odciśnij kapustę i posiekaj. Jabłko zetrzyj na grubych oczkach i od razu wymieszaj z kapustą, marchewką, 2 łyżkami oleju i cukrem. Odstaw do lodówki, niech smaki się przegryzą."]},
+  {"timer": 10,
+   "en": ["Soak the roll and soften the onion", "Tear up the roll, cover it with 100 ml cold milk and leave for 10 minutes, then squeeze it out. Soften the onion in 1 tbsp butter over low heat for 6–8 minutes, until translucent, and let it cool."],
+   "pl": ["Namocz bułkę i zeszklij cebulę", "Kajzerkę porwij, zalej 100 ml zimnego mleka, a po 10 minutach odciśnij. Cebulę zeszklij na 1 łyżce masła, 6–8 minut na małym ogniu, i ostudź."]},
+  {"timer": null,
+   "en": ["Mix the fish", "Check the cod for bones and pat it dry. Mince it through a coarse plate or chop it finely with a knife. Mix with the roll, onion, egg, dill, 1 tsp salt, the pepper and 30 g breadcrumbs, just until the mixture holds together."],
+   "pl": ["Przygotuj masę", "Sprawdź, czy w dorszu nie ma ości, i dobrze go osusz. Zmiel na grubych oczkach albo drobno posiekaj nożem. Dodaj bułkę, cebulę, jajko, koperek, 1 łyżeczkę soli, pieprz i 30 g bułki tartej. Mieszaj krótko, tylko do połączenia składników."]},
+  {"timer": 20,
+   "en": ["Boil the potatoes", "Cover the potatoes with cold salted water, bring to the boil and cook for about 20 minutes, until a knife slides in easily."],
+   "pl": ["Ugotuj ziemniaki", "Zalej ziemniaki zimną, osoloną wodą i gotuj około 20 minut od zagotowania, aż nóż będzie w nie wchodził bez oporu."]},
+  {"timer": null,
+   "en": ["Shape and coat", "With wet hands form 8 oval patties about 2 cm thick, about 125 g each. Coat them in the remaining 60 g breadcrumbs and shake off the excess."],
+   "pl": ["Uformuj kotlety", "Mokrymi dłońmi uformuj 8 owalnych kotletów grubości około 2 cm, każdy po około 125 g. Obtocz je w pozostałych 60 g bułki tartej i strząśnij nadmiar."]},
+  {"timer": 20,
+   "en": ["Fry the patties", "Heat half the rapeseed oil for frying in a large pan over medium heat. Fry 4 patties for 4–5 minutes on each side, until golden and firm, turning them only once; the centre should reach 74°C. Drain on kitchen paper, add the rest of the oil and fry the other 4."],
+   "pl": ["Usmaż kotlety", "Na dużej patelni rozgrzej połowę oleju przeznaczonego do smażenia. Smaż 4 kotlety na średnim ogniu po 4–5 minut z każdej strony, aż będą złote i sprężyste, w środku 74°C. Przewracaj tylko raz. Odsącz na papierowym ręczniku, dolej resztę oleju i usmaż kolejne 4."]},
+  {"timer": null,
+   "en": ["Mash the potatoes and serve", "Drain the potatoes, let them steam dry for a minute and mash with 30 g butter and the hot milk. Season with salt. Serve 2 patties per person with the mash and the sauerkraut salad."],
+   "pl": ["Utłucz ziemniaki i podaj", "Odcedź ziemniaki, odparuj przez minutę i utłucz z 30 g masła i gorącym mlekiem. Dopraw solą. Na każdy talerz połóż 2 kotlety, puree i surówkę."]}
+ ]
+}

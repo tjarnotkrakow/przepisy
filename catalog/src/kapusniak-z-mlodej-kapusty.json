@@ -1,0 +1,70 @@
+{
+ "slug": "kapusniak-z-mlodej-kapusty",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 25, "cook": 45, "rest": 0},
+ "serves": 6,
+ "kcal_est": 310,
+ "en": {
+  "title": "Young cabbage soup with dill",
+  "subtitle": "Light soup of new cabbage, new potatoes, tomatoes and smoked bacon",
+  "cuisine": "Polish",
+  "tags": ["light", "summer", "vegetables", "sweet and sour"],
+  "intro": "The first loose, pale green cabbages of the year cook in about 12 minutes and taste almost sweet. With new potatoes, young carrots, a couple of ripe tomatoes and a lot of dill they make the soup Poles cook from May until the holidays. A little lemon juice stands in for the sourness of winter sauerkraut.",
+  "chef_tip": "Add the tomatoes and lemon juice only when the potatoes are soft, because acid stops them cooking. With an ordinary winter cabbage, allow 10 minutes more.",
+  "make_ahead": "It keeps for 2 days in the fridge. Reheat it gently and add a handful of fresh dill, as the first lot will have lost its colour.",
+  "pairing": "Buttermilk or kefir, cold from the fridge.",
+  "inspired_by": "Polish early summer cooking"
+ },
+ "pl": {
+  "title": "Kapuśniak z młodej kapusty",
+  "subtitle": "Lekka zupa z młodymi ziemniakami, pomidorami, boczkiem i koperkiem",
+  "cuisine": "polska",
+  "tags": ["lekkie", "lato", "warzywa", "słodko-kwaśne"],
+  "intro": "Młoda kapusta jest słodka, delikatna i gotowa w kilkanaście minut. Razem z nią do garnka idą młode ziemniaki, marchewka i dojrzałe pomidory, a na koniec pęczek koperku. Sok z cytryny lekko zakwasza zupę, a boczku jest tylko tyle, żeby pachniała wędzonką.",
+  "chef_tip": "Pomidory i sok z cytryny dodaj dopiero wtedy, gdy ziemniaki są miękkie, bo w kwaśnej zupie nie dojdą. Zwykłą zimową kapustę gotuj 10 minut dłużej.",
+  "make_ahead": "W lodówce wytrzyma 2 dni. Podgrzej ją na małym ogniu i dosyp świeżego koperku, bo ten z wczoraj będzie już szary.",
+  "pairing": "Zimna maślanka albo kefir.",
+  "inspired_by": "kuchnia domowa na początek lata"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [150, "g", "smoked bacon", "in small cubes", "wędzony boczek", "w drobnej kostce"],
+   [1, "", "onion", "about 120 g, finely diced", "cebula", "ok. 120 g, drobno posiekana"],
+   [3, "", "carrots", "young, about 60 g each, sliced", "marchewki", "młode, po ok. 60 g, w plasterkach"],
+   [1500, "ml", "chicken stock", "light, or water", "bulion drobiowy", "lekki, może być woda"],
+   [1, "", "bay leaf", "", "liść laurowy", ""],
+   [3, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [500, "g", "new potatoes", "scrubbed, in 2 cm cubes", "młode ziemniaki", "wyszorowane, w kostce 2 cm"],
+   [700, "g", "white cabbage", "young, weighed without the core, cut into strips", "biała kapusta", "młoda, ważona bez głąba, pokrojona w paski"],
+   [300, "g", "tomatoes", "ripe, halved", "pomidory", "dojrzałe, przekrojone na pół"],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [1, "tbsp", "lemon juice", "plus more to taste", "sok z cytryny", "i więcej do smaku"],
+   [30, "g", "fresh dill", "1 large bunch, chopped", "koperek", "1 duży pęczek, posiekany"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 8,
+   "en": ["Fry the bacon", "Put the bacon in a large, cold pot and heat it slowly. Fry for 8 minutes over medium heat, until the fat has run out and the cubes are golden. Lift out a third of them for serving."],
+   "pl": ["Podsmaż boczek", "Włóż boczek do dużego, zimnego garnka i smaż na średnim ogniu 8 minut, aż wytopi się z niego tłuszcz, a kostki się zrumienią. Jedną trzecią odłóż do posypania zupy."]},
+  {"timer": 5,
+   "en": ["Soften the onion and carrots", "Add the onion and carrots to the bacon fat and cook for 5 minutes, stirring, until the onion turns translucent."],
+   "pl": ["Zeszklij cebulę", "Do tłuszczu z boczku dodaj cebulę i marchewki. Smaż 5 minut, od czasu do czasu mieszając, aż cebula się zeszkli."]},
+  {"timer": 10,
+   "en": ["Start the potatoes", "Pour in the stock, add the bay leaf, allspice and potatoes and bring to the boil. Simmer for 10 minutes, until the potatoes are nearly done."],
+   "pl": ["Ugotuj ziemniaki", "Wlej bulion, dodaj liść laurowy, ziele angielskie i ziemniaki. Zagotuj, zmniejsz ogień i gotuj 10 minut, aż ziemniaki będą prawie miękkie."]},
+  {"timer": 12,
+   "en": ["Add the cabbage", "Stir in the cabbage in two or three handfuls; it will sink as it wilts. Cook uncovered for about 12 minutes, until tender but not collapsing."],
+   "pl": ["Dorzuć kapustę", "Dodawaj kapustę partiami. Najpierw będzie wystawać z garnka, ale szybko opadnie. Gotuj bez przykrycia około 12 minut. Ma być miękka, ale nie rozgotowana."]},
+  {"timer": 5,
+   "en": ["Stir in the tomatoes", "Grate the tomato halves on a coarse grater, cut side down, and throw away the skins left in your hand. Add the pulp to the soup with the sugar and lemon juice and simmer for 5 minutes."],
+   "pl": ["Dodaj pomidory", "Połówki pomidorów zetrzyj na tarce o grubych oczkach, przecięciem do tarki. Skórka zostanie w ręce, wyrzuć ją. Wlej miąższ do zupy, dodaj cukier i sok z cytryny, gotuj 5 minut."]},
+  {"timer": null,
+   "en": ["Finish with dill", "Take out the bay leaf and allspice. Season with salt, pepper and perhaps more lemon juice, then stir in the dill off the heat. Serve with the reserved bacon on top."],
+   "pl": ["Wsyp koperek", "Wyjmij liść laurowy i ziele angielskie. Dopraw zupę solą, pieprzem i w razie potrzeby sokiem z cytryny. Zdejmij z ognia, wsyp koperek. Na talerzach posyp odłożonym boczkiem."]}
+ ]
+}

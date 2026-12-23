@@ -1,0 +1,74 @@
+{
+ "slug": "pao-alentejano",
+ "category": "Starter",
+ "country": "Portugal",
+ "diet": "vegetarian",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 45, "rest": 1020},
+ "serves": 10,
+ "kcal_est": 200,
+ "en": {
+  "title": "Pão Alentejano",
+  "subtitle": "Portuguese country loaf with a thick crust and a folded-over head",
+  "cuisine": "Portuguese",
+  "tags": ["bread", "vegan", "make ahead"],
+  "intro": "The top of this loaf is folded over like a cap, and in the Alentejo they call that part the head. The dough is only wheat flour, water, salt and a piece of dough that has been fermenting since the evening before, which gives it a slight tang and helps it stay fresh. It is bread for olive oil and olives, and when it goes stale it is the base of the region's soups and migas.",
+  "chef_tip": "If you keep a wheat sourdough starter, use 170 g of it, active and stiff, in place of the old dough and leave out the yeast altogether. The first rise will then take 4–5 hours instead of 2.",
+  "make_ahead": "In a cloth or paper bag the loaf keeps for 3–4 days. It also freezes well in slices, which can go straight into the toaster.",
+  "pairing": "Olives, good olive oil and a glass of red from the Alentejo.",
+  "inspired_by": "village bakeries of the Alentejo"
+ },
+ "pl": {
+  "title": "Pão alentejano",
+  "subtitle": "Pszenny chleb na starym cieście, z grubą skórką i charakterystyczną „głową”",
+  "cuisine": "portugalska",
+  "tags": ["pieczywo", "wegańskie", "do zrobienia wcześniej"],
+  "intro": "Wierzch tego bochenka zakłada się jak czapkę i w Alentejo nazywają go głową. Skład jest najprostszy: mąka, woda, sól i kawałek ciasta nastawionego poprzedniego wieczoru, dzięki któremu chleb jest lekko kwaskowy i długo świeży. Je się go z oliwą i oliwkami, a czerstwy trafia do zup i smażonych na patelni migas.",
+  "chef_tip": "Jeśli prowadzisz pszenny zakwas, weź 170 g gęstego i aktywnego zamiast starego ciasta, a drożdże pomiń. Pierwsze wyrastanie potrwa wtedy 4–5 godzin, a nie 2.",
+  "make_ahead": "W lnianym worku albo papierowej torbie chleb wytrzyma 3–4 dni. Możesz go też pokroić i zamrozić, a kromki wkładać do tostera prosto z zamrażarki.",
+  "pairing": "Oliwki, dobra oliwa i kieliszek czerwonego wina z Alentejo.",
+  "inspired_by": "wiejskie piekarnie Alentejo"
+ },
+ "ingredients": [
+  {"en": "Old dough", "pl": "Stare ciasto", "items": [
+   [100, "g", "strong white flour", "about 12% protein", "mąka pszenna chlebowa", "typ 650 lub 750"],
+   [70, "ml", "warm water", "", "ciepła woda", ""],
+   [1, "g", "instant dried yeast", "a good ¼ tsp", "drożdże instant", "czubata ¼ łyżeczki"]
+  ]},
+  {"en": "Bread dough", "pl": "Ciasto właściwe", "items": [
+   [450, "g", "strong white flour", "about 12% protein", "mąka pszenna chlebowa", "typ 650 lub 750"],
+   [270, "ml", "warm water", "", "ciepła woda", ""],
+   [3, "g", "instant dried yeast", "1 tsp", "drożdże instant", "1 łyżeczka"],
+   [10, "g", "fine sea salt", "", "drobna sól morska", ""]
+  ]},
+  {"en": "For baking and serving", "pl": "Do pieczenia i podania", "items": [
+   [2, "tbsp", "strong white flour", "for dusting", "mąka pszenna chlebowa", "do podsypania"],
+   [200, "ml", "boiling water", "for steam", "wrzątek", "do zaparowania piekarnika"],
+   [null, "", "extra virgin olive oil", "to serve", "oliwa z oliwek extra virgin", "do podania"],
+   [null, "", "black olives", "to serve", "czarne oliwki", "do podania"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Start the night before", "Mix 100 g flour with 1 g yeast and 70 ml water into a stiff lump of dough. Cover and leave at room temperature for about 12 hours. In the morning it should be puffed up, full of holes and slightly sour on the nose."],
+   "pl": ["Nastaw stare ciasto", "Wieczorem wymieszaj 100 g mąki z 1 g drożdży i 70 ml wody. Wyjdzie mała, zwarta kulka. Przykryj ją i zostaw w temperaturze pokojowej na około 12 godzin. Rano powinna być napuszona, pełna dziurek i lekko kwaśno pachnieć."]},
+  {"timer": 12,
+   "en": ["Knead the dough", "Tear the old dough into pieces in a large bowl and add 450 g flour, 3 g yeast and 270 ml water. Mix, rest for 5 minutes, then add the salt and knead for 12 minutes by hand or 8 minutes in a mixer, until the dough is smooth and stretches without tearing."],
+   "pl": ["Wyrób ciasto", "Stare ciasto porwij na kawałki do dużej miski. Dodaj 450 g mąki, 3 g drożdży i 270 ml wody, wymieszaj i zostaw na 5 minut. Wsyp sól i wyrabiaj 12 minut ręcznie albo 8 minut mikserem, aż ciasto będzie gładkie i da się rozciągnąć bez rwania."]},
+  {"timer": 120,
+   "en": ["Let it rise", "Cover the bowl and leave in a warm place for 2 hours, until doubled. After the first hour, pull the edges of the dough up and fold them into the middle once all the way round."],
+   "pl": ["Zostaw do wyrośnięcia", "Przykryj miskę i odstaw w ciepłe miejsce na 2 godziny, aż ciasto podwoi objętość. Po pierwszej godzinie raz je złóż: chwytaj kolejno brzegi, naciągaj i zawijaj do środka."]},
+  {"timer": 60,
+   "en": ["Shape and prove", "Tip the dough onto a floured surface and shape it into a taut, slightly oval ball. Lay it seam side down on a well-floured sheet of baking paper, cover and prove for 60 minutes. For the last 30 minutes heat the oven to 230°C fan with a heavy tray inside and an empty metal tin on the bottom."],
+   "pl": ["Uformuj bochenek", "Wyłóż ciasto na blat podsypany mąką i uformuj zwartą, lekko owalną kulę. Połóż ją łączeniem w dół na papierze do pieczenia, też oprószonym mąką, przykryj i odstaw na 60 minut. Na ostatnie 30 minut włącz piekarnik na 230°C z termoobiegiem. Ma się w nim nagrzać gruba blacha, a na dnie pusta metalowa foremka."]},
+  {"timer": null,
+   "en": ["Fold over the head", "Dust the loaf with flour. With the edge of your hand press a deep crease across it, about a third of the way from one end. Stretch the smaller part a little and fold it over the larger one, so that it covers about half of the top and the front edge stays free."],
+   "pl": ["Załóż „głowę”", "Oprósz bochenek mąką. Kantem dłoni wyciśnij w poprzek głęboki rowek, mniej więcej w jednej trzeciej długości. Mniejszą część lekko naciągnij i załóż na większą, tak żeby przykryła ją do połowy, a przód został odsłonięty."]},
+  {"timer": 45,
+   "en": ["Bake with steam", "Slide the paper with the loaf onto the hot tray, pour the boiling water into the tin and close the door quickly. Bake for 15 minutes, take out the tin, lower to 200°C and bake for another 30 minutes. The crust should be brown and hard, and the base should sound hollow when tapped."],
+   "pl": ["Upiecz z parą", "Zsuń papier z bochenkiem na gorącą blachę, wlej wrzątek do foremki i szybko zamknij drzwiczki. Piecz 15 minut, wyjmij foremkę, zmniejsz temperaturę do 200°C i piecz jeszcze 30 minut. Skórka ma być brązowa i twarda, a spód postukany palcem powinien brzmieć głucho."]},
+  {"timer": 120,
+   "en": ["Cool before slicing", "Leave the bread on a rack for 2 hours. The crumb is still setting, and a loaf cut hot turns gummy. Serve in thick slices with olive oil and olives."],
+   "pl": ["Wystudź na kratce", "Zostaw chleb na kratce na 2 godziny. Miękisz jeszcze dochodzi i krojony na gorąco zrobi się gliniasty. Podaj w grubych kromkach, z oliwą i oliwkami."]}
+ ]
+}

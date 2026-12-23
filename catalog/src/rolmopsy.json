@@ -1,0 +1,71 @@
+{
+ "slug": "rolmopsy",
+ "category": "Starter",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 40, "cook": 5, "rest": 3060},
+ "serves": 4,
+ "kcal_est": 460,
+ "en": {
+  "title": "Rollmops",
+  "subtitle": "Herring fillets rolled round pickled cucumber and onion in a sweet vinegar brine",
+  "cuisine": "Polish",
+  "tags": ["fish", "pickled", "make ahead", "party"],
+  "intro": "The name came from German, but the jar of rollmops has long been a fixture of Polish delicatessens and bar counters. Making them at home lets you decide how sharp the brine should be: here it is three parts water to one part strong vinegar, with enough sugar to round it off. Mustard, a stick of fermented cucumber and onion go inside.",
+  "chef_tip": "Use whole, supple fillets with no tears, and put the side where the skin was on the outside. If a fillet is very thick at the head end, flatten it gently with your palm or it will not roll up.",
+  "make_ahead": "They are ready after 2 days and best on the third. Keep them in the fridge, covered with brine, and eat within 7 days.",
+  "pairing": "A cold lager or a glass of chilled vodka.",
+  "inspired_by": "old Polish delicatessens and snack bars"
+ },
+ "pl": {
+  "title": "Rolmopsy",
+  "subtitle": "Zawijane śledzie z ogórkiem kiszonym i cebulą w zalewie octowej",
+  "cuisine": "polska",
+  "tags": ["ryby", "marynowane", "do zrobienia wcześniej", "na imprezę"],
+  "intro": "Domowe rolmopsy wygrywają ze sklepowymi, bo sam decydujesz, jak ostra jest zalewa. Tutaj na trzy części wody przypada jedna część octu, a cukru jest tyle, żeby ocet nie drapał w gardle. W środku musztarda, ogórek kiszony i cebula. Podaj je na imprezie, na śledziku albo następnego dnia rano, kiedy najbardziej się przydają.",
+  "chef_tip": "Kup całe, elastyczne filety, bez rozdarć, i zwijaj je stroną po skórze na zewnątrz. Jeśli filet jest z jednej strony bardzo gruby, spłaszcz go lekko dłonią, inaczej się nie zwinie.",
+  "make_ahead": "Są gotowe po 2 dniach, a trzeciego smakują najlepiej. Trzymaj je w lodówce, przykryte zalewą, i zjedz w ciągu 7 dni.",
+  "pairing": "Zimny lager albo kieliszek zmrożonej wódki.",
+  "inspired_by": "dawne bary i sklepy garmażeryjne"
+ },
+ "ingredients": [
+  {"en": "For the rolls", "pl": "Roladki", "items": [
+   [600, "g", "salted herring fillets", "8 whole fillets of about 75 g", "solone filety śledziowe", "8 całych filetów po ok. 75 g"],
+   [2000, "ml", "cold water", "for soaking, in 2 changes", "zimna woda", "do moczenia, na 2 razy"],
+   [3, "tbsp", "Polish sarepska mustard", "or another medium-hot one", "musztarda sarepska", "albo inna średnio ostra"],
+   [2, "", "fermented cucumbers", "about 60 g each", "ogórki kiszone", "po ok. 60 g"],
+   [1, "", "onion", "about 100 g, thinly sliced", "cebula", "ok. 100 g, w cienkich piórkach"]
+  ]},
+  {"en": "For the brine", "pl": "Zalewa", "items": [
+   [450, "ml", "water", "", "woda", ""],
+   [3, "tbsp", "granulated sugar", "", "cukier", ""],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [6, "", "allspice berries", "", "ziaren ziela angielskiego", ""],
+   [1, "tsp", "black peppercorns", "", "ziarna czarnego pieprzu", ""],
+   [1, "tbsp", "yellow mustard seeds", "", "gorczyca biała", ""],
+   [150, "ml", "white vinegar", "10% strength", "ocet spirytusowy", "10%"],
+   [1, "", "onion", "about 100 g, sliced into rings", "cebula", "ok. 100 g, w krążkach"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 180,
+   "en": ["Soak the herring", "Rinse the fillets and soak them in half the cold water in the fridge for 90 minutes. Change the water and soak for another 90 minutes. Taste: they should still be salty, because the brine contains no salt."],
+   "pl": ["Wymocz śledzie", "Opłucz filety i mocz je w lodówce w połowie zimnej wody przez 90 minut. Zmień wodę i mocz drugie 90 minut. Spróbuj: mają być nadal słone, bo do zalewy nie dajemy soli."]},
+  {"timer": 5,
+   "en": ["Boil the brine", "Put the water, sugar, bay leaves, allspice, peppercorns and mustard seeds in a pan and simmer for 5 minutes. Take off the heat, stir in the vinegar and leave to cool completely. Hot brine would cook the fish."],
+   "pl": ["Ugotuj zalewę", "Wodę z cukrem, liśćmi laurowymi, zielem angielskim, ziarnami pieprzu i gorczycą gotuj na małym ogniu 5 minut. Zdejmij z ognia, wlej ocet i całkowicie wystudź. W gorącej zalewie śledzie by się ugotowały."]},
+  {"timer": null,
+   "en": ["Prepare the filling", "Cut each cucumber lengthways into quarters and trim the 8 sticks to the width of a fillet. Drain the herring, dry it well and lay it with the skin side down."],
+   "pl": ["Przygotuj nadzienie", "Każdy ogórek przekrój wzdłuż na ćwiartki i przytnij 8 słupków do szerokości filetów. Śledzie odsącz, dobrze osusz i rozłóż stroną po skórze do dołu."]},
+  {"timer": null,
+   "en": ["Roll them up", "Spread the fillets thinly with the mustard. Put a stick of cucumber and a few slices of onion at the wider end of each, roll up tightly and pin with a wooden cocktail stick."],
+   "pl": ["Zwiń rolmopsy", "Posmaruj filety cienko musztardą. Na szerszym końcu każdego połóż słupek ogórka i kilka piórek cebuli, ciasno zwiń i zepnij wykałaczką."]},
+  {"timer": null,
+   "en": ["Fill the jar", "Pack the rolls into a clean 1.5-litre jar, tucking the onion rings between them. Pour in the cold brine with all its spices so that the fish is covered."],
+   "pl": ["Ułóż w słoiku", "Ułóż rolmopsy ciasno w czystym słoiku o pojemności 1,5 litra, a między nie powkładaj krążki cebuli. Zalej zimną zalewą razem z przyprawami, tak żeby przykryła śledzie."]},
+  {"timer": 2880,
+   "en": ["Marinate", "Close the jar and leave it in the fridge for 48 hours. Serve 2 rolls per person, cold, with the onion from the jar, and remember to warn guests about the sticks."],
+   "pl": ["Marynuj w lodówce", "Zakręć słoik i wstaw do lodówki na 48 godzin. Podawaj zimne, po 2 na osobę, z cebulą z zalewy. Uprzedź gości, że w środku są wykałaczki."]}
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "maczanka-po-krakowsku",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 180, "rest": 720},
+ "serves": 6,
+ "kcal_est": 690,
+ "en": {
+  "title": "Kraków pork roll (maczanka)",
+  "subtitle": "Slow-braised pork neck with caraway in a roll soaked with onion gravy",
+  "cuisine": "Polish",
+  "tags": ["sandwich", "pork", "slow-cooked", "street food"],
+  "intro": "In 19th-century Kraków this was food for students and cab drivers, and it still works best eaten with both hands. Pork neck braises on almost its own weight of onions with a lot of caraway, until the onions melt into a gravy. The roll is dipped in that gravy, and the name comes from maczać, to dip.",
+  "chef_tip": "Warm the rolls until the crust is properly crisp. A soft roll falls apart in the gravy, a crisp one soaks it up and still holds the meat.",
+  "make_ahead": "Cook the pork up to 2 days ahead and chill it in its gravy. Slice it cold, then warm the slices gently in the gravy before filling the rolls.",
+  "pairing": "A pale lager, or fruit kompot.",
+  "inspired_by": "the old taverns and street food of Kraków"
+ },
+ "pl": {
+  "title": "Maczanka po krakowsku",
+  "subtitle": "Karkówka duszona z kminkiem i górą cebuli, w bułce moczonej w sosie",
+  "cuisine": "polska",
+  "tags": ["kanapka", "wieprzowina", "długo gotowane", "street food"],
+  "intro": "W XIX wieku jedli ją w Krakowie studenci i dorożkarze, a dziś też najlepiej jeść ją rękami. Cebuli jest prawie tyle, ile mięsa, i po ponad dwóch godzinach w piekarniku zostaje z niej gęsty sos pachnący kminkiem. Obie połówki bułki macza się w nim przed złożeniem, stąd nazwa.",
+  "chef_tip": "Podpiecz bułki tak, żeby skórka była naprawdę chrupiąca. Miękka bułka rozpadnie się w sosie, chrupiąca nasiąknie i utrzyma mięso.",
+  "make_ahead": "Mięso możesz upiec nawet 2 dni wcześniej i schłodzić w sosie. Zimne pokrój w plastry, a potem powoli podgrzej je w sosie i włóż do bułek.",
+  "pairing": "Jasne piwo, a bez alkoholu kompot.",
+  "inspired_by": "dawne krakowskie gospody i jedzenie uliczne"
+ },
+ "ingredients": [
+  {"en": "For the pork", "pl": "Mięso", "items": [
+   [1200, "g", "pork neck", "boneless, in one piece", "karkówka wieprzowa", "bez kości, w jednym kawałku"],
+   [1, "tbsp", "caraway seeds", "whole", "kminek", "cały"],
+   [2, "tsp", "ground caraway", "", "kminek mielony", ""],
+   [4, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [2, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [1, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [30, "g", "lard", "", "smalec", ""]
+  ]},
+  {"en": "For the gravy", "pl": "Sos", "items": [
+   [7, "", "onions", "about 1000 g in total, thinly sliced", "cebul", "razem ok. 1000 g, pokrojonych w piórka"],
+   [400, "ml", "pork stock", "or chicken stock, hot", "bulion wieprzowy", "lub drobiowy, gorący"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [6, "", "white rolls", "crusty, about 60 g each; in Kraków, bułki wodne", "kajzerek", "po ok. 60 g, a najlepiej bułek wodnych"],
+   [3, "", "fermented cucumbers", "about 60 g each, sliced lengthways", "ogórki kiszone", "po ok. 60 g, pokrojone wzdłuż w plastry"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Rub the pork", "Mix the caraway seeds, ground caraway, garlic, salt and pepper and rub the mixture into the pork. Cover and leave in the fridge for 12 hours."],
+   "pl": ["Natrzyj mięso", "Wymieszaj cały i mielony kminek z czosnkiem, solą i pieprzem. Wetrzyj w karkówkę, przykryj i wstaw do lodówki na 12 godzin."]},
+  {"timer": 10,
+   "en": ["Brown the pork", "Heat the oven to 160°C fan. Melt the lard in a flameproof casserole and brown the pork over medium heat for about 10 minutes, turning it on all sides. Lift it out."],
+   "pl": ["Obsmaż mięso", "Nagrzej piekarnik do 160°C z termoobiegiem. Rozpuść smalec w garnku, który można wstawić do piekarnika, i na średnim ogniu obsmaż karkówkę z każdej strony, w sumie około 10 minut. Wyjmij ją z garnka."]},
+  {"timer": 15,
+   "en": ["Fry the onions", "Put all the onions into the same fat and fry for about 15 minutes, stirring often, until they collapse and begin to colour. The moisture from the onions will loosen everything stuck to the pan."],
+   "pl": ["Podsmaż cebulę", "Do tego samego tłuszczu wrzuć całą cebulę. Smaż około 15 minut, często mieszając, aż opadnie i zacznie się złocić. Sok z cebuli rozpuści to, co przywarło do dna."]},
+  {"timer": 135,
+   "en": ["Braise in the oven", "Pour in the stock and sit the pork on the onions. Cover and cook in the oven for 2 hours 15 minutes, turning the meat halfway through. It should be tender enough to pull with a fork, yet still possible to slice."],
+   "pl": ["Duś w piekarniku", "Wlej bulion i połóż mięso na cebuli. Przykryj i piecz 2 godziny 15 minut, w połowie czasu obracając karkówkę. Ma się rozdzielać pod widelcem, ale wciąż dać się pokroić w plastry."]},
+  {"timer": 15,
+   "en": ["Reduce the gravy", "Leave the pork on a board under foil for 10 minutes. Meanwhile, simmer the onions on the hob, uncovered, for about 15 minutes, until the gravy is thick. Blend half of it if you like it smoother, and taste for salt."],
+   "pl": ["Odparuj sos", "Odłóż mięso na deskę i zostaw na 10 minut pod folią. Tymczasem gotuj cebulę na kuchence bez przykrycia około 15 minut, aż sos będzie gęsty. Jeśli wolisz gładszy, połowę zmiksuj. Spróbuj, czy nie brakuje soli."]},
+  {"timer": 5,
+   "en": ["Slice and warm", "Cut the pork into 6 slices, about 2 cm thick, and return them to the gravy to warm through. Cut the rolls in half and crisp them in the oven at 180°C fan for 5 minutes."],
+   "pl": ["Pokrój i podgrzej", "Pokrój karkówkę na 6 plastrów grubości około 2 cm i włóż je z powrotem do gorącego sosu. Bułki przekrój i podpiecz 5 minut w piekarniku nagrzanym do 180°C."]},
+  {"timer": null,
+   "en": ["Fill the rolls", "Dip the cut sides of each roll in the gravy. Put a slice of pork on the bottom half, spoon over plenty of onions, add the cucumber and close. Serve at once, with the remaining gravy on the side."],
+   "pl": ["Złóż maczanki", "Każdą połówkę bułki zanurz przeciętą stroną w sosie. Na spód połóż plaster mięsa, na to sporo cebuli i ogórek, przykryj drugą połówką. Podaj od razu, a resztę sosu postaw obok do maczania."]}
+ ]
+}

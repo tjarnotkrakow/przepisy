@@ -1,0 +1,64 @@
+{
+ "slug": "bistecca-alla-fiorentina",
+ "category": "Main",
+ "country": "Italy",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 15, "cook": 16, "rest": 100},
+ "serves": 4,
+ "kcal_est": 650,
+ "en": {
+  "title": "Bistecca alla Fiorentina",
+  "subtitle": "A thick T-bone steak, charred outside and rare within",
+  "cuisine": "Italian",
+  "tags": ["grill", "beef", "summer", "sharing"],
+  "intro": "Florence cooks this steak with very little: a slab of well-aged beef on the bone, fierce heat and salt. It has to be about 5 cm thick, otherwise the inside is done before the crust has formed. It is always served rare and always shared, carved off the bone so that everyone gets some sirloin and some fillet.",
+  "chef_tip": "No grill? Heat a dry cast-iron pan until it smokes, sear the steak for the same time and finish it standing on the bone. If the centre is still below 48°C and the crust is dark enough, give it a few minutes in the oven at 120°C fan.",
+  "make_ahead": "Nothing can be cooked ahead, but you can salt the steak the day before and leave it uncovered in the fridge; then only add pepper and oil at the end. Leftovers are good cold, thinly sliced over rocket.",
+  "pairing": "Chianti Classico, white beans with olive oil and a green salad.",
+  "inspired_by": "the grills of Florence"
+ },
+ "pl": {
+  "title": "Bistecca alla fiorentina",
+  "subtitle": "Gruby stek T-bone z grilla, mocno przypieczony z zewnątrz, krwisty w środku",
+  "cuisine": "włoska",
+  "tags": ["z grilla", "wołowina", "lato", "do dzielenia się"],
+  "intro": "We Florencji do tego steku nie potrzeba wiele: dobrze sezonowanej wołowiny z kością, bardzo mocnego żaru i soli. Kawałek musi mieć około 5 cm grubości, bo cieńszy dojdzie w środku, zanim zrobi się skórka. Podaje się go krwistego i dzieli na kilka osób, tak żeby każdy dostał trochę rostbefu i trochę polędwicy.",
+  "chef_tip": "Nie masz grilla? Rozgrzej suchą żeliwną patelnię, aż zacznie dymić, smaż stek tyle samo minut i na koniec postaw go na kości. Jeśli skórka jest już ciemna, a środek nie ma jeszcze 48°C, dopiecz go kilka minut w piekarniku w 120°C z termoobiegiem.",
+  "make_ahead": "Steku nie da się usmażyć na zapas, ale możesz posolić go dzień wcześniej i zostawić bez przykrycia w lodówce. Wtedy na koniec daj już tylko pieprz i oliwę. To, co zostanie, jest dobre na zimno, w cienkich plasterkach z rukolą.",
+  "pairing": "Chianti classico, do tego biała fasola z oliwą i zielona sałata.",
+  "inspired_by": "florenckie trattorie z grillem"
+ },
+ "ingredients": [
+  {"en": "Steak", "pl": "Stek", "items": [
+   [1300, "g", "T-bone steak", "one piece about 5 cm thick, from beef aged at least 3 weeks", "stek T-bone", "jeden kawałek grubości ok. 5 cm, z wołowiny sezonowanej co najmniej 3 tygodnie"]
+  ]},
+  {"en": "To finish", "pl": "Do wykończenia", "items": [
+   [2, "tsp", "coarse sea salt", "", "gruba sól morska", ""],
+   [1, "tsp", "freshly ground black pepper", "coarsely ground", "świeżo mielony czarny pieprz", "grubo zmielony"],
+   [2, "tbsp", "extra virgin olive oil", "", "oliwa z oliwek extra virgin", ""],
+   [2, "", "rosemary sprigs", "", "gałązki rozmarynu", ""],
+   [1, "", "lemon", "cut into wedges", "cytryna", "pokrojona w ćwiartki"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 90,
+   "en": ["Take off the chill", "Take the steak out of the fridge 90 minutes before cooking and pat it dry with kitchen paper. Straight from the fridge it would burn outside while the middle stayed cold."],
+   "pl": ["Wyjmij mięso z lodówki", "Wyjmij stek z lodówki 90 minut przed grillowaniem i osusz papierowym ręcznikiem. Zimny przypali się z wierzchu, zanim środek zdąży się zagrzać."]},
+  {"timer": 40,
+   "en": ["Light the charcoal", "While the meat stands, light a deep bed of charcoal and let it burn for about 40 minutes, until there are no flames and the embers are covered in white ash. Set the grate about 10 cm above them and get it very hot."],
+   "pl": ["Rozpal grill", "Kiedy mięso czeka, rozpal grubą warstwę węgla drzewnego. Po około 40 minutach płomienie znikną, a żar pokryje się białym popiołem. Umieść ruszt mniej więcej 10 cm nad nim i mocno go rozgrzej."]},
+  {"timer": 10,
+   "en": ["Sear both sides", "Lay the steak on the grate, unsalted and without oil. Grill for 5 minutes, without moving it, until a dark crust forms. Turn it once and grill the other side for 5 minutes. Use tongs, not a fork: piercing lets the juice out and can carry bacteria from the surface into the rare centre."],
+   "pl": ["Opiecz z obu stron", "Połóż stek na ruszcie, bez soli i oliwy. Grilluj 5 minut i nie ruszaj, aż zrobi się ciemna skórka. Obróć go raz i grilluj z drugiej strony 5 minut. Używaj szczypiec, a nie widelca. Nakłuty stek traci sok, a bakterie z powierzchni mogą trafić do krwistego środka."]},
+  {"timer": 6,
+   "en": ["Stand it on the bone", "Stand the steak upright on the flat side of the bone, propped with tongs if it wobbles, and grill for about 6 minutes. The bone passes the heat to the meat next to it. Take it off at 48–50°C in the thickest part, away from the bone."],
+   "pl": ["Postaw na kości", "Postaw stek pionowo na płaskiej stronie kości i grilluj około 6 minut. Jeśli się chwieje, przytrzymaj go szczypcami. Kość przekaże ciepło mięsu, które jej dotyka. Zdejmij stek, gdy w najgrubszym miejscu, z dala od kości, ma 48–50°C."]},
+  {"timer": 10,
+   "en": ["Rest and season", "Leave the steak on a warm board for 10 minutes; the centre will climb to about 52–54°C. Now sprinkle both sides with the salt and pepper. Dip the rosemary sprigs in the olive oil and brush them over the meat."],
+   "pl": ["Odstaw i dopraw", "Zostaw stek na ciepłej desce na 10 minut, temperatura w środku dojdzie do około 52–54°C. Dopiero teraz posyp go z obu stron solą i pieprzem. Gałązki rozmarynu zanurz w oliwie i posmaruj nimi mięso jak pędzlem."]},
+  {"timer": null,
+   "en": ["Carve", "Cut the sirloin and the fillet away from the bone, slice both across the grain about 2 cm thick and put them back around the bone. Pour any oil left over the top and serve at once, with lemon wedges for those who like them."],
+   "pl": ["Pokrój", "Odetnij od kości rostbef i polędwicę. Pokrój je w poprzek włókien na plastry grubości około 2 cm i ułóż z powrotem przy kości. Polej resztą oliwy i od razu podaj. Cytryna jest dla chętnych."]}
+ ]
+}

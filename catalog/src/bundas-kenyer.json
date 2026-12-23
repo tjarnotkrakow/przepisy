@@ -1,0 +1,65 @@
+{
+ "slug": "bundas-kenyer",
+ "category": "Starter",
+ "country": "Hungary",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 10, "cook": 15, "rest": 0},
+ "serves": 4,
+ "kcal_est": 650,
+ "en": {
+  "title": "Bundás kenyér",
+  "subtitle": "Savoury Hungarian egg-fried bread with paprika, sour cream and cheese",
+  "cuisine": "Hungarian",
+  "tags": ["breakfast", "eggs", "quick", "budget"],
+  "intro": "The name means bread in a fur coat, and the coat is egg. Hungarians make it from yesterday's loaf for breakfast or a quick supper, and it is always salty, never sweet. A little garlic and paprika often go into the egg; sour cream, grated cheese and spring onion go on top while the slices are still hot.",
+  "chef_tip": "Day-old bread with a dense crumb is best. Fresh bread soaks up too much egg and falls apart, so if yours is fresh, dry the slices in the oven for 5 minutes at 120°C fan.",
+  "make_ahead": "Bundás kenyér is best straight from the pan. Cold slices crisp up again in 6–8 minutes in the oven at 180°C fan.",
+  "pairing": "Black tea with lemon or a glass of kefir, and a few pickled cucumbers.",
+  "inspired_by": "Hungarian family breakfasts"
+ },
+ "pl": {
+  "title": "Bundás kenyér",
+  "subtitle": "Węgierski chleb smażony w jajku z papryką i czosnkiem, z kwaśną śmietaną i serem",
+  "cuisine": "węgierska",
+  "tags": ["na śniadanie", "jajka", "szybkie", "tanie"],
+  "intro": "Po węgiersku to „chleb w futrze”, a futrem jest jajko. Znamy to z własnych domów, tylko że Węgrzy do jajek często dodają czosnek i mieloną paprykę, a kromki zawsze jedzą na słono. Na gorące kromki idzie łyżka kwaśnej śmietany, tarty ser i dymka. Dobry pomysł na wczorajszy chleb, rano albo na szybką kolację.",
+  "chef_tip": "Najlepszy jest wczorajszy chleb o zwartym miąższu. Świeży wypije za dużo jajka i się rozpadnie, więc podsusz kromki 5 minut w piekarniku, w 120°C z termoobiegiem.",
+  "make_ahead": "Smakuje najlepiej prosto z patelni. Zimne kromki odzyskają chrupkość po 6–8 minutach w piekarniku nagrzanym do 180°C z termoobiegiem.",
+  "pairing": "Herbata z cytryną albo kefir, a do pochrupania ogórek konserwowy.",
+  "inspired_by": "domowe śniadania na Węgrzech"
+ },
+ "ingredients": [
+  {"en": "For the bread", "pl": "Chleb", "items": [
+   [8, "", "slices of white bread", "a day old, 1.5–2 cm thick, about 400 g in total", "kromek chleba pszennego", "wczorajszego, grubości 1,5–2 cm, łącznie ok. 400 g"],
+   [5, "", "large eggs", "", "dużych jajek", ""],
+   [100, "ml", "whole milk", "", "mleko 3,2%", ""],
+   [1, "", "garlic clove", "crushed", "ząbek czosnku", "przeciśnięty przez praskę"],
+   [1, "tsp", "sweet paprika", "", "papryka słodka mielona", ""],
+   [1, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [100, "ml", "sunflower oil", "for shallow-frying", "olej słonecznikowy", "do smażenia"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [150, "g", "sour cream", "", "kwaśna śmietana 18%", ""],
+   [100, "g", "mild melting cheese", "such as Gouda or Hungarian trappista, grated", "łagodny żółty ser", "np. gouda albo węgierski trappista, starty"],
+   [4, "", "spring onions", "thinly sliced", "dymki", "cienko pokrojone"]
+  ]}
+ ],
+ "steps": [
+  {"timer": null,
+   "en": ["Beat the eggs", "In a wide, shallow dish beat the eggs with the milk, garlic, paprika and salt until no streaks of egg white are left."],
+   "pl": ["Roztrzep jajka", "W szerokim, płaskim naczyniu roztrzep jajka z mlekiem, czosnkiem, papryką i solą, aż nie będzie widać smug białka."]},
+  {"timer": null,
+   "en": ["Heat the oil", "Pour half the sunflower oil into a large frying pan and heat it over medium heat to about 170°C. A crumb of bread dropped in should sizzle at once."],
+   "pl": ["Rozgrzej olej", "Wlej połowę oleju na dużą patelnię i rozgrzej na średnim ogniu do około 170°C. Wrzucony okruszek chleba powinien od razu zaskwierczeć."]},
+  {"timer": null,
+   "en": ["Dip the slices", "Lay 4 slices of bread in the egg for about 20 seconds on each side, so that they are wet on the outside but do not fall apart. Let the excess drip off. Dip only as many as fit in the pan."],
+   "pl": ["Namocz kromki", "Zanurz 4 kromki w jajkach, po około 20 sekund z każdej strony. Mają dobrze nasiąknąć z wierzchu, ale się nie rozpadać. Daj spłynąć nadmiarowi. Namaczaj tylko tyle kromek, ile zmieści się na patelni."]},
+  {"timer": 12,
+   "en": ["Fry until golden", "Fry for 2–3 minutes on each side, until deep golden and set at the edges. Drain on kitchen paper. Stir the leftover egg, add the rest of the oil to the pan and do the same with the other 4 slices."],
+   "pl": ["Usmaż na złoto", "Smaż po 2–3 minuty z każdej strony, aż będą mocno złote, a jajko na brzegach się zetnie. Odsącz na papierowym ręczniku. Zamieszaj resztę jajek, dolej na patelnię pozostały olej i tak samo usmaż drugie 4 kromki."]},
+  {"timer": null,
+   "en": ["Top and serve", "Spread the hot slices with the sour cream, scatter over the grated cheese and spring onions and eat at once, while the cheese is softening."],
+   "pl": ["Dodaj śmietanę i ser", "Gorące kromki posmaruj śmietaną, posyp serem i dymką. Jedz od razu, gdy ser zaczyna się topić."]}
+ ]
+}

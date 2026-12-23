@@ -1,0 +1,81 @@
+{
+ "slug": "zupa-zoproska",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "vegetarian",
+ "difficulty": "Easy",
+ "time": {"prep": 30, "cook": 55, "rest": 120},
+ "serves": 4,
+ "kcal_est": 410,
+ "en": {
+  "title": "Zoproska (Podhale mushroom and mint soup)",
+  "subtitle": "Dried mushroom soup with a brown butter roux, caraway, mint and small dumplings",
+  "cuisine": "Polish",
+  "tags": ["mushrooms", "christmas", "budget", "winter"],
+  "intro": "Mint in a mushroom soup sounds odd until you try it: it freshens the caraway and the browned flour. The highlanders of Podhale made zoproska in Lent and for Christmas Eve from things that hung or stood in every pantry. The name most likely comes from zaprażka, the browned flour that thickens it.",
+  "chef_tip": "The colour and most of the flavour come from the roux, so give it time. It is ready when it is the shade of a hazelnut shell and smells of toasted bread; any darker and it turns bitter.",
+  "make_ahead": "The soup keeps in the fridge for 3 days without the dumplings. Cook the hałuski fresh, or toss leftover ones in a little butter and store them separately.",
+  "pairing": "Dried-fruit compote on Christmas Eve, or a mild herbal tea.",
+  "inspired_by": "Lenten and Christmas Eve cooking in Podhale"
+ },
+ "pl": {
+  "title": "Zupa zoproska",
+  "subtitle": "Postna zupa grzybowa z Podhala, z miętą, kminkiem i hałuskami",
+  "cuisine": "polska",
+  "tags": ["grzyby", "Boże Narodzenie", "tanie", "zima"],
+  "intro": "Mięta w grzybowej? Wystarczy spróbować: pasuje i do kminku, i do rumianej zasmażki. Zoproskę gotowało się na Podhalu w poście i na Wigilię z tego, co było w każdej chałupie: suszonych grzybów, ziół, masła i mąki. Nazwa pochodzi najpewniej od zaprażki, czyli zasmażki.",
+  "chef_tip": "O kolorze i smaku decyduje zasmażka, więc nie skracaj smażenia. Ma być orzechowa i pachnieć grzanką. Ciemniejsza będzie gorzka.",
+  "make_ahead": "Zupa bez hałusek postoi w lodówce 3 dni. Hałuski ugotuj świeże, a jeśli zostaną, wymieszaj je z odrobiną masła i trzymaj osobno.",
+  "pairing": "Na Wigilię kompot z suszu, na co dzień łagodna herbata ziołowa.",
+  "inspired_by": "postna i wigilijna kuchnia Podhala"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [30, "g", "dried wild mushrooms", "shop-bought, ideally ceps", "suszone grzyby leśne", "kupne, najlepiej borowiki"],
+   [1500, "ml", "water", "", "woda", ""],
+   [2, "", "carrots", "cut into small cubes", "marchewki", "pokrojone w drobną kostkę"],
+   [100, "g", "parsley root", "cut into small cubes", "korzeń pietruszki", "pokrojony w drobną kostkę"],
+   [1, "", "onion", "finely chopped", "cebula", "drobno posiekana"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [1, "tsp", "caraway seeds", "lightly crushed", "kminek", "lekko utłuczony"],
+   [1, "tsp", "dried dill", "", "suszony koperek", ""],
+   [2, "tsp", "dried mint", "", "suszona mięta", ""],
+   [1.5, "tsp", "fine sea salt", "plus more for the dumpling water", "drobna sól morska", "plus sól do gotowania hałusek"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "For the roux", "pl": "Zasmażka", "items": [
+   [50, "g", "unsalted butter", "", "masło", ""],
+   [40, "g", "plain flour", "", "mąka pszenna", ""]
+  ]},
+  {"en": "For the hałuski", "pl": "Hałuski", "items": [
+   [200, "g", "plain flour", "", "mąka pszenna", ""],
+   [1, "", "egg", "", "jajko", ""],
+   [1, "tbsp", "unsalted butter", "melted", "masło", "roztopione"],
+   [100, "ml", "water", "lukewarm, plus more for boiling the hałuski", "woda", "letnia, plus woda do gotowania hałusek"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 120,
+   "en": ["Soak the mushrooms", "Rinse the mushrooms, cover with 500 ml of the water for the soup and leave for 2 hours, or overnight. Lift them out and chop. Strain the liquid through a coffee filter or a fine cloth to catch the sand, and keep it."],
+   "pl": ["Namocz grzyby", "Grzyby opłucz, zalej 500 ml wody odmierzonej na zupę i zostaw na 2 godziny albo na całą noc. Wyjmij je i posiekaj. Wodę przecedź przez filtr do kawy lub gęste płótno, żeby pozbyć się piasku. Będzie potrzebna do zupy."]},
+  {"timer": 35,
+   "en": ["Cook the soup", "Put the mushrooms and their liquid in a large pan with the remaining 1000 ml of water, the carrots, parsley root, onion, bay leaves, allspice, caraway, dill and 1 tsp salt. Bring to the boil and simmer, partly covered, for 35 minutes, until the mushrooms are tender."],
+   "pl": ["Ugotuj zupę", "Grzyby wrzuć do dużego garnka, wlej wodę z moczenia i pozostałe 1000 ml wody. Dodaj marchewki, pietruszkę, cebulę, liście laurowe, ziele angielskie, kminek, koperek i 1 łyżeczkę soli. Zagotuj i gotuj na małym ogniu pod uchyloną pokrywką 35 minut, aż grzyby będą miękkie."]},
+  {"timer": null,
+   "en": ["Mix the dumpling dough", "Beat the egg with the lukewarm water, melted butter and the remaining salt. Stir into the 200 g of flour with a wooden spoon until you have a thick, sticky dough that pulls away from the bowl in strands. Leave it while the soup cooks."],
+   "pl": ["Zrób ciasto na hałuski", "Roztrzep jajko z letnią wodą, roztopionym masłem i resztą soli. Wlej do 200 g mąki i wyrób drewnianą łyżką na gęste, klejące ciasto, które ciągnie się za łyżką. Niech odpocznie, dopóki zupa się gotuje."]},
+  {"timer": 8,
+   "en": ["Brown the roux", "Melt the 50 g of butter in a small pan, add the 40 g of flour and stir over medium-low heat for about 8 minutes, until hazelnut brown. Take off the heat and whisk in two ladlefuls of soup, one after the other, until smooth."],
+   "pl": ["Zrumień zasmażkę", "W małym rondelku roztop 50 g masła, wsyp 40 g mąki i smaż na niedużym ogniu około 8 minut, cały czas mieszając, aż zasmażka będzie orzechowa. Zdejmij z ognia i rozprowadź dwiema chochlami zupy, dodawanymi po jednej, żeby nie było grudek."]},
+  {"timer": 5,
+   "en": ["Thicken and add the mint", "Stir the roux into the soup, add the mint and simmer for 5 minutes. Remove the bay leaves and allspice, then season with pepper and more salt if needed."],
+   "pl": ["Zagęść i dodaj miętę", "Wlej zasmażkę do zupy, wsyp miętę i gotuj jeszcze 5 minut. Wyłów liście laurowe i ziele angielskie, dopraw pieprzem i w razie potrzeby solą."]},
+  {"timer": 4,
+   "en": ["Cook the hałuski", "Bring a wide pan of salted water to the boil. Dip a teaspoon in the water and drop in pieces of dough the size of a hazelnut. When they float, cook for another 3–4 minutes, then lift out with a slotted spoon."],
+   "pl": ["Ugotuj hałuski", "W szerokim garnku zagotuj osoloną wodę. Łyżeczką maczaną we wrzątku nabieraj ciasto i wrzucaj kluseczki wielkości orzecha laskowego. Gdy wypłyną, gotuj je jeszcze 3–4 minuty, potem wyjmij łyżką cedzakową."]},
+  {"timer": null,
+   "en": ["Serve", "Divide the hałuski between four bowls and pour over the hot soup. If you have no time for dumplings, serve it with boiled potatoes, which is just as traditional."],
+   "pl": ["Podaj", "Rozłóż hałuski do czterech talerzy i zalej gorącą zupą. Nie masz czasu na kluski? Podaj ją z ziemniakami z wody, tak też się ją jada."]}
+ ]
+}

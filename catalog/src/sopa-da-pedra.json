@@ -1,0 +1,79 @@
+{
+ "slug": "sopa-da-pedra",
+ "category": "Soup",
+ "country": "Portugal",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 150, "rest": 720},
+ "serves": 8,
+ "kcal_est": 570,
+ "en": {
+  "title": "Sopa da Pedra",
+  "subtitle": "Portuguese “stone soup” with red beans, pork and sausages",
+  "cuisine": "Portuguese",
+  "tags": ["pork", "beans", "chowder", "winter"],
+  "intro": "A hungry friar knocks on a door and offers to make soup from a stone; all he asks for is a pinch of salt, a few potatoes and perhaps a bit of sausage. The tale is told in many countries, but the town of Almeirim turned it into a real dish, and restaurants there still put a clean stone in the bowl. Without the stone it is a thick bean soup with pork, potatoes and plenty of coriander, enough for the whole dinner.",
+  "chef_tip": "Portuguese morcela is a firm smoked blood sausage. Kaszanka is the nearest thing in Poland, but it would fall apart in the soup, so fry it and lay it on top. A mild smoked sausage with ½ tsp of smoked paprika can stand in for chouriço. If you want the stone, scald it and add it to the bowl only; never boil it.",
+  "make_ahead": "The soup is even better the next day and keeps for 3 days in the fridge. It thickens, so loosen it with water, and add the black pudding and coriander fresh.",
+  "pairing": "A sturdy red from the Tejo region, and wheat bread.",
+  "inspired_by": "taverns of Almeirim in the Ribatejo"
+ },
+ "pl": {
+  "title": "Sopa da pedra",
+  "subtitle": "Portugalska „zupa z kamienia”: czerwona fasola, wieprzowina, kiełbasa i ziemniaki",
+  "cuisine": "portugalska",
+  "tags": ["wieprzowina", "strączki", "gęsta zupa", "zima"],
+  "intro": "Głodny zakonnik puka do drzwi i obiecuje ugotować zupę z kamienia. Prosi tylko o szczyptę soli, kilka ziemniaków i może kawałek kiełbasy. Bajkę zna pół Europy, ale w miasteczku Almeirim zrobiono z niej prawdziwe danie i do dziś w tamtejszych restauracjach na dnie miski leży czysty kamień. Zupa jest gęsta od fasoli, z wieprzowiną i mnóstwem kolendry, i spokojnie wystarcza za cały obiad.",
+  "chef_tip": "Portugalska morcela to zwarta, wędzona kiełbasa z krwi. Najbliżej jej do kaszanki, ale ta rozpadłaby się w garnku, dlatego smażymy ją osobno. Chouriço możesz zastąpić łagodną kiełbasą wędzoną i ½ łyżeczki wędzonej papryki. Jeśli chcesz podać zupę z kamieniem, wyparz go i włóż dopiero do miski, nie gotuj.",
+  "make_ahead": "Następnego dnia zupa jest jeszcze lepsza, a w lodówce postoi 3 dni. Zgęstnieje, więc przy odgrzewaniu dolej wody. Kaszankę usmaż i kolendrę posiekaj tuż przed podaniem.",
+  "pairing": "Konkretne czerwone wino z regionu Tejo i pszenny chleb.",
+  "inspired_by": "tawerny w Almeirim w regionie Ribatejo"
+ },
+ "ingredients": [
+  {"en": "Beans and pork", "pl": "Fasola i mięso", "items": [
+   [400, "g", "dried red kidney beans", "", "czerwona fasola sucha", ""],
+   [1500, "ml", "cold water", "for soaking", "zimna woda", "do namoczenia fasoli"],
+   [1, "", "pig's ear", "cleaned, about 250 g", "ucho wieprzowe", "oczyszczone, ok. 250 g"],
+   [250, "g", "pork belly", "skinless, in one piece", "surowy boczek", "bez skóry, w jednym kawałku"],
+   [1, "tbsp", "coarse sea salt", "", "gruba sól morska", ""]
+  ]},
+  {"en": "Soup", "pl": "Zupa", "items": [
+   [3, "tbsp", "olive oil", "", "oliwa z oliwek", ""],
+   [2, "", "onions", "finely chopped", "cebule", "drobno posiekane"],
+   [4, "", "garlic cloves", "chopped", "ząbki czosnku", "posiekane"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [2500, "ml", "water", "", "woda", ""],
+   [150, "g", "chouriço", "in one piece", "chouriço", "portugalska wędzona kiełbasa z papryką, w kawałku"],
+   [600, "g", "potatoes", "peeled, in 2 cm cubes", "ziemniaki", "obrane, w kostce 2 cm"]
+  ]},
+  {"en": "To finish", "pl": "Na koniec", "items": [
+   [150, "g", "black pudding", "or morcela, in 1.5 cm slices", "kaszanka", "albo morcela, w plastrach grubości 1,5 cm"],
+   [30, "g", "fresh coriander", "chopped", "świeża kolendra", "posiekana"],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "freshly ground black pepper", "to taste", "świeżo mielony czarny pieprz", "do smaku"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the beans, salt the pork", "The evening before, cover the beans with the cold water and leave for 12 hours. Rub the ear and the pork belly with the coarse salt and keep them covered in the fridge for the same time."],
+   "pl": ["Namocz fasolę, nasól mięso", "Wieczorem zalej fasolę zimną wodą i zostaw na 12 godzin. Ucho i boczek natrzyj grubą solą, przykryj i wstaw na ten sam czas do lodówki."]},
+  {"timer": 10,
+   "en": ["Boil the beans hard", "Drain the beans and rinse the salt off the meat. In a large pan soften the onions in 2 tbsp olive oil for 5 minutes, then add the garlic, bay leaves, beans, ear, pork belly and 2500 ml fresh water. Boil hard for 10 minutes, skimming; raw kidney beans contain a toxin that only a proper boil destroys."],
+   "pl": ["Zagotuj mocno fasolę", "Odcedź fasolę, a mięso opłucz z soli. W dużym garnku szklij cebulę na 2 łyżkach oliwy przez 5 minut. Dodaj czosnek, liście laurowe, fasolę, ucho i boczek, wlej 2500 ml świeżej wody. Gotuj 10 minut na dużym ogniu i zbieraj pianę. Nie skracaj tego czasu: czerwona fasola zawiera toksynę, którą niszczy dopiero mocne gotowanie."]},
+  {"timer": 80,
+   "en": ["Simmer until almost soft", "Lower the heat, half cover the pan and simmer for 80 minutes, until the beans are almost soft. Top up with hot water if they start to show above the surface."],
+   "pl": ["Gotuj prawie do miękkości", "Zmniejsz ogień i gotuj pod uchyloną pokrywką 80 minut, aż fasola będzie prawie miękka. Gdy zacznie wystawać nad powierzchnię, dolej gorącej wody."]},
+  {"timer": 25,
+   "en": ["Cook the sausage", "Prick the chouriço in a few places, add it to the pan and cook for 25 minutes. Take out the sausage, ear and pork belly. The meat should be tender enough to pull apart with a fork."],
+   "pl": ["Dodaj kiełbasę", "Nakłuj chouriço w kilku miejscach, włóż do zupy i gotuj 25 minut. Wyjmij kiełbasę, ucho i boczek. Mięso ma być tak miękkie, żeby dało się rozerwać widelcem."]},
+  {"timer": 20,
+   "en": ["Thicken and add the potatoes", "Fish out the bay leaves. Lift out two ladlefuls of beans, mash them to a paste and stir back in. Add the potatoes and cook for 20 minutes, until they are soft and the soup is thick."],
+   "pl": ["Zagęść i dodaj ziemniaki", "Wyłów liście laurowe. Wyjmij dwie chochle fasoli, rozgnieć na papkę i wmieszaj z powrotem. Dodaj ziemniaki i gotuj 20 minut, aż zmiękną, a zupa zgęstnieje."]},
+  {"timer": 6,
+   "en": ["Fry the black pudding", "Cut the ear into thin strips, the belly into cubes and the chouriço into slices. Fry the black pudding in the remaining 1 tbsp olive oil for 2–3 minutes on each side, until crusty and hot all the way through."],
+   "pl": ["Usmaż kaszankę", "Pokrój ucho w cienkie paski, boczek w kostkę, a chouriço w plasterki. Kaszankę smaż na pozostałej 1 łyżce oliwy po 2–3 minuty z każdej strony, aż będzie chrupiąca z wierzchu i gorąca w środku."]},
+  {"timer": 5,
+   "en": ["Season and serve", "Return the ear and belly to the pan and heat for 5 minutes. Stir in most of the coriander, taste, then add salt and pepper. Ladle into bowls and top with the chouriço, black pudding and the rest of the coriander."],
+   "pl": ["Dopraw i podaj", "Włóż ucho i boczek do zupy i podgrzewaj 5 minut. Wmieszaj większość kolendry, spróbuj i dopiero teraz dopraw solą i pieprzem. Rozlej do misek, na wierzchu ułóż chouriço i kaszankę, posyp resztą kolendry."]}
+ ]
+}

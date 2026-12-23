@@ -1,0 +1,76 @@
+{
+ "slug": "zupa-fasolowa",
+ "category": "Soup",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Easy",
+ "time": {"prep": 20, "cook": 110, "rest": 720},
+ "serves": 6,
+ "kcal_est": 510,
+ "en": {
+  "title": "Polish white bean soup",
+  "subtitle": "Dried beans, smoked bacon and potatoes, lightly thickened with a roux",
+  "cuisine": "Polish",
+  "tags": ["beans", "comfort food", "budget", "chowder"],
+  "intro": "Some of the beans stay whole and some break up and thicken the pot, which is how a home bean soup should be. Smoked bacon cooks along with them, and marjoram and garlic go in at the end. The spoonful of vinegar and teaspoon of sugar come from Kuyavia, where bean soup is meant to be slightly sweet and sour.",
+  "chef_tip": "Keep salt and vinegar back until the beans are soft, because acid in particular keeps them hard. Old beans may need another 30 minutes, so buy a fresh packet.",
+  "make_ahead": "It keeps for 3 days in the fridge and thickens a good deal. Let it down with hot water when you reheat it.",
+  "pairing": "Country bread, with bread kvass or a light lager.",
+  "inspired_by": "home cooking in Kuyavia"
+ },
+ "pl": {
+  "title": "Zupa fasolowa",
+  "subtitle": "Biała fasola z wędzonym boczkiem, ziemniakami i lekką zasmażką",
+  "cuisine": "polska",
+  "tags": ["strączki", "comfort food", "tanie", "gęsta zupa"],
+  "intro": "Część fasoli zostaje w całości, część się rozgotowuje i zagęszcza zupę. Boczek gotuje się razem z nią w jednym kawałku, więc wywar robi się sam. Pomidorów tu nie ma, to nie fasolka po bretońsku. Łyżka octu i łyżeczka cukru na koniec to sposób z Kujaw, gdzie fasolową lubią lekko słodko-kwaśną.",
+  "chef_tip": "Z solą i octem poczekaj, aż fasola zmięknie. Zwłaszcza kwas sprawia, że zostaje twarda. Stara fasola potrafi gotować się o 30 minut dłużej, więc sprawdź datę na opakowaniu.",
+  "make_ahead": "W lodówce postoi 3 dni i mocno zgęstnieje. Przy odgrzewaniu dolej gorącej wody.",
+  "pairing": "Wiejski chleb, do picia kwas chlebowy albo jasne piwo.",
+  "inspired_by": "kuchnia domowa Kujaw"
+ },
+ "ingredients": [
+  {"en": "For the soup", "pl": "Zupa", "items": [
+   [400, "g", "dried white beans", "medium-sized", "biała fasola sucha", "średnia"],
+   [1500, "ml", "cold water", "for soaking", "zimna woda", "do namoczenia"],
+   [2200, "ml", "water", "for cooking", "woda", "do gotowania"],
+   [250, "g", "smoked bacon", "in one piece", "wędzony boczek", "w kawałku"],
+   [3, "", "bay leaves", "", "liście laurowe", ""],
+   [5, "", "allspice berries", "", "ziaren ziela angielskiego", ""],
+   [2, "", "carrots", "about 80 g each, sliced", "marchewki", "po ok. 80 g, w plasterkach"],
+   [80, "g", "parsley root", "or parsnip, sliced", "korzeń pietruszki", "w plasterkach"],
+   [400, "g", "potatoes", "in 1.5 cm cubes", "ziemniaki", "w kostce 1,5 cm"],
+   [3, "", "garlic cloves", "crushed", "ząbki czosnku", "przeciśnięte przez praskę"],
+   [1, "tbsp", "dried marjoram", "", "suszony majeranek", ""],
+   [1, "tbsp", "white vinegar", "10%, or to taste", "ocet spirytusowy", "10%, albo do smaku"],
+   [1, "tsp", "granulated sugar", "", "cukier", ""],
+   [null, "", "fine sea salt", "to taste", "drobna sól morska", "do smaku"],
+   [null, "", "black pepper", "to taste", "czarny pieprz mielony", "do smaku"]
+  ]},
+  {"en": "For the roux", "pl": "Zasmażka", "items": [
+   [30, "g", "unsalted butter", "or lard", "masło", "albo smalec"],
+   [1, "", "onion", "about 120 g, finely diced", "cebula", "ok. 120 g, drobno posiekana"],
+   [2, "tbsp", "plain flour", "level", "mąka pszenna", "płaskie"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 720,
+   "en": ["Soak the beans", "Rinse the beans, cover them with the 1500 ml of cold water and leave overnight, for about 12 hours. Drain and throw the soaking water away."],
+   "pl": ["Namocz fasolę", "Opłucz fasolę, zalej 1500 ml zimnej wody i zostaw na noc, na około 12 godzin. Odcedź i wylej wodę z moczenia."]},
+  {"timer": 70,
+   "en": ["Cook the beans with the bacon", "Put the beans in a large pot with the 2200 ml of fresh water, boil hard for 10 minutes and skim. Add the bacon, bay leaves and allspice, turn the heat down and simmer, partly covered, for 60 minutes, until the beans are almost soft."],
+   "pl": ["Ugotuj fasolę z boczkiem", "Zalej fasolę w dużym garnku 2200 ml świeżej wody. Gotuj 10 minut na dużym ogniu i zbierz pianę. Włóż boczek, liście laurowe i ziele angielskie, zmniejsz ogień. Gotuj pod uchyloną pokrywką jeszcze 60 minut, aż fasola będzie prawie miękka."]},
+  {"timer": 20,
+   "en": ["Add the vegetables", "Take out the bacon. Add the carrots, parsley root and potatoes and cook for 20 minutes, until everything is tender and some of the beans have burst."],
+   "pl": ["Dodaj warzywa", "Wyjmij boczek. Wrzuć marchewki, pietruszkę i ziemniaki i gotuj 20 minut. Warzywa mają być miękkie, a część fasoli powinna popękać."]},
+  {"timer": 10,
+   "en": ["Make the roux", "Meanwhile, melt the butter in a frying pan and soften the onion for 8 minutes. Sprinkle in the flour and stir for 2 minutes, until pale gold. Take off the heat and stir in a ladleful of the broth until smooth."],
+   "pl": ["Zrób zasmażkę", "Tymczasem rozpuść na patelni masło i smaż cebulę 8 minut, aż zmięknie. Wsyp mąkę i mieszaj 2 minuty na jasnozłoty kolor. Zdejmij z ognia i rozprowadź na gładko chochlą wywaru."]},
+  {"timer": 5,
+   "en": ["Thicken the soup", "Dice the bacon and return it to the pot. Stir in the roux and simmer for 5 minutes, until the soup is lightly thickened and no longer tastes of flour."],
+   "pl": ["Zagęść zupę", "Boczek pokrój w kostkę i włóż z powrotem do garnka. Wlej zasmażkę, wymieszaj i gotuj 5 minut na małym ogniu, aż zupa lekko zgęstnieje i nie będzie czuć mąki."]},
+  {"timer": null,
+   "en": ["Season", "Add the garlic, marjoram, vinegar and sugar. Take out the bay leaves and allspice, then season with salt and pepper. Leave the soup to stand for a few minutes before serving."],
+   "pl": ["Dopraw", "Dodaj czosnek, majeranek, ocet i cukier. Wyjmij liście laurowe i ziele angielskie, dopraw solą i pieprzem. Zanim podasz, daj zupie postać kilka minut pod przykryciem."]}
+ ]
+}

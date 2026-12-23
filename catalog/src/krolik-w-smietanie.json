@@ -1,0 +1,77 @@
+{
+ "slug": "krolik-w-smietanie",
+ "category": "Main",
+ "country": "Poland",
+ "diet": "classic",
+ "difficulty": "Medium",
+ "time": {"prep": 30, "cook": 105, "rest": 480},
+ "serves": 4,
+ "kcal_est": 740,
+ "en": {
+  "title": "Rabbit in sour cream sauce",
+  "subtitle": "Farmed rabbit soaked in buttermilk and braised with marjoram, carrots and onion",
+  "cuisine": "Polish",
+  "tags": ["stew", "sauce", "family dinner"],
+  "intro": "Rabbit is very lean, so it needs moisture and patience more than heat. A night in buttermilk makes the meat tender and tames its smell, a gentle braise with onion and marjoram does the rest, and sour cream turns the cooking liquid into a pale, slightly tart sauce. There should be enough of it to flood the potatoes.",
+  "chef_tip": "Put the saddle in half an hour after the legs. It is the leanest part, and it is usually the one that ends up dry.",
+  "make_ahead": "Braise the rabbit a day ahead but leave out the cream. Reheat it slowly in its sauce, check that it is hot to the bone, and only then stir in the cream.",
+  "pairing": "A dry white wine, such as a Polish solaris, or a light wheat beer.",
+  "inspired_by": "Polish farmhouse cooking"
+ },
+ "pl": {
+  "title": "Królik w śmietanie",
+  "subtitle": "Moczony w maślance, duszony z marchewką, cebulą i majerankiem",
+  "cuisine": "polska",
+  "tags": ["gulasz", "z sosem", "rodzinny obiad"],
+  "intro": "Królik jest chudy, więc łatwo go wysuszyć. Noc w maślance zmiękcza mięso i łagodzi jego zapach, a potem wystarczy dusić je powoli z cebulą i majerankiem. Śmietana trafia do garnka na końcu i sos robi się jasny, lekko kwaskowy. Ma go być dużo, tak żeby starczyło i do mięsa, i do ziemniaków.",
+  "chef_tip": "Comber włóż do garnka pół godziny po udkach. Jest najchudszy i to on najczęściej wychodzi suchy.",
+  "make_ahead": "Królika możesz udusić dzień wcześniej, ale jeszcze bez śmietany. Podgrzej go powoli w sosie, sprawdź, czy jest gorący aż do kości, i dopiero wtedy dodaj śmietanę.",
+  "pairing": "Wytrawne białe wino, na przykład polski solaris, albo lekkie piwo pszeniczne.",
+  "inspired_by": "polska kuchnia wiejska"
+ },
+ "ingredients": [
+  {"en": "For the rabbit", "pl": "Królik", "items": [
+   [1500, "g", "rabbit", "farmed, cut into 6–8 pieces", "królik", "hodowlany, podzielony na 6–8 części"],
+   [750, "ml", "buttermilk", "for soaking", "maślanka", "do moczenia"],
+   [1.5, "tsp", "fine sea salt", "", "drobna sól morska", ""],
+   [0.5, "tsp", "black pepper", "", "czarny pieprz mielony", ""],
+   [3, "tbsp", "plain flour", "", "mąka pszenna", ""],
+   [30, "g", "clarified butter", "", "masło klarowane", ""]
+  ]},
+  {"en": "For the sauce", "pl": "Sos", "items": [
+   [2, "", "onions", "cut into half-moons", "cebule", "pokrojone w piórka"],
+   [3, "", "garlic cloves", "sliced", "ząbki czosnku", "pokrojone w plasterki"],
+   [2, "", "carrots", "sliced", "marchewki", "pokrojone w plasterki"],
+   [500, "ml", "chicken stock", "lightly salted", "bulion drobiowy", "lekko solony"],
+   [2, "", "bay leaves", "", "liście laurowe", ""],
+   [4, "", "allspice berries", "", "ziarna ziela angielskiego", ""],
+   [2, "tsp", "dried marjoram", "", "suszony majeranek", ""],
+   [200, "g", "sour cream", "at room temperature", "kwaśna śmietana 18%", "w temperaturze pokojowej"],
+   [10, "g", "flat-leaf parsley", "chopped", "natka pietruszki", "posiekana"]
+  ]},
+  {"en": "To serve", "pl": "Do podania", "items": [
+   [1000, "g", "potatoes", "peeled, in large pieces; or kopytka", "ziemniaki", "obrane, w dużych kawałkach; można podać kopytka"],
+   [1, "tsp", "fine sea salt", "for the potato water", "drobna sól morska", "do gotowania ziemniaków"]
+  ]}
+ ],
+ "steps": [
+  {"timer": 480,
+   "en": ["Soak the rabbit", "Put the rabbit pieces in a bowl and cover with the buttermilk. Leave in the fridge for 8 hours or overnight. Throw the buttermilk away and dry the meat well with kitchen paper."],
+   "pl": ["Zamocz królika", "Kawałki królika włóż do miski, zalej maślanką i wstaw do lodówki na 8 godzin, najwygodniej na noc. Potem maślankę wylej, a mięso dokładnie osusz ręcznikiem papierowym."]},
+  {"timer": 12,
+   "en": ["Brown the meat", "Season the rabbit with 1.5 tsp of salt and the pepper and dust it with 2 tbsp of the flour. Heat the clarified butter in a wide, heavy pan and brown the pieces in two batches over medium heat, about 6 minutes per batch. Set aside."],
+   "pl": ["Obsmaż mięso", "Królika dopraw 1,5 łyżeczki soli i pieprzem, oprósz 2 łyżkami mąki. W szerokim garnku z grubym dnem rozgrzej masło klarowane i zrumień mięso na średnim ogniu w dwóch partiach, każdą około 6 minut. Odłóż na talerz."]},
+  {"timer": 8,
+   "en": ["Soften the vegetables", "Fry the onions in the same fat for 5 minutes. Add the carrots and garlic and fry for 3 minutes. Pour in the stock and scrape up everything stuck to the bottom. Add the bay leaves, allspice and marjoram."],
+   "pl": ["Podsmaż warzywa", "Na tym samym tłuszczu smaż cebulę 5 minut, aż się zeszkli. Dorzuć marchewkę i czosnek, smaż jeszcze 3 minuty. Wlej bulion i zeskrob z dna to, co przywarło. Dodaj liście laurowe, ziele angielskie i majeranek."]},
+  {"timer": 75,
+   "en": ["Braise slowly", "Return the legs and shoulders to the pan, cover and simmer very gently for 30 minutes. Add the saddle and braise for another 45 minutes. The meat should give way to a fork and reach at least 74°C at the bone. Add a little hot water if the liquid falls below half the height of the meat."],
+   "pl": ["Duś na małym ogniu", "Włóż do garnka udka i łopatki, przykryj i duś 30 minut na małym ogniu. Dołóż comber i duś kolejne 45 minut. Mięso ma być miękkie pod widelcem, a przy kości mieć co najmniej 74°C. Gdy płynu jest mniej niż do połowy wysokości mięsa, dolej trochę gorącej wody."]},
+  {"timer": 20,
+   "en": ["Boil the potatoes", "About 25 minutes before the rabbit is ready, put the potatoes in a pan, cover with cold water, add 1 tsp of salt and bring to the boil. Cook for 20 minutes, until tender, and drain."],
+   "pl": ["Ugotuj ziemniaki", "Mniej więcej 25 minut przed końcem duszenia zalej ziemniaki zimną wodą, wsyp 1 łyżeczkę soli i zagotuj. Gotuj 20 minut do miękkości i odcedź."]},
+  {"timer": 5,
+   "en": ["Finish with sour cream", "Lift the meat onto a warm dish. Whisk the sour cream with the last 1 tbsp of flour and a ladleful of hot sauce, then stir it into the pan. Simmer gently for 5 minutes, until the sauce coats a spoon. Return the rabbit, scatter with parsley and serve with the potatoes."],
+   "pl": ["Zabiel sos", "Wyjmij mięso na podgrzany półmisek. Śmietanę wymieszaj z pozostałą 1 łyżką mąki, zahartuj chochlą gorącego sosu i wlej do garnka. Gotuj 5 minut na małym ogniu, aż sos lekko zgęstnieje. Włóż z powrotem królika, posyp natką i podaj z ziemniakami."]}
+ ]
+}
