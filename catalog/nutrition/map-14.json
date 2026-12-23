@@ -317,7 +317,7 @@
   "fdc": 167839
  },
  "pork neck": {
-  "fdc": 167849
+  "fdc": 167843
  },
  "pork skin": {
   "fdc": null,
@@ -389,7 +389,8 @@
  },
  "prošek": {
   "fdc": 173176,
-  "ml_g": 1.04
+  "ml_g": 1.04,
+  "alcohol": true
  },
  "prunes": {
   "fdc": 168162
@@ -398,7 +399,14 @@
   "fdc": 168879
  },
  "puff pastry": {
-  "fdc": 172790
+  "custom": {
+   "kcal": 395,
+   "protein": 5.7,
+   "carbs": 37,
+   "sugar": 1.5,
+   "fat": 25,
+   "fibre": 1.8
+  }
  },
  "puffed rice": {
   "fdc": 171651

@@ -15,7 +15,8 @@
  },
  "pomegranate": {
   "fdc": 169134,
-  "piece_g": 140
+  "piece_g": 250,
+  "eaten": 0.56
  },
  "pomegranate molasses": {
   "fdc": null,
@@ -27,7 +28,8 @@
    "fat": 0.1,
    "fibre": 0
   },
-  "tbsp_g": 21
+  "tbsp_g": 21,
+  "ml_g": 1.35
  },
  "pomegranate seeds": {
   "fdc": 169134
@@ -94,7 +96,8 @@
   "eaten": 0.15
  },
  "pork ribs": {
-  "fdc": 168376
+  "fdc": 167853,
+  "eaten": 0.65
  },
  "pork sausage meat": {
   "fdc": 171631
@@ -194,7 +197,8 @@
  },
  "rapeseed oil": {
   "fdc": 172336,
-  "tbsp_g": 13.5
+  "tbsp_g": 13.5,
+  "ml_g": 0.92
  },
  "ras el hanout": {
   "fdc": null,
@@ -209,7 +213,8 @@
   "tbsp_g": 6.5
  },
  "raspberry jam": {
-  "fdc": 169641
+  "fdc": 169641,
+  "tbsp_g": 20
  },
  "raw almonds": {
   "fdc": 170567
@@ -232,7 +237,7 @@
  },
  "raw shell-on prawns": {
   "fdc": 175179,
-  "eaten": 0.8
+  "eaten": 0.5
  },
  "raw tiger prawns": {
   "fdc": 175179,
@@ -391,7 +396,7 @@
   "tbsp_g": 15
  },
  "rich chicken broth": {
-  "fdc": 172884,
+  "fdc": 172883,
   "ml_g": 1.0
  },
  "ripe avocados": {
@@ -571,14 +576,28 @@
   "fdc": 168287
  },
  "salted herring fillets": {
-  "fdc": 175118,
-  "piece_g": 50
+  "piece_g": 50,
+  "custom": {
+   "kcal": 217,
+   "protein": 19.8,
+   "carbs": 0,
+   "sugar": 0,
+   "fat": 15.4,
+   "fibre": 0
+  }
  },
  "salted or pickled herring fillets": {
-  "fdc": 175118
+  "custom": {
+   "kcal": 217,
+   "protein": 19.8,
+   "carbs": 0,
+   "sugar": 0,
+   "fat": 15.4,
+   "fibre": 0
+  }
  },
  "salted pork": {
-  "fdc": 168287,
+  "fdc": 168277,
   "eaten": 0.9
  },
  "sambal": {
@@ -729,8 +748,15 @@
   "fdc": 170851
  },
  "sheet all-butter puff pastry": {
-  "fdc": 172790,
-  "piece_g": 300
+  "piece_g": 300,
+  "custom": {
+   "kcal": 395,
+   "protein": 5.7,
+   "carbs": 37,
+   "sugar": 1.5,
+   "fat": 25,
+   "fibre": 1.8
+  }
  },
  "sheets of filo pastry": {
   "fdc": 172791,
@@ -858,11 +884,11 @@
   "piece_g": 30
  },
  "slices of white bread": {
-  "fdc": 167532,
+  "fdc": 174924,
   "piece_g": 25
  },
  "slices of white sandwich bread": {
-  "fdc": 167532,
+  "fdc": 174924,
   "piece_g": 25
  },
  "slices prosciutto": {
@@ -962,7 +988,8 @@
   "tbsp_g": 7
  },
  "smoked pork ribs": {
-  "fdc": 168376
+  "fdc": 167853,
+  "eaten": 0.65
  },
  "smoked pork shoulder": {
   "fdc": 167843

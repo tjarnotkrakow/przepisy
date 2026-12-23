@@ -10,8 +10,31 @@ for f in sorted(here.glob("map-*.json")): MAP.update({k.lower().strip(): v for k
 FAT = re.compile(r"\b(oil|lard|ghee|dripping|shortening|butter)\b", re.I)
 NOTE_G = re.compile(r"(\d+(?:\.\d+)?)\s*g\b")
 FRY = re.compile(r"fry|frying", re.I)
-# (recipe, ingredient) -> share really eaten, where it differs from the usual use of that ingredient
-EATEN = {("tonkotsu-ramen", "pork back fat"): 0.3, ("krolik-w-smietanie", "buttermilk"): 0.05}   # simmered for broth; soak poured away
+# Corrections per recipe where the usual rules are wrong: {"slug": {"ingredient|qty unit": value, "alcohol kept": 0.2}}. The value is
+#   - grams really eaten in the whole recipe (frying oil, marinades and brines poured away, syrup left in the pan, fat skimmed off), or
+#   - {"as": food, "g": grams} (or a list of these) when the food differs from the map entry too: "food" is a USDA id or a name
+#     from the maps, e.g. {"as": 173619, "g": 560} for chicken legs whose skin is thrown away.
+# "alcohol kept" is the share of the alcohol that is left after cooking (USDA retention factors: 15 min 40%, 30 min 35%, 1 h 25%,
+# 1.5 h 20%, 2 h 10%, 2.5 h 5%); without it all of it counts. build.py reports keys that match nothing.
+EATEN = json.loads((here / "eaten.json").read_text()) if (here / "eaten.json").exists() else {}
+
+
+def food(m): return USDA[m["fdc"]] if m.get("fdc") else m["custom"]
+
+
+def parts(value, m):
+    """[(food values, grams)] of one eaten.json value."""
+    if isinstance(value, (int, float)): return [(food(m), value)]
+    return [(USDA[v["as"]] if isinstance(v["as"], int) else food(MAP[v["as"]]), v["g"]) for v in (value if isinstance(value, list) else [value])]
+
+
+def unused_keys(r):
+    """Keys of eaten.json that match no line of the recipe (a typo, or the line was changed)."""
+    keys = {line_key(q, u, name) for g in r["ingredients"] for q, u, name, *_ in g["items"]} | {"alcohol kept"}
+    return sorted(set(EATEN.get(r["slug"], {})) - keys)
+
+
+def line_key(q, u, name): return f"{name.lower().strip()}|{'' if q is None else format(q, 'g')} {u}".strip()
 
 
 def note_grams(q, note):
@@ -41,12 +64,20 @@ def nutrition(r, detail=False):
         for q, u, name, note, *_ in g["items"]:
             k = name.lower().strip(); m = MAP.get(k)
             if not m: missing.add(k); continue
-            w = grams(q, u, note, m) * EATEN.get((r["slug"], k), m.get("eaten", 1))
-            # deep or shallow frying in a lot of fat: only part is absorbed by the food
-            if FAT.search(k) and FRY.search(f"{k} {note} {g['en']}") and w >= 150: w *= 0.12
-            per = USDA[m["fdc"]] if m.get("fdc") else m["custom"]
-            for x in KEYS: tot[x] += w * per[x] / 100
-            rows.append((round(w * per["kcal"] / 100), round(w), k))
+            fix = EATEN.get(r["slug"], {}); own = fix.get(line_key(q, u, name))
+            if own is not None: eaten = parts(own, m)
+            else:
+                w = grams(q, u, note, m) * m.get("eaten", 1)
+                # deep or shallow frying in a lot of fat: only part is absorbed by the food
+                if FAT.search(k) and FRY.search(f"{k} {note} {g['en']}") and w >= 150: w *= 0.12
+                eaten = [(food(m), w)]
+            kcal = 0
+            for per, w in eaten:
+                for x in KEYS: tot[x] += w * per[x] / 100
+                boiled_off = max(0, per["kcal"] - 4 * per["protein"] - 4 * per["carbs"] - 9 * per["fat"]) * (1 - fix.get("alcohol kept", 1)) if m.get("alcohol") else 0
+                tot["kcal"] -= w * boiled_off / 100
+                kcal += w * (per["kcal"] - boiled_off) / 100
+            rows.append((round(kcal), round(sum(w for _, w in eaten)), k))
     s = r["serves"] or 1
     out = {x: round(tot[x] / s) if x == "kcal" else round(tot[x] / s, 1) for x in KEYS}
     return (out, missing, sorted(rows, reverse=True)) if detail else (out, missing)

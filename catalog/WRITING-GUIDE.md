@@ -95,11 +95,11 @@ Kalki i dziwolągi, których nie wolno użyć:
   zasmażka, zawiesina z mąki, wyrobić / zagnieść, odstawić do wyrośnięcia, zwinąć w rulon, mocno rozgrzana patelnia, mały / średni / duży ogień, gotować „na małym ogniu, tak żeby tylko pyrkało”,
   piec „w 180°C z termoobiegiem”, suchy patyczek, blaszka, tortownica, keksówka, garnek z grubym dnem, durszlak, łyżka cedzakowa.
 - Produkty tak, jak się nazywają w polskim sklepie: śmietanka 30% / 36%, śmietana 18%, mąka pszenna typ 450 / 550 / 650 / chlebowa, twaróg półtłusty / z wiaderka, natka pietruszki, dymka,
-  szczypiorek, kolendra (świeża) i kolendra mielona, papryka słodka / ostra / wędzona, kumin (kmin rzymski), udka / podudzia / filety z udek kurczaka, łopatka, karkówka, szponder, pręga, mostek,
+  szczypiorek, kolendra (świeża) i kolendra mielona, papryka słodka / ostra / wędzona, kumin (kmin rzymski), uda / podudzia / filety z udek kurczaka, łopatka, karkówka, szponder, pręga, mostek,
   passata, pomidory z puszki, koncentrat pomidorowy, proszek do pieczenia, soda, cukier drobny do wypieków, cukier puder, laska wanilii, bulion, wywar, masło klarowane, smalec, olej rzepakowy.
 - Tip musi mieć sens dla Polaka w Polsce: zakwas na żurek kupi wszędzie, za to liście limonki kaffir w sklepie azjatyckim albo online. Polish dishes are written for people who know them: say what
   makes this version good, do not explain that żurek is a sour soup eaten in Poland.
-- Nazwa składnika licz­onego zgadza się z liczbą: „3 ząbki czosnku”, „5 ząbków czosnku”, „8 udek z kurczaka”, „2 cebule”, „1 cebula”. With g / ml / tbsp / tsp use the nominative: „400 g | mąka pszenna”.
+- Nazwa składnika licz­onego zgadza się z liczbą: „3 ząbki czosnku”, „5 ząbków czosnku”, „8 ud kurczaka”, „2 cebule”, „1 cebula”. With g / ml / tbsp / tsp use the nominative: „400 g | mąka pszenna”.
 - Group names are short labels without „Na/Dla”: „Ciasto”, „Farsz”, „Sos”, „Do podania”, „Na wierzch”.
 - Titles: the name Poles use if there is one („Kurczak po kijowsku”, „Zupa miso”, „Sernik baskijski”), otherwise the original name in its original (Latin) spelling. The subtitle then says plainly what it is:
   main ingredient + form („Gulasz z koziny z bananami i orzeszkami”). No adjectives for decoration.

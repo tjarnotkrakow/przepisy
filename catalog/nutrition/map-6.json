@@ -3,8 +3,15 @@
   "fdc": 173430
  },
  "soft pretzels": {
-  "fdc": 169064,
-  "piece_g": 50
+  "piece_g": 90,
+  "custom": {
+   "kcal": 280,
+   "protein": 8,
+   "carbs": 53,
+   "sugar": 2,
+   "fat": 3.5,
+   "fibre": 2.5
+  }
  },
  "solid palm sugar (gula melaka)": {
   "fdc": 168833
@@ -252,7 +259,9 @@
   "fdc": 169991
  },
  "tahini": {
-  "fdc": 169410
+  "fdc": 169410,
+  "ml_g": 1.05,
+  "tbsp_g": 15
  },
  "tahini paste": {
   "fdc": 169410,
@@ -279,7 +288,8 @@
  },
  "tart apples": {
   "fdc": 171688,
-  "piece_g": 180
+  "piece_g": 180,
+  "eaten": 0.88
  },
  "tart apples (e.g. antonówka or bramley)": {
   "fdc": 171688
@@ -331,7 +341,7 @@
   "piece_g": 50
  },
  "thick slices of good white bread": {
-  "fdc": 167532,
+  "fdc": 174924,
   "piece_g": 45
  },
  "thick slices of white sourdough bread": {
@@ -426,7 +436,8 @@
  },
  "toasted sesame oil": {
   "fdc": 171016,
-  "tbsp_g": 13.6
+  "tbsp_g": 13.6,
+  "ml_g": 0.92
  },
  "toasted sesame seeds": {
   "fdc": 170151,
@@ -541,13 +552,12 @@
   }
  },
  "twaróg": {
-  "fdc": null,
   "custom": {
-   "kcal": 150,
-   "protein": 18,
-   "carbs": 3,
-   "sugar": 3,
-   "fat": 7.5,
+   "kcal": 133,
+   "protein": 18.7,
+   "carbs": 3.7,
+   "sugar": 3.7,
+   "fat": 4.7,
    "fibre": 0
   }
  },
@@ -613,7 +623,7 @@
   "piece_g": 135
  },
  "veal or chicken stock": {
-  "fdc": 172884,
+  "fdc": 172883,
   "ml_g": 1.0
  },
  "veal rump or top blade": {
@@ -728,14 +738,14 @@
   "fdc": 170026
  },
  "whipping cream": {
-  "fdc": 170859,
+  "fdc": 170858,
   "ml_g": 1.0
  },
  "white bread": {
-  "fdc": 167532
+  "fdc": 174924
  },
  "white bread, torn into pieces": {
-  "fdc": 167532
+  "fdc": 174924
  },
  "white cabbage": {
   "fdc": 169975
@@ -747,11 +757,12 @@
   "fdc": 169701
  },
  "white loaf": {
-  "fdc": 167532,
+  "fdc": 174924,
   "piece_g": 400
  },
  "white miso": {
-  "fdc": 172442
+  "fdc": 172442,
+  "tbsp_g": 17
  },
  "white miso paste": {
   "fdc": 172442,
@@ -807,7 +818,8 @@
  },
  "white vinegar": {
   "fdc": 172237,
-  "tbsp_g": 15
+  "tbsp_g": 15,
+  "ml_g": 1.01
  },
  "white wine vinegar": {
   "fdc": 172240,
@@ -840,9 +852,9 @@
   "eaten": 0.3
  },
  "whole duck": {
-  "fdc": 172408,
+  "fdc": 172409,
   "piece_g": 2000,
-  "eaten": 0.4
+  "eaten": 0.38
  },
  "whole eggs": {
   "fdc": 171287,
@@ -862,15 +874,22 @@
   "eaten": 0.5
  },
  "wholegrain mustard": {
-  "fdc": 172234,
-  "tbsp_g": 15
+  "tbsp_g": 15,
+  "custom": {
+   "kcal": 137,
+   "protein": 8,
+   "carbs": 6,
+   "sugar": 3,
+   "fat": 9,
+   "fibre": 4
+  }
  },
  "wholegrain wheaten flour": {
   "fdc": 168893
  },
  "wiener sausages": {
   "fdc": 172964,
-  "piece_g": 76
+  "piece_g": 50
  },
  "wild garlic leaves": {
   "fdc": 169994,
@@ -881,14 +900,13 @@
   "piece_g": 9
  },
  "wood ear mushrooms": {
-  "fdc": null,
   "custom": {
-   "kcal": 25,
-   "protein": 0.5,
-   "carbs": 6,
+   "kcal": 290,
+   "protein": 10,
+   "carbs": 70,
    "sugar": 0,
-   "fat": 0.1,
-   "fibre": 5
+   "fat": 1,
+   "fibre": 50
   }
  },
  "worcestershire sauce": {

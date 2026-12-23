@@ -10,12 +10,19 @@
   "tbsp_g": 5
  },
  "coconut cream": {
-  "fdc": 170580,
-  "ml_g": 1.0
+  "ml_g": 1.0,
+  "custom": {
+   "kcal": 225,
+   "protein": 2.2,
+   "carbs": 4,
+   "sugar": 3,
+   "fat": 22.5,
+   "fibre": 0
+  }
  },
  "coconut milk": {
-  "fdc": 170172,
-  "ml_g": 1.0
+  "fdc": 170173,
+  "ml_g": 0.97
  },
  "coconut oil": {
   "fdc": 171412,
@@ -218,13 +225,20 @@
   "piece_g": 40
  },
  "crusty white bread": {
-  "fdc": 167532,
+  "fdc": 174924,
   "piece_g": 40
  },
  "crème fraîche": {
-  "fdc": 170859,
   "tbsp_g": 15,
-  "ml_g": 1.0
+  "ml_g": 1.0,
+  "custom": {
+   "kcal": 292,
+   "protein": 2.4,
+   "carbs": 2.6,
+   "sugar": 2.6,
+   "fat": 30,
+   "fibre": 0
+  }
  },
  "cucumber": {
   "fdc": 168409,
@@ -243,7 +257,7 @@
  },
  "curry leaves": {
   "fdc": 170416,
-  "piece_g": 2
+  "piece_g": 0.3
  },
  "curry powder": {
   "fdc": 170924,
@@ -292,7 +306,8 @@
  "dark rum": {
   "fdc": 174817,
   "tbsp_g": 14,
-  "alcohol": true
+  "alcohol": true,
+  "ml_g": 0.95
  },
  "dark rum or vanilla extract": {
   "fdc": 174817,
@@ -316,8 +331,15 @@
   "tbsp_g": 13.5
  },
  "dashi": {
-  "fdc": 171606,
-  "ml_g": 1.0
+  "ml_g": 1.0,
+  "custom": {
+   "kcal": 3,
+   "protein": 0.3,
+   "carbs": 0.3,
+   "sugar": 0,
+   "fat": 0,
+   "fibre": 0
+  }
  },
  "day-old cooked jasmine rice": {
   "fdc": 168878
@@ -334,8 +356,15 @@
   "piece_g": 30
  },
  "dijon mustard": {
-  "fdc": 172234,
-  "tbsp_g": 15
+  "tbsp_g": 15,
+  "custom": {
+   "kcal": 150,
+   "protein": 7,
+   "carbs": 5,
+   "sugar": 2.5,
+   "fat": 10.5,
+   "fibre": 3
+  }
  },
  "dill": {
   "fdc": 172233,
@@ -467,7 +496,7 @@
  },
  "dried red chillies": {
   "fdc": 168570,
-  "piece_g": 2
+  "piece_g": 1
  },
  "dried rose petals": {
   "fdc": null,
@@ -479,17 +508,34 @@
    "fat": 1,
    "fibre": 10
   },
-  "piece_g": 0.5
+  "piece_g": 0.5,
+  "tbsp_g": 1
  },
  "dried saffron threads": {
   "fdc": 170934,
   "tbsp_g": 2
  },
  "dried salt cod": {
-  "fdc": 174190
+  "custom": {
+   "kcal": 130,
+   "protein": 29.5,
+   "carbs": 0,
+   "sugar": 0,
+   "fat": 1.0,
+   "fibre": 0
+  },
+  "eaten": 0.85
  },
  "dried salted cod (bacalhau)": {
-  "fdc": 174190
+  "custom": {
+   "kcal": 130,
+   "protein": 29.5,
+   "carbs": 0,
+   "sugar": 0,
+   "fat": 1.0,
+   "fibre": 0
+  },
+  "eaten": 0.85
  },
  "dried shallots": {
   "fdc": 170499,
@@ -578,9 +624,16 @@
   "alcohol": true
  },
  "dry sherry": {
-  "fdc": 175112,
   "ml_g": 0.98,
-  "alcohol": true
+  "alcohol": true,
+  "custom": {
+   "kcal": 90,
+   "protein": 0.1,
+   "carbs": 0.5,
+   "sugar": 0.1,
+   "fat": 0,
+   "fibre": 0
+  }
  },
  "dry white wine": {
   "fdc": 174837,
@@ -767,8 +820,15 @@
   "fdc": 169699
  },
  "fine dijon mustard": {
-  "fdc": 172234,
-  "tbsp_g": 15
+  "tbsp_g": 15,
+  "custom": {
+   "kcal": 150,
+   "protein": 7,
+   "carbs": 5,
+   "sugar": 2.5,
+   "fat": 10.5,
+   "fibre": 3
+  }
  },
  "fine dry breadcrumbs": {
   "fdc": 174928
@@ -808,7 +868,7 @@
   "fdc": 169655
  },
  "fine vermicelli": {
-  "fdc": 169742
+  "fdc": 169736
  },
  "finely chopped coriander": {
   "fdc": 169997,
@@ -834,7 +894,14 @@
   "tbsp_g": 6
  },
  "fior di latte mozzarella": {
-  "fdc": 170845
+  "custom": {
+   "kcal": 245,
+   "protein": 18,
+   "carbs": 1.5,
+   "sugar": 1,
+   "fat": 18.5,
+   "fibre": 0
+  }
  },
  "firm tart apples": {
   "fdc": 171688,

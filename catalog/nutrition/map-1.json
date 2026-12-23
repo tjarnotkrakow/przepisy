@@ -74,7 +74,14 @@
   "tbsp_g": 6
  },
  "all-butter puff pastry": {
-  "fdc": 172790
+  "custom": {
+   "kcal": 395,
+   "protein": 5.7,
+   "carbs": 37,
+   "sugar": 1.5,
+   "fat": 25,
+   "fibre": 1.8
+  }
  },
  "all-purpose flour": {
   "fdc": 168894,
@@ -147,7 +154,8 @@
  },
  "apple cider vinegar": {
   "fdc": 173469,
-  "tbsp_g": 15
+  "tbsp_g": 15,
+  "ml_g": 1.01
  },
  "apricot jam": {
   "fdc": 170645,
@@ -162,7 +170,8 @@
  },
  "avocado": {
   "fdc": 171705,
-  "piece_g": 150
+  "piece_g": 200,
+  "eaten": 0.7
  },
  "baby bok choy": {
   "fdc": 170390,
@@ -280,7 +289,7 @@
   "eaten": 0
  },
  "beef mince": {
-  "fdc": 173110
+  "fdc": 171796
  },
  "beef or chicken stock": {
   "fdc": 172883,
@@ -544,7 +553,14 @@
   "fdc": 169974
  },
  "burrata": {
-  "fdc": 170845
+  "custom": {
+   "kcal": 243,
+   "protein": 12,
+   "carbs": 1.5,
+   "sugar": 1.5,
+   "fat": 21,
+   "fibre": 0
+  }
  },
  "butter": {
   "fdc": 173410,
@@ -769,7 +785,7 @@
   "eaten": 0.7
  },
  "chicken stock": {
-  "fdc": 172884,
+  "fdc": 172883,
   "ml_g": 1.0
  },
  "chicken thighs": {
@@ -861,7 +877,14 @@
   "piece_g": 15
  },
  "chouriço": {
-  "fdc": 173859
+  "custom": {
+   "kcal": 455,
+   "protein": 24.1,
+   "carbs": 1.9,
+   "sugar": 0,
+   "fat": 38.3,
+   "fibre": 0
+  }
  },
  "cider vinegar": {
   "fdc": 173469,

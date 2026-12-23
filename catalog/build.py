@@ -98,6 +98,8 @@ def main():
     print(f"without photo: {sum(not have(s) for s in order)}; in the catalog but not written: {len(set(cat) - set(src))}")
     print(f"names without nutrition: {len(nomap)} {sorted(nomap)[:8]}")
     print(f"names without a shopping product: {len(noitem)} {sorted(noitem)[:8]}")
+    stale = [f"{s}: {', '.join(k)}" for s, r in src.items() if (k := calc.unused_keys(r))] + sorted(set(calc.EATEN) - set(src))
+    print(f"nutrition/eaten.json entries that match nothing: {len(stale)} {stale[:8]}")
     print(f"kcal far from the estimate: {len(odd)} {odd[:12]}")
     return 1 if errors else 0
 
